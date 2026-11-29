@@ -241,7 +241,12 @@ function selectScreen(){
     if(e.target.id==='bBack') titleScreen();
     if(e.target.id==='bGo'){ SFX.click(); G=new Run(wsel,diff); crewChoice(); }
   };
-  Narr.say('pickWagon',{});
+  if(PREFS.narr&&TR.pickWagon?.[0]){
+    const hint=document.createElement('p');
+    hint.className='sub';
+    hint.textContent=TR.pickWagon[0];
+    s.querySelector('.wrap > .sub').after(hint);
+  }
 }
 function crewChoice(){
   const opts=shuffle(Object.keys(CREW)).slice(0,3).map(id=>({id,alt:rf()<.4}));
