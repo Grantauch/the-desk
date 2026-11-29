@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const files = fs.readdirSync(__dirname)
-  .filter(name => name === 'browser.cjs' || name.endsWith('-browser.cjs'))
+  .filter(name => !name.startsWith('run-') && (name === 'browser.cjs' || name.endsWith('-browser.cjs')))
   .sort();
 for (const name of files) {
   const result = spawnSync(process.execPath, [path.join(__dirname, name)], {stdio: 'inherit'});
