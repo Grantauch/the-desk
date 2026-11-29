@@ -12,11 +12,30 @@ const atStage = async (route, stage, operation) => {
   }
 };
 
-const getJson = async (path) => {
+
+const curiosityCache = (headers) => {
+  const status = headers.get('cache-status');
+  const age = headers.get('age');
+  // Report only fixed labels, not full header values or arbitrary detail parameters.
+  const tokens = typeof status === 'string' && status.length <= 2048
+    ? status.replace(/"(?:\\.|[^"\\])*"/g, '').split(',')
+      .flatMap(entry => entry.split(';').slice(1)).map(part => part.trim().toLowerCase())
+    : [];
+  const hit = tokens.some(part => part === 'hit' || part === 'hit=?1');
+  const forwarded = tokens.some(part => /^fwd=(bypass|method|uri-miss|vary-miss|miss|stale|partial|request)$/.test(part));
+  return {
+    cacheHint: hit && forwarded ? 'mixed' : hit ? 'hit' : forwarded ? 'forwarded' : 'unknown',
+    ageSeconds: age && /^\d{1,12}$/.test(age) ? Number(age) : 'unknown',
+  };
+};
+
+const getJson = async (path, diagnostics) => {
   const response = await atStage(path, 'request', () =>
     fetch(`${origin}${path}`, { signal: AbortSignal.timeout(timeoutMs) }));
   if (!response.ok) throw new Error(`${path} returned HTTP ${response.status}`);
-  return atStage(path, 'JSON response read', () => response.json());
+  const payload = await atStage(path, 'JSON response read', () => response.json());
+  if (diagnostics) Object.assign(diagnostics, curiosityCache(response.headers));
+  return payload;
 };
 
 const getImage = async (sourceUrl, newsroom) => {
@@ -59,11 +78,12 @@ try {
 
   const collections = ['power', 'entertainment', 'sports', 'mysteries', 'michigan'];
   for (const collection of collections) {
-    const payload = await getJson(`/.netlify/functions/curiosity?collection=${encodeURIComponent(collection)}`);
+    const diagnostics = {};
+    const payload = await getJson(`/.netlify/functions/curiosity?collection=${encodeURIComponent(collection)}`, diagnostics);
     const records = Array.isArray(payload?.items) ? payload.items.length : 0;
     if (records < 1) throw new Error(`Curiosity collection ${collection} returned no usable records.`);
     if (payload.mode === 'archive') archiveFallbacks.push(collection);
-    curiosity.push({ collection, records, mode: payload.mode || 'live' });
+    curiosity.push({ collection, records, mode: payload.mode || 'live', ...diagnostics });
   }
 } finally {
   console.log('Completed newsroom checks:');
