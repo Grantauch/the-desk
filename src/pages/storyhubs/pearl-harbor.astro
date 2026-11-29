@@ -21,7 +21,7 @@ const cover = visualOf(story, 'prewar');
 const coverSource = story.sources.find((source) => source.id === cover.source)!;
 const layouts = ['wide', 'split', 'wide', 'split', 'break', 'wide', 'split', 'split', 'split', 'split', 'memorial', 'memorial'] as const;
 ---
-<StoryShell {story} cover={cover.src} theme="pearl">
+<StoryShell {story} cover="/storyhub/covers/08_pearl_harbor_the_day_that_lives_in_infamy.webp" theme="pearl">
   <div slot="opening">
     <section class="pearl-opening" aria-labelledby="pearl-title" data-story-opening>
       <ArchivalFigure {story} visual={cover} hero caption={false} class="pearl-opening-art sh-ambient" sizes="100vw" />
