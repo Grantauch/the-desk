@@ -37,7 +37,14 @@ const fixture = `
     if (scenario === 'bad-status' && name === 'sports') return new Response('', { status: 503 });
     const archivePower = (scenario === 'archive' || scenario === 'timeout') && name === 'power';
     const items = scenario === 'empty' && name === 'mysteries' ? [] : [{}];
-    return new Response(JSON.stringify({ mode: archivePower ? 'archive' : 'live', items }));
+    const headers = scenario === 'cached' && name === 'power'
+      ? { 'cache-status': '"Edge, west"; hit; detail="fixture must stay hidden"', age: '360' }
+      : scenario === 'cached' && name === 'sports'
+        ? { 'cache-status': 'Edge; fwd=miss, Durable; hit', age: '0' }
+        : scenario === 'cached' && name === 'entertainment'
+          ? { 'cache-status': 'hit; detail="private; hit"', age: 'not-an-age' }
+          : {};
+    return new Response(JSON.stringify({ mode: archivePower ? 'archive' : 'live', items }), { headers });
   };
   const { pathToFileURL } = await import('node:url');
   await import(pathToFileURL(process.argv[2]));
@@ -113,4 +120,15 @@ test('the thumbnail byte threshold stays at 5000', () => {
   assert.equal(status, 1);
   assert.match(stdout, /Newsroom 1/);
   assert.match(stderr, /Newsroom 2 thumbnail proxy failed:[^\n]*4999/);
+});
+
+test('shows only cache hints and bounded age without changing requests or verdict', () => {
+  const { status, stdout, stderr } = run('cached');
+  assert.equal(status, 0, stderr);
+  assert.match(stdout, /power[^\n]*'hit'[^\n]*360/);
+  assert.match(stdout, /sports[^\n]*'mixed'[^\n]*0/);
+  assert.match(stdout, /michigan[^\n]*unknown[^\n]*unknown/);
+  assert.match(stdout, /entertainment[^\n]*unknown[^\n]*unknown/);
+  assert.doesNotMatch(stdout, /fixture must stay hidden|Edge, west|private; hit|not-an-age/);
+  assert.ok(stdout.includes(allRequests));
 });
