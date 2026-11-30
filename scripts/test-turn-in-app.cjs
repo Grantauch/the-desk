@@ -1028,11 +1028,10 @@ test('partners pair with a code and each sees only the other person’s project 
   assert.equal(joined.team.role, 'B');
   assert.equal(joined.team.code, '', 'a full team no longer shows its code');
   assert.deepEqual(joined.team.members.map((m) => m.name), ['Ada B.', 'Grace H.']);
-  const forbidden = w.post({ action: 'save', token: grace.token, hub: MOH, classPeriod: 'Period 1', writeProtocol: 1, baseRevision: '',
+  const mixed = w.post({ action: 'save', token: grace.token, hub: MOH, classPeriod: 'Period 1', writeProtocol: 1, baseRevision: '',
     answers: answers(['id:moh-b-day-1', 'What happened', 'He crossed the field.'], ['id:other', 'Not project', 'private']) });
-  assert.equal(forbidden.code, 'partner_field', 'an unknown nonempty project field is rejected');
-  assert.equal(w.post({ action: 'save', token: grace.token, hub: MOH, classPeriod: 'Period 1', writeProtocol: 1, baseRevision: '',
-    answers: answers(['id:moh-b-day-1', 'What happened', 'He crossed the field.']) }).ok, true);
+  assert.equal(mixed.ok, true, 'an unknown field is dropped and the save still goes through');
+  assert.ok(!w.rows('Progress').some((r) => /private/.test(r['Data'])), 'the unknown field is never stored');
   const seen = team(w, ada.token, { op: 'status' });
   assert.equal(seen.team.partner.name, 'Grace H.');
   assert.deepEqual(seen.team.partner.answers, [{ k: 'id:moh-b-day-1', a: 'He crossed the field.' }]);
@@ -1068,19 +1067,45 @@ test('switching veterans checks the class list and is logged', () => {
 });
 
 
-test('unknown veteran and forged partner field or Turn In are rejected by the actual server', () => {
+test('unknown veteran is rejected and forged partner fields are dropped, never stored', () => {
   const w = world();
   const a = sign(w, PEOPLE.ada), b = sign(w, PEOPLE.grace);
   assert.equal(team(w, a.token, { op:'create', mode:'pair', choice:'not-a-real-veteran' }).code, 'bad_choice');
   const joined = team(w, a.token, { op:'create', mode:'pair', choice:'alvin-york' });
   assert.equal(team(w, b.token, { op:'join', code:joined.team.code }).ok, true);
   const save = (token, field) => w.post({action:'save',token,hub:MOH,classPeriod:'Period 1',writeProtocol:1,baseRevision:'',answers:answers([field,'A response','Forged across the partner boundary'])});
-  assert.equal(save(a.token,'id:moh-b-fact-unit').code,'partner_field');
-  assert.equal(save(b.token,'id:moh-a-fact-born').code,'partner_field');
-  assert.equal(save(a.token,'id:moh-nonexistent').code,'partner_field');
-  assert.equal(w.post({action:'turnin',accountToken:b.token,hub:MOH,classPeriod:'Period 1',submissionId:'forged-b',writeProtocol:1,baseRevision:'',answers:answers(['id:moh-a-before-1','Before','Not my answer'])}).code,'partner_field');
+  assert.equal(save(a.token,'id:moh-b-fact-unit').ok,true,'a partner box never refuses the save');
+  assert.equal(save(b.token,'id:moh-a-fact-born').ok,true,'a partner box never refuses the save');
+  assert.notEqual(save(a.token,'id:moh-nonexistent').code,'partner_field','an unknown box never refuses the save');
+  assert.ok(!w.rows('Progress').some((r) => /Forged across/.test(r['Data'])), 'no forged answer is stored in any draft');
+  const forged = w.post({action:'turnin',accountToken:b.token,hub:MOH,classPeriod:'Period 1',submissionId:'forged-b',writeProtocol:1,baseRevision:'',answers:answers(['id:moh-a-before-1','Before','Not my answer'])});
+  assert.notEqual(forged.ok,true,'a Turn In made only of the partner boxes has nothing to submit');
   assert.equal(w.rows('Turn Ins').length,0,'no forged submission is recorded');
-  assert.equal(w.rows('Progress').length,0,'no forged draft is recorded');
+  assert.ok(!w.rows('Progress').some((r) => /Not my answer/.test(r['Data'])), 'no forged draft text is recorded');
+});
+
+test('text left in a hidden partner box never blocks saving (Nov 30 lockout regression)', () => {
+  const w = world();
+  const a = sign(w, PEOPLE.ada), b = sign(w, PEOPLE.grace);
+  const made = team(w, a.token, { op:'create', mode:'pair', choice:'alvin-york' });
+  assert.equal(team(w, b.token, { op:'join', code:made.team.code }).ok, true);
+  // The page sends every box, including the hidden partner box the student typed in before teaming up.
+  let base = '';
+  const body = (n) => ({action:'save',token:a.token,hub:MOH,classPeriod:'Period 1',writeProtocol:1,baseRevision:base,
+    answers:answers(['id:moh-a-fact-born','Where and when was he born?','Pall Mall, Tennessee, 1887 ' + n],
+      ['id:moh-b-screen-quote','A quote from the citation for your screen','Ada Byron'])});
+  for (let n = 1; n <= 3; n++) {
+    const r = w.post(body(n));
+    assert.equal(r.ok, true, 'save ' + n + ' goes through: ' + JSON.stringify(r));
+    base = r.revision;
+  }
+  const mine = w.rows('Progress').filter((r) => r['Student Email'] === PEOPLE.ada.email);
+  assert.ok(mine.some((r) => /Tennessee, 1887 3/.test(r['Data'])), 'the student’s own latest answer is saved');
+  assert.ok(!mine.some((r) => /Ada Byron/.test(r['Data'])), 'the stray partner box text is dropped');
+  const turned = w.post({action:'turnin',accountToken:a.token,hub:MOH,classPeriod:'Period 1',submissionId:'stray-a',writeProtocol:1,baseRevision:base,
+    answers:answers(['id:moh-a-fact-born','Born','Pall Mall, Tennessee'],['id:moh-b-screen-quote','Quote','Ada Byron'])});
+  assert.equal(turned.ok, true, 'Turn In also goes through: ' + JSON.stringify(turned));
+  assert.ok(!w.rows('Turn Ins').some((r) => /Ada Byron/.test(r['Data'])), 'Turn In stores only the student’s own boxes');
 });
 
 test('36 synthetic classmates form 18 teams and all save/turn in separately without mixing answers', () => {
