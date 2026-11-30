@@ -827,3 +827,9 @@ Focused built-browser checks passed for desktop and touch widths through 320 pix
 ## November 27 Hall Pass teacher-audit retry
 
 A teacher retry after a pass, check-in, late review, or absence row has already committed now repairs the missing audit row and finishes queue cleanup instead of writing a second attendance row. A teacher check-in does not take credit for an arrival the student already recorded. The local Hall Pass runtime passed 453 checks. This is source only: it does not deploy Apps Script or change the RC2 installer, VERSION.json flags, or the Apps Script deploy workflow.
+
+## November 30 Nuremberg courtroom scene
+
+Owner Codex, issue #422. The verdict section now displays the existing local Truman Library photograph 72-906 instead of a schematic courtroom illustration. The complete 800 by 632 frame has no contrast filter. Its caption identifies defendants and counsel about 1946, links the source record and distinguishes the trial from the executions. The official record and public domain rights were rechecked. The local photograph and original SVG bytes are unchanged.
+
+Before screenshots at 320, 390, 1366 and 1920 pixels and reduced motion record the earlier fixed crop. Focused Chromium passed all four widths, reduced motion, blocked external image hosts, image decoding, WCAG A/AA, keyboard reveal, tab draft restoration, no JavaScript and the normal PIN gate. The real Turn In code with fictional accounts passed PIN entry, autosave, second-device restoration and final submission against current main. Full canonical `npm run verify` exited 0: zero type-check errors or warnings, 62 built pages, 211 validated HTML files, 6,850 local references, 38 sealed releases and 406 sealed files. Protected CI, merge, Netlify publication and public browser acceptance remain separate checkpoints. This is one bounded part of #422; the sitewide overhaul remains open.

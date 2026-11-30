@@ -12,6 +12,12 @@ The authoritative hosts initially returned rate-limiting responses to scripted d
 
 **Do not** claim any of these photographs depicts the moment of execution. They show the courtroom, Woods, and prosecutor Robert H. Jackson, respectively. The Woods portrait is intentionally kept at approximately its small native dimensions, not stretched into a fake large portrait. The Jackson file is the archival blob from the earlier cover pass, reused here only as in-lesson evidence.
 
-### Required acceptance
+### November 30 courtroom scene
+
+The verdict section now uses the existing `courtroom-72-906.jpg` derivative instead of the earlier schematic `cover.svg`. The complete 800 by 632 frame is shown with no contrast filter, a source link and a caption identifying defendants and counsel about 1946. The caption states that it shows the trial, not the executions. The original SVG remains at its original URL.
+
+The Truman Library record was checked again on November 30, 2026. It identifies NAID 348449263, credits Charles Alexander and the U.S. Chief of Counsel for the Prosecution of Axis Criminality, dates the photograph ca. 1946, and states public domain. Donor: Robert Jackson. The existing derivative bytes are unchanged.
+
+### Release checks
 
 Run the public StoryHub route and catalog in an actual browser at phone, Chromebook, and projector viewport sizes, including image loading under blocked external-network conditions, contrast, keyboard and source links. Run normal release CI before merging; confirm the Netlify production commit includes these assets.
