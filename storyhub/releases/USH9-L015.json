@@ -11,8 +11,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l015-who-showed-up.html",
-      "bytes": 96033,
-      "sha256": "e79337b3c6e3e53867481f54097e8196e873281abd7acc289d2ff5e0f6b49e6a"
+      "bytes": 96027,
+      "sha256": "61ee0d9120ac57cc785e74a31a296887cca7482d18e901e95ed6d406ca814acf"
     },
     {
       "assetId": "A01",
@@ -153,6 +153,6 @@
       "sha256": "e585cd908c48e7147557257a948fd4c89584ef09dc7f99e1484b5db353bf797d"
     }
   ],
-  "totalBytes": 2578531,
+  "totalBytes": 2578525,
   "sealedAt": "2026-11-30"
 }

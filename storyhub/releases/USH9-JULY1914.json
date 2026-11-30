@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/ush9-bytesize-thirty-seven-days.html",
-      "bytes": 293983,
-      "sha256": "ae77833a4d5948bbf3d53d6ea89f2c364999791c56902534b6749a29b1ca25f4"
+      "bytes": 293964,
+      "sha256": "2c39eea0a88ac63e2f5977a0d14c71755bf88242fe72032edf5098fa5709da53"
     },
     {
       "path": "/storyhub/ush9/thirty-seven-days/assets/domenica-sarajevo.webp",
@@ -38,6 +38,6 @@
       "height": 841
     }
   ],
-  "totalBytes": 801317,
-  "sealedAt": "2026-11-20"
+  "totalBytes": 801298,
+  "sealedAt": "2026-11-30"
 }

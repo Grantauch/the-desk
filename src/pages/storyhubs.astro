@@ -23,8 +23,8 @@ const somme = interactiveExperiences.find((entry) => entry.href === sommeHref);
 const featured = storyHubs.find((hub) => hub.slug === featureSlug);
 if (!featured || !somme) throw new Error('The Story Hubs library is missing its featured story or Somme map');
 
-const sarajevoPlate = '/storyhub/ush9/thirty-seven-days/assets/domenica-sarajevo.webp';
-const sarajevoAlt = 'Color newspaper illustration of Franz Ferdinand and Sophie’s assassination in Sarajevo';
+const sarajevoPlate = '/storyhub/covers/06_thirty_seven_days.webp';
+const sarajevoAlt = 'Illustrated cover for Thirty-seven Days';
 const firstLook: Record<string, CardNotes> = {
   'ush9-the-other-half': {
     title: 'The Other Half',
@@ -63,8 +63,6 @@ const firstLook: Record<string, CardNotes> = {
     summary: 'Trace the decisions that turned a shooting in Sarajevo into a wider war.',
     activities: ['story', 'map'],
     keywords: 'World War I WWI Great War alliances Sarajevo Archduke Franz Ferdinand July Crisis 1914',
-    cover: sarajevoPlate,
-    coverAlt: sarajevoAlt,
   },
 };
 const additionallyMapped = new Set(['ush9-bytesize-why-they-fought', 'ush9-bytesize-the-line-that-wouldnt-move', 'ush9-bytesize-marne']);
@@ -133,8 +131,8 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
         <a class="action" href={featured.href} aria-label="Open the story: Thirty-seven Days">Open the story <span aria-hidden="true">→</span></a>
       </div>
       <figure class="feature-image">
-        <img src={sarajevoPlate} alt={sarajevoAlt} fetchpriority="high" width="820" height="1198" />
-        <figcaption><span class="plate-index">PLATE 01</span><span>1914 newspaper illustration</span></figcaption>
+        <img src={sarajevoPlate} alt={sarajevoAlt} fetchpriority="high" width="1376" height="768" />
+        <figcaption><span class="plate-index">PLATE 01</span><span>StoryHub cover artwork</span></figcaption>
       </figure>
     </section>
 
@@ -222,7 +220,7 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
     <div class="bottom">
       <p>Every story opens at its original address. Look inside the lesson for its sources.</p>
       <details><summary>Image notes</summary>
-        <p>The Sarajevo plate is a public-domain illustration by Achille Beltrame, published in <cite>La Domenica del Corriere</cite>, July 5–12, 1914. It is not a photograph. The Jacob Riis cover is a colorized photograph. More notes are inside the original lessons.</p>
+        <p>These illustrated covers help identify each StoryHub. They are not archival evidence; primary-source photographs and documents are identified inside the lessons.</p>
       </details>
     </div>
   </div>
@@ -399,7 +397,7 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
   .result-bar p{font-size:.79rem;color:var(--muted)}
   .catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
   .card{border:1px solid #4f5e60;border-radius:11px;background:#192124;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-  .card-image{height:133px;isolation:isolate;position:relative;background:#3d4b48;overflow:hidden}
+  .card-image{aspect-ratio:16/9;height:auto;isolation:isolate;position:relative;background:#3d4b48;overflow:hidden}
   .card-image::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#15322d2c,transparent);pointer-events:none}
   .card-image img{object-position:center 42%}
   .card[data-mode~="map"] img{object-position:center 59%}
@@ -462,7 +460,6 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
     .course{font-size:.735rem;padding-inline:5px;gap:5px}
     .course-list button:nth-child(3){order:0}
     .catalog{grid-template-columns:1fr}
-    .card-image{height:126px}
     .card h4{font-size:1.62rem}
     .card-body>p:not(.course-tag){margin-bottom:9px}
     .bottom{flex-direction:column;gap:0}

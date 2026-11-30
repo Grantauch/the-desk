@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-mincemeat.html",
-      "bytes": 27524,
-      "sha256": "c71b65b9e6e91736b7017c1fa9c36256b540dc4b2696c9b85089847b3b4681fd"
+      "bytes": 27491,
+      "sha256": "94a810bea709f94acba5fe06e1ecf21ed0793131e75f83ed98800c7d3b258fac"
     },
     {
       "path": "/storyhub/hh/mincemeat/assets/cover.webp",
@@ -40,6 +40,6 @@
       "assetId": "A04"
     }
   ],
-  "totalBytes": 349837,
-  "sealedAt": "2026-10-28"
+  "totalBytes": 349804,
+  "sealedAt": "2026-11-30"
 }

@@ -11,8 +11,8 @@
   "files": [
     {
       "path": "/hubs/bts-l03-not-in-the-room.html",
-      "bytes": 41828,
-      "sha256": "4bfab9d8b7b4b975de060d94c2aaeaf29c0227e23041a912bd4b8d432dbca0f6"
+      "bytes": 41827,
+      "sha256": "9c6c126645b99157f9d6054c2330fa5cfa86ce850704519cd39f782cd8d4d038"
     },
     {
       "assetId": "A00",
@@ -27,6 +27,6 @@
       "sha256": "39910c70fcce228160cd078efb8c9ba536d15e1f4e67edc44e28682ea42960e7"
     }
   ],
-  "totalBytes": 49209,
+  "totalBytes": 49208,
   "sealedAt": "2026-11-30"
 }
