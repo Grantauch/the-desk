@@ -1,0 +1,81 @@
+name: StoryHub intro exact preview proof
+on:
+  push:
+    branches: [dot/storyhub-intro-preview-proof-257-revised]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npx --no-install playwright install --with-deps chromium
+      - name: Verify read-only signed-out exact preview
+        run: |
+          test "$(git rev-parse HEAD^)" = 'f3fa8e285c6cd33866bb318775fab00022611c2c'
+          test "$(git diff --name-only HEAD^ HEAD)" = '.github/workflows/storyhub-intro-preview-proof.yml'
+          test "$(git hash-object src/pages/storyhubs.astro)" = '9185f1009f001b6b2b56cffb32ae4a92e8f1a0ee'
+          test "$(git hash-object src/pages/storyhubs/view/ush9-bytesize-thirty-seven-days.astro)" = 'c64490b276d7e1e11d1559f11c8f6f4a1c27f459'
+          cat > storyhub-intro-preview-transient.cjs <<'PWSMOKE'
+          'use strict';
+          const assert = require('node:assert/strict');
+          const { chromium } = require('playwright');
+          const root = new URL(process.argv[2]);
+          const hub = new URL('/storyhubs/', root).href;
+          const intro = '/storyhubs/view/ush9-bytesize-thirty-seven-days/';
+          const story = '/hubs/ush9-bytesize-thirty-seven-days';
+          const clean = p => p.replace(/\.html$/,'').replace(/\/$/,'');
+          (async () => {
+            const browser = await chromium.launch({headless:true});
+            try {
+              for (const [width,height] of [[320,740],[390,844],[1280,800]]) {
+                const page = await browser.newPage({viewport:{width,height}});
+                const errors = [];
+                page.on('pageerror', e => errors.push(String(e)));
+                const res = await page.goto(hub, {waitUntil:'domcontentloaded'});
+                assert.equal(res.status(),200);
+                const direct = page.getByRole('link',{name:'Open the story: Thirty-seven Days',exact:true});
+                const optional = page.getByRole('link',{name:'Read the introduction: Thirty-seven Days',exact:true});
+                const directHref = await direct.getAttribute('href');
+                assert.equal(clean(directHref),story);
+                assert.equal(await optional.getAttribute('href'),intro);
+                assert.ok(await optional.isVisible());
+                await direct.focus();
+                await page.keyboard.press('Tab');
+                assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('href')),intro);
+                await Promise.all([page.waitForURL(u=>u.pathname.replace(/\/$/,'')===intro.slice(0,-1)),page.keyboard.press('Enter')]);
+                assert.equal(await page.locator('main').count(),1);
+                await page.getByRole('heading',{name:'Thirty-seven Days',exact:true,level:1}).waitFor();
+                assert.equal(await page.locator('.dispatches time').count(),5);
+                const start = page.getByRole('link',{name:'Open the story',exact:true});
+                assert.equal(clean(await start.getAttribute('href')),story);
+                assert.equal(await page.getByRole('link',{name:'Back to Story Hubs'}).getAttribute('href'),'/storyhubs/');
+                assert.equal(await page.locator('.briefing form,.briefing input').count(),0);
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth+1));
+                assert.equal(errors.length,0,errors.join('; '));
+                const directRequest = await page.request.get(new URL(directHref, root).href);
+                assert.equal(directRequest.status(),200);
+                assert.match(await directRequest.text(),/thirty.seven days/i);
+                await start.focus();
+                const [lessonNav] = await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}), page.keyboard.press('Enter')]);
+                assert.equal(lessonNav.status(),200);
+                assert.equal(clean(new URL(page.url()).pathname),story);
+                await page.close();
+                console.log(width+'×'+height+' passed');
+              }
+              const req = await browser.newPage();
+              const lesson = await req.request.get(new URL(story,root).href);
+              assert.equal(lesson.status(),200);
+              assert.match(await lesson.text(),/thirty.seven days/i);
+            } finally {await browser.close();}
+          })().catch(e=>{console.error(e);process.exitCode=1;});
+          PWSMOKE
+          node storyhub-intro-preview-transient.cjs 'https://6b0d6b994ca9d250a75ceb25--peppy-syrniki-d2d802.netlify.app'
