@@ -7,7 +7,7 @@
   "audience": "students",
   "narrativeQuestion": "How did club owners turn a popular game into an industry, and what changed when the workers were not parties to the rules?",
   "chapters": [
-    {"id":"01-the-mess","title":"The Mess","claim":"Professional baseball's real instability made durable rules valuable to owners, players, and fans.","namedPeople":[],"visualAnchorIds":[],"interactionIds":[]},
+    {"id":"01-the-mess","title":"The Mess","claim":"Professional baseball's real instability made durable rules valuable to owners, players, and fans.","namedPeople":[],"visualAnchorIds":["A04"],"interactionIds":[]},
     {"id":"02-february-2-1876","title":"February 2, 1876","claim":"A documented New York meeting created the National League; the locked-door detail comes from later memoir.","namedPeople":[{"name":"William Hulbert","role":"National League organizer and president","anchorStatus":"anchored","visualAnchorId":"A01"}],"visualAnchorIds":["A01"],"interactionIds":[]},
     {"id":"03-charter-audit","title":"Read It Like An Accountant","claim":"Four sensible charter clauses all moved control toward existing club owners and league leadership.","namedPeople":[],"visualAnchorIds":["A02"],"interactionIds":["I01"]},
     {"id":"04-territory","title":"Territory Is The Product","claim":"One club per city turned territory into a licensed exclusive right: a franchise.","namedPeople":[],"visualAnchorIds":[],"interactionIds":[]},

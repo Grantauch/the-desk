@@ -39,6 +39,11 @@
     .chapter-number{font:900 clamp(3rem,10vw,8rem)/.75 ui-monospace,monospace;color:rgba(36,31,25,.1);position:absolute;right:0;top:2rem;pointer-events:none}.chapter--dark .chapter-number{display:none}
     h2{font-size:clamp(2.5rem,6vw,5.8rem);line-height:.9;letter-spacing:-.055em;margin:0 0 1.4rem;max-width:12ch}
     .story{font-size:clamp(1.04rem,1.5vw,1.22rem);max-width:46rem}.story p{margin:0 0 1.15rem}
+    .player-record{margin:2.5rem 0 0;max-width:46rem;border:2px solid var(--ink);background:var(--paper-light)}
+    .player-record img{display:block;width:100%;height:auto;max-width:750px;margin:auto}
+    .player-record figcaption{padding:1rem 1.2rem;border-top:1px solid var(--rule);font-size:1rem;line-height:1.55}
+    .player-record figcaption strong{display:block;font-size:1.15rem;margin-bottom:.4rem}
+    .player-record figcaption p{margin:.5rem 0}.player-record figcaption a{font-weight:700;text-underline-offset:3px}
     .lead{font-size:1.24em;line-height:1.48}
     .plain-talk{margin:2.4rem 0 0 9%;max-width:48rem;padding:1.5rem 1.7rem 1.6rem;border-left:7px double var(--marble);background:rgba(234,223,196,.78);box-shadow:8px 8px 0 var(--shadow)}
     .plain-talk h3{font:900 .85rem/1.2 Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .75rem;color:var(--marble)}.plain-talk p{margin:.6rem 0}.chapter--dark .plain-talk{color:var(--ink);background:var(--paper-light)}
@@ -53,6 +58,7 @@
     .reset,.tab,.advance{border:1px solid var(--ink);background:transparent;padding:.72rem .85rem;font:800 .72rem/1 Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}.reset:hover,.tab:hover,.advance:hover,.tab[aria-pressed="true"]{background:var(--ink);color:var(--white)}
     .audit-row{border-bottom:1px solid var(--rule)}.audit-row button{width:100%;border:0;background:transparent;padding:1rem 0;display:grid;grid-template-columns:2rem 1fr auto;text-align:left;gap:.7rem;cursor:pointer;font-weight:800}.audit-row button span:first-child{font-family:ui-monospace,monospace;color:var(--rule)}.audit-row__body{display:none;grid-template-columns:1fr 1fr 1fr;gap:0;border-top:1px solid var(--rule)}.audit-row.open .audit-row__body{display:grid}.audit-cell{padding:1rem;border-right:1px solid var(--rule)}.audit-cell:last-child{border-right:0;background:rgba(39,79,80,.11)}.audit-cell b{display:block;font:800 .63rem/1.3 ui-monospace,monospace;letter-spacing:.06em;margin-bottom:.45rem;color:var(--faded)}
     .finding{margin-top:1rem;padding:1rem;border-left:5px solid var(--marble);font-weight:800;min-height:3.7rem}
+    .audit-cell:last-child b{color:var(--ink)}
     .bid-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.5rem 0}.bid{border:1px solid var(--rule);padding:1rem}.bid label{display:block;font:800 .65rem/1.3 ui-monospace,monospace;letter-spacing:.06em}.bid output{display:block;font-size:2rem;font-weight:900}.bid input{width:100%;accent-color:var(--marble)}.bid.inert{opacity:.38}.bid.inert input{pointer-events:none}.bid--home{border:2px solid var(--ink)}
     .wage{display:grid;grid-template-columns:1fr auto;align-items:end;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:1rem 0}.wage strong{font-size:clamp(3rem,8vw,6rem);line-height:.8}.market-switch{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.25rem 0}.market-state{font:800 .78rem/1.5 ui-monospace,monospace}
     .axes{margin-top:1.5rem;display:grid;grid-template-columns:12rem 1fr;gap:1rem}.occupation-list{display:grid;gap:.5rem}.occupation-list button{text-align:left}.plot{position:relative;min-height:420px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);background:linear-gradient(90deg,transparent 49.8%,rgba(150,78,69,.3) 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,rgba(150,78,69,.3) 50%,transparent 50.2%)}
@@ -105,6 +111,15 @@
         <p>Players jumped to whichever club paid more, sometimes in the middle of a season. Clubs ran out of money and disappeared with games left to play and wages still owed. Two teams could split one city's audience. Gambling rumors hung over results.</p>
         <p>The National League did not invent professional baseball. Its narrower achievement was making club-owner control durable.</p>
       </div>
+      <figure class="player-record" id="players-record" aria-labelledby="players-record-title">
+        <img src="/storyhub/bts/l03/assets/chicago-white-stockings-1876-archival.jpg" alt="1876 Chicago White Stockings composite print, with named portraits surrounding an illustrated baseball game and A. G. Spalding identified as manager" width="750" height="719" loading="lazy" decoding="async">
+        <figcaption>
+          <strong id="players-record-title">The people who made the product.</strong>
+          <p>This 1876 composite print presents the Chicago White Stockings, the club Hulbert controlled. Portraits surround a game scene. A. G. Spalding appears at the top as manager. This is one club's published image, not a photograph of the owners' meeting.</p>
+          <p>Look at whose faces sell the team. Then follow who gets to write its rules.</p>
+          <a href="https://commons.wikimedia.org/wiki/File:1876_Chicago_White_Stockings.jpg">View the original print and U.S. public domain record</a>
+        </figcaption>
+      </figure>
       <aside class="plain-talk" aria-labelledby="plain-1">
         <h3 id="plain-1">Why would anybody pay to watch a league that might vanish?</h3>
         <p>Imagine buying a season pass when you do not know whether the team will still exist next month. Imagine following a standings table when clubs use different rules, skip promised games, or lose their best players halfway through the schedule. The game can be exciting and still be a terrible product.</p>
