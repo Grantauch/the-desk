@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-MOSQUITO",
+  "title": "The Mosquito Bowl",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "archival",
+      "direct",
+      "reflective"
+    ],
+    "paletteIntent": "Olive, cream paper and brass borrowed from the historical material.",
+    "typographyIntent": "Condensed scoreboard numerals, chapter headings and student-readable text.",
+    "textureLanguage": [
+      "photographic grain",
+      "photocopied game program",
+      "matte field equipment"
+    ],
+    "shapeLanguage": "Framed photographs, raised scoreboard and clear section navigation.",
+    "motionGrammar": [
+      "player-card flip",
+      "route sequencing",
+      "disclosure with a reduced-motion mode"
+    ],
+    "interactionSignature": [
+      "role comparison",
+      "travel through time",
+      "memorial count",
+      "film and evidence"
+    ],
+    "densityRhythm": "Large opening, close-up portraits, paced route stops and compact prompts.",
+    "archivalBehavior": "Credit original records, distinguish actors from actual players and link to portraits held at the archives.",
+    "endingLanguage": "Use the film and historical evidence to defend a judgment about how the players are remembered."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Guadalcanal and wartime photographs and program paper.",
+    "edgeTreatment": "Framed evidence with visible source captions.",
+    "controlLanguage": "Scoreboard controls and field-note labels.",
+    "spacingLanguage": "Open reading columns paired with evidence.",
+    "transitionLanguage": "Short deliberate transitions with ordinary scrolling and a reduced-motion option."
+  }
+}

@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mosquito Bowl | Beyond the Scoreboard</title>
+<meta name="description" content="The 1944 Guadalcanal game, the real players, and what the film changes.">
+<link rel="canonical" href="https://grant-desk.com/hubs/bts-mosquito-bowl.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&family=Oswald:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#3B4A2F;--olive2:#2c3823;--khaki:#D8CBA8;--khaki2:#c7b88f;--black:#1C1E1A;--chalk:#F2EEE3;--red:#8E2B22;--dim:#6f7563;
+  --stencil:'Stardos Stencil',Impact,'Arial Black',sans-serif;
+  --cond:'Oswald','Arial Narrow',Arial,sans-serif;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--chalk);font-family:var(--serif);font-size:19px;line-height:1.6;padding-bottom:84px}
+a{color:var(--khaki)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:88px 0;border-top:1px solid #2f3329;position:relative}
+.paper{background:var(--khaki);color:var(--black)}
+.paper a{color:var(--olive2)}
+.olive{background:var(--olive)}
+.kicker{font-family:var(--cond);letter-spacing:.22em;text-transform:uppercase;font-size:14px;color:var(--khaki);margin:0 0 12px}
+.paper .kicker{color:var(--olive)}
+h1,h2{font-family:var(--stencil);font-weight:700;line-height:1.02;margin:0 0 22px;letter-spacing:.01em}
+h2{font-size:clamp(34px,5.2vw,58px)}
+h3{font-family:var(--cond);font-weight:600;font-size:24px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
+p{margin:0 0 18px;max-width:68ch}
+.lede{font-size:22px}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.num{font-family:var(--stencil);font-size:clamp(54px,8vw,92px);line-height:.9;color:var(--khaki)}
+.paper .num{color:var(--olive)}
+.stat{border-left:4px solid var(--khaki);padding:4px 0 4px 18px;margin-bottom:26px}
+.paper .stat{border-color:var(--olive)}
+.stat .lbl{font-family:var(--cond);text-transform:uppercase;letter-spacing:.12em;font-size:15px}
+.quote{font-style:italic;font-size:24px;border-left:4px solid var(--red);padding-left:18px;margin:26px 0}
+.quote cite{display:block;font-style:normal;font-family:var(--cond);font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-top:8px;opacity:.8}
+button{font-family:var(--cond);font-size:16px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:2px solid currentColor;background:transparent;color:inherit;padding:10px 18px;border-radius:2px}
+button:hover,button:focus-visible{background:var(--khaki);color:var(--black);border-color:var(--khaki);outline:none}
+.paper button:hover,.paper button:focus-visible{background:var(--olive);color:var(--chalk);border-color:var(--olive)}
+button.solid{background:var(--khaki);color:var(--black);border-color:var(--khaki)}
+.paper button.solid{background:var(--olive);color:var(--chalk);border-color:var(--olive)}
+
+/* HERO */
+#top{min-height:100vh;display:flex;align-items:center;border:0;padding:60px 0;
+  background:linear-gradient(90deg,rgba(28,30,26,.94) 0%,rgba(44,56,35,.82) 45%,rgba(44,56,35,.45) 100%),url(/storyhub/bts/mosquito-bowl/assets/hero.webp) center/cover no-repeat,var(--olive2)}
+.hero-date{font-family:var(--cond);letter-spacing:.3em;text-transform:uppercase;color:var(--khaki);font-size:16px}
+#top h1{font-size:clamp(56px,11vw,140px);margin:14px 0 18px}
+.score{display:inline-flex;gap:0;border:3px solid var(--khaki);margin:10px 0 28px;font-family:var(--cond);text-transform:uppercase}
+.score div{padding:10px 18px;text-align:center}
+.score .s{font-family:var(--stencil);font-size:52px;line-height:1;color:var(--khaki)}
+.score .t{font-size:13px;letter-spacing:.14em}
+.score .mid{border-left:3px solid var(--khaki);border-right:3px solid var(--khaki);display:flex;align-items:center;font-size:14px;letter-spacing:.2em;padding:0 14px}
+.trailer{display:inline-flex;align-items:center;gap:12px;margin-top:8px;text-decoration:none;font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase;border:2px solid var(--khaki);padding:12px 20px;color:var(--khaki)}
+.trailer:hover{background:var(--khaki);color:var(--black)}
+.tri{width:0;height:0;border-left:14px solid currentColor;border-top:9px solid transparent;border-bottom:9px solid transparent}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.flip{perspective:1200px;height:380px;cursor:pointer}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:22px;border:2px solid var(--olive);display:flex;flex-direction:column}
+.front{background:var(--black);color:var(--chalk);justify-content:space-between}
+.back{background:var(--chalk);color:var(--black);transform:rotateY(180deg);font-size:16px;line-height:1.5;overflow:auto}
+.front .jersey{font-family:var(--stencil);font-size:96px;line-height:1;color:var(--khaki);opacity:.9}
+.front .nm{font-family:var(--stencil);font-size:30px;line-height:1.05}
+.front .sc{font-family:var(--cond);text-transform:uppercase;letter-spacing:.12em;font-size:14px;color:var(--khaki)}
+.fate{font-family:var(--cond);text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin-top:auto;padding-top:10px}
+.fate.k{color:var(--red)}
+.back .actor{font-family:var(--cond);text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:var(--olive);margin-bottom:8px}
+.cardbar{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+
+/* MAP */
+.mapbox{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;margin-top:26px}
+@media(max-width:860px){.mapbox{grid-template-columns:1fr}}
+#map{width:100%;height:auto;background:#17231a;border:2px solid var(--khaki2)}
+.stopcard{border:2px solid var(--khaki);padding:22px;min-height:280px;display:flex;flex-direction:column}
+.stopcard .d{font-family:var(--stencil);font-size:30px;color:var(--khaki);line-height:1.1}
+.stopcard .w{font-family:var(--cond);text-transform:uppercase;letter-spacing:.14em;font-size:14px;margin:6px 0 14px;color:var(--chalk);opacity:.85}
+.stopcard .ctrl{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:16px}
+.prog{font-family:var(--cond);font-size:13px;letter-spacing:.14em;opacity:.7}
+
+/* HELMETS */
+.helmets{display:grid;grid-template-columns:repeat(13,1fr);gap:8px;margin:28px 0 18px;max-width:760px}
+@media(max-width:600px){.helmets{grid-template-columns:repeat(9,1fr)}}
+.hm{aspect-ratio:1;border:0;padding:0;background:none;cursor:default;color:var(--olive)}
+.hm svg{width:100%;height:100%;display:block;transition:opacity .9s,color .9s}
+.hm.named{cursor:pointer;color:var(--black);border-bottom:4px solid var(--black)}
+.hm.named:hover,.hm.named:focus-visible{background:none;outline:2px solid var(--black)}
+.helmets.summer .hm.dead{color:var(--red)}
+.helmets.summer .hm:not(.dead) svg{opacity:.85}
+.switch{display:inline-flex;border:2px solid var(--olive)}
+.switch button{border:0;border-radius:0}
+.switch button[aria-pressed=true]{background:var(--olive);color:var(--chalk)}
+.hstate{font-size:21px;min-height:64px}
+.who{border:2px solid var(--black);padding:16px 20px;max-width:560px;min-height:70px;background:var(--chalk)}
+.who b{font-family:var(--cond);text-transform:uppercase;letter-spacing:.1em}
+
+/* BARS */
+.bars{margin-top:30px;max-width:900px}
+.bar{display:grid;grid-template-columns:230px 1fr;gap:18px;align-items:center;margin-bottom:22px;cursor:pointer}
+@media(max-width:640px){.bar{grid-template-columns:1fr;gap:6px}}
+.bar .bl{font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;font-size:16px}
+.track{position:relative;height:46px;background:rgba(242,238,227,.06);border:1px solid #3a4033}
+.fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--khaki);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.fill.us{background:var(--chalk)}
+.band{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,rgba(142,43,34,.85) 0 8px,rgba(142,43,34,.45) 8px 16px);opacity:0;transition:opacity 1s .8s}
+.mark{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--chalk);opacity:0;transition:opacity 1s 1.2s}
+.bars.go .band,.bars.go .mark{opacity:1}
+.val{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-family:var(--cond);font-size:15px;letter-spacing:.06em}
+.ctx{grid-column:2;font-size:17px;max-height:0;overflow:hidden;transition:max-height .5s;opacity:.92}
+@media(max-width:640px){.ctx{grid-column:1}}
+.bar.open .ctx{max-height:200px}
+.axis{display:flex;justify-content:space-between;margin-left:248px;font-family:var(--cond);font-size:13px;opacity:.6}
+@media(max-width:640px){.axis{margin-left:0}}
+.ask{border-top:2px solid var(--khaki);margin-top:28px;padding-top:18px;font-size:21px;font-style:italic;max-width:760px}
+
+/* FILM VS RECORD */
+.reel{margin:26px 0 10px;max-width:820px}
+.reelbar{position:relative;height:54px;border:2px solid var(--black);background:repeating-linear-gradient(90deg,var(--khaki2) 0 18px,var(--khaki) 18px 20px)}
+.guessfill{position:absolute;left:0;top:0;bottom:0;background:rgba(59,74,47,.55);border-right:3px solid var(--olive)}
+.truefill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red);transition:width 1s}
+.reeltick{display:flex;justify-content:space-between;font-family:var(--cond);font-size:13px;margin-top:6px}
+input[type=range]{width:100%;max-width:820px;margin:14px 0;accent-color:var(--olive);height:28px}
+.guessout{font-family:var(--stencil);font-size:44px;color:var(--olive)}
+.result{font-size:20px;min-height:60px;max-width:760px}
+.ff{display:grid;grid-template-columns:1fr;gap:18px;max-width:760px;margin-top:22px}
+.ffcard{border:2px solid var(--black);background:var(--chalk);padding:24px;min-height:220px;display:flex;flex-direction:column}
+.ffcard .claim{font-size:22px;margin-bottom:18px}
+.ffcard .verdict{font-family:var(--stencil);font-size:34px;margin:0 0 6px}
+.ffcard .verdict.fact{color:var(--olive)}
+.ffcard .verdict.film{color:var(--red)}
+.ffcard .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.ffcount{font-family:var(--cond);letter-spacing:.14em;font-size:14px;text-transform:uppercase}
+
+/* FILM ROOM */
+.tabs{display:flex;flex-wrap:wrap;gap:0;border-bottom:2px solid var(--khaki);margin-top:26px}
+.tabs button{border:0;border-radius:0;padding:14px 20px;opacity:.75}
+.tabs button[aria-selected=true]{background:var(--khaki);color:var(--black);opacity:1}
+.panel{padding:28px 0}
+.watch{font-family:var(--cond);text-transform:uppercase;letter-spacing:.1em;font-size:15px;color:var(--khaki);margin-bottom:22px}
+.q{border:2px solid #4a5340;padding:22px 24px;margin-bottom:18px;background:rgba(242,238,227,.03)}
+.q h3{color:var(--khaki)}
+.q p{margin:0}
+.formbtn{display:inline-block;margin-top:10px;text-decoration:none;font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase;background:var(--khaki);color:var(--black);padding:14px 22px;border:2px solid var(--khaki)}
+.formbtn:hover{background:transparent;color:var(--khaki)}
+
+/* TERMS */
+.terms{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:24px}
+@media(max-width:700px){.terms{grid-template-columns:1fr}}
+.term{border-top:3px solid var(--olive);padding-top:12px}
+.term b{font-family:var(--stencil);font-size:24px;display:block}
+
+.ph{margin:0 0 26px}.ph img{display:block;width:100%;height:auto;border:2px solid currentColor;filter:contrast(1.05)}
+.ph figcaption{font-family:var(--cond);font-size:13px;letter-spacing:.04em;margin-top:8px;opacity:.85;line-height:1.4}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 34px}
+@media(max-width:760px){.strip{grid-template-columns:1fr}}
+.strip .ph img{aspect-ratio:4/3;object-fit:cover}
+.ctx .ph{max-width:420px;margin-top:12px}
+.bar.open .ctx{max-height:900px}
+.stopimg{margin:0 0 14px}.stopimg img{width:100%;height:180px;object-fit:cover;display:block;border:1px solid var(--khaki2)}
+.stopimg figcaption{font-family:var(--cond);font-size:12px;opacity:.75;margin-top:6px;line-height:1.35}
+.cardphoto{width:100%;height:190px;object-fit:cover;object-position:top;filter:grayscale(1) contrast(1.1);border:1px solid var(--khaki2)}
+.heroCap{position:absolute;right:24px;bottom:18px;font-family:var(--cond);font-size:12px;opacity:.7;max-width:420px;text-align:right}
+.ffimg{max-width:420px;margin:6px 0 16px}
+footer{padding:40px 0 60px;font-size:14px;opacity:.75;border-top:1px solid #2f3329}
+footer p{max-width:none}
+
+/* FIVE Ws BAR */
+#ws{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(28,30,26,.97);border-top:2px solid var(--khaki);font-family:var(--cond)}
+#ws .tabsrow{display:flex;max-width:1040px;margin:0 auto}
+#ws button{flex:1;border:0;border-right:1px solid #3a4033;border-radius:0;padding:12px 6px;font-size:15px;letter-spacing:.16em;color:var(--khaki)}
+#ws button:last-child{border-right:0}
+#ws button[aria-expanded=true]{background:var(--khaki);color:var(--black)}
+#wsout{max-width:1040px;margin:0 auto;padding:0 24px;font-family:var(--serif);font-size:17px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+#wsout.open{max-height:140px;padding:14px 24px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.reveal.seen{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+/* Gallery lighting, raised panels, and photographic mounts. */
+:root {
+  --black:#111512; --olive:#303e31; --olive2:#202d22;
+  --khaki:#ded1ad; --khaki2:#a99870; --chalk:#f5f0df; --red:#a3483d;
+  --gold:#dec288; --line:#ffffff24;
+  --lift:0 2px 0 #ffffff21 inset,0 -2px 0 #0004 inset,0 9px 0 #080b0799,0 23px 34px #0005;
+  --paper-lift:0 1px 0 #fff9 inset,0 5px 0 #a2916c,0 17px 30px #362b2633;
+}
+body {font-size:clamp(16px,1.6vw,19px);background:#111512;padding-bottom:64px}
+.wrap {max-width:1240px;padding-inline:clamp(18px,4.5vw,56px)}
+section {padding:clamp(62px,8vw,112px) 0;background:radial-gradient(ellipse at 22% 0%,#293327 0%,#171e18 46%,#111512 100%);scroll-margin-top:56px}
+section.olive {background:radial-gradient(ellipse at 3% 12%,#435341,#303e31 55%,#243027 100%)}
+section.paper {background:radial-gradient(ellipse at 27% 0%,#f2e8cc,#ded1ad 65%,#c7b68d);color:#1c231b}
+.two {gap:clamp(24px,5vw,68px)}
+h2 {max-width:18ch;text-wrap:balance}
+.kicker {display:flex;align-items:center;gap:10px;color:var(--gold);font-weight:600}
+.kicker::before {content:"";width:18px;height:2px;background:currentColor;flex:none}
+.paper .kicker {color:#495538}
+.reveal {opacity:1;transform:none}
+.skip-link {position:fixed;left:12px;top:12px;transform:translateY(-160%);background:var(--chalk);color:var(--black);padding:8px 14px;z-index:90}
+.skip-link:focus {transform:none}
+.deck-nav {position:sticky;top:0;z-index:55;background:#111912f5;border-bottom:1px solid #dec28865;box-shadow:0 4px 16px #0006;font-family:var(--cond)}
+.deck-nav .wrap {display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:58px}
+.deck-nav a {color:var(--chalk);text-decoration:none;white-space:nowrap}
+.deck-brand {font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+.deck-links {display:flex;gap:clamp(14px,2.8vw,38px);overflow-x:auto;padding-block:10px;font-size:.92rem}
+.deck-links a:hover,.deck-links a:focus-visible {color:var(--gold);text-decoration:underline;text-underline-offset:5px}
+button,.trailer,.formbtn {border-radius:5px;transition:background .16s,color .16s,box-shadow .16s,transform .16s}
+button {min-height:42px}
+button.solid,.formbtn,.trailer {box-shadow:inset 0 1px 0 #fff7,0 3px 0 #0006,0 8px 16px #0003}
+button:active:not(:disabled),.trailer:active,.formbtn:active {transform:translateY(2px);box-shadow:none}
+button:disabled {opacity:.44;cursor:default}
+:where(button,a,input,[tabindex]):focus-visible {outline:3px solid #ffde91!important;outline-offset:4px}
+.paper :where(button,a,input,[tabindex]):focus-visible {outline-color:#334b30!important}
+
+#top {min-height:clamp(620px,calc(100svh - 105px),900px);background:#1f2b20;isolation:isolate;overflow:hidden;padding:56px 0 65px}
+.hero-image,.hero-shade {position:absolute;inset:0;z-index:-2}
+.hero-image {background:url(/storyhub/bts/mosquito-bowl/assets/hero.webp) 58% 48%/cover no-repeat;transform:scale(1.04);filter:sepia(.24) contrast(1.1) brightness(.86)}
+.hero-shade {z-index:-1;background:linear-gradient(90deg,#0b120cf7 0%,#132015d9 34%,#1a2a1d48 75%),linear-gradient(0deg,#101712e8,transparent 42%)}
+.hero-layout {width:100%;display:grid;grid-template-columns:1.7fr 1fr;align-items:center;gap:clamp(28px,6vw,88px)}
+.hero-date {color:#ead8ab;letter-spacing:.16em}
+#top h1 {font-size:clamp(54px,8.95vw,128px);text-shadow:0 3px 0 #13190e,0 8px 22px #000b;line-height:.87;max-width:9.2ch;margin:18px 0 25px}
+#top .lede {max-width:44ch;font-size:clamp(18px,2vw,23px);text-shadow:0 2px 10px #000}
+.hero-actions {display:flex;flex-wrap:wrap;align-items:center;gap:15px;margin-top:23px}
+.hero-actions a {margin-top:0}
+.hero-actions .trailer {border-color:#c9ba93;background:#253426e8;color:var(--chalk)}
+.hero-actions .trailer:hover {background:var(--chalk);color:var(--black)}
+.hero-credit {font-family:var(--cond);font-size:14px;color:#efe4c9;margin:18px 0 0}
+.heroCap {color:#f5f0df;opacity:1;padding:5px 8px;background:#0d180ec9;border-radius:3px;right:clamp(16px,4vw,50px);font-size:12px;bottom:16px}
+.score-frame {width:100%;max-width:390px;margin-inline:auto;perspective:950px}
+.score {position:relative;display:grid;width:100%;grid-template-columns:1fr auto 1fr;gap:4px;padding:22px 13px 19px;margin:0;border:1px solid #a18b5c;border-radius:10px;background:linear-gradient(145deg,#5c5f40,#313928 48%,#272e22);color:#fff5d8;box-shadow:0 2px 1px #f6dfad80 inset,0 -4px 5px #12190f inset,0 9px 0 #14190f,0 12px 0 #494831,0 30px 45px #000a;transform:rotateY(-9deg) rotateX(4deg);transform-origin:center}
+.score::before,.score::after {content:"";position:absolute;width:7px;height:7px;border-radius:50%;top:7px;background:linear-gradient(135deg,#e5d3a5,#695e43 50%,#24241a);box-shadow:0 1px 2px #000}
+.score::before {left:8px}.score::after {right:8px}
+.score div {padding:3px;text-align:center}
+.score .s {border:1px solid #a28b6166;border-radius:5px;font-size:clamp(50px,7vw,96px);color:#f5e3ac;background:linear-gradient(#141a12,#293121);box-shadow:inset 0 4px 10px #000d;text-shadow:0 0 22px #e1bc5e57;line-height:1.1;margin-bottom:8px}
+.score .mid {border:0;padding:0 6px;letter-spacing:.05em;font-size:12px;align-self:center;color:#e1d2a8}
+.score .t {font-size:clamp(10px,1.4vw,14px);letter-spacing:.09em;white-space:nowrap}
+.score-frame .tag {font-family:var(--cond);text-align:center;letter-spacing:.11em;text-transform:uppercase;font-size:.78rem;margin:24px 0 0;color:#f5e7c6}
+
+.stat {border:1px solid #efe1b041;border-left:3px solid var(--gold);border-radius:6px;background:linear-gradient(145deg,#f6e2ab13,#10170f46);padding:15px 18px;margin-bottom:18px;box-shadow:0 7px 14px #0002}
+.paper .stat {border-color:#796b45a0;border-left-color:#566442;background:linear-gradient(145deg,#fff7e6a0,#d4c498);box-shadow:var(--paper-lift)}
+.stat .num {font-size:clamp(44px,6vw,72px);text-shadow:0 2px 0 #12190f}
+.paper .stat .num {text-shadow:0 1px 0 #fff;color:#394934}
+.stat .lbl {margin-top:7px;line-height:1.35;font-size:.82rem}
+.ph {margin:0 0 22px;min-width:0}
+.ph img,.stopimg img {border:0;border-radius:3px;filter:none}
+.photo-open {position:relative;display:block;width:100%;min-height:0;overflow:hidden;padding:0!important;border:0!important;cursor:zoom-in;background:#1a2116!important;border-radius:4px;box-shadow:0 2px 0 #fff5,0 6px 15px #0005}
+.photo-open::after {content:"+";position:absolute;right:8px;bottom:8px;width:28px;height:28px;display:grid;place-items:center;background:#101910ed;color:#f2dfaf;border:1px solid #f2dfaf80;border-radius:4px;line-height:1;font-size:20px}
+.photo-open img {transition:transform .3s}
+@media (hover:hover) {.photo-open:hover img {transform:scale(1.035)}}
+.ph figcaption,.stopimg figcaption {color:inherit;margin-top:8px;font-size:.84rem;opacity:1;line-height:1.35}
+.source-link {color:inherit;text-underline-offset:3px}
+.exhibit {padding:13px;border-radius:7px;background:#f1e7cc;border:1px solid #a5956f;color:#242b21;box-shadow:var(--paper-lift);margin-bottom:24px}
+.exhibit .photo-open {background:#d7c7a2!important}
+.exhibit img {width:100%;max-height:390px;object-fit:contain}
+.game-files {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px;align-items:start}
+.game-files .exhibit {margin-bottom:0}
+.game-files img {height:clamp(150px,24vw,388px)}
+#game .game-files {grid-column:1/-1}
+.strip .ph {background:#ffffff0a;border:1px solid var(--line);padding:10px;border-radius:7px;box-shadow:0 10px 25px #0004;margin:0}
+.strip .ph figcaption {padding:0 4px 3px}
+
+.cards {gap:clamp(12px,1.65vw,23px);margin-top:28px}
+.flip {height:clamp(348px,33vw,420px);padding:0;min-width:0;touch-action:manipulation;border-radius:9px;outline-offset:7px}
+.flip .in {transition:transform .5s cubic-bezier(.2,.65,.25,1)}
+.face {border:1px solid #9e9060;border-radius:8px;overflow:hidden;box-shadow:var(--lift)}
+.front {padding:10px;justify-content:flex-start;background:linear-gradient(140deg,#4d5840,#263125 56%,#1c251d)}
+.front .cardphoto {width:100%;height:57%;min-height:0;border-radius:4px;object-fit:cover;object-position:var(--portrait,center 27%);filter:none;border:1px solid #f7deb66a;box-shadow:0 5px 18px #0006}
+.front .card-ident {padding:12px 6px 0}
+.front .nm {font-size:clamp(22px,2.15vw,33px);line-height:.98}
+.front .sc {margin-top:7px;font-size:.78rem;letter-spacing:.05em;line-height:1.3;color:#f1e2bd}
+.front .fate {padding:9px 6px 4px;white-space:normal;line-height:1.25;font-size:.74rem;color:#f2e6cc}
+.front .fate.k {color:#ffc1ad}
+.cardbar {margin-top:28px}
+.back {padding:14px;color:#23291d;background:linear-gradient(145deg,#fcf3db,#e4d5af);font-size:clamp(14px,1.3vw,16px);line-height:1.45;overflow:auto}
+.cast-label {display:flex;align-items:center;gap:10px;border-bottom:1px solid #806e4e66;padding-bottom:9px;margin-bottom:10px}
+.cast-label img {width:65px;height:69px;object-fit:cover;object-position:var(--portrait,center 27%);border-radius:3px;border:1px solid #756744;flex:none}
+.back .actor {margin:0;letter-spacing:.03em;font-size:.83rem;line-height:1.25}
+.actor strong {display:block;color:#213322;font-size:1.02rem}
+.back p {margin:0}
+.portrait-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;margin-bottom:22px}
+.portrait-pair .exhibit {margin:0;padding:9px}
+.portrait-pair .photo-open img {aspect-ratio:4/5;height:auto;object-fit:cover;object-position:center 24%}
+.portrait-pair .source-link {display:block;font-size:.8rem;color:#4a4f39}
+.pipeline-portraits {grid-column:1/-1;max-width:550px}
+.memorial-portraits {margin-top:28px;max-width:460px}
+.postwar-photo img {max-height:240px}
+.record {padding:14px 17px;border-radius:6px;background:#161f19a3;border:1px solid #dacc9e55;margin:0 0 20px;color:#f5ead0}
+.record strong {font-family:var(--cond);display:block;font-size:1.1rem}
+.record p {margin:5px 0;font-size:.88rem}
+
+.mapbox {gap:clamp(20px,3vw,38px);align-items:start}
+.map-mount {padding:13px;border:1px solid #9b8e61;background:linear-gradient(145deg,#4d5b46,#29382e);border-radius:8px;box-shadow:var(--lift)}
+#map {display:block;background:radial-gradient(ellipse at 42% 17%,#2b4b43,#182e2a);border:1px solid #aec4aa5c;border-radius:4px;box-shadow:inset 0 8px 20px #101f199e}
+.stopcard {border:1px solid #a79865;border-radius:8px;background:linear-gradient(140deg,#384935,#222e25);box-shadow:var(--lift);min-height:385px}
+.stopimg {border-radius:4px;margin-top:7px}
+.stopimg img {height:clamp(140px,22vw,230px);object-position:center 36%}
+.stopimg[data-photo='program'] img,.stopimg[data-photo='schreiner'] img {object-fit:contain;background:#192119}
+.stopimg[data-photo='buckner'] img {object-position:right 30%}
+.stopcard .prog {color:#efdfb6;opacity:1;margin-bottom:5px}
+.stopcard .d {font-size:clamp(22px,3vw,32px)}
+.stopcard .w {font-size:.8rem;color:#f5ebce;opacity:1}
+.route-halo {filter:drop-shadow(0 0 5px #f6dba3)}
+
+.helmets {max-width:none;padding:clamp(10px,2vw,24px);gap:clamp(3px,.75vw,9px);background:linear-gradient(150deg,#4d6249,#263c31);border:1px solid #506548;border-radius:8px;box-shadow:var(--paper-lift),inset 0 4px 20px #1a282288;background-image:repeating-linear-gradient(90deg,transparent 0 calc(20% - 1px),#faffdf38 calc(20% - 1px) 20%),linear-gradient(150deg,#4d6249,#263c31)}
+.helmets .hm {min-height:0;min-width:0;color:#d9cba7;filter:drop-shadow(0 3px 2px #0009);border-radius:4px}
+.helmets .hm.named {border-bottom:3px solid #e9cb81;color:#f6e9c2}
+.helmets .hm.named[aria-pressed=true] {background:#f6e9c24d}
+.helmets.summer .hm.dead {color:#ff9b88}
+.helmets.summer .hm.dead .helmet-shell {fill:#9f483750;stroke:currentColor;stroke-width:2}
+.switch {max-width:100%;border:1px solid #544d32;border-radius:6px;overflow:hidden;box-shadow:0 3px 0 #a2916c}
+.switch button {letter-spacing:.035em;padding-inline:clamp(10px,2.5vw,20px);font-size:clamp(.74rem,2.3vw,.98rem)}
+.who {display:flex;align-items:center;gap:14px;border:1px solid #8c7b52;border-radius:6px;max-width:680px;background:#f9edcf;box-shadow:var(--paper-lift)}
+.who img {height:85px;width:74px;object-fit:cover;object-position:50% 26%;border-radius:3px}
+.who .photo-open {width:74px;flex:none}
+.who .photo-open::after {width:19px;height:19px;font-size:15px;bottom:4px;right:4px}
+.who b {letter-spacing:.06em;font-size:1.05rem}
+
+.track {border-radius:4px;box-shadow:inset 0 3px 8px #0008}
+.bar {display:block;cursor:auto}
+.bar-toggle {width:100%;display:grid;grid-template-columns:212px minmax(0,1fr);gap:18px;align-items:center;text-align:left;padding:6px 9px;border:1px solid #e5d3a63b;background:#ffffff06;color:var(--chalk)}
+.bar-toggle:hover,.bar-toggle:focus-visible {border-color:#efce8a;background:#ffffff14;color:var(--chalk)}
+.bar .ctx {padding:10px 10px 0 16px}
+.fill,.band {box-shadow:inset 0 3px 0 #ffffff40,inset 0 -3px 0 #0003}
+.val {background:#141c16f5;color:#fff3d4;padding:2px 5px;border-radius:3px;white-space:nowrap}
+.bars .ctx {transition:none}
+.bar:not(.open) .ctx {display:none}
+.bar.open .ctx {max-height:none}
+.reelbar,.ffcard {border:1px solid #99835d;border-radius:6px;box-shadow:var(--paper-lift)}
+.ffcard {background:linear-gradient(145deg,#fff5dc,#eddfbd)}
+.terms {gap:18px}
+.term,.q {padding:17px 20px;border:1px solid var(--line);border-top-color:#d8c28e73;border-radius:6px;background:linear-gradient(155deg,#ffffff0e,#151d1470);box-shadow:0 10px 22px #0003}
+.term b {color:#f1dfb9;line-height:1.1;margin-bottom:6px}
+.tabs {gap:6px;margin-top:29px}
+.tabs button {border:1px solid #d8c28e6b;border-bottom:0;border-radius:5px 5px 0 0;color:#f5e8ca;opacity:1}
+.tabs button:hover,.tabs button:focus-visible {color:var(--black)}
+.q-with-photo {display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,215px);gap:20px;align-items:start}
+.q-with-photo .ph {margin:0}
+.q-with-photo .ph img {aspect-ratio:4/3;object-fit:cover}
+
+#ws {border-top:1px solid #c1a16e;box-shadow:0 -5px 20px #0005;background:#161e17f5}
+#ws .tabsrow,#wsout {max-width:1240px}
+#ws button {min-height:46px}
+#ws button:hover {color:#152019}
+footer {background:#101612;color:#e3d7b8;opacity:1}
+.credits {font-size:.91rem;border-top:1px solid #dfc78957;padding-top:12px;margin-bottom:15px}
+.credits summary {font-family:var(--cond);cursor:pointer;color:var(--gold);font-size:1rem}
+.credits li {margin:6px 0;overflow-wrap:anywhere}
+.photo-dialog {width:min(92vw,960px);max-height:89dvh;overflow:auto;background:#1c271e;color:var(--chalk);border:1px solid #d4b982;border-radius:10px;box-shadow:0 30px 80px #000b;padding:14px;overscroll-behavior:contain}
+.photo-dialog::backdrop {background:#070c08e6}
+.photo-dialog form {display:flex;justify-content:flex-end;margin-bottom:9px}
+.photo-dialog figure {margin:0}
+.photo-dialog img {width:100%;max-height:68dvh;object-fit:contain;display:block;background:#111713;border-radius:4px}
+.photo-dialog figcaption {font-size:.92rem;margin:9px 6px 4px}
+
+@media (max-width:850px) {
+  .hero-layout {grid-template-columns:1fr 235px;gap:18px}
+  .score {transform:rotateY(-5deg)}
+  .deck-nav .wrap {gap:12px}
+  .flip {height:360px}
+}
+@media (max-width:630px) {
+  .deck-nav .wrap {display:block;padding-top:6px}
+  .deck-links {flex-wrap:wrap;gap:2px 12px;overflow:visible;padding-block:3px 7px;font-size:.82rem}
+  section {scroll-margin-top:84px}
+  #top {min-height:auto;padding:39px 0 68px}
+  .hero-layout {grid-template-columns:minmax(0,1fr);gap:24px}
+  #top h1 {font-size:clamp(53px,13vw,83px)}
+  .hero-shade {background:linear-gradient(90deg,#121c14ed,#19251bc7),linear-gradient(0deg,#101712,transparent 75%)}
+  .hero-actions {gap:9px}
+  .hero-actions a {font-size:.81rem;letter-spacing:.06em;padding:10px 12px}
+  .hero-actions .tri {border-left-width:11px;border-top-width:7px;border-bottom-width:7px}
+  .score-frame {margin:0;width:min(100%,280px)}
+  .score {transform:none}
+  .score .s {font-size:54px}
+  .score-frame .tag {display:none}
+  .heroCap {max-width:min(360px,92%);right:13px}
+  .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .front .card-ident {padding-inline:2px}
+  .front .nm {font-size:clamp(18px,4.9vw,27px);overflow-wrap:anywhere}
+  .front .fate {padding-left:2px}
+  .flip {height:310px}
+  .cast-label {display:block}
+  .cast-label img {width:49px;height:48px}
+  .q-with-photo {grid-template-columns:1fr}
+  .q-with-photo .ph {max-width:250px}
+}
+@media (max-width:640px) {.bar-toggle {grid-template-columns:1fr;gap:5px}.bar .ctx {padding-left:9px}}
+@media (max-width:365px) {.cards {grid-template-columns:1fr}.flip {height:350px}.front .nm {font-size:26px}}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {transition:none!important;scroll-behavior:auto!important}
+  .score,.photo-open:hover img {transform:none}
+}
+
+
+.archive-plate {display:grid;place-content:center;text-align:center;background:linear-gradient(145deg,#4b5942,#202b21);color:#f1e7c8;}
+.archive-plate span {font:700 clamp(3.5rem,8vw,7rem)/1 var(--stencil);text-shadow:0 4px 0 #141b13;}
+.archive-plate small {font:600 .8rem var(--cond);text-transform:uppercase;letter-spacing:.07em;}
+.archive-card p {margin:.25rem 0;font-size:.9rem;}
+.player-source {margin-top:1rem;}
+.paper .exhibit a,.olive .exhibit a {color:#324b26;}
+</style>
+<noscript><style>#filmroom .panel[hidden]{display:block} #daytabs{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to the story</a>
+<nav class="deck-nav" aria-label="StoryHub sections">
+  <div class="wrap">
+    <a class="deck-brand" href="#top">Beyond the Scoreboard</a>
+    <div class="deck-links">
+      <a href="#game">The game</a><a href="#players">Players</a><a href="#mapsec">Pacific route</a><a href="#memorial">Memorial</a><a href="#fvr">Film vs. record</a><a href="#filmroom">Film Room</a>
+    </div>
+  </div>
+</nav>
+<main>
+
+
+<!-- 1 OPENING -->
+<section id="top" tabindex="-1" data-who="Marines of the 4th and 29th Regiments, 6th Marine Division" data-what="A football game played to break up months of training for the next invasion" data-when="December 24, 1944" data-where="Guadalcanal, Solomon Islands, South Pacific">
+  <div class="hero-image" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-layout"><div>
+    <div class="hero-date">Christmas Eve, 1944 &nbsp;·&nbsp; Guadalcanal</div>
+    <h1>The Mosquito Bowl</h1>
+    <p class="lede">Sixty-five Marines played football on Guadalcanal on Christmas Eve, 1944. Most had played in college. Three months later, their division landed on Okinawa.</p>
+    <div class="hero-actions">
+      <a class="formbtn" href="#game">Explore the story</a>
+      <a class="trailer" href="https://www.youtube.com/watch?v=CPFkLjHfKoc" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Watch the trailer</a>
+    </div>
+    <p class="hero-credit">Netflix, 2026. Directed by Peter Berg. Based on the 2022 book by Buzz Bissinger.</p>
+    </div><div class="score-frame">
+    <div class="score" role="img" aria-label="Final score: 4th Marines 0, 29th Marines 0">
+      <div><div class="s">0</div><div class="t">4th Marines</div></div>
+      <div class="mid">Final</div>
+      <div><div class="s">0</div><div class="t">29th Marines</div></div>
+    </div>
+    <p class="tag">December 24, 1944 · Final score</p></div>
+  </div>
+  <div class="heroCap">Marine amphibious tractors on maneuvers, Guadalcanal, March 3, 1944. U.S. National Archives.</div>
+</section>
+
+<section id="game" class="paper" data-who="Marines of the 4th and 29th Regiments" data-what="A scoreless football game in front of more than a thousand Marines" data-when="December 24, 1944" data-where="A dirt field on Guadalcanal">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="kicker">The game</p>
+      <h2>One afternoon off before the worst battle of the Pacific</h2>
+      <p>The 4th and 29th Marine Regiments were training on Guadalcanal for the invasion of Okinawa. In 1942 the island had been the site of the first big American ground offensive of the Pacific War. By late 1944 it was a jungle training camp so thick with mosquitoes that the game took their name.</p>
+      <p>More than a thousand Marines crowded around a dirt field to watch. Neither regiment scored. Within six months, 15 of the 65 players were dead on Okinawa. Author Buzz Bissinger counts it as the largest number of American athletes ever killed in a single battle.</p>
+      <figure class="ph"><img data-photo-key="beach" src="/storyhub/bts/mosquito-bowl/assets/beach.webp" alt="Fuel and water drums crowd a Guadalcanal beach during large Marine maneuvers, May 18, 1944. U.S. Marine Corps." loading="lazy"><figcaption>Fuel and water drums crowd a Guadalcanal beach during large Marine maneuvers, May 18, 1944. U.S. Marine Corps.</figcaption></figure>
+    </div>
+    <div class="reveal">
+      <div class="stat"><div class="num">65</div><div class="lbl">Marines took the field</div></div>
+      <div class="stat"><div class="num">56</div><div class="lbl">had played college football</div></div>
+      <div class="stat"><div class="num">15</div><div class="lbl">killed on Okinawa by June 1945</div></div>
+    </div>
+    <div class="game-files"><figure class="ph exhibit"><img data-photo-key="program" src="/storyhub/bts/mosquito-bowl/assets/program.webp" alt="Cover of the original Christmas Eve game program, titled The Football Classic." loading="lazy" decoding="async"><figcaption>Cover of the original Christmas Eve game program, titled The Football Classic. <a class="source-link" href="https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific" target="_blank" rel="noopener">Marine Corps Association, via The National WWII Museum</a></figcaption></figure><figure class="ph exhibit"><img data-photo-key="program-roster" src="/storyhub/bts/mosquito-bowl/assets/program-roster.webp" alt="An inside page from the original Mosquito Bowl program." loading="lazy" decoding="async"><figcaption>An inside page from the original Mosquito Bowl program. <a class="source-link" href="https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific" target="_blank" rel="noopener">Marine Corps Association, via The National WWII Museum</a></figcaption></figure></div>
+  </div>
+</section>
+
+<!-- 2 FOUR MEN -->
+<section id="players" data-who="John McLaughry, Dave Schreiner, Bob Baumann, Tony Butkovich" data-what="College football stars who became Marines" data-when="They enlisted after Pearl Harbor, December 7, 1941" data-where="Brown, Wisconsin and Purdue, then the Pacific">
+  <div class="wrap">
+    <p class="kicker">The four men the film follows</p>
+    <h2>Four college stars. One survived the war.</h2>
+    <p>Flip each card to see who plays him in the film. Open Bob Baumann’s portrait at the archive below.</p>
+    <div class="cards" id="cards">
+      <div class="flip" tabindex="0" role="button" aria-label="John McLaughry card" aria-pressed="false"><div class="in">
+        <div class="face front"><img class="cardphoto" data-photo-key="mclaughry" src="/storyhub/bts/mosquito-bowl/assets/mclaughry.webp" alt="John McLaughry" loading="lazy" decoding="async" style="--portrait:center 22%"><div class="card-ident"><div class="nm">John McLaughry</div><div class="sc">Brown University · Quarterback and captain</div></div><div class="fate">Survived</div></div>
+        <div class="face back" aria-hidden="true"><div class="cast-label"><img data-photo-key="galitzine" src="/storyhub/bts/mosquito-bowl/assets/galitzine.webp" alt="Nicholas Galitzine" loading="lazy" decoding="async"><div class="actor">Film portrayal<strong>Nicholas Galitzine</strong></div></div><p>His father, Tuss McLaughry, coached him at Brown. He went on to play for the New York Giants. On Guadalcanal he bragged that the 4th Regiment could take on the Chicago Bears, the champions of the NFL. That boast started the game. He survived Okinawa and came home.</p></div>
+      </div></div>
+      <div class="flip" tabindex="0" role="button" aria-label="Dave Schreiner card" aria-pressed="false"><div class="in">
+        <div class="face front"><img class="cardphoto" data-photo-key="schreiner" src="/storyhub/bts/mosquito-bowl/assets/schreiner.webp" alt="Dave Schreiner" loading="lazy" decoding="async" style="--portrait:center 23%"><div class="card-ident"><div class="nm">Dave Schreiner</div><div class="sc">Wisconsin · End · 1942 All American</div></div><div class="fate k">Killed June 1945</div></div>
+        <div class="face back" aria-hidden="true"><div class="cast-label"><img data-photo-key="francis" src="/storyhub/bts/mosquito-bowl/assets/francis.webp" alt="Tom Francis" loading="lazy" decoding="async"><div class="actor">Film portrayal<strong>Tom Francis</strong></div></div><p>From Lancaster, Wisconsin. The best end in college football in 1942. He was wounded on Okinawa on June 20, 1945, and died the next day.</p></div>
+      </div></div>
+      <div class="flip" tabindex="0" role="button" aria-label="Bob Baumann card" aria-pressed="false"><div class="in">
+        <div class="face front"><div class="cardphoto archive-plate" aria-hidden="true"><span>W</span><small>Wisconsin · Tackle</small></div><div class="card-ident"><div class="nm">Bob Baumann</div><div class="sc">Wisconsin · Tackle</div></div><div class="fate k">Killed June 6, 1945</div></div>
+        <div class="face back" aria-hidden="true"><div class="cast-label"><img data-photo-key="skarsgard" src="/storyhub/bts/mosquito-bowl/assets/skarsgard.webp" alt="Bill Skarsgård" loading="lazy" decoding="async"><div class="actor">Film portrayal<strong>Bill Skarsgård</strong></div></div><p>Schreiner's teammate at Wisconsin and later in the same Marine company on Okinawa. He was killed in action on June 6, 1945. The film spells his name Bauman.</p></div>
+      </div></div>
+      <div class="flip" tabindex="0" role="button" aria-label="Tony Butkovich card" aria-pressed="false"><div class="in">
+        <div class="face front"><img class="cardphoto" data-photo-key="butkovich" src="/storyhub/bts/mosquito-bowl/assets/butkovich.webp" alt="Tony Butkovich carrying the ball for Purdue in 1943" loading="lazy" decoding="async" style="--portrait:center 52%"><div class="card-ident"><div class="nm">Tony Butkovich</div><div class="sc">Purdue · Fullback · 1943 All American</div></div><div class="fate k">Killed April 1945</div></div>
+        <div class="face back" aria-hidden="true"><div class="cast-label"><img data-photo-key="nicholson" src="/storyhub/bts/mosquito-bowl/assets/nicholson.webp" alt="Ray Nicholson" loading="lazy" decoding="async"><div class="actor">Film portrayal<strong>Ray Nicholson</strong></div></div><p>Son of a Croatian immigrant coal miner in Illinois who spoke no English. He started college at Illinois and finished at Purdue as a Marine trainee, where he led the Big Ten in scoring. The Cleveland Rams drafted him. He was killed on Okinawa in April 1945.</p></div>
+      </div></div>
+    </div>
+    <p class="player-source"><a class="source-link" href="https://www.uwgoldstarhonorroll.org/service_member/257/robert-frank-baumann" target="_blank" rel="noopener noreferrer">View Bob Baumann’s Wisconsin portrait</a></p>
+    <div class="cardbar"><button id="flipall">Flip all</button><button id="fronts">Show all fronts</button></div>
+  </div>
+</section>
+
+<!-- 3 WHY FOOTBALL PLAYERS -->
+<section id="recruitment" class="olive" data-who="The U.S. Navy, the Marine Corps and college athletes" data-what="Officer programs that recruited and trained athletes" data-when="1942 to 1945" data-where="College campuses across the country and Parris Island boot camp">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="kicker">The recruiting pipeline</p>
+      <h2>The Navy believed a linebacker was halfway to being a Marine</h2>
+      <p>The Marine Corps belonged to the Navy Department, and the Navy saw football as training for combat. After Pearl Harbor, thousands of college athletes enlisted. A Navy program called V12 sent officer candidates to college campuses to keep studying while they trained, and those trainees could play for the school they were sent to.</p>
+      <p>That is how Tony Butkovich went from Illinois to Purdue in 1943. Purdue went undefeated that season with a roster full of Marine trainees. Coaches had been calling football a war for decades. In 1942 the military took them at their word.</p>
+    </div>
+    <div class="reveal">
+      <figure class="ph"><img data-photo-key="arizona" src="/storyhub/bts/mosquito-bowl/assets/arizona.webp" alt="USS Arizona burning after the Japanese attack on Pearl Harbor, December 7, 1941. U.S. National Archives." loading="lazy"><figcaption>USS Arizona burning after the Japanese attack on Pearl Harbor, December 7, 1941. U.S. National Archives.</figcaption></figure>
+      <div class="stat"><div class="num">1941</div><div class="lbl">December 7. Pearl Harbor. War interrupts college and professional football careers.</div></div>
+      <div class="stat"><div class="num">1943</div><div class="lbl">Purdue goes undefeated with Marine trainees on the roster</div></div>
+    </div>
+    <div class="portrait-pair pipeline-portraits"><figure class="ph exhibit"><img data-photo-key="tuss" src="/storyhub/bts/mosquito-bowl/assets/tuss.webp" alt="DeOrmond “Tuss” McLaughry, John’s father and his coach at Brown, photographed in 1941." loading="lazy" decoding="async"><figcaption>Tuss McLaughry coached his son John at Brown. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Tuss_McLaughry_in_1941_(cropped).jpg" target="_blank" rel="noopener">1941 photograph · ACME Newspictures</a></figcaption></figure><figure class="ph exhibit"><img data-photo-key="camp" src="/storyhub/bts/mosquito-bowl/assets/camp.webp" alt="Walter Camp, an early architect of American football." loading="lazy" decoding="async"><figcaption>Walter Camp helped shape the rules of American football. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Walter_Chauncey_Camp_portrait_-_DPLA_-_ec85540d1e679f4b006b4ec9d3c716cf.jpg" target="_blank" rel="noopener">Columbus Metropolitan Library</a></figcaption></figure></div>
+  </div>
+</section>
+
+<!-- 4 WHO GOT TO PLAY -->
+<section id="montford" data-who="Black Marines trained at Montford Point" data-what="Separate training and separate units in a segregated Marine Corps" data-when="1942 to 1949" data-where="Montford Point, North Carolina, and Pacific supply lines">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="kicker">Who got to play</p>
+      <h2>Every player on that field came from a segregated Marine Corps</h2>
+      <p>The Marine Corps refused Black recruits until 1942. When it finally took them, it trained them apart from white Marines at Montford Point, North Carolina, and kept them out of infantry regiments like the 4th and 29th.</p>
+      <p>About 20,000 Black Marines trained at Montford Point between 1942 and 1949. Most served in depot and ammunition companies, hauling supplies to the front, often under fire. Some of those companies landed on Okinawa alongside the 6th Division. They were in the battle. They were not allowed on the field on Christmas Eve.</p>
+    </div>
+    <div class="reveal">
+      <figure class="ph"><img data-photo-key="montford" src="/storyhub/bts/mosquito-bowl/assets/montford.webp" alt="The 61st Platoon at Montford Point Camp, North Carolina, June 1943. USMC History Division, CC BY 2.0." loading="lazy"><figcaption>The 61st Platoon at Montford Point Camp, North Carolina, June 1943. USMC History Division, CC BY 2.0.</figcaption></figure>
+      <div class="stat"><div class="num">20,000</div><div class="lbl">Black Marines trained at Montford Point, 1942 to 1949</div></div>
+      <div class="stat"><div class="num">0</div><div class="lbl">in the infantry regiments that played the Mosquito Bowl</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 MAP -->
+<section id="mapsec" data-who="The 6th Marine Division" data-what="The road from college campuses to Okinawa" data-when="December 1941 to September 1945" data-where="Across the Pacific">
+  <div class="wrap">
+    <p class="kicker">Campus to Okinawa</p>
+    <h2>Follow the men across the Pacific</h2>
+    <div class="mapbox">
+      <div class="map-mount"><svg id="map" viewBox="0 0 640 520" role="img" aria-label="Map of the western Pacific showing the route from Hawaii to Guadalcanal to Okinawa and Japan"></svg></div>
+      <div class="stopcard" aria-live="polite">
+        <div class="prog" id="sprog">Stop 1 of 11</div>
+        <figure class="stopimg" id="simgw"><button class="photo-open" type="button"><img id="simg" alt=""></button><figcaption id="scap"></figcaption></figure>
+        <div class="d" id="sdate"></div>
+        <div class="w" id="splace"></div>
+        <div id="stext"></div>
+        <div class="ctrl"><button id="sback">Back</button><button class="solid" id="snext">Next stop</button><button id="sreset">Start over</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 HELMETS -->
+<section id="memorial" class="paper" data-who="The 65 players of the Mosquito Bowl" data-what="What six months of war did to two football teams" data-when="December 1944 to June 1945" data-where="Guadalcanal, then Okinawa">
+  <div class="wrap">
+    <p class="kicker">The 65 Helmets</p>
+    <h2>Sixty five players. Watch what six months did.</h2>
+    <div class="switch" role="group" aria-label="Choose a date">
+      <button id="hEve" aria-pressed="true">Christmas Eve, 1944</button>
+      <button id="hSum" aria-pressed="false">Summer, 1945</button>
+    </div>
+    <div class="helmets" id="helmets"></div>
+    <p class="hstate" id="hstate" aria-live="polite"></p>
+    <div class="who" id="who" aria-live="polite">Six helmets carry names. Select an underlined helmet to see the player.</div>
+    <div class="memorial-portraits portrait-pair"><figure class="ph exhibit"><img data-photo-key="murphy" src="/storyhub/bts/mosquito-bowl/assets/murphy.webp" alt="George Murphy in the June 1945 Notre Dame Alumnus." loading="lazy" decoding="async"><figcaption>George Murphy · Notre Dame captain <a class="source-link" href="https://archives.nd.edu/Alumnus/VOL_0023/VOL_0023_ISSUE_0003.pdf#page=15" target="_blank" rel="noopener">Notre Dame Archives, June 1945</a></figcaption></figure><div class="exhibit archive-card"><strong>Charles Behan</strong><p>Crystal Lake Historical Society</p><a class="source-link" href="https://cl-hs.org/local-history/cemeteries/union-cemetery/gold-star-veterans-union-cemetery/" target="_blank" rel="noopener noreferrer">View archive photograph</a></div></div>
+  </div>
+</section>
+
+<!-- 7 OKINAWA -->
+<section id="okinawa" data-who="Americans, Japanese soldiers and Okinawan civilians" data-what="The last great battle of the Pacific War" data-when="April 1 to June 22, 1945" data-where="Okinawa, about 350 miles from mainland Japan">
+  <div class="wrap">
+    <p class="kicker">Okinawa by the numbers</p>
+    <h2>Okinawa killed about as many civilians as soldiers</h2>
+    <div class="strip"><figure class="ph"><img data-photo-key="patrol" src="/storyhub/bts/mosquito-bowl/assets/patrol.webp" alt="A 6th Marine Division patrol moves through Okinawa, spring 1945. U.S. Marine Corps." loading="lazy"><figcaption>A 6th Marine Division patrol moves through Okinawa, spring 1945. U.S. Marine Corps.</figcaption></figure><figure class="ph"><img data-photo-key="naha" src="/storyhub/bts/mosquito-bowl/assets/naha.webp" alt="Looking out through a shattered wall in Naha, the capital of Okinawa, May 30, 1945. USMC History Division, CC BY 2.0." loading="lazy"><figcaption>Looking out through a shattered wall in Naha, the capital of Okinawa, May 30, 1945. USMC History Division, CC BY 2.0.</figcaption></figure><figure class="ph"><img data-photo-key="destruction" src="/storyhub/bts/mosquito-bowl/assets/destruction.webp" alt="What was left of an Okinawa town, 1945. Marine Corps Archives, CC BY 2.0." loading="lazy"><figcaption>What was left of an Okinawa town, 1945. Marine Corps Archives, CC BY 2.0.</figcaption></figure></div>
+    <p>82 days of fighting. Tap any bar.</p>
+    <div class="bars" id="bars">
+      <div class="bar"><button class="bar-toggle" type="button" aria-expanded="false">
+        <div class="bl">American dead</div>
+        <div class="track"><div class="fill us" data-w="8.3"></div><div class="val">about 12,500</div></div></button>
+        <div class="ctx">Marines, soldiers and sailors. Nearly 5,000 were sailors, most killed when kamikaze planes struck their ships.<figure class="ph"><img data-photo-key="bunker" src="/storyhub/bts/mosquito-bowl/assets/bunker.webp" alt="USS Bunker Hill burns after two kamikaze hits off Okinawa, May 11, 1945. 346 of her crew were killed. U.S. Navy." loading="lazy"><figcaption>USS Bunker Hill burns after two kamikaze hits off Okinawa, May 11, 1945. 346 of her crew were killed. U.S. Navy.</figcaption></figure></div>
+      </div>
+      <div class="bar"><button class="bar-toggle" type="button" aria-expanded="false">
+        <div class="bl">Japanese military dead</div>
+        <div class="track"><div class="fill" data-w="51.3"></div><div class="band" style="left:51.3%;width:22%"></div><div class="val">77,000 to 110,000</div></div></button>
+        <div class="ctx">Most Japanese defenders fought until they were killed. Very few surrendered.<figure class="ph"><img data-photo-key="cave" src="/storyhub/bts/mosquito-bowl/assets/cave.webp" alt="A Marine signals his comrade to hold fire as a civilian comes out of a cave on Okinawa. U.S. National Archives." loading="lazy"><figcaption>A Marine signals his comrade to hold fire as a civilian comes out of a cave on Okinawa. U.S. National Archives.</figcaption></figure></div>
+      </div>
+      <div class="bar"><button class="bar-toggle" type="button" aria-expanded="false">
+        <div class="bl">Okinawan civilian dead</div>
+        <div class="track"><div class="band" style="left:26.7%;width:73.3%"></div><div class="mark" style="left:66.7%"></div><div class="val">estimates near 100,000</div></div></button>
+        <div class="ctx">Civilians were trapped between the two armies. Some were pushed by Japanese soldiers into mass suicides. Nobody knows the exact number, so estimates run from about 40,000 to 150,000.<figure class="ph"><img data-photo-key="civilians" src="/storyhub/bts/mosquito-bowl/assets/civilians.webp" alt="Okinawan civilians who turned themselves over to Marines, 1945. U.S. Marine Corps." loading="lazy"><figcaption>Okinawan civilians who turned themselves over to Marines, 1945. U.S. Marine Corps.</figcaption></figure></div>
+      </div>
+      <div class="axis"><span>0</span><span>50,000</span><span>100,000</span><span>150,000</span></div>
+    </div>
+    <p class="ask">The film spends most of its time with four American players. Which bar does it show you the least?</p>
+  </div>
+</section>
+
+<!-- 8 WHO TOLD IT -->
+<section id="storytellers" class="olive" data-who="Buzz Bissinger, author, and Peter Berg, director" data-what="A 2022 book and a 2026 film about men who mostly never told their own story" data-when="Events of 1944 and 1945, told in 2022 and 2026" data-where="Guadalcanal and Okinawa, retold in Hollywood">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="kicker">Who told this story</p>
+      <h2>The men who were there mostly stayed quiet</h2>
+      <p>Buzz Bissinger wrote the book in 2022, 78 years after the game. His father, Harry Bissinger, served with the 6th Marine Division and fought on Okinawa.</p>
+      <div class="quote">He did not talk about it.<cite>Buzz Bissinger, on his father</cite></div>
+      <p>Peter Berg directed the film. He and Bissinger first worked together on Friday Night Lights. Berg shot the movie in story order so the actors would feel the weight build, and he said the hardest scene to film was not a battle.</p>
+      <div class="quote">Can you capture joy?<cite>Peter Berg, on filming the game</cite></div>
+    </div>
+    <div class="reveal">
+      <div class="portrait-pair storyteller-portraits"><figure class="ph exhibit"><img data-photo-key="buzz" src="/storyhub/bts/mosquito-bowl/assets/buzz.webp" alt="Buzz Bissinger at a book discussion in 2023." loading="lazy" decoding="async"><figcaption>Buzz Bissinger · Author <a class="source-link" href="https://commons.wikimedia.org/wiki/File:2023_Buzz_Bissinger_(cropped).jpg" target="_blank" rel="noopener">U.S. Embassy and Consulates in Canada</a></figcaption></figure><figure class="ph exhibit"><img data-photo-key="berg" src="/storyhub/bts/mosquito-bowl/assets/berg.webp" alt="Peter Berg, the director, photographed in 2016." loading="lazy" decoding="async"><figcaption>Peter Berg · Director <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Peter_Berg_(31559181872).jpg" target="_blank" rel="noopener">Greg2600 · CC BY-SA 2.0</a></figcaption></figure></div>
+      <div class="exhibit archive-card"><strong>Harry Bissinger</strong><p>Cornell Alumni News, 1980</p><a class="source-link" href="https://thenabokovian.org/sites/default/files/2024-02/Szeftel%20Alumni.pdf#page=11" target="_blank" rel="noopener noreferrer">View archive photograph</a></div>
+      <div class="stat"><div class="num">78</div><div class="lbl">years between the game and the book</div></div>
+      <div class="stat"><div class="num">127</div><div class="lbl">minutes in the film</div></div>
+      <a class="formbtn" href="https://www.klcc.org/npr-sports/npr-sports/2022-09-15/friday-night-lights-author-tackles-a-historic-wwii-football-match-up" target="_blank" rel="noopener">Listen to the author</a>
+    </div>
+  </div>
+</section>
+
+<!-- 9 FILM VS RECORD -->
+<section class="paper" id="fvr" data-who="Peter Berg's film and the historical record" data-what="Where the movie follows history and where it changes it" data-when="Open after you finish the film" data-where="Guadalcanal, Okinawa and Hollywood">
+  <div class="wrap">
+    <p class="kicker">Open after the film · Film vs Record</p>
+    <h2>Based on a true story. Which parts?</h2>
+    <h3>How long is the actual game?</h3>
+    <p>The movie runs 127 minutes and is named after one football game. Drag to guess how many minutes of the film show that game.</p>
+    <div class="reel">
+      <div class="reelbar"><div class="guessfill" id="gfill"></div><div class="truefill" id="tfill"></div></div>
+      <div class="reeltick"><span>0 min</span><span>127 min</span></div>
+    </div>
+    <label for="guess" class="kicker" style="display:block;margin-top:14px">Your guess, in minutes</label>
+    <input type="range" id="guess" min="0" max="127" value="40">
+    <div class="guessout" id="gout">40</div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin:10px 0 16px"><button class="solid" id="greveal">Reveal</button><button id="greset">Guess again</button></div>
+    <p class="result" id="gres" aria-live="polite"></p>
+
+    <h3 style="margin-top:40px">Fact or Film?</h3>
+    <p>Each card shows something from the movie. Decide if it really happened.</p>
+    <div class="ffcount" id="ffcount"></div>
+    <div class="ff"><div class="ffcard" id="ffcard" aria-live="polite"></div></div>
+  </div>
+</section>
+
+<!-- 10 TERMS -->
+<section id="terms" data-who="The units, programs and people named in this hub" data-what="Six terms you have already seen in action" data-when="1942 to 1945" data-where="The Pacific War">
+  <div class="wrap">
+    <p class="kicker">Key terms</p>
+    <h2>Words you already saw</h2>
+    <div class="terms">
+      <div class="term"><b>Regiment</b>A Marine unit of roughly 3,000 men. The game pitted the 4th Regiment against the 29th.</div>
+      <div class="term"><b>6th Marine Division</b>Formed in 1944. It trained on Guadalcanal and fought on Okinawa.</div>
+      <div class="term"><b>V12 Program</b>A Navy program that sent officer candidates to college, where many played football.</div>
+      <div class="term"><b>Montford Point</b>The separate camp in North Carolina where Black Marines trained from 1942 to 1949.</div>
+      <div class="term"><b>USO</b>The organization that sent entertainers like Bob Hope to perform for troops overseas.</div>
+      <div class="term"><b>Kamikaze</b>Japanese pilots who flew their planes into American ships on purpose.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 FILM ROOM -->
+<section class="olive" id="filmroom" data-who="You" data-what="One question a day that the film makes you struggle with" data-when="Each day after the film" data-where="The Film Room form">
+  <div class="wrap">
+    <p class="kicker">Film Room</p>
+    <h2>Pick one. Take a side. Prove it.</h2>
+    <p>These questions do not have right answers. They have stronger and weaker arguments. Read your day before the film, watch, then pick ONE question and write 8 to 10 sentences. Every answer has to point to a specific moment you saw.</p>
+    <div class="tabs" role="tablist" id="daytabs">
+      <button role="tab" aria-selected="true" aria-controls="d1" id="t1">Day 1 · Enlisting</button>
+      <button role="tab" aria-selected="false" aria-controls="d2" id="t2">Day 2 · The Game</button>
+      <button role="tab" aria-selected="false" aria-controls="d3" id="t3">Day 3 · Okinawa</button>
+      <button role="tab" aria-selected="false" aria-controls="d4" id="t4">Day 4 · The Verdict</button>
+    </div>
+    <div class="panel" role="tabpanel" id="d1" aria-labelledby="t1">
+      <div class="watch">Watch for why each man signs up, what boot camp does to him, and the first time he sees a man die.</div>
+      <div class="q"><h3>1A. Is football practice for war?</h3><p>Coaches have called football a war for a hundred years. The Navy believed it too and recruited football players on purpose. After watching boot camp and the first combat, where does the comparison hold up and where does it fall apart? Is calling a football game a war an insult to the men in this movie?</p></div>
+      <div class="q"><h3>1B. Rivals in a world war</h3><p>Schreiner resents Butkovich over a scoring record while the whole world is at war. Is that rivalry petty and pointless, or is it the thing that keeps these men human?</p></div>
+    </div>
+    <div class="panel" role="tabpanel" id="d2" aria-labelledby="t2" hidden>
+      <div class="watch">Watch for how the men treat the enemy, the USO show, and the game itself and how long it lasts.</div>
+      <div class="q q-with-photo"><div><h3>2A. Why a game works when a show does not</h3><p>Bob Hope comes to entertain the Marines and it does not lift them. A football game does. What can playing a game give a person that watching a show cannot? Do you think the same is true for you?</p></div><figure class="ph"><img data-photo-key="hope" src="/storyhub/bts/mosquito-bowl/assets/hope.webp" alt="Bob Hope at an Armed Forces Radio show in Hollywood, around 1944." loading="lazy" decoding="async"><figcaption>Bob Hope on Armed Forces Radio, circa 1944. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Commandrussellwillsonhope.jpg" target="_blank" rel="noopener">U.S. Armed Forces Radio</a></figcaption></figure></div>
+      <div class="q"><h3>2B. Heroes who hate</h3><p>Baumann hates the Japanese and the film does not hide it. One Marine also objects when others take trophies off dead Japanese soldiers. Should a movie about American heroes show them hating? Does showing it mean the movie agrees with it?</p></div>
+    </div>
+    <div class="panel" role="tabpanel" id="d3" aria-labelledby="t3" hidden>
+      <div class="watch">Watch for who dies and how the film shows it, the Japanese and Okinawan people on screen, and the final montage.</div>
+      <div class="q"><h3>3A. Joy or a funeral?</h3><p>You knew before the movie started that 15 of the 65 players would die. Did knowing that change how the game felt when you watched it? Was the Mosquito Bowl a moment of joy, or a funeral nobody knew they were at?</p></div>
+      <figure class="ph ffimg"><img data-photo-key="nagasaki" src="/storyhub/bts/mosquito-bowl/assets/nagasaki.webp" alt="The atomic cloud over Nagasaki, August 9, 1945. U.S. government photograph." loading="lazy"><figcaption>The atomic cloud over Nagasaki, August 9, 1945. U.S. government photograph.</figcaption></figure>
+      <div class="q"><h3>3B. What does the ending say?</h3><p>The film ends with the atomic bomb, a young Japanese survivor, tired Marines going home and the Statue of Liberty, all cut together. Critics could not agree on what the director meant. Is the ending a celebration or a mourning? Point to exactly what you saw.</p></div>
+    </div>
+    <div class="panel" role="tabpanel" id="d4" aria-labelledby="t4" hidden>
+      <div class="watch">Before you write, work through Film vs Record, the 65 Helmets and Okinawa by the Numbers.</div>
+      <figure class="ph ffimg"><img data-photo-key="surrender" src="/storyhub/bts/mosquito-bowl/assets/surrender.webp" alt="Japan signs the surrender aboard USS Missouri in Tokyo Bay, September 2, 1945. U.S. Army Signal Corps." loading="lazy"><figcaption>Japan signs the surrender aboard USS Missouri in Tokyo Bay, September 2, 1945. U.S. Army Signal Corps.</figcaption></figure>
+      <div class="q"><h3>Final. Honor or use?</h3><p>Most of these men never told their own stories. Eighty one years later, a director who was not there made a two hour action movie about them, changed some facts, and named it after a game that gets under ten minutes of screen time. Does The Mosquito Bowl honor these men, or does it use them? Take a side. Use at least one fact from this page and one moment from the film.</p></div>
+      <div class="q"><h3>Bonus. Who was missing from the field?</h3><p>Every Marine on that Guadalcanal field came from units the Corps kept closed to Black Marines. The film does not mention it. Should it have? What does leaving it out change about the story?</p></div>
+    </div>
+    <p class="watch">Write your Film Room response where Mr. Grant assigned it.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a href="/storyhubs/">← Story Hubs</a> · <a href="/beyond-the-scoreboard/">Beyond the Scoreboard</a></p>
+    <p>Sources: Buzz Bissinger, The Mosquito Bowl: A Game of Life and Death in World War II, Harper, 2022. History.com, This Day in History, December 24. FlaglerLive, December 2023. The Guardian, December 2022. UW Badgers Athletics, June 2015. We Are The Mighty, September 2026. TimesLIVE, November 2026. National Park Service and U.S. Army Center of Military History on Okinawa casualties and Montford Point. Film reviews from RogerEbert.com, TheWrap and High On Films, 2026.</p>
+    <details class="credits" id="credits"><summary>Photograph and document credits</summary><ul><li>John McLaughry in the 1962 Brown football media guide. <a class="source-link" href="https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/brownuni.sidearmsports.com/documents/2024/1/8/1962-football-media-guide.pdf#page=7" target="_blank" rel="noopener noreferrer">Brown University, 1962 football media guide, p. 5. Cropped portrait.</a> · Public domain in the U.S. (1962 publication without copyright notice)</li><li>Robert “Bob” Baumann in his Wisconsin football jersey. <a class="source-link" href="https://www.uwgoldstarhonorroll.org/service_member/257/robert-frank-baumann" target="_blank" rel="noopener noreferrer">University of Wisconsin–Madison Gold Star Honor Roll</a> · Portrait at the source archive</li><li>Tony Butkovich carries the ball for Purdue in 1943. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Tony_Butkovich.jpg" target="_blank" rel="noopener noreferrer">1944 Purdue University yearbook, Debris, via Wikimedia Commons.</a> · Public domain in the U.S. (published without copyright notice)</li><li>George Murphy in the June 1945 Notre Dame Alumnus. <a class="source-link" href="https://archives.nd.edu/Alumnus/VOL_0023/VOL_0023_ISSUE_0003.pdf#page=15" target="_blank" rel="noopener noreferrer">Notre Dame Archives, The Notre Dame Alumnus, June 1945, p. 14. Cropped portrait.</a> · Public domain in the U.S. (1945 publication without copyright notice)</li><li>Charles Behan, a Detroit Lion before joining the Marines. <a class="source-link" href="https://cl-hs.org/local-history/cemeteries/union-cemetery/gold-star-veterans-union-cemetery/" target="_blank" rel="noopener noreferrer">Crystal Lake Historical Society. Crop of the original newspaper image.</a> · Portrait at the source archive</li><li>DeOrmond “Tuss” McLaughry, John’s father and his coach at Brown, photographed in 1941. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Tuss_McLaughry_in_1941_(cropped).jpg" target="_blank" rel="noopener noreferrer">ACME Newspictures</a> · Public domain in the United States</li><li>Walter Camp, an early architect of American football. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Walter_Chauncey_Camp_portrait_-_DPLA_-_ec85540d1e679f4b006b4ec9d3c716cf.jpg" target="_blank" rel="noopener noreferrer">Columbus Metropolitan Library via DPLA</a> · Public domain in the United States</li><li>Bob Hope at an Armed Forces Radio show in Hollywood, around 1944. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Commandrussellwillsonhope.jpg" target="_blank" rel="noopener noreferrer">AFRTS Broadcast Center and Defense Visual Information Center. Cropped to Hope.</a> · Public domain in the United States</li><li>Buzz Bissinger at a book discussion in 2023. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:2023_Buzz_Bissinger_(cropped).jpg" target="_blank" rel="noopener noreferrer">U.S. Embassy and Consulates in Canada</a> · Public domain in the United States</li><li>Peter Berg, the director, photographed in 2016. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Peter_Berg_(31559181872).jpg" target="_blank" rel="noopener noreferrer">Greg2600. Resized.</a> · <a class="source-link" href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a></li><li>Nicholas Galitzine during the cast visit to Camp Pendleton, 2026. <a class="source-link" href="https://www.dvidshub.net/image/10038313/cast-mosquito-bowl-visits-camp-pendleton" target="_blank" rel="noopener noreferrer">Sgt. Haley Fourmet Gustavsen, U.S. Marine Corps</a> · Public domain in the United States</li><li>Tom Francis during the cast visit to Camp Pendleton, 2026. <a class="source-link" href="https://www.dvidshub.net/image/10038312/cast-mosquito-bowl-visits-camp-pendleton" target="_blank" rel="noopener noreferrer">Sgt. Haley Fourmet Gustavsen, U.S. Marine Corps. Cropped to Francis.</a> · Public domain in the United States</li><li>Bill Skarsgård speaking at WonderCon in 2013. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Bill_Skarsgard_by_Gage_Skidmore.jpg" target="_blank" rel="noopener noreferrer">Gage Skidmore. Resized.</a> · <a class="source-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></li><li>Ray Nicholson during the cast visit to Camp Pendleton, 2026. <a class="source-link" href="https://www.dvidshub.net/image/10038312/cast-mosquito-bowl-visits-camp-pendleton" target="_blank" rel="noopener noreferrer">Sgt. Haley Fourmet Gustavsen, U.S. Marine Corps. Cropped to Nicholson.</a> · Public domain in the United States</li><li>Cover of the original Christmas Eve game program, titled The Football Classic. <a class="source-link" href="https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific" target="_blank" rel="noopener noreferrer">Marine Corps Association, via The National WWII Museum</a> · Public domain in the U.S. (1944 U.S. Marine regimental program)</li><li>An inside page from the original Mosquito Bowl program. <a class="source-link" href="https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific" target="_blank" rel="noopener noreferrer">Marine Corps Association, via The National WWII Museum</a> · Public domain in the U.S. (1944 U.S. Marine regimental program)</li><li>Marines finishing training at Parris Island, South Carolina, 1942. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Marines_finishing_training_at_Parris_Island,_S.C.1a35120v.jpg" target="_blank" rel="noopener noreferrer">Alfred T. Palmer, Office of War Information / Library of Congress</a> · Public domain in the United States</li><li>Marines of the 6th Division aboard a landing ship bound for Okinawa, March 28, 1945. <a class="source-link" href="https://www2.archives.pref.okinawa.jp/opa/SearchPicsDetail2.aspx?pid=59523" target="_blank" rel="noopener noreferrer">U.S. Marine Corps, via Okinawa Prefectural Archives</a> · Public domain in the United States</li><li>Harry Gerard Bissinger II, photographed in his postwar career. <a class="source-link" href="https://thenabokovian.org/sites/default/files/2024-02/Szeftel%20Alumni.pdf#page=11" target="_blank" rel="noopener noreferrer">Yale Joel, Cornell Alumni News, November 1980. Cropped from the original advertisement.</a> · Portrait at the source archive</li><li>Amphibious tractor maneuvers on Guadalcanal <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Armored_amphibious_tractors_on_maneuvers._Guadalcanal._3_March,_1944._(52303718239).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>Guadalcanal beach during Marine maneuvers <a class="source-link" href="https://commons.wikimedia.org/wiki/File:USMC_81857_Guadalcanal,_Solomon_Islands._May_18,_1944.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>Dave Schreiner in his Marine uniform. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:DaveSchreiner.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>USS Arizona at Pearl Harbor <a class="source-link" href="https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>61st Platoon at Montford Point <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Montford_Point_Platoon_Book,_61st_Platoon,_ca._1943_(6082280155).jpg" target="_blank" rel="noopener noreferrer">USMC History Division</a> · <a class="source-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></li><li>Marine patrol on Okinawa <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Marine-patrol-okinawa-1945.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>Final photograph of General Simon Buckner, far right. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Last_picture_of_LtGen._Buckner_at_Okinawa.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>USS Bunker Hill off Okinawa <a class="source-link" href="https://commons.wikimedia.org/wiki/File:USS_Bunker_Hill_(CV-17)_afire_after_being_hit_by_Kamikazes_off_Okinawa,_11_May_1945_(80-G-274266).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>A civilian emerges from a cave on Okinawa <a class="source-link" href="https://commons.wikimedia.org/wiki/File:A_Marine_signals_his_comrade_to_hold_fire_as_a_Japanese_civilian_emerges_from_a_cave_on_Okinawa._(49685458348).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>Okinawan civilians <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Photograph_of_Civilians_on_Okinawa_-_DPLA_-_30365255c3f0987a382c04952c03d8fa.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>Okinawan town after the battle <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Okinawa_Destruction,_1945_(10173227465).jpg" target="_blank" rel="noopener noreferrer">Marine Corps Archives</a> · <a class="source-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></li><li>A shattered wall in Naha <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Okinawa,_30_May_1945_(7118576505).jpg" target="_blank" rel="noopener noreferrer">USMC History Division</a> · <a class="source-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></li><li>The atomic cloud over Nagasaki <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li><li>Japan’s surrender aboard USS Missouri <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Shigemitsu-signs-surrender.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons archival source</a> · Public domain</li></ul></details>
+  </div>
+</footer>
+</main>
+
+<nav id="ws" aria-label="Who, what, when, where">
+  <div id="wsout" aria-live="polite"></div>
+  <div class="tabsrow">
+    <button data-k="who" aria-expanded="false">WHO</button>
+    <button data-k="what" aria-expanded="false">WHAT</button>
+    <button data-k="when" aria-expanded="false">WHEN</button>
+    <button data-k="where" aria-expanded="false">WHERE</button>
+  </div>
+</nav>
+
+<dialog class="photo-dialog" id="photo-view" aria-label="Archive image viewer">
+  <form method="dialog"><button class="solid" type="submit" autofocus>Close image</button></form>
+  <figure><img alt=""><figcaption><span></span> <a target="_blank" rel="noopener">View original source</a></figcaption></figure>
+</dialog>
+
+<script>
+(function(){
+
+var PHOTO_CREDITS={"mclaughry":["John McLaughry in the 1962 Brown football media guide.","Brown University, 1962 football media guide, p. 5. Cropped portrait.","Public domain in the U.S. (1962 publication without copyright notice)","https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/brownuni.sidearmsports.com/documents/2024/1/8/1962-football-media-guide.pdf#page=7"],"baumann":["Robert “Bob” Baumann in his Wisconsin football jersey.","University of Wisconsin–Madison Gold Star Honor Roll","Reuse terms not stated by the source","https://www.uwgoldstarhonorroll.org/service_member/257/robert-frank-baumann"],"butkovich":["Tony Butkovich carries the ball for Purdue in 1943.","1944 Purdue University yearbook, Debris, via Wikimedia Commons.","Public domain in the U.S. (published without copyright notice)","https://commons.wikimedia.org/wiki/File:Tony_Butkovich.jpg"],"murphy":["George Murphy in the June 1945 Notre Dame Alumnus.","Notre Dame Archives, The Notre Dame Alumnus, June 1945, p. 14. Cropped portrait.","Public domain in the U.S. (1945 publication without copyright notice)","https://archives.nd.edu/Alumnus/VOL_0023/VOL_0023_ISSUE_0003.pdf#page=15"],"behan":["Charles Behan, a Detroit Lion before joining the Marines.","Crystal Lake Historical Society. Crop of the original newspaper image.","Reuse terms not stated by the source","https://cl-hs.org/local-history/cemeteries/union-cemetery/gold-star-veterans-union-cemetery/"],"tuss":["DeOrmond “Tuss” McLaughry, John’s father and his coach at Brown, photographed in 1941.","ACME Newspictures","Public domain in the United States","https://commons.wikimedia.org/wiki/File:Tuss_McLaughry_in_1941_(cropped).jpg"],"camp":["Walter Camp, an early architect of American football.","Columbus Metropolitan Library via DPLA","Public domain in the United States","https://commons.wikimedia.org/wiki/File:Walter_Chauncey_Camp_portrait_-_DPLA_-_ec85540d1e679f4b006b4ec9d3c716cf.jpg"],"hope":["Bob Hope at an Armed Forces Radio show in Hollywood, around 1944.","AFRTS Broadcast Center and Defense Visual Information Center. Cropped to Hope.","Public domain in the United States","https://commons.wikimedia.org/wiki/File:Commandrussellwillsonhope.jpg"],"buzz":["Buzz Bissinger at a book discussion in 2023.","U.S. Embassy and Consulates in Canada","Public domain in the United States","https://commons.wikimedia.org/wiki/File:2023_Buzz_Bissinger_(cropped).jpg"],"berg":["Peter Berg, the director, photographed in 2016.","Greg2600. Resized.","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Peter_Berg_(31559181872).jpg"],"galitzine":["Nicholas Galitzine during the cast visit to Camp Pendleton, 2026.","Sgt. Haley Fourmet Gustavsen, U.S. Marine Corps","Public domain in the United States","https://www.dvidshub.net/image/10038313/cast-mosquito-bowl-visits-camp-pendleton"],"francis":["Tom Francis during the cast visit to Camp Pendleton, 2026.","Sgt. Haley Fourmet Gustavsen, U.S. Marine Corps. Cropped to Francis.","Public domain in the United States","https://www.dvidshub.net/image/10038312/cast-mosquito-bowl-visits-camp-pendleton"],"skarsgard":["Bill Skarsgård speaking at WonderCon in 2013.","Gage Skidmore. Resized.","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Bill_Skarsgard_by_Gage_Skidmore.jpg"],"nicholson":["Ray Nicholson during the cast visit to Camp Pendleton, 2026.","Sgt. Haley Fourmet Gustavsen, U.S. Marine Corps. Cropped to Nicholson.","Public domain in the United States","https://www.dvidshub.net/image/10038312/cast-mosquito-bowl-visits-camp-pendleton"],"program":["Cover of the original Christmas Eve game program, titled The Football Classic.","Marine Corps Association, via The National WWII Museum","Public domain in the U.S. (1944 U.S. Marine regimental program)","https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific"],"program-roster":["An inside page from the original Mosquito Bowl program.","Marine Corps Association, via The National WWII Museum","Public domain in the U.S. (1944 U.S. Marine regimental program)","https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific"],"parris":["Marines finishing training at Parris Island, South Carolina, 1942.","Alfred T. Palmer, Office of War Information / Library of Congress","Public domain in the United States","https://commons.wikimedia.org/wiki/File:Marines_finishing_training_at_Parris_Island,_S.C.1a35120v.jpg"],"enroute":["Marines of the 6th Division aboard a landing ship bound for Okinawa, March 28, 1945.","U.S. Marine Corps, via Okinawa Prefectural Archives","Public domain in the United States","https://www2.archives.pref.okinawa.jp/opa/SearchPicsDetail2.aspx?pid=59523"],"harry":["Harry Gerard Bissinger II, photographed in his postwar career.","Yale Joel, Cornell Alumni News, November 1980. Cropped from the original advertisement.","Reuse terms not stated by the source","https://thenabokovian.org/sites/default/files/2024-02/Szeftel%20Alumni.pdf#page=11"],"hero":["Amphibious tractor maneuvers on Guadalcanal","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:Armored_amphibious_tractors_on_maneuvers._Guadalcanal._3_March,_1944._(52303718239).jpg"],"beach":["Guadalcanal beach during Marine maneuvers","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:USMC_81857_Guadalcanal,_Solomon_Islands._May_18,_1944.jpg"],"schreiner":["Dave Schreiner in his Marine uniform.","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:DaveSchreiner.jpg"],"arizona":["USS Arizona at Pearl Harbor","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg"],"montford":["61st Platoon at Montford Point","USMC History Division","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Montford_Point_Platoon_Book,_61st_Platoon,_ca._1943_(6082280155).jpg"],"patrol":["Marine patrol on Okinawa","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:Marine-patrol-okinawa-1945.jpg"],"buckner":["Final photograph of General Simon Buckner, far right.","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:Last_picture_of_LtGen._Buckner_at_Okinawa.jpg"],"bunker":["USS Bunker Hill off Okinawa","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:USS_Bunker_Hill_(CV-17)_afire_after_being_hit_by_Kamikazes_off_Okinawa,_11_May_1945_(80-G-274266).jpg"],"cave":["A civilian emerges from a cave on Okinawa","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:A_Marine_signals_his_comrade_to_hold_fire_as_a_Japanese_civilian_emerges_from_a_cave_on_Okinawa._(49685458348).jpg"],"civilians":["Okinawan civilians","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:Photograph_of_Civilians_on_Okinawa_-_DPLA_-_30365255c3f0987a382c04952c03d8fa.jpg"],"destruction":["Okinawan town after the battle","Marine Corps Archives","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Okinawa_Destruction,_1945_(10173227465).jpg"],"naha":["A shattered wall in Naha","USMC History Division","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Okinawa,_30_May_1945_(7118576505).jpg"],"nagasaki":["The atomic cloud over Nagasaki","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"],"surrender":["Japan’s surrender aboard USS Missouri","Wikimedia Commons archival source","Public domain","https://commons.wikimedia.org/wiki/File:Shigemitsu-signs-surrender.jpg"]};
+var ARCHIVE_ONLY=new Set(["baumann", "behan", "harry"]);
+/* archive image viewer */
+function photoUrl(key){return '/storyhub/bts/mosquito-bowl/assets/'+key+'.webp';}
+function setPhotoButton(button, label){
+  button.setAttribute('aria-label','Enlarge image: '+label);
+}
+function enhancePhotos(root){
+  root.querySelectorAll('.ph img').forEach(function(img){
+    if(img.closest('button'))return;
+    var button=document.createElement('button');
+    button.className='photo-open';
+    button.type='button';
+    var caption=img.closest('figure').querySelector('figcaption');
+    setPhotoButton(button, img.alt||(caption&&caption.textContent)||'archival photograph');
+    img.before(button);
+    button.appendChild(img);
+  });
+}
+var viewer=document.getElementById('photo-view');
+var preview=viewer.querySelector('img');
+var previewText=viewer.querySelector('figcaption span');
+var previewSource=viewer.querySelector('a');
+var photoTrigger;
+document.addEventListener('click', function(event){
+  var control=event.target.closest('.photo-open');
+  if(!control)return;
+  var picture=control.querySelector('img');
+  var credit=PHOTO_CREDITS[picture.dataset.photoKey];
+  var caption=control.closest('figure')?.querySelector('figcaption');
+  photoTrigger=control;
+  preview.src=picture.currentSrc||picture.src;
+  preview.alt=picture.alt;
+  previewText.textContent=(caption?.textContent||credit?.[0]||picture.alt);
+  previewSource.hidden=!credit;
+  if(credit)previewSource.href=credit[3];
+  viewer.showModal();
+});
+viewer.addEventListener('click',function(event){if(event.target===viewer){
+  var box=viewer.getBoundingClientRect();
+  if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)viewer.close();
+}});
+viewer.addEventListener('close',function(){
+  preview.removeAttribute('src');
+  if(photoTrigger?.isConnected)photoTrigger.focus({preventScroll:true});
+});
+enhancePhotos(document);
+
+/* five Ws */
+var cur = document.querySelector('section[data-who]'); var open = null;
+var out = document.getElementById('wsout'); var wsb = document.querySelectorAll('#ws button');
+function paint(){ if(!open){out.classList.remove('open');out.textContent='';wsb.forEach(function(b){b.setAttribute('aria-expanded','false');});return;}
+  out.textContent = cur.getAttribute('data-'+open); out.classList.add('open');
+  wsb.forEach(function(b){b.setAttribute('aria-expanded', b.dataset.k===open?'true':'false');}); }
+wsb.forEach(function(b){b.addEventListener('click',function(){open = (open===b.dataset.k)?null:b.dataset.k; paint();});});
+var so = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){cur=e.target;paint();}});},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[data-who]').forEach(function(s){so.observe(s);});
+
+/* player cards */
+var flips = document.querySelectorAll('.flip');
+function flipCard(card, showBack){
+  card.classList.toggle('on', showBack);
+  card.setAttribute('aria-pressed', String(showBack));
+  card.querySelector('.front').setAttribute('aria-hidden', String(showBack));
+  card.querySelector('.back').setAttribute('aria-hidden', String(!showBack));
+}
+flips.forEach(function(card){
+  function toggle(){flipCard(card, !card.classList.contains('on'));}
+  card.addEventListener('click', toggle);
+  card.addEventListener('keydown', function(event){
+    if(event.key==='Enter'||event.key===' '){event.preventDefault(); toggle();}
+  });
+});
+document.getElementById('flipall').onclick=function(){flips.forEach(function(card){flipCard(card, true);});};
+document.getElementById('fronts').onclick=function(){flips.forEach(function(card){flipCard(card, false);});};
+
+/* map */
+var svg = document.getElementById('map'), NS='http://www.w3.org/2000/svg';
+var LON0=100, LON1=212, LAT0=-16, LAT1=42, W=640, H=520;
+function P(lat,lon){return [ (lon-LON0)/(LON1-LON0)*W, (LAT1-lat)/(LAT1-LAT0)*H ];}
+function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+for(var lo=120;lo<=210;lo+=10){var x=P(0,lo)[0];svg.appendChild(el('line',{x1:x,y1:0,x2:x,y2:H,stroke:'#2a3a2c','stroke-width':1}));}
+for(var la=-10;la<=40;la+=10){var y=P(la,0)[1];svg.appendChild(el('line',{x1:0,y1:y,x2:W,y2:y,stroke:la===0?'#3d5440':'#2a3a2c','stroke-width':la===0?1.5:1}));}
+var eq=el('text',{x:8,y:P(0,0)[1]-6,fill:'#5c7560','font-family':'Oswald,sans-serif','font-size':12,'letter-spacing':'2'});eq.textContent='EQUATOR';svg.appendChild(eq);
+/* rough land masses for orientation */
+function poly(pts,fill){var d=pts.map(function(p,i){var q=P(p[0],p[1]);return (i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1);}).join(' ')+'Z';svg.appendChild(el('path',{d:d,fill:fill,stroke:'#6e7a5c','stroke-width':1}));}
+var land='#2f3b28';
+poly([[31.0,130.6],[33.9,130.9],[35.5,133.0],[35.6,135.3],[37.1,136.8],[37.8,138.5],[39.5,140.0],[41.4,140.2],[41.5,141.5],[39.0,141.9],[37.0,141.0],[35.2,140.4],[34.6,138.2],[34.0,135.2],[33.4,133.5],[32.8,131.6]],land);
+poly([[41.5,140.0],[42.0,140.0],[42.0,145.5],[42.0,141.0]],land);
+poly([[-1.0,131.0],[-2.5,133.5],[-4.0,138.0],[-6.0,141.0],[-8.0,143.5],[-10.0,147.5],[-8.5,148.5],[-6.0,147.5],[-5.5,145.0],[-3.0,141.0],[-1.5,137.5],[-0.8,133.0]],land);
+poly([[18.4,120.6],[16.0,120.3],[14.3,120.9],[13.6,123.8],[12.5,124.2],[9.8,125.5],[7.0,126.5],[6.0,125.3],[7.5,122.0],[9.6,123.0],[11.0,122.0],[13.0,121.5],[14.0,120.5]],land);
+poly([[22.6,120.3],[25.2,121.5],[24.5,121.8],[23.0,121.4],[22.0,120.8]],land);
+poly([[-9.3,159.6],[-9.4,160.8],[-9.8,160.8],[-9.9,159.7]],land);
+poly([[26.1,127.65],[26.9,128.3],[26.7,128.1],[26.3,127.9],[26.0,127.7]],land);
+var stops=[
+ {d:'December 7, 1941',w:'Pearl Harbor, Hawaii',lat:21.3,lon:202.0,t:'Japan attacks the U.S. fleet. The war interrupts the men’s paths through college and professional football. All four go on to serve in the Marines.'},
+ {d:'1942 to 1943',w:'Parris Island, South Carolina',lat:null,t:'Boot camp and officer training on the East Coast, thousands of miles off this map. Football stars learn to be riflemen.',offmap:true},
+ {d:'August 1942 to February 1943',w:'Guadalcanal, Solomon Islands',lat:-9.6,lon:160.1,t:'The first major American ground offensive of the Pacific War. Other Marines take the island after six months of fighting.'},
+ {d:'1944',w:'Guadalcanal',lat:-9.6,lon:160.1,t:'The newly formed 6th Marine Division trains in the same jungle where the battle had been fought.'},
+ {d:'December 24, 1944',w:'Guadalcanal',lat:-9.6,lon:160.1,t:'The Mosquito Bowl. 65 players. More than a thousand Marines watching. Final score 0 to 0.'},
+ {d:'March 1945',w:'At sea',lat:8,lon:146,t:'The 6th Division sails north toward Okinawa.'},
+ {d:'April 1, 1945',w:'Okinawa',lat:26.3,lon:127.8,t:'The invasion begins. The island sits about 350 miles from mainland Japan.'},
+ {d:'June 18, 1945',w:'Okinawa',lat:26.3,lon:127.8,t:'General Simon Buckner, the American commander, is killed by Japanese artillery. He is the highest ranking American killed by enemy fire in the war. Director Peter Berg plays him in the film.'},
+ {d:'June 20 to 22, 1945',w:'Okinawa',lat:26.3,lon:127.8,t:'Dave Schreiner is wounded on June 20 and dies the next day. Okinawa is declared secure on June 22 after 82 days of fighting.'},
+ {d:'August 6 and 9, 1945',w:'Hiroshima and Nagasaki, Japan',lat:33.6,lon:131.2,t:'The United States drops atomic bombs on two Japanese cities. The film ends here.'},
+ {d:'September 2, 1945',w:'Tokyo Bay, Japan',lat:35.4,lon:139.8,t:'Japan formally surrenders aboard the battleship USS Missouri. The war is over.'}
+];
+var labels=[['PEARL HARBOR',21.3,202,-96,22],['GUADALCANAL',-9.6,160.1,10,4],['OKINAWA',26.3,127.8,10,18],['JAPAN',36.5,138.5,10,-6],['HIROSHIMA · NAGASAKI',33.6,131.2,-150,-8]];
+var dots=[[21.3,202],[-9.6,160.1],[26.3,127.8],[33.6,131.2],[35.4,139.8]];
+dots.forEach(function(p){var q=P(p[0],p[1]);svg.appendChild(el('circle',{cx:q[0],cy:q[1],r:4,fill:'#D8CBA8'}));});
+labels.forEach(function(l){var q=P(l[1],l[2]);var t=el('text',{x:q[0]+l[3],y:q[1]+l[4],fill:'#D8CBA8','font-family':'Oswald,sans-serif','font-size':13,'letter-spacing':'1.5'});t.textContent=l[0];svg.appendChild(t);});
+var arrow=el('text',{x:W-10,y:P(21.3,202)[1]-26,fill:'#D8CBA8','font-family':'Oswald,sans-serif','font-size':12,'text-anchor':'end','letter-spacing':'1.5'});arrow.textContent='TO THE U.S. MAINLAND →';svg.appendChild(arrow);
+var route=el('path',{fill:'none',stroke:'#efd6a1','stroke-width':3,'stroke-dasharray':'7 6'});svg.appendChild(route);
+var pin=el('circle',{class:'route-halo',r:11,fill:'none',stroke:'#F2EEE3','stroke-width':3});svg.appendChild(pin);
+var off=el('text',{x:W-14,y:P(21.3,202)[1]-48,fill:'#F2EEE3','font-family':'Oswald,sans-serif','font-size':13,'text-anchor':'end'});off.textContent='';svg.appendChild(off);
+var IMG={"arizona": "USS Arizona burning after the Japanese attack on Pearl Harbor, December 7, 1941. U.S. National Archives.", "beach": "Fuel and water drums crowd a Guadalcanal beach during large Marine maneuvers, May 18, 1944. U.S. Marine Corps.", "hero": "Marine amphibious tractors on maneuvers, Guadalcanal, March 3, 1944. U.S. National Archives.", "patrol": "A 6th Marine Division patrol moves through Okinawa, spring 1945. U.S. Marine Corps.", "buckner": "The last photograph of General Buckner, far right, taken minutes before he was killed on June 18, 1945. U.S. Marine Corps.", "destruction": "What was left of an Okinawa town, 1945. Marine Corps Archives, CC BY 2.0.", "nagasaki": "The atomic cloud over Nagasaki, August 9, 1945. U.S. government photograph.", "surrender": "Japan signs the surrender aboard USS Missouri in Tokyo Bay, September 2, 1945. U.S. Army Signal Corps."};
+Object.assign(IMG,{"parris": "Marines finishing training at Parris Island, South Carolina, 1942.", "program": "Cover of the original Christmas Eve game program, titled The Football Classic.", "enroute": "Marines of the 6th Division aboard a landing ship bound for Okinawa, March 28, 1945.", "schreiner": "Dave Schreiner in his Marine uniform.", "mclaughry": "John McLaughry, Brown football captain and later head coach.", "butkovich": "Tony Butkovich as a University of Illinois athlete, before his transfer to Purdue."});
+var STOPIMG=['arizona','parris','beach','hero','program','enroute','patrol','buckner','schreiner','nagasaki','surrender'];
+var si=0;
+function drawStop(){
+  var s=stops[si];
+  document.getElementById('sprog').textContent='Stop '+(si+1)+' of '+stops.length;
+  document.getElementById('sdate').textContent=s.d;
+  document.getElementById('splace').textContent=s.w;
+  document.getElementById('stext').textContent=s.t;
+  var k=STOPIMG[si],fw=document.getElementById('simgw');
+  fw.dataset.photo=k; var im=document.getElementById('simg'); im.src=photoUrl(k); im.dataset.photoKey=k; im.alt=IMG[k]; document.getElementById('scap').textContent=IMG[k]; setPhotoButton(fw.querySelector('button'), IMG[k]);
+  var pts=[]; for(var i=0;i<=si;i++){if(!stops[i].offmap)pts.push(P(stops[i].lat,stops[i].lon));}
+  route.setAttribute('d',pts.map(function(p,i){return (i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1);}).join(' '));
+  if(s.offmap){pin.setAttribute('opacity',0);off.textContent='PARRIS ISLAND IS OFF THE MAP';}
+  else{var q=P(s.lat,s.lon);pin.setAttribute('cx',q[0]);pin.setAttribute('cy',q[1]);pin.setAttribute('opacity',1);off.textContent='';}
+  document.getElementById('sback').disabled=si===0;
+  var nx=document.getElementById('snext'); nx.disabled=si===stops.length-1;
+  if(si===stops.length-1){document.getElementById('stext').textContent=s.t+' Three years and nine months, from a college football field to a hill on Okinawa.';}
+}
+document.getElementById('snext').onclick=function(){if(si<stops.length-1){si++;drawStop();}};
+document.getElementById('sback').onclick=function(){if(si>0){si--;drawStop();}};
+document.getElementById('sreset').onclick=function(){si=0;drawStop();};
+drawStop();
+
+/* helmets */
+var HSVG='<svg viewBox="0 0 40 40" aria-hidden="true"><path class="helmet-shell" fill="currentColor" d="M6 24c0-10 7-17 16-17s14 6 14 13v6H22l-2 5H9c-2 0-3-2-3-4z"/><path fill="none" stroke="#D8CBA8" stroke-width="2" d="M22 26h12M26 26v6h8"/><circle cx="17" cy="19" r="2" fill="#D8CBA8"/></svg>';
+var named={3:['John McLaughry','Brown. Quarterback and captain. Survived Okinawa and came home.',false],
+ 9:['Dave Schreiner','Wisconsin. 1942 All American end. Died June 21, 1945, after being wounded the day before.',true],
+ 14:['Bob Baumann','Wisconsin. Tackle. Killed June 6, 1945.',true],
+ 30:['Tony Butkovich','Purdue. 1943 All American fullback. Killed April 1945.',true],
+ 41:['George Murphy','Notre Dame captain in 1942. Killed on Okinawa.',true],
+ 52:['Charles Behan','Former Detroit Lion. Awarded the Navy Cross. Killed on Okinawa.',true]};
+var deadIdx=[9,14,30,41,52,1,20,24,35,38,46,49,57,60,63];
+var helmetPhotos={3:'mclaughry',9:'schreiner',14:'baumann',30:'butkovich',41:'murphy',52:'behan'};
+var hb=document.getElementById('helmets');
+for(var i=0;i<65;i++){
+  var b=document.createElement(named[i]?'button':'span'); b.className='hm'; b.innerHTML=HSVG;
+  if(deadIdx.indexOf(i)>-1)b.classList.add('dead');
+  if(named[i]){b.classList.add('named');b.setAttribute('aria-label',named[i][0]);b.setAttribute('aria-pressed','false');
+    (function(n,key,target){target.addEventListener('click',function(){
+      hb.querySelectorAll('.named').forEach(function(button){button.setAttribute('aria-pressed',String(button===target));});
+      var detail=document.getElementById('who');
+      var item=PHOTO_CREDITS[key];
+      var text=document.createElement('div');
+      var name=document.createElement('b');
+      name.textContent=n[0];
+      text.append(name,document.createElement('br'),document.createTextNode(n[1]));
+      if(ARCHIVE_ONLY.has(key)){
+        var archive=document.createElement('a');
+        archive.className='source-link';
+        archive.href=item[3];
+        archive.target='_blank';
+        archive.rel='noopener noreferrer';
+        archive.textContent='View archive photograph';
+        detail.replaceChildren(archive,text);
+      } else {
+        var media=document.createElement('button');
+        media.type='button';
+        media.className='photo-open';
+        setPhotoButton(media,item[0]);
+        var image=document.createElement('img');
+        image.src=photoUrl(key);
+        image.alt=item[0];
+        image.dataset.photoKey=key;
+        media.append(image);
+        detail.replaceChildren(media,text);
+      }
+    });})(named[i],helmetPhotos[i],b);
+  }
+  else{b.setAttribute('aria-hidden','true');}
+  hb.appendChild(b);
+}
+var eveTxt='65 Marines. 56 had played college football. Five had been team captains. Some had played in the NFL.';
+var sumTxt='15 of the 65 were killed on Okinawa. Many more were wounded. That is almost one in four.';
+function hset(summer){
+  hb.classList.toggle('summer',summer);
+  document.getElementById('hEve').setAttribute('aria-pressed',!summer);
+  document.getElementById('hSum').setAttribute('aria-pressed',summer);
+  document.getElementById('hstate').textContent=summer?sumTxt:eveTxt;
+}
+document.getElementById('hEve').onclick=function(){hset(false);document.getElementById('who').textContent='Six helmets carry names. Select an underlined helmet to see the player.';hb.querySelectorAll('.named').forEach(function(b){b.setAttribute('aria-pressed','false');});};
+document.getElementById('hSum').onclick=function(){hset(true);};
+hset(false);
+
+/* bars */
+var barsEl=document.getElementById('bars');
+var bo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){barsEl.classList.add('go');barsEl.querySelectorAll('.fill').forEach(function(f){f.style.width=f.dataset.w+'%';});bo.disconnect();}});},{threshold:.3});
+bo.observe(barsEl);
+barsEl.querySelectorAll('.bar-toggle').forEach(function(button,index){
+  var bar=button.parentElement;
+  var context=bar.querySelector('.ctx');
+  context.id='casualty-context-'+index;
+  button.setAttribute('aria-controls',context.id);
+  button.addEventListener('click',function(){
+    button.setAttribute('aria-expanded',String(bar.classList.toggle('open')));
+  });
+});
+
+/* runtime guess */
+var g=document.getElementById('guess'),gout=document.getElementById('gout'),gfill=document.getElementById('gfill'),tfill=document.getElementById('tfill'),gres=document.getElementById('gres');
+function gupd(){gout.textContent=g.value;gfill.style.width=(g.value/127*100)+'%';}
+g.addEventListener('input',gupd);gupd();
+document.getElementById('greveal').onclick=function(){
+  tfill.style.width=(9/127*100)+'%';
+  var v=+g.value;
+  var lead = v>=10 ? 'You guessed '+v+' minutes. The real answer is under ten.' : 'You guessed '+v+' minutes. Close. The real answer is under ten.';
+  gres.textContent=lead+' The title event takes up less than one twelfth of the film. Most of the runtime is training and combat.';
+};
+document.getElementById('greset').onclick=function(){tfill.style.width='0';gres.textContent='';g.value=40;gupd();};
+
+/* fact or film */
+var ff=[
+ ['The movie opens with Butkovich setting a scoring record against Wisconsin in 1941.','film','Butkovich set his record in 1943 at Purdue, after he was already a Marine trainee.','butkovich'],
+ ['McLaughry quarterbacks Brown the day before Pearl Harbor.','film','McLaughry had finished at Brown before 1941 and played for the New York Giants during the 1940 season.','mclaughry'],
+ ['The game ended 0 to 0.','fact','Neither regiment scored.','program'],
+ ['General Simon Buckner commanded on Okinawa and was killed there.','fact','Japanese artillery killed him on June 18, 1945. The director cast himself in the role.','buckner'],
+ ['The four men fight side by side in the same battles all through the war.','film','The movie places them in battles they did not fight in. On Okinawa the 4th Regiment landed first with McLaughry, Schreiner and Baumann, while Butkovich and the 29th waited offshore in reserve.']
+];
+var fi=0,score=0,answered=false,card=document.getElementById('ffcard'),cnt=document.getElementById('ffcount');
+function ffdraw(){
+  answered=false;
+  if(fi>=ff.length){cnt.textContent='';card.innerHTML='<div class="verdict fact">'+score+' of '+ff.length+'</div><p class="claim">Ask yourself what the movie gained by changing these facts, and what it lost.</p><div class="row"><button class="solid" id="ffagain">Start over</button></div>';document.getElementById('ffagain').onclick=function(){fi=0;score=0;ffdraw();};return;}
+  cnt.textContent='Card '+(fi+1)+' of '+ff.length;
+  card.innerHTML='<p class="claim">'+ff[fi][0]+'</p><div class="row"><button class="solid" data-a="fact">Fact</button><button class="solid" data-a="film">Film</button></div>';
+  card.querySelectorAll('button[data-a]').forEach(function(b){b.onclick=function(){ffans(b.dataset.a);};});
+}
+function ffans(a){
+  if(answered)return; answered=true;
+  var c=ff[fi], right=a===c[1]; if(right)score++;
+  card.innerHTML='<p class="claim">'+c[0]+'</p><div class="verdict '+c[1]+'">'+(c[1]==='fact'?'Fact':'Film')+'</div><p>'+(right?'You got it. ':'Not this time. ')+c[2]+'</p><div class="row"><button class="solid" id="ffnext">Next card</button></div>';
+  if(c[3]){
+    var figure=document.createElement('figure');
+    figure.className='ph ffimg';
+    var image=document.createElement('img');
+    image.src=photoUrl(c[3]);
+    image.dataset.photoKey=c[3];
+    image.alt=IMG[c[3]];
+    var caption=document.createElement('figcaption');
+    caption.textContent=IMG[c[3]];
+    figure.append(image,caption);
+    card.querySelector('.row').before(figure);
+  }
+  enhancePhotos(card);
+  var next=document.getElementById('ffnext');
+  next.onclick=function(){fi++;ffdraw();card.querySelector('button').focus({preventScroll:true});};
+  next.focus({preventScroll:true});
+}
+ffdraw();
+
+/* day tabs */
+var tabs=document.querySelectorAll('#daytabs button');
+tabs.forEach(function(t,ix){t.addEventListener('click',function(){
+  tabs.forEach(function(o){o.setAttribute('aria-selected','false');document.getElementById(o.getAttribute('aria-controls')).hidden=true;});
+  t.setAttribute('aria-selected','true');document.getElementById(t.getAttribute('aria-controls')).hidden=false;
+});});
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

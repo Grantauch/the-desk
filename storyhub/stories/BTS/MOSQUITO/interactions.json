@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-MOSQUITO",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "players",
+      "type": "player-and-actor-cards",
+      "teaches": "The cast and the real players have distinct identities.",
+      "studentAction": "Flip a player card.",
+      "feedback": "Reveal a labeled actor photo and the player’s wartime story.",
+      "staticFallback": "Names, front photos and credited archive links stay visible.",
+      "identityFit": "Roster-style cards.",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "route",
+      "type": "map-timeline",
+      "teaches": "Places and dates connect training, the game and the Okinawa campaign.",
+      "studentAction": "Step through the dated itinerary.",
+      "feedback": "A new marker, date, image, and explanation appears.",
+      "staticFallback": "The game and Okinawa sections summarize the chronology.",
+      "identityFit": "Framed field map and dated photos.",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "memorial",
+      "type": "roster-memorial",
+      "teaches": "Casualties were individuals with distinct histories.",
+      "studentAction": "Switch the memorial view and select a named helmet.",
+      "feedback": "See the count and a player detail, photograph or archive source.",
+      "staticFallback": "Memorial text and archive links provide the record.",
+      "identityFit": "Helmet markers connect the grid to the game.",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "record",
+      "type": "film-versus-history",
+      "teaches": "A film compresses chronology and makes editorial choices.",
+      "studentAction": "Estimate screen time or sort a statement as fact or film.",
+      "feedback": "See what the film shows and how it compares with the record.",
+      "staticFallback": "Film Room prompts stay readable without JavaScript.",
+      "identityFit": "A film-reel length comparison and evidence cards.",
+      "status": "implemented"
+    }
+  ]
+}
