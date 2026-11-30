@@ -36,8 +36,12 @@ const server=http.createServer((req,res)=>{res.setHeader('Content-Type','text/ht
     assert.match(await solo.locator('#puckGuide').innerText(),/PUCK ↑/);
     await solo.locator('#viewBtn').click();assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().followCamera),false,'full rink camera available');
     await solo.screenshot({path:path.join(out,`${renderer}-${viewport.width}-solo-full-rink.png`)});
-    await solo.locator('#pauseBtn').click();assert.equal(await solo.locator('#pauseBtn').getAttribute('aria-label'),'Resume game');
+    await solo.locator('#pauseBtn').click();assert.equal(await solo.locator('#pauseBtn').getAttribute('aria-label'),'Pause game');
+    assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),true);
+    await solo.locator('#pauseBtn').click({force:true});
+    assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),true,'a second Pause stays paused');
     await solo.locator('#playBtn').click();assert.equal(await solo.locator('#pauseBtn').getAttribute('aria-label'),'Pause game');
+    assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),false);
     await solo.close();
    }
    // Exercise the real lobby and real DOM keyboard/pointer controls.
