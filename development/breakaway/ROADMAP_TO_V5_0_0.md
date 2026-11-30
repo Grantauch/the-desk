@@ -1,7 +1,7 @@
 # BREAKAWAY — Roadmap to V5.0.0 Final Release
 
 **Written:** November 26, 2026 · **Status:** Plan, not authorization to deploy  
-**Starting point:** [V4.8.7 latest development source](LATEST.md) · **Source PR:** [#602](https://github.com/Grantauch/the-desk/pull/602)  
+**Starting point:** [V4.8.9 latest development source](LATEST.md) · **Source PR:** [#610](https://github.com/Grantauch/the-desk/pull/610)  
 **Target:** An original, premium-feeling, instantly understandable, highly replayable top-down arcade football game. Keep the **60-second Classic** game the flagship. No licensed teams/players, external game dependencies, student data, accounts or hidden tracking.
 
 > The versions below are **quality milestones, not calendar promises**. A batch may be refined or repeated until its gate passes. A GitHub development-source merge is NOT a website release.
@@ -199,4 +199,4 @@ Avoid calendar promises and feature bloat. The V5.0.0 goal is **quality of footb
 
 Online multiplayer/rooms, global leaderboards, school login/grades, real teams/leagues, payments, a huge franchise/career mode, and a full WebGL/3D engine migration. These each need separate approval, architecture, privacy and performance work.
 
-**Next actionable task: V4.8.8**, with full-speed animation review and phone render optimization, after the source organization/PR #602 review gate clears.
+**Next planned development candidate: V4.9.0**, focused on original audio and stadium presence. V4.8.9 is the latest tested development source, not a public release.
