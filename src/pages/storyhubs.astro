@@ -203,6 +203,9 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
               <a class="action" href={hub.href} aria-label={`Open ${hub.activities[0] === 'map' ? 'map' : 'story'}: ${hub.title.replaceAll("'", '’')}`}>
                 {hub.activities[0] === 'map' ? 'Open map' : 'Open story'} <span aria-hidden="true">→</span>
               </a>
+              {hub.slug === 'ush9-bytesize-marne' && (
+                <a class="card-intro" href="/storyhubs/view/ush9-bytesize-marne/" aria-label="Read the introduction: Thirty Miles From Paris">Read the introduction</a>
+              )}
               {hub.slug === 'ush9-bytesize-the-line-that-wouldnt-move' && (
                 <a class="card-intro" href="/storyhubs/view/ush9-bytesize-the-line-that-wouldnt-move/" aria-label="Read the introduction: The Line That Wouldn’t Move">Read the introduction</a>
               )}
