@@ -502,6 +502,29 @@ await test('a classmate in the same hour finds a taken veteran locked', async ()
 
 /* ---------------------------------------------------------------- solo -- */
 
+await test('reading a profile from the picker keeps the sign in and returns to the picker with that veteran', async () => {
+  const s = world();
+  const cb = await chromebook(s);
+  const page = await open(cb, `/hubs/${HUB}.html`);
+  await passGate(page, s.pin(PEOPLE.katherine));
+  await page.locator('[data-mode="solo"]').click();
+  const profile = page.locator('.picker-entry:has([data-slug="louis-cukela"]) a.tag');
+  assert.equal(await profile.getAttribute('target'), null, 'the profile opens in this tab, where the sign in is');
+  await profile.click();
+  await page.waitForURL(/medal-of-honor-veteran/);
+  await page.getByRole('link', { name: 'Choose this veteran' }).first().click();
+  await page.waitForURL(/pick=louis-cukela/);
+  await page.waitForFunction(() => window.__deskSave && window.__deskSave.ready, null, { timeout: 10000 });
+  await page.locator('#stage-pick').waitFor({ state: 'visible' });
+  assert.equal(await gate(page).isVisible(), false, 'still signed in after the profile');
+  assert.equal(await page.locator('#pick-grid .vcard[data-slug="louis-cukela"]').getAttribute('aria-pressed'), 'true', 'the chosen veteran is ready');
+  await page.locator('[data-action="confirm-pick"]').click();
+  await page.locator('#moh-work').waitFor({ state: 'visible' });
+  assert.equal(await page.locator('body').evaluate((b) => b.classList.contains('role-solo')), true, 'working alone is kept');
+  assert.deepEqual(page.errors.map(String), []);
+  await cb.context.close();
+});
+
 await test('a student working alone does every job, the next job button walks the steps, and the paper prints whole', async () => {
   const s = world();
   const cb = await chromebook(s);
