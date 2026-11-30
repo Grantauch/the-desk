@@ -446,12 +446,16 @@ await test('a pair splits the work: each partner edits only their own boxes and 
   assert.equal(await grace.locator('#moh-a-fact-born').evaluate((el) => el.readOnly), true);
   await grace.locator('#moh-b-fact-unit').fill('Company G, 328th Infantry, 82nd Division');
   assert.match(await grace.locator('#ws-coach').textContent(), /Partner B/i, 'the student always sees their actual role');
-  const forged = s.post({ action: 'save', hub: HUB, token: await grace.evaluate(() => window.__deskSave.account().token),
-    classPeriod: 'Period 1', course: 'ush9', writeProtocol: 1, baseRevision: '', answers: [
+  // A forged Turn In made only of the partner's box has nothing of Grace's to submit, and the
+  // partner text is dropped, never stored. (Drafts are covered by turn-in:test; a forged draft
+  // write here would advance Grace's account revision under her open tab.)
+  const forged = s.post({ action: 'turnin', hub: HUB, accountToken: await grace.evaluate(() => window.__deskSave.account().token),
+    submissionId: 'forged-grace', classPeriod: 'Period 1', course: 'ush9', writeProtocol: 1, baseRevision: '', answers: [
       { k: 'id:moh-a-fact-born', q: 'Where born?', a: 'Forged answer to another student field' },
     ] });
-  assert.notEqual(forged.code, 'partner_field', 'a partner box never refuses the save');
-  assert.ok(!s.rows('Progress').some((r) => /Forged answer to another student field/.test(r.Answers || r.Data || '')), 'forged partner text is dropped, never stored');
+  assert.notEqual(forged.ok, true, 'a forged partner-only Turn In records nothing');
+  assert.notEqual(forged.code, 'partner_field', 'a partner box never refuses by itself');
+  assert.ok(!s.rows('Turn Ins').some((r) => /Forged answer/.test(r.Answers || r.Data || '')), 'forged partner text is never stored');
 
   // Ada's typing reaches her account, and Grace sees it after the next status.
   await ada.evaluate(() => window.__deskSave.saveCloud && window.__deskSave.saveCloud());
