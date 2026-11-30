@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-MOSQUITO",
+  "course": "BTS",
+  "lessonCode": "MOSQUITO",
+  "title": "The Mosquito Bowl",
+  "audience": "students",
+  "narrativeQuestion": "What can the football game tell us about the men who played and the war they were fighting?",
+  "chapters": [
+    {
+      "id": "game",
+      "title": "A Christmas Eve game",
+      "claim": "Wartime football drew on teams and networks built in civilian life.",
+      "visualAnchorIds": [
+        "hero",
+        "program",
+        "program-roster"
+      ],
+      "namedPeople": [],
+      "interactionIds": []
+    },
+    {
+      "id": "players",
+      "title": "Players and actors",
+      "claim": "Film portrayals can be checked against the records of real people.",
+      "visualAnchorIds": [
+        "mclaughry",
+        "schreiner",
+        "baumann",
+        "butkovich",
+        "galitzine",
+        "francis",
+        "skarsgard",
+        "nicholson"
+      ],
+      "namedPeople": [
+        {
+          "name": "John McLaughry",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "mclaughry"
+        },
+        {
+          "name": "Dave Schreiner",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "schreiner"
+        },
+        {
+          "name": "Bob Baumann",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "baumann"
+        },
+        {
+          "name": "Tony Butkovich",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "butkovich"
+        },
+        {
+          "name": "Nicholas Galitzine",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "galitzine"
+        },
+        {
+          "name": "Tom Francis",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "francis"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "skarsgard"
+        },
+        {
+          "name": "Ray Nicholson",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "nicholson"
+        }
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "route",
+      "title": "The Pacific route",
+      "claim": "The players’ division moved between different battles and staging areas over time.",
+      "visualAnchorIds": [
+        "parris",
+        "enroute",
+        "buckner"
+      ],
+      "namedPeople": [
+        {
+          "name": "Simon Buckner",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "buckner"
+        }
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "memorial",
+      "title": "The 65 Helmets",
+      "claim": "A roster shows the individual cost behind the team total.",
+      "visualAnchorIds": [
+        "murphy",
+        "behan"
+      ],
+      "namedPeople": [
+        {
+          "name": "George Murphy",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "murphy"
+        },
+        {
+          "name": "Charles Behan",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "behan"
+        }
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "record",
+      "title": "Film and historical evidence",
+      "claim": "Dramatization can change timing, pacing and the people present in a scene.",
+      "visualAnchorIds": [
+        "berg",
+        "buzz",
+        "harry",
+        "hope",
+        "camp",
+        "tuss"
+      ],
+      "namedPeople": [
+        {
+          "name": "Peter Berg",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "berg"
+        },
+        {
+          "name": "Buzz Bissinger",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "buzz"
+        },
+        {
+          "name": "Harry Bissinger",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "harry"
+        },
+        {
+          "name": "Bob Hope",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "hope"
+        },
+        {
+          "name": "Walter Camp",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "camp"
+        },
+        {
+          "name": "Tuss McLaughry",
+          "role": "Named person in the lesson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "tuss"
+        }
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The Christmas Eve game ended 0–0. The helmet grid is a memorial visualization.",
+    "Historical players and modern actors are labeled separately."
+  ]
+}

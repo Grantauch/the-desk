@@ -26,6 +26,21 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {
+    slug: 'mosquito-bowl',
+    href: '/hubs/bts-mosquito-bowl.html',
+    title: 'The Mosquito Bowl',
+    course: 'beyond the scoreboard',
+    unit: 'the national stage',
+    period: '1944–1945',
+    status: 'film companion',
+    question: 'What happened when college football players became Marines?',
+    blurb: 'Meet four college players, read the original Christmas Eve game program, and follow their division from Guadalcanal to Okinawa. Compare the film with the historical record.',
+    cover: '/storyhub/bts/mosquito-bowl/assets/hero.webp',
+    coverAlt: 'U.S. Marines aboard an amphibious tractor during maneuvers on Guadalcanal in 1944',
+    topics: ['football', 'world war ii', 'okinawa', 'guadalcanal', 'film and history'],
+    inside: ['Player and cast photographs', 'An eleven-stop Pacific map', 'The 65 Helmets memorial', 'Fact or Film and four Film Room prompt sets'],
+  },
+  {
     slug: 'the-long-fuse',
     href: '/storyhubs/the-long-fuse/',
     title: 'The Long Fuse — A Three-Part Historical Documentary',
