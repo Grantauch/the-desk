@@ -28,10 +28,17 @@
           "name": "Hermann Göring",
           "role": "convicted Nazi leader who died by suicide before his execution",
           "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Robert H. Jackson",
+          "role": "Chief U.S. prosecutor at the Nuremberg tribunal",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
         }
       ],
       "visualAnchorIds": [
-        "A00"
+        "A00",
+        "A04"
       ],
       "interactionIds": [
         "I02"
@@ -126,7 +133,8 @@
     "Witness reported sounds but could not directly identify cause or length of conscious suffering behind the screen.",
     "Do not present 18–28-minute claims as proven.",
     "The electrical death of Woods is documented; conspiratorial murder theories are unsubstantiated.",
-    "Local SVGs are openly identified as modern interpretations; original historical images are linked from source notes."
+    "Local SVGs are openly identified as modern interpretations; original historical images are linked from source notes.",
+    "The Jackson photograph shows the chief prosecutor during the trial. It is not John C. Woods and not a photograph of the executions."
   ],
   "release": {
     "route": "/hubs/hh-bytesize-nuremberg.html",
