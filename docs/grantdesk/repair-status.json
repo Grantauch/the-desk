@@ -1,4 +1,18 @@
 {
+  "nuremberg-courtroom-source-2026-11-30": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: replace the remaining schematic courtroom scene with the existing local Truman Library photograph 72-906, showing the complete frame and an accurate source caption.",
+    "verification_status": "FOCUSED_CHROMIUM_SYNTHETIC_TURN_IN_AND_FULL_CANONICAL_PASS",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "The official record identifies defendants and their counsel, ca. 1946, NAID 348449263, and public domain rights. The caption distinguishes the trial from the executions.",
+      "The 86,916-byte local image and original SVG bytes are unchanged. The image uses its full 800 by 632 frame without a contrast filter. Assignment fields and shared save code are unchanged.",
+      "Local Chromium passed 320, 390, 1366 and 1920 pixels, reduced motion, blocked external image hosts, WCAG A/AA, keyboard reveal, tab draft restoration, no JavaScript and the normal PIN gate. The real Turn In code with fictional accounts passed PIN entry, autosave, second-device restoration and final submission on current main.",
+      "Full canonical npm run verify exited 0: zero type-check errors or warnings, 62 built pages, 211 HTML files, 6,850 local references, 38 sealed releases and 406 sealed files. Protected CI and production acceptance are separate pending checkpoints."
+    ]
+  },
   "hall-pass-active-pin-agreement-2026-11-17": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

@@ -4,9 +4,9 @@
   "assets": [
     {
       "id": "A00",
-      "status": "shipped",
+      "status": "retained-superseded",
       "type": "editorial-cover",
-      "role": "Nuremberg courtroom thematic cover and catalog identity",
+      "role": "Earlier schematic courtroom illustration retained at its original URL; superseded in the lesson by A05",
       "sourceMode": "authored-svg",
       "subject": "Interpretive courtroom visualization labeled documentary illustration",
       "sourceUrl": null,
@@ -77,6 +77,20 @@
       "deployPath": null,
       "deploymentStatus": "local-photograph-outside-assets-folder",
       "deploymentNote": "Served at /storyhub/hh/nuremberg/robert-jackson-nuremberg-archival.jpg beside the other Nuremberg photographs. No HH-L07 release manifest exists, and that path is outside the sealed assets folder."
+    },
+    {
+      "id": "A05",
+      "status": "shipped",
+      "type": "archival-photograph",
+      "role": "Courtroom evidence in the verdict section and opening background",
+      "sourceMode": "archival-photograph",
+      "subject": "Defendants and their counsel at the Nuremberg War Crimes Trials, about 1946",
+      "sourceUrl": "https://www.trumanlibrary.gov/photograph-records/72-906",
+      "rightsStatus": "public-domain-source-record",
+      "provenance": "Harry S. Truman Library photograph 72-906, NAID 348449263, credited to Charles Alexander and the U.S. Chief of Counsel for the Prosecution of Axis Criminality. Donor Robert Jackson. Source record dates the photograph ca. 1946 and states public domain. Existing 800 by 632 JPEG is a locally hosted derivative, not a certified archival master. SHA-256 e4e0d5ee44da675f3d8293b40d469da4bedbbdfc3147614e5ee10f37d23e849f.",
+      "htmlSafeZone": "Caption follows the full image and identifies the courtroom, approximate date and source. It explicitly distinguishes the trial from the executions.",
+      "responsiveCrop": "Verdict figure uses the complete photograph at its intrinsic aspect ratio, with no contrast filter. Only the existing decorative opening background is cropped.",
+      "deployPath": "/storyhub/hh/nuremberg/courtroom-72-906.jpg"
     }
   ]
 }
