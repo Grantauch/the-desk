@@ -20,7 +20,7 @@
  * Nothing here edits the roster.
  */
 
-const TI_VERSION = '2026-11-20-turn-in-v18';
+const TI_VERSION = '2026-11-30-turn-in-v19';
 const TI_TURNIN_LOCK_MS = 25000;
 const TI_DRAFT_LOCK_MS = 6000;
 const TI_TOKEN_SECONDS = 4 * 60 * 60;
@@ -218,8 +218,8 @@ function signIn_(request) {
 function saveDraft_(request) {
   const hub = cleanHub_(request.hub);
   const session = readToken_(request.token);
-  const answers = cleanAnswers_(request.answers);
-  if (!session.test) validateMedalOwnership_(hub, session.email, request.classPeriod, request.course, answers);
+  let answers = cleanAnswers_(request.answers);
+  if (!session.test) answers = ownedMedalAnswers_(hub, session.email, request.classPeriod, request.course, answers);
   if (!session.test && !Object.values(rosterByHash_()).some((entry) => entry.emails.length === 1 && entry.emails[0] === session.email)) {
     throw refuse_('signed_out', 'Ask your teacher to check your account before saving again.');
   }
@@ -272,8 +272,8 @@ function turnIn_(request) {
   const cache = CacheService.getScriptCache();
   const identity = turnInIdentity_(request);
   const submissionKey = `sub:${identity.email}:${hub}:${submissionId}`;
-  const answers = cleanAnswers_(request.answers);
-  if (!identity.test) validateMedalOwnership_(hub, identity.email, request.classPeriod, request.course, answers);
+  let answers = cleanAnswers_(request.answers);
+  if (!identity.test) answers = ownedMedalAnswers_(hub, identity.email, request.classPeriod, request.course, answers);
   // Authenticate and validate the complete body even when retrying a cached ID.
   if (request.accountToken && readToken_(request.accountToken).email !== identity.email) throw refuse_('wrong_account', 'That PIN belongs to a different account. Sign out before changing students.');
   if (!answers.some((entry) => entry.a.trim())) throw refuse_('bad_request', 'Write at least one answer first.');
@@ -1278,22 +1278,32 @@ function writeTeam_(sheet, team) {
  * Blank fields are allowed because the shared form includes both partners'
  * inputs and because students can begin before the other person joins.
  */
-function validateMedalOwnership_(hub, email, requestedClass, course, answers) {
-  if (hub !== TI_MOH_HUB || !answers.some((entry) => entry.a.trim())) return;
+/**
+ * Keeps only the boxes this student owns in the Medal of Honor project.
+ * A box the student does not own is dropped, never a reason to refuse the save.
+ * Refusing locked a student out for a week (Nov 2026): text typed into a box before
+ * teaming up stayed in a hidden partner box and every save after that was refused.
+ * Dropping keeps the partner boundary (nothing foreign is stored) and the save goes through.
+ */
+function ownedMedalAnswers_(hub, email, requestedClass, course, answers) {
+  if (hub !== TI_MOH_HUB || !answers.some((entry) => entry.a.trim())) return answers;
   const identity = identityByEmail_(email);
   if (!identity) throw refuse_('signed_out', 'Sign in again before saving your project.');
   const classPeriod = chooseClass_(identity.classes, requestedClass, course);
   const mine = readTeams_(workbook_(), hub).find((team) => teamHas_(team, email));
   if (!mine || mine.classPeriod !== classPeriod) throw refuse_('no_team', 'Open your project team first, then save your writing.');
   const role = mine.mode === 'solo' ? 'solo' : mine.aEmail === email ? 'a' : 'b';
-  for (const entry of answers) {
-    if (!entry.a.trim()) continue;
+  const dropped = [];
+  // Same boxes in the same order, with any text in a box the student does not own blanked out.
+  const kept = answers.map((entry) => {
     const owner = TI_MOH_OWNERS[entry.k];
-    if (!owner || (role !== 'solo' && owner !== role) ||
-        (role === 'solo' && owner === 'b' && /^id:moh-b-why-/.test(entry.k))) {
-      throw refuse_('partner_field', 'This answer belongs to your partner, or is not part of your project. Use only your gold boxes and try again.');
-    }
-  }
+    const owned = Boolean(owner) && (role === 'solo' ? !(owner === 'b' && /^id:moh-b-why-/.test(entry.k)) : owner === role);
+    if (owned || !entry.a.trim()) return entry;
+    dropped.push(String(entry.k).slice(0, 80));
+    return Object.assign({}, entry, { a: '' });
+  });
+  if (dropped.length) console.log(JSON.stringify({ event: 'turn_in_moh_dropped_unowned', version: TI_VERSION, role, dropped }));
+  return kept;
 }
 
 function cleanChoice_(value) {

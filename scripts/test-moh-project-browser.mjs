@@ -450,8 +450,8 @@ await test('a pair splits the work: each partner edits only their own boxes and 
     classPeriod: 'Period 1', course: 'ush9', writeProtocol: 1, baseRevision: '', answers: [
       { k: 'id:moh-a-fact-born', q: 'Where born?', a: 'Forged answer to another student field' },
     ] });
-  assert.equal(forged.ok, false, 'server rejects a forged partner-field save');
-  assert.equal(forged.code, 'partner_field', 'server reports ownership violation');
+  assert.notEqual(forged.code, 'partner_field', 'a partner box never refuses the save');
+  assert.ok(!s.rows('Progress').some((r) => /Forged answer to another student field/.test(r.Answers || r.Data || '')), 'forged partner text is dropped, never stored');
 
   // Ada's typing reaches her account, and Grace sees it after the next status.
   await ada.evaluate(() => window.__deskSave.saveCloud && window.__deskSave.saveCloud());

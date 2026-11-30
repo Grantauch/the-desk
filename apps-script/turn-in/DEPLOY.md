@@ -1,5 +1,20 @@
 # Update the existing Turn In service
 
+## v19 partner boxes never block a save
+
+A Medal of Honor save or Turn In no longer refuses with `partner_field`. Text in a
+box the student does not own (a partner box, or a box not in the project) is
+blanked on the server and the rest of the save goes through. The partner boundary
+holds: foreign text is never stored. Each drop writes a
+`turn_in_moh_dropped_unowned` event with the role and box keys only.
+
+Why: on Nov 30 a student who typed into a box before teaming up was left with
+that text in a hidden partner box. Every save for a week was refused and the
+page showed only a small yellow chip.
+
+Verify the stable `/exec` reports `2026-11-30-turn-in-v19`. No setup or workbook
+migration is required.
+
 ## v18 current PIN sign-in
 
 Every PIN sign-in reads the current credential roster instead of accepting a
