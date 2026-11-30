@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-23-months.html",
-      "bytes": 68220,
-      "sha256": "1aa5cc0bed1e3ccfaf4bb6ece6f8d797005ddab772dff558d4a77d89dff7e555"
+      "bytes": 68202,
+      "sha256": "83e5ac6a2a31d144cb50b0a5fd31b00ea656e01d15ec4e5d77f2f6abbd40e24a"
     },
     {
       "path": "/storyhub/bts/23-months/assets/falcons-2006-run.webp",
@@ -78,6 +78,6 @@
       "height": 789
     }
   ],
-  "totalBytes": 1040362,
-  "sealedAt": "2026-11-04"
+  "totalBytes": 1040344,
+  "sealedAt": "2026-11-30"
 }

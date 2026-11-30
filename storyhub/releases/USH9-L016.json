@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l016-the-one-that-passed.html",
-      "bytes": 77900,
-      "sha256": "98dbb63e34a55e898a2318c8b0af7b4eb7ad9f96744f81b00de0a89cc2d6fdfc"
+      "bytes": 77906,
+      "sha256": "4ec9a52a79ffb678b3ade4363dd71b3ec8b98d0a0c7e1d137fa0ee00ecf5b65a"
     },
     {
       "path": "/storyhub/ush9/l016/assets/sierra.webp",
@@ -34,6 +34,6 @@
       "height": 682
     }
   ],
-  "totalBytes": 527379,
-  "sealedAt": "2026-10-26"
+  "totalBytes": 529294,
+  "sealedAt": "2026-11-30"
 }

@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-philadelphia-experiment.html",
-      "bytes": 28906,
-      "sha256": "0e52f2fab339ea9abd9268e220559c665498030e4a1eea1629a2d6ac11f9cf8a"
+      "bytes": 28776,
+      "sha256": "f5b7274f2b2667f3cc5b76928e1f246ca356f4c85b7e099445fd96c1e2de4874"
     },
     {
       "path": "/storyhub/hh/philadelphia-experiment/assets/cover.webp",
@@ -40,6 +40,6 @@
       "sha256": "816d60997269c1826917b20d60c85ce744ee82395a5b8a08c71093307dc70c00"
     }
   ],
-  "totalBytes": 471499,
-  "sealedAt": "2026-10-28"
+  "totalBytes": 471369,
+  "sealedAt": "2026-11-30"
 }
