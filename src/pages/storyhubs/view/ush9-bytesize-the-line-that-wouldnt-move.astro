@@ -1,0 +1,65 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { storyHubs } from '../../../data/storyhubs';
+
+const story = storyHubs.find(({ slug }) => slug === 'ush9-bytesize-the-line-that-wouldnt-move');
+if (!story) throw new Error('The Line That Wouldn’t Move is missing from the StoryHub catalog');
+const timeline = [
+  { date: '1916-07-01', label: 'July 1', detail: 'British and French forces attack along the Somme. They make some gains, but there is no breakthrough.' },
+  { date: '1916-09-15', label: 'September 15', detail: 'British forces use tanks in battle for the first time, at Flers–Courcelette. The front still holds.' },
+  { date: '1916-11-18', label: 'November 18', detail: 'The offensive ends. The Allies have gained ground, but they have not broken through the German lines.' },
+];
+---
+
+<Base title="The Line That Wouldn’t Move: Introduction" description="An optional introduction to trench warfare and the Battle of the Somme before the StoryHub.">
+  <article class="field-note" aria-labelledby="intro-title">
+    <a class="back" href="/storyhubs/">← Back to Story Hubs</a>
+    <header>
+      <p class="eyebrow">U.S. History 9 / Western Front / Part Two</p>
+      <h1 id="intro-title">The Line That Wouldn’t Move</h1>
+      <p>In <a href="/storyhubs/view/ush9-bytesize-thirty-seven-days/">Part One</a>, European governments went to war. Now look at what happened when neither side could break through. Across France and Belgium, Allied and German troops dug trenches to shelter, move, and defend their positions.</p>
+      <div class="start-row">
+        <a class="start" href={story.href}>Open the story <span aria-hidden="true">→</span></a>
+        <span>Optional introduction. Nothing to turn in.</span>
+      </div>
+    </header>
+
+    <figure>
+      <img src="/storyhub/ush9/the-line-that-wouldnt-move/assets/trench-rest-q4135.jpg" alt="British soldiers sit and lie under low shelters dug into the side of a trench." decoding="async" />
+      <figcaption>British soldiers near Contalmaison, France, September 1916. Photo by John Warwick Brooke, IWM Q 4135. <a href="https://collection.nam.ac.uk/detail.php?acc=1995-03-86-11">Museum record</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme,_July-november_1916_Q4135.jpg">Image and rights record</a></figcaption>
+    </figure>
+
+    <section aria-labelledby="somme-title">
+      <h2 id="somme-title">Five months on the Somme</h2>
+      <ol>
+        {timeline.map(({ date, label, detail }) => (
+          <li><time datetime={date}>{label}</time><p>{detail}</p></li>
+        ))}
+      </ol>
+      <p class="source">Source: <a href="https://www.nam.ac.uk/explore/battle-somme">National Army Museum: Battle of the Somme</a>.</p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .field-note{--paper:#f4f1dc;--ink:#20281f;--moss:#254743;--rule:#a8aa8d;max-width:44rem;margin-inline:auto;line-height:1.55;color:var(--ink);background:var(--paper);padding:clamp(.9rem,4vw,2rem);border-block:5px solid var(--moss)}
+  .field-note a{color:#144a47;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+  .field-note a:focus-visible{outline:3px solid #6c3221;outline-offset:4px}
+  .back,.start{display:inline-flex;align-items:center;min-height:44px}
+  header{margin:.45rem 0 1.25rem}
+  .eyebrow,time{font:700 .8rem/1.5 ui-monospace,monospace;color:#264a43}
+  .eyebrow{text-transform:uppercase;letter-spacing:.07em}
+  h1,h2{font-family:Georgia,serif;line-height:1.1}
+  h1{font-size:clamp(2.1rem,7vw,3.8rem);margin:.45rem 0 .65rem}
+  h2{font-size:clamp(1.4rem,4vw,2rem);margin:0 0 .55rem}
+  p,figure{margin:0}
+  figure{margin-bottom:1.35rem}
+  img{display:block;width:100%;height:auto;background:#d9d5b9}
+  figcaption,.source,.start-row>span{font-size:.86rem}
+  figcaption{padding:.55rem .7rem;background:#e5e7d3}
+  .start-row{display:flex;align-items:center;gap:.5rem .9rem;flex-wrap:wrap;margin-top:.9rem}
+  .field-note .start{background:var(--moss);color:white;border-radius:.35rem;padding:.35rem .75rem;gap:.45rem;font-weight:750}
+  ol{list-style:none;margin:.7rem 0 .6rem;padding:0;border-top:1px solid var(--rule)}
+  li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.7rem;padding:.6rem 0;border-bottom:1px solid var(--rule)}
+  @media(max-width:480px){li{grid-template-columns:minmax(0,1fr);gap:.15rem}}
+</style>

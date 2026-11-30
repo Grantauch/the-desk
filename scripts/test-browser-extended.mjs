@@ -15,7 +15,9 @@ const storyRoute = '/storyhubs/';
 const courseRoutes = ['/us-history/', '/hidden-history/', '/beyond-the-scoreboard/'];
 const protectedStoryLinks = [...storyHubs.map(({ href }) => href), '/hubs/ush9-over-the-somme.html'];
 const archiveSources = '.archive-sources a';
-const storyAnchors = `a:not(${archiveSources})`;
+const optionalIntro = 'a.card-intro';
+const sequelIntroPath = '/storyhubs/view/ush9-bytesize-the-line-that-wouldnt-move/';
+const storyAnchors = `a:not(${archiveSources}):not(${optionalIntro})`;
 const l015ArchiveLinks = [
   'https://www.loc.gov/item/99614203/',
   'https://commons.wikimedia.org/wiki/File:Harpers_8_11_1877_Steeple_View_of_Pittsburgh_Conflagaration_(cropped).jpg',
@@ -130,6 +132,11 @@ async function testLibrary(page, viewport) {
   const hrefs = await hrefsOf(library.locator(`[data-entry] ${storyAnchors}`));
   assert.deepEqual(hrefs.toSorted(), protectedStoryLinks.toSorted(), 'All current catalog URLs and only the Somme cross-list');
   assert.equal(new Set(hrefs).size, hrefs.length, 'Every lesson URL has exactly one catalog card');
+  assert.deepEqual(await hrefsOf(library.locator(`[data-entry] ${optionalIntro}`)), [sequelIntroPath],
+    'Only the sequel card supplies a supplemental introduction');
+  const sequelCard = library.locator('[data-entry]').filter({ has: page.locator(optionalIntro) });
+  assert.deepEqual(await hrefsOf(sequelCard.locator(storyAnchors)), ['/hubs/ush9-bytesize-the-line-that-wouldnt-move.html'],
+    'The supplemental introduction does not replace the sequel lesson link');
   assert.deepEqual(await visibleTitles(), firstLook.slice(0, pageSize), 'Approved top cards, paged for the viewport');
   const feature = library.getByRole('link', { name: 'Open the story: Thirty-seven Days' });
   assert.equal(await feature.getAttribute('href'), '/hubs/ush9-bytesize-thirty-seven-days.html');
@@ -368,6 +375,8 @@ try {
     assert.equal(await library.getByRole('searchbox', { name: 'Search stories' }).count(), 0);
     const links = await hrefsOf(library.locator(`[data-entry]:visible ${storyAnchors}`));
     assert.deepEqual(links.toSorted(), protectedStoryLinks.toSorted(), 'Every story remains usable without scripts');
+    assert.deepEqual(await hrefsOf(library.locator(`[data-entry]:visible ${optionalIntro}`)), [sequelIntroPath],
+      'The supplemental introduction also opens without JavaScript');
     await testLibraryArchiveCredit(library);
     results.push({ route: storyRoute, viewport: 'phone-320 no JavaScript', status: 'passed' });
     console.log('PASS phone-320 no JavaScript: all Story Hubs links remain visible');
