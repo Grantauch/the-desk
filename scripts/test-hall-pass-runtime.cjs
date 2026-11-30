@@ -438,6 +438,47 @@ test('both memberships store the same hash on the roster', () => {
   assert.notEqual([...hashes][0], '');
 });
 
+test('inactive historical PIN hashes do not invalidate active signed sessions', () => {
+  const c = classroom({
+    memberships: [
+      [PEOPLE.ada, 'Period 1'],
+      [PEOPLE.ada, 'Period 3', { active: false }],
+      [PEOPLE.alan, 'Period 1'],
+    ],
+  });
+  const roster = c.harness.sheet('Roster');
+  const rows = c.rosterRows();
+  const inactiveIndex = rows.findIndex((row) => row['Student Email'] === PEOPLE.ada.email && row['Class / Period'] === 'Period 3');
+  assert.ok(inactiveIndex >= 0, 'inactive membership fixture must exist');
+  roster.getRange(inactiveIndex + 2, 4).setValue(c.harness.call('hashPin_', '999999'));
+
+  const key = c.key(PEOPLE.ada, 'Period 1');
+  c.harness.newRequest();
+  c.harness.signInAs(PEOPLE.ada.email);
+  const authorized = c.harness.call('authorizeStudentAction', c.pin(PEOPLE.ada), 'AUTO_PASS', key, 'inactive-history');
+  c.harness.newRequest();
+  assert.doesNotThrow(() => c.harness.call('refreshStudentState', authorized.pinToken));
+});
+
+test('conflicting active PIN hashes fail before a signed action proof is issued', () => {
+  const c = classroom({
+    memberships: [[PEOPLE.ada, 'Period 1'], [PEOPLE.ada, 'Period 3'], [PEOPLE.alan, 'Period 1']],
+  });
+  const roster = c.harness.sheet('Roster');
+  const rows = c.rosterRows();
+  const secondIndex = rows.findIndex((row) => row['Student Email'] === PEOPLE.ada.email && row['Class / Period'] === 'Period 3');
+  roster.getRange(secondIndex + 2, 4).setValue(c.harness.call('hashPin_', '999999'));
+
+  const beforeProofs = Object.keys(c.harness.properties.getProperties()).filter((key) => key.startsWith('student-action:')).length;
+  c.harness.newRequest();
+  assert.throws(
+    () => c.harness.call('authorizeStudentAction', c.pin(PEOPLE.ada), 'AUTO_PASS', c.key(PEOPLE.ada, 'Period 1'), 'active-conflict'),
+    /active PIN records do not agree/i
+  );
+  const afterProofs = Object.keys(c.harness.properties.getProperties()).filter((key) => key.startsWith('student-action:')).length;
+  assert.equal(afterProofs, beforeProofs, 'conflicting active credentials must fail before issuing a one-use proof');
+});
+
 test('different students never share a PIN', () => {
   const c = classroom();
   const pins = new Set([c.pin(PEOPLE.ada), c.pin(PEOPLE.alan), c.pin(PEOPLE.grace)]);
@@ -1845,9 +1886,177 @@ test('replaying the same late-attendance decision is idempotent', () => {
   const row = c.checkIns()[0];
   assert.equal(String(row.Status), 'LATE_APPROVED');
   assert.equal((String(row.Note).match(/Late check-in point awarded by/g) || []).length, 1);
+  const audits = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry['Reference ID']) === id && String(entry.Action) === 'LATE_CHECKIN_POINT_AWARDED');
+  assert.equal(audits.length, 1, 'identical retry must not duplicate teacher audit evidence');
 });
 
+test('retry repairs missing late-review audit evidence after the attendance row already committed', () => {
+  const c = classroom({ now: new Date('2026-09-10T11:40:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  const id = String(c.checkIns()[0]['Check-in ID']);
 
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherReviewLateCheckIn', id, 'AWARD_POINT', TEACHER_CONTRACT);
+  assert.equal(String(c.checkIns()[0].Status), 'LATE_APPROVED');
+
+  const auditSheet = c.harness.sheet('Teacher Actions');
+  const matchingRow = auditSheet.records()
+    .map((entry, index) => ({ entry, row: index + 2 }))
+    .find(({ entry }) => String(entry['Reference ID']) === id && String(entry.Action) === 'LATE_CHECKIN_POINT_AWARDED');
+  assert.ok(matchingRow);
+  auditSheet.deleteRow(matchingRow.row);
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherReviewLateCheckIn', id, 'AWARD_POINT', TEACHER_CONTRACT);
+
+  const repaired = auditSheet.records()
+    .filter((entry) => String(entry['Reference ID']) === id && String(entry.Action) === 'LATE_CHECKIN_POINT_AWARDED');
+  assert.equal(repaired.length, 1, 'retry must recreate the missing audit evidence exactly once');
+  assert.equal(String(c.checkIns()[0].Status), 'LATE_APPROVED');
+});
+
+test('reversing a late-review decision preserves each distinct audit transition', () => {
+  const c = classroom({ now: new Date('2026-09-10T11:40:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  const id = String(c.checkIns()[0]['Check-in ID']);
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherReviewLateCheckIn', id, 'KEEP_NO_POINT', TEACHER_CONTRACT);
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherReviewLateCheckIn', id, 'AWARD_POINT', TEACHER_CONTRACT);
+
+  const actions = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry['Reference ID']) === id)
+    .map((entry) => String(entry.Action));
+  assert.deepEqual(actions, ['LATE_CHECKIN_NO_POINT', 'LATE_CHECKIN_POINT_AWARDED']);
+});
+
+section('Teacher action partial-commit recovery');
+
+test('teacher backup Check-In does not claim a student-originated arrival', () => {
+  const c = classroom({ now: new Date('2026-09-10T11:30:00Z') });
+  const key = c.key(PEOPLE.ada, 'Period 1');
+  c.checkIn(PEOPLE.ada, 'Period 1');
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherCheckInStudent', key, '', TEACHER_CONTRACT);
+
+  const audits = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry.Action) === 'CHECKIN_RECORDED' && String(entry['Reference ID']) === String(c.checkIns()[0]['Check-in ID']));
+  assert.equal(audits.length, 0, 'teacher must not be credited for a student-originated Check-In');
+});
+
+test('teacher Check-In retry repairs audit evidence after the attendance row committed', () => {
+  const c = classroom({ now: new Date('2026-09-10T11:30:00Z') });
+  const key = c.key(PEOPLE.ada, 'Period 1');
+  const originalAudit = c.harness.sandbox.auditTeacherAction_;
+  c.harness.sandbox.auditTeacherAction_ = () => { throw new Error('synthetic teacher-audit outage'); };
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  assert.throws(
+    () => c.harness.call('teacherCheckInStudent', key, '', TEACHER_CONTRACT),
+    /synthetic teacher-audit outage/
+  );
+  c.harness.sandbox.auditTeacherAction_ = originalAudit;
+  assert.equal(c.checkIns().length, 1);
+  assert.equal(String(c.checkIns()[0].Method), 'teacher');
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherCheckInStudent', key, '', TEACHER_CONTRACT);
+  const audits = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry.Action) === 'CHECKIN_RECORDED' && String(entry['Reference ID']) === String(c.checkIns()[0]['Check-in ID']));
+  assert.equal(audits.length, 1, 'retry must restore exactly one teacher Check-In audit');
+  assert.equal(c.checkIns().length, 1, 'retry must not duplicate attendance');
+});
+
+test('teacher pass-start retry repairs audit and stale queue after a partial commit', () => {
+  const c = classroom({ settings: { MAX_ACTIVE_PASSES: 1, PASS_COOLDOWN_MINUTES: 0, STUDENT_PASS_LIMIT: 5 } });
+  assert.equal(outcomeOf(c.requestPass(PEOPLE.ada, 'Period 1')).kind, 'STARTED');
+  assert.equal(outcomeOf(c.requestPass(PEOPLE.alan, 'Period 1')).kind, 'QUEUED');
+  const adaPass = c.passLog().find((row) => row['Student Email'] === PEOPLE.ada.email && String(row.Status) === 'OUT');
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('closePassById_', String(adaPass['Pass ID']), TEACHER, 'Synthetic setup close');
+  assert.ok(c.queue().some((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'WAITING'));
+
+  const originalAudit = c.harness.sandbox.auditTeacherAction_;
+  c.harness.sandbox.auditTeacherAction_ = () => { throw new Error('synthetic pass-start audit outage'); };
+  c.harness.newRequest();
+  assert.throws(
+    () => c.harness.call('teacherStartPass', c.key(PEOPLE.alan, 'Period 1'), 'Synthetic teacher recovery', TEACHER_CONTRACT),
+    /synthetic pass-start audit outage/
+  );
+  c.harness.sandbox.auditTeacherAction_ = originalAudit;
+
+  const alanPass = c.passLog().find((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'OUT');
+  assert.ok(alanPass, 'teacher-started pass must already be authoritative after the injected failure');
+  assert.ok(c.queue().some((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'WAITING'),
+    'queue cleanup was intentionally skipped by the injected failure');
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherStartPass', c.key(PEOPLE.alan, 'Period 1'), 'Synthetic teacher recovery', TEACHER_CONTRACT);
+
+  const audits = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry['Reference ID']) === String(alanPass['Pass ID']) && /PASS_STARTED/.test(String(entry.Action)));
+  assert.equal(audits.length, 1, 'retry must restore exactly one pass-start audit');
+  assert.equal(c.passLog().filter((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'OUT').length, 1);
+  assert.equal(c.queue().filter((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'WAITING').length, 0,
+    'retry must finish stale queue cleanup');
+});
+
+test('teacher pass-return retry repairs audit and resumes queue settlement', () => {
+  const c = classroom({ settings: { MAX_ACTIVE_PASSES: 1, PASS_COOLDOWN_MINUTES: 0, STUDENT_PASS_LIMIT: 5 } });
+  assert.equal(outcomeOf(c.requestPass(PEOPLE.ada, 'Period 1')).kind, 'STARTED');
+  assert.equal(outcomeOf(c.requestPass(PEOPLE.alan, 'Period 1')).kind, 'QUEUED');
+  const adaPass = c.passLog().find((row) => row['Student Email'] === PEOPLE.ada.email && String(row.Status) === 'OUT');
+
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('closePassById_', String(adaPass['Pass ID']), TEACHER, 'Persisted teacher return');
+  assert.ok(c.queue().some((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'WAITING'));
+
+  c.harness.newRequest();
+  c.harness.call('teacherEndPass', String(adaPass['Pass ID']), 'Retry after partial commit', TEACHER_CONTRACT);
+
+  const audits = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry.Action) === 'PASS_RETURNED' && String(entry['Reference ID']) === String(adaPass['Pass ID']));
+  assert.equal(audits.length, 1, 'retry must restore missing pass-return audit');
+  assert.equal(c.queue().filter((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'WAITING').length, 0);
+  assert.ok(c.passLog().some((row) => row['Student Email'] === PEOPLE.alan.email && String(row.Status) === 'OUT'),
+    'retry must resume queue settlement into the newly open slot');
+});
+
+test('absence mark and clear retries preserve exactly one audit transition each', () => {
+  const c = classroom({ now: new Date('2026-09-10T11:30:00Z') });
+  const key = c.key(PEOPLE.ada, 'Period 1');
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherMarkStudentAbsent', key, TEACHER_CONTRACT);
+  c.harness.newRequest();
+  c.harness.call('teacherMarkStudentAbsent', key, TEACHER_CONTRACT);
+  const absenceId = String(c.checkIns().find((row) => String(row.Status) === 'ABSENT')['Check-in ID']);
+
+  c.harness.newRequest();
+  c.harness.call('teacherClearStudentAbsent', key, TEACHER_CONTRACT);
+  c.harness.newRequest();
+  c.harness.call('teacherClearStudentAbsent', key, TEACHER_CONTRACT);
+
+  const actions = c.harness.sheet('Teacher Actions').records()
+    .filter((entry) => String(entry['Reference ID']) === absenceId)
+    .map((entry) => String(entry.Action));
+  assert.deepEqual(actions, ['ABSENCE_MARKED', 'ABSENCE_CLEARED']);
+  assert.equal(String(c.checkIns()[0].Status), 'CLEARED');
+});
 
 section('Configured session messaging');
 
@@ -3800,4 +4009,46 @@ test('the setup window saves reduced days too', () => {
 });
 
 require('./lib/hall-pass-session-tests.cjs')(test, section);
+
+section('School directory credential generation');
+
+test('the exact digit string is the only PIN and generation invalidates one student', () => {
+  const { createHarness } = require('./lib/gas-harness.cjs');
+  const books = new Map();
+  const owner = createHarness({ spreadsheetId: 'synthetic-runtime-directory', activeEmail: 'directory@mtmorrisschools.org', now: new Date('2026-09-10T11:50:00Z'), workbooks: books });
+  books.set(owner.spreadsheet.getId(), owner.spreadsheet);
+  owner.call('ensureWorkbookReady_');
+  const list = '12007\nNorth, Avery\n014286\nOkonkwo, Blake';
+  const mapping = '12007,avery.north@students.mtmorrisschools.org\n014286,blake.okonkwo@students.mtmorrisschools.org';
+  const preview = owner.call('teacherImportSchoolDirectory', list, mapping, '', '', TEACHER_CONTRACT);
+  owner.call('teacherImportSchoolDirectory', list, mapping, 'IMPORT SCHOOL DIRECTORY', preview.preview.revision, TEACHER_CONTRACT);
+  const owned = owner.call('teacherGetSchoolDirectoryState', TEACHER_CONTRACT);
+  const sheet = books.get(owned.ownedId).getSheetByName('School Directory');
+  assert.equal(sheet.getRange(2, 1).getValue(), '014286');
+  assert.equal(typeof sheet.getRange(2, 1).getValue(), 'string');
+  assert.equal(sheet.getRange(3, 1).getValue(), '12007');
+  assert.equal(sheet.getRange(2, 5).getValue(), '1');
+  assert.equal(owner.sheet('Roster').getLastRow(), 1);
+  const roomA = createHarness({ spreadsheetId: 'synthetic-runtime-room', activeEmail: 'teacher.runtime@mtmorrisschools.org', now: new Date('2026-09-10T11:50:00Z'), workbooks: books });
+  books.set(roomA.spreadsheet.getId(), roomA.spreadsheet);
+  roomA.call('ensureWorkbookReady_');
+  roomA.properties.setProperty('PIN_SALT', 'synthetic-runtime-salt');
+  for (const email of ['avery.north@students.mtmorrisschools.org', 'blake.okonkwo@students.mtmorrisschools.org']) {
+    roomA.sheet('Roster').appendRow([email, 'Synthetic Student', 'Period 1', '', true, false, '']);
+  }
+  roomA.newRequest();
+  const connect = roomA.call('teacherConnectSchoolDirectory', owned.ownedId, '', '', TEACHER_CONTRACT);
+  roomA.call('teacherConnectSchoolDirectory', owned.ownedId, 'USE SCHOOL DIRECTORY', connect.preview.revision, TEACHER_CONTRACT);
+  roomA.signOut(); roomA.newRequest();
+  const avery = roomA.call('identifyWithPin', '12007', 'runtime-avery');
+  const blake = roomA.call('identifyWithPin', '014286', 'runtime-blake');
+  assert.equal(roomA.call('identifyWithPin', '14286', 'runtime-blake-twin').student.key, blake.student.key);
+  const bump = owner.call('teacherBumpDirectoryCredentialGeneration', '12007', '', '', TEACHER_CONTRACT);
+  owner.call('teacherBumpDirectoryCredentialGeneration', '12007', 'BUMP CREDENTIAL GENERATION', bump.preview.revision, TEACHER_CONTRACT);
+  assert.equal(sheet.getRange(3, 1).getValue(), '12007');
+  roomA.newRequest();
+  assert.throws(() => roomA.call('readPinSession_', avery.pinToken), /changed|again|expired/i);
+  assert.equal(roomA.call('readPinSession_', blake.pinToken).email, 'blake.okonkwo@students.mtmorrisschools.org');
+});
+
 report();

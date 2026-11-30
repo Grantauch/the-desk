@@ -1389,7 +1389,7 @@
   color: #243f32;
   box-shadow: 4px 4px 0 #07151280;
 }
-.field-route-heading .field-eyebrow { color: #8b5f40; }
+.field-route-heading .field-eyebrow { color: #765036; }
 .field-route-heading p:last-child { color: #415a4b; }
 .field-route-actions button {
   border: 1px solid #b8a88c;
@@ -1442,6 +1442,8 @@
 .field-panel .field-eyebrow,
 .field-panel .field-subhead,
 .field-panel .field-slot-number { color: #855c3c; }
+.field-atlas-heading .field-eyebrow { color: #765036; }
+.field-expand-readout > div > .field-subhead { color: #cbb292; }
 .field-panel-heading h2 { color: #203e32; font-weight: 620; }
 .field-panel-heading > svg { color: #806b4a; }
 .field-panel-description { color: #526554; font-size: .8rem; }
@@ -1624,8 +1626,8 @@
     background: #e6dac0;
     color: #244436;
   }
-  .field-mobile-pane-status .field-eyebrow { color: #806247; }
-  .field-mobile-pane-status small { color: #566b59; }
+  .field-mobile-pane-status .field-eyebrow { color: #6a5037; }
+  .field-mobile-pane-status small { color: #435744; }
   .field-route-actions button[data-current="true"] {
     border-color: #936e45;
     border-bottom-color: #6d5137;

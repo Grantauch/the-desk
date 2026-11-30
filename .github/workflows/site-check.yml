@@ -20,7 +20,7 @@ jobs:
     # Keep all gates, including 600 balance games and the five-real-minute town
     # observation. The full suite exceeded 30 minutes in run 39816669934.
     # Run 43068266893 reached 45 minutes in the final browser suite.
-    timeout-minutes: 55
+    timeout-minutes: 65
     steps:
       - name: Check out the site
         uses: actions/checkout@v7
@@ -41,6 +41,9 @@ jobs:
 
       - name: Install locked dependencies
         run: npm ci --include=dev
+
+      - name: Verify ICEBREAK physics, gameplay and progression
+        run: npm run icebreak:test
 
       - name: Report dependency advisories
         run: npm run security:audit:report
@@ -130,6 +133,10 @@ jobs:
             npx playwright install-deps chromium
             check_launch
           fi
+
+      - name: Exercise ICEBREAK WebGL, Canvas, touch layouts and game progression
+        if: steps.browser.outputs.needed == 'true'
+        run: npm run icebreak:browser
 
       - name: Check changed StoryHub pages in a real browser
         if: steps.browser.outputs.needed == 'true' && steps.lane.outputs.mode == 'storyhub'
