@@ -1,0 +1,36 @@
+name: Breakaway Firefox candidate proof
+on:
+  push:
+    branches: [dot/breakaway-firefox-proof-234]
+permissions:
+  contents: read
+jobs:
+  firefox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npx --no-install playwright install --with-deps firefox
+      - name: Exercise pinned solo candidate in Firefox
+        env:
+          BREAKAWAY_PLAYWRIGHT_MODULE: ${{ github.workspace }}/node_modules/playwright
+        run: |
+          dir=development/breakaway/releases/2026-11-27-v4.8.9
+          echo 'd8bcdbdc51b851af90f47388d5d815a846c7052f58fc38ae0cbd44163b287996  '${dir}'/index.html' | sha256sum --check
+          test "$(git diff --name-only ab9aed8b29bc3f491ee72b2b721c1644d06a56c3 HEAD)" = '.github/workflows/breakaway-firefox-proof.yml'
+          python3 - <<'PY'
+          from pathlib import Path
+          src=Path("development/breakaway/releases/2026-11-27-v4.8.9/tests/qa-natural-replay-accessibility.cjs")
+          code=src.read_text()
+          assert code.count("const {chromium}=require(")==1
+          dst=src.with_name("qa-firefox-transient.cjs")
+          dst.write_text(code.replace("const {chromium}=require(","const {firefox:chromium}=require(",1))
+          PY
+          node "$dir/tests/qa-firefox-transient.cjs"
