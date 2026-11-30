@@ -56,6 +56,13 @@ button:focus-visible,select:focus-visible,.seats summary:focus-visible{outline:3
 .guide summary{cursor:pointer;font-size:10px;letter-spacing:1px;font-weight:900;color:#b6e5f3}
 .guide p{margin:8px 0 0!important;text-align:left!important;max-width:none!important;font-size:12px!important;line-height:1.5!important}
 
+/* Solo skater switch moves one existing input. It adds no force to a body or the puck. */
+.prompt{max-width:calc(100vw - 24px);white-space:normal;text-align:center;line-height:1.05}
+.actions .switch{grid-column:1/-1;width:100%;height:42px;min-height:42px;background:#174b62d9;border-color:#8de1f2c4;letter-spacing:1.1px}
+.actions .switch[hidden]{display:none!important}
+.guide .follow-option{display:flex;gap:9px;align-items:center;margin-top:9px;color:#c7ebf4;font-size:11px;font-weight:800;cursor:pointer}
+.guide .follow-option input{accent-color:#73e7fa;width:18px;height:18px;flex-shrink:0}
+
 /* Difficulty changes opponent decisions, never skating or puck physics. */
 .ai-level{display:flex;gap:9px;align-items:center;margin:12px 0 5px;padding:8px 10px;background:#0c2739;border:1px solid #78b5c65b;border-radius:8px}
 .ai-level label{font-size:10px;color:#bce8f2;font-weight:950;letter-spacing:1.5px;white-space:nowrap}
@@ -96,11 +103,11 @@ button:focus-visible,select:focus-visible,.seats summary:focus-visible{outline:3
 <canvas id="game" aria-label="Interactive 3D arcade ice hockey rink"></canvas>
 <div id="shell">
   <header class="topbar"><div class="brand"><div class="badge-mark"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><path d="M16 1 7 16h8l-3 13 13-18h-9l5-10Z" fill="#7ee9fc"/></svg></div><div><div class="brandname">ICE<b>BREAK</b></div><div class="eyebrow">THE FIRST SHIFT / PUBLIC BETA</div></div></div><div class="scorecard" role="status" aria-live="off"><div class="team"><div class="teamname home">GLACIERS</div><div class="score" id="homeScore">0</div></div><div class="clockzone"><div class="period" id="period">1ST PERIOD</div><div class="clock" id="clock">02:00</div></div><div class="team"><div class="teamname away">EMBERS</div><div class="score" id="awayScore">0</div></div></div><div class="rightTools"><button class="tool" id="viewBtn" type="button" aria-label="Switch to full-rink camera" aria-pressed="true" title="Camera: follow puck">◎</button><button class="tool" id="soundBtn" aria-label="Mute sound" aria-pressed="false" title="Mute sound">♪</button><button class="tool" id="pauseBtn" aria-label="Pause game" title="Pause">Ⅱ</button></div></header>
-  <div class="corner-info"><div class="hint"><span class="key">W A S D</span> Skate &nbsp; <span class="key">SHIFT</span> Burst<br/><span class="key">J</span> Pass &nbsp; <span class="key">K</span> Hold to shoot<br/><span class="key">L</span> Check on contact &nbsp; <span class="key">ESC</span> Pause</div></div>
+  <div class="corner-info"><div class="hint"><span class="key">W A S D</span> Skate &nbsp; <span class="key">SHIFT</span> Burst<br/><span class="key">J</span> Pass &nbsp; <span class="key">K</span> Hold to shoot<br/><span class="key">L</span> Check &nbsp; <span class="key">Q</span> Switch teammate<br/><span class="key">ESC</span> Pause &nbsp; <span class="key">R</span> Resume</div></div>
   <div class="status"><div class="tlabel" id="playerName">#09 · CENTER</div><div class="indicator" id="powerStatus">REGULAR · SCHOOL</div><div class="indicator" id="statusText">READY FOR THE DROP</div><div class="meter"><div id="energy"></div></div><div class="indicator" id="meterLabel">SKATING ENERGY</div></div>
   <div id="possessionReadout" class="possession-readout" hidden></div><div id="puckGuide" class="puck-guide" aria-live="off" hidden></div><div id="dailyTicker" class="daily-ticker" aria-live="off" hidden></div>
   <div id="prompt" class="prompt" aria-live="polite"></div><div id="momentLabel" class="moment-label" aria-live="polite"></div><div id="flash" class="flash"></div>
-  <div class="mobilecontrols" aria-label="Touch game controls"><div class="dpad"><span></span><button class="ctrl" data-key="w" aria-label="Skate up">▲</button><span></span><button class="ctrl" data-key="a" aria-label="Skate left">◀</button><span></span><button class="ctrl" data-key="d" aria-label="Skate right">▶</button><span></span><button class="ctrl" data-key="s" aria-label="Skate down">▼</button><span></span></div><div class="actions"><button class="ctrl" data-key="j">PASS</button><button class="ctrl shoot" data-key="k">SHOOT</button><button class="ctrl check" data-key="l">CHECK</button><button class="ctrl" data-key="shift">BURST</button></div></div>
+  <div class="mobilecontrols" aria-label="Touch game controls"><div class="dpad"><span></span><button class="ctrl" data-key="w" aria-label="Skate up">▲</button><span></span><button class="ctrl" data-key="a" aria-label="Skate left">◀</button><span></span><button class="ctrl" data-key="d" aria-label="Skate right">▶</button><span></span><button class="ctrl" data-key="s" aria-label="Skate down">▼</button><span></span></div><div class="actions"><button class="ctrl" data-key="j">PASS</button><button class="ctrl shoot" data-key="k">SHOOT</button><button class="ctrl check" data-key="l">CHECK</button><button class="ctrl" data-key="shift">BURST</button><button class="ctrl switch" id="touchSwitch" type="button" data-key="q" aria-label="Switch to another skater, solo mode only">SWITCH SKATER</button></div></div>
   <div class="trailtag">FIRST SHIFT · ORIGINAL TEAMS · 3 RINKS · 2 MODES</div>
   <div class="overlay" id="overlay">
     <section class="panel">
@@ -121,8 +128,8 @@ button:focus-visible,select:focus-visible,.seats summary:focus-visible{outline:3
         <div class="ai-level"><label for="difficultySelect">02 / OPPONENT AI</label><select id="difficultySelect" aria-label="Opponent AI difficulty"><option value="rookie">ROOKIE · Learn the game</option><option value="standard" selected>STANDARD · Balanced</option><option value="veteran">VETERAN · Sharp reads</option></select><small>Same skating, contact and puck physics</small></div>
         <div class="setup-head">03 / SELECT RINK <em>IDENTICAL ICE PHYSICS</em></div>
         <div class="rinks" role="group" aria-label="Rink"><button class="rink-card selected school" data-rink="school" aria-pressed="true"><span class="rink-art"><i></i></span><strong>SCHOOL</strong><small>Friday night lights</small></button><button class="rink-card park" data-rink="park" aria-pressed="false"><span class="rink-art"><i></i></span><strong>PARK</strong><small>Open-air winter</small></button><button class="rink-card mars" data-rink="mars" aria-pressed="false"><span class="rink-art"><i></i></span><strong>MARS</strong><small>Red planet arena</small></button></div>
-        <details class="seats"><summary>04 / PLAYER SEATS <span id="seatCount">1 HUMAN · 7 AI</span></summary><p>Each team has exactly one center, one wing, one defender and one goalie. Assign a unique input to any seat; unassigned seats are AI. Up to eight local gamepads are supported. Online multiplayer is not yet available.</p><div id="seatGrid" class="seat-grid"></div><div class="controls-note"><b>Keyboard 1:</b> WASD · J pass · K shoot · L check · Shift burst<br><b>Keyboard 2:</b> arrows · N pass · M shoot · , check · Enter burst<br><b>Gamepads:</b> left stick · A pass · X shoot · B check · RT burst</div></details>
-      <details class="guide"><summary>HOW TO PLAY · SKATING, PASSING AND CHECKING</summary><p>Build speed, glide and brake into sharp turns. Pass to the highlighted open teammate. After a completed pass, watch for a gold GIVE & GO ring and return the puck to the open runner. Hold SHOOT as an incoming pass reaches your blade for a one-timer, or shoot immediately after receiving for a one-touch finish. Missed checks cost energy and balance. Get in front of the puck carrier and stay on him to poke the puck loose.</p></details>
+        <details class="seats"><summary>04 / PLAYER SEATS <span id="seatCount">1 HUMAN · 7 AI</span></summary><p>Each team has exactly one center, one wing, one defender and one goalie. Assign a unique input to any seat; unassigned seats are AI. Up to eight local gamepads are supported. Online multiplayer is not yet available.</p><div id="seatGrid" class="seat-grid"></div><div class="controls-note"><b>Keyboard 1:</b> WASD · J pass · K shoot · L check · Q switch · Shift burst<br><b>Keyboard 2:</b> arrows · N pass · M shoot · , check · . switch · Enter burst<br><b>Gamepads:</b> left stick · A pass · X shoot · B check · Y switch · RT burst</div></details>
+      <details class="guide"><summary>HOW TO PLAY · SKATING, PASSING AND CHECKING</summary><p>Build speed, glide and brake into sharp turns. Pass to the highlighted open teammate. After a completed pass, watch for a gold GIVE & GO ring and return the puck to the open runner. Hold SHOOT as an incoming pass reaches your blade for a one-timer, or shoot immediately after receiving for a one-touch finish. Missed checks cost energy and balance. Get in front of the puck carrier and stay on him to poke the puck loose. In solo play, switch to a nearby teammate with Q, . or gamepad Y; you can also follow a completed pass to the receiver. A player carrying the puck must pass or shoot before switching.</p><label class="follow-option"><input type="checkbox" id="autoFollowToggle" checked> Automatically control the teammate who receives your completed pass (solo only)</label></details>
         <section id="shiftBook" class="shiftbook" aria-label="Daily challenge and personal records">
           <div class="shiftbook-head">SHIFT BOOK <small>Solo vs AI · This device only</small></div>
           <strong id="dailyChallengeName">TODAY'S CHALLENGE</strong>
@@ -131,7 +138,7 @@ button:focus-visible,select:focus-visible,.seats summary:focus-visible{outline:3
         </section>
       </div>
       <button class="primary" id="playBtn">DROP THE PUCK →</button>
-      <small id="overlayFooter">GAMEPAD SUPPORTED · LOCAL PLAY · NETWORK PLAY IN A LATER BATCH</small>
+      <button id="online-open" type="button" hidden>Play online beta</button><small id="overlayFooter">GAMEPAD SUPPORTED · LOCAL PLAY · NETWORK PLAY IN A LATER BATCH</small>
     </section>
   </div>
 </div>
@@ -183,8 +190,8 @@ function aiLevelFor(p){
 const inputLabel=device=>device==='kb1'?'K1':device==='kb2'?'K2':device.startsWith('pad')?'P'+(Number(device.slice(3))+1):'AI';
 const stickPoint=p=>{const side=STICK.side+p.puckWobble;return {x:p.x+Math.cos(p.facing)*STICK.forward-Math.sin(p.facing)*side,z:p.z+Math.sin(p.facing)*STICK.forward+Math.cos(p.facing)*side}};
 const ROLES=['CENTER','WING','DEFENDER','GOALIE'];
-const config={mode:'regular',difficulty:'standard',rink:'school',seats:['kb1','ai','ai','ai','ai','ai','ai','ai']};let followCamera=true;
-const inputState=new Map(),lastInputButtons=new Map();let powerItems=[],powerSpawn=6,activeHumans=1;
+const config={mode:'regular',difficulty:'standard',autoFollow:true,rink:'school',seats:['kb1','ai','ai','ai','ai','ai','ai','ai']};let followCamera=true;
+const inputState=new Map(),lastInputButtons=new Map(),lastSwitchButtons=new Map(),lastPauseButtons=new Map();let powerItems=[],powerSpawn=6,activeHumans=1;
 const activeInputs=()=>new Set(config.seats.filter(v=>v!=='ai'));
 const humanFor=key=>players.find(p=>p.device===key);
 function updateSeatCount(){
@@ -194,10 +201,13 @@ function updateSeatCount(){
  hud.difficulty.disabled=localVersus;
  hud.difficulty.value=localVersus?'standard':config.difficulty;
  hud.difficulty.title=localVersus?'Local multiplayer always uses balanced Standard AI for both teams.':'Change AI decisions for the opposing team only. Skating and physics stay equal.';
+ const switchTouch=$('touchSwitch');
+ switchTouch.hidden=!(activeHumans===1&&config.seats.findIndex(v=>v!=='ai')%4!==3);
  document.body?.classList?.toggle('no-touch-seat',!config.seats.includes('kb1'));
  syncViewButton();
 }
 function setupLobby(){
+ $('autoFollowToggle').addEventListener('change',e=>{config.autoFollow=!!e.target.checked});
  hud.difficulty.value=config.difficulty;hud.difficulty.addEventListener('change',()=>{if(AI_LEVELS[hud.difficulty.value])config.difficulty=hud.difficulty.value;renderShiftBook()});
  const options=[['ai','AI'],['kb1','Keyboard 1'],['kb2','Keyboard 2'],...Array.from({length:8},(_,i)=>['pad'+i,'Gamepad '+(i+1)])];
  for(let team=0;team<2;team++){
@@ -423,11 +433,11 @@ function renderFinalReport(){
 const keys=new Set(), blue=()=>players.filter(p=>p.team===0&&!p.goalie), red=()=>players.filter(p=>p.team===1&&!p.goalie), dist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z), nearest=(list,t)=>list.reduce((best,p)=>!best||dist(p,t)<dist(best,t)?p:best,null);
 function makeTeams(){players=[makePlayer(0,0,-8,0),makePlayer(0,1,-13,-6),makePlayer(0,2,-19,6),makePlayer(1,0,8,0),makePlayer(1,1,13,6),makePlayer(1,2,19,-6),makePlayer(0,3,-25.4,0,true),makePlayer(1,3,25.4,0,true)];for(let p of players)p.device=config.seats[p.team*4+p.id];control=humanFor('kb1')||players.find(p=>p.device!=='ai')||players[0]}
 function resetFaceoff(){for(let p of players){p.x=p.goalie?(p.team===0?-25.4:25.4):(p.team===0?-8-2*(p.id>0):8+2*(p.id>0));p.z=p.goalie?0:(p.id===1?(p.team===0?-6:6):p.id===2?(p.team===0?6:-6):0);p.vx=p.vz=p.stun=p.fallTime=p.fallSpan=p.receiveWait=p.skid=p.checkWindow=p.checkRecovery=p.brace=p.puckWobble=p.hitFlash=p.impactTime=p.impactSpan=p.impactPower=p.impactX=p.impactZ=p.impactTier=0;p.balance=1;p.impactDir=p.fallSide=1;p.impactLevel=p.standPose=p.bracePose=0;p.checkConnected=false;p.has=false;p.shotCharge=p.oneTimerBuffer=p.receiveWindow=p.oneTimerFlash=p.saveFlash=0;p.saveSide=0;p.saveKind='';p.carryTime=0;p.aiPlanTime=0;p.aiTarget=null;p.cutTime=p.comboCooldown=0;p.cutReceiver=null;p.facing=p.team===0?0:Math.PI}control=humanFor('kb1')||players.find(p=>p.device!=='ai')||players[0];puck={x:0,z:0,vx:0,vz:0,owner:null,lock:0,passFrom:null,passTarget:null};trail=[];replayHistory=[];replayFrames=[];replaySample=0;replayElapsed=0;hud.moment.classList.remove('show');dropDelay=1.35;prompt('FACE OFF',1.15)}
-function fullReset(){makeTeams();score=[0,0];matchStats=newMatchStats();hud.report.hidden=true;timeLeft=120;period=1;goalDelay=injuryTime=0;injured=null;particles=[];powerItems=[];powerSpawn=5;accumulator=0;lastShot=null;goalMoment=null;inputState.clear();lastInputButtons.clear();phase='playing';paused=false;resetFaceoff();updateHUD();renderShiftBook()}
+function fullReset(){makeTeams();score=[0,0];matchStats=newMatchStats();hud.report.hidden=true;timeLeft=120;period=1;goalDelay=injuryTime=0;injured=null;particles=[];powerItems=[];powerSpawn=5;accumulator=0;lastShot=null;goalMoment=null;inputState.clear();lastInputButtons.clear();lastSwitchButtons.clear();lastPauseButtons.clear();phase='playing';paused=false;resetFaceoff();updateHUD();renderShiftBook()}
 function prompt(text,secs=1.2,orange=false){hud.prompt.textContent=text;hud.prompt.className='prompt show'+(orange?' orange':'');msgTimer=secs}function updatePrompt(dt){if(msgTimer>0){msgTimer-=dt;if(msgTimer<=0)hud.prompt.classList.remove('show')}}
 function showOverlay(title,desc,button,mode){hud.title.innerHTML=title;hud.desc.textContent=desc;hud.play.textContent=button;hud.mode.textContent=mode;hud.setup.hidden=phase!=='menu';hud.report.hidden=phase!=='finished';hud.changeSetup.hidden=phase!=='finished';hud.footer.hidden=phase==='injury';hud.overlay.removeAttribute('aria-hidden');hud.overlay.classList.remove('hidden');if(phase==='finished'||phase==='menu')hud.overlay.querySelector?.('.panel')?.scrollTo?.({top:0})}
 function hideOverlay(){hud.overlay.classList.add('hidden');hud.overlay.setAttribute('aria-hidden','true')}
-function start(){if(phase==='injury'){endInjury();return}if(phase==='menu'||phase==='finished')fullReset();else paused=false;const btn=$('pauseBtn');btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause game');btn.title='Pause game';hideOverlay();audioInit()}
+function start(){if(phase==='injury'){endInjury();return}if(phase==='menu'||phase==='finished')fullReset();else resume();const btn=$('pauseBtn');btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause game');btn.title='Pause game';hideOverlay();audioInit()}
 // Mix the clock into the seed on a real Play press so every game plays out
 // differently. Tests call start() directly and keep their fixed seeds.
 hud.play.addEventListener('click',()=>{seed=(seed^Date.now())>>>0||48171;start()});
@@ -437,8 +447,10 @@ hud.changeSetup.addEventListener('click',()=>{
  showOverlay('ICE<span>BREAK</span>','Choose your rink, rules and local player seats.','DROP THE PUCK →','FIRST SHIFT · 4 ON 4 · EIGHT FIXED ROLES');
  renderShiftBook();updateDailyTicker();
 });
-function togglePause(){if(phase==='menu'||phase==='finished'||phase==='injury')return;paused=!paused;const btn=$('pauseBtn');btn.textContent=paused?'▶':'Ⅱ';btn.setAttribute('aria-label',paused?'Resume game':'Pause game');btn.title=paused?'Resume game':'Pause game';if(paused){showOverlay('PAUSED','Catch your breath. The ice is right where you left it.','RESUME SHIFT →','TIMEOUT')}else hideOverlay()}
-$('pauseBtn').addEventListener('click',togglePause);
+function releaseHeldInput(){inputState.clear();lastInputButtons.clear();lastSwitchButtons.clear();for(const p of players){p.shotCharge=0;p.oneTimerBuffer=0}}
+function pause(){if(paused||phase==='menu'||phase==='finished'||phase==='injury')return;paused=true;releaseHeldInput();showOverlay('PAUSED','Catch your breath. The ice is right where you left it.','RESUME SHIFT →','TIMEOUT')}
+function resume(){if(!paused||phase==='menu'||phase==='finished'||phase==='injury')return;paused=false;releaseHeldInput();const btn=$('pauseBtn');btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause game');btn.title='Pause game';hideOverlay()}
+$('pauseBtn').addEventListener('click',pause);
 function syncSoundButton(){const button=$('soundBtn');button.textContent=sfxEnabled?'♪':'×';button.title=sfxEnabled?'Mute sound':'Unmute sound';button.setAttribute('aria-label',button.title);button.setAttribute('aria-pressed',String(!sfxEnabled))}
 try{sfxEnabled=localStorage.getItem('icebreak:muted')!=='1'}catch{}syncSoundButton();
 $('soundBtn').addEventListener('click',()=>{sfxEnabled=!sfxEnabled;syncSoundButton();try{localStorage.setItem('icebreak:muted',sfxEnabled?'0':'1')}catch{}if(sfxEnabled)audioInit()});
@@ -486,7 +498,24 @@ function giveGoTarget(p,carrier,enemies){
  options.sort((a,b)=>b.score-a.score);return options[0];
 }
 function requestOneTimer(p){if(!p||p.goalie||p.has||p.stun>0||p.fallTime>0||puck.passTarget!==p||puck.passFrom?.team!==p.team||dist(p,puck)>ONE_TIMER.catchReach)return false;p.oneTimerBuffer=ONE_TIMER.buffer;if(p.device!=='ai')prompt('ONE-TIMER READY',.34);return true}
-function switchPlayer(){let choices=blue();let order=choices.filter(p=>p!==control).sort((a,b)=>dist(a,puck)-dist(b,puck));if(order.length){control=order[0];prompt('PLAYER SWITCH',.38)}}
+function switchPlayer(device,target=null,follow=false){
+ // Move one existing local input. Never teleport a skater or shove the puck.
+ // Two-human matches and a human goalie keep the seats the player assigned.
+ if(phase!=='playing'||paused||dropDelay>0||!matchStats?.solo||matchStats.humanDevice!==device)return false;
+ const current=humanFor(device);
+ if(!current||current.goalie||current.has)return false;
+ const choices=players.filter(p=>p.team===current.team&&!p.goalie&&p!==current&&p.device==='ai'&&p.stun<=0&&p.fallTime<=0);
+ const next=target?(choices.includes(target)?target:null):choices.sort((a,b)=>Number(b.has)-Number(a.has)||dist(a,puck)-dist(b,puck)||a.id-b.id)[0];
+ if(!next)return false;
+ current.device='ai';current.shotCharge=0;current.oneTimerBuffer=0;
+ next.device=device;next.shotCharge=0;
+ control=next;
+ possessionHUD();
+ const input=inputFor(device);input.pass=false;input.shoot=false;input.check=false;
+ updateHUD();
+ prompt((follow?'PASS':'SWITCH')+' · #'+next.number,.66);
+ return true;
+}
 function beginCheck(p){
  if(phase!=='playing'||paused||dropDelay>0||p.goalie||p.has||p.check>0||p.stun>0)return false;
  if(p.energy<CHECK.minEnergy){if(p.device!=='ai')prompt('LOW ENERGY',.48);return false}
@@ -631,7 +660,7 @@ function recordMoment(dt){
 }
 function spray(x,z,col,n){for(let i=0;i<n;i++){let a=rnd()*6.283,sp=1+rnd()*9;particles.push({x,z,y:.2,vx:Math.cos(a)*sp,vz:Math.sin(a)*sp,vy:1+rnd()*4,life:.35+rnd()*.65,c:col,r:.035+rnd()*.07})}}
 function updateHUD(){hud.home.textContent=score[0];hud.away.textContent=score[1];let s=Math.max(0,Math.ceil(timeLeft));hud.clock.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');hud.period.textContent=(config.mode==='powerups'?'POWERUPS':'REGULAR')+' · '+config.rink.toUpperCase();hud.power.textContent=control?.powerTime>0?(control.power.toUpperCase()+' · '+control.powerTime.toFixed(0)+'S'):(activeHumans+' HUMAN'+(activeHumans!==1?'S':'')+' · '+config.rink.toUpperCase());if(control){hud.name.textContent='#'+String(control.number).padStart(2,'0')+' · '+control.name;hud.energy.style.width=(100*control.energy).toFixed(0)+'%';let charging=control.has&&inputFor(control.device).shoot;hud.status.textContent=charging?'WINDING UP SLAPSHOT':control.oneTimerBuffer>0?'TIME YOUR SHOT · ONE-TIMER':control.receiveWindow>0&&control.has?(players.some(q=>q.cutReceiver===control&&q.cutTime>0)?'ONE-TOUCH · GIVE & GO':'ONE-TOUCH WINDOW'):control.has&&players.some(q=>q.cutReceiver===control&&q.cutTime>0)?'GIVE & GO · PASS TO RUNNER':control.has?'YOU HAVE THE PUCK':control.fallTime>0?'DOWN · GETTING UP':control.standPose>0?'BACK ON YOUR SKATES':control.hitFlash>0?'STAGGERED · REGAIN BALANCE':control.checkWindow>0?'COMMITTED TO CHECK':control.checkRecovery>0&&!control.checkConnected?'MISSED CHECK · RECOVERING':control.balance<.62?'OFF BALANCE · SET YOUR EDGES':puck.owner?.team===1?'DEFEND YOUR ZONE':'FIND OPEN ICE';hud.meterLabel.textContent=charging?'SHOT POWER':'SKATING ENERGY';if(charging)hud.energy.style.width=(100*clamp(control.shotCharge/1.5,0,1)).toFixed(0)+'%'}updateDailyTicker()}
-const keyboardMapping={w:['kb1','up'],s:['kb1','down'],a:['kb1','left'],d:['kb1','right'],shift:['kb1','burst'],j:['kb1','pass'],k:['kb1','shoot'],l:['kb1','check'],arrowup:['kb2','up'],arrowdown:['kb2','down'],arrowleft:['kb2','left'],arrowright:['kb2','right'],enter:['kb2','burst'],n:['kb2','pass'],m:['kb2','shoot'],',':['kb2','check']};
+const keyboardMapping={q:['kb1','switch'],'.':['kb2','switch'],w:['kb1','up'],s:['kb1','down'],a:['kb1','left'],d:['kb1','right'],shift:['kb1','burst'],j:['kb1','pass'],k:['kb1','shoot'],l:['kb1','check'],arrowup:['kb2','up'],arrowdown:['kb2','down'],arrowleft:['kb2','left'],arrowright:['kb2','right'],enter:['kb2','burst'],n:['kb2','pass'],m:['kb2','shoot'],',':['kb2','check']};
 function inputFor(device){if(!inputState.has(device))inputState.set(device,{up:false,down:false,left:false,right:false,burst:false,pass:false,shoot:false,check:false,axisX:0,axisY:0});return inputState.get(device)}
 // Screen-up is attack-north (+world x), screen-right is +world z.
 // Transform keyboard, touch and gamepad axes in exactly the same place so that
@@ -643,14 +672,14 @@ function action(p,key,down){if(!p)return;const input=inputFor(p.device);if(input
  if(key==='check'&&down)beginCheck(p);
  if(key==='shoot'){if(down){p.shotCharge=0;if(p.has&&p.receiveWindow>0&&!p.goalie){shot(p,ONE_TIMER.baseCharge,true);if(p.device!=='ai')prompt('ONE-TIMER!',.55)}else if(!p.has)requestOneTimer(p)}else if(p.goalie)goalieClear(p);else if(p.has)shot(p,clamp(p.shotCharge/1.5,0,1));else p.oneTimerBuffer=0}
 }
-function inputKey(key,down,repeat=false){key=key.toLowerCase();if(key==='escape'||key===' '){if(down&&!repeat)togglePause();return}const mapping=keyboardMapping[key];if(!mapping)return;const [device,act]=mapping,p=humanFor(device),input=inputFor(device);if(['pass','shoot','check'].includes(act))action(p,act,down);else input[act]=down;}
+function inputKey(key,down,repeat=false){key=key.toLowerCase();if(key==='escape'||key===' '){if(down&&!repeat)pause();return}if(key==='r'){if(down&&!repeat)resume();return}const mapping=keyboardMapping[key];if(!mapping)return;const [device,act]=mapping,p=humanFor(device),input=inputFor(device);if(act==='switch'){if(down&&!repeat)switchPlayer(device);return}if(['pass','shoot','check'].includes(act))action(p,act,down);else input[act]=down;}
 window.addEventListener('keydown',e=>{
  const key=e.key.toLowerCase();
  if(phase==='injury'&&(key==='enter'||key===' ')){e.preventDefault();if(!e.repeat)endInjury();return}
- if(e.target?.closest?.('select,button,input,textarea')&&(phase==='menu'||paused||phase==='finished'))return;
- if(keyboardMapping[key]||key==='escape'||key===' '){e.preventDefault();inputKey(key,true,e.repeat)}
+ if(e.target?.closest?.('select,button,input,textarea')&&(phase==='menu'||paused||phase==='finished')&&!(paused&&key==='r'))return;
+ if(keyboardMapping[key]||key==='escape'||key===' '||key==='r'){e.preventDefault();inputKey(key,true,e.repeat)}
 });
-window.addEventListener('keyup',e=>inputKey(e.key,false));window.addEventListener('blur',()=>{inputState.clear();lastInputButtons.clear();if(phase==='playing'&&!paused)togglePause()});
+window.addEventListener('keyup',e=>inputKey(e.key,false));window.addEventListener('blur',()=>{inputState.clear();lastInputButtons.clear();lastSwitchButtons.clear();if(phase==='playing'&&!paused)pause()});
 for(let el of document.querySelectorAll('[data-key]')){let key=el.dataset.key,pointer=null;el.addEventListener('pointerdown',e=>{if(pointer!==null||e.button>0)return;e.preventDefault();pointer=e.pointerId;el.setPointerCapture(pointer);inputKey(key,true);el.classList.add('pressed')});for(let event of ['pointerup','pointercancel','lostpointercapture'])el.addEventListener(event,e=>{if(e.pointerId!==pointer)return;e.preventDefault();pointer=null;if(event!=='pointerup'){const [device,act]=keyboardMapping[key];inputFor(device)[act]=false;const p=humanFor(device);if(p&&act==='shoot')p.shotCharge=0}else inputKey(key,false);el.classList.remove('pressed')})}
 function pollGamepads(){
  if(!navigator.getGamepads)return;
@@ -660,14 +689,24 @@ function pollGamepads(){
   const inp=inputFor(device);
   if(!pad){
    Object.assign(inp,{axisX:0,axisY:0,burst:false,shoot:false,pass:false,check:false});
-   p.shotCharge=0;lastInputButtons.delete(device);continue;
+   p.shotCharge=0;lastInputButtons.delete(device);lastSwitchButtons.delete(device);lastPauseButtons.delete(device);continue;
   }
+  const switching=!!pad.buttons[3]?.pressed,wasSwitching=lastSwitchButtons.get(device)||false;
+  lastSwitchButtons.set(device,switching);
+  const switched=switching&&!wasSwitching&&switchPlayer(device);
+  const active=switched?humanFor(device):p;
   const confirm=!!pad.buttons[0]?.pressed,previous=lastInputButtons.get(device);
   lastInputButtons.set(device,confirm);
   if(phase==='injury'&&confirm&&previous===false)endInjury();
   const x=pad.axes[0]||0,y=pad.axes[1]||0,m=Math.hypot(x,y),strength=clamp((m-.16)/.84,0,1);
   inp.axisX=m?x/m*strength:0;inp.axisY=m?y/m*strength:0;inp.burst=!!(pad.buttons[7]?.pressed||pad.buttons[5]?.pressed);
-  for(const [name,index] of [['pass',0],['shoot',2],['check',1]])action(p,name,!!pad.buttons[index]?.pressed);
+  for(const [name,index] of [['pass',0],['shoot',2],['check',1]]){
+   if(switched){inp[name]=!!pad.buttons[index]?.pressed;continue}
+   action(active,name,!!pad.buttons[index]?.pressed);
+  }
+  const pausing=!!pad.buttons[9]?.pressed,wasPausing=lastPauseButtons.get(device)||false;
+  lastPauseButtons.set(device,pausing);
+  if(pausing&&!wasPausing)pause();
  }
 }
 
@@ -986,6 +1025,9 @@ function puckPhysics(dt){
   receiver.shootWait=.25;receiver.shotCharge=0;receiver.receiveWindow=intendedPass?ONE_TIMER.receiveWindow:0;
   receiver.cutTime=0;receiver.cutReceiver=null;
   if(passer&&!passer.goalie&&passer.comboCooldown<=0){passer.cutTime=COMBO.window;passer.cutReceiver=receiver}
+  // Follow only a real intended reception. Interceptions, saves and loose
+  // puck grabs never move the human to another skater.
+  if(passer&&config.autoFollow&&matchStats?.solo&&passer.device===matchStats.humanDevice&&receiver.device==='ai')switchPlayer(passer.device,receiver,true);
   sound('grab');
   if(fireOnCatch){receiver.oneTimerBuffer=0;shot(receiver,ONE_TIMER.baseCharge,true);prompt('ONE-TIMER!',.62)}
  }else{
@@ -1020,7 +1062,7 @@ function step(dt){
   else hud.mode.textContent='PLAY STOPPED · '+Math.ceil(injuryTime)+'S';
   return;
  }
- if(paused)return;
+ if(paused){pollGamepads();return}
  if(phase==='goal'){goalDelay-=dt;replayElapsed+=dt;if(replayElapsed>MOMENT.replayStart&&replayElapsed<MOMENT.replayEnd&&replayFrames.length>1){hud.moment.textContent='INSTANT REPLAY · '+(goalMoment.team===0?'GLACIERS':'EMBERS')+' GOAL'+goalMoment.shooter}else if(goalMoment){hud.moment.textContent=(goalMoment.team===0?'GLACIERS':'EMBERS')+' GOAL'+goalMoment.shooter}if(goalDelay<=0){hud.moment.classList.remove('show');phase='playing';if(timeLeft<=0)finish();else resetFaceoff()}return}
  if(phase!=='playing')return;
  if(dropDelay>0){dropDelay-=dt;
@@ -1233,6 +1275,329 @@ let lastHUD=0;function frame(ms){const t=ms/1000,dt=lastTime>=0?(ms-lastTime)/10
 makeTeams();resetFaceoff();phase='menu';renderShiftBook();updateDailyTicker();requestAnimationFrame(frame);
 window.__ICEBREAK_TEST__={getState:()=>({phase,paused,score:[...score],timeLeft,config:structuredClone(config),powerItems:powerItems.map(p=>p.id),puck:{x:puck.x,z:puck.z,vx:puck.vx,vz:puck.vz,owner:puck.owner?.team??null},players:players.map(p=>({team:p.team,role:p.name,device:p.device,x:p.x,z:p.z,has:p.has,goalie:p.goalie,power:p.power})),gl:!fallback2d,renderer:fallback2d?'canvas-2d':'webgl',view:'north-south',cameraFocus:camFocus,cameraFocusZ:camFocusZ,followCamera:followActive()}),start:()=>start(),step:dt=>{for(let i=0;i<Math.ceil(dt*90);i++)step(dt/Math.ceil(dt*90))},input:inputKey,goal,reset:fullReset,shoot:()=>shot(control,1),setMode:m=>{if(['regular','powerups'].includes(m))config.mode=m},setRink:r=>{if(['school','park','mars'].includes(r))config.rink=r},setSeat:(team,role,device)=>{const index=team*4+role;if(index<0||index>7)return false;if(device!=='ai')for(let i=0;i<8;i++)if(i!==index&&config.seats[i]===device)config.seats[i]='ai';config.seats[index]=device;updateSeatCount();return true},setPuck:(x,z,vx=0,vz=0)=>{puck.owner=null;players.forEach(p=>p.has=false);puck.x=x;puck.z=z;puck.vx=vx;puck.vz=vz;puck.passFrom=null;puck.passTarget=null;puck.lock=1},replay:()=>({frames:replayFrames.length,history:replayHistory.length,elapsed:replayElapsed,moment:goalMoment?{...goalMoment}:null}),touch:()=>({passTarget:puck.passTarget?.number??null,passFrom:puck.passFrom?.number??null,buffer:control.oneTimerBuffer,receiveWindow:control.receiveWindow,oneTimerFlash:control.oneTimerFlash,lastShot:lastShot?{...lastShot}:null}),physics:{fixedStep:1/90,friction:1.12,boardRestitution:.8}};
 })();
+</script>
+<style>
+#online-open{margin:7px auto;min-height:44px;color:#c2f3ff;border:1px solid #5cbad2;background:#102b41;border-radius:9px;padding:8px 18px}
+#online-room{width:min(94vw,640px);max-width:680px;max-height:94dvh;overflow:auto;margin:auto;border:1px solid #4b92ab;border-radius:16px;padding:clamp(12px,3vw,28px);color:#eefbff;background:linear-gradient(155deg,#112c44,#061524 75%);box-shadow:0 24px 70px #000a}
+#online-room::backdrop{background:#000a}
+#online-room h2{font-size:clamp(22px,5vw,33px);margin:4px 0;text-transform:uppercase;font-style:italic;letter-spacing:.04em}
+#online-room .ob-row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+#online-room p{line-height:1.3;margin:8px 0;color:#b9d5e2}
+#online-room label{display:grid;gap:5px;font-size:.9rem}
+#online-room button,#online-room input,#online-room select{min-height:44px;padding:7px 11px;border:1px solid #56798d;border-radius:7px;background:#0a1e30;color:#f4fcff}
+#online-room button:not(:disabled){cursor:pointer}
+#online-room button:disabled{opacity:.56}
+#online-room button[data-online-emphasis]{background:#80e5fc;color:#072230;border-color:#abedff;font-weight:850}
+#online-room :focus-visible,#online-open:focus-visible{outline:3px solid #ffd58f;outline-offset:2px}
+#online-room [hidden],#online-open[hidden]{display:none!important}
+#online-room .ob-fields{display:grid;grid-template-columns:1fr 1.2fr;gap:10px;margin:14px 0}
+#online-room .ob-fields input,#online-room .ob-fields select{width:100%}
+#ob-status,#ob-roster{margin:10px 0}
+#ob-roster{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;list-style:none;padding:0;font-size:.82rem}
+#ob-roster li{padding:5px 6px;border-left:2px solid #6bd5ff;background:#0c2335;overflow-wrap:anywhere}
+#ob-roster li:nth-child(n+5){border-color:#ff977a}
+#ob-room-code{letter-spacing:.14em;color:#80e5fc}
+#ob-rink{display:block;width:min(100%,320px);height:auto;max-height:56dvh;margin:8px auto;border-radius:12px;background:#e6f8ff}
+#ob-score{font-size:clamp(.78rem,3vw,1rem);font-weight:900;font-variant-numeric:tabular-nums}
+#ob-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;touch-action:none}
+#ob-controls button{touch-action:none;user-select:none;min-height:40px;padding:2px 6px}
+#ob-controls .ob-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+#ob-controls .ob-actions{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+#ob-controls .held{background:#92eeff;color:#04252e}
+</style>
+<dialog id="online-room" aria-labelledby="ob-title">
+  <header class="ob-row"><div><small>ICEBREAK / INTERNET PLAY</small><h2 id="ob-title">Online beta</h2></div><button id="ob-close" type="button">Back to local</button></header>
+  <p id="ob-status" role="status" aria-live="polite">Create a room or enter a friend's room code.</p>
+  <section id="ob-setup">
+    <p>Up to eight devices in one room. Share only the six-character room code. Empty seats use AI. Everyone must join before the host starts the match.</p>
+    <div class="ob-fields">
+      <label>Room code<input id="ob-code" type="text" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <label>Position<select id="ob-seat"></select></label>
+    </div>
+    <div class="ob-row"><button id="ob-create" data-online-emphasis type="button">Create room</button><button id="ob-join" type="button">Join room</button></div>
+  </section>
+  <section id="ob-lobby" hidden aria-label="Room seats">
+    <p>Share code: <strong id="ob-room-code"></strong>. Invite everyone before you start the match.</p>
+    <ol id="ob-roster" aria-label="Team readiness"></ol>
+    <div class="ob-row"><button id="ob-ready" type="button" aria-pressed="false">Ready</button><button id="ob-start" data-online-emphasis type="button" disabled>Start match</button></div>
+  </section>
+  <section id="ob-match" hidden aria-label="Online rink">
+    <div id="ob-score"></div>
+    <canvas id="ob-rink" width="400" height="596" role="img" aria-label="Online hockey rink; teams have four skaters each"></canvas>
+    <div id="ob-controls" aria-label="Online game controls">
+      <div class="ob-pad"><span></span><button type="button" data-ob-key="w" aria-label="Skate up">↑</button><span></span><button type="button" data-ob-key="a" aria-label="Skate left">←</button><button type="button" data-ob-key="s" aria-label="Skate down">↓</button><button type="button" data-ob-key="d" aria-label="Skate right">→</button></div>
+      <div class="ob-actions"><button type="button" data-ob-key="j" aria-label="Pass puck">Pass</button><button type="button" data-ob-key="k" aria-label="Shoot puck">Shoot</button><button type="button" data-ob-key="l" aria-label="Check skater">Check</button><button type="button" data-ob-key="shift" aria-label="Burst skate">Burst</button></div>
+    </div>
+    <p>Keyboard: WASD or arrows to skate; J pass, K shoot, L check, Shift burst. Back to local leaves your seat.</p>
+  </section>
+</dialog>
+
+<script type="module">
+// Isolated client session; no URL, storage, or browser event handlers at import time.
+function createSession({openSocket, onEvent, setTimer=setTimeout, clearTimer=clearTimeout}) {
+  let socket, timer, deadline, confirmed=false, generation=0, intent, seat, hello=false, stopped=true, seq=0, retries=0;
+  let lastTick=-1, lastEvent=-1;
+  function detach() {
+    ++generation;
+    if (timer !== undefined) clearTimer(timer);
+    timer=undefined;
+    if (deadline !== undefined) clearTimer(deadline);
+    deadline=undefined;confirmed=false;
+    const old=socket; socket=undefined; hello=false;
+    if (old) old.close();
+  }
+  const emit=(type,value)=>onEvent({type,value});
+  function send(frame) {
+    if (!hello || socket?.readyState!==1 || socket.bufferedAmount>16384) return false;
+    socket.send(JSON.stringify(frame));
+    return true;
+  }
+  function retry(replace) {
+    confirmed=false;
+    if (timer!==undefined || stopped) return;
+    if (!seat || retries===10) { stop(); emit('unavailable'); return; }
+    const backoff=Math.min(4000, 350 * 2 ** retries++);
+    emit('reconnecting', {attempt:retries});
+    timer=setTimer(()=>{
+      timer=undefined;
+      if (replace || socket?.readyState!==1) connect();
+      else if (!send({type:'resume',code:seat.code,token:seat.token})) retry(true);
+    },backoff);
+  }
+  function connect() {
+    detach();
+    const id=generation;
+    try { socket=openSocket(); } catch { retry(true); return; }
+    deadline=setTimer(()=>{if (id!==generation || confirmed) return;deadline=undefined;detach();retry(true);},10000);
+    socket.addEventListener('close',()=>{if (id===generation) {hello=false; retry(true);}});
+    socket.addEventListener('message',event=>{
+      if (id!==generation || stopped || typeof event.data!=='string' || event.data.length>262144) return;
+      let msg;
+      try {msg=JSON.parse(event.data);} catch {return;}
+      if (!msg || typeof msg!=='object') return;
+      if (msg.type==='hello' && !hello) {
+        if (msg.version!==1 || msg.maximumPlayers!==8) {stop();emit('incompatible');return;}
+        hello=true;
+        if (!send(seat ? {type:'resume',code:seat.code,token:seat.token} : intent)) retry(true);
+        return;
+      }
+      if (!hello) return;
+      if (msg.type==='error') {
+        if (msg.code==='SEAT_STILL_CONNECTED' && seat) retry(false);
+        else if (msg.code==='INVALID_RESUME') {stop();emit('expired');}
+        else emit('server-error',msg.code);
+        return;
+      }
+      if (msg.type==='seated' && msg.version===1 && /^[A-HJ-NP-Z2-9]{6}$/.test(msg.code) &&
+          Number.isInteger(msg.seat) && msg.seat>=0 && msg.seat<8 && /^[A-Za-z0-9_-]{32}$/.test(msg.token)) {
+        if (msg.seat!==intent.seat || (intent.type==='join' && msg.code!==intent.code) ||
+            (seat && (msg.code!==seat.code || msg.seat!==seat.seat))) return;
+        seat={code:msg.code,seat:msg.seat,token:msg.token};
+        if (timer!==undefined) clearTimer(timer); timer=undefined;
+        if (deadline!==undefined) clearTimer(deadline); deadline=undefined;
+        seq=0; retries=0; confirmed=true;
+        emit('seated',{code:msg.code,seat:msg.seat,resumed:msg.resumed===true});
+        return;
+      }
+      if (!seat || msg.code!==seat.code) return;
+      if (msg.type==='expired') {stop();emit('expired');return;}
+      if (msg.type!=='snapshot' || msg.version!==1 || !Number.isSafeInteger(msg.tick) ||
+          msg.tick<0 || msg.tick<lastTick || !Array.isArray(msg.players) || msg.players.length!==8) return;
+      const events=Array.isArray(msg.events)?msg.events.filter(e=>Number.isSafeInteger(e?.id)&&e.id>lastEvent):[];
+      if(events.length) lastEvent=events.reduce((a,e)=>Math.max(a,e.id),lastEvent);
+      const advancesWorld=msg.tick>lastTick;
+      lastTick=msg.tick;
+      emit('snapshot',{frame:{...msg,events},advancesWorld});
+    });
+  }
+  function stop(){stopped=true; detach(); intent=seat=undefined; lastTick=lastEvent=-1;seq=retries=0;}
+  return {
+    begin(request) {
+      if (!request || !['create','join'].includes(request.type) ||
+          !Number.isInteger(request.seat) || request.seat<0 || request.seat>7 ||
+          (request.type==='join' && !/^[A-HJ-NP-Z2-9]{6}$/.test(request.code))) return false;
+      if(request.type==='create' && ((request.mode!==undefined && !['regular','powerups'].includes(request.mode)) ||
+          (request.rink!==undefined && !['school','park','mars'].includes(request.rink)))) return false;
+      stop(); intent=request.type==='join'?{type:'join',code:request.code,seat:request.seat}:
+        {type:'create',seat:request.seat,mode:request.mode,rink:request.rink};
+      stopped=false; connect();return true;
+    },
+    stop,
+    ready(ready){return confirmed && send({type:'ready',ready:ready===true});},
+    start(){return confirmed && send({type:'start'});},
+    input(axes,buttons={}) {
+      if (!confirmed || !Array.isArray(axes) || axes.length!==2 || !axes.every(Number.isFinite)) return false;
+      return send({type:'input',seq:seq++,axes:axes.map(n=>Math.min(1,Math.max(-1,n))),
+        shoot:buttons.shoot===true,pass:buttons.pass===true,check:buttons.check===true,burst:buttons.burst===true});
+    }
+  };
+}
+
+/** One stream per socket; the caller must discard handlers from replaced sockets and reset on joining a new room. */
+function applySnapshot(current, frame, roomCode, localSeat) {
+  if (frame?.type !== 'snapshot' || frame.version !== 1 || frame.code !== roomCode ||
+      !Number.isSafeInteger(frame.tick) || frame.tick < 0 ||
+      !Array.isArray(frame.players) || frame.players.length !== 8 ||
+      (current && (current.code !== roomCode || frame.tick < current.tick))) return current;
+  const roster = Array.from({length:8}, (_, slot) => {
+    const p = frame.players.find(row => row?.slot === slot);
+    if (!p) return null;
+    const state = !p.claimed ? 'ai' : !p.connected ? 'reconnecting' : p.ready ? 'ready' : 'waiting';
+    return {slot, role:p.role, team:p.team, state};
+  });
+  if (roster.includes(null)) return current;
+  const isLobby = frame.phase === 'lobby';
+  const canStart = isLobby && frame.host === localSeat &&
+    roster[localSeat]?.state === 'ready' && roster.every(p => p.state === 'ai' || p.state === 'ready');
+  const reconnecting = roster.some(p => p.state === 'reconnecting');
+  const newWorld = !isLobby && (!current || current.phase === 'lobby' || frame.tick > current.tick);
+  return {code:roomCode,tick:frame.tick,host:frame.host,phase:frame.phase,mode:frame.mode,rink:frame.rink,roster,canStart,reconnecting,
+    status: isLobby && reconnecting ? 'A player lost their connection. Their seat is held briefly so they can rejoin.' :
+      isLobby && !canStart && localSeat === frame.host ? 'Waiting for players to mark Ready.' : '',
+    world:newWorld?frame:current?.world??null};
+}
+
+const endpoint=/*@@ICEBREAK_ENDPOINT@@*/ null;
+const by=id=>document.getElementById(id);
+const dialog=by('online-room');
+const trigger=by('online-open');
+if(endpoint) {
+ const u=new URL(endpoint);
+ const localFixture=(location.hostname==='127.0.0.1' || location.hostname==='localhost') &&
+  (u.hostname==='127.0.0.1' || u.hostname==='localhost') && u.protocol==='ws:';
+ if (u.protocol==='wss:' || localFixture) initialize(u.href);
+}
+function initialize(url){
+ const roles=['Center','Wing','Defender','Goalie'],teams=['Glaciers','Embers'];
+ const choose=by('ob-seat'),status=by('ob-status'),roster=by('ob-roster'),lobby=by('ob-lobby'),match=by('ob-match');
+ const controls=by('ob-controls'),entry=by('ob-setup'),canvas=by('ob-rink'),ctx=canvas.getContext('2d'),score=by('ob-score');
+ const keys=new Set(),pointers=new Map(),allowed=new Set(['w','a','s','d','j','k','l','shift']);
+ const arrow={arrowup:'w',arrowdown:'s',arrowleft:'a',arrowright:'d'};
+ let room,seat=-1,frame,prior,arrival=0,connected=false,ready=false,lastPhase='',stopAt=0,playFrame=0,sendTimer;
+ for(let i=0;i<8;i++)choose.add(new Option(teams[i>>2]+' · '+roles[i%4],String(i)));
+
+ function show(note){if(status.textContent!==note)status.textContent=note;}
+ function transmit(){
+  if(!connected||frame?.phase!=='playing')return;
+  const active=k=>keys.has(k)||[...pointers.values()].includes(k);
+  const x=Number(active('w'))-Number(active('s')),z=Number(active('d'))-Number(active('a')),n=Math.max(1,Math.hypot(x,z));
+  session.input([x/n,z/n],{pass:active('j'),shoot:active('k'),check:active('l'),burst:active('shift')});
+ }
+ function clearInput(){keys.clear();pointers.clear();for(const b of controls.querySelectorAll('.held'))b.classList.remove('held');transmit();}
+ function renderRoom(){
+  const s=applySnapshot(undefined,frame,room,seat);
+  if(!s)return;
+  const row=s.roster.map(({slot,state})=>{
+   const a=document.createElement('li');const name=teams[slot>>2]+' '+roles[slot%4];
+   const label={ai:'AI',reconnecting:'reconnecting',ready:'ready',waiting:'not ready'}[state];
+   a.textContent=name+' · '+label+(slot===seat?' (you)':'');return a;
+  });
+  const hash=row.map(el=>el.textContent).join('|');if(roster.dataset.roster!==hash){roster.replaceChildren(...row);roster.dataset.roster=hash;}
+  ready=s.roster[seat]?.state==='ready';by('ob-ready').textContent=ready?'Not ready':'Ready';
+  by('ob-ready').setAttribute('aria-pressed',String(ready));by('ob-ready').disabled=!connected;
+  by('ob-start').hidden=s.host!==seat;by('ob-start').disabled=!s.canStart||!connected;
+  if(connected)show(s.status||'Room open. Choose Ready when you are set.');
+ }
+ function roundCircle(x,y,r,fill,stroke,line=2){
+  ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);
+  if(fill){ctx.fillStyle=fill;ctx.fill();}
+  if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=line;ctx.stroke();}
+ }
+ const paintPoint=(x,z)=>[200+z*14,298-x*9.6];
+ function draw(t){
+  playFrame=0;
+  if(!dialog.open||match.hidden||!frame?.puck||!ctx)return;
+  const q=(x)=>Number.isFinite(x)?x:0,alpha=Math.min(1,Math.max(0,(t-arrival)/50));
+  const sample=(a,b)=>a&&b?[q(a.x)+(q(b.x)-q(a.x))*alpha,q(a.z)+(q(b.z)-q(a.z))*alpha]:[q(b.x),q(b.z)];
+  ctx.clearRect(0,0,400,596);const ice=ctx.createLinearGradient(0,0,400,596);ice.addColorStop(0,'#e9fbff');ice.addColorStop(1,'#bde0ef');
+  ctx.fillStyle=ice;ctx.lineWidth=8;ctx.strokeStyle='#194a67';ctx.beginPath();ctx.roundRect(20,18,360,560,48);ctx.fill();ctx.stroke();
+  for(const [y,color] of [[198,'#3591c2'],[298,'#d35b63'],[398,'#3591c2']]){
+   ctx.strokeStyle=color;ctx.lineWidth=y===298?4:3;ctx.beginPath();ctx.moveTo(25,y);ctx.lineTo(375,y);ctx.stroke();
+  }
+  roundCircle(200,298,45,null,'#3b8cbc');roundCircle(200,298,5,'#bd5360');
+  for(const y of [148,448])for(const x of [115,285]){roundCircle(x,y,25,null,'#bc6570');roundCircle(x,y,3,'#bc6570');}
+  ctx.strokeStyle='#bb4d55';ctx.lineWidth=4;ctx.strokeRect(164,33,72,24);ctx.strokeRect(164,539,72,24);
+  for(const item of frame.powerItems??[]){const [x,y]=paintPoint(q(item.x),q(item.z));roundCircle(x,y,7,'#ffbf24','#725311',2);}
+  for(const p of frame.players){
+   const [x,y]=paintPoint(...sample(prior?.players.find(a=>a.slot===p.slot),p));
+   ctx.strokeStyle=p.team?'#861e27':'#0c436b';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x,y);
+   ctx.lineTo(x+Math.sin(q(p.facing))*19,y-Math.cos(q(p.facing))*19);ctx.stroke();
+   roundCircle(x,y,p.down>0?8:12,p.team?'#ba343c':'#146aa4',p.slot===seat?'#fdbf23':'#f2feff',p.slot===seat?4:2);
+   ctx.fillStyle='#fff';ctx.textAlign='center';ctx.font='bold 11px system-ui';ctx.fillText(roles[p.slot%4][0],x,y+4);
+  }
+  const [px,py]=paintPoint(...sample(prior?.puck,frame.puck)); roundCircle(px,py,5,'#071c27','#fff',1);
+  if(frame.dropTime>0){
+   ctx.fillStyle='#07354eec';ctx.fillRect(117,274,166,49);ctx.fillStyle='#fff';ctx.textAlign='center';
+   ctx.font='bold 19px system-ui';ctx.fillText('Puck drops in '+Math.ceil(frame.dropTime),200,305);
+  }
+  if(t-arrival<100)playFrame=requestAnimationFrame(draw);
+ }
+ function refresh(snapshot,advances){
+  if(snapshot.phase==='lobby'){
+   frame=snapshot;match.hidden=true;lobby.hidden=false;renderRoom();return;
+  }
+  lobby.hidden=true;match.hidden=false;
+  if(advances||frame?.phase!==snapshot.phase){prior=frame?.phase==='playing'&&snapshot.phase==='playing'?frame:null;arrival=performance.now();}
+  frame=snapshot;
+  const seconds=Math.max(0,Math.ceil(Number(snapshot.timeLeft)||0));
+  score.textContent='Glaciers '+snapshot.score[0]+' : '+snapshot.score[1]+' Embers · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+  if(connected&&(lastPhase!==snapshot.phase||stopAt!==Math.sign(snapshot.dropTime))){
+   lastPhase=snapshot.phase;stopAt=Math.sign(snapshot.dropTime);
+   const label={playing:stopAt?'Get ready for the puck drop.':'Match in progress.',goal:(teams[snapshot.goalTeam]||'')+' score!',injury:'Play stopped for an injury.',finished:'Final horn. Leave this room to start another.'};
+   show(label[lastPhase]||'Match in progress.');
+  }
+  controls.hidden=snapshot.phase==='finished';if(!playFrame)playFrame=requestAnimationFrame(draw);
+ }
+ const session=createSession({openSocket:()=>new WebSocket(url),onEvent:({type,value})=>{
+  if(type==='seated'){
+   connected=true;room=value.code;seat=value.seat;entry.hidden=true;
+   by('ob-room-code').textContent=room;
+   if(!value.resumed)lobby.hidden=false;
+   show(value.resumed?'Seat restored.':'Room open. Choose Ready when you are set.');
+  }else if(type==='snapshot')refresh(value.frame,value.advancesWorld);
+  else if(type==='reconnecting'){connected=false;keys.clear();pointers.clear();by('ob-start').disabled=true;by('ob-ready').disabled=true;show('Connection lost. Keep this tab open while we reconnect.');}
+  else if(type==='server-error'){
+   const notes={SEAT_TAKEN:'That position is taken. Pick another and try again.',ROOM_NOT_FOUND:'Room not found. Check the code.',ROOM_FULL:'The room already has eight players.',MATCH_STARTED:'This match has already started. Join a new room to play.',PLAYERS_NOT_READY:'A player is not ready yet.'};
+   show(notes[value]||'That room request could not be completed.');if(seat<0)setJoinButtons(false);
+  }else if(['unavailable','expired','incompatible'].includes(type)){
+   const messages={unavailable:'The online server did not answer. Local play is still available.',expired:'Your seat expired. Create or join a room again.',incompatible:'Online play needs an updated game server. Local play is still available.'};
+   reset(messages[type]);
+  }
+ }});
+ function setJoinButtons(working){for(const id of ['ob-create','ob-join','ob-code','ob-seat'])by(id).disabled=working;}
+ function reset(message){
+  session.stop();connected=false;room=frame=prior=undefined;seat=-1;ready=false;lastPhase='';stopAt=0;
+  clearInput();if(playFrame)cancelAnimationFrame(playFrame);playFrame=0;
+  match.hidden=lobby.hidden=true;entry.hidden=false;setJoinButtons(false);show(message);
+ }
+ function enter(type){
+  const code=by('ob-code').value.trim().toUpperCase();
+  if(type==='join'&&!/^[A-HJ-NP-Z2-9]{6}$/.test(code)){show('Enter the six characters from your friend’s room.');by('ob-code').focus();return;}
+  setJoinButtons(true);show('Connecting to the online server…');
+  if(!session.begin({type,code,seat:Number(choose.value)}))reset('Choose a room and position to continue.');
+ }
+ trigger.hidden=false;trigger.addEventListener('click',()=>{if(dialog.open)return;reset('Create a room or enter a friend’s room code.');dialog.showModal();sendTimer=setInterval(transmit,40);});
+ by('ob-close').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('close',()=>{clearInterval(sendTimer);reset('Online room closed.');trigger.focus();});
+ by('ob-create').addEventListener('click',()=>enter('create'));by('ob-join').addEventListener('click',()=>enter('join'));
+ by('ob-ready').addEventListener('click',()=>session.ready(!ready));
+ by('ob-start').addEventListener('click',()=>session.start());
+ for(const type of ['keydown','keyup'])window.addEventListener(type,e=>{
+  if(!dialog.open)return;
+  const k=e.key.toLowerCase(), key=arrow[k]||k;
+  e.stopImmediatePropagation();
+  if(!allowed.has(key)||e.target.closest?.('input,select')||e.ctrlKey||e.metaKey||e.altKey||match.hidden)return;
+  e.preventDefault();
+  if(type==='keydown'){if(keys.has(key))return;keys.add(key);}else keys.delete(key);
+  transmit();
+ },true);
+ window.addEventListener('blur',clearInput);
+ for(const el of controls.querySelectorAll('[data-ob-key]')){
+  el.addEventListener('pointerdown',e=>{if(e.button!==0)return;el.setPointerCapture(e.pointerId);e.preventDefault();pointers.set(e.pointerId,el.dataset.obKey);el.classList.add('held');transmit();});
+  for(const end of ['pointerup','pointercancel','lostpointercapture'])el.addEventListener(end,e=>{pointers.delete(e.pointerId);el.classList.remove('held');transmit();});
+ }
+}
+
 </script>
 </body>
 </html>

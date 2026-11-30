@@ -10,6 +10,7 @@
 ## Visual provenance and limitations
 - Cover SVG: original editorial courtroom illustration. **Not an archival photograph or literal reconstruction.** Public route: `/storyhub/hh/nuremberg/cover.svg`.
 - Woods dossier SVG: original explanatory graphic, explicitly marked nonphotographic. **Not a period portrait or a likeness of Woods.** Public route: `/storyhub/hh/nuremberg/woods-dossier.svg`.
+- Extra in-lesson evidence: U.S. Army photograph of Chief Prosecutor Robert H. Jackson at the tribunal, local file `/storyhub/hh/nuremberg/robert-jackson-nuremberg-archival.jpg`. Source: https://commons.wikimedia.org/wiki/File:Prosecutor_Robert_Jackson_at_Nuremberg_Trials.jpg. It does not replace `courtroom-72-906.jpg` or `woods-1946.jpg`. It is not John C. Woods and not a photograph of the executions.
 - The source-driven classroom lesson initially used two directly hotlinked Wikimedia images. Because those URLs could fail on school networks and reproduction permissions could not be confirmed for locally archived derivatives in this release, the current site uses self-contained original, labeled graphics rather than falsely presenting any generated image as evidence. Students can follow period source links above.
 - All authored graphics are cleared for public educational use and contain no student information.
 

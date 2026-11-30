@@ -34,6 +34,19 @@ This StoryHub follows four major labor conflicts from 1877 through 1894 and comp
 - **Pinkerton deaths at Homestead:** sources vary. The lesson uses **three**, matching the content master's conservative choice.
 - **Allegheny County riot-loss liability:** the legal concept is real, but no unverified dollar figure is placed on the student page.
 
+## Local period images added with this salvage
+
+These are checked-in JPEG derivatives. The lesson does not load them from Wikimedia or the Library of Congress.
+
+- Scene 1: Newberry Library photograph, *Pullman strike, 1894 (NBY 1375)*. https://commons.wikimedia.org/wiki/File:Pullman_strike,_1894_(NBY_1375).jpg
+- Scenes 3 and 5: native HTML diagrams, labeled as explanations rather than maps or photographs.
+- Scene 6: an illustrative 24-hour comparison. The interactive eight-hour dial below it is unchanged.
+- Scene 8: 1886 Inter Ocean Co. Haymarket trial broadside. https://www.loc.gov/item/2008680516/
+- Scene 9: John Joergen Kanberg, May 1887 county-jail composite of five defendants. Not a photograph of the executions. https://commons.wikimedia.org/wiki/File:J._J._Kanberg_-_The_Five_Chicago_Anarchists-2.2R_V01-2.1_LoC.jpg
+- Scene 10: *Harper's Weekly*, July 23, 1892, Eighteenth Regiment passing the Carnegie works on July 12. A wood engraving, not a photograph of the June lockout. https://commons.wikimedia.org/wiki/File:The_First_Troops_in_Homestead._The_Eighteenth_Regiment_passing_the_Office_and_Works_of_the_Carnegie_Company,_July_12,_1892_LCCN2004678727.jpg
+
+Scenes 2, 4, 7, 11, and 12 keep the period images already on main. Scenes 13 and 14 keep their HTML docket and ladder.
+
 ## Visual provenance policy
 
 Narrative scene images for this lesson are planned separately in `assets.json`. Where strong historical visual evidence survives, production should begin from a verified period photograph, engraving, document, building, or artifact. When a direct visual source does not survive or does not fit the required composition, the page may use a clearly identified interpretive reconstruction. Generated or reconstructed scenes are never presented as archival photographs, and all readable historical language remains native HTML rather than fabricated inside images.

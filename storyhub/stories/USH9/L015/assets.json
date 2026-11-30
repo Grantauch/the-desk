@@ -4,7 +4,7 @@
   "assets": [
     {
       "id": "A01",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "opening rail-yard calendar compression",
       "sourceMode": "interpretive-reconstruction",
@@ -12,10 +12,12 @@
       "namedPeople": [],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub. Interpretive reconstruction; not archival evidence.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub. Interpretive reconstruction; not archival evidence. Superseded by the 1894 Newberry Library Pullman Strike photograph. The original SVG stays at its public URL.",
       "htmlSafeZone": "Upper third flat overcast sky; lower-left unlit gravel for the three date lines.",
       "responsiveCrop": "Preserve converging rails and both quiet type zones; no people or readable signage.",
-      "deployPath": "/storyhub/ush9/l015/assets/a01-rail-yard.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a01-rail-yard.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "Superseded by the 1894 Newberry Library Pullman Strike photograph. The original SVG stays at its public URL."
     },
     {
       "id": "A02",
@@ -36,7 +38,7 @@
     },
     {
       "id": "A03",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "telegraph-network spread substrate",
       "sourceMode": "interpretive-reconstruction",
@@ -44,10 +46,12 @@
       "namedPeople": [],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub as the substrate for the fourteen-day network instrument.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub as the substrate for the fourteen-day network instrument. The student scene now uses a native HTML information-flow diagram. This SVG stays sealed for the old URL.",
       "htmlSafeZone": "Entire upper half dark and undetailed; right edge quiet for counters.",
       "responsiveCrop": "Keep key and tape legible while the map remains abstract and all typography remains native HTML.",
-      "deployPath": "/storyhub/ush9/l015/assets/a03-telegraph-network.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a03-telegraph-network.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "The student scene now uses a native HTML information-flow diagram. This SVG stays sealed for the old URL."
     },
     {
       "id": "A04",
@@ -68,7 +72,7 @@
     },
     {
       "id": "A05",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "post-1877 armory method",
       "sourceMode": "interpretive-reconstruction",
@@ -78,14 +82,16 @@
       ],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub. The facade communicates documented armory fortification logic without claiming to depict a specific surviving building.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub. The facade communicates documented armory fortification logic without claiming to depict a specific surviving building. The student scene now uses a native HTML armory-purpose diagram. This SVG stays sealed for the old URL.",
       "htmlSafeZone": "Sky above roofline in upper quarter; lower-right shadowed brick for source quotation.",
       "responsiveCrop": "Preserve fortress-like facade and quiet sky; avoid readable modern signage.",
-      "deployPath": "/storyhub/ush9/l015/assets/a05-armory.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a05-armory.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "The student scene now uses a native HTML armory-purpose diagram. This SVG stays sealed for the old URL."
     },
     {
       "id": "A06",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "eight-hour workday quantity instrument",
       "sourceMode": "interpretive-reconstruction",
@@ -93,10 +99,12 @@
       "namedPeople": [],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub as the environmental substrate for the workday dial.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub as the environmental substrate for the workday dial. The scene panel is now an illustrative 24-hour comparison. The interactive eight-hour dial is unchanged. This clock SVG stays sealed for the old URL.",
       "htmlSafeZone": "Full lower half blurred and dark for the dial; upper-left quiet for the date.",
       "responsiveCrop": "Keep clock dominant and machine floor abstract; no readable factory signage.",
-      "deployPath": "/storyhub/ush9/l015/assets/a06-factory-clock.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a06-factory-clock.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "The scene panel is now an illustrative 24-hour comparison. The interactive eight-hour dial is unchanged. This clock SVG stays sealed for the old URL."
     },
     {
       "id": "A07",
@@ -117,7 +125,7 @@
     },
     {
       "id": "A08",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "Haymarket legal-record table substrate",
       "sourceMode": "interpretive-reconstruction",
@@ -134,14 +142,16 @@
       ],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub. No defendant likenesses or readable fake documents are fabricated.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub. No defendant likenesses or readable fake documents are fabricated. Superseded by the 1886 Inter Ocean Haymarket trial broadside. The original SVG stays at its public URL.",
       "htmlSafeZone": "Full frame kept low-contrast paper tone so the sortable record can occupy the table surface.",
       "responsiveCrop": "Preserve broad empty paper substrate and overhead geometry rather than individual document details.",
-      "deployPath": "/storyhub/ush9/l015/assets/a08-court-record.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a08-court-record.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "Superseded by the 1886 Inter Ocean Haymarket trial broadside. The original SVG stays at its public URL."
     },
     {
       "id": "A09",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "execution and pardon date sequence",
       "sourceMode": "interpretive-reconstruction",
@@ -152,14 +162,16 @@
       ],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub. Environmental reconstruction, not represented as the Cook County jail itself.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub. Environmental reconstruction, not represented as the Cook County jail itself. Superseded by the May 1887 Kanberg jail portrait composite. The original SVG stays at its public URL.",
       "htmlSafeZone": "Lower-third floor bright and flat for three dated blocks.",
       "responsiveCrop": "Keep barred-window light geometry and empty corridor; protect lower-third floor.",
-      "deployPath": "/storyhub/ush9/l015/assets/a09-jail-corridor.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a09-jail-corridor.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "Superseded by the May 1887 Kanberg jail portrait composite. The original SVG stays at its public URL."
     },
     {
       "id": "A10",
-      "status": "built-review-needed",
+      "status": "superseded-retained-for-legacy-links",
       "type": "scene",
       "role": "Fort Frick chain-of-custody substrate",
       "sourceMode": "interpretive-reconstruction",
@@ -170,10 +182,12 @@
       ],
       "sourceUrl": null,
       "rightsStatus": "authored-public-use-review",
-      "provenance": "Original paper-and-ink SVG authored for this StoryHub from the documented Fort Frick dimensions and defensive features; not archival evidence.",
+      "provenance": "Original paper-and-ink SVG authored for this StoryHub from the documented Fort Frick dimensions and defensive features; not archival evidence. Superseded by the July 23, 1892 Harper's Weekly militia engraving. The original SVG stays at its public URL.",
       "htmlSafeZone": "Upper-third sky above fence; lower-left water for the vertical chain.",
       "responsiveCrop": "Preserve length and defensive character of fence; keep sky and lower-left water quiet.",
-      "deployPath": "/storyhub/ush9/l015/assets/a10-fort-frick.svg"
+      "deployPath": "/storyhub/ush9/l015/assets/a10-fort-frick.svg",
+      "deploymentStatus": "legacy-asset-preserved",
+      "deploymentNote": "Superseded by the July 23, 1892 Harper's Weekly militia engraving. The original SVG stays at its public URL."
     },
     {
       "id": "A11",
@@ -320,6 +334,62 @@
       "htmlSafeZone": "Readable HTML text over responsive CSS gradient",
       "responsiveCrop": "Historic scene and native HTML source credit remain usable at mobile and desktop widths",
       "deployPath": "/storyhub/ush9/l015/assets/a12-pullman-houses-1890s.jpg"
+    },
+    {
+      "id": "A20",
+      "status": "shipped",
+      "type": "archival-photo",
+      "role": "1894 Pullman Strike opening photograph",
+      "sourceMode": "archival-photograph",
+      "subject": "Crowd outside factory buildings during the Pullman Strike, Chicago, 1894",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pullman_strike,_1894_(NBY_1375).jpg",
+      "rightsStatus": "public-domain-pre-1931",
+      "provenance": "Newberry Library photograph, Pullman strike, 1894 (NBY 1375), via Wikimedia Commons. Local 1280-pixel JPEG derivative. Not a catalog cover.",
+      "htmlSafeZone": "Lesson copy sits in a dark gradient over the left side.",
+      "responsiveCrop": "Crowd and factory buildings stay recognizable at phone and desktop widths.",
+      "deployPath": "/storyhub/ush9/l015/assets/a01-pullman-strike-1894.jpg"
+    },
+    {
+      "id": "A21",
+      "status": "shipped",
+      "type": "printed-broadside",
+      "role": "1886 Haymarket trial portrait broadside",
+      "sourceMode": "period-print",
+      "subject": "Inter Ocean Co. broadside of Haymarket defendants, jurors, lawyers, and police",
+      "sourceUrl": "https://www.loc.gov/item/2008680516/",
+      "rightsStatus": "public-domain-1886-united-states-publication",
+      "provenance": "1886 printed broadside, Library of Congress item 2008680516. Historical portraits compiled on one sheet, not a photograph of one moment. Local JPEG derivative shown in full.",
+      "htmlSafeZone": "Lesson copy sits over a light gradient. The broadside itself uses object-fit contain.",
+      "responsiveCrop": "The whole sheet stays visible rather than cropping individual faces away.",
+      "deployPath": "/storyhub/ush9/l015/assets/a08-haymarket-broadside-1886.jpg"
+    },
+    {
+      "id": "A22",
+      "status": "shipped",
+      "type": "archival-photo",
+      "role": "May 1887 Chicago county-jail portrait composite",
+      "sourceMode": "archival-photograph",
+      "subject": "Kanberg composite of Spies, Parsons, Lingg, Engel, and Fischer",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J._J._Kanberg_-_The_Five_Chicago_Anarchists-2.2R_V01-2.1_LoC.jpg",
+      "rightsStatus": "public-domain-1887",
+      "provenance": "John Joergen Kanberg composite, May 1887, made in the Chicago county jail. It includes Louis Lingg, who died on November 10, 1887. It is not a photograph of the executions. Local JPEG at the source pixel size.",
+      "htmlSafeZone": "Dated lesson copy sits beside the contained portrait.",
+      "responsiveCrop": "object-fit contain keeps all five portraits in frame.",
+      "deployPath": "/storyhub/ush9/l015/assets/a09-kanberg-jail-1887.jpg"
+    },
+    {
+      "id": "A23",
+      "status": "shipped",
+      "type": "wood-engraving",
+      "role": "1892 Harper's Weekly print of militia at the Carnegie works",
+      "sourceMode": "contemporary-wood-engraving",
+      "subject": "Eighteenth Regiment passing the Carnegie office and works, July 12, 1892",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_First_Troops_in_Homestead._The_Eighteenth_Regiment_passing_the_Office_and_Works_of_the_Carnegie_Company,_July_12,_1892_LCCN2004678727.jpg",
+      "rightsStatus": "public-domain-1892-united-states-publication",
+      "provenance": "Harper's Weekly wood engraving published July 23, 1892, Library of Congress LCCN 2004678727. It shows militia on July 12, after the lockout began. It is not a photograph of the June 28 lockout or of the fence being built. Local 1280-pixel JPEG.",
+      "htmlSafeZone": "Lesson copy sits in a light gradient on the left.",
+      "responsiveCrop": "The works and the marching column stay in frame.",
+      "deployPath": "/storyhub/ush9/l015/assets/a10-homestead-militia-1892.jpg"
     }
   ]
 }

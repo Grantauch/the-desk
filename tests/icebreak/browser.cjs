@@ -36,13 +36,17 @@ const server=http.createServer((req,res)=>{res.setHeader('Content-Type','text/ht
     assert.match(await solo.locator('#puckGuide').innerText(),/PUCK ↑/);
     await solo.locator('#viewBtn').click();assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().followCamera),false,'full rink camera available');
     await solo.screenshot({path:path.join(out,`${renderer}-${viewport.width}-solo-full-rink.png`)});
-    await solo.locator('#pauseBtn').click();assert.equal(await solo.locator('#pauseBtn').getAttribute('aria-label'),'Resume game');
+    await solo.locator('#pauseBtn').click();assert.equal(await solo.locator('#pauseBtn').getAttribute('aria-label'),'Pause game');
+    assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),true);
+    await solo.locator('#pauseBtn').click({force:true});
+    assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),true,'a second Pause stays paused');
     await solo.locator('#playBtn').click();assert.equal(await solo.locator('#pauseBtn').getAttribute('aria-label'),'Pause game');
+    assert.equal(await solo.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),false);
     await solo.close();
    }
    // Exercise the real lobby and real DOM keyboard/pointer controls.
    await page.locator('[data-rink="park"]').click();await page.locator('[data-mode="powerups"]').click();await page.locator('.seats summary').click();
-   await page.locator('select').nth(4).selectOption('kb2');await page.locator('#playBtn').click();
+   await page.locator('#seatGrid select').nth(4).selectOption('kb2');await page.locator('#playBtn').click();
    await page.waitForTimeout(1500);
    const before=await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().players.find(p=>p.device==='kb1'));
    const touch=mobile?await context.newCDPSession(page):null;
@@ -53,7 +57,16 @@ const server=http.createServer((req,res)=>{res.setHeader('Content-Type','text/ht
    assert.ok(after.x>before.x+.2,'up moves world +x / screen north');
    await page.keyboard.down('ArrowRight');await page.waitForTimeout(300);await page.keyboard.up('ArrowRight');
    assert.ok((await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().players.find(p=>p.device==='kb2').z))>0);
-   await page.keyboard.press('Escape');assert.equal(await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),true);await page.locator('#playBtn').click();
+   // A live AI check can whistle for an injury before this pause check. Finish
+   // that stoppage, then prove Escape still pauses a playing period.
+   if(await page.evaluate(()=>['injury','goal'].includes(window.__ICEBREAK_TEST__.getState().phase))){
+    await page.locator('#playBtn').click();
+    await page.waitForFunction(()=>window.__ICEBREAK_TEST__.getState().phase==='playing');
+   }
+   await page.keyboard.press('Escape');
+   try{await page.waitForFunction(()=>window.__ICEBREAK_TEST__.getState().paused,{timeout:2000})}
+   catch(error){console.error('pause failed', await page.evaluate(()=>window.__ICEBREAK_TEST__.getState()));throw error}
+   await page.locator('#playBtn').click();
    await page.screenshot({path:path.join(out,`${renderer}-${viewport.width}-live.png`)});
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    // Deterministic controlled scene: scenario hook is present only in this test URL.

@@ -19,4 +19,5 @@ This StoryHub reads early professional baseball rules as business documents. It 
 - Accounts compress the Cincinnati expulsion sequence across 1879 and 1880. The student page does not claim one exact year.
 - The 1879 reserve agreement began with a limited number of players per club and hardened later. The page does not present the first agreement as the finished lifetime system.
 - Salaries varied widely. The page says many players earned more than most industrial workers and does not manufacture a single comparison figure.
-- Native HTML diagrams and placeholders are explanatory graphics, not archival evidence. No fake document text or invented historical likeness is presented as a source.
+- Native HTML diagrams are explanatory graphics, not archival evidence. No fake document text is presented as a source.
+- William Hulbert's portrait is a local 198×264 public-domain derivative of the studio photograph attributed on Wikimedia Commons to the National Baseball Hall of Fame: https://commons.wikimedia.org/wiki/File:William_Hulbert_Baseball.jpg. It is shown at that small size and is not a photograph of the 1876 owners' meeting.
