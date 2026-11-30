@@ -10,10 +10,10 @@ A.ok(boundary>0);
 const createSession=new Function(script.slice(0,boundary)+'\nreturn createSession;')();
 const original=html.match(/<script>\n([\s\S]*?)<\/script>/)?.[1];
 const localHash=createHash('sha256').update(original).digest('hex');
-test('draft is hidden and endpoint-disabled, original gameplay script is unchanged',()=>{
+test('only the approved secure endpoint is configured and local gameplay is unchanged',()=>{
  A.match(html,/<button id="online-open" type="button" hidden>/);
- A.match(script,/const endpoint=\/\*@@ICEBREAK_ENDPOINT@@\*\/ null;/);
- A.equal(localHash,'499fd865add2e6cce2a26e35a53565bbff1ccf92182414974bf7afaa1c0df4d0');
+ A.ok(script.includes("const endpoint=/*@@ICEBREAK_ENDPOINT@@*/ 'wss://play.freegameplace.com/icebreak/';"));
+ A.equal(localHash,'21e34c3d6e5505d1bf3e5ab0e7e1ccc2f4120cdd77a67e447d6977125d93b802');
 });
 const code='A2B3C4', token='k'.repeat(32);
 class Socket{

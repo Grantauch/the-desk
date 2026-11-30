@@ -1,8 +1,9 @@
-# ICEBREAK online beta client draft (Team Desk #218)
+# ICEBREAK online beta client (Team Desk #218)
 
-This is an endpoint-disabled client candidate, not a release. The original solo and
-local eight-seat script stays byte-for-byte unchanged. The Online beta entry is
-hidden when no endpoint has been built in. No new network connection is opened
+The GrantDesk online beta uses the approved `wss://play.freegameplace.com/icebreak/`
+match service after #161 confirmed the live TLS endpoint and a basic two-client
+create/join. The original solo and local eight-seat script stays byte-for-byte
+unchanged. No new network connection is opened
 until someone explicitly chooses Create room or Join room. The marked endpoint
 is a deliberate release gate, not a query-string override.
 
@@ -32,6 +33,6 @@ tab's session. Empty seats use AI. No accounts, student data, or shared saves.
 - Prepare rollback to the previous static page; rolling back the client does not
   change GrantDesk, Team Desk, DNS, Caddy or the other apps. On an approved beta,
   perform the full real eight-device match and verify the site's discoverability.
-  This candidate does not verify or enable public online play.
+  Do not report the full match as verified until it passes on production.
 - Free Game Place needs its own separately reviewed change and production smoke.
   Unrelated stores, host configuration and access settings are out of scope.
