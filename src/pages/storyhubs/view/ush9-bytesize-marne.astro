@@ -1,0 +1,62 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { storyHubs } from '../../../data/storyhubs';
+
+const story = storyHubs.find(({ slug }) => slug === 'ush9-bytesize-marne');
+if (!story) throw new Error('Thirty Miles From Paris is missing from the StoryHub catalog');
+---
+
+<Base title="Thirty Miles From Paris: Introduction" description="An optional introduction to the First Battle of the Marne and the real story of the Paris taxis.">
+  <article class="dispatch" aria-labelledby="intro-title">
+    <a class="back" href="/storyhubs/">← Back to Story Hubs</a>
+    <header>
+      <p class="eyebrow">U.S. History 9 / Western Front / September 1914</p>
+      <h1 id="intro-title">Thirty Miles From Paris</h1>
+      <p>In early September 1914, German troops were closing in on Paris. French and British forces stopped their advance at the Marne. Paris taxis brought some French soldiers to the fighting, but most troops traveled by train. As the fighting continued, both sides dug in.</p>
+      <div class="start-row">
+        <a class="start" href={story.href}>Open the story <span aria-hidden="true">→</span></a>
+        <span>Optional introduction. Nothing to turn in.</span>
+      </div>
+    </header>
+    <figure>
+      <img src="/storyhub/ush9/marne/assets/autos.webp" alt="Men stand beside rows of automobiles on a Paris street." decoding="async" />
+      <figcaption>This period photo shows cars requisitioned in Paris, not a confirmed view of the Marne taxi convoy. <a href="https://www.loc.gov/item/2014697113/">Bain News Service photo, Library of Congress</a>. For a vehicle known to have carried soldiers, see the <a href="https://www.musee-armee.fr/en/collections/museum-treasures/marne-taxi.html">surviving Renault at the Musée de l’Armée</a>.</figcaption>
+    </figure>
+    <section aria-labelledby="timeline-title">
+      <h2 id="timeline-title">From advance to trenches</h2>
+      <ol class="timeline">
+        <li><strong>August 1914</strong><span>German forces advance through Belgium into France. French and British troops fall back.</span></li>
+        <li><strong>Early September</strong><span>French and British troops counterattack near the Marne. The German advance on Paris stops.</span></li>
+        <li><strong>Mid-September</strong><span>German forces pull back to the Aisne River and dig in. Allied attacks cannot dislodge them.</span></li>
+      </ol>
+      <p class="source">Timeline source: <a href="https://www.nam.ac.uk/explore/1914-mons-christmas">National Army Museum, 1914: Mons to Christmas</a>.</p>
+    </section>
+    <nav aria-label="Related introductions">
+      <a href="/storyhubs/view/ush9-bytesize-thirty-seven-days/">How the war began</a>
+      <a href="/storyhubs/view/ush9-bytesize-the-line-that-wouldnt-move/">What trench warfare became</a>
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .dispatch{--paper:#fff4e5;--ink:#27243c;--accent:#53315e;max-width:45rem;margin-inline:auto;padding:clamp(1rem,4vw,2.25rem);color:var(--ink);background:var(--paper);border-top:6px solid var(--accent);line-height:1.55}
+  .dispatch a{color:#4a2755;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
+  .dispatch a:focus-visible{outline:3px solid #774270;outline-offset:4px}
+  .back,.start,nav a{display:inline-flex;align-items:center;min-height:44px}
+  header{margin:.5rem 0 1.25rem}
+  h1,h2{font-family:Georgia,serif;line-height:1.12;margin:.45rem 0 .65rem}
+  h1{font-size:clamp(2rem,7vw,3.9rem)}
+  h2{font-size:clamp(1.4rem,5vw,2rem)}
+  p,figure{margin:0}
+  .eyebrow{font:700 .8rem/1.5 ui-monospace,monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+  .start-row,nav{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:.9rem}
+  .dispatch .start{padding:.35rem .85rem;gap:.45rem;border-radius:.35rem;background:var(--accent);color:white;font-weight:700}
+  figure{margin-bottom:1.25rem;background:#ecdcca}
+  img{display:block;width:100%;height:auto}
+  figcaption{padding:.65rem .85rem}
+  figcaption,.source,.start-row>span{font-size:.92rem}
+  .timeline{display:grid;gap:.55rem;padding-left:1.5rem;margin:.7rem 0}
+  .timeline li::marker{color:var(--accent);font-weight:700}
+  .timeline strong{display:block;color:var(--accent)}
+  nav{border-top:1px solid #b4a1af;padding-top:.25rem}
+</style>
