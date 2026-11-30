@@ -128,7 +128,10 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
         <p class="feature-meta">U.S. History <span aria-hidden="true">/</span> Sarajevo, 1914</p>
         <h2 id="featured-title">Thirty-seven days</h2>
         <p>How did a shooting in Sarajevo pull much of Europe into war in just over a month? Follow the decisions, one at a time.</p>
-        <a class="action" href={featured.href} aria-label="Open the story: Thirty-seven Days">Open the story <span aria-hidden="true">→</span></a>
+        <div class="feature-actions">
+          <a class="action" href={featured.href} aria-label="Open the story: Thirty-seven Days">Open the story <span aria-hidden="true">→</span></a>
+          <a class="plain-link" href="/storyhubs/view/ush9-bytesize-thirty-seven-days/" aria-label="Read the introduction: Thirty-seven Days">Read the introduction</a>
+        </div>
       </div>
       <figure class="feature-image">
         <img src={sarajevoPlate} alt={sarajevoAlt} fetchpriority="high" width="1376" height="768" />
@@ -359,6 +362,7 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
   .feature-meta span{color:var(--gold);margin:0 3px}
   .feature h2{font:400 clamp(2.1rem,4.1vw,3.6rem)/1.02 var(--serif);letter-spacing:-.063em}
   .feature-copy>p:last-of-type{color:#e1dfd1;max-width:39ch;margin:9px 0 15px;font-size:.96rem}
+  .feature-actions{display:flex;align-items:center;flex-wrap:wrap;gap:4px 15px}
   .action{display:inline-flex;justify-content:space-between;align-items:center;gap:15px;min-height:46px;padding:8px 13px;border:1px solid transparent;border-radius:8px;background:var(--acid);color:#172012;font-weight:800;font-size:.93rem;text-decoration:none;line-height:1.22;transition:background .15s}
   .action:hover{background:#f3ffa1}
   .action span{font-size:1.15rem;line-height:1}

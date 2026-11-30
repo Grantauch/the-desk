@@ -1,0 +1,75 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { storyHubs } from '../../../data/storyhubs';
+
+const story = storyHubs.find(({ slug }) => slug === 'ush9-bytesize-thirty-seven-days');
+if (!story) throw new Error('Thirty-seven Days is missing from the StoryHub catalog');
+const events = [
+  { date: '1914-06-28', label: 'June 28', place: 'Sarajevo', detail: 'The heir to the Austro-Hungarian throne and his wife are assassinated. Sarajevo was then in Bosnia, which Austria-Hungary controlled.' },
+  { date: '1914-07-23', label: 'July 23', place: 'Vienna to Belgrade', detail: 'Austria-Hungary gives neighboring Serbia an ultimatum: a set of demands with a deadline.' },
+  { date: '1914-07-25', label: 'July 25', place: 'Belgrade', detail: 'Serbia agrees to many demands, but does not agree to let Austro-Hungarian officials take part in its judicial investigation.' },
+  { date: '1914-07-28', label: 'July 28', place: 'Austria-Hungary and Serbia', detail: 'Austria-Hungary declares war on Serbia. The war is still regional at this point.' },
+  { date: '1914-08-04', label: 'August 4', place: 'Across Europe', detail: 'Germany has declared war on Russia and France. German troops enter neutral Belgium, and Britain declares war on Germany.' },
+];
+---
+
+<Base title="Thirty-seven Days: Introduction" description="A short, optional briefing on the July Crisis of 1914 before the Thirty-seven Days StoryHub.">
+  <article class="briefing" aria-labelledby="intro-title">
+    <a class="back" href="/storyhubs/">← Back to Story Hubs</a>
+    <header class="docket">
+      <p class="eyebrow">U.S. History 9 / July Crisis / 1914</p>
+      <h1 id="intro-title">Thirty-seven Days</h1>
+      <p class="lede">How did a shooting in Sarajevo lead to a European war? Look for the decisions governments made in the weeks between the assassination and Britain’s declaration of war.</p>
+      <div class="actions">
+        <a class="start" href={story.href}>Open the story <span aria-hidden="true">→</span></a>
+        <span>Optional introduction. Nothing to turn in.</span>
+      </div>
+    </header>
+
+    <section aria-labelledby="timeline-title">
+      <h2 id="timeline-title">Five stops on the road to war</h2>
+      <ol class="dispatches">
+        {events.map(({ date, label, place, detail }) => (
+          <li>
+            <time datetime={date}>{label}</time>
+            <div><h3>{place}</h3><p>{detail}</p></div>
+          </li>
+        ))}
+      </ol>
+      <p class="source">Timeline: <a href="https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf">Imperial War Museums’ chronology (PDF)</a> and <a href="https://history.state.gov/historicaldocuments/frus1914Supp/d194">Serbia’s reply, in a U.S. diplomatic report</a>.</p>
+    </section>
+
+    <section class="evidence" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Could talks have bought time?</h2>
+      <p><strong>What happened:</strong> A U.S. ambassador reported that Britain had proposed a conference of ambassadors to try to prevent war between Austria-Hungary and Serbia. It did not happen.</p>
+      <p><strong>What might have changed:</strong> A conference might have given governments more time to negotiate. The report cannot tell us whether they would have reached an agreement. As you follow the full story, notice which decisions made it harder to back down.</p>
+      <p class="source">Primary sources: <a href="https://history.state.gov/historicaldocuments/frus1914Supp/d48">July 31 telegram from London</a> and <a href="https://history.state.gov/historicaldocuments/frus1914Supp/d35">July 28 telegram from Vienna</a>.</p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .briefing{--ink:#241d17;--paper:#f6eddb;--rust:#792e21;--rule:#b49c7a;color:var(--ink);max-width:46rem;margin-inline:auto;line-height:1.55}
+  .back,.actions a{display:inline-flex;align-items:center;min-height:44px}
+  .briefing a{color:#69261b;text-decoration:underline;text-underline-offset:3px}
+  .briefing a:focus-visible{outline:3px solid #6b2b1e;outline-offset:4px}
+  .docket{margin:.65rem 0 1.8rem;padding:clamp(1rem,5vw,2.25rem);background:var(--paper);border:1px solid var(--rule);border-top:5px solid var(--rust)}
+  .eyebrow,time{font-family:ui-monospace,monospace;font-size:.8rem;color:#69261b;font-weight:700}
+  .eyebrow{letter-spacing:.06em;text-transform:uppercase}
+  h1,h2{font-family:Georgia,serif;font-weight:700;line-height:1.1}
+  h1{font-size:clamp(2.1rem,7vw,4.2rem);margin:.4rem 0 .7rem}
+  h2{font-size:clamp(1.45rem,4vw,2rem);margin:0 0 .65rem}
+  h3{font-size:1rem;font-weight:750;margin:0}
+  p{margin:0}
+  .lede{max-width:56ch;font-size:clamp(1rem,3vw,1.15rem)}
+  .actions{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin-top:1rem}
+  .actions span:not([aria-hidden]){font-size:.86rem;color:#4e3c2b}
+  .actions .start{background:var(--rust);color:#fff;padding:.55rem .85rem;gap:.55rem;font-weight:750;border-radius:.25rem}
+  .dispatches{list-style:none;margin:.85rem 0 .55rem;padding:0;border-top:1px solid var(--rule)}
+  .dispatches li{display:grid;grid-template-columns:5.25rem minmax(0,1fr);gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--rule)}
+  .dispatches time{padding-top:.2rem}
+  .source{font-size:.875rem;color:#4e3c2b}
+  .evidence{margin-top:1.45rem;padding:1rem;border:1px solid var(--rule);border-left:4px solid var(--rust);background:#fcf7ec}
+  .evidence p+p{margin-top:.6rem}
+  @media (max-width:380px){.dispatches li{grid-template-columns:minmax(0,1fr);gap:.15rem}}
+</style>
