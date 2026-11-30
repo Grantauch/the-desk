@@ -166,8 +166,16 @@
     var acc = window.__deskSave.account();
     $('#setup-hello').textContent = 'Hi ' + (acc && acc.firstName || 'there') + '. Choose one. If you are working with a partner, only one of you starts the team.';
     S.setupMode = mode || '';
-    if (mode === 'change') { buildPicker(); stage('pick'); }
+    // Back from a profile read during setup: return to the picker with that choice ready.
+    var back = recallSetup();
+    if (!mode && back && new URLSearchParams(location.search).get('pick')) S.setupMode = back;
+    if (mode === 'change' || S.setupMode) { buildPicker(); stage('pick'); }
     else stage('mode');
+  }
+  function rememberSetup() { try { sessionStorage.setItem(HUB + ':setup-mode', S.setupMode || ''); } catch (e) { /* fine */ } }
+  function recallSetup() {
+    var m = ''; try { m = sessionStorage.getItem(HUB + ':setup-mode') || ''; sessionStorage.removeItem(HUB + ':setup-mode'); } catch (e) { /* fine */ }
+    return m === 'solo' || m === 'pair' ? m : '';
   }
   function buildPicker() {
     var grid = $('#pick-grid'); grid.innerHTML = '';
@@ -184,10 +192,14 @@
       if (taken) card.appendChild(el('span', { class: 'choice-status' }, 'Taken in your class'));
       var entry = el('div', { class: 'picker-entry' });
       entry.appendChild(card);
-      entry.appendChild(el('a', {
+      // Same tab on purpose: the PIN sign in belongs to this tab, so a new tab would
+      // open the profile signed out and "Choose" would land on a fresh PIN gate.
+      var profile = el('a', {
         href: '/hubs/ush9-medal-of-honor-veteran.html?v=' + v.slug,
-        target: '_blank', rel: 'noopener', class: 'tag', 'aria-label': 'Read about ' + v.name + ' (new tab)'
-      }, 'Read profile ↗'));
+        class: 'tag', 'aria-label': 'Read about ' + v.name
+      }, 'Read profile');
+      profile.addEventListener('click', rememberSetup);
+      entry.appendChild(profile);
       card.addEventListener('click', function () {
         S.picked = v.slug;
         $$('#pick-grid .vcard').forEach(function (c) {
