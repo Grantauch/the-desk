@@ -1,4 +1,17 @@
 {
+  "baseball-archival-context-2026-11-30": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: show the existing 1876 Chicago White Stockings composite print within Not In The Room, with source, complete frame and an accurate medium distinction. Repair the expanded charter beneficiary label contrast.",
+    "verification_status": "FOCUSED_CHROMIUM_SYNTHETIC_TURN_IN_AND_FULL_CANONICAL_PASS",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Commons original, 1876 date, image content and U.S. public domain record rechecked. The existing 194417 byte JPEG is unchanged; the complete 750 by 719 frame has no filter. This is one club image, not a photograph of the owners meeting.",
+      "Focused Chromium passed 320, 390, 1366 and 1920 pixels, reduced motion, no JavaScript and normal PIN gate. Charter keyboard expansion, bid reservation/reset, pay/freedom feedback, image decode, fit and expanded-state WCAG A/AA passed. The earlier label contrast failure was reproduced before the CSS correction.",
+      "Real Turn In code with fictional accounts passed PIN entry, autosave, second-device restore and final submission. Scripts and answer field markup are unchanged. Full canonical npm run verify exited 0: zero errors or warnings, 63 built pages, 212 HTML files, 6934 local references, 38 releases and 407 sealed files. Protected CI and public acceptance remain distinct pending checkpoints."
+    ]
+  },
   "nuremberg-courtroom-source-2026-11-30": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
