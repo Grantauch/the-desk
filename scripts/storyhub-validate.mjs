@@ -129,6 +129,12 @@ for (const dir of storyDirs) {
 const catalogPath = path.join(process.cwd(), 'src', 'data', 'storyhubs.ts');
 if (fs.existsSync(catalogPath)) {
   const catalog = fs.readFileSync(catalogPath, 'utf8');
+  const slugs = [...catalog.matchAll(/['"]?slug['"]?\s*:\s*['"]([^'"]+)['"]/g)].map((match) => match[1]);
+  const seenSlugs = new Map();
+  for (const slug of slugs) {
+    if (seenSlugs.has(slug)) errors.push(`src/data/storyhubs.ts: duplicate slug "${slug}"`);
+    else seenSlugs.set(slug, true);
+  }
   const routes = [...catalog.matchAll(/href:\s*['"](\/hubs\/[^'"]+\.html)['"]/g)].map((match) => match[1]);
   for (const route of routes) {
     const pagePath = path.join(process.cwd(), 'public', route);
