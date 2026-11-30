@@ -61,6 +61,22 @@
       "deployPath": null,
       "deploymentStatus": "native-html",
       "deploymentNote": "Source classifications stay visible without animation."
+    },
+    {
+      "id": "A04",
+      "status": "shipped",
+      "type": "archival-photograph",
+      "role": "Extra in-lesson evidence of prosecutor Robert H. Jackson",
+      "sourceMode": "archival-photograph",
+      "subject": "Chief U.S. Prosecutor Robert H. Jackson addressing the Nuremberg tribunal",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prosecutor_Robert_Jackson_at_Nuremberg_Trials.jpg",
+      "rightsStatus": "public-domain-us-government-work",
+      "provenance": "U.S. Army photograph of Robert H. Jackson at the International Military Tribunal, 1945–46. Local file copied from the archival blob. It does not replace courtroom-72-906.jpg or woods-1946.jpg, and it is not a catalog cover.",
+      "htmlSafeZone": "Caption under the contained photograph names Jackson and says he is not John C. Woods.",
+      "responsiveCrop": "object-fit contain, max height 440px, so the speaker is not cropped into another person.",
+      "deployPath": null,
+      "deploymentStatus": "local-photograph-outside-assets-folder",
+      "deploymentNote": "Served at /storyhub/hh/nuremberg/robert-jackson-nuremberg-archival.jpg beside the other Nuremberg photographs. No HH-L07 release manifest exists, and that path is outside the sealed assets folder."
     }
   ]
 }

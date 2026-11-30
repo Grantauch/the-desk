@@ -44,6 +44,9 @@
     .plain-talk h3{font:900 .85rem/1.2 Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .75rem;color:var(--marble)}.plain-talk p{margin:.6rem 0}.chapter--dark .plain-talk{color:var(--ink);background:var(--paper-light)}
     .identity-placeholder{margin-top:2rem;max-width:42rem;border:3px double var(--ink);background:var(--paper-light);display:grid;grid-template-columns:9rem 1fr;box-shadow:10px 10px 0 var(--shadow)}
     .identity-placeholder__mark{display:grid;place-items:center;min-height:9rem;background:var(--marble);color:var(--white);font:italic 900 3.5rem Georgia,serif}.identity-placeholder__copy{padding:1.1rem;color:var(--ink)}.identity-placeholder__copy small{font:800 .68rem/1.2 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--faded)}.identity-placeholder__copy strong{display:block;font-size:1.45rem;margin:.2rem 0}.identity-placeholder__copy p{font-size:.88rem;margin:.35rem 0;color:var(--faded)}
+    .identity-portrait{display:block;width:9rem;max-width:100%;height:12rem;object-fit:cover;object-position:center top;border-right:2px solid var(--ink);background:var(--marble)}
+    .identity-placeholder__copy a{font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:480px){.identity-portrait{border-right:0;border-bottom:2px solid var(--ink)}}
     .instrument{margin:3rem 0;background:var(--paper-light);color:var(--ink);border:3px double var(--ink);box-shadow:14px 14px 0 var(--marble);padding:clamp(1rem,3vw,2rem)}
     .instrument__head{display:flex;align-items:start;justify-content:space-between;gap:1rem;padding-bottom:1rem;border-bottom:2px solid var(--ink)}
     .instrument h3{font-size:clamp(1.7rem,4vw,3rem);line-height:1;margin:0}.instrument__head p{margin:.5rem 0 0;color:var(--faded)}
@@ -117,10 +120,10 @@
         <p>The meeting and date are documented. A later story says Hulbert locked the door until the deal was finished. That detail comes from memoir, written down long after the winners had won. It may be true. The surviving record does not let us treat it like the meeting itself.</p>
         <p>Out of the room came the National League of Professional Base Ball Clubs. Hulbert became league president in 1877 and held the job until his death in 1882.</p>
       </div>
-      <div class="identity-placeholder" role="img" aria-label="Text identity marker for William Hulbert; an archival portrait will be added later">
-        <div class="identity-placeholder__mark" aria-hidden="true">WH</div>
-        <div class="identity-placeholder__copy"><small>visual source slot · clearly not archival</small><strong>William Hulbert</strong><p>Organizer, club executive, and league president. An approved period portrait can replace this labeled text marker without changing the lesson.</p></div>
-      </div>
+      <figure class="identity-placeholder" aria-labelledby="hulbert-portrait-name">
+        <img class="identity-portrait" src="/storyhub/bts/l03/assets/william-hulbert-portrait.jpg" alt="Period studio portrait of William Ambrose Hulbert, wearing a dark suit and prominent moustache" width="198" height="264" loading="lazy" decoding="async">
+        <figcaption class="identity-placeholder__copy"><small>historical portrait · national baseball hall of fame source</small><strong id="hulbert-portrait-name">William Hulbert</strong><p>Chicago club executive, organizer of the 1876 National League, and league president from 1877 to 1882. <a href="https://commons.wikimedia.org/wiki/File:William_Hulbert_Baseball.jpg">Original portrait and public-domain record</a></p></figcaption>
+      </figure>
     </section>
 
     <section class="chapter page" id="charter">
@@ -238,7 +241,7 @@
       <tr><td>The National League invented professional baseball.</td><td>Professional baseball came first. The League made club-owner control durable.</td><td>Section 1</td></tr><tr><td>Hulbert locked the door until the deal was done.</td><td>The meeting and date are documented. The locked door comes from later memoir.</td><td>Section 2</td></tr><tr><td>The constitution was about playing rules.</td><td>It also set entry, territory, product standards, a national title, and owner governance.</td><td>Section 3</td></tr><tr><td>Players signed the reserve rule.</td><td>Owners agreed among themselves not to bid for listed players.</td><td>Section 5</td></tr><tr><td>The owners were simply villains.</td><td>The instability was real and the fixes worked. The documented finding is the direction of the power transfer.</td><td>Section 10</td></tr><tr><td>Sports leagues naturally became closed franchises.</td><td>The documents restrict entry, territory, and labor bidding. Other structures were possible.</td><td>Section 10</td></tr>
     </tbody></table></div></section>
 
-    <section class="appendix page sources" id="sources"><h2>Where the record comes from.</h2><ul><li><i>Constitution of the National League of Professional Base Ball Clubs</i>, 1876.</li><li>Society for American Baseball Research material on William Hulbert, the founding meeting, enforcement, and the reserve agreement.</li><li>National Baseball Hall of Fame material on Hulbert's presidency and league expulsions.</li><li>Period scored programs and <i>Sporting Life</i> advertising for the measured-audience section.</li><li>Library of Congress material on box scores and the sporting press.</li></ul><p class="source-note">The text identity marker and all interactive diagrams are native HTML explanations, not archival evidence. Exact Cincinnati expulsion dating and broad salary comparisons remain deliberately bounded where accounts differ.</p></section>
+    <section class="appendix page sources" id="sources"><h2>Where the record comes from.</h2><ul><li><i>Constitution of the National League of Professional Base Ball Clubs</i>, 1876.</li><li>Society for American Baseball Research material on William Hulbert, the founding meeting, enforcement, and the reserve agreement.</li><li>National Baseball Hall of Fame material on Hulbert's presidency and league expulsions.</li><li>Period scored programs and <i>Sporting Life</i> advertising for the measured-audience section.</li><li>Library of Congress material on box scores and the sporting press.</li></ul><p class="source-note">The Hulbert portrait is a small local public-domain derivative and is not enlarged. The interactive diagrams are native HTML explanations, not archival evidence. Exact Cincinnati expulsion dating and broad salary comparisons remain deliberately bounded where accounts differ.</p></section>
   </main>
 
   <aside class="notes" id="notes" aria-label="Private notes saved on this device">
