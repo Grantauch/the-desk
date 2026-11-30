@@ -203,6 +203,9 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
               <a class="action" href={hub.href} aria-label={`Open ${hub.activities[0] === 'map' ? 'map' : 'story'}: ${hub.title.replaceAll("'", '’')}`}>
                 {hub.activities[0] === 'map' ? 'Open map' : 'Open story'} <span aria-hidden="true">→</span>
               </a>
+              {hub.slug === 'ush9-bytesize-the-line-that-wouldnt-move' && (
+                <a class="card-intro" href="/storyhubs/view/ush9-bytesize-the-line-that-wouldnt-move/" aria-label="Read the introduction: The Line That Wouldn’t Move">Read the introduction</a>
+              )}
             </div>
           </article>
         ))}
@@ -414,6 +417,7 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
   .archive-sources a{display:inline-flex;align-items:center;min-height:24px;color:#efe0a8;text-decoration:underline;text-underline-offset:.16em}
   .type{position:absolute;z-index:1;bottom:8px;left:9px;padding:4px 7px;background:#172321f0;border:1px solid #9da58c;border-radius:4px;color:#f2ecda;font:700 .65rem var(--mono);letter-spacing:.045em;text-transform:uppercase}
   .card .archive-type{position:static;margin:0 0 6px}
+  .card-intro{display:inline-flex;align-items:center;min-height:44px;color:#f5dcad;text-decoration:underline;text-underline-offset:3px;font-size:.84rem;font-weight:700}
   .card-body{padding:11px 13px 13px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
   .card-body .course-tag{display:flex;align-items:center;gap:6px;color:var(--secondary);font-size:.74rem;font-weight:640}
   .card h4{font:400 clamp(1.36rem,2.3vw,1.8rem)/1.12 var(--serif);letter-spacing:-.034em;margin:4px 0}
