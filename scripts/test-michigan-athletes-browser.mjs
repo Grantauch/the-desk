@@ -340,6 +340,74 @@ await test('the teacher page lists teams by hour and prints a merged report', as
   await Promise.all([cb.context.close(), cbA.context.close(), cbB.context.close()]);
 });
 
+for (const scenario of ['cancel keeps saved work', 'classmate took the new choice', 'project context no longer matches']) {
+  await test(`existing project profile return: ${scenario}`, async () => {
+    const current = 'jim-abbott';
+    const candidate = 'claressa-shields';
+    const s = world();
+    const cb = await chromebook(s, {width: 390});
+    try {
+      const page = await open(cb, `/hubs/${HUB}.html?pick=${current}`);
+      await passGate(page, s.pin(PEOPLE.ada));
+      await page.locator('[data-mode="solo"]').click();
+      await page.locator('[data-action="confirm-pick"]').click();
+      await page.locator('#moh-work').waitFor({ state: 'visible' });
+      const writing = 'Fictional saved answer for the subject change browser check.';
+      await page.locator('#moh-a-fact-born').fill(writing);
+      await page.evaluate(() => window.__deskSave.saveCloud());
+      await waitFor(() => s.rows('Progress').some(r => JSON.stringify(r).includes(writing)));
+      const original = s.rows('Project Teams').find(r => r.Hub === HUB);
+      const teamChoice = () => s.rows('Project Teams').find(r => r['Team ID'] === original['Team ID'] && r.Hub === HUB)?.Choice;
+      const chooseCalls = () => cb.net.calls.filter(c => c.endsWith(':choose')).length;
+      const before = chooseCalls();
+      await page.locator('[data-action="change"]').click();
+      await page.locator(`.picker-entry:has([data-slug="${candidate}"]) a.tag`).click();
+      if (scenario === 'classmate took the new choice') {
+        const classmate = await chromebook(s, { width: 390 });
+        try {
+          const other = await open(classmate, `/hubs/${HUB}.html?pick=${candidate}`);
+          await passGate(other, s.pin(PEOPLE.grace));
+          await other.locator('[data-mode="solo"]').click();
+          await other.locator('[data-action="confirm-pick"]').click();
+          await other.locator('#moh-work').waitFor({ state: 'visible' });
+        } finally { await classmate.context.close(); }
+      }
+      if (scenario === 'project context no longer matches') {
+        await page.evaluate((hub) => {
+          const key = hub + ':change-profile';
+          const raw = sessionStorage.getItem(key);
+          if (raw) sessionStorage.setItem(key, JSON.stringify({ ...JSON.parse(raw), id: 'different-fictional-project' }));
+        }, HUB);
+      }
+      await page.getByRole('link', {name: 'Choose this athlete'}).first().click();
+      await page.waitForURL(new RegExp('pick=' + candidate));
+      await page.waitForFunction(() => document.getElementById('stage-pick')?.getBoundingClientRect().height > 0 || document.getElementById('moh-work')?.getBoundingClientRect().height > 0);
+      assert.equal(await gate(page).isVisible(), false, 'sign-in is still present');
+      assert.equal(teamChoice(), current, 'subject is unchanged before confirmation');
+      assert.equal(chooseCalls(), before, 'no change write before confirmation');
+      assert.ok(s.rows('Progress').some(r => JSON.stringify(r).includes(writing)), 'saved writing still exists before confirmation');
+      if (scenario === 'project context no longer matches') {
+        assert.equal(await page.locator('#stage-pick').isVisible(), false);
+        assert.equal(await page.locator('#moh-a-fact-born').inputValue(), writing);
+        return;
+      }
+      assert.equal(await page.locator('#stage-pick').isVisible(), true, 'must return to the existing project change picker, not the original workspace');
+      if (scenario === 'classmate took the new choice') {
+        assert.equal(await page.locator(`[data-slug="${candidate}"]`).isDisabled(), true);
+        assert.equal(await page.locator(`[data-slug="${current}"]`).getAttribute('aria-pressed'), 'true');
+        assert.match(await page.locator('#setup-msg').innerText(), /already been chosen/);
+      } else {
+        assert.equal(await page.locator(`[data-slug="${candidate}"]`).getAttribute('aria-pressed'), 'true');
+      }
+      await page.locator('#stage-pick [data-action="back-mode"]').click();
+      await page.locator('#moh-work').waitFor({state:'visible'});
+      assert.equal(teamChoice(), current);
+      assert.equal(chooseCalls(), before);
+      assert.equal(await page.locator('#moh-a-fact-born').inputValue(), writing);
+    } finally { await cb.context.close(); }
+  });
+}
+
 await browser.close();
 server.close();
 console.log(`\n${passed} passed, ${failures} failed`);

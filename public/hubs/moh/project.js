@@ -161,7 +161,7 @@
     setupMsg('');
     title.focus();
   }
-  function enterSetup(mode) {
+  function enterSetup(mode, preferred) {
     show('moh-setup');
     var acc = window.__deskSave.account();
     $('#setup-hello').textContent = 'Hi ' + (acc && acc.firstName || 'there') + '. Choose one. If you are working with a partner, only one of you starts the team.';
@@ -169,19 +169,35 @@
     // Back from a profile read during setup: return to the picker with that choice ready.
     var back = recallSetup();
     if (!mode && back && new URLSearchParams(location.search).get('pick')) S.setupMode = back;
-    if (mode === 'change' || S.setupMode) { buildPicker(); stage('pick'); }
+    if (mode === 'change' || S.setupMode) { buildPicker(preferred); stage('pick'); }
     else stage('mode');
   }
-  function rememberSetup() { try { sessionStorage.setItem(HUB + ':setup-mode', S.setupMode || ''); } catch (e) { /* fine */ } }
+  function rememberSetup() {
+    try {
+      if (S.setupMode === 'change' && S.team) {
+        sessionStorage.removeItem(HUB + ':setup-mode');
+        sessionStorage.setItem(HUB + ':change-profile', JSON.stringify({ id: S.team.id, role: S.team.role, choice: S.team.choice }));
+      } else {
+        sessionStorage.setItem(HUB + ':setup-mode', S.setupMode || '');
+      }
+    } catch (e) { /* fine */ }
+  }
+  function takeChangeProfile() {
+    try {
+      var key = HUB + ':change-profile', pending = sessionStorage.getItem(key);
+      sessionStorage.removeItem(key);
+      return pending ? JSON.parse(pending) : null;
+    } catch (e) { return null; }
+  }
   function recallSetup() {
     var m = ''; try { m = sessionStorage.getItem(HUB + ':setup-mode') || ''; sessionStorage.removeItem(HUB + ':setup-mode'); } catch (e) { /* fine */ }
     return m === 'solo' || m === 'pair' ? m : '';
   }
-  function buildPicker() {
+  function buildPicker(preferred) {
     var grid = $('#pick-grid'); grid.innerHTML = '';
     var want = new URLSearchParams(location.search).get('pick');
     if (!S.picked && vet(want) && S.taken.indexOf(want) < 0) S.picked = want;
-    if (S.setupMode === 'change' && S.team) S.picked = S.team.choice;
+    if (S.setupMode === 'change' && S.team) S.picked = vet(preferred) && S.taken.indexOf(preferred) < 0 ? preferred : S.team.choice;
     VETS.forEach(function (v) {
       var taken = S.taken.indexOf(v.slug) >= 0;
       var card = el('button', { type: 'button', class: 'vcard' + (taken ? ' taken' : '') + (S.picked === v.slug ? ' picked' : ''), 'data-slug': v.slug, 'aria-pressed': S.picked === v.slug ? 'true' : 'false' });
@@ -515,7 +531,15 @@
     $('#moh-wait p').textContent = 'Opening your project…';
     api('status').then(function (r) {
       S.taken = r.taken || [];
-      if (r.team) enterWork(r.team); else enterSetup();
+      var pending = takeChangeProfile();
+      if (!r.team) { enterSetup(); return; }
+      enterWork(r.team);
+      var want = new URLSearchParams(location.search).get('pick');
+      if (want && vet(want) && pending && r.team.id && pending.id === r.team.id &&
+          pending.role === r.team.role && pending.choice === r.team.choice) {
+        enterSetup('change', want);
+        if (S.taken.indexOf(want) >= 0) setupMsg('That veteran has already been chosen in your class. Your current choice is unchanged.');
+      }
     }).catch(function (e) {
       bug(e);
       $('#moh-wait p').textContent = e.message + ' ';
@@ -564,7 +588,7 @@
   $('#join-code').addEventListener('keydown', function (e) { if (e.key === 'Enter') joinTeam(); });
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && S.team) pollPartner(); });
   window.addEventListener('desk-save:account', function () { if (!S.team) load(); });
-  window.addEventListener('desk-save:reset', function () { leaveWork(); show('moh-wait'); $('#moh-wait p').textContent = 'Sign in with your lunch PIN to open your project.'; });
+  window.addEventListener('desk-save:reset', function () { takeChangeProfile(); leaveWork(); show('moh-wait'); $('#moh-wait p').textContent = 'Sign in with your lunch PIN to open your project.'; });
 
   installGuides();
 
