@@ -68,14 +68,14 @@
       "id": "A04",
       "status": "shipped",
       "type": "archival-photo",
-      "role": "Open Graph sharing card for Two Sources",
+      "role": "Watergate chapter setting photograph in Two Sources",
       "sourceMode": "archival-photo",
       "subject": "Watergate complex, 1973, photographed by Yoichi Okamoto",
-      "sourceUrl": "https://catalog.archives.gov/",
-      "rightsStatus": "credited-national-archives-existing-site-asset",
-      "provenance": "Uses the already credited photograph in the site's Who Took the Files StoryHub; local public asset is sealed in this release instead of duplicating binary bytes.",
-      "htmlSafeZone": "Social share image only",
-      "responsiveCrop": "Social platforms control crop",
+      "sourceUrl": "https://catalog.archives.gov/id/546613",
+      "rightsStatus": "public-domain-us-epa",
+      "provenance": "Yoichi Okamoto, May 1973, EPA DOCUMERICA, NARA 546613 / 412-DA-4126. Existing local derivative reused unchanged. The visible caption distinguishes the later setting photograph from the June 1972 burglary and links the source and public domain record.",
+      "htmlSafeZone": "Caption outside the complete photographic frame",
+      "responsiveCrop": "Complete 1200 by 809 local derivative scales proportionally without cropping or a color filter",
       "deployPath": "/storyhub/hh/who-took-the-files/assets/a06-watergate.jpg"
     }
   ]
