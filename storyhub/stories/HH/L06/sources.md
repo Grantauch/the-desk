@@ -19,6 +19,14 @@ This StoryHub compares the source structure of the 1969 “Paul is dead” rumor
 
 ## Boundaries and disagreements
 
+### Watergate setting photograph — December 1, 2026
+
+- Yoichi Okamoto, *Watergate Complex. Washington Monument*, May 1973. EPA DOCUMERICA; National Archives identifier [546613](https://catalog.archives.gov/id/546613), local identifier 412-DA-4126.
+- The [NARA-contributed original and public domain record](https://commons.wikimedia.org/wiki/File:WATERGATE_COMPLEX._WASHINGTON_MONUMENT_-_NARA_-_546613.jpg) identify the photographer, date and federal EPA origin. The existing local 1200 × 809 JPEG is reused without changing its bytes; the original record is 3000 × 2022. The one-pixel aspect rounding belongs to the existing derivative.
+- This later photograph establishes the location. It does not document the burglary itself or prove a claim about who ordered it. The caption preserves that distinction. The radio receiver and source-count instruments retain their explanatory purpose.
+
+### Existing narrative boundaries
+
 - Accounts differ on the precise national spread sequence. The page uses “about three weeks” and does not fabricate a station-by-station chronology.
 - LaBour's intention is reported as his later account. The page says he wrote satire and invented most, not necessarily every, familiar clue.
 - The Post's rule is stated as requiring a second independent confirmation for anonymous information; exact newsroom formulations vary by account.
