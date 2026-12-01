@@ -42,9 +42,9 @@ export const interactiveExperiences: Hub[] = [
     course: 'just for fun',
     kind: 'arcade ice hockey game',
     theme: 'scoreboard',
-    previewEyebrow: '4 on 4 · local multiplayer · beta',
+    previewEyebrow: '4 on 4 · local and online beta',
     href: '/hubs/icebreak.html',
-    blurb: 'Take the ice in a fast local arcade hockey game. Skate, pass, shoot, body-check, and choose School, Park, or Mars. Play against AI or share the rink with up to eight local controller seats using keyboard, touch, or gamepads. First Shift beta; online multiplayer is not available.',
+    blurb: 'Play solo, locally, or in an online beta room for up to eight. Use keyboard or touch online. Gamepads work in local play.',
   },
   {
     name: 'bridge lab',
