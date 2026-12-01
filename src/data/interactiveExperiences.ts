@@ -506,4 +506,14 @@ export const interactiveExperiences: Hub[] = [
     blurb:
       'Gross vs. net, withholdings, W-4s, and where your money actually goes. Study modes include flashcards, matching, and a quiz.',
   },
+  {
+    name: 'Demolition Derby Online Beta',
+    section: 'game',
+    course: 'just for fun',
+    kind: 'online demolition derby',
+    theme: 'street',
+    previewEyebrow: 'online beta · up to 8 drivers',
+    href: 'https://play.freegameplace.com/derby/',
+    blurb: 'Join a room or make a private one for friends. Drive into the dirt arena and try to be the last car running. This online beta supports up to eight drivers per room.',
+  },
 ];
