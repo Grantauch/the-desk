@@ -18,7 +18,8 @@ const archiveSources = '.archive-sources a';
 const optionalIntro = 'a.card-intro';
 const sequelIntroPath = '/storyhubs/view/ush9-bytesize-the-line-that-wouldnt-move/';
 const marneIntroPath = '/storyhubs/view/ush9-bytesize-marne/';
-const cardIntroPaths = [marneIntroPath, sequelIntroPath].sort();
+const whyFoughtIntroPath = '/storyhubs/view/ush9-bytesize-why-they-fought/';
+const cardIntroPaths = [marneIntroPath, sequelIntroPath, whyFoughtIntroPath].sort();
 const storyAnchors = `a:not(${archiveSources}):not(${optionalIntro})`;
 const l015ArchiveLinks = [
   'https://www.loc.gov/item/99614203/',
@@ -135,13 +136,16 @@ async function testLibrary(page, viewport) {
   assert.deepEqual(hrefs.toSorted(), protectedStoryLinks.toSorted(), 'All current catalog URLs and only the Somme cross-list');
   assert.equal(new Set(hrefs).size, hrefs.length, 'Every lesson URL has exactly one catalog card');
   assert.deepEqual(await hrefsOf(library.locator(`[data-entry] ${optionalIntro}`)).then(links => links.sort()), cardIntroPaths,
-    'Only the Marne and Somme cards supply supplemental introductions');
+    'Only the reviewed Marne, Somme and Why They Fought cards supply supplemental introductions');
   const sequelCard = library.locator('[data-entry]').filter({ has: page.locator('a.card-intro[href="' + sequelIntroPath + '"]') });
   assert.deepEqual(await hrefsOf(sequelCard.locator(storyAnchors)), ['/hubs/ush9-bytesize-the-line-that-wouldnt-move.html'],
     'The supplemental introduction does not replace the sequel lesson link');
   const marneCard = library.locator('[data-entry]').filter({ has: page.locator('a.card-intro[href="' + marneIntroPath + '"]') });
   assert.deepEqual(await hrefsOf(marneCard.locator(storyAnchors)), ['/hubs/ush9-bytesize-marne.html'],
     'The Marne introduction does not replace the lesson link');
+  const whyFoughtCard = library.locator('[data-entry]').filter({ has: page.locator('a.card-intro[href="' + whyFoughtIntroPath + '"]') });
+  assert.deepEqual(await hrefsOf(whyFoughtCard.locator(storyAnchors)), ['/hubs/ush9-bytesize-why-they-fought.html'],
+    'The Why They Fought introduction does not replace the lesson link');
   assert.deepEqual(await visibleTitles(), firstLook.slice(0, pageSize), 'Approved top cards, paged for the viewport');
   const feature = library.getByRole('link', { name: 'Open the story: Thirty-seven Days' });
   assert.equal(await feature.getAttribute('href'), '/hubs/ush9-bytesize-thirty-seven-days.html');

@@ -1,0 +1,96 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { storyHubs } from '../../../data/storyhubs';
+
+const story = storyHubs.find(({ slug }) => slug === 'ush9-bytesize-why-they-fought');
+if (!story) throw new Error('Why They Fought is missing from the StoryHub catalog');
+---
+
+<Base title="Why They Fought: Introduction" description="An optional introduction to the different decisions that brought countries into World War I between 1914 and 1917.">
+  <article class="dossier" aria-labelledby="intro-title">
+    <a class="back" href="/storyhubs/">← Back to Story Hubs</a>
+    <header>
+      <p class="eyebrow">U.S. History / World War I / 1914–1917</p>
+      <h1 id="intro-title">Why They Fought</h1>
+      <p>A war can have one starting date and many reasons for joining it. This story opens nine country files. Those nine are a selection of the countries involved, and they did not all enter the war together.</p>
+      <div class="start-row">
+        <a class="start" href={story.href}>Open the story <span aria-hidden="true">→</span></a>
+        <span>Optional introduction. Nothing to turn in.</span>
+      </div>
+    </header>
+
+    <section aria-labelledby="outbreak-title">
+      <h2 id="outbreak-title">Start with the outbreak</h2>
+      <p>Austria-Hungary declared war on Serbia on <time datetime="1914-07-28">July 28, 1914</time>. Within days, Germany, Russia, France and Britain were also at war. Alliances, military plans and leaders’ decisions helped turn a regional conflict into a much wider one.</p>
+      <p class="source">Dates: <a href="https://www.theworldwar.org/learn/about-wwi/key-dates">National WWI Museum and Memorial: Key dates</a>. For the decisions between them, read the <a href="/storyhubs/view/ush9-bytesize-thirty-seven-days/">Thirty-seven Days introduction</a>.</p>
+    </section>
+
+    <section aria-labelledby="entries-title">
+      <h2 id="entries-title">Two countries that waited</h2>
+      <ol class="entries">
+        <li>
+          <div><time datetime="1915-05-23">May 23, 1915</time><h3>Italy</h3></div>
+          <div><p>Italy had belonged to an alliance with Germany and Austria-Hungary, but stayed neutral in 1914. After negotiating promises of territory with the Entente powers, it declared war on Austria-Hungary in May 1915. A prewar alliance did not determine its choice.</p>
+          <p class="source"><a href="https://www.theworldwar.org/learn/about-wwi/italy-enters-world-war-i">National WWI Museum and Memorial: Italy enters World War I</a>.</p></div>
+        </li>
+        <li>
+          <div><time datetime="1917-04-06">April 6, 1917</time><h3>United States</h3></div>
+          <div><p>The United States remained neutral until 1917. Germany’s renewed submarine attacks on shipping and a proposed German alliance with Mexico helped move it toward war. Congress declared war on Germany on April 6, after President Woodrow Wilson asked it to do so on April 2.</p>
+          <p class="source"><a href="https://history.state.gov/milestones/1914-1920/wwi">Office of the Historian: U.S. entry into World War I</a>.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="record" aria-labelledby="record-title">
+      <div>
+        <p class="eyebrow">One piece of the evidence</p>
+        <h2 id="record-title">A message in code</h2>
+        <p>The Zimmermann Telegram proposed a German alliance with Mexico if the United States entered the war. It offered support for Mexico to recover Texas, New Mexico and Arizona. This was a proposal, not an agreement that Mexico joined the war.</p>
+        <p>British codebreakers read the message. Its publication in March 1917 made the proposal public. Read the <a href="https://www.archives.gov/milestone-documents/zimmermann-telegram">National Archives transcript and explanation</a> beside the coded page.</p>
+      </div>
+      <figure>
+        <a href="/storyhub/ush9/why-they-fought/assets/zimmermann-telegram.webp" aria-label="Open the full Zimmermann Telegram scan">
+          <img src="/storyhub/ush9/why-they-fought/assets/zimmermann-telegram.webp" width="1100" height="1393" alt="A telegram page filled with groups of code numbers rather than readable sentences." loading="lazy" decoding="async" />
+        </a>
+        <figcaption>The telegram as received in code by the German ambassador to Mexico, January 1917. National Archives, NAID 302025. Existing public domain scan, shown in full. <a href="https://commons.wikimedia.org/wiki/File:Zimmermann_Telegram_as_Received_by_the_German_Ambassador_to_Mexico_-_NARA_-_302025.jpg">Image and rights record</a>.</figcaption>
+      </figure>
+    </section>
+
+    <footer class="next">
+      <h2>Read each file on its own terms</h2>
+      <p>In the story, compare what each government feared, what it wanted and when it acted. A government’s stated reason is evidence to examine; it does not tell us what every person in that country believed.</p>
+      <a class="start" href={story.href}>Open the nine country files <span aria-hidden="true">→</span></a>
+    </footer>
+  </article>
+</Base>
+
+<style>
+  .dossier{--paper:#f5f1e5;--ink:#202f29;--green:#244b3b;--rule:#b7bbaa;max-width:49rem;margin-inline:auto;padding:clamp(1rem,4vw,2.25rem);color:var(--ink);background:var(--paper);border-top:6px solid var(--green);line-height:1.6}
+  .dossier a{color:#244b3b;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
+  .dossier a:focus-visible{outline:3px solid #7b4323;outline-offset:4px}
+  .back,.start{display:inline-flex;align-items:center;min-height:44px}
+  header{margin:.6rem 0 1.7rem}
+  h1,h2,h3{font-family:Georgia,serif;line-height:1.15}
+  h1{font-size:clamp(2.2rem,7vw,4rem);margin:.45rem 0 .75rem}
+  h2{font-size:clamp(1.4rem,4vw,2rem);margin:0 0 .65rem}
+  h3{font-size:1.25rem;margin:.3rem 0 0}
+  p,figure{margin:0}
+  p+p{margin-top:.65rem}
+  section+section{margin-top:1.65rem}
+  .eyebrow,time{font:700 .82rem/1.5 ui-monospace,monospace;color:var(--green)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.055em}
+  .start-row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:1rem}
+  .dossier .start{padding:.45rem .85rem;gap:.45rem;border-radius:.3rem;background:var(--green);color:white;font-weight:700}
+  .source,figcaption,.start-row>span{font-size:.9rem}
+  .source{margin-top:.65rem}
+  .entries{list-style:none;margin:.8rem 0 0;padding:0;border-top:1px solid var(--rule)}
+  .entries li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+  .record{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:1.3rem}
+  .record h2{margin-top:.3rem}
+  img{display:block;width:100%;height:auto;background:#e4dcc9}
+  figure>a{display:block}
+  figcaption{padding:.6rem .75rem;background:#e5e4d5}
+  .next{margin-top:1.65rem;padding-top:1rem;border-top:2px solid var(--green)}
+  .next .start{margin-top:.85rem}
+  @media(max-width:600px){.record,.entries li{grid-template-columns:minmax(0,1fr)}.entries li{gap:.5rem}.record figure{max-width:26rem;margin-inline:auto}}
+</style>
