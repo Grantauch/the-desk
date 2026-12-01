@@ -1,4 +1,18 @@
 {
+  "why-they-fought-introduction-2026-11-30": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #637: optional reading-only introduction to the existing nine-country StoryHub, linked from its library card and the sitemap.",
+    "verification_status": "FULL_CANONICAL_SIX_FOCUSED_BROWSER_JOURNEYS_AND_SYNTHETIC_TURN_IN_PASS",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Museum, Office of the Historian and National Archives sources distinguish the 1914 outbreak, Italy's 1915 entry and the U.S. declaration against Germany in April 1917. The telegram is a conditional proposal, not proof that Mexico joined it; the nine files are a selection of participants.",
+      "The existing NARA 302025 scan is unchanged, uncropped and linked to its rights record and readable transcript. No new response fields, student service, save logic or lesson runtime changes.",
+      "All six built Chromium journeys passed: 320, 390, 1366 and 1920 pixels, touch entry, keyboard activation, library search/paging, reduced motion and script-disabled reading/navigation. All five script-enabled contexts had zero full-page WCAG A/AA violations; axe was not run in the script-disabled context. Real Turn In code with fictional accounts passed PIN entry, autosave, fresh-device restore and final submission.",
+      "Full canonical npm run verify exited 0: zero errors and warnings, 65 built pages, 215 HTML files, 7136 local references, 38 releases and 407 sealed files. No tracked source was changed by verification. Protected CI, merge and production remain separate pending checkpoints."
+    ]
+  },
   "baseball-archival-context-2026-11-30": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

@@ -13,6 +13,7 @@ const paths = [
   '/us-history/',
   '/us-history/syllabus/',
   '/storyhubs/',
+  '/storyhubs/view/ush9-bytesize-why-they-fought/',
   ...storyHubs.map((hub) => hub.href),
   '/hidden-history/',
   '/hidden-history/syllabus/',
