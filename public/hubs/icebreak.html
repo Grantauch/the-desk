@@ -138,7 +138,7 @@ button:focus-visible,select:focus-visible,.seats summary:focus-visible{outline:3
         </section>
       </div>
       <button class="primary" id="playBtn">DROP THE PUCK →</button>
-      <button id="online-open" type="button" hidden>Play online beta</button><small id="overlayFooter">GAMEPAD SUPPORTED · LOCAL PLAY · NETWORK PLAY IN A LATER BATCH</small>
+      <button id="online-open" type="button" hidden>Play online beta</button><small id="overlayFooter">GAMEPAD SUPPORTED · LOCAL PLAY · ONLINE BETA</small>
     </section>
   </div>
 </div>
@@ -1457,7 +1457,7 @@ function applySnapshot(current, frame, roomCode, localSeat) {
     world:newWorld?frame:current?.world??null};
 }
 
-const endpoint=/*@@ICEBREAK_ENDPOINT@@*/ null;
+const endpoint=/*@@ICEBREAK_ENDPOINT@@*/ 'wss://play.freegameplace.com/icebreak/';
 const by=id=>document.getElementById(id);
 const dialog=by('online-room');
 const trigger=by('online-open');
