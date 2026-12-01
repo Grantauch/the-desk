@@ -1363,8 +1363,8 @@ window.MOH_VETERANS = [
 "died": "1990-01-18",
 "diedPlace": "",
 "buried": "Arlington National Cemetery, Virginia",
-"action": "1918-05-21",
-"actionLabel": "May 21 to October 1918",
+"action": "1918-05-31",
+"actionLabel": "May 31 to October 1918",
 "place": "Captured at sea, escaped from Villingen prison camp, Germany",
 "lat": 48.06,
 "lon": 8.46,
@@ -1379,7 +1379,7 @@ window.MOH_VETERANS = [
 "He went to the U.S. Naval Academy. In World War I he served on the USS President Lincoln, a ship carrying troops across the Atlantic."
 ],
 "day": [
-"On May 21, 1918, the German submarine U-90 sank the President Lincoln. Izac was taken prisoner on board the U-boat. He listened and learned how German submarines moved, and he knew the Allies needed that information.",
+"On May 31, 1918, the German submarine U-90 sank the President Lincoln. Izac was taken prisoner on board the U-boat. He listened and learned how German submarines moved, and he knew the Allies needed that information. His Medal of Honor citation gives May 21, but a Navy report written days after the sinking records May 31.",
 "On the way to a prison camp he jumped through the window of a speeding train while guards shot at him. He was caught. Later he broke out through barbed wire fences at Villingen, drawing the guards' fire so others could escape. He crossed the mountains of southwest Germany eating raw vegetables and swam the Rhine River at night to reach Switzerland."
 ],
 "after": [
@@ -1424,6 +1424,14 @@ window.MOH_VETERANS = [
 ],
 "scene": "A prisoner in a Navy uniform leaping from the window of a moving train at night while a guard fires.",
 "links": [
+[
+"Original Medal of Honor citation (National Archives)",
+"https://docsteach.org/document/citation-edouard-izac-medal-of-honor/"
+],
+[
+"Navy report on the sinking, June 2, 1918",
+"https://www.history.navy.mil/research/publications/documentary-histories/wwi/june-1918/rear-admiral-henry-b.html"
+],
 [
 "Edouard Izac on Wikipedia",
 "https://en.wikipedia.org/wiki/Edouard_Izac"
