@@ -121,14 +121,14 @@
     whoEl.innerHTML = '<h4></h4><img alt="" hidden><p class="name"></p><p></p>';
     whoEl.children[0].textContent = a.title;
     var img = whoEl.children[1];
+    whoEl.children[2].textContent = a.name;
+    whoEl.children[3].textContent = a.text;
     if (a.img) {
       img.alt = a.name;
       img.onload = function () { img.hidden = false; };
       img.onerror = function () { img.remove(); };
       img.src = IMG + a.img;
     } else img.remove();
-    whoEl.children[2].textContent = a.name;
-    whoEl.children[3].textContent = a.text;
   };
   var goStep = function () {};
   showStepText(0);
