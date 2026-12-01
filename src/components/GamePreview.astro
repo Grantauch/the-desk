@@ -14,6 +14,7 @@ const subjectCues: Record<string, { skin: string; cues: string[] }> = {
   'checklings · pixel camp': { skin: 'subject-checklings', cues: ['care for your companion', 'explore the camp', 'grow together'] },
   'pond': { skin: 'subject-pond', cues: ['paint materials', 'combine elements', 'save your world'] },
   'gridiron blitz': { skin: 'subject-gridiron', cues: ['read the defense', 'make the cut', 'reach the end zone'] },
+  'demolition derby online beta': { skin: 'subject-derby', cues: ['join a room', 'hit the dirt arena', 'be the last car running'] },
   'dry county': { skin: 'subject-dry-county', cues: ['run a route', 'avoid roadblocks', 'find the jugs'] },
   'blitzkrieg': { skin: 'subject-blitzkrieg', cues: ['10 playable maps', 'defend the road', 'upgrade the guns'] },
   'robber barons': { skin: 'subject-robber-barons', cues: ['buy railroads', 'negotiate deals', 'survive 1893'] },
@@ -179,6 +180,10 @@ const subject = subjectCues[label.toLowerCase()];
   .game-preview.subject-gridiron .subject-strip { border-color: #d5fc57; }
   .game-preview.subject-gridiron::before { content: ''; position: absolute; top: 0; bottom: 0; right: 18%; width: 34%; transform: skew(-19deg); opacity: .34; background: repeating-linear-gradient(90deg, transparent 0 15px, #a2d69c 15px 16px, transparent 16px 46px); pointer-events: none; }
 
+  .game-preview.subject-derby { background: linear-gradient(135deg, #4a3021, #241a18 68%, #694b30); }
+  .game-preview.subject-derby .preview-heading strong { color: #fff0d8; }
+  .game-preview.subject-derby .preview-heading span { color: #edbb84; }
+  .game-preview.subject-derby .subject-strip { border-color: #d79558; }
   .game-preview.subject-dry-county { background: linear-gradient(135deg, #442b22, #211d1b 70%, #64513a); }
   .game-preview.subject-blitzkrieg { background: linear-gradient(135deg, #29332d, #161f20 68%, #4e503a); color: #f6f1df; }
   .game-preview.subject-robber-barons { background: linear-gradient(135deg, #2f3b42, #152028 70%, #566066); }
