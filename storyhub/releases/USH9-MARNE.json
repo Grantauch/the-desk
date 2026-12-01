@@ -16,7 +16,7 @@
     {
       "path": "/storyhub/ush9/marne/assets/marne.js",
       "bytes": 50169,
-      "sha256": "61d8d660f6f5d01758ce54a54741cb5e9a5ac130edd0776c84c600f62b6d86a7",
+      "sha256": "7039432c5089e17c03ac1d6325da410c4b8955eea91d04b900f94b3e78ab6a35",
       "assetId": "M01"
     },
     {
@@ -145,5 +145,5 @@
     }
   ],
   "totalBytes": 1611581,
-  "sealedAt": "2026-10-28"
+  "sealedAt": "2026-12-01"
 }
