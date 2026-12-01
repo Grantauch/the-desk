@@ -577,5 +577,31 @@
         "bytes": 10670
       }
     ]
+  },
+  {
+    "game": "Demolition Derby Online Beta",
+    "route": "https://play.freegameplace.com/derby/",
+    "source": "https://play.freegameplace.com/derby/",
+    "credit": null,
+    "depicted": "The online beta’s original Arena 06 lobby scene with parked cars. Captured from the published client running offline with the game’s original arena models, with interface hidden. No public match or real room used.",
+    "rights": "Original game arena and vehicle models from Grant's Demolition Derby project; no third-party image added.",
+    "sourceImageSha256": "fa9955ef9d6dadfd2649db77d460c9395d4c63b437c523fdecfcb2a7d3d12e44",
+    "covers": [
+      {
+        "file": "demolition-derby-online-384.webp",
+        "sha256": "22630a9f014c045427b037be75a86dc885ff3cc5b80a03d9f2094e8d154028e8",
+        "width": 384,
+        "height": 216,
+        "bytes": 11492
+      },
+      {
+        "file": "demolition-derby-online-768.webp",
+        "sha256": "8b4a35e85f339a6c85ae544fd706f95866b0c6011f6ce0088aedd818b34e1ab1",
+        "width": 768,
+        "height": 432,
+        "bytes": 36512
+      }
+    ],
+    "sourceBuildSha256": "69335865cb761cb547e7b133262cccfc4646970aee44863d5645bc732ce56463"
   }
 ]
