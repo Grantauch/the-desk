@@ -1,4 +1,15 @@
 {
+  "pullman-opening-context-2026-12-01": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk277: readable full-frame Pullman opening in USH9 L015.",
+    "verification_status": "FOCUSED_QA_AND_CANONICAL_RELEASE_GATES_REQUIRED",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Owner Codex, issue #422, Team Desk task 277. The Who Showed Up opening separates the June 1894 date argument from the existing Pullman photograph, preserving its full frame without filters or overlaid text. A normal-flow source caption distinguishes the archive’s year-level date from the three named days. Phone layouts stack text and evidence; larger screens place them side by side. Original image bytes, all other scenes, lesson scripts, and shared reading/save runtime are retained. The page remains reading-only, with no answer fields or PIN gate. Focused Chromium checks cover 320/390/1366/1920 pixels, touch, reduced motion, script-disabled reading, source keyboard access, timeline/reset, comparison ladder/reset and full-page WCAG A/AA. Canonical verification, protected CI, merge, Netlify publication and hosted readback are separate release steps; physical classroom acceptance is pending. The broader visual overhaul remains open."
+    ]
+  },
   "two-sources-watergate-context-2026-12-01": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
