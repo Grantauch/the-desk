@@ -274,8 +274,8 @@
       "sourceUrl": "https://www.loc.gov/item/00649601/",
       "rightsStatus": "public-domain-1877-print",
       "provenance": "Original 1877 Harper’s Weekly engraving, after D. Bendann photograph. Image retrieved from Lapham’s Quarterly historical reproduction and optimized into locally hosted JPEG derivative. Clearly identified as engraving, not original photograph.",
-      "htmlSafeZone": "Dark type overlay on right, image has documentary composition with crowd and locomotives.",
-      "responsiveCrop": "Keep locomotive and blockade legible; source title and credit remain native HTML.",
+      "htmlSafeZone": "Native lesson copy sits beside the complete engraving on large screens and above it on phones; no text overlays the historical evidence.",
+      "responsiveCrop": "Show the complete existing 1400 by 971 local derivative at its intrinsic aspect ratio, without CSS cropping or filters. Keep the source caption in normal flow below it.",
       "status": "shipped",
       "deployPath": "/storyhub/ush9/l015/assets/a02-martinsburg-1877.jpg"
     },
