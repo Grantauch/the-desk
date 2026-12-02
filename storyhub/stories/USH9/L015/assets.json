@@ -345,8 +345,8 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pullman_strike,_1894_(NBY_1375).jpg",
       "rightsStatus": "public-domain-pre-1931",
       "provenance": "Newberry Library photograph, Pullman strike, 1894 (NBY 1375), via Wikimedia Commons. Local 1280-pixel JPEG derivative. Not a catalog cover.",
-      "htmlSafeZone": "Lesson copy sits in a dark gradient over the left side.",
-      "responsiveCrop": "Crowd and factory buildings stay recognizable at phone and desktop widths.",
+      "htmlSafeZone": "Opening copy occupies a separate column; no text overlays the photograph.",
+      "responsiveCrop": "Preserve the complete local 1280 by 1020 frame at every width with intrinsic image proportions. Caption follows in normal flow; no crop, gradient or color filter.",
       "deployPath": "/storyhub/ush9/l015/assets/a01-pullman-strike-1894.jpg"
     },
     {
