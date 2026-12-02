@@ -406,6 +406,17 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
 .archive-card p {margin:.25rem 0;font-size:.9rem;}
 .player-source {margin-top:1rem;}
 .paper .exhibit a,.olive .exhibit a {color:#324b26;}
+
+/* answer boxes */
+.check {max-width:780px;margin:38px 0 0;padding:18px 22px 20px;background:linear-gradient(145deg,#fbf5e4,#ece0bf);color:#1c231b;border:1px solid #99835d;border-left:6px solid #566442;border-radius:6px;box-shadow:0 10px 24px #0005}
+.two>.check {grid-column:1/-1}
+.check label {display:block;font-size:19px;line-height:1.5;margin:0 0 12px;cursor:text}
+.qcode {display:block;font-family:var(--cond);text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:#566442;margin-bottom:4px}
+.ans {display:block;width:100%;min-height:118px;resize:vertical;font:17px/1.7 var(--serif);color:#1c231b;background:#fffdf6;border:1px solid #b5a57c;border-bottom:2px solid #3b4a2f;border-radius:4px;padding:10px 13px}
+.ans:focus-visible {outline:2px solid #334b30;outline-offset:2px}
+.day-answer {max-width:none;margin-top:8px}
+.day-answer .ans {min-height:260px}
+#filmroom [data-desk-turnin] {margin-top:30px}
 </style>
 <noscript><style>#filmroom .panel[hidden]{display:block} #daytabs{display:none}</style></noscript>
 </head>
@@ -460,6 +471,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
       <div class="stat"><div class="num">15</div><div class="lbl">killed on Okinawa by June 1945</div></div>
     </div>
     <div class="game-files"><figure class="ph exhibit"><img data-photo-key="program" src="/storyhub/bts/mosquito-bowl/assets/program.webp" alt="Cover of the original Christmas Eve game program, titled The Football Classic." loading="lazy" decoding="async"><figcaption>Cover of the original Christmas Eve game program, titled The Football Classic. <a class="source-link" href="https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific" target="_blank" rel="noopener">Marine Corps Association, via The National WWII Museum</a></figcaption></figure><figure class="ph exhibit"><img data-photo-key="program-roster" src="/storyhub/bts/mosquito-bowl/assets/program-roster.webp" alt="An inside page from the original Mosquito Bowl program." loading="lazy" decoding="async"><figcaption>An inside page from the original Mosquito Bowl program. <a class="source-link" href="https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific" target="_blank" rel="noopener">Marine Corps Association, via The National WWII Museum</a></figcaption></figure></div>
+    <div class="check"><label for="cp1"><span class="qcode">Checkpoint 1</span>Someone made a real game program for a football game on a dirt field, three months before an invasion. Look at the cover and the inside page. Why would Marines treat this game like a college bowl game?</label><textarea class="ans" id="cp1" data-q="Checkpoint 1"></textarea></div>
   </div>
 </section>
 
@@ -489,6 +501,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
     </div>
     <p class="player-source"><a class="source-link" href="https://www.uwgoldstarhonorroll.org/service_member/257/robert-frank-baumann" target="_blank" rel="noopener noreferrer">View Bob Baumann’s Wisconsin portrait</a></p>
     <div class="cardbar"><button id="flipall">Flip all</button><button id="fronts">Show all fronts</button></div>
+    <div class="check"><label for="cp2"><span class="qcode">Checkpoint 2</span>Only John McLaughry came home. Pick one of the other three men and explain what the war took from him. Use one fact from the back of his card.</label><textarea class="ans" id="cp2" data-q="Checkpoint 2"></textarea></div>
   </div>
 </section>
 
@@ -507,6 +520,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
       <div class="stat"><div class="num">1943</div><div class="lbl">Purdue goes undefeated with Marine trainees on the roster</div></div>
     </div>
     <div class="portrait-pair pipeline-portraits"><figure class="ph exhibit"><img data-photo-key="tuss" src="/storyhub/bts/mosquito-bowl/assets/tuss.webp" alt="DeOrmond “Tuss” McLaughry, John’s father and his coach at Brown, photographed in 1941." loading="lazy" decoding="async"><figcaption>Tuss McLaughry coached his son John at Brown. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Tuss_McLaughry_in_1941_(cropped).jpg" target="_blank" rel="noopener">1941 photograph · ACME Newspictures</a></figcaption></figure><figure class="ph exhibit"><img data-photo-key="camp" src="/storyhub/bts/mosquito-bowl/assets/camp.webp" alt="Walter Camp, an early architect of American football." loading="lazy" decoding="async"><figcaption>Walter Camp helped shape the rules of American football. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Walter_Chauncey_Camp_portrait_-_DPLA_-_ec85540d1e679f4b006b4ec9d3c716cf.jpg" target="_blank" rel="noopener">Columbus Metropolitan Library</a></figcaption></figure></div>
+    <div class="check"><label for="cp3"><span class="qcode">Checkpoint 3</span>Tony Butkovich joined the Marines and then scored touchdowns for Purdue. Explain how the V12 program made that possible. Who got more out of the deal, Purdue or Butkovich?</label><textarea class="ans" id="cp3" data-q="Checkpoint 3"></textarea></div>
   </div>
 </section>
 
@@ -524,6 +538,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
       <div class="stat"><div class="num">20,000</div><div class="lbl">Black Marines trained at Montford Point, 1942 to 1949</div></div>
       <div class="stat"><div class="num">0</div><div class="lbl">in the infantry regiments that played the Mosquito Bowl</div></div>
     </div>
+    <div class="check"><label for="cp4"><span class="qcode">Checkpoint 4</span>This section gives you two numbers, 20,000 and 0. Explain what those two numbers say together about the Marine Corps in 1944.</label><textarea class="ans" id="cp4" data-q="Checkpoint 4"></textarea></div>
   </div>
 </section>
 
@@ -559,6 +574,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
     <p class="hstate" id="hstate" aria-live="polite"></p>
     <div class="who" id="who" aria-live="polite">Six helmets carry names. Select an underlined helmet to see the player.</div>
     <div class="memorial-portraits portrait-pair"><figure class="ph exhibit"><img data-photo-key="murphy" src="/storyhub/bts/mosquito-bowl/assets/murphy.webp" alt="George Murphy in the June 1945 Notre Dame Alumnus." loading="lazy" decoding="async"><figcaption>George Murphy · Notre Dame captain <a class="source-link" href="https://archives.nd.edu/Alumnus/VOL_0023/VOL_0023_ISSUE_0003.pdf#page=15" target="_blank" rel="noopener">Notre Dame Archives, June 1945</a></figcaption></figure><div class="exhibit archive-card"><strong>Charles Behan</strong><p>Crystal Lake Historical Society</p><a class="source-link" href="https://cl-hs.org/local-history/cemeteries/union-cemetery/gold-star-veterans-union-cemetery/" target="_blank" rel="noopener noreferrer">View archive photograph</a></div></div>
+    <div class="check"><label for="cp5"><span class="qcode">Checkpoint 5</span>Switch the helmets to Summer 1945. Fifteen of 65 is almost one in four. Think of a team or a class you are part of. How many people would one in four be, and what would losing them do to that group?</label><textarea class="ans" id="cp5" data-q="Checkpoint 5"></textarea></div>
   </div>
 </section>
 
@@ -587,7 +603,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
       </div>
       <div class="axis"><span>0</span><span>50,000</span><span>100,000</span><span>150,000</span></div>
     </div>
-    <p class="ask">The film spends most of its time with four American players. Which bar does it show you the least?</p>
+    <div class="check"><label for="cp6"><span class="qcode">Checkpoint 6</span>The film spends most of its time with four American players. Which of these three bars does it show you the least? Why might a filmmaker leave that part out?</label><textarea class="ans" id="cp6" data-q="Checkpoint 6"></textarea></div>
   </div>
 </section>
 
@@ -609,6 +625,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
       <div class="stat"><div class="num">127</div><div class="lbl">minutes in the film</div></div>
       <a class="formbtn" href="https://www.klcc.org/npr-sports/npr-sports/2022-09-15/friday-night-lights-author-tackles-a-historic-wwii-football-match-up" target="_blank" rel="noopener">Listen to the author</a>
     </div>
+    <div class="check"><label for="cp7"><span class="qcode">Checkpoint 7</span>Harry Bissinger fought on Okinawa and did not talk about it. His son wrote the book 78 years after the game. What gets lost when the men who were there stay quiet? Who ends up telling the story instead?</label><textarea class="ans" id="cp7" data-q="Checkpoint 7"></textarea></div>
   </div>
 </section>
 
@@ -633,6 +650,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
     <p>Each card shows something from the movie. Decide if it really happened.</p>
     <div class="ffcount" id="ffcount"></div>
     <div class="ff"><div class="ffcard" id="ffcard" aria-live="polite"></div></div>
+    <div class="check"><label for="cp8"><span class="qcode">Checkpoint 8</span>Pick one Fact or Film card where the movie changed what really happened. What did the movie gain by changing it, and what did it lose?</label><textarea class="ans" id="cp8" data-q="Checkpoint 8"></textarea></div>
   </div>
 </section>
 
@@ -657,7 +675,7 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
   <div class="wrap">
     <p class="kicker">Film Room</p>
     <h2>Pick one. Take a side. Prove it.</h2>
-    <p>These questions do not have right answers. They have stronger and weaker arguments. Read your day before the film, watch, then pick ONE question and write 8 to 10 sentences. Every answer has to point to a specific moment you saw.</p>
+    <p>These questions do not have right answers. They have stronger and weaker arguments. Read your day before the film, watch, then pick ONE question from your day and answer it in the Day box at the bottom of the tab. Every answer has to point to a specific moment you saw.</p>
     <div class="tabs" role="tablist" id="daytabs">
       <button role="tab" aria-selected="true" aria-controls="d1" id="t1">Day 1 · Enlisting</button>
       <button role="tab" aria-selected="false" aria-controls="d2" id="t2">Day 2 · The Game</button>
@@ -668,25 +686,29 @@ footer {background:#101612;color:#e3d7b8;opacity:1}
       <div class="watch">Watch for why each man signs up, what boot camp does to him, and the first time he sees a man die.</div>
       <div class="q"><h3>1A. Is football practice for war?</h3><p>Coaches have called football a war for a hundred years. The Navy believed it too and recruited football players on purpose. After watching boot camp and the first combat, where does the comparison hold up and where does it fall apart? Is calling a football game a war an insult to the men in this movie?</p></div>
       <div class="q"><h3>1B. Rivals in a world war</h3><p>Schreiner resents Butkovich over a scoring record while the whole world is at war. Is that rivalry petty and pointless, or is it the thing that keeps these men human?</p></div>
+      <div class="check day-answer"><label for="day1"><span class="qcode">Day 1 answer</span>Answer 1A or 1B in 8 to 10 sentences. Name your question in your first sentence.</label><textarea class="ans" id="day1" data-q="Film Room Day 1"></textarea></div>
     </div>
     <div class="panel" role="tabpanel" id="d2" aria-labelledby="t2" hidden>
       <div class="watch">Watch for how the men treat the enemy, the USO show, and the game itself and how long it lasts.</div>
       <div class="q q-with-photo"><div><h3>2A. Why a game works when a show does not</h3><p>Bob Hope comes to entertain the Marines and it does not lift them. A football game does. What can playing a game give a person that watching a show cannot? Do you think the same is true for you?</p></div><figure class="ph"><img data-photo-key="hope" src="/storyhub/bts/mosquito-bowl/assets/hope.webp" alt="Bob Hope at an Armed Forces Radio show in Hollywood, around 1944." loading="lazy" decoding="async"><figcaption>Bob Hope on Armed Forces Radio, circa 1944. <a class="source-link" href="https://commons.wikimedia.org/wiki/File:Commandrussellwillsonhope.jpg" target="_blank" rel="noopener">U.S. Armed Forces Radio</a></figcaption></figure></div>
       <div class="q"><h3>2B. Heroes who hate</h3><p>Baumann hates the Japanese and the film does not hide it. One Marine also objects when others take trophies off dead Japanese soldiers. Should a movie about American heroes show them hating? Does showing it mean the movie agrees with it?</p></div>
+      <div class="check day-answer"><label for="day2"><span class="qcode">Day 2 answer</span>Answer 2A or 2B in 8 to 10 sentences. Name your question in your first sentence.</label><textarea class="ans" id="day2" data-q="Film Room Day 2"></textarea></div>
     </div>
     <div class="panel" role="tabpanel" id="d3" aria-labelledby="t3" hidden>
       <div class="watch">Watch for who dies and how the film shows it, the Japanese and Okinawan people on screen, and the final montage.</div>
       <div class="q"><h3>3A. Joy or a funeral?</h3><p>You knew before the movie started that 15 of the 65 players would die. Did knowing that change how the game felt when you watched it? Was the Mosquito Bowl a moment of joy, or a funeral nobody knew they were at?</p></div>
       <figure class="ph ffimg"><img data-photo-key="nagasaki" src="/storyhub/bts/mosquito-bowl/assets/nagasaki.webp" alt="The atomic cloud over Nagasaki, August 9, 1945. U.S. government photograph." loading="lazy"><figcaption>The atomic cloud over Nagasaki, August 9, 1945. U.S. government photograph.</figcaption></figure>
       <div class="q"><h3>3B. What does the ending say?</h3><p>The film ends with the atomic bomb, a young Japanese survivor, tired Marines going home and the Statue of Liberty, all cut together. Critics could not agree on what the director meant. Is the ending a celebration or a mourning? Point to exactly what you saw.</p></div>
+      <div class="check day-answer"><label for="day3"><span class="qcode">Day 3 answer</span>Answer 3A or 3B in 8 to 10 sentences. Name your question in your first sentence.</label><textarea class="ans" id="day3" data-q="Film Room Day 3"></textarea></div>
     </div>
     <div class="panel" role="tabpanel" id="d4" aria-labelledby="t4" hidden>
       <div class="watch">Before you write, work through Film vs Record, the 65 Helmets and Okinawa by the Numbers.</div>
       <figure class="ph ffimg"><img data-photo-key="surrender" src="/storyhub/bts/mosquito-bowl/assets/surrender.webp" alt="Japan signs the surrender aboard USS Missouri in Tokyo Bay, September 2, 1945. U.S. Army Signal Corps." loading="lazy"><figcaption>Japan signs the surrender aboard USS Missouri in Tokyo Bay, September 2, 1945. U.S. Army Signal Corps.</figcaption></figure>
       <div class="q"><h3>Final. Honor or use?</h3><p>Most of these men never told their own stories. Eighty one years later, a director who was not there made a two hour action movie about them, changed some facts, and named it after a game that gets under ten minutes of screen time. Does The Mosquito Bowl honor these men, or does it use them? Take a side. Use at least one fact from this page and one moment from the film.</p></div>
       <div class="q"><h3>Bonus. Who was missing from the field?</h3><p>Every Marine on that Guadalcanal field came from units the Corps kept closed to Black Marines. The film does not mention it. Should it have? What does leaving it out change about the story?</p></div>
+      <div class="check day-answer"><label for="day4"><span class="qcode">Day 4 answer</span>Answer the Final or the Bonus in 8 to 10 sentences. Name your question in your first sentence.</label><textarea class="ans" id="day4" data-q="Film Room Day 4"></textarea></div>
     </div>
-    <p class="watch">Write your Film Room response where Mr. Grant assigned it.</p>
+    <div data-desk-turnin></div>
   </div>
 </section>
 
@@ -858,7 +880,18 @@ document.getElementById('sreset').onclick=function(){si=0;drawStop();};
 drawStop();
 
 /* helmets */
-var HSVG='<svg viewBox="0 0 40 40" aria-hidden="true"><path class="helmet-shell" fill="currentColor" d="M6 24c0-10 7-17 16-17s14 6 14 13v6H22l-2 5H9c-2 0-3-2-3-4z"/><path fill="none" stroke="#D8CBA8" stroke-width="2" d="M22 26h12M26 26v6h8"/><circle cx="17" cy="19" r="2" fill="#D8CBA8"/></svg>';
+/* 1940s leather helmet in profile: stitched crown, ear flap, chin strap, no facemask */
+var HSVG='<svg viewBox="0 0 40 40" aria-hidden="true">'
+ +'<path class="helmet-shell" fill="currentColor" d="M4.5 25.5C4 14.5 11 6.5 20.5 6.5S35.5 12.5 35.5 19.5c0 1.6-.9 2.5-2.3 2.5H29c-1.2 0-1.8 1-1.8 2.2v7.3c0 2.3-1.6 3.7-3.8 3.7h-3.8c-2 0-3.4-1.4-3.6-3.4l-.4-3.2H7c-1.4 0-2.4-1.2-2.5-3.1z"/>'
+ +'<g fill="none" stroke="#2b1f12" stroke-linecap="round" stroke-opacity=".55">'
+ +'<path stroke-width=".9" stroke-dasharray="1.3 1.1" d="M6.9 23C8 14.3 13.5 9.3 20.5 9.3c7.2 0 12 4.3 12.9 10.2"/>'
+ +'<path stroke-width=".9" d="M15.8 27c.6-2 2.6-3.3 5.6-3.3h5.8"/>'
+ +'<path stroke-width=".8" stroke-dasharray="1.1 1" d="M17.6 33.2l-.4-3.8c.3-2.6 1.8-3.8 4.3-3.8h4v5.6c0 1.6-1 2.4-2.4 2.4h-3.6c-1 0-1.6-.3-1.9-.4"/>'
+ +'<path stroke-width="1.5" stroke-opacity=".7" d="M22.5 35.3c3 1.3 7 1.2 10.5-.6"/>'
+ +'</g>'
+ +'<circle cx="21.8" cy="29.6" r="1.9" fill="#2b1f12" fill-opacity=".6"/>'
+ +'<path fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="1.6" stroke-linecap="round" d="M10.5 13.2c2.9-3 6.4-4.4 10.2-4.4"/>'
+ +'</svg>';
 var named={3:['John McLaughry','Brown. Quarterback and captain. Survived Okinawa and came home.',false],
  9:['Dave Schreiner','Wisconsin. 1942 All American end. Died June 21, 1945, after being wounded the day before.',true],
  14:['Bob Baumann','Wisconsin. Tackle. Killed June 6, 1945.',true],
@@ -954,7 +987,7 @@ var ff=[
 var fi=0,score=0,answered=false,card=document.getElementById('ffcard'),cnt=document.getElementById('ffcount');
 function ffdraw(){
   answered=false;
-  if(fi>=ff.length){cnt.textContent='';card.innerHTML='<div class="verdict fact">'+score+' of '+ff.length+'</div><p class="claim">Ask yourself what the movie gained by changing these facts, and what it lost.</p><div class="row"><button class="solid" id="ffagain">Start over</button></div>';document.getElementById('ffagain').onclick=function(){fi=0;score=0;ffdraw();};return;}
+  if(fi>=ff.length){cnt.textContent='';card.innerHTML='<div class="verdict fact">'+score+' of '+ff.length+'</div><p class="claim">Take one card the movie changed into Checkpoint 8 below.</p><div class="row"><button class="solid" id="ffagain">Start over</button></div>';document.getElementById('ffagain').onclick=function(){fi=0;score=0;ffdraw();};return;}
   cnt.textContent='Card '+(fi+1)+' of '+ff.length;
   card.innerHTML='<p class="claim">'+ff[fi][0]+'</p><div class="row"><button class="solid" data-a="fact">Fact</button><button class="solid" data-a="film">Film</button></div>';
   card.querySelectorAll('button[data-a]').forEach(function(b){b.onclick=function(){ffans(b.dataset.a);};});
