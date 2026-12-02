@@ -66,6 +66,7 @@ const firstLook: Record<string, CardNotes> = {
   },
 };
 const additionallyMapped = new Set(['ush9-bytesize-why-they-fought', 'ush9-bytesize-the-line-that-wouldnt-move', 'ush9-bytesize-marne']);
+const evidenceStories = new Set(['hh-bytesize-nuremberg', 'hh-bytesize-glomar']);
 const additionallyInvestigated = new Set([
   'hh-l06-two-sources', 'hh-l03-week-roswell-became-roswell', 'hh-follow-the-money', 'hh-room-1018a', 'hh-burn-the-files',
 ]);
@@ -96,6 +97,7 @@ const order = (slug: string) => {
 const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug)).map((hub) => {
   const notes: CardNotes = firstLook[hub.slug] ?? {};
   const activities = notes.activities ?? (additionallyMapped.has(hub.slug) ? ['map']
+    : evidenceStories.has(hub.slug) ? ['evidence', 'story']
     : additionallyInvestigated.has(hub.slug) ? ['evidence'] : ['story']);
   const course = courseID(hub.course);
   return {

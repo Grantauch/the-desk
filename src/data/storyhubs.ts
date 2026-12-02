@@ -709,7 +709,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     bytesize: 'bytesize no. 6',
     question: 'how did an athlete with zero votes become the most famous competitor of paris 2024?',
-    blurb: 'Raygun and breaking’s only Olympics so far, in seven short sections: the battle footage, how nine judges vote, every one of the 54 votes she lost, how she legally qualified, and the petition claims checked against the record.',
+    blurb: 'Watch Raygun’s Olympic breaking battles, see how nine judges voted across six rounds, and use the record to check how she qualified and what the petition got wrong.',
     cover: '/storyhub/covers/28_zero_points_in_paris.webp',
     coverAlt: "Illustrated StoryHub cover for zero points in paris",
     topics: ['olympics', 'breaking', 'judged sports', 'qualification', 'misinformation', 'online harassment'],
