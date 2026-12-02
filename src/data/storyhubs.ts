@@ -1334,7 +1334,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     question: 'how many ordinary decisions can a safety margin survive before there is no margin left?',
     blurb:
-      'The South Fork dam begins as a state engineering project, is breached and abandoned, then returns as the centerpiece of a private club. Students follow the missing pipes, lowered crest, warnings, storm, flood path, liability fight, and the engineering disagreement that still matters.',
+      'Follow the 1889 Johnstown Flood from the South Fork Dam to town. Switch between the original dam and the club’s changes, then compare what engineers say about why it failed.',
     cover: '/storyhub/covers/56_the_margin.webp',
     coverAlt: "Illustrated StoryHub cover for the margin",
     topics: ['johnstown flood', 'south fork dam', 'gilded age wealth', 'liability', 'safety margin'],
@@ -1395,12 +1395,12 @@ export const storyHubs: StoryHub[] = [
     unit: 'the national stage / standalone',
     period: '1890s to 1948',
     status: 'ready to teach',
-    question: 'how was the fastest sprinter in the world kept out of races when no rule said he could not race?',
+    question: 'who could let Major Taylor race, and who could keep him out?',
     blurb:
-      'The bicycle was the biggest consumer boom of the 1890s and track racing filled arenas. In 1894 the sport voted to admit white members only. In 1899 Marshall Taylor was champion of the world. Students read one season, regroup it by who decided, and separate a cost Taylor chose from a cost others imposed.',
+      'Marshall “Major” Taylor could race professionally even though the League of American Wheelmen barred him from membership. Sort his race entries to see who kept him out and which races he chose to skip.',
     cover: '/storyhub/covers/59_the_entry_list.webp',
     coverAlt: "Illustrated StoryHub cover for the entry list",
-    topics: ['marshall taylor', 'bicycle boom', 'league of american wheelmen', 'eligibility', 'color line'],
+    topics: ['marshall taylor', 'major taylor', 'cycling', 'bicycle boom', 'league of american wheelmen', 'eligibility', 'color line'],
     inside: [
       'A turnable 3D high wheeler and safety bicycle that shows why millions could suddenly ride.',
       'One season of entries, regrouped by who decided, so a total exclusion with no single author becomes visible.',
