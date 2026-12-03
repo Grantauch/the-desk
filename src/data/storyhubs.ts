@@ -1502,7 +1502,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     question: 'what changes when workers stop negotiating as individuals and begin acting together?',
     blurb:
-      'Follow the Knights of Labor through a railroad strike that won back lost pay and a bigger strike that failed. Then try bargaining from both sides to see what workers and employers can do when talks stall.',
+      'Follow the Knights of Labor through a railroad strike that won back lost pay and a bigger strike that failed. Then use a model to see what changes for workers and employers as more people strike.',
     cover: '/storyhub/covers/64_unions_and_collective_bargaining.webp',
     coverAlt:
       "Illustrated StoryHub cover for unions and collective bargaining",
