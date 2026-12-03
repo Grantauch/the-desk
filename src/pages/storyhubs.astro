@@ -70,6 +70,11 @@ const evidenceStories = new Set(['hh-bytesize-nuremberg', 'hh-bytesize-glomar'])
 const additionallyInvestigated = new Set([
   'hh-l06-two-sources', 'hh-l03-week-roswell-became-roswell', 'hh-follow-the-money', 'hh-room-1018a', 'hh-burn-the-files',
 ]);
+const searchAliases: Record<string, string> = {
+  'hh-bytesize-iceworm': 'camp century project iceworm',
+  'hh-bytesize-mincemeat': 'operation mincemeat',
+  'bts-whats-my-name': 'cassius clay',
+};
 const firstSlugs = Object.keys(firstLook);
 
 // The Somme is an existing public map on the Simulations shelf. Cross-list it here
@@ -105,7 +110,7 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
     summary: notes.summary ?? hub.blurb, cover: notes.cover ?? hub.cover, coverAlt: notes.coverAlt ?? hub.coverAlt,
     activities, courseID: course, courseLabel: courses.find(({ id }) => id === course)?.label ?? hub.course,
     searchText: [hub.title, hub.course, hub.unit, hub.period, hub.status, hub.edition, hub.bytesize,
-      hub.question, hub.blurb, ...hub.topics, ...hub.inside, notes.keywords].filter(Boolean).join(' '),
+      hub.question, hub.blurb, ...hub.topics, ...hub.inside, notes.keywords, searchAliases[hub.slug]].filter(Boolean).join(' '),
   };
 });
 ---
