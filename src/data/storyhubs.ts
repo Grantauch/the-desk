@@ -1502,7 +1502,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     question: 'what changes when workers stop negotiating as individuals and begin acting together?',
     blurb:
-      'A tiny secret society of Philadelphia garment cutters becomes the largest labor organization in the country, beats one of the richest railroad owners in America, grows almost sevenfold, and then collapses in about two years. The story runs from a locked room in 1869 to a five state strike that reached ten thousand workers and still lost.',
+      'Follow the Knights of Labor through a railroad strike that won back lost pay and a bigger strike that failed. Then use a model to see what changes for workers and employers as more people strike.',
     cover: '/storyhub/covers/64_unions_and_collective_bargaining.webp',
     coverAlt:
       "Illustrated StoryHub cover for unions and collective bargaining",
