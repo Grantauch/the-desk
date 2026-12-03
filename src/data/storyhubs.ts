@@ -1439,7 +1439,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     question: 'everyone knew the war would end at 11:00. what did commanders do with the six hours?',
     blurb:
-      'The armistice was signed in a railroad car at 5:12 in the morning. The guns stopped at 11:00. In between, thousands more men were killed, including Henry Gunther at 10:59. Students step inside the car in 3D, scrub the clock through the six hours, meet the last four, and weigh the reasons commanders gave.',
+      'The armistice was signed in a railroad car shortly after five in the morning. The ceasefire on the Western Front took effect at 11:00. Step inside the car in 3D, then move the clock to see what happened before the ceasefire and weigh the reasons commanders gave.',
     cover: '/storyhub/covers/61_the_last_morning.webp',
     coverAlt: "Illustrated StoryHub cover for the last morning",
     topics: ['armistice', 'world war i', 'henry gunther', 'veterans day', 'compiègne'],
