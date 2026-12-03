@@ -522,7 +522,7 @@ export const chapters: Chapter[] = [
         "Congress declared war on Japan on December 8. The Senate voted unanimously. Representative Jeannette Rankin cast the single opposing vote in the House. The United States had been aiding countries that were already fighting. The declaration made it an active belligerent, a country formally at war."
       ],
       [
-        "On December 11, Germany and Italy declared war on the United States, and Congress declared war on them that day. The Pacific attack changed American politics and timing. Separate decisions in Europe brought the United States into open war there as well."
+        "The December 8 declaration applied only to Japan. On December 11, Germany and Italy declared war on the United States. Congress responded by declaring war on both countries."
       ]
     ],
     "visual": "address",
