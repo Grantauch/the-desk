@@ -67,6 +67,20 @@
       "htmlSafeZone": "The complete image is separate from HTML text.",
       "responsiveCrop": "Uncropped at all widths, with original image link.",
       "deployPath": "/storyhub/hh/iceworm/assets/record.webp"
+    },
+    {
+      "id": "A06",
+      "status": "shipped",
+      "type": "archival-image",
+      "role": "Evidence figure in Byte 05: radar view and ice bed",
+      "sourceMode": "archival-source-first",
+      "subject": "A photo of Greenland’s ice sheet above a radar image. A boxed inset enlarges the bright cluster of buried Camp Century structures.",
+      "sourceUrl": "https://science.nasa.gov/earth-observatory/new-view-of-the-city-under-the-ice-153616/",
+      "rightsStatus": "NASA Earth Observatory government-produced image; public domain in the United States.",
+      "provenance": "Full April 2024 composite from NASA Earth Observatory, kept uncropped and converted to WebP. NASA Earth Observatory image by Michala Garrison and Jesse Allen, using data and imagery from Chad Greene (NASA/JPL-Caltech).",
+      "htmlSafeZone": "Caption and source credit are readable HTML outside the image.",
+      "responsiveCrop": "Uncropped with both panels and their inset intact; linked full-size image.",
+      "deployPath": "/storyhub/hh/iceworm/assets/nasa-camp-century-radar-2024.webp"
     }
   ]
 }
