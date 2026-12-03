@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-mincemeat.html",
-      "bytes": 27491,
-      "sha256": "94a810bea709f94acba5fe06e1ecf21ed0793131e75f83ed98800c7d3b258fac"
+      "bytes": 28836,
+      "sha256": "966d1c5ae4887af58b67161b928ea4baa09b984631255e387de5e446fea2c94a"
     },
     {
       "path": "/storyhub/hh/mincemeat/assets/cover.webp",
@@ -38,8 +38,16 @@
       "bytes": 392,
       "sha256": "37c86efb395f72b85021d625577264f8220b279f29296b482bf94485a5bc9667",
       "assetId": "A04"
+    },
+    {
+      "path": "/storyhub/hh/mincemeat/assets/glyndwr-michael-headstone.webp",
+      "assetId": "A05",
+      "bytes": 69078,
+      "sha256": "225cf5bafb5c0d6fc7741526dc6fc0e4bfc1b869c8175bebd97d3bd83e95eaa3",
+      "width": 640,
+      "height": 480
     }
   ],
-  "totalBytes": 349804,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 420227,
+  "sealedAt": "2026-12-03"
 }

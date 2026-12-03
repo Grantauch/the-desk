@@ -53,6 +53,20 @@
       "htmlSafeZone": "Title overlays the dark side of the illustration; narrative text sits in HTML.",
       "responsiveCrop": "Hero crop may vary; no historical evidence is removed by cropping.",
       "deployPath": "/storyhub/hh/mincemeat/assets/transcript.txt"
+    },
+    {
+      "id": "A05",
+      "status": "shipped",
+      "type": "archival-image",
+      "role": "Commemoration photograph beside the close of byte 6",
+      "sourceMode": "archival-source-first",
+      "subject": "Glyndŵr Michael’s grave marker in Huelva, Spain, with both names visible.",
+      "sourceUrl": "Glyndŵr Michael’s grave marker in Huelva, Spain. The inscription names the man alongside the identity he was given. Photo: Enriqueconde, Wikimedia Commons.",
+      "rightsStatus": "CC BY-SA 3.0",
+      "provenance": "Enriqueconde via Wikimedia Commons. Re-encoded to WebP; unaltered composition.",
+      "htmlSafeZone": "Caption lives under image.",
+      "responsiveCrop": "Full uncropped image at every width.",
+      "deployPath": "/storyhub/hh/mincemeat/assets/glyndwr-michael-headstone.webp"
     }
   ]
 }

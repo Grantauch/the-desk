@@ -33,3 +33,5 @@ Original ImageGen illustration created for this case; interpretive scene, not an
 ## Illustration direction
 
 Built-in ImageGen. Wide editorial illustration: A briefcase, personal letters and a beach; no corpse or invented portrait. Palette: Atlantic blue, paper ivory and burgundy. No readable text, archival styling or unverified historical likeness. Generated art is separated from archival record images by captions.
+
+- Grave-marker photograph: [Enriqueconde via Wikimedia Commons](Glyndŵr Michael’s grave marker in Huelva, Spain. The inscription names the man alongside the identity he was given. Photo: Enriqueconde, Wikimedia Commons.), [CC BY-SA 3.0](CC BY-SA 3.0). WebP derivative, original framing. This is a later photograph of the grave, not a wartime portrait.
