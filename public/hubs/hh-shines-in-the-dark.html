@@ -463,12 +463,12 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
 
     <div class="pull"><p>&ldquo;The hair, faces, hands, arms, necks, the dresses, the underclothes, even the corsets, of the dial painters were luminous. One of the girls showed luminous spots on her legs and thighs. The back of another was luminous almost to her waist.&rdquo;</p><cite>Castle, Drinker and Drinker, 1925</cite></div>
     <p>The man who weighed out the powder said it blew away if he breathed on it. The woman who had the job before him noticed that when she blew her nose, it glowed in her handkerchief.</p>
-    <p>Glow proves dust, not radiation. For that the Drinkers placed sealed dental X ray film around the building. Film in a sealed packet only clouds if radiation passes through the wrapper. The radiologist George Pfahler had set the rule. If a sealed film fogs within two weeks, the people near it are getting too much.</p>
+    <p>The glow showed where paint dust had spread. It didn’t tell the researchers how much radiation any one worker received. A separate test gave them evidence of radiation in the building: film placed in several areas turned cloudy. The investigators took that as a warning, not a dose reading for each worker.</p>
 
     <div class="inst" id="film">
       <header><b>Film in the Walls</b><span>Where the sealed films fogged</span></header>
       <div class="body">
-        <svg class="plan" id="plan" viewBox="0 0 800 460" role="img" aria-labelledby="plant plandesc"><title id="plant">Sketch of the plant with six sealed films</title><desc id="plandesc">Six sealed dental films are placed in the painting room, the storeroom, the telephone room and the office. Move the day slider to see when each one fogged.</desc></svg>
+        <svg class="plan" id="plan" viewBox="0 0 800 460" role="img" aria-labelledby="plant plandesc"><title id="plant">Sketch of the plant with six sealed films</title><desc id="plandesc">This model shows six film samples in four parts of the factory. Move the day slider to see when each one fogged.</desc></svg>
         <ul class="filmlist" id="filmlist" aria-hidden="true"></ul>
         <div class="dayrow">
           <label for="day">Day <span id="daynum">0</span></label>
@@ -476,7 +476,7 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
           <button class="btn" id="dayplay" type="button">Run two weeks</button>
         </div>
         <p class="filmread" id="filmread" aria-live="polite">Every film starts clear. Slide the days forward.</p>
-        <p class="note">The layout is a sketch. The fogging times are the Drinkers' own.</p>
+        <p class="note">The floor plan and exact slider days are illustrative. The films the researchers checked can tell us about the places they sampled, not every room.</p>
       </div>
     </div>
 
@@ -647,7 +647,7 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
 <section class="page" aria-label="Sources" style="padding-top:18px">
   <div class="col refs">
     <h3>Sources</h3>
-    <div><span class="pri">Primary</span>Castle, W. B., Drinker, K. R., &amp; Drinker, C. K. (1925). Necrosis of the jaw in workers employed in applying a luminous paint containing radium. <i>Journal of Industrial Hygiene</i>, 7(8), 371 to 382. Internet Archive.</div>
+    <div><span class="pri">Primary</span>Castle, W. B., Drinker, K. R., &amp; Drinker, C. K. (1925). Necrosis of the jaw in workers employed in applying a luminous paint containing radium. <i>Journal of Industrial Hygiene</i>, 7(8), 371 to 382. See the <a href="https://fraser.stlouisfed.org/files/docs/publications/bls_mlr/bls_mlr_192605.pdf#page=33">1926 Bureau of Labor Statistics summary</a>.</div>
     <div><span class="pri">Primary</span>United Press and Associated Press reports, 1927 to 1938, in the <i>Washington Daily News</i>, <i>New Britain Herald</i>, <i>Washington Times</i>, <i>Milwaukee Leader</i>, <i>Evening Star</i> and other papers. Chronicling America, Library of Congress.</div>
     <div><span class="pri">Primary</span><i>People ex rel. Radium Dial Co. v. Ryan</i>, 371 Ill. 597 (1939). <i>La Porte v. United States Radium Corp.</i>, 13 F. Supp. 263 (D.N.J. 1935).</div>
     <div><span class="pri">Primary</span>Death of radium painter. (1928, November 26). <i>Time</i>. Gettler, A. O., &amp; Norris, C. (1933). Poisoning from drinking radium water. <i>JAMA</i>, 100(6), 400 to 402.</div>
@@ -822,7 +822,7 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
     room(20,280,360,160,'OFFICE');
     room(400,280,380,160,'MACHINE SHOP, FLOOR BELOW','#e9dfc8');
     var dust=mk(svg,'g',{});for(var d=0;d<26;d++){mk(dust,'circle',{cx:430+Math.random()*320,cy:325+Math.random()*80,r:1.5+Math.random()*2.2,fill:'#58b82a',opacity:.8});}
-    mk(svg,'text',{x:414,y:430,fill:'#2c5a12','font-size':13},'Dust down here glowed too. No film needed.');
+    mk(svg,'text',{x:414,y:430,fill:'#2c5a12','font-size':13},'Glowing dust was also reported here.');
     var F=[{x:80,y:110,t:2,m:.92,k:1.1,n:'Mixing end',l:'FOGGED BY DAY 2'},{x:265,y:110,t:2.5,m:.85,k:1.3,n:'Middle',l:'DAY 2 TO 3'},{x:455,y:110,t:3,m:.8,k:1.4,n:'Far end',l:'FOGGED BY DAY 3'},{x:640,y:72,t:8,m:.4,k:4,n:'Storeroom',l:'1 TO 2 WEEKS'},{x:640,y:200,t:9.5,m:.38,k:4,n:'Telephone',l:'1 TO 2 WEEKS'},{x:190,y:350,t:11,m:.35,k:4,n:'Office',l:'1 TO 2 WEEKS'}];
     var fl=$('filmlist');F.forEach(function(f){var li=el('li');f.sw=el('i');li.appendChild(f.sw);f.st=el('span',null,f.n+': clear');li.appendChild(f.st);fl.appendChild(li);});
     F.forEach(function(f){var g=mk(svg,'g',{});mk(g,'rect',{x:f.x-22,y:f.y-15,width:44,height:32,rx:3,fill:'#fbfbf4',stroke:ink,'stroke-width':2.5});f.fog=mk(g,'rect',{x:f.x-19,y:f.y-12,width:38,height:26,rx:2,fill:'#2a2a2a',opacity:0});f.stamp=mk(g,'text',{x:f.x,y:f.y+50,'text-anchor':'middle',fill:'#c8211a','font-size':13,'font-family':'Bangers, Impact, sans-serif',opacity:0,'letter-spacing':'.5'},f.l);mk(g,'text',{x:f.x,y:f.y+34,'text-anchor':'middle',fill:ink,'font-size':12},f.n.toUpperCase());});
@@ -831,10 +831,10 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
       F.forEach(function(f){f.fog.setAttribute('opacity',day<f.t?0:Math.min(f.m,.12+(day-f.t)/f.k*f.m).toFixed(2));f.stamp.setAttribute('opacity',day<f.t?0:1);var o=day<f.t?0:Math.min(f.m,.12+(day-f.t)/f.k*f.m);f.sw.style.background='linear-gradient(rgba(42,42,42,'+o.toFixed(2)+'),rgba(42,42,42,'+o.toFixed(2)+')),#fbfbf4';f.st.textContent=f.n+': '+(day<f.t?'clear':f.l.toLowerCase().replace('day 2 to 3','fogged in 2 to 3 days').replace('1 to 2 weeks','fogged in 1 to 2 weeks'));});
       var s;
       if(day<2)s='Day '+day+'. All six films are still clear.';
-      else if(day<3)s='Day '+day+'. The film at the mixing end of the painting room is fogging. That is where the paint powder was measured and stirred.';
-      else if(day<8)s='Day '+day+'. All three painting room films are fogged. Pfahler’s line was two weeks. These took two to three days.';
-      else if(day<14)s='Day '+day+'. Now the films out in the rest of the building are clouding too, rooms where nobody touched a brush.';
-      else s='Day 14. Every film in the building fogged inside two weeks. By Pfahler’s rule, every room in the plant was getting too much radiation.';
+      else if(day<3)s='Day '+day+'. In this model, the first film to turn cloudy is in the painting room.';
+      else if(day<8)s='Day '+day+'. The three painting room films in this model have turned cloudy.';
+      else if(day<14)s='Day '+day+'. The model now shows cloudy films outside the painting room too.';
+      else s='Day 14. All six model films are cloudy. The real study found fogging at the locations researchers checked. It did not measure every room or each worker’s dose.';
       out.textContent=s;
     }
     rng.addEventListener('input',upd);
