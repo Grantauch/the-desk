@@ -2,6 +2,12 @@
 
 - [The National WWII Museum on the game and the original program](https://www.nationalww2museum.org/war/articles/mosquito-bowl-football-western-pacific).
 - [Wisconsin Athletics on Dave Schreiner](https://uwbadgers.com/news/2015/6/21/Remembering_a_hero_Dave_Schreiner_s_death_70_years_later).
+- [NPR on Buzz Bissinger's research and his father](https://www.klcc.org/npr-sports/npr-sports/2022-09-15/friday-night-lights-author-tackles-a-historic-wwii-football-match-up).
+- [University of Wisconsin Gold Star Honor Roll on Robert Frank Baumann](https://www.uwgoldstarhonorroll.org/service_member/257/robert-frank-baumann).
+- [Purdue University on Tony Butkovich's 1943 season](https://www.purdue.edu/brand-studio/contentpkg/podcast-156-cory-palm/).
+- [National Archives on the Montford Point Marines](https://unwritten-record.blogs.archives.gov/2021/09/07/montford-point-marines/).
+- [National Park Service on Black Marines in the Okinawa campaign](https://www.nps.gov/parkhistory/online_books/wapa/extContent/usmc/pcn-190-003132-00/sec12.htm).
+- [TimesLIVE interview with Peter Berg](https://www.timeslive.co.za/lifestyle/2026-11-14-i-know-how-to-blow-things-up-peter-berg-on-the-hard-part-of-the-mosquito-bowl/).
 - [Public-domain dates and notices, Cornell University Library](https://guides.library.cornell.edu/copyright/publicdomain).
 
 ## Photograph and document credits
