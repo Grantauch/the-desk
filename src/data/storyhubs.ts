@@ -1273,7 +1273,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     question: 'who paid for the gilded age, and who finally got a share of it?',
     blurb:
-      'The Chinese workers who built the railroad are banned from the country by the law of 1882, and a Dearborn farm boy builds a car the men on his assembly line can afford. Two sources on the law and the line.',
+      'Read the 1882 law that blocked most Chinese laborers from entering the United States. Then use a chart to see how many days of work it took to afford a Model T as prices and wages changed.',
     cover: '/storyhub/covers/53_who_paid_for_it.webp',
     coverAlt: "Illustrated StoryHub cover for who paid for it",
     topics: ['chinese exclusion', 'geary act', 'henry ford', 'model t', 'assembly line', 'five dollar day'],
