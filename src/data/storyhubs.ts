@@ -1661,7 +1661,7 @@ export const storyHubs: StoryHub[] = [
     coverAlt: "Illustrated StoryHub cover for the paper trail",
     topics: ['ida tarbell', 'standard oil', 'rebates', 'monopoly', 'antitrust', 'mcclures magazine'],
     inside: [
-      'A freight bill with sliders that shows how the rebate and drawback made rivals pay for Standard.',
+      'A freight calculator shows what members and their rivals would have paid under the proposed deal.',
       'The 22 of 26 Cleveland refineries read two ways, from the independent and from Rockefeller.',
       'Six hotspots on the octopus cartoon that explain what each tentacle grabs.',
       'An editor’s desk where each claim is printed or held based on its evidence.',
