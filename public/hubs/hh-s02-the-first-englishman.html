@@ -673,7 +673,7 @@ details.more .body p{margin-top:.8rem}
     <h2 id="d11-t">Who did it</h2>
     <div class="read">
       <p>Once the bones were exposed, the question became a whodunit. At least fifteen people were accused between 1955 and 1992. Nobody ever confessed.</p>
-      <p>In 2016 a team led by Isabelle De Groote, with Chris Stringer of the Natural History Museum, tested every piece again with CT scans and DNA.</p>
+      <p>In 2016 a team led by Isabelle De Groote, with Chris Stringer of the Natural History Museum, reexamined the finds with CT scans, DNA tests, and comparisons of tooth and jaw shapes.</p>
     </div>
     <div class="card" id="sus-card">
       <h3>The suspect board</h3>
@@ -765,7 +765,7 @@ details.more .body p{margin-top:.8rem}
       <li>House of Commons, Business of the House, November 26, 1953, Hansard volume 521.</li>
       <li>M. Russell, <i>Piltdown Man: The Secret Life of Charles Dawson</i>, 2003. The count of 38 fakes in Dawson's collection.</li>
       <li>B. Gardiner and A. Currant, 1996, on the trunk of Martin Hinton, reported in <i>Nature</i> 381, May 23, 1996.</li>
-      <li>I. De Groote and colleagues, "New genetic and morphological evidence suggests a single hoaxer created 'Piltdown man'," <i>Royal Society Open Science</i>, 2016.</li>
+      <li>I. De Groote and colleagues, "New genetic and morphological evidence suggests a single hoaxer created 'Piltdown man'," <i>Royal Society Open Science</i>, 2016. <a href="https://researchonline.ljmu.ac.uk/id/eprint/4031/1/De%20Groote%20et%20al..pdf#page=6">Read the DNA and tooth-shape results.</a></li>
       <li>C. Prosser, "The Piltdown Skull Site: the rise and fall of Britain's first geological National Nature Reserve," <i>Proceedings of the Geologists' Association</i> 120, 2009.</li>
     </ol>
     <p><b>Limits.</b> The skull pieces are described as probably medieval. The 1953 report thought they might be older, and later work pointed to a few hundred years. Dawson is named as the most likely forger at the strength the 2016 evidence supports, a strong inference without a confession. The dinner where Weiner began rethinking the case is described in Weiner's own account. The quotation from Le Gros Clark is from his later lecture on the exposure. Piltdown was a major reason the Taung child was dismissed, and it was not the only one. Map positions are approximate.</p>
@@ -869,7 +869,7 @@ details.more .body p{margin-top:.8rem}
     ['Someone other than the first finder recovered material there','No. Dawson reported the pieces by postcard.'],
     ['The site was dug and recorded while others watched','No. The spot was never recorded.'],
     ['Other researchers found more material there later','No. Nothing else was ever found.'],
-    ['The material came from a different individual than the first find','No. In 2016 DNA showed the molar came from the same orangutan as the first jaw.'],
+    ['The material came from a different individual than the first find','A short stretch of DNA matched in one tooth from each site. The team could not get usable DNA from the jaw. The shapes of the teeth and jaw also pointed to one orangutan.'],
     ['The material was tested by methods that did not rely on the finder\'s word','Not until 1949.']
   ];
   var ct=$('#cond-table tbody'),shown=false,cout=$('#cond-out'),showBtn=$('#cond-show');
@@ -957,14 +957,14 @@ details.more .body p{margin-top:.8rem}
   $('#sus-test').addEventListener('click',function(){
     var on=board.classList.toggle('tested');this.setAttribute('aria-expanded',String(on));this.textContent=on?'Hide the 2016 test':'Apply the 2016 test';
     $('#sus-0').classList.toggle('lead',on);
-    $('#sus-out').innerHTML=on?'<p class="reveal-line">DNA tied the teeth from both sites to one orangutan. The same putty and the same gravel plugs turn up in pieces from both sites. Only one suspect is known to have been connected to the second site.</p>':'';
+    $('#sus-out').innerHTML=on?'<p class="reveal-line">A short stretch of DNA matched in one tooth from each site. The shapes of the teeth and jaw also pointed to one orangutan. The same putty and the same gravel plugs turn up in pieces from both sites. Only one suspect is known to have been connected to the second site.</p>':'';
   });
 
   /* note repair */
   var REP=[
     ['Scientists were fooled because the science of 1912 was primitive.','Miller made the right call in 1915 by comparing the jaw with ape jaws, which needed no equipment. File marks were visible with an ordinary microscope.','Drawers V and X'],
     ['Nobody doubted it until 1953.','Objections were raised at the 1912 meeting, Waterston published in 1913, and Miller, Boule and Matthew followed.','Drawers II and V'],
-    ['The second site proved it was real.','Only Dawson knew where it was, the spot was never recorded, and DNA later showed its molar came from the same orangutan as the first jaw.','Drawer VI'],
+    ['The second site proved it was real.','Only Dawson knew where it was, and the spot was never recorded. Later, a short stretch of DNA matched in one tooth from each site. The second find did not independently confirm the first.','Drawer VI'],
     ['A whistleblower or a confession exposed it.','Lab work exposed it, starting with Oakley\'s fluorine test and Weiner\'s question about the jaw.','Drawers IX and X'],
     ['We know for certain Dawson did it.','The evidence points strongly to Dawson and to one forger, and Dawson is the only person tied to both sites. There is no confession and his motive is not proven.','Drawer XI'],
     ['The hoax wasted forty one years and nothing more.','It also made Raymond Dart\'s real fossil look wrong, and the Taung child was brushed aside for about twenty years.','Drawer VIII']
