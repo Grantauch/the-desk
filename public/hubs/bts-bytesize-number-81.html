@@ -304,8 +304,8 @@ footer li{margin:.25rem 0}
 
 <section class="byte" id="b5" aria-labelledby="b5h">
   <div class="shell">
-    <div class="bhead"><span class="bnum" aria-hidden="true">5</span><h2 id="b5h">Guilty, erased, guilty again</h2></div>
-    <div class="intro"><p>A verdict sounds final. Hernandez's record changed three times in four years. Step through it.</p></div>
+    <div class="bhead"><span class="bnum" aria-hidden="true">5</span><h2 id="b5h">What happened to the conviction?</h2></div>
+    <div class="intro"><p>A jury convicted Hernandez of killing Odin Lloyd in 2015. Hernandez died before his appeal was decided. In 2017 a judge used an old rule to set the conviction aside. In 2019 Massachusetts’s highest court changed that rule and restored the conviction to the record. It did not decide whether the verdict should be upheld or overturned.</p></div>
     <div class="status" data-desk-skip>
       <div class="steps" id="steps" role="group" aria-label="Moments in the legal record"></div>
       <div class="record" id="record" aria-live="polite"></div>
@@ -317,7 +317,7 @@ footer li{margin:.25rem 0}
 <section class="byte" id="b6" aria-labelledby="b6h">
   <div class="shell">
     <div class="bhead"><span class="bnum" aria-hidden="true">6</span><h2 id="b6h">The brain</h2></div>
-    <div class="intro"><p>His family donated his brain to Boston University's CTE Center. Chronic traumatic encephalopathy is a disease linked to repeated hits to the head. Doctors can only confirm it after death. Hernandez had played tackle football since he was a kid.</p></div>
+    <div class="intro"><p>His family donated his brain to Boston University's CTE Center. Chronic traumatic encephalopathy is a disease linked to repeated hits to the head. Doctors can only confirm it after death. Hernandez had played tackle football since he was a kid. The diagnosis does not tell us why he acted as he did.</p></div>
     <div class="brain">
       <figure class="scan">
         <img src="/storyhub/bts/hernandez/assets/cte-brain.webp" width="784" height="455" alt="Two slices of human brain side by side. The normal brain is full. The brain with advanced CTE is shrunken with enlarged empty spaces in the middle." loading="lazy">
@@ -325,9 +325,9 @@ footer li{margin:.25rem 0}
       </figure>
       <div>
         <div class="ages" id="ages">
-          <h3>Youngest Stage 3 brains Boston University had seen, out of 468</h3>
+          <h3>Ages of people with similar brain damage in Boston University’s collection</h3>
           <div class="agebar"><span>Hernandez</span><span class="t"><span class="f a" data-w="27"></span></span><span class="n">27</span></div>
-          <div class="agebar"><span>Next youngest</span><span class="t"><span class="f b" data-w="46"></span></span><span class="n">46</span></div>
+          <div class="agebar"><span>Others with similar damage</span><span class="t"><span class="f b" data-w="46"></span></span><span class="n">46+</span></div>
           <p style="font-size:.92rem;color:var(--white2);margin-top:.6rem">Stage 3 of 4. Damage in the frontal lobe, which controls judgment and impulses, and in the hippocampus, which handles memory.</p>
         </div>
         <div class="mckee">
@@ -362,8 +362,8 @@ footer li{margin:.25rem 0}
       <li>Boston Globe, ESPN and NESN on Robert Kraft's July 8, 2013 press conference and Hernandez's April 16, 2010 letter to Nick Caserio.</li>
       <li>CBS Sports on Floyd Reese's account of the 2010 draft, and the Wall Street Journal on the pre-draft psychological profile.</li>
       <li>NBC Sports, NFL.com and Sports Business Daily on the jersey exchange of July 6 and 7, 2013.</li>
-      <li>Commonwealth v. Hernandez, 481 Mass. 582, March 13, 2019, on abatement ab initio.</li>
-      <li>Associated Press and NPR on Dr. Ann McKee's presentation of November 9, 2017.</li>
+      <li><a href="https://law.justia.com/cases/massachusetts/supreme-court/volumes/481/481mass582.html">Massachusetts Supreme Judicial Court opinion, Commonwealth v. Hernandez (2019)</a>.</li>
+      <li><a href="https://www.bu.edu/articles/2017/aaron-hernandez-cte-worst-seen-in-young-person">Boston University’s report on Dr. Ann McKee’s 2017 findings</a>.</li>
       <li>Photographs from Wikimedia Commons under the licenses shown in each caption.</li>
     </ul>
   </div>
@@ -417,8 +417,8 @@ footer li{margin:.25rem 0}
     {d:'April 15, 2015',s:'Guilty',c:'g',who:'Murder of Odin Lloyd',e:'A Bristol County jury convicts Hernandez of first degree murder. Massachusetts law makes the sentence automatic: life without parole. He files an appeal.'},
     {d:'April 14, 2017',s:'Not guilty',c:'v',who:'2012 shootings in Boston',e:'A separate jury acquits him of killing Daniel de Abreu and Safiro Furtado outside a Boston nightclub in July 2012. He is convicted only of illegally carrying a gun. The Lloyd sentence still stands.'},
     {d:'April 19, 2017',s:'Died in prison',c:'n',who:'Souza-Baranowski Correctional Center',e:'Five days after the acquittal, Hernandez, 27, dies by suicide in his cell. That same day the Patriots visit the White House to celebrate their Super Bowl win.'},
-    {d:'May 9, 2017',s:'Erased',c:'v',who:'Murder of Odin Lloyd',e:'Judge Susan Garsh applies an old rule called abatement ab initio. If a defendant dies before his appeal is decided, the conviction is wiped out as if it never happened. Legally, Hernandez is no longer a murderer.'},
-    {d:'March 13, 2019',s:'Guilty again',c:'g',who:'Murder of Odin Lloyd',e:'The Supreme Judicial Court of Massachusetts throws out the rule, calling it outdated, and puts the conviction back. The record notes the appeal was never decided. The guilty verdict stands today.'}
+    {d:'May 9, 2017',s:'Set aside',c:'v',who:'Murder of Odin Lloyd',e:'Judge Susan Garsh applies an old rule called abatement ab initio. Under that rule, the judge set the conviction aside when Hernandez died with his appeal pending. This was not an acquittal.'},
+    {d:'March 13, 2019',s:'Restored to record',c:'g',who:'Murder of Odin Lloyd',e:'The Massachusetts Supreme Judicial Court replaces the rule and restores the conviction. It does not uphold or overturn the verdict on appeal. The record says the appeal was dismissed without a decision on the case because Hernandez died.'}
   ];
   var st=document.getElementById('steps'),rec=document.getElementById('record');
   S.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.className='step';b.setAttribute('aria-pressed','false');b.innerHTML='<span class="d">'+esc(x.d)+'</span><span>'+esc(x.who)+'</span>';b.onclick=function(){sshow(i)};st.appendChild(b)});
@@ -443,9 +443,9 @@ footer li{margin:.25rem 0}
   box.addEventListener('change',function(){
     var v={};T.forEach(function(t){var c=box.querySelector('input[name="land-'+t[0]+'"]:checked');if(c)v[t[0]]=+c.value});
     var n=Object.keys(v).length;if(n<4){lr.textContent=(4-n)+' left to mark.';return}
-    if(v.cte===2&&v.resp===2)lr.textContent='You hold two ideas at once: the disease may help explain him, and he still answers for what he did. That is close to where the courts landed.';
-    else if(v.cte===2&&v.resp<2)lr.textContent='You lean toward the brain as the explanation. Dr. McKee herself would not go that far.';
-    else if(v.cte<2&&v.resp===2)lr.textContent='For you the choice was his alone. Check whether you still think the game owes anything to other players.';
+    if(v.cte===2&&v.resp===2)lr.textContent='You see a possible role for the disease and still hold him responsible. The diagnosis does not establish why he acted, and the court’s ruling did not address it.';
+    else if(v.cte===2&&v.resp<2)lr.textContent='You think the diagnosis may help explain his actions. Dr. McKee did not draw that conclusion from the brain exam.';
+    else if(v.cte<2&&v.resp===2)lr.textContent='You hold him responsible, without taking the diagnosis as an explanation. What responsibilities might the sport still have to other players?';
     else lr.textContent='You are not sure where responsibility sits. Use the numbers and McKee’s words to decide in Question 4.';
     if(v.nfl===2||v.kids===2)lr.textContent+=' You also see the sport itself as part of the story.';
   });
