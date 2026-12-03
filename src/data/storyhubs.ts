@@ -993,7 +993,7 @@ export const storyHubs: StoryHub[] = [
     bytesize: 'bytesize no. 1',
     question: 'one president got pulled over for speeding. the next one lost the popular vote and won anyway. what did grant and hayes change?',
     blurb:
-      'Ulysses S. Grant and Rutherford B. Hayes in seven short bytes: a colt deal gone wrong, ten thousand cigars, the Klan, a traffic stop at 13th and M, and the 1876 election deal that ended Reconstruction.',
+      'Meet Ulysses S. Grant and Rutherford B. Hayes in seven short sections. See how Grant’s administration fought the Ku Klux Klan, then track the disputed votes that decided the 1876 election and learn why historians disagree about a deal.',
     cover: '/storyhub/covers/41_the_general_and_his_fraudulency.webp',
     coverAlt: "Illustrated StoryHub cover for the general and his fraudulency",
     topics: ['ulysses s. grant', 'rutherford b. hayes', 'election of 1876', 'compromise of 1877', 'ku klux klan act', 'presidents'],
