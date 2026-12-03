@@ -70,6 +70,13 @@ const evidenceStories = new Set(['hh-bytesize-nuremberg', 'hh-bytesize-glomar'])
 const additionallyInvestigated = new Set([
   'hh-l06-two-sources', 'hh-l03-week-roswell-became-roswell', 'hh-follow-the-money', 'hh-room-1018a', 'hh-burn-the-files',
 ]);
+// Summary-only edits must not change the curated first-page order.
+const summaryOverrides: Record<string, string> = {
+  'ush9-the-other-half': 'See Jacob Riis’s photographs of New York tenements, then use a room model to see how crowded one lodging house was.',
+  'hh-bytesize-moon-hoax': 'A New York newspaper said there were winged people on the Moon. Try changing the headline to see what made the story sound true.',
+  'bts-l03-not-in-the-room': 'Baseball owners agreed to stop competing for certain players. Try the rule and see what happens to a player’s offers.',
+};
+
 const searchAliases: Record<string, string> = {
   'hh-bytesize-iceworm': 'camp century project iceworm',
   'hh-bytesize-mincemeat': 'operation mincemeat',
@@ -107,7 +114,7 @@ const entries = [...sourceEntries].sort((a, b) => order(a.slug) - order(b.slug))
   const course = courseID(hub.course);
   return {
     ...hub, title: notes.title ?? hub.title.replace(/^./u, (char) => char.toUpperCase()),
-    summary: notes.summary ?? hub.blurb, cover: notes.cover ?? hub.cover, coverAlt: notes.coverAlt ?? hub.coverAlt,
+    summary: summaryOverrides[hub.slug] ?? notes.summary ?? hub.blurb, cover: notes.cover ?? hub.cover, coverAlt: notes.coverAlt ?? hub.coverAlt,
     activities, courseID: course, courseLabel: courses.find(({ id }) => id === course)?.label ?? hub.course,
     searchText: [hub.title, hub.course, hub.unit, hub.period, hub.status, hub.edition, hub.bytesize,
       hub.question, hub.blurb, ...hub.topics, ...hub.inside, notes.keywords, searchAliases[hub.slug]].filter(Boolean).join(' '),
