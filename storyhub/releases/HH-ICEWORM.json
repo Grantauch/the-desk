@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-iceworm.html",
-      "bytes": 29516,
-      "sha256": "44c513d3fc4776ce9a3ebd771ac60477b2300f7ee4f4393c6dcc553754512f68"
+      "bytes": 30506,
+      "sha256": "28d842dd49ee6d9f73e45c261f110ac9ec6325f17fd2d2960ec818a55186d931"
     },
     {
       "path": "/storyhub/hh/iceworm/assets/cover.webp",
@@ -46,8 +46,16 @@
       "sha256": "2b70b254ae3141ba6988241aa13cb35587a6600ffe2ea927aebb2d954f19e3b1",
       "width": 720,
       "height": 550
+    },
+    {
+      "path": "/storyhub/hh/iceworm/assets/nasa-camp-century-radar-2024.webp",
+      "assetId": "A06",
+      "bytes": 216300,
+      "sha256": "2f4c4c54d92d17cefa252d6e6ac6551fc1bcf26369e2e6cdd70bc0eb6e4ef747",
+      "width": 1330,
+      "height": 1220
     }
   ],
-  "totalBytes": 403212,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 620502,
+  "sealedAt": "2026-12-03"
 }
