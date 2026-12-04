@@ -29,8 +29,8 @@
     },
     {
       "id": "byte-3",
-      "title": "Invisible needs an object",
-      "claim": "Degaussing was a real way to reduce a steel ship’s magnetic signature, helping protect it from magnetic mines. That does not remove the ship from human sight or radar. Use the detector board above: the same hull can matter differently to different sensing systems. This is a qualitative explanation, not a model of the equipment’s actual effectiveness. Before accepting “the ship became invisible,” ask what kind of detection the speaker means. [S3]",
+      "title": "What did “invisible” mean?",
+      "claim": "Degaussing made a steel ship’s magnetic field weaker. It did not make the ship disappear from sight or radar. Try the three buttons above to compare what a magnetic sensor, a person, and radar could still detect. When someone says the ship was “invisible,” ask: invisible to what? [S3]",
       "namedPeople": [],
       "visualAnchorIds": [
         "A01"
