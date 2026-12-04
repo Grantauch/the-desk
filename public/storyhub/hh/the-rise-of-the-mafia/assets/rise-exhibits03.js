@@ -7,7 +7,7 @@ function riseRecordPicker(id, label, records, illustration) {
     result.replaceChildren(
       node('p',{class:'eyebrow'},item.type),
       node('h4',{},item.title),node('p',{},item.detail),
-      illustration?.(index),
+      ...(illustration ? [illustration(index)] : []),
       node('div',{class:'evidence-links'},
         item.sources.map(key=>link(SOURCES[key][0],SOURCES[key][2])),
         item.person ? button('Read biography',{'data-person':item.person}) : null,
