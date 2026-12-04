@@ -27,6 +27,20 @@
       "htmlSafeZone": "Document captions beside the entire uncropped scan",
       "responsiveCrop": "Full document preserved",
       "deployPath": "/storyhub/ush9/l016/assets/wong.webp"
+    },
+    {
+      "id": "certificate",
+      "status": "approved",
+      "type": "archival-document",
+      "role": "Historical visual anchor in existing chapter",
+      "sourceMode": "source-first",
+      "subject": "Certificate of Residence, April 26, 1894 (NAID 294995).",
+      "sourceUrl": "https://docsteach.org/document/certificate-of-residence/",
+      "rightsStatus": "Public domain; DocsTeach item rights statement. U.S. National Archives NAID 294995.",
+      "provenance": "National Archives, Records of District Courts of the United States, RG 21, NAID 294995. Full scan supplied by NARA via Wikimedia Commons. Uncropped, optimized WebP.",
+      "htmlSafeZone": "Caption beside or below the image.",
+      "responsiveCrop": "Full original preserved.",
+      "deployPath": "/storyhub/ush9/l016/assets/certificate-of-residence-1894.webp"
     }
   ]
 }

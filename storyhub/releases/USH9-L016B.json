@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l016b-they-said-no.html",
-      "bytes": 80002,
-      "sha256": "bfcaeb2d905467c71fb0d8452bb70d37dab82e9da5db962114fb9a0de2581bb2"
+      "bytes": 81962,
+      "sha256": "8754b9a4da2422713a1d4d361c3a8a9dcae00714451688f315f8b4dc6a6462c5"
     },
     {
       "path": "/storyhub/ush9/l016/assets/sea.webp",
@@ -24,8 +24,16 @@
       "sha256": "a54f89b523c9e37e33dc35a470bb03e795ce8e614b38d5943af0d57f12ba5c57",
       "width": 497,
       "height": 782
+    },
+    {
+      "path": "/storyhub/ush9/l016/assets/certificate-of-residence-1894.webp",
+      "assetId": "certificate",
+      "bytes": 277418,
+      "sha256": "b606085ccc57fef555e42c99a42317052d29450fe6c526fce0832bee8d72a1cf",
+      "width": 1520,
+      "height": 1394
     }
   ],
-  "totalBytes": 269746,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 549124,
+  "sealedAt": "2026-12-04"
 }
