@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 79,
+  "catalogueCount": 80,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -395,6 +395,11 @@
     {
       "hub": "ush9-l012-loaded-with-dynamite.html",
       "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "hh-the-rise-of-the-mafia.html",
+      "mode": "reading",
       "legacyStorageMovedToTab": false
     }
   ]
