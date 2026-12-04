@@ -1,0 +1,126 @@
+{
+  "storyId": "hh-lcn-rise",
+  "interactions": [
+    {
+      "id": "migration",
+      "chapterId": "coming-to-america",
+      "type": "atlas",
+      "teaches": "Compare departure, travel, inspection and settlement.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "headline-dispatch",
+      "chapterId": "black-hand",
+      "type": "source comparison",
+      "teaches": "Distinguish a headline’s claim from the consular dispatch.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "neighborhoods",
+      "chapterId": "streets-of-new-york",
+      "type": "map",
+      "teaches": "Compare what source types establish about a neighborhood.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "prohibition",
+      "chapterId": "great-american-experiment",
+      "type": "policy model",
+      "teaches": "Connect legal constraints and demand to historical consequences.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "capone-record",
+      "chapterId": "king-of-chicago",
+      "type": "source comparison",
+      "teaches": "Separate public image, allegations and court findings.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "detroit-timeline",
+      "chapterId": "motor-city-underworld",
+      "type": "timeline",
+      "teaches": "Distinguish Michigan dates, the federal ban and Detroit history.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "affiliation",
+      "chapterId": "new-generation",
+      "type": "record selection",
+      "teaches": "Distinguish association, membership and leadership.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "war-record",
+      "chapterId": "war-for-new-york",
+      "type": "record selection",
+      "teaches": "Separate dated events from disputed retrospective accounts.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "commission",
+      "chapterId": "birth-of-the-commission",
+      "type": "diagram",
+      "teaches": "Identify the limits of later evidence about early coordination.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "repeal",
+      "chapterId": "end-of-prohibition",
+      "type": "timeline",
+      "teaches": "Compare a federal statute, state ratification and a constitutional amendment.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    },
+    {
+      "id": "carter-case",
+      "chapterId": "luckys-luck-runs-out",
+      "type": "evidence exhibit",
+      "teaches": "Compare investigation, testimony, verdict, sentence and appeal.",
+      "status": "ready",
+      "studentAction": "Select a dated item, source, model setting or historical viewpoint.",
+      "feedback": "The exhibit updates its evidence, explanation or source-supported comparison.",
+      "staticFallback": "Chapters describe the historical context and link the original records.",
+      "identityFit": "Evidence reading is presented alongside documentary narrative and archival objects."
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "storyId": "hh-lcn-rise",
+  "title": "The Rise of the Mafia",
+  "course": "Hidden History",
+  "lessonCode": "LCN",
+  "narrativeQuestion": "How did some criminal groups build lasting power, and how did public institutions respond?",
+  "chapters": [
+    {
+      "id": "old-country",
+      "title": "The Old Country",
+      "claim": "Begin with a road, a farmhouse and a place where people earned a living. In parts of Sicily, control over daily work and trade became a source of illegal power.",
+      "visualAnchorIds": [
+        "lcn-047_sicily_v02_web"
+      ],
+      "interactionIds": [],
+      "namedPeople": []
+    },
+    {
+      "id": "coming-to-america",
+      "title": "Coming to America",
+      "claim": "The crossing changed where families could work and live. Getting through the harbor was one step in a much longer decision about home.",
+      "visualAnchorIds": [
+        "lcn-048_ellis_island_v02_web"
+      ],
+      "interactionIds": [
+        "migration"
+      ],
+      "namedPeople": [
+        {
+          "name": "Charles “Lucky” Luciano",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "archive-luciano"
+        }
+      ]
+    },
+    {
+      "id": "black-hand",
+      "title": "The Black Hand",
+      "claim": "A threat could ruin a household’s sense of safety. A headline could turn uncertainty about who was responsible into a story the public thought it already understood.",
+      "visualAnchorIds": [
+        "lcn-049_black_hand_exhibit_v02_web"
+      ],
+      "interactionIds": [
+        "headline-dispatch"
+      ],
+      "namedPeople": [
+        {
+          "name": "Joseph Petrosino",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "archive-petrosino"
+        }
+      ]
+    },
+    {
+      "id": "streets-of-new-york",
+      "title": "The Streets of New York",
+      "claim": "An elevated train, a corner market and a crowded apartment building tell us more about the city than a gangster’s nickname ever could.",
+      "visualAnchorIds": [
+        "archive-chatham"
+      ],
+      "interactionIds": [
+        "neighborhoods"
+      ],
+      "namedPeople": [
+        {
+          "name": "Charles “Lucky” Luciano",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "archive-luciano"
+        }
+      ]
+    },
+    {
+      "id": "great-american-experiment",
+      "title": "The Great American Experiment",
+      "claim": "A constitutional amendment changed the legal market. What happened next depended on the people who supported it, resisted it and had to enforce it.",
+      "visualAnchorIds": [
+        "lcn-050_prohibition_policy_v02_web"
+      ],
+      "interactionIds": [
+        "prohibition"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "king-of-chicago",
+      "title": "The King of Chicago",
+      "claim": "A city could see Al Capone on the front page and still understand his organization only in pieces.",
+      "visualAnchorIds": [
+        "archive-chicago"
+      ],
+      "interactionIds": [
+        "capone-record"
+      ],
+      "namedPeople": [
+        {
+          "name": "Johnny Torrio",
+          "anchorStatus": "not-available",
+          "note": "A verified version of a portrait is not included."
+        },
+        {
+          "name": "Alphonse “Al” Capone",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "archive-capone"
+        }
+      ]
+    },
+    {
+      "id": "motor-city-underworld",
+      "title": "Motor City Underworld",
+      "claim": "Detroit’s river linked two cities and divided two jurisdictions. The border shaped how Prohibition was felt on the Michigan side.",
+      "visualAnchorIds": [
+        "lcn-051_industrial_detroit_v02_web"
+      ],
+      "interactionIds": [
+        "detroit-timeline"
+      ],
+      "namedPeople": [
+        {
+          "name": "Raymond Burnstein",
+          "anchorStatus": "not-available",
+          "note": "A verified version of a portrait is not included."
+        }
+      ]
+    },
+    {
+      "id": "new-generation",
+      "title": "The New Generation",
+      "claim": "Citywide alliances could connect people with very different standing. Follow the evidence behind each connection.",
+      "visualAnchorIds": [
+        "archive-chatham"
+      ],
+      "interactionIds": [
+        "affiliation"
+      ],
+      "namedPeople": [
+        {
+          "name": "Charles “Lucky” Luciano",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "archive-luciano"
+        },
+        {
+          "name": "Meyer Lansky",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "archive-lansky"
+        }
+      ]
+    },
+    {
+      "id": "war-for-new-york",
+      "title": "The War for New York",
+      "claim": "The deaths of two leaders are traceable. The stories about who arranged every move are harder to substantiate.",
+      "visualAnchorIds": [
+        "lcn-052_commission_prosecution_v02_web"
+      ],
+      "interactionIds": [
+        "war-record"
+      ],
+      "namedPeople": [
+        {
+          "name": "Giuseppe “Joe” Masseria",
+          "anchorStatus": "not-available",
+          "note": "A verified version of a portrait is not included."
+        },
+        {
+          "name": "Salvatore Maranzano",
+          "anchorStatus": "not-available",
+          "note": "A verified version of a portrait is not included."
+        }
+      ]
+    },
+    {
+      "id": "birth-of-the-commission",
+      "title": "The Birth of the Commission",
+      "claim": "A council could coordinate across families while each family retained its own leadership. How much change can the record establish?",
+      "visualAnchorIds": [
+        "lcn-052_commission_prosecution_v02_web"
+      ],
+      "interactionIds": [
+        "commission"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "end-of-prohibition",
+      "title": "The End of Prohibition",
+      "claim": "Beer returned in some states before the constitutional ban ended. Each step changed the legal market in a different way.",
+      "visualAnchorIds": [
+        "lcn-050_prohibition_policy_v02_web"
+      ],
+      "interactionIds": [
+        "repeal"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "luckys-luck-runs-out",
+      "title": "Lucky’s Luck Runs Out",
+      "claim": "Eunice Carter saw a pattern across court cases. Women’s testimony and other records allowed prosecutors to bring a broader case before a jury.",
+      "visualAnchorIds": [
+        "lcn-052_commission_prosecution_v02_web"
+      ],
+      "interactionIds": [
+        "carter-case"
+      ],
+      "namedPeople": [
+        {
+          "name": "Eunice Hunton Carter",
+          "anchorStatus": "planned",
+          "note": "https://commons.wikimedia.org/wiki/File:EuniceHunton1921.png"
+        }
+      ]
+    }
+  ]
+}
