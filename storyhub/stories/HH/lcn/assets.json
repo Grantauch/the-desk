@@ -2,6 +2,19 @@
   "storyId": "hh-lcn-rise",
   "assets": [
     {
+      "id": "archive-eunice-carter-1921",
+      "status": "ready",
+      "type": "archive-image",
+      "role": "Historical portrait in Chapter 12",
+      "sourceMode": "archival",
+      "subject": "Eunice Hunton Carter, published as Eunice R. Hunton",
+      "rightsStatus": "Public domain in the United States. No photographer credited.",
+      "provenance": "The Crisis, July 1921, p. 110. https://commons.wikimedia.org/wiki/File:EuniceHunton1921.png",
+      "htmlSafeZone": "Image and text are separate",
+      "responsiveCrop": "Original source aspect ratio in the reading figure.",
+      "deployPath": "/storyhub/hh/the-rise-of-the-mafia/assets/archive-eunice-carter-1921.png"
+    },
+    {
       "id": "archive-capone-judgment",
       "status": "ready",
       "type": "archive-image",

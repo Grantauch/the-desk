@@ -45,6 +45,7 @@ The source viewer preserves the date, holding collection and known rights for ea
 - National Archives · Prologue · [Smugglers, Bootleggers, and Scofflaws](https://www.archives.gov/publications/prologue/2011/fall/smugglers-bootleggers-scofflaws)
 - Historical Society of the New York Courts · [Eunice Hunton Carter and the Luciano case](https://history.nycourts.gov/about_period/20-stories-carter/)
 - Fordham University School of Law · [Eunice Carter](https://www.fordham.edu/school-of-law/alumni/alumni-of-distinction/eunice-carter/)
+- The Crisis, July 1921, p. 110 · [Portrait of Eunice R. Hunton](https://commons.wikimedia.org/wiki/File:EuniceHunton1921.png). Public domain in the United States.
 - New York City Municipal Archives · [Guide to Charles “Lucky” Luciano closed case files, 1929–1943](https://dorisarchive.blob.core.windows.net/finding-aids/FindingAidsPDFs/REC0062_Luciano_FA_final.pdf)
 - William B. Herlands · University of Rochester Special Collections · [Report on the Luciano case](https://www.lib.rochester.edu/IN/RBSCP/ATTACHMENTS/Series-13-17-2-Herlands-report.pdf#page=9)
 - New York Court of Appeals · [People v. Luciano, 277 N.Y. 348 (1938)](https://app.midpage.ai/document/people-v-luciano-3610618)
