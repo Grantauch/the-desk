@@ -133,7 +133,7 @@ function makeChicagoRecords() {
       exhibitRecords('chicago-record','Type of evidence',types),
       node('fieldset',{class:'knowledge'},node('legend',{},'Which record establishes the 1931 sentence?'),
         answers.map(([name,response],i)=>{
-          const input=node('input',{type:'radio',name:'chicago-evidence',value:String(i)});
+          const input=node('input',{type:'radio',name:'chicago-evidence','data-desk-skip':'',value:String(i)});
           input.addEventListener('change',()=>{result.textContent=response;});
           return node('label',{},input,name);
         })),result)));

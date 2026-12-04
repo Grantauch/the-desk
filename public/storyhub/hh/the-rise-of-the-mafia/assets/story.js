@@ -184,7 +184,7 @@ function makeComparison() {
   toggles.forEach((toggle,i) => toggle.addEventListener('click',() => select(i)));
   select(0);
   const options = answers.map(([label,feedback],i) => {
-    const input = node('input',{type:'radio',name:'source-check',value:String(i),'aria-describedby':'source-feedback'});
+    const input = node('input',{type:'radio',name:'source-check','data-desk-skip':'',value:String(i),'aria-describedby':'source-feedback'});
     input.addEventListener('change',() => { response.textContent = feedback; });
     return node('label',{},input,label);
   });
