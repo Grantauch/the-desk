@@ -644,7 +644,7 @@ export const storyHubs: StoryHub[] = [
     period: '1968–1977',
     status: 'ready to teach',
     bytesize: 'bytesize no. 8',
-    question: 'how did the cia try to steal a sunken soviet submarine from three miles down, and why can it still neither confirm nor deny it?',
+    question: 'Why did the CIA disguise its attempt to recover a Soviet submarine as deep-sea mining, and what has it made public since?',
     blurb: 'Project Azorian in nine short bytes: a fake Howard Hughes mining ship, a claw lowered 16,500 feet, a Soviet ship on the radio, six sailors buried at sea, the burglary that blew the cover, the CIA answer that became famous and an evidence desk that sorts what is proven from what is still secret.',
     cover: '/storyhub/covers/27_the_ship_that_wasnt_mining.webp',
     coverAlt: "Illustrated StoryHub cover for the ship that wasnt mining",
