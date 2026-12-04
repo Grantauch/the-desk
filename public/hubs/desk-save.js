@@ -1828,7 +1828,7 @@
       pauseBtn.hidden = stopBtn.hidden = !speaking;
       pauseBtn.textContent = paused ? 'Resume' : 'Pause';
       speedBtn.textContent = (speed === 1 ? '1' : String(speed)) + 'x';
-      speedBtn.setAttribute('aria-label', 'Reading speed ' + speed + ' times. Change speed');
+      speedBtn.setAttribute('aria-label', 'Reading speed ' + speedBtn.textContent + '. Change speed');
     }
     function clearBlock() { if (block) block.classList.remove('desk-reading'); block = null; }
     function stop() {

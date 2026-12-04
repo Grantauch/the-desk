@@ -87,7 +87,7 @@ function storySection(section) {
     const visual = PHOTOS[p.photo];
     media.push(button([visual ? node('img',{src:asset(visual.file),alt:'',loading:'lazy',width:82,height:68}) : null,
       node('span',{},node('strong',{},p.name),node('small',{},p.role)),node('span',{'aria-hidden':'true'},'↗')],
-      {class:'bio-link'+(visual?'':' bio-text'),'data-person':section.person,'aria-label':'Open biography of '+p.name}));
+      {class:'bio-link'+(visual?'':' bio-text'),'data-person':section.person,'aria-label':p.name+' '+p.role+'. Open biography'}));
   }
   return node('section',{class:'story-section' + (media.length ? '' : ' text-only')},
     node('div',{class:'story-copy'},node('h3',{},section.title),

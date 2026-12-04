@@ -1707,7 +1707,7 @@ await test('read aloud reads selected text and student writing at the chosen spe
   await para.scrollIntoViewIfNeeded();
   const chosen = await para.evaluate((el) => { const r = document.createRange(); r.selectNodeContents(el); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); return String(sel).replace(/\s+/g, ' ').trim(); });
   await page.waitForTimeout(250);
-  await readBar(page).getByRole('button', { name: 'Reading speed 1 times. Change speed' }).click();
+  await readBar(page).getByRole('button', { name: 'Reading speed 1x. Change speed' }).click();
   await readBar(page).getByRole('button', { name: 'Read the selected text aloud' }).click();
   await page.waitForFunction(() => window.__spoken.some((u) => u.text));
   await page.waitForTimeout(100);
