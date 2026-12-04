@@ -1,4 +1,16 @@
 {
+  "homestead-engraving-evidence-2026-12-03": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk331: full Homestead engraving and readable source caption in USH9 L015.",
+    "verification_status": "SEVEN_LOCAL_CHROMIUM_CASES_PASS_CANONICAL_PENDING",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk331: section s11 of Who Showed Up displays the complete unchanged 1440 by 1082 Homestead burning-barges engraving beside the narrative, stacking on phones. No crop, filter or narrative overlay remains. The normal-flow caption identifies the engraving after a Dabbs photograph, distinguishes the later barge fires from the predawn arrival and the July 16, 1892 publication from the July 6 confrontation, and links the Library of Congress, public-domain record and complete local image. Seven local Chromium cases passed at 320/390/1366/1920 pixels, touch, reduced motion and JavaScript-disabled reading; six scripted cases had zero automated WCAG A/AA violations and zero runtime errors. Keyboard Tab/Enter opened the 1440 by 1082 image; keyboard sorting/reset and existing order/comparison interactions passed. Original narrative, all other HTML/scripts and all 23 sealed assets are unchanged. Before/after phone and desktop screenshots were inspected. Canonical verification, protected CI, normal merge, production identity and hosted acceptance are separate release gates. Physical classroom acceptance is pending; broader #422 remains open."
+    ]
+  },
+
   "pittsburgh-engraving-evidence-2026-12-02": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
