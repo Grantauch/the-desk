@@ -580,8 +580,8 @@
     "files": [
       {
         "path": "/hubs/hh-the-rise-of-the-mafia.html",
-        "bytes": 5962,
-        "sha256": "68ea7a7eb647970d45686b84c101119bb95f490c2b4c6e74b4a135f07661c1bd"
+        "bytes": 6011,
+        "sha256": "10c5a9f0d78e57ebb54b3bbb4e48bb57ed8d8443d613b952234ef42cfcff5e03"
       },
       {
         "path": "/storyhub/hh/the-rise-of-the-mafia/assets/archive-capone-judgment.jpg",
@@ -939,8 +939,8 @@
       },
       {
         "path": "/storyhub/hh/the-rise-of-the-mafia/assets/story.js",
-        "bytes": 26459,
-        "sha256": "ce6d813cfec79550d7ce79341d842416a53781272e0ebb4953b02471cf638f0e"
+        "bytes": 26479,
+        "sha256": "7d2609a435d496663f9983ee90f8120cb36b80f4c1793a73c62bca028b26d473"
       },
       {
         "path": "/storyhub/hh/the-rise-of-the-mafia/assets/style.css",

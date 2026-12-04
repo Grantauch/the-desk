@@ -400,7 +400,7 @@ function showNotebook(id = state.last || chapterIds[0], keepSelectFocus = false)
   const chapter = CHAPTERS.find(item => item.id === id) || CHAPTERS[0];
   const select = node('select',{id:'note-chapter'},CHAPTERS.map(item =>
     node('option',{value:item.id,selected:item.id===chapter.id},item.title)));
-  const input = node('textarea',{id:'note-text',maxlength:4000,placeholder:'Write an observation and the evidence that supports it.'});
+  const input = node('textarea',{id:'note-text','data-desk-skip':'',maxlength:4000,placeholder:'Write an observation and the evidence that supports it.'});
   const status = node('p',{class:'hint',role:'status'}, storageAvailable ?
     'Saved in this browser when you type.' : 'Browser storage is unavailable. Download notes before closing the page.');
   input.value = state.notes[chapter.id] || '';
