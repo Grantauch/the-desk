@@ -26,6 +26,32 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {
+    "slug": "hh-lcn-rise",
+    "href": "/hubs/hh-the-rise-of-the-mafia.html",
+    "title": "The Rise of the Mafia",
+    "course": "hidden history",
+    "unit": "american organized crime",
+    "period": "1880s–1936",
+    "status": "60-minute documentary",
+    "question": "How did some criminal groups build lasting power, and how did public institutions respond?",
+    "blurb": "Investigate the rise of American organized crime through migration records, the consequences of Prohibition and the evidence Eunice Carter helped bring to court.",
+    "cover": "/storyhub/hh/the-rise-of-the-mafia/assets/lcn-046_rise_hero_v02_web.webp",
+    "coverAlt": "Reconstructed turn-of-the-century New York street with brick tenements and iron fire escapes at dawn",
+    "topics": [
+      "italian immigration",
+      "prohibition",
+      "detroit",
+      "chicago",
+      "organized crime",
+      "eunice carter"
+    ],
+    "inside": [
+      "Twelve chapters with a classroom guide",
+      "An interactive migration atlas and Prohibition policy model",
+      "Archival photographs, trial records and a student notebook"
+    ]
+  },
+  {
     slug: 'mosquito-bowl',
     href: '/hubs/bts-mosquito-bowl.html',
     title: 'The Mosquito Bowl',

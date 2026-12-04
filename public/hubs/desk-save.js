@@ -1823,12 +1823,12 @@
     function refresh() {
       var sel = !speaking && selectedText();
       label.textContent = speaking ? (paused ? 'Paused' : 'Reading') : sel ? 'Read selection' : 'Read aloud';
-      mainBtn.setAttribute('aria-label', speaking ? 'Read aloud is playing' : sel ? 'Read the selected text aloud' : 'Read this part of the page aloud');
+      mainBtn.setAttribute('aria-label', label.textContent);
       mainBtn.disabled = speaking;
       pauseBtn.hidden = stopBtn.hidden = !speaking;
       pauseBtn.textContent = paused ? 'Resume' : 'Pause';
       speedBtn.textContent = (speed === 1 ? '1' : String(speed)) + 'x';
-      speedBtn.setAttribute('aria-label', 'Reading speed ' + speed + ' times. Change speed');
+      speedBtn.setAttribute('aria-label', 'Reading speed ' + speedBtn.textContent + '. Change speed');
     }
     function clearBlock() { if (block) block.classList.remove('desk-reading'); block = null; }
     function stop() {

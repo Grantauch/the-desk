@@ -1707,8 +1707,8 @@ await test('read aloud reads selected text and student writing at the chosen spe
   await para.scrollIntoViewIfNeeded();
   const chosen = await para.evaluate((el) => { const r = document.createRange(); r.selectNodeContents(el); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); return String(sel).replace(/\s+/g, ' ').trim(); });
   await page.waitForTimeout(250);
-  await readBar(page).getByRole('button', { name: 'Reading speed 1 times. Change speed' }).click();
-  await readBar(page).getByRole('button', { name: 'Read the selected text aloud' }).click();
+  await readBar(page).getByRole('button', { name: 'Reading speed 1x. Change speed' }).click();
+  await readBar(page).getByRole('button', { name: 'Read selection' }).click();
   await page.waitForFunction(() => window.__spoken.some((u) => u.text));
   await page.waitForTimeout(100);
   const spoken = await page.evaluate(() => window.__spoken.filter((u) => u.text));
@@ -1719,7 +1719,7 @@ await test('read aloud reads selected text and student writing at the chosen spe
   await page.locator('#q1').evaluate((el) => { el.focus(); el.setSelectionRange(0, 24); });
   await page.waitForTimeout(250);
   await page.evaluate(() => { window.__spoken.length = 0; });
-  await readBar(page).getByRole('button', { name: 'Read the selected text aloud' }).click();
+  await readBar(page).getByRole('button', { name: 'Read selection' }).click();
   await page.waitForFunction(() => window.__spoken.some((u) => u.text));
   assert.equal(await page.evaluate(() => window.__spoken.find((u) => u.text).text), 'He promised three years.');
   assert.equal(cb.net.calls.length, before, 'read aloud contacts nothing');
@@ -1733,7 +1733,7 @@ await test('with nothing selected read aloud reads the passage on screen, highli
   await page.evaluate(() => { const s = window.speechSynthesis; s.speak = (u) => { window.__spoken.push({ text: u.text }); }; });
   const para = page.locator('main p').filter({ hasText: /\w{4,}.*\w{4,}/ }).nth(1);
   await para.evaluate((el) => el.scrollIntoView({ block: 'center' }));
-  await readBar(page).getByRole('button', { name: 'Read this part of the page aloud' }).click();
+  await readBar(page).getByRole('button', { name: 'Read aloud' }).click();
   await page.waitForFunction(() => window.__spoken.some((u) => u.text));
   assert.equal(await page.locator('.desk-reading').count(), 1, 'the passage being read is outlined');
   await readBar(page).getByRole('button', { name: 'Pause' }).click();

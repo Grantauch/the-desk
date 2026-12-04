@@ -1,0 +1,27 @@
+{
+  "storyId": "hh-lcn-rise",
+  "identity": {
+    "tone": "Investigative, patient, attentive to the lives of ordinary people",
+    "paletteIntent": [
+      "#171614",
+      "#594431",
+      "#B59A69",
+      "#DFD0B4"
+    ],
+    "typographyIntent": "High-contrast old-style serif for headlines and reading, practical sans serif for controls and citations",
+    "textureLanguage": "Warm paper, dark walnut, restrained brass, archival monochrome",
+    "shapeLanguage": "Architectural frames, fine rules and square-edged archival labels",
+    "motionGrammar": "Geographic progression in the atlas, restrained opening reveal, static under reduced motion",
+    "interactionSignature": "Track the distance between an observation, a claim and corroborating evidence",
+    "densityRhythm": "Immersive scene, alternating evidence and prose, full-width exhibits, quiet reflection",
+    "archivalBehavior": "Separate source images from reconstructions and keep acquisition, date, institution and rights attached",
+    "endingLanguage": "Ask students to distinguish a claim about one person from a claim about a community"
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Walnut, archival sepia, cream paper and aged brass.",
+    "edgeTreatment": "Fine brass rules separate archival records and the reading surface.",
+    "controlLanguage": "Evidence choices use visible selection and standard keyboard controls.",
+    "spacingLanguage": "Photographic chapter openings give way to wider reading columns and focused exhibits.",
+    "transitionLanguage": "Chapter title overlays and paper-colored text panels share the archival palette."
+  }
+}
