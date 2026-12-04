@@ -11,3 +11,5 @@
 - Jean Pfaelzer, *Driven Out* (2007), and the Tacoma Method project for expulsion histories.
 
 The student source panel also identifies the Scott and Magnuson acts, historical speeches, testimony, and an English translation of the Angel Island poem. Reconstructed interfaces do not claim to be facsimiles. The steamship scene is an AI-authored illustration rather than archival evidence. No generated likeness substitutes for a real person. Court holdings remain within their historical scope.
+
+- [Certificate of Residence, April 26, 1894 (NAID 294995).](https://docsteach.org/document/certificate-of-residence/) National Archives, Records of District Courts of the United States, RG 21, NAID 294995. Full scan supplied by NARA via Wikimedia Commons. Public domain; DocsTeach item rights statement. U.S. National Archives NAID 294995.

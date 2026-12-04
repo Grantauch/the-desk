@@ -13,3 +13,5 @@
 - Jean Pfaelzer, *Driven Out* (2007), and the Tacoma Method project for expulsion histories.
 
 The full student source panel also names the Page, Scott and Magnuson acts, historical speeches, testimony and the translated Angel Island poem. Reconstructed interfaces do not claim to be facsimiles. The three landscape scenes are AI-authored illustrations, not archival photographs. No generated likeness is substituted for a real person. Court holdings are presented in their historical scope. The projection is arithmetic, not a causal loss estimate.
+
+- [Chinese railroad worker at the east portal of Central Pacific Tunnel No. 8.](https://www.loc.gov/item/2005682948/) Library of Congress, Alfred A. Hart, front of stereograph LC-DIG-stereo-1s00553. The archive does not identify it as a photograph of the strike. Published 1865–1869; public domain by age in the U.S.; Library of Congress lists no known restrictions on publication.

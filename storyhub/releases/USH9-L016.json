@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l016-the-one-that-passed.html",
-      "bytes": 77459,
-      "sha256": "ab639a1bc0428c2071e1f12533f1c0ebde0f1cb9b4474cfba025e19176dd16e9"
+      "bytes": 79400,
+      "sha256": "715b648e66c72ec0aedfedfa26dc06937c5116170c330514bb075e0b1dc8055d"
     },
     {
       "path": "/storyhub/ush9/l016/assets/sierra.webp",
@@ -32,8 +32,16 @@
       "sha256": "990b625e2bf8008a3c9685e31ddd8c709d9fe72f84483047f77efb8fc0862ada",
       "width": 500,
       "height": 682
+    },
+    {
+      "path": "/storyhub/ush9/l016/assets/hart-tunnel-8-1860s.webp",
+      "assetId": "tunnel",
+      "bytes": 139992,
+      "sha256": "5a1983a1fd34acc21e789e7917c9ece988e94e3ec24bf492c74aa7961a640aa3",
+      "width": 1024,
+      "height": 503
     }
   ],
-  "totalBytes": 528847,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 670780,
+  "sealedAt": "2026-12-04"
 }
