@@ -40,6 +40,20 @@
       "htmlSafeZone": "Document captions beside the entire uncropped scan",
       "responsiveCrop": "Full document preserved",
       "deployPath": "/storyhub/ush9/l016/assets/act.webp"
+    },
+    {
+      "id": "tunnel",
+      "status": "approved",
+      "type": "archival-image",
+      "role": "Historical visual anchor in existing chapter",
+      "sourceMode": "source-first",
+      "subject": "Chinese railroad worker at the east portal of Central Pacific Tunnel No. 8.",
+      "sourceUrl": "https://www.loc.gov/item/2005682948/",
+      "rightsStatus": "Published 1865–1869; public domain by age in the U.S.; Library of Congress lists no known restrictions on publication.",
+      "provenance": "Library of Congress, Alfred A. Hart, front of stereograph LC-DIG-stereo-1s00553. The archive does not identify it as a photograph of the strike. Uncropped, optimized WebP.",
+      "htmlSafeZone": "Caption beside or below the image.",
+      "responsiveCrop": "Full original preserved.",
+      "deployPath": "/storyhub/ush9/l016/assets/hart-tunnel-8-1860s.webp"
     }
   ]
 }
