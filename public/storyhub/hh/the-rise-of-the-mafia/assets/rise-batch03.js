@@ -7,6 +7,7 @@ Object.assign(SOURCES, {
   siegel: ['Benjamin “Bugsy” Siegel','The Mob Museum','https://themobmuseum.org/notable_names/benjamin-bugsy-siegel/'],
   salerno: ['United States v. Salerno, 868 F.2d 524 (1989)','U.S. Court of Appeals for the Second Circuit','https://law.justia.com/cases/federal/appellate-courts/F2/868/524/17202/'],
   repeal: ['Twenty-first Amendment joint resolution','National Archives · DocsTeach','https://docsteach.org/document/21st-amendment/'],
+  michiganRepealPapers: ['Michigan newspaper front pages, December 5, 1933','Michigan Liquor Control Commission · Newspaper scans','https://www.michigan.gov/lara/-/media/Project/Websites/lara/lcc/90th-Anniversary/December-5-1933-21st-Amendment-Ratification-Newspaper-Headlines.pdf?hash=2983D85F018D0967FD3FBCF82AE573C1&rev=f7c3d226e00e4c9bb329af0bb3fe09c5#page=1'],
   beerAct: ['Act of March 22, 1933, 48 Stat. 16','United States Statutes at Large · GovInfo','https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg16.pdf'],
   bootlegging: ['Smugglers, Bootleggers, and Scofflaws','National Archives · Prologue','https://www.archives.gov/publications/prologue/2011/fall/smugglers-bootleggers-scofflaws'],
   carter: ['Eunice Hunton Carter and the Luciano case','Historical Society of the New York Courts','https://history.nycourts.gov/about_period/20-stories-carter/'],

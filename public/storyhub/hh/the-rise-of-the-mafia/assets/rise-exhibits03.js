@@ -81,7 +81,7 @@ function makeRepealRecords() {
       detail:'Federal rules permitted certain low-alcohol beer and wine where state law allowed. Its provisions took effect in April.'},
     {name:'April',type:'State ratification · April 1933',title:'Michigan acts first',sources:['michigan','repeal'],
       detail:'Michigan became the first state to ratify the Twenty-first Amendment. Enough other states still needed to ratify it for national repeal.'},
-    {name:'December',type:'Constitutional amendment · December 5, 1933',title:'National Prohibition ends',sources:['repeal','amendments','volstead'],
+    {name:'December',type:'Constitutional amendment · December 5, 1933',title:'National Prohibition ends',sources:['repeal','amendments','volstead','michiganRepealPapers'],
       detail:'Section 1 repealed the Eighteenth Amendment. Read Section 2 to see where authority continued at the state and territorial level.'}
   ];
   return exhibitFrame('repeal-title','The Two Steps to Repeal',
