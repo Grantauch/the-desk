@@ -5,13 +5,13 @@
   "route": "/hubs/bts-who-pays-for-friday-night.html",
   "derivedFrom": {
     "source": "storyhub/stories/BTS/FNL/story.json",
-    "note": "Friday Night Lights companion. Openly licensed place photos printed in sodium amber, one in projector teal for the film. Real people appear through YouTube embeds and optional teacher supplied photos listed in people/people.json."
+    "note": "Friday Night Lights companion. Licensed place photos and a public-domain Bissinger portrait with caption credit. Optional teacher-supplied media remains supported."
   },
   "files": [
     {
       "path": "/hubs/bts-who-pays-for-friday-night.html",
-      "bytes": 82547,
-      "sha256": "4da9dc7e46607050daab2b85a35b2e7e44b10c66d3a67462f035d8276bdf0635"
+      "bytes": 82748,
+      "sha256": "9b8b60919e06a25073fdcaf50cd93012705b21d8fabbd7c331cdfc890c090885"
     },
     {
       "path": "/storyhub/bts/friday-night/assets/astrodome.webp",
@@ -76,8 +76,16 @@
       "sha256": "ccdfb67cc72e579992e653c7d8905502a9c391b0e3ff7053ce55416bde447541",
       "width": 1200,
       "height": 900
+    },
+    {
+      "path": "/storyhub/bts/mosquito-bowl/assets/buzz.webp",
+      "assetId": "A09",
+      "bytes": 73374,
+      "sha256": "51acaeedd435409dfbc5e64f3bae193ee42f584cc7e03def8d8945413a6da1f7",
+      "width": 714,
+      "height": 950
     }
   ],
-  "totalBytes": 1473067,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 1546642,
+  "sealedAt": "2026-12-05"
 }

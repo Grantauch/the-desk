@@ -15,7 +15,7 @@
 ## Visual-source provenance
 
 - All eight photos come from Wikimedia Commons with the credits shown in each caption, printed in sodium amber or projector teal for this page. CC BY SA adaptations are shared under the same license.
-- No photos of real people are downloaded. Real people appear through embedded YouTube video from 60 Minutes, ESPN, Sportz Media and Rotten Tomatoes Classic Trailers, and through optional teacher supplied photos listed in people/people.json.
+- The inline [2023 Buzz Bissinger portrait](https://commons.wikimedia.org/wiki/File:2023_Buzz_Bissinger_(cropped).jpg) is a U.S. Embassy and Consulates in Canada image, public domain in the United States. Other people appear through embedded YouTube video from 60 Minutes, ESPN, Sportz Media and Rotten Tomatoes Classic Trailers, and through optional teacher supplied photos listed in people/people.json.
 - The cover photo is a 2021 Celina High School game, used for atmosphere and labeled as such.
 
 ## Accuracy / interpretation notes

@@ -62,3 +62,5 @@ as an archival photograph with its record URL. The reproducible recipe is
   Southwest strike reached that scale and still lost. Scale creates leverage; it does not by
   itself stop production. Removing that line would turn the model into a claim the history
   does not support.
+
+- [Leaders of the Knights of Labor](https://www.loc.gov/item/2012648823/) (Kurz & Allison, 1886, Library of Congress; no known restrictions on publication). Full frame shown in the main reading.

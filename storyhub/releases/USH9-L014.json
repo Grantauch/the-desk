@@ -11,8 +11,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l014-unions.html",
-      "bytes": 62670,
-      "sha256": "26d164de412ff0ff1c36c39c5fa30a2a914ef7cc567c6d3a7e26c2f6a3be9928"
+      "bytes": 63441,
+      "sha256": "30bb2e6d66ac42cf11d3aaa3ed0c5379e8d9372efe9b466ff6178b7c79a68fe6"
     },
     {
       "path": "/storyhub/runtime/storyhub-runtime.js",
@@ -146,8 +146,16 @@
       "sha256": "fae02ce71f36a95a8db41c98f759bbe05cdbd1b843a2e5867d7b2eb8f326259e",
       "width": 720,
       "height": 960
+    },
+    {
+      "assetId": "A16",
+      "path": "/storyhub/ush9/l014/assets/a16-knights-leaders-loc.webp",
+      "bytes": 200956,
+      "sha256": "2cced67ee7128b82eb6fc50340d476827d197e9aafc04bb299ef45c1af51e19c",
+      "width": 822,
+      "height": 1024
     }
   ],
-  "totalBytes": 4470116,
-  "sealedAt": "2026-12-03"
+  "totalBytes": 4671843,
+  "sealedAt": "2026-12-05"
 }

@@ -105,6 +105,19 @@
       "htmlSafeZone": "Beside the claim cards, printed in reel teal, caption below.",
       "responsiveCrop": "Shown at its own aspect ratio with object fit cover only on the cover strip.",
       "deployPath": "/storyhub/bts/friday-night/assets/astrodome.webp"
+    },
+    {
+      "id": "A09",
+      "type": "archive-image",
+      "status": "ready",
+      "role": "Inline portrait in the Reporter chapter",
+      "sourceMode": "archival",
+      "subject": "Buzz Bissinger in Ottawa, 2023",
+      "rightsStatus": "Public domain in the United States: U.S. Department of State work.",
+      "provenance": "U.S. Embassy and Consulates in Canada · https://commons.wikimedia.org/wiki/File:2023_Buzz_Bissinger_(cropped).jpg",
+      "htmlSafeZone": "Caption and portrait displayed separately.",
+      "responsiveCrop": "Preserves the deployed portrait aspect ratio.",
+      "deployPath": "/storyhub/bts/mosquito-bowl/assets/buzz.webp"
     }
   ]
 }

@@ -331,7 +331,7 @@
       "sha256": "fae02ce71f36a95a8db41c98f759bbe05cdbd1b843a2e5867d7b2eb8f326259e",
       "width": 720,
       "height": 960
-    }
-  ],
-  "releaseManifest": "storyhub/releases/USH9-L014.json"
+    },
+    {"id": "A16", "status": "approved", "type": "archival image", "role": "Inline historical evidence", "sourceMode": "archival", "subject": "Leaders of the Knights of Labor", "rightsStatus": "No known restrictions on publication (Library of Congress advisory).", "provenance": "Kurz & Allison, 1886, Library of Congress. https://www.loc.gov/item/2012648823/", "htmlSafeZone": "Copy is separate HTML.", "responsiveCrop": "Full original frame; no crop.", "deployPath": "/storyhub/ush9/l014/assets/a16-knights-leaders-loc.webp"}
+  ]
 }
