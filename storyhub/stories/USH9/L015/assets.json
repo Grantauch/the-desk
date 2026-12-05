@@ -331,8 +331,8 @@
       "sourceUrl": "https://www.loc.gov/item/2016801929/",
       "rightsStatus": "Library of Congress: no known restrictions on publication",
       "provenance": "Period photograph, Detroit Publishing Company 1890–1901, Library of Congress item 2016801929 and digital ID det.4a08075. Local JPEG from original LOC CDN. Source date is a range; the photo is not represented as necessarily taken during the exact 1894 strike.",
-      "htmlSafeZone": "Readable HTML text over responsive CSS gradient",
-      "responsiveCrop": "Historic scene and native HTML source credit remain usable at mobile and desktop widths",
+      "htmlSafeZone": "Narrative beside a separate complete photograph; caption remains in normal flow below the image. No type or filter covers the evidence.",
+      "responsiveCrop": "No crop. Display the complete 1024 by 801 local JPEG at its native aspect ratio, capped at native width; stack narrative then figure at 820px and below.",
       "deployPath": "/storyhub/ush9/l015/assets/a12-pullman-houses-1890s.jpg"
     },
     {
