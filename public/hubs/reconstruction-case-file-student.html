@@ -652,6 +652,10 @@ pages.push(function(){
   sh.bodyEl.appendChild(tb);
 
   var out=el("div","check-out");
+  function normalizeTableAnswer(value, period){
+    var text=String(value||"").trim().replace(/\s+/g," ").toLowerCase();
+    return period ? text.replace(/\s*[-\u2010-\u2015\u2212]\s*/g,"-") : text;
+  }
   sh.bodyEl.appendChild(checkBtn("Check my table", function(){
     var right=0, any=false;
     var rows=tbody.querySelectorAll("tr");
@@ -660,9 +664,10 @@ pages.push(function(){
       var g=S.p4[r.id]||{};
       [[1,g.f,r.ans],[2,g.y,r.yr]].forEach(function(c){
         cells[c[0]].classList.remove("g-ok","g-no");
-        if(!c[1]) return;
+        var typed=normalizeTableAnswer(c[1],c[0]===2);
+        if(!typed) return;
         any=true;
-        if(c[1]===c[2]){ cells[c[0]].classList.add("g-ok"); right++; }
+        if(typed===normalizeTableAnswer(c[2],c[0]===2)){ cells[c[0]].classList.add("g-ok"); right++; }
         else { cells[c[0]].classList.add("g-no"); }
       });
     });
