@@ -158,6 +158,9 @@ try {
     } finally {await r.context.close();if(home)await home.context.close();}
   }
   const context=await browser.newContext({javaScriptEnabled:false});const p=await context.newPage();await p.goto(origin+route);
-  assert.equal(await p.locator('.sources a').count(),5);await context.close();
+  assert.equal(await p.locator('.sources a').count(),6,'all six historical sources are available without JavaScript');
+  assert.equal(await p.locator('.sources a').filter({hasText:'Mississippi’s 1865 vagrancy law'}).getAttribute('href'),
+    'https://sharetngov.tnsosfiles.com/tsla/exhibits/blackhistory/pdfs2/1865%20Mississippi%27s%20Black%20Codes.pdf#page=5','the new source points to the enacted Mississippi vagrancy law');
+  await context.close();
   await writeFile(resolve(output,'result.json'),JSON.stringify({origin,results,noJavaScriptSources:'PASS',syntheticOnly:true},null,2));
 } finally {await browser.close();if(server)await new Promise(ok=>server.close(ok));}
