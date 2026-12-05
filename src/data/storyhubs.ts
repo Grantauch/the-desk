@@ -1082,7 +1082,7 @@ export const storyHubs: StoryHub[] = [
     unit: 'unit 04 / trust and verify',
     period: '1966–1977',
     status: 'ready to teach',
-    question: 'the military really did make it rain over the ho chi minh trail. does that prove the government controls the weather?',
+    question: 'The military tried to make more rain. What does the record actually prove about the results?',
     blurb:
       'Operation Popeye: a secret cloud seeding program over Laos and Vietnam, a State Department memo that called the test too successful, and a closed Senate hearing where the Pentagon admitted the results were limited and unverifiable.',
     cover: '/storyhub/covers/44_too_successful.webp',
