@@ -65,4 +65,8 @@ https://www.archives.gov/milestone-documents/17th-amendment
 - Bryan remained a Democrat in 1896; the People’s Party endorsed him through fusion.
 - Later reforms are described as echoes/adoptions of demands, not proof that Populists alone caused them.
 
-- [William Jennings Bryan onstage](https://www.loc.gov/item/2001697076/) (Photograph, circa 1896, Library of Congress; no known restrictions on publication). Full frame shown in the main reading.
+## Archival photograph and generated scene art
+
+- [William Jennings Bryan onstage](https://www.loc.gov/item/2001697076/), Library of Congress record 2001697076 / LC-USZC2-6259. The photographic print is cataloged as “c1896 Oct. 3”; the record credits copyright to Geo. H. Van Norman and lists no known restrictions on publication. Treat that as campaign-era context and a copyright date, not an identified date or location of the photographed appearance. The record does not identify the Cross of Gold speech. The unchanged local WebP retains the complete frame.
+- The fourteen large scene illustrations A01–A14 remain generated interpretive art. A15 is the separate archival likeness for Bryan in “The Deal”; it must not be included in a blanket claim that all images are generated.
+- December 5, 2026: rechecked the official record, corrected the student-facing art note and caption, and linked the complete existing local photograph. No new image or rights clearance claim is introduced.
