@@ -1444,7 +1444,7 @@ export const storyHubs: StoryHub[] = [
     status: 'ready to teach',
     question: 'how does a forgery fool the experts, and what does it break while it is believed?',
     blurb:
-      'For forty one years the most important human fossil in Britain was a medieval skull and an orangutan jaw, filed and stained. Students meet the men in the 1915 painting, read the letters, watch a 1923 film that taught Piltdown as fact, map the second site nobody else saw, run the museum\'s own fluorine numbers, take the jaw apart in 3D, and work the suspect board.',
+      'In 1912, researchers announced what they thought was an early human ancestor. Tests later showed it combined human skull pieces with an orangutan jaw. Students meet the men in the 1915 painting, read the letters, watch a 1923 film that taught Piltdown as fact, map the second site nobody else saw, run the museum\'s own fluorine numbers, take the jaw apart in 3D, and work the suspect board.',
     cover: '/storyhub/covers/60_the_first_englishman.webp',
     coverAlt: "Illustrated StoryHub cover for the first englishman",
     topics: ['piltdown man', 'forgery', 'confirmation bias', 'independence', 'raymond dart', 'fluorine dating'],
