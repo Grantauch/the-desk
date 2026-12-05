@@ -2,6 +2,19 @@
   "storyId": "hh-lcn-rise",
   "assets": [
     {
+      "id": "archive-repeal-resolution",
+      "status": "ready",
+      "type": "archive-image",
+      "role": "Historical evidence in Chapter 11",
+      "sourceMode": "archival",
+      "subject": "Congress’s Joint Resolution Proposing the Twenty-first Amendment, February 20, 1933",
+      "rightsStatus": "U.S. federal record, public domain in the United States.",
+      "provenance": "National Archives, NAID 596379. https://docsteach.org/document/21st-amendment/ · https://commons.wikimedia.org/wiki/File:21st_Amendment_Pg1of1_AC.jpg",
+      "htmlSafeZone": "Image and text are separate",
+      "responsiveCrop": "Complete document preserved; optional enlargement.",
+      "deployPath": "/storyhub/hh/the-rise-of-the-mafia/assets/archive-repeal-resolution.webp"
+    },
+    {
       "id": "archive-eunice-carter-1921",
       "status": "ready",
       "type": "archive-image",

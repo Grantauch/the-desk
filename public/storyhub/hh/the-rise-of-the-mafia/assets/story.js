@@ -81,6 +81,7 @@ function propFigure(file,alt,title) {
 function storySection(section) {
   const media = [];
   if (section.photo) media.push(archiveFigure(section.photo));
+  if (section.companionPhoto) media.push(archiveFigure(section.companionPhoto));
   if (section.prop) media.push(propFigure(section.prop, section.propAlt, section.propTitle));
   if (section.person) {
     const p = PEOPLE[section.person];
