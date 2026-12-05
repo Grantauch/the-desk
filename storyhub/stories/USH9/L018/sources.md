@@ -64,3 +64,5 @@ https://www.archives.gov/milestone-documents/17th-amendment
 - Black farmers are organizers and political actors; the Colored Farmers’ Alliance is part of the main story, not a sidebar.
 - Bryan remained a Democrat in 1896; the People’s Party endorsed him through fusion.
 - Later reforms are described as echoes/adoptions of demands, not proof that Populists alone caused them.
+
+- [William Jennings Bryan onstage](https://www.loc.gov/item/2001697076/) (Photograph, circa 1896, Library of Congress; no known restrictions on publication). Full frame shown in the main reading.

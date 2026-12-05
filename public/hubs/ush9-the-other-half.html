@@ -94,11 +94,11 @@ blockquote cite{display:block;margin-top:.7rem;font:400 .8rem "IBM Plex Mono",mo
 .punch{margin-top:1.2rem;padding:1rem 1.2rem;border:1px solid var(--rust);color:var(--bone);display:none}
 .punch.show{display:block}
 
-/* full bleed photo */
-.bleed{position:relative;min-height:88vh;display:flex;align-items:flex-end;background:#000 center/cover no-repeat}
-.bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,4,.96) 0,rgba(5,5,4,.55) 45%,rgba(5,5,4,.1) 100%)}
-.bleed .wrap{position:relative;z-index:1;padding-bottom:4rem}
-.bleed .credit{position:absolute;right:1rem;top:1rem;z-index:1;background:rgba(5,5,4,.8);padding:.3rem .5rem;color:var(--bone)}
+/* Mulberry Bend archival figure */
+.bleed{background:#090806;padding:clamp(2rem,6vw,5rem) 0}
+.bleed figure{margin:1.5rem 0 0}
+.bleed figure img{display:block;width:100%;height:auto}
+.bleed figcaption{padding:.6rem 0;text-transform:none;letter-spacing:.02em}
 
 /* DUMBBELL */
 .plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.2rem;max-width:62rem;margin:0 auto;padding:0 1.25rem;align-items:start}
@@ -226,14 +226,14 @@ blockquote cite{display:block;margin-top:.7rem;font:400 .8rem "IBM Plex Mono",mo
   </div>
 </section>
 
-<div class="bleed" style="background-image:url('/storyhub/ush9/the-other-half/assets/bend.webp')" role="img" aria-label="A crowded Mulberry Street lined with tenements, pushcarts and shoppers, about 1900">
-  <span class="mono credit">Mulberry Street, about 1900. Colorized.</span>
+<section class="bleed" id="mulberry-bend" aria-labelledby="mulberry-bend-title">
   <div class="wrap">
     <span class="mono kicker">59 and a half Mulberry Street</span>
-    <h2>The foul core.</h2>
+    <h2 id="mulberry-bend-title">The foul core.</h2>
     <p>That is what Riis called Mulberry Bend, a crooked stretch of Mulberry Street packed with rear tenements built in old backyards. Thousands of immigrants lived there, many from southern Italy. Death rates in these blocks ran far above the rest of the city, and the worst of it fell on babies. Pushcarts filled the street because the rooms upstairs were too small to hold anything worth selling. When Riis finally got the Bend torn down, the city did not build new housing. It built a park.</p>
+    <figure><img src="/storyhub/ush9/the-other-half/assets/bend.webp" alt="A crowded Mulberry Street lined with tenements, pushcarts and shoppers." width="1600" height="1206" loading="lazy" decoding="async"><figcaption class="mono">Mulberry Street, about 1900. Colorized.</figcaption></figure>
   </div>
-</div>
+</section>
 
 <section id="plan">
   <div class="wrap reveal" style="margin-bottom:2.4rem">
