@@ -1,4 +1,15 @@
 {
+  "l018-archival-art-disclosure-2026-12-05": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk379: distinguish the existing L018 Bryan archival photograph from generated scene art.",
+    "verification_status": "SEVEN_LOCAL_CHROMIUM_CASES_PASS_CANONICAL_PENDING",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "The Debt Didn’t Move previously described all narrative images as generated despite including the separate Library of Congress Bryan photograph. The art note now distinguishes fourteen generated scene illustrations from that archival image. The caption identifies its 1896 campaign-era context, copyright credit and LOC LC-USZC2-6259, without identifying the appearance as the Cross of Gold speech. Source/rights and complete unchanged local-image links are present. Official LOC record 2001697076 rechecked; source notes and Bryan’s visual-anchor metadata aligned. Seven local Chromium cases passed at 320/390/1366/1920 pixels, touch, reduced motion and JavaScript-disabled reading; six scripted contexts had zero WCAG A/AA violations and zero runtime errors. Existing debt, jurisdiction, platform, monetary-perspective and fusion controls passed. Phone and desktop screenshots inspected. Original photograph, CSS and scripts are byte-identical. Canonical verification, protected CI, normal merge, production identity and hosted acceptance remain separate release gates. Broader issue #422 remains open."
+    ]
+  },
   "pullman-housing-evidence-2026-12-05": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
