@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l016b-they-said-no.html",
-      "bytes": 82470,
-      "sha256": "384693212d4ca51367a6b31e7f21b2f5fb0f7607e993cd249e4c26729e87333f"
+      "bytes": 82432,
+      "sha256": "152d08b337cebeff4438e4a4986e01c61c681dfedb8946002b3a134b8f082221"
     },
     {
       "path": "/storyhub/ush9/l016/assets/sea.webp",
@@ -34,6 +34,6 @@
       "height": 1394
     }
   ],
-  "totalBytes": 549632,
+  "totalBytes": 549594,
   "sealedAt": "2026-12-06"
 }

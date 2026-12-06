@@ -1,4 +1,15 @@
 {
+  "l016b-hero-source-2026-12-06": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk405: repair the L016B opening archival source link.",
+    "verification_status": "SOURCE_404_REPRODUCED_CURRENT_RECORD_VERIFIED",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk405: the opening source link in They Said No used a retired National Archives URL that freshly returned HTTP 404 / Page Not Found. Replaced that single href with the current San Francisco highlight for NAID 2641490 already used by s13. Original lesson text, image bytes, CSS, scripts and student services are preserved. Source destination verified; canonical verification, protected CI, normal merge and live navigation acceptance are separate gates. Physical classroom acceptance remains pending; broader #422 stays open."
+    ]
+  },
   "wong-document-inspection-2026-12-05": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
