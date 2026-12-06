@@ -14,3 +14,5 @@
 - StatMuse and NFL.com for season statistics.
 
 Images: A01, A02 CC BY-SA 2.0 Keith Allison. A03 CC BY-SA 2.0 via Wikimedia Commons. A04 CC BY-SA 3.0 Mr.schultz. A05 CC BY-SA 4.0 MBShuler72. A06 CC BY-SA 3.0 Americasroof. A07 CC BY-SA 3.0 Ser Amantio di Nicolao. A08 U.S. Navy, public domain. Videos are embedded from YouTube and not rehosted.
+
+- **Virginia Tech seasons and 1999 Heisman voting:** [Virginia Tech Athletics career summary](https://hokiesports.com/news/2023/06/05/vick-named-to-2024-college-football-hall-of-fame-ballot) and the [Heisman Trophy Trust’s official results](https://www.heisman.com/heisman-winners/ron-dayne/), which list Vick third as a redshirt freshman.
