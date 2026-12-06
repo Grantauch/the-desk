@@ -10,6 +10,7 @@
 <meta property="og:image" content="https://grant-desk.com/og-learning-hubs.png">
 <link rel="canonical" href="https://grant-desk.com/hubs/ush9-wwi-jeopardy.html">
 <script src="/hubs/robber-barons-firebase.js"></script>
+<script src="/hubs/jeopardy-live.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;800&family=Libre+Caslon+Text:wght@400;700&family=Oswald:wght@500;700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=UnifrakturMaguntia&family=VT323&display=swap">
 <style>
@@ -1293,10 +1294,11 @@ function timerLoop(){
 const LIVE={on:false,code:'',pin:'',F:null,players:{},joined:0,buzzes:{},preds:{},picks:{},finals:{},remotes:{},reqs:{},status:'',offs:[],lastState:'',lastScores:'',lastTeams:'',lastSecret:'',subK:{},cmdSeen:{}};
 const FB_URL='https://www.gstatic.com/firebasejs/12.19.0/';
 const LIVE_CODE_CHARS='BCDFGHJKMNPQRSTVWXZ';
-const LIVE_URL='grant-desk.com/buzz';
+const LIVE_URL=window.JEP_RELAY?window.JEP_RELAY.buzz:'grant-desk.com/buzz';
 let fbP=null;
 function firebase(){
  if(fbP)return fbP;
+ if(window.JEP_RELAY){fbP=window.JEP_RELAY.open().then(F=>{F.D.onValue(F.ref('.info/connected'),x=>{const was=F.connected;F.connected=!!x.val();if(was!==F.connected)render()});return F});fbP.catch(()=>{fbP=null});return fbP}
  fbP=(async()=>{
   const cfg=window.JEP_FIREBASE||window.RB_FIREBASE||{};
   if(!cfg.databaseURL||!cfg.apiKey)throw new Error('setup');
@@ -1315,10 +1317,11 @@ function firebase(){
 }
 const serverNow=()=>Date.now()+(LIVE.F?LIVE.F.offset:0);
 function liveError(e){
+ if(e&&e.relay)return e.relay;
  const m=String((e&&(e.code||e.message))||e);
  if(m==='setup')return'Online play is not set up on this site yet.';
  if(/operation-not-allowed|admin-restricted/i.test(m))return'Anonymous sign in is turned off in Firebase. See the host guide.';
- if(/permission/i.test(m))return'Firebase turned that down. The new database rules may not be published yet. See the host guide.';
+ if(/permission/i.test(m))return window.JEP_RELAY?'The game server turned that down. End live play and press Go live again.':'Firebase turned that down. The new database rules may not be published yet. See the host guide.';
  return'Could not reach the game server. Check the Wi-Fi and try again.';
 }
 const LB=()=> 'jep/'+LIVE.code;
@@ -1476,7 +1479,7 @@ function runRemote(c,a){
 /* ================= Cloud boards (Firebase) ================= */
 const CLOUD={status:{},timers:{}};
 const CLOUD_CHARS='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';
-const CLOUD_PAGE='https://grant-desk.com/hubs/ush9-wwi-jeopardy.html';
+const CLOUD_PAGE=(window.JEP_RELAY?location.origin:'https://grant-desk.com')+'/hubs/ush9-wwi-jeopardy.html';
 function newCloudId(){const a=new Uint32Array(20);crypto.getRandomValues(a);return Array.from(a,x=>CLOUD_CHARS[x%CLOUD_CHARS.length]).join('')}
 const cloudLink=id=>CLOUD_PAGE+'?board='+id;
 function boardPayload(b){return{title:b.title,subtitle:b.subtitle||'',desc:b.desc||'',teamNames:b.teamNames||null,rounds:b.rounds,finals:b.finals,finalPick:b.finalPick||0}}
@@ -1580,7 +1583,7 @@ const MODALS={
   const teams=(G&&SCREEN==='game')?G.teams.map(t=>t.name):Array.from({length:PREFS.teamCount},(_,i)=>(PREFS.names[i]||'').trim()||defaultName(cur(),i));
   const by={};Object.entries(LIVE.players).forEach(([uid,p])=>{(by[p.team]=by[p.team]||[]).push([uid,p.name])});
   const rem=Object.keys(LIVE.remotes).length;
-  const remoteUrl=`https://grant-desk.com/hubs/jeopardy-buzz.html?remote=${LIVE.code}&pin=${LIVE.pin}`;
+  const remoteUrl=`${window.JEP_RELAY?location.origin:'https://grant-desk.com'}/hubs/jeopardy-buzz.html?remote=${LIVE.code}&pin=${LIVE.pin}`;
   return`<h2>Live · ${esc(LIVE.code)}</h2><p class="sub">Students open <b>${esc(LIVE_URL)}</b>, type <b>${esc(LIVE.code)}</b> and their first name, then pick a team. The projector shows the code too.</p>
   <div class="roster">${teams.map((n,i)=>`<div class="rteam" style="--tc:${tc(i)}"><h3>${esc(n)} <small>${(by[i]||[]).length}</small></h3>${(by[i]||[]).map(([uid,nm])=>`<span class="rp">${esc(nm)}<button data-act="kick" data-arg="${uid}" aria-label="Remove ${esc(nm)}">×</button></span>`).join('')||'<span class="sub" style="margin:0">Nobody yet</span>'}</div>`).join('')}</div>
   <div class="mgrid" style="margin-top:16px">
@@ -1618,7 +1621,7 @@ const MODALS={
   <div class="mfoot" style="justify-content:flex-start"><button class="btn" data-act="board-new">${icon('plus')}New blank board</button><button class="btn" data-act="board-paste">${icon('copy')}Paste from a spreadsheet</button><button class="btn" data-act="board-import">${icon('ul')}Import a file</button><button class="btn" data-act="board-link">${icon('cloud')}Open a cloud link</button></div>`},
  cloud(id){const b=getBoard(id);if(!b?.cloud)return'';const url=cloudLink(b.cloud);
   return`<h2>${icon('cloud')} ${esc(b.title)}</h2><p class="sub">This board saves to the cloud every time you edit it. Open this link on any computer to get the latest version, and edits made there come back here too.</p><div class="remote-box"><div><code id="cl-url">${esc(url)}</code><p class="sub" style="margin-top:10px">Anyone with this link can open and change the board. Share it only with teachers you trust, and keep it off the projector.</p><p class="cloud-st" data-cloud-status="${b.cloud}">${esc(cloudStatusText(b.cloud))}</p></div><div id="qr" class="qr" data-url="${esc(url)}"></div></div><div class="mfoot"><button class="btn" data-act="cloud-copy" data-arg="${esc(url)}">${icon('copy')}Copy link</button><button class="btn primary" data-act="modal-close">Done</button></div>`},
- link(){return`<h2>Open a cloud link</h2><p class="sub">Paste a board link from another computer or another teacher.</p><input type="text" id="cl-in" placeholder="https://grant-desk.com/hubs/...?board=" autocomplete="off"><p class="err-t" id="cl-err"></p><div class="mfoot"><button class="btn ghost" data-act="modal-close">Cancel</button><button class="btn primary" data-act="cloud-open">Open it</button></div>`},
+ link(){return`<h2>Open a cloud link</h2><p class="sub">Paste a board link from another computer or another teacher.</p><input type="text" id="cl-in" placeholder="${esc(CLOUD_PAGE)}?board=" autocomplete="off"><p class="err-t" id="cl-err"></p><div class="mfoot"><button class="btn ghost" data-act="modal-close">Cancel</button><button class="btn primary" data-act="cloud-open">Open it</button></div>`},
  paste(){return`<h2>Paste from a spreadsheet</h2><p class="sub">Copy rows from Google Sheets or Excel and paste them here. Columns in this order: Round, Category, Clue, Answer, Explanation, Hint. Use 1 or 2 for the round and F for Final Jeopardy. Explanation and Hint can be blank.</p>
   <textarea id="paste-box" style="min-height:240px;font-family:ui-monospace,Consolas,monospace;font-size:.85rem" placeholder="1&#9;Muckrakers&#9;He photographed tenements...&#9;Jacob Riis"></textarea>
   <div class="mgrid" style="margin-top:12px"><label class="field">Board title<input type="text" id="paste-title" value="New board"></label></div>

@@ -53,6 +53,16 @@ Open the link on another computer and the board appears there, ready to play. Wh
 
 Anyone with the link can open and change the board, so share it only with teachers you trust and keep it off the projector. A built in board saved to the cloud becomes your own copy, and the original stays untouched. Cloud boards live in the same Firebase project under `jepBoards/`, hold no student information, and nobody can list them without the link.
 
+## On thelessonpress.com
+
+Teachers who buy a board on The Lesson Press open the same page at thelessonpress.com/hubs/, served from this site. There `jeopardy-live.js` swaps Firebase for Lesson Press Live, a room server on grant-server (Grantauch/Command-Center `accounts/live.mjs`, README section Lesson Press Live). On grant-desk.com that file does nothing, so your class keeps using your Firebase.
+
+- Going live there needs the teacher signed in to a Lesson Press account that owns the board. One screen play needs nothing.
+- Students open thelessonpress.com/buzz, type the code and a first name. Names stay in the server's memory and are gone when the room ends.
+- Cloud boards save to the teacher's Lesson Press account.
+
+The four boards with live play are Progressive Era V3, World War I, Hidden History Unit 1 and Beyond the Scoreboard Unit 1. A new V3 board needs `<script src="/hubs/jeopardy-live.js"></script>` after the Firebase config script and the same small changes in `firebase()`, `LIVE_URL`, `CLOUD_PAGE`, the remote link and `liveError()`.
+
 ## Editing questions
 
 Press **Edit** in the top bar, or **Edit questions** on the start screen. Every category, clue, answer, hint, teacher note, point value, Daily Double and Final Jeopardy clue can be changed, and edits save as you type. **Boards** holds copies, imports, exports and **Paste from a spreadsheet**, which builds a board from six columns: Round, Category, Clue, Answer, Explanation, Hint.
