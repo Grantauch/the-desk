@@ -17,3 +17,7 @@ The student source panel also identifies the Scott and Magnuson acts, historical
 ## Departure statement inspection repair — December 5, 2026
 
 The former Documented Rights image-detail link returned the National Archives Page Not Found screen. The current San Francisco highlight identifies the same record, NAID 2641490, and links the catalog. Its account distinguishes the 1894 departure statement from the 1895 denial of reentry and the 1898 ruling. The original scan shows the November 5, 1894 notarization below the November 2 statement; a separate stamp records departure on November 15. The student caption now makes that sequence explicit and links the complete unchanged local 497 by 782 WebP; no new image or reconstruction is introduced. Existing U.S. government archival-record rights remain unchanged.
+
+## Hero source navigation repair — December 6, 2026
+
+The opening “Verify the original document” link still used the retired Documented Rights URL after the separate s13 inspection repair. A fresh request returned HTTP 404 / Page Not Found. The hero now uses the same current National Archives highlight for NAID 2641490 as the chapter caption. Only this href changes in the student HTML; original text, images, CSS, scripts and Save/Turn In behavior are preserved.
