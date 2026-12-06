@@ -98,6 +98,27 @@
     LP.ticket = '';
     try { sessionStorage.removeItem('lp:ticket'); } catch (e) { /* nothing stored */ }
   }
+  // A sold lesson carries grant-desk.com's brand and links (GRANTDESK, the desk., All StoryHubs, course pages).
+  // On thelessonpress.com those point the student back to their class page under the store's name instead.
+  function lpRebrand() {
+    var home = lpClassPage();
+    var site = /^(\/|\/storyhubs\/?|\/us-history\/?|\/hidden-history\/?|\/beyond-the-scoreboard\/?|https?:\/\/(www\.)?grant-desk\.com(\/.*)?)$/i;
+    var brand = /grant\s*desk|the\s*desk/i;
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+      var href = (a.getAttribute('href') || '').split(/[?#]/)[0];
+      if (!site.test(href)) return;
+      var text = (a.textContent || '').trim();
+      a.setAttribute('href', home);
+      a.removeAttribute('target');
+      if (brand.test(text)) a.textContent = 'The Lesson Press';
+      else if (/storyhubs|all stories/i.test(text + ' ' + href)) a.textContent = 'My class page';
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('header .brand, .brand, [class*="masthead"] .brand'), function (el) {
+      if (el.tagName !== 'A' && /^\s*(grant\s*desk|the\s*desk\.?)\s*$/i.test(el.textContent || '')) el.textContent = 'The Lesson Press';
+    });
+    document.title = document.title.replace(/grant\s*desk|the\s*desk/ig, 'The Lesson Press');
+  }
+  if (LP) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', lpRebrand); else lpRebrand(); }
 
   // Every answer page opens behind the hall pass PIN, so work saves to the
   // student's account from the first answer. A teacher device (projector,
