@@ -521,7 +521,7 @@ export const storyHubs: StoryHub[] = [
     ],
     inside: [
       "Build the impression, then change the viewpoint.",
-      "Does more evidence mean more independence?",
+      "Do three kinds of evidence mean three separate sources?",
       "A 28-second captioned video recap with a complete written transcript.",
       "Three short responses using linked sources, shared work controls and Turn In."
     ]
