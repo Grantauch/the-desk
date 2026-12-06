@@ -70,6 +70,35 @@
   }
   var cloudOn = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(ENDPOINT) || Boolean(testHooks && ENDPOINT);
 
+  // Lesson Press Classroom. On thelessonpress.com the same page saves to the store's classroom service instead of
+  // the hall pass Turn In sheet. A student signs in once on their class page, which opens the lesson with
+  // ?class=CODE#lp=TICKET. The ticket stays in this tab only, so the next student on a shared Chromebook starts out.
+  var LP = null;
+  if (/(^|\.)thelessonpress\.com$/i.test(location.hostname) || (testHooks && testHooks.lessonPress)) {
+    LP = { room: '', ticket: '' };
+    var lpQuery = '', lpHash = null;
+    try { lpQuery = new URLSearchParams(location.search).get('class') || ''; } catch (e) { lpQuery = ''; }
+    lpHash = /(?:^#|&)lp=([A-Za-z0-9_.-]{20,400})/.exec(location.hash || '');
+    LP.room = lpQuery.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    if (lpHash) LP.ticket = lpHash[1];
+    try {
+      if (LP.room) sessionStorage.setItem('lp:room', LP.room); else LP.room = sessionStorage.getItem('lp:room') || '';
+      if (LP.ticket) sessionStorage.setItem('lp:ticket', LP.ticket); else LP.ticket = sessionStorage.getItem('lp:ticket') || '';
+    } catch (e) { /* storage blocked: this page load still has both from the link */ }
+    if (lpHash) { try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) { /* keep the hash */ } }
+    ENDPOINT = testHooks && typeof testHooks.endpoint === 'string' ? testHooks.endpoint : '/api/account/student';
+    cloudOn = true;
+    CURRENT_PIN_HELP = 'Sign in on your class page first. Your teacher shared the link.';
+  }
+  var PIN_LABEL = LP ? 'Class PIN' : 'Hall pass PIN';
+  function badPin(code) { return LP ? false : code.length < 5 || code.length > 6; }
+  function lpClassPage() { return '/join/' + (LP && LP.room ? '?c=' + LP.room + '&back=' + encodeURIComponent(location.pathname) : ''); }
+  function lpForget() {
+    if (!LP) return;
+    LP.ticket = '';
+    try { sessionStorage.removeItem('lp:ticket'); } catch (e) { /* nothing stored */ }
+  }
+
   // Every answer page opens behind the hall pass PIN, so work saves to the
   // student's account from the first answer. A teacher device (projector,
   // preview) skips the gate after visiting any hub once with ?deskteacher=on,
@@ -379,6 +408,7 @@
     var attempts = options.attempts || 1;
     body.device = device;
     body.tab = tabId;
+    if (LP) { body.room = LP.room; if (LP.ticket) body.ticket = LP.ticket; }
     if (testHooks && testHooks.loadTestKey) body.test = testHooks.loadTestKey;
     function once() {
       var controller = window.AbortController ? new AbortController() : null;
@@ -753,6 +783,7 @@
 
   function resetPage() {
     heldPin = '';
+    lpForget(); // signing out, Not me and the idle sign out all end the class page sign-in for this tab
     generation++; clearTimeout(cloudTimer); cloudFirstPending = 0;
     cloudRetry = 0; cloudRetryAt = 0;
     applying = true;
@@ -1156,7 +1187,8 @@
     var classes = make('div', { class: 'classes', role: 'group', 'aria-label': 'Your class' });
     classes.hidden = true;
     var actions = make('div', { class: 'actions' });
-    var pinLabel = make('label', {}, 'Hall pass PIN');
+    var pinLabel = make('label', {}, PIN_LABEL);
+    if (LP) pinLabel.style.display = 'none';
     var pin = make('input', { type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: '6', pattern: '[0-9]*', 'aria-describedby': 'ds-status' });
     pinLabel.appendChild(pin);
     var turnBtn = make('button', { class: 'primary', type: 'button' }, 'Turn In');
@@ -1166,7 +1198,7 @@
     actions.appendChild(copyBtn);
     var status = make('p', { class: 'status', id: 'ds-status', role: 'status', 'aria-live': 'polite' });
     var handoff = make('div', { class: 'handoff', hidden: '' });
-    var handoffNote = make('p', { id: 'ds-classroom-note' }, 'Your finished work is saved on the desk. If your teacher assigned this in Google Classroom, open that assignment and choose Turn In or Mark as done there.');
+    var handoffNote = make('p', { id: 'ds-classroom-note' }, (LP ? 'Your teacher can see your finished work.' : 'Your finished work is saved on the desk.') + ' If your teacher assigned this in Google Classroom, open that assignment and choose Turn In or Mark as done there.');
     var classroomLink = make('a', { href: 'https://classroom.google.com/', target: '_blank', rel: 'noopener noreferrer', referrerpolicy: 'no-referrer', 'aria-describedby': 'ds-classroom-note' }, 'Open Google Classroom');
     handoff.appendChild(handoffNote);
     handoff.appendChild(classroomLink);
@@ -1188,7 +1220,8 @@
     pop.hidden = true;
     var popText = make('p');
     var popActions = make('div', { class: 'actions' });
-    var popPinLabel = make('label', {}, 'Hall pass PIN');
+    var popPinLabel = make('label', {}, PIN_LABEL);
+    if (LP) popPinLabel.style.display = 'none';
     var popPin = make('input', { type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: '6', pattern: '[0-9]*' });
     popPinLabel.appendChild(popPin);
     var signBtn = make('button', { class: 'primary', type: 'button' }, 'Save to my account');
@@ -1212,18 +1245,39 @@
     var gateStatus = make('p', { class: 'status', role: 'status', 'aria-live': 'polite' });
 
     var stepPin = make('div', { class: 'step' });
-    stepPin.appendChild(make('h2', { id: 'ds-gate-title' }, 'Enter your PIN to start'));
-    stepPin.appendChild(make('p', { class: 'sub' }, 'Your answers save to your account while you work. Open this page on any Chromebook later and your work comes back.'));
+    var gateTitle = make('h2', { id: 'ds-gate-title' }, 'Enter your PIN to start');
+    var gateSub = make('p', { class: 'sub' }, 'Your answers save to your account while you work. Open this page on any Chromebook later and your work comes back.');
+    stepPin.appendChild(gateTitle);
+    stepPin.appendChild(gateSub);
     var gateActions = make('form', { class: 'actions', method: 'post', autocomplete: 'off' });
-    var gatePinLabel = make('label', {}, 'Hall pass PIN');
+    var gatePinLabel = make('label', {}, PIN_LABEL);
+    if (LP) gatePinLabel.style.display = 'none';
     // Shared classroom devices must not offer to retain another student's PIN.
     var gatePin = make('input', { name: 'pin', type: 'password', inputmode: 'numeric', autocomplete: 'off', required: '', maxlength: '6', minlength: '5', pattern: '[0-9]{5,6}', enterkeyhint: 'go', 'aria-describedby': 'ds-gate-help' });
+    // The class page ticket signs in here, so the hidden PIN box must not block the form.
+    if (LP) { gatePin.required = false; gatePin.removeAttribute('pattern'); gatePin.removeAttribute('minlength'); }
     gatePinLabel.appendChild(gatePin);
-    var gateStart = make('button', { class: 'primary', type: 'submit' }, 'Start');
+    var gateStart = make('button', { class: 'primary', type: 'submit' }, LP ? 'Try again' : 'Start');
     gateActions.appendChild(gatePinLabel);
     gateActions.appendChild(gateStart);
     stepPin.appendChild(gateActions);
     var gateHelp = make('p', { class: 'help', id: 'ds-gate-help' }, CURRENT_PIN_HELP + ' Need help? Ask your teacher.');
+    // Lesson Press: the class page is where a student signs in. With a ticket this gate only shows while it checks.
+    var gateClassLink = null;
+    function lpGate(checking) {
+      if (!LP) return;
+      gateTitle.textContent = checking ? 'Signing you in' : 'Sign in on your class page';
+      gateSub.textContent = checking ? 'One moment while your saved work loads.' : 'This lesson saves your work for your teacher. Open your class page, tap your name, then come back here.';
+      gateStart.hidden = true;
+      gateHelp.hidden = checking;
+    }
+    if (LP) {
+      gateClassLink = make('a', { href: lpClassPage(), class: 'button primary' }, 'Go to my class page');
+      gateClassLink.style.cssText = 'display:inline-block;margin-top:4px;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;background:var(--ds-accent, #13213a);color:#fff';
+      gateHelp.textContent = '';
+      gateHelp.appendChild(gateClassLink);
+      gateHelp.appendChild(make('span', {}, ' Your teacher shared the link.'));
+    }
 
     var stepWho = make('div', { class: 'step', hidden: '' });
     var whoTitle = make('h2', { id: 'ds-gate-who-title' }, 'Is this you?');
@@ -1268,10 +1322,16 @@
       if (!gateOn || state.token) return;
       showStep('pin');
       gatePin.value = '';
-      busy(gateStart, false, 'Start');
+      busy(gateStart, false, LP ? 'Try again' : 'Start');
       setStatus(gateStatus, message, messageGood);
       if (gate.hidden) { gate.hidden = false; coverPage(true); }
-      setTimeout(function () { gatePin.focus({ preventScroll: true }); }, 0);
+      lpGate(Boolean(LP && LP.ticket));
+      // A class page ticket signs this tab in without typing anything.
+      if (LP && LP.ticket) {
+        setTimeout(function () { if (!state.token && !gate.hidden) { if (gateActions.requestSubmit) gateActions.requestSubmit(); else gateStart.click(); } }, 0);
+        return;
+      }
+      setTimeout(function () { (LP ? gateStart : gatePin).focus({ preventScroll: true }); }, 0);
     }
 
     function closeGate() {
@@ -1319,21 +1379,27 @@
     gateActions.addEventListener('submit', function (event) {
       event.preventDefault();
       var code = digits(gatePin);
-      if ((code.length < 5 || code.length > 6)) { setStatus(gateStatus, 'Enter your five or six digit hall pass PIN.', false); gatePin.focus(); return; }
+      if (badPin(code)) { setStatus(gateStatus, 'Enter your five or six digit hall pass PIN.', false); gatePin.focus(); return; }
       busy(gateStart, true, 'Checking…');
       setStatus(gateStatus, '', false);
       signIn(code, { recover: true, preservePending: Boolean(state.identityKey && !state.token && pendingCloud()) }).then(function (result) {
-        busy(gateStart, false, 'Start');
+        busy(gateStart, false, LP ? 'Try again' : 'Start');
         gatePin.value = '';
         ui.refresh();
         if (!result.ok || !state.token) {
+          // A ticket that expired, was reset or belongs to another class is dropped, so the gate stops retrying it.
+          if (LP && /^(signed_out|need_class|not_assigned|wrong_account)$/.test(result.code || '')) lpForget();
+          lpGate(false);
+          if (LP && LP.ticket) gateStart.hidden = false; // a dropped connection keeps the ticket, so it can try again
           setStatus(gateStatus, result.message, false);
-          gatePin.focus();
+          (LP ? gateStart : gatePin).focus();
           return;
         }
         heldPin = code;
         message = ''; messageGood = false;
         ui.refresh();
+        // The student just picked their own name on the class page in this tab, so there is nothing to confirm.
+        if (LP) { closeGate(); ui.refresh(); return; }
         showWho();
       });
     });
@@ -1374,8 +1440,9 @@
       resumeClasses = make('div', { class: 'classes', role: 'group', 'aria-label': 'Your class for this work' });
       resumeClasses.hidden = true;
       var resumeActions = make('div', { class: 'actions' });
-      var resumeLabel = make('label', {}, 'Hall pass PIN');
-      resumePin = make('input', { type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: '6', 'aria-label': 'Hall pass PIN to save or recover work' });
+      var resumeLabel = make('label', {}, PIN_LABEL);
+      if (LP) resumeLabel.style.display = 'none';
+      resumePin = make('input', { type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: '6', 'aria-label': PIN_LABEL + ' to save or recover work' });
       resumeLabel.appendChild(resumePin);
       resumeSign = make('button', { type: 'button', class: 'primary' }, resumeSignLabel);
       resumeNow = make('button', { type: 'button' }, 'Save now');
@@ -1401,7 +1468,7 @@
       resumePin.addEventListener('input', function () { resumePin.value = digits(resumePin).slice(0, 6); });
       resumeSign.addEventListener('click', function () {
         var code = digits(resumePin);
-        if ((code.length < 5 || code.length > 6)) { setStatus(resumeStatus, 'Enter your five or six digit hall pass PIN.', false); return; }
+        if (badPin(code)) { setStatus(resumeStatus, 'Enter your five or six digit hall pass PIN.', false); return; }
         busy(resumeSign, true, 'Checking…');
         clearTimeout(cloudTimer);
         signIn(code, { recover: true }).then(function (result) {
@@ -1537,7 +1604,7 @@
         resumeText.textContent = state.token
           ? 'Signed in as ' + (state.firstName || 'your account') + (state.classPeriod ? ' · ' + state.classPeriod : '') + '. ' +
             (pending ? (cloudRetry ? 'Account save is retrying. Your latest work is in this tab.' : 'Latest edits are saved in this tab; account save is pending.') : (state.cloudAt ? 'Account save confirmed at ' + clock(state.cloudAt) + '.' : 'Ready to save your work.')) + ' Returning from another device? Enter your PIN again before editing to recover the latest account copy.'
-          : 'Enter your current Hall Pass PIN to load your saved work or start saving to your account. ' + CURRENT_PIN_HELP;
+          : LP ? 'Sign in on your class page to load your saved work or start saving. ' : 'Enter your current Hall Pass PIN to load your saved work or start saving to your account. ' + CURRENT_PIN_HELP;
         if (compactUi && state.token) resumeText.textContent = (state.firstName || 'Your account') + (state.classPeriod ? ' · ' + state.classPeriod : '') + ' · ' + (cloudRetry ? 'Connection interrupted. Your work is kept here; saving will retry.' : (pendingCloud() ? 'Saving your progress…' : (state.cloudAt ? 'Saved to your account at ' + clock(state.cloudAt) + '.' : 'Autosave is on.')));
       }
       handoff.hidden = !(cloudOn && state.turnedInAt && hash === state.turnedInHash);
@@ -1579,7 +1646,7 @@
       } else {
         chipText.textContent = 'Save my work';
         dot.className = 'dot off';
-        popText.textContent = 'Right now your answers are saved in this tab only. Enter your hall pass PIN to save them to your account. Started on another Chromebook? This brings that work back.';
+        popText.textContent = LP ? 'Right now your answers are saved in this tab only. Sign in on your class page to save them for your teacher.' : 'Right now your answers are saved in this tab only. Enter your hall pass PIN to save them to your account. Started on another Chromebook? This brings that work back.';
         popActions.appendChild(popPinLabel);
         popActions.appendChild(signBtn);
       }
@@ -1645,7 +1712,7 @@
 
     signBtn.addEventListener('click', function () {
       var code = digits(popPin);
-      if ((code.length < 5 || code.length > 6)) { message = 'Enter your five or six digit hall pass PIN.'; messageGood = false; ui.refresh(); return; }
+      if (badPin(code)) { message = 'Enter your five or six digit hall pass PIN.'; messageGood = false; ui.refresh(); return; }
       busy(signBtn, true, 'Checking…');
       signIn(code, { recover: true }).then(function (result) {
         busy(signBtn, false, 'Save to my account');
@@ -1661,7 +1728,7 @@
     turnBtn.addEventListener('click', function () {
       var code = digits(pin);
       if (!code && heldPin && state.token) code = heldPin;
-      if ((code.length < 5 || code.length > 6) && !(compactUi && state.token)) { setStatus(status, 'Enter your five or six digit hall pass PIN.', false); pin.focus(); return; }
+      if (badPin(code) && !(compactUi && state.token)) { setStatus(status, 'Enter your five or six digit hall pass PIN.', false); pin.focus(); return; }
       busy(turnBtn, true, 'Sending…');
       setStatus(status, '', false);
       turnIn(code).then(function (result) {
