@@ -537,8 +537,8 @@ window.MI_ATHLETES = [
   ],
   "bigMoment": [
    "Gervin reached the NBA with the San Antonio Spurs. In 1978 he and David Thompson of the Denver Nuggets were in a close race for the scoring title.",
-   "On the last day of the season, April 9, 1978, Thompson played first and scored 73 points. Gervin needed 58 points that night in New Orleans to win the title.",
-   "He scored 33 points in the second quarter alone, an NBA record at the time. He finished with 63 points and won the scoring title by a tiny margin."
+   "On April 9, 1978, Thompson scored 73 against the Pistons at Detroit’s Cobo Arena. The title went to the player who averaged the most points per game that season. Gervin needed 58 that night in New Orleans.",
+   "Gervin scored a then-record 33 in the second quarter and finished with 63. He won the title, averaging 27.22 points per game to Thompson’s 27.15."
   ],
   "beyond": [
    "Gervin began his pro career in the ABA, a rival league with its own colorful ball. The ABA gave chances to many Black players and let them play a faster, flashier style.",
@@ -555,6 +555,14 @@ window.MI_ATHLETES = [
    [
     "George Gervin, Wikipedia",
     "https://en.wikipedia.org/wiki/George_Gervin"
+   ],
+   [
+    "San Antonio Spurs media guide: 1977–78 scoring totals",
+    "https://library.sfo2.cdn.digitaloceanspaces.com/publications/basketball/yearbooks/KSASPMG-1979.pdf#page=68"
+   ],
+   [
+    "Detroit Pistons media guide: David Thompson at Cobo Arena",
+    "https://library.sfo2.cdn.digitaloceanspaces.com/publications/basketball/yearbooks/KDETPMG-1979.pdf#page=95"
    ]
   ],
   "photo": null
