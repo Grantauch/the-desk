@@ -85,6 +85,8 @@ const ogImage = new URL(isLearningHub ? '/og-learning-hubs.png' : (ogMap[Astro.u
         window.location.replace(`/editor/${window.location.hash}`);
       }
     </script>
+    <!-- Cloudflare Web Analytics: counts page views with no cookies and nothing about who the visitor is -->
+    <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2b01cd0df60d40ef93b250bfee210623"}'></script>
   </head>
   <body class="min-h-screen flex flex-col" data-atlas-home={atlas || undefined}>
     <a href="#main" class="skip-link">skip to content</a>
