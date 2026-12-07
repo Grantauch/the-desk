@@ -170,7 +170,7 @@ table.bill{width:100%;border-collapse:collapse;font-family:"Courier Prime",monos
 <main>
 <section>
   <div class="wrap reveal">
-    <figure class="plate"><img src="/storyhub/ush9/the-paper-trail/assets/drake.webp" alt="Engraving of Edwin Drake in a top hat standing beside the wooden derrick of his oil well" loading="lazy"><figcaption class="label">Edwin Drake, right, at his well near Titusville, where the oil boom began in August 1859. Ida was two.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-paper-trail/assets/drake.webp" alt="Engraving of Edwin Drake in a top hat standing beside the wooden derrick of his oil well" loading="lazy"><figcaption class="label">Edwin Drake, right, at his well near Titusville, where the oil boom began in August 1859. Ida was still a toddler.</figcaption></figure>
     <p>Ida Tarbell grew up in the oil fields of western Pennsylvania, where her father built storage tanks and drilled wells. In 1872, when she was 14, word leaked that the South Improvement Company, backed by John D. Rockefeller, and three railroads had signed a secret deal. The oil region rose up against it. Thirty years later Tarbell went back to that deal with a notebook, and she started with the freight bill.</p>
   </div>
   <div class="plain reveal" style="margin-top:2rem">
@@ -433,9 +433,12 @@ table.bill{width:100%;border-collapse:collapse;font-family:"Courier Prime",monos
     document.getElementById('pY').style.width=(py/2.56*100)+'%'; document.getElementById('pYn').textContent=y?'$2.56':'n/a';
     document.getElementById('pS').style.width=Math.max(0,ps/2.56*100)+'%'; document.getElementById('pSn').textContent=s?('$'+ps.toFixed(2)):'n/a';
     var say=document.getElementById('say');
-    if(!s) say.textContent='Standard ships nothing and still collects '+f(sD)+' dollars from the railroad, all of it paid on your oil.';
-    else if(sT<=0) say.textContent='Standard\'s freight bill is now zero or less. The railroad owes Standard money, and your shipments are paying for it.';
-    else say.textContent='You pay $2.56 a barrel. Standard pays $'+ps.toFixed(2)+'. Every barrel you ship puts $1.06 in your rival\'s pocket, so the harder you work, the faster you fund him.';
+    if (!y && !s) say.textContent = 'Neither shipper sends any oil. Under the proposed deal, nobody would pay freight or receive money back.';
+    else if (!y) say.textContent = 'You ship no oil. Standard would pay $1.50 a barrel after its rebate, with no extra payment based on your shipments.';
+    else if (!s) say.textContent = 'Standard ships no oil. Under the proposed deal, the railroad would still pay Standard $' + f(sD) + ' based on the oil you ship.';
+    else if (Math.abs(sT) < 0.005) say.textContent = "Standard's freight bill would come to $0 after its own rebate and the payment based on your shipments.";
+    else if (sT < 0) say.textContent = 'After the rebate and the payment based on your shipments, the railroad would owe Standard $' + f(-sT) + '.';
+    else say.textContent = 'Under the proposed deal, you would pay $2.56 a barrel. Standard would pay $' + ps.toFixed(2) + ' a barrel after its rebate and the $1.06 it would receive for every barrel you ship.';
   }
   you.addEventListener('input',calc); so.addEventListener('input',calc); calc();
 
