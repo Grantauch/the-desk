@@ -487,7 +487,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 
 <footer class="endbar">
   <span class="fin">That's the Byte.</span>
-  <p>StoryHub ByteSize No. 2 &middot; <a href="/storyhubs/">All StoryHubs</a> &middot; <a href="/hubs/ush9-bytesize-grant-hayes.html">No. 1, Grant and Hayes</a> &middot; <a href="/us-history/">US History 9</a></p>
+  <p>StoryHub ByteSize No. 2 &middot; <a href="/storyhubs/">All StoryHubs</a> &middot; <a href="/hubs/ush9-bytesize-grant-hayes.html">No. 1, Grant and Hayes</a> &middot; <a href="/hubs/ush9-bytesize-cleveland-harrison.html">No. 3, Cleveland and Harrison</a> &middot; <a href="/us-history/">US History 9</a></p>
 </footer>
 <div class="saved" id="toast">Draft updated</div>
 
@@ -692,7 +692,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
     out.push('BACK OF THE CARD   Word count: '+wc.textContent);out.push('');out.push(essay.value.trim()||'[no response]');
     var text=out.join('\n');
     function done(ok){btn.textContent=ok?'Copied. Now paste it':'Press Ctrl and C';btn.classList.toggle('done',ok);setTimeout(function(){btn.textContent='Copy my answers';btn.classList.remove('done');},3200);}
-    function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}if(ok){document.body.removeChild(ta);done(true);}else{ta.style.cssText='display:block;position:relative;width:100%;min-height:12rem;opacity:1';ta.readOnly=true;ta.setAttribute('aria-label','Select and manually copy your answers');btn.parentNode.appendChild(ta);ta.focus();ta.select();btn.textContent='Select and copy the text below';}}
+    function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}if(ok){document.body.removeChild(ta);done(true);}else{ta.style.cssText='display:block;position:relative;width:100%;min-height:12rem;opacity:1';ta.readOnly=true;ta.setAttribute('data-desk-skip','');ta.setAttribute('aria-label','Select and manually copy your answers');btn.parentNode.appendChild(ta);ta.focus();ta.select();btn.textContent='Select and copy the text below';}}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},fallback);}else fallback();
   });
 })();
