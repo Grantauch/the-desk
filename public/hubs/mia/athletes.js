@@ -585,7 +585,7 @@ window.MI_ATHLETES = [
    "basketball",
    "flint"
   ],
-  "hook": "He sprained his ankle in the national title game, limped back in and won it.",
+  "hook": "He hurt his ankle in the national title game. While he was out, another Flint guard kept Michigan State in front.",
   "numbers": [
    [
     "2000",
@@ -604,12 +604,12 @@ window.MI_ATHLETES = [
   "growingUp": [
    "Mateen Cleaves grew up in Flint during the years General Motors was closing plants and laying off thousands of workers.",
    "He became a star point guard at Flint Northern High School. He was known more as a leader than a pure shooter.",
-   "Michigan State coach Tom Izzo recruited him along with two other Flint players, Morris Peterson and Charlie Bell. Fans called them the Flintstones."
+   "Cleaves, Morris Peterson, Charlie Bell and Antonio Smith grew up playing with and against each other in Flint. The four Flintstones helped Michigan State reach the 1999 Final Four. Smith, who also went to Flint Northern, graduated that year. The other three started for the 2000 championship team."
   ],
   "bigMoment": [
    "Michigan State reached the national championship game against Florida on April 3, 2000, in Indianapolis. The Spartans had not won a title since Magic Johnson in 1979.",
-   "Early in the second half, Cleaves landed hard and sprained his ankle. He limped to the locker room, and fans thought his season was over.",
-   "A few minutes later he jogged back to the bench and checked in. He played on the hurt ankle, kept running the offense and Michigan State won 89 to 76. He was named the Most Outstanding Player of the Final Four."
+   "Early in the second half, Cleaves hurt his ankle and went to the locker room to get it taped.",
+   "Charlie Bell took over at point guard. Michigan State led by six when Cleaves went out and by nine when he returned. Cleaves finished with 18 points and was named the Final Four’s Most Outstanding Player. Michigan State beat Florida 89 to 76."
   ],
   "beyond": [
    "Flint lost more than half its auto jobs in the 1980s and 1990s, and the city became known for poverty and crime. The Flintstones gave the city a different kind of headline.",
@@ -624,12 +624,20 @@ window.MI_ATHLETES = [
   "quote": null,
   "links": [
    [
-    "Mateen Cleaves, Wikipedia",
-    "https://en.wikipedia.org/wiki/Mateen_Cleaves"
+    "The four Flintstones in 1999 (Associated Press)",
+    "https://msuspartans.com/news/1999/6/21/_Flintstones_Next_Gig_is_the_NCAA_Tournament"
    ],
    [
-    "1999–2000 Michigan State Spartans men's basketball team, Wikipedia",
-    "https://en.wikipedia.org/wiki/1999–2000_Michigan_State_Spartans_men's_basketball_team"
+    "The three Flint starters in 2000 (Michigan State Athletics)",
+    "https://msuspartans.com/news/2000/4/3/florida_michigan_state_ready_to_run_for_national_title"
+   ],
+   [
+    "How Charlie Bell filled in (Associated Press)",
+    "https://msuspartans.com/news/2000/4/3/granger_was_spartans_ace_in_the_hole"
+   ],
+   [
+    "2000 championship box score (Michigan State Athletics)",
+    "https://msuspartans.com/news/2000/4/3/Michigan_State_Basketball_Box_Score"
    ]
   ],
   "photo": null
