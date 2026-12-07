@@ -11,8 +11,8 @@
   "files": [
     {
       "path": "/hubs/ush9-l014-unions.html",
-      "bytes": 63441,
-      "sha256": "30bb2e6d66ac42cf11d3aaa3ed0c5379e8d9372efe9b466ff6178b7c79a68fe6"
+      "bytes": 63464,
+      "sha256": "4e281d8dfbec0cd5914e7c454dc552e8463ac63034a16781df6ac03164eb4fd2"
     },
     {
       "path": "/storyhub/runtime/storyhub-runtime.js",
@@ -156,6 +156,6 @@
       "height": 1024
     }
   ],
-  "totalBytes": 4671843,
-  "sealedAt": "2026-12-05"
+  "totalBytes": 4671866,
+  "sealedAt": "2026-12-07"
 }
