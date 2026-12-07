@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII",
+  "course": "USH9",
+  "lessonCode": "WWII",
+  "title": "World at War: The Decisions That Changed the Century",
+  "audience": "students",
+  "narrativeQuestion": "How did World War II transform power, freedom, and the limits of human responsibility?",
+  "chapters": [
+    {
+      "id": "overview",
+      "title": "Mission briefing",
+      "claim": "Decisions, not inevitability, shaped the war.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "origins",
+      "title": "Cracks in the peace",
+      "claim": "Dictatorships and imperial expansion destabilized the international order.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "appeasement",
+      "title": "Peace at what price?",
+      "claim": "Munich shows the risks of diplomacy under threat.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "outbreak",
+      "title": "The world ignites",
+      "claim": "Multiple invasions widened the war through December 1941.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "turning",
+      "title": "The tide turns",
+      "claim": "Different fronts and campaigns changed wartime momentum.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "homefront",
+      "title": "Freedom at home?",
+      "claim": "War mobilization coexisted with discrimination and incarceration.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "pacific",
+      "title": "Across an ocean",
+      "claim": "Geography, logistics and heavy casualties shaped the Pacific campaign.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "liberation",
+      "title": "Victory was not the end",
+      "claim": "Liberation, genocide, trials, and laws reveal the moral stakes of war.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "aftermath",
+      "title": "The atomic threshold",
+      "claim": "The atomic bomb decision remains historically debated.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "verdict",
+      "title": "The world after war",
+      "claim": "Students synthesize claims with evidence and historical nuance.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ]
+}
