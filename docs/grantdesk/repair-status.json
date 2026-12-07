@@ -1,4 +1,15 @@
 {
+  "l016-source-disclosure-2026-12-07": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: distinguish the displayed L016 archival railroad photograph from reconstructed scene art.",
+    "verification_status": "SOURCE_AND_PRODUCTION_MISMATCH_REPRODUCED",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422: corrected the L016 source-register disclosure that still called the displayed railroad photograph AI-authored. The note now identifies Alfred A. Hart’s 1865–1869 stereograph and distinguishes the worksite from the 1867 strike, while identifying the mining camp and Episode Two steamship as illustrations. Public provenance and s1 visual-anchor metadata agree with the displayed tunnel photograph. The two inherited transition-section rules referenced undefined --paper-ink and rendered pale text on paper (1.22:1); they now use the existing --ink token. Original scripts, image bytes, unrelated CSS/HTML, lesson narrative and service code are preserved. Seven local Chromium cases passed at 320/390/1366/1920 pixels, touch, reduced motion and JavaScript-disabled reading; all six scripted cases had zero WCAG A/AA violations and all cases had zero runtime errors. Source disclosure, ratio/reset and census comparison/reset passed; phone and Chromebook screenshots inspected. Canonical verification, protected CI, normal merge and hosted acceptance remain separate gates. Physical classroom acceptance remains pending; broader #422 stays open."
+    ]
+  },
   "l016b-hero-source-2026-12-06": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
