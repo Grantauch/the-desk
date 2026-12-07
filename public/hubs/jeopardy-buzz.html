@@ -10,6 +10,7 @@
 <meta property="og:description" content="Join your class Jeopardy game with the code on the projector.">
 <link rel="canonical" href="https://grant-desk.com/hubs/jeopardy-buzz.html">
 <script src="/hubs/robber-barons-firebase.js"></script>
+<script src="/hubs/jeopardy-live.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;600;800&family=Libre+Caslon+Text:wght@400;700&family=Oswald:wght@500;700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=UnifrakturMaguntia&family=VT323&display=swap">
 <style>
@@ -159,6 +160,7 @@ const S={code:'',name:'',team:null,uid:'',meta:null,teams:{},scores:{},st:null,p
 let fbP=null;
 function firebase(){
  if(fbP)return fbP;
+ if(window.JEP_RELAY){fbP=window.JEP_RELAY.open().then(F=>{F.D.onValue(F.ref('.info/connected'),x=>{const was=F.connected;F.connected=!!x.val();draw()});return F});fbP.catch(()=>{fbP=null});return fbP}
  fbP=(async()=>{
   const cfg=window.JEP_FIREBASE||window.RB_FIREBASE||{};
   if(!cfg.databaseURL||!cfg.apiKey)throw new Error('setup');
@@ -178,6 +180,7 @@ function firebase(){
 }
 const now=()=>Date.now()+(S.F?S.F.offset:0);
 function errText(e){const m=String((e&&(e.code||e.message))||e);
+ if(e&&e.relay&&!/permission/i.test(m))return e.relay;
  if(m==='setup')return'Live games are not switched on yet.';
  if(m==='nogame')return'No game with that code. Check the projector.';
  if(/permission/i.test(m))return'The game turned that down. It may have ended. Check the code on the projector.';
