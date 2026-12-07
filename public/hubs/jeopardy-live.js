@@ -36,15 +36,17 @@
     server_full: 'The live server is full right now. Try again in a few minutes.',
     too_many_boards: 'Your account already holds 200 cloud boards.',
     room_full: 'This room is full.',
-    offline: 'Could not reach the game server. Check the Wi-Fi and try again.'
+    offline: 'Could not reach the game server. Check the Wi-Fi and try again.',
+    free_board: 'Cloud boards come with a Lesson Press review game. This board saves in this browser instead.'
   };
-  var ticket = '', ticketWhy = '';
+  // ticketPaid: the account owns a paid board, not only a free one. Free boards play live only as written.
+  var ticket = '', ticketWhy = '', ticketPaid = false;
   function getTicket() {
     if (!NEEDS_TICKET) return Promise.resolve();
     return fetch('/api/account/live/ticket?hub=' + encodeURIComponent(HUB), { credentials: 'same-origin', cache: 'no-store' })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (b) {
-          if (r.ok && b.ticket) { ticket = b.ticket; ticketWhy = ''; return; }
+          if (r.ok && b.ticket) { ticket = b.ticket; ticketWhy = ''; ticketPaid = b.paid !== false; return; }
           if (r.status === 401) ticketWhy = 'signin';
           else if (r.status === 403) { ticketWhy = 'not_owned'; if (b.error) TEXT.not_owned = b.error; }
         });
@@ -185,5 +187,5 @@
     return opening;
   }
 
-  window.JEP_RELAY = { open: open, buzz: location.host + '/buzz', origin: location.origin, hub: HUB };
+  window.JEP_RELAY = { open: open, buzz: location.host + '/buzz', origin: location.origin, hub: HUB, paid: function () { return Boolean(ticket) && ticketPaid; } };
 })();

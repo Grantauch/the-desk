@@ -61,7 +61,17 @@ Teachers who buy a board on The Lesson Press open the same page at thelessonpres
 - Students open thelessonpress.com/buzz, type the code and a first name. Names stay in the server's memory and are gone when the room ends.
 - Cloud boards save to the teacher's Lesson Press account.
 
-The four boards with live play are Progressive Era V3, World War I, Hidden History Unit 1 and Beyond the Scoreboard Unit 1. A new V3 board needs `<script src="/hubs/jeopardy-live.js"></script>` after the Firebase config script and the same small changes in `firebase()`, `LIVE_URL`, `CLOUD_PAGE`, the remote link and `liveError()`.
+The boards with live play are Progressive Era V3, World War I, Hidden History Unit 1, Beyond the Scoreboard Unit 1 and the free Christmas board.
+
+### The free Christmas board
+
+`public/hubs/jeopardy-christmas.html` is the free trial on the store. It was built from the World War I page by `C:\Users\Grant\work\xmas\build-xmas.mjs` (clues in `bank.mjs` beside it), opens in the Evergreen look, and has a **Make your own board** card on the start screen with a Google Sheets template.
+
+- Any Lesson Press account can take it live, because the store lists it free. The ticket for a free board says so (`paid: false`), and `jeopardy-live.js` exposes that as `JEP_RELAY.paid()`.
+- On the store, a teacher who only owns free boards can play this board live exactly as written. If the board in use was written or edited by the teacher, Go live shows an offer for the paid review games instead, with a button that puts the original board back and opens the room. Cloud boards on this page show the same offer, and the room server refuses cloud saves on a free ticket too.
+- The results screen on the store carries a link to the paid review games. On grant-desk.com none of this applies and the page works like the others.
+
+A new V3 board needs `<script src="/hubs/jeopardy-live.js"></script>` after the Firebase config script and the same small changes in `firebase()`, `LIVE_URL`, `CLOUD_PAGE`, the remote link and `liveError()`.
 
 ## Editing questions
 
