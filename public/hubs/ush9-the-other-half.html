@@ -147,7 +147,7 @@ blockquote cite{display:block;margin-top:.7rem;font:400 .8rem "IBM Plex Mono",mo
 <div data-progress></div>
 
 <header class="dark" id="dark" style="--p:0">
-  <div class="photo" style="background-image:url('/storyhub/ush9/the-other-half/assets/bandits.webp')" role="img" aria-label="Jacob Riis photograph of Bandits' Roost, colorized, an alley at 59 and a half Mulberry Street, about 1888, with men standing among hanging laundry"></div>
+  <div class="photo" style="background-image:url('/storyhub/ush9/the-other-half/assets/bandits.webp')" role="img" aria-label="Photograph of Bandits' Roost, colorized, an alley at 59 and a half Mulberry Street, about 1888, with men standing among hanging laundry"></div>
   <div class="burstlayer"></div>
   <div class="inner">
     <div class="mono">Mulberry Street, New York, about 1888</div>
@@ -332,11 +332,11 @@ blockquote cite{display:block;margin-top:.7rem;font:400 .8rem "IBM Plex Mono",mo
   <button data-sources-toggle aria-expanded="false" aria-controls="srcs">Sources</button>
   <div id="srcs" hidden>
     <ul>
-      <li>Jacob A. Riis, How the Other Half Lives: Studies Among the Tenements of New York, Charles Scribner's Sons, 1890. Bayard Street lodging room quotation from the chapter on lodging houses.</li>
+      <li>Jacob A. Riis, How the Other Half Lives: Studies Among the Tenements of New York, Charles Scribner's Sons, 1890. Bayard Street lodging room quotation from Chapter VI, “The Bend”.</li>
       <li>Jacob A. Riis, The Making of an American, Macmillan, 1901. Arrival in 1870, police lodging rooms, flash photography and fires.</li>
       <li>New York State Tenement House Act of 1901: <a href="https://archive.org/download/tenementhouselaw00fryerich/tenementhouselaw00fryerich.pdf#page=59" target="_blank" rel="noopener">Section 95 (new tenements)</a> and <a href="https://archive.org/download/tenementhouselaw00fryerich/tenementhouselaw00fryerich.pdf#page=62" target="_blank" rel="noopener">Section 100 (existing tenements)</a>. Lawrence Veiller and Robert DeForest, The Tenement House Problem, 1903.</li>
       <li>Mulberry Bend: <a href="https://www.loc.gov/exhibits/jacob-riis/riis-and-reform.html" target="_blank" rel="noopener">Library of Congress, Riis and Reform</a> and <a href="https://tile.loc.gov/storage-services/service/ndnp/nn/batch_nn_pizan_ver01/data/sn83030272/00175042945/1897061601/0201.pdf#page=1" target="_blank" rel="noopener">a newspaper account of the park opening, June 1897</a>.</li>
-      <li>Photographs: Jacob A. Riis, Bandits' Roost, about 1888, Lodgers in a crowded Bayard Street tenement and Street Arabs in sleeping quarters, about 1889, Museum of the City of New York. Mulberry Street, about 1900, Detroit Publishing Company, Library of Congress. Portraits of Riis and Roosevelt. All public domain, via Wikimedia Commons. Colorized for this lesson with the DDColor model, so colors are an educated guess, not a record.</li>
+      <li>Photographs: <a href="https://www.loc.gov/exhibits/jacob-riis/riis-and-reform.html#obj018">Bandits' Roost</a>, about 1888, credited by the Library of Congress to Jacob Riis, Richard Hoe Lawrence, and Henry G. Piffard. Jacob A. Riis, Lodgers in a crowded Bayard Street tenement and Street Arabs in sleeping quarters, about 1889, Museum of the City of New York. Mulberry Street, about 1900, Detroit Publishing Company, Library of Congress. Portraits of Riis and Roosevelt. All public domain, via Wikimedia Commons. Colorized for this lesson with the DDColor model, so colors are an educated guess, not a record.</li>
     </ul>
   </div>
 </div>
@@ -413,7 +413,7 @@ blockquote cite{display:block;margin-top:.7rem;font:400 .8rem "IBM Plex Mono",mo
 (function(){
   // flash
   var dark=document.getElementById('dark'), fire=document.getElementById('fire'), after=document.getElementById('after'), shots=0;
-  var lines=['That was Bandits\' Roost, an alley at 59 and a half Mulberry Street. You saw it for less than a second. So did Riis.','Every photograph in this lesson started like that: a pan of magnesium powder, a white blast, and a sleeping room that nobody uptown had ever seen.','Fire it as often as you like. The alley only exists while the light lasts.'];
+  var lines=["This is Bandits' Roost, an alley off Mulberry Street. This demo uses the picture to show how a burst of light reveals detail.","Riis described using a flash to photograph the crowded Bayard Street lodging room you'll explore next. That's a different picture from this one.","Look again. What can you tell from the photograph itself?"];
   fire.addEventListener('click',function(){
     if(HUB.reducedMotion){ dark.classList.add('lit'); dark.querySelector('.photo').style.opacity='.55'; }
     else { dark.classList.remove('burst'); void dark.offsetWidth; dark.classList.add('burst','lit'); setTimeout(function(){dark.classList.remove('burst');},700); }
