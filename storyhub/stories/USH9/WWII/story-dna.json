@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII",
+  "title": "World at War: The Decisions That Changed the Century",
+  "identity": {
+    "tone": [
+      "investigative",
+      "historically serious",
+      "global",
+      "humane"
+    ],
+    "paletteIntent": "Coal green, desaturated documentary photography, brass navigation marks, archival cream paper and restrained rust.",
+    "typographyIntent": "Condensed industrial reportage headlines, readable modern sans text, editorial serif reflection prompts.",
+    "textureLanguage": [
+      "grain",
+      "archival-paper",
+      "map grid"
+    ],
+    "shapeLanguage": "Dossier frames, navigational markers, field notes and campaign routes.",
+    "motionGrammar": [
+      "reveal",
+      "movement of campaigns",
+      "timeline expansion"
+    ],
+    "interactionSignature": [
+      "regime dossier comparison",
+      "1938 diplomatic tradeoffs",
+      "dated dispatches",
+      "two-theater map",
+      "document distinction",
+      "sortable Pacific campaign"
+    ],
+    "densityRhythm": "Alternate visual summaries, human rights analysis and extended source-reading with short interactive checks.",
+    "archivalBehavior": "Credited archival photographs via external providers; textual content remains readable if imagery cannot load.",
+    "endingLanguage": "Source-based student thesis with exported evidence notebook."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Original dark documentary color grading and public-domain archival reference imagery",
+    "edgeTreatment": "Thin brass borders, worn-paper document quotations, dossier frames",
+    "controlLanguage": "Historical dispatch, field kit, chronological folder controls",
+    "spacingLanguage": "Full-screen opening followed by generous reader-width chapter rhythm",
+    "transitionLanguage": "Changes of section background signal documentary dossier versus human rights evidence."
+  }
+}
