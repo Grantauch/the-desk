@@ -26,6 +26,23 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {
+    slug: 'ush9-world-at-war',
+    href: '/hubs/ush9-world-at-war.html',
+    title: 'World at War: The Decisions That Changed the Century',
+    course: 'us history',
+    unit: 'world war ii',
+    period: '1931–1949',
+    status: '75–100 minute interactive investigation',
+    edition: 'chronicle · world war ii',
+    question: 'How did World War II transform power, freedom, and the limits of human responsibility?',
+    blurb: 'Follow the evidence across the rise of dictatorships, appeasement, global battles, the American home front, Japanese American incarceration, liberation, and the atomic age. Nine chapters, interactive investigations, and an exportable student notebook.',
+    cover: '/storyhub/covers/world-at-war.svg',
+    coverAlt: 'World at War title against an archival-style wartime compass and gridded map',
+    topics: ['world war ii', 'rise of dictators', 'appeasement', 'pearl harbor', 'stalingrad', 'battle of midway', 'd-day', 'japanese american incarceration', 'holocaust', 'atomic bomb', 'geneva conventions'],
+    inside: ['Nine chronological chapters and archival image exhibits', 'Interactive regime dossiers, diplomatic decision lab, chronology, war theater schematic, and Pacific battle ordering', 'Six evidence notes, concluding historical argument, locally saved progress, and exportable student notebook'],
+  },
+
+  {
     slug: 'ush9-roaring-twenties-nation-divided',
     href: '/storyhubs/roaring-twenties/',
     title: 'The Roaring Twenties: A Nation Divided',
