@@ -16,6 +16,11 @@ interface Props {
 const { title, description = 'the desk — home base for us history, hidden history, and beyond the scoreboard.', wide = false, atlas = false } = Astro.props;
 const fullTitle = title ? `${title} · the desk` : 'the desk';
 const canonical = new URL(Astro.url.pathname, Astro.site);
+// Limit analytics to reviewed public landing pages. Everything else defaults off.
+const publicAnalyticsPaths = ['/', '/about', '/games', '/resources', '/storyhubs'];
+const pathForAnalytics = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const usePublicAnalytics = publicAnalyticsPaths.includes(pathForAnalytics);
+const publicBeaconConfig = '{"token": "2b01cd0df60d40ef93b250bfee210623"}';
 // per-course social cards live in public/; anything unlisted falls back to og.png
 const ogMap: Record<string, string> = {
   '/us-history/': '/og-us-history.png',
@@ -52,6 +57,29 @@ const ogImage = new URL(isLearningHub ? '/og-learning-hubs.png' : (ogMap[Astro.u
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet" />
     <title>{fullTitle}</title>
+    {usePublicAnalytics && (
+      <script define:vars={{ publicAnalyticsPaths, publicBeaconConfig }}>
+        (() => {
+          // Do not send a URL carrying a query or account redirect fragment.
+          if (location.search || /^#(?:confirmation_token|recovery_token|invite_token|email_change_token|access_token)=/.test(location.hash)) return;
+          // The beacon can report a referring URL. Exclude visits coming from
+          // same-site classroom, account, and other non-public routes.
+          if (document.referrer) {
+            try {
+              const previous = new URL(document.referrer);
+              const previousPath = previous.pathname.replace(/\/+$/, '') || '/';
+              if (previous.origin === location.origin && (previous.search || !publicAnalyticsPaths.includes(previousPath))) return;
+            } catch {
+              return;
+            }
+          }
+          const beacon = document.createElement('script');
+          beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+          beacon.setAttribute('data-cf-beacon', publicBeaconConfig);
+          document.head.appendChild(beacon);
+        })();
+      </script>
+    )}
     <script is:inline>
       if (/^#(?:confirmation_token|recovery_token|invite_token|email_change_token|access_token)=/.test(window.location.hash)) {
         window.location.replace(`/editor/${window.location.hash}`);
