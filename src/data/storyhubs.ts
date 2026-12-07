@@ -26,6 +26,22 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {
+    slug: 'ush9-roaring-twenties-nation-divided',
+    href: '/storyhubs/roaring-twenties/',
+    title: 'The Roaring Twenties: A Nation Divided',
+    course: 'us history',
+    unit: 'the roaring twenties and harlem renaissance',
+    period: '1920–1933',
+    status: '45–60 minute interactive investigation',
+    edition: 'chronicle · special edition',
+    question: 'Who gained freedom in the 1920s—and who was left out?',
+    blurb: 'Enter the Jazz Age through historical photography, the Scopes Trial, immigration quotas, Prohibition and the Harlem Renaissance. Investigate the decade’s contradictions and construct an evidence-based verdict.',
+    cover: '/storyhub/covers/roaring-twenties.svg',
+    coverAlt: 'Art Deco poster for The Roaring Twenties: A Nation Divided',
+    topics: ['the roaring twenties', 'harlem renaissance', 'jazz age', 'flappers', '19th amendment', 'scopes trial', 'immigration act 1924', 'red scare', 'sacco and vanzetti', 'prohibition', 'langston hughes', 'great migration'],
+    inside: ['Seven interactive chapters with archival photographs and citations', '1920s timeline, immigration quota simulation and case files', 'Harlem Renaissance artist gallery, primary-source poetry analysis and student evidence-based verdict'],
+  },
+  {
     "slug": "hh-lcn-rise",
     "href": "/hubs/hh-the-rise-of-the-mafia.html",
     "title": "The Rise of the Mafia",
