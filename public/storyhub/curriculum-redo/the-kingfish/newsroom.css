@@ -1,0 +1,9 @@
+body{background:#181520}
+#cover{background-color:#2c202e;border-color:#846779}
+#cover img{filter:sepia(.22) grayscale(.5);object-position:center 43%}
+#chapter{box-shadow:0 18px 60px #100b17a8}
+.press-cuts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:1rem;margin:1.35rem 0}
+.press-cut{margin:0!important;min-width:0;background:#281f2c;color:#f4e7dd;border-top:3px solid #b78d9b}
+.press-cut img{width:100%;height:auto;max-height:23rem;object-fit:contain;background:#17141d}
+.press-cut figcaption{padding:.65rem .78rem;font:500 .85rem/1.52 system-ui,sans-serif}
+.press-cut a{color:#f0c3d7;text-decoration:underline}

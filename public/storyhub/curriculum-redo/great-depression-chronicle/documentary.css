@@ -1,0 +1,10 @@
+.cover{background:#342031!important;border-top:3px solid #db9fb6}
+.cover-copy h1,.hero h1{color:#fff1e3}
+.cover-copy h1 span,.hero h1 span{color:#dfaabd}
+.cover-image img{object-position:center 42%;filter:grayscale(1) contrast(1.04)}
+main .archive{margin:1.2rem 0;border-top:3px solid #9f627e}
+main .archive .photo{background:#252027}
+main .archive img{max-height:29rem;object-fit:contain}
+main .archive figcaption{line-height:1.55}
+main .archive figcaption .tag{letter-spacing:.08em}
+main .archive figcaption a{text-underline-offset:.2em}

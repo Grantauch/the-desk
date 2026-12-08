@@ -1,0 +1,17 @@
+body{--gold:#a7d6e6;--amber:#a7d6e6}
+.hero{background:#0d1a25}
+.hero-photo{filter:grayscale(1) contrast(1.07);object-position:64% 38%}
+.hero::before{background:linear-gradient(90deg,#0b1928 1%,#0b1928ee 27%,#0b19289c 51%,#0b19281a 82%),linear-gradient(0deg,#0b1928 0%,transparent 36%)}
+.hero h1 em{color:#a7d6e6}
+.hero-credit a{color:inherit;text-decoration:underline}
+.rail{border-right:1px solid #668f9f66}
+.dark,.dark-alt{background-color:#112330}
+.press-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:clamp(.75rem,2vw,1.4rem);margin:clamp(1.2rem,3vw,2.5rem) 0}
+.press-photo{margin:0;min-width:0;background:#18252c;color:#f1f4f2;border-top:3px solid #80a9ba;box-shadow:0 10px 30px #101a2145}
+.press-photo img{width:100%;max-height:23rem;display:block;object-fit:contain;background:#12191e}
+.press-photo figcaption{font:500 .86rem/1.55 system-ui,sans-serif;padding:.8rem .85rem}
+.press-photo a{color:#a9d9ec;text-decoration:underline;text-underline-offset:.15em}
+.briefing-context{margin:1.3rem 0;padding:1rem 1.2rem;border-left:3px solid #436e81;background:#486f801a}
+.briefing-context h3{margin:0 0 .55rem;font-size:1.5rem}
+.briefing-context p{margin:.4rem 0;max-width:70ch}
+.briefing-context a{text-decoration:underline}
