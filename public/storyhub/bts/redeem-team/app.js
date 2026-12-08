@@ -3,11 +3,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const all = (selector, root=document) => [...root.querySelectorAll(selector)];
-  const safeStore = {
-    get(key, fallback='') { try { return localStorage.getItem('redeem-team:'+key) ?? fallback; } catch { return fallback; } },
-    set(key, value) { try { localStorage.setItem('redeem-team:'+key, value); return true; } catch { return false; } },
-    remove(key) { try { localStorage.removeItem('redeem-team:'+key); } catch {} }
-  };
   const data = {
     compare: {
       1992:{type:'THE EXPECTATION',year:'1992',name:'THE DREAM TEAM',body:'Michael Jordan, Magic Johnson, Larry Bird and their teammates made NBA superstars the new face of Olympic basketball.',medal:'GOLD MEDAL',record:'8',losses:'0',note:'No losses. The aura of invincibility was born.'},
@@ -322,7 +317,8 @@
 
   // The shared HallPass saver owns drafts, account identity and Turn In.
   // Do not auto-load an old device-wide draft into another student's account.
-  const legacyClaim=safeStore.get('claim');
+  // Never read or import an unowned legacy draft from a shared classroom device.
+  // Existing device-only bytes remain untouched; signed-in HallPass work is separate.
   $('studentClaim').value='';
   function refreshHallPassStatus(){
     const signedIn=window.__deskSave && typeof window.__deskSave.account==='function' && window.__deskSave.account();
@@ -336,24 +332,6 @@
     graded=false;answers=Array(data.quiz.length).fill(null);$('quizResult').hidden=true;renderQuiz();
     refreshHallPassStatus();
   });
-  if(legacyClaim){
-    const recover=document.createElement('button');
-    recover.type='button';recover.className='quiet-button';
-    recover.textContent='RECOVER MY OLD DEVICE-ONLY DRAFT';
-    recover.hidden=true;
-    $('saveStatus').insertAdjacentElement('afterend',recover);
-    const showRecover=()=>{recover.hidden=!refreshHallPassStatus();};
-    window.addEventListener('desk-save:account',showRecover);
-    window.addEventListener('desk-save:reset',()=>{recover.hidden=true;});
-    recover.addEventListener('click',()=>{
-      if(!window.__deskSave || !window.__deskSave.account || !window.__deskSave.account())return;
-      if(!window.confirm('Only recover this earlier device-only response if it is yours. It will replace the verdict currently on screen. Continue?'))return;
-      $('studentClaim').value=legacyClaim;
-      $('studentClaim').dispatchEvent(new Event('input',{bubbles:true}));
-      safeStore.remove('claim');safeStore.remove('name');
-      recover.remove();
-    });
-  }
   refreshHallPassStatus();
   function exportText(){
     const account=window.__deskSave && typeof window.__deskSave.account==='function' ? window.__deskSave.account() : null;const name=account&&account.firstName||'';const claim=$('studentClaim').value.trim();
