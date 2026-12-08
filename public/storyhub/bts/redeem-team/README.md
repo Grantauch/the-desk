@@ -4,7 +4,7 @@ A cinematic classroom-ready sports-history lesson about the 2004 USA Olympic bas
 
 ## Launch
 
-Open `index.html` in a modern browser. Keep `index.html`, `style.css`, `premium.css`, `final-polish.css`, `app.js`, `media.js`, `final-polish.js` and the `assets` folder together. There are no external JavaScript dependencies, student accounts, or build steps.
+Open `index.html` in a modern browser. Keep `index.html`, `style.css`, `premium.css`, `final-polish.css`, `app.js`, `media.js`, `final-polish.js` and the `assets` folder together. The production page uses the shared `/hubs/desk-save.js` HallPass submission system for account sign-in, autosave and Turn In; it requires network access. The standalone files do not contain a private teacher answer key.
 
 **Photography is real, not generated.** This edition features **23 distinct authentic historical/documentary photograph references**: 1992 Dream Team, 2004 Athens Games and venue, 2008 Team USA and Spain, and a 2008 post-Games public appearance. The photo files are *not included in the ZIP*: they are fetched from Wikimedia Commons over the internet, and image credits link to each original file and its license. The experience needs an internet connection to display the photos, and the application handles temporarily unavailable photos with a credit/source link. There are **no AI-generated pictures, conceptual-illustration substitutes, or picture fallbacks**. Interface gradients and typography are decorative code, not invented historical pictures.
 
@@ -31,12 +31,12 @@ Open `index.html` in a modern browser. Keep `index.html`, `style.css`, `premium.
 
 Every photo has a direct Wikimedia Commons source link and a photographer / license credit. Some photographs show different stages of the tournament or related context rather than the actual 2008 final, which is spelled out in gallery captions. Images use a mix of public domain, CC BY-SA 2.0 and CC BY-SA 3.0 licenses. Check the individual Commons file page and terms before modifying or redistributing a photograph. Cropping and color treatment are performed at display time with CSS. The StoryHub is independent and is not affiliated with or endorsed by USA Basketball, the IOC, FIBA, NBA or Netflix.
 
-The source URLs load live from Wikimedia and may be subject to availability or network filters. **The ZIP is not a fully offline photograph bundle.** The interactive learning content, scoring and student export function without internet access.
+The source URLs load live from Wikimedia and may be subject to availability or network filters. **The ZIP is not a fully offline photograph bundle.** The interactive reading, local quiz display, and text export work without internet access; HallPass sign-in, autosave and Turn In require network access.
 
 ## Classroom use
 
-Grades 9–12 · approximately 30–40 minutes. Click TEACHER for pacing, prompts and answers. Student responses stay in their browser and can be exported as text.
+Grades 9–12 · approximately 30–40 minutes. Students use their existing HallPass code to save and turn in their Film Room responses and written verdict. The public assignment does not include instructor answers or a Teacher tab.
 
 ## QA
 
-Browser QA at 320, 390, 768, 1024, 1440 and 1920 pixels; interactive chapter navigation, all 12 player controls, game explorer, score slider, questions and teacher drawer; JavaScript console error and overflow checks. Remote image loads could not be verified from the offline test browser; source pages and license declarations were checked separately.
+Browser QA at 320, 390, 768, 1024, 1440 and 1920 pixels; interactive chapter navigation, all 12 player controls, game explorer, score slider and questions; JavaScript console error and overflow checks. Remote image loads could not be verified from the offline test browser; source pages and license declarations were checked separately.
