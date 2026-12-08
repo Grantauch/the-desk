@@ -7,3 +7,19 @@ body{background:#181520}
 .press-cut img{width:100%;height:auto;max-height:23rem;object-fit:contain;background:#17141d}
 .press-cut figcaption{padding:.65rem .78rem;font:500 .85rem/1.52 system-ui,sans-serif}
 .press-cut a{color:#f0c3d7;text-decoration:underline}
+
+/* The headline numbers distinguish a snapshot from earnings over a year. */
+#chapter .money-lens article {
+  min-width:0;border-top:3px solid var(--lens);padding:clamp(.9rem,2.5vw,1.2rem);
+  background:linear-gradient(145deg,var(--lens-bg),#211a24 78%);color:#f6eade;
+}
+#chapter .money-lens article:first-child { --lens:#e7ad9b;--lens-bg:#513334; }
+#chapter .money-lens article:last-child { --lens:#e8c882;--lens-bg:#4d402d; }
+#chapter .money-lens h3 { margin:0 0 .65rem; }
+#chapter .money-lens .lens-number {
+  display:block;font:700 clamp(1.7rem,4vw,2.4rem)/1.1 Georgia,serif;color:var(--lens);
+  font-variant-numeric:tabular-nums;margin-bottom:.24rem;
+}
+#chapter .money-lens .lens-period {
+  display:block;color:#f3e8db;font:650 .9rem/1.4 system-ui,sans-serif;
+}
