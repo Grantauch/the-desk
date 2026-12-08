@@ -104,7 +104,7 @@
   statements.forEach((item, idx) => {
     const row = document.createElement('div'); row.className = 'statement-row';
     row.innerHTML = `<p>${idx + 1}. ${item.q}</p><div class="statement-actions"><button type="button" data-answer="change" aria-pressed="false">CHANGE</button><button type="button" data-answer="limit" aria-pressed="false">LIMIT</button></div><p class="statement-explanation" hidden></p>`;
-    const options=$('.statement-actions button',row);
+    const options=$$('.statement-actions button',row);
     const renderChoice = chosen => {
       const button=options.find(b=>b.dataset.answer===chosen);
       if(button) completedStatements[idx]=chosen===item.a; else delete completedStatements[idx];
@@ -170,7 +170,7 @@
 
   $$('.choice-stack').forEach(stack => {
     const answer = $('.check-response', stack.parentElement);
-    const options=$('button',stack);
+    const options=$$('button',stack);
     const renderChoice = value => {
       const button=options.find(b=>b.textContent.trim()===value);
       const correct=button && button.dataset.right==='true';
@@ -262,7 +262,7 @@
     const lines=value.split('\n');
     picked.clear();
     evidence.forEach(e=>{if(lines.includes(e.chapter+': '+e.text))picked.add(e.id);});
-    $('#evidence-picker button').forEach(btn=>btn.setAttribute('aria-pressed',String(picked.has(btn.dataset.evidence))));
+    $$('#evidence-picker button').forEach(btn=>btn.setAttribute('aria-pressed',String(picked.has(btn.dataset.evidence))));
     updateVerdict();
   });
   function saveEvidence(){recordEvidence(evidence.filter(e=>picked.has(e.id)).map(e=>e.chapter+': '+e.text).join('\n'));}
@@ -304,7 +304,7 @@
   $('#reset-response').addEventListener('click',()=>{
     if(!window.confirm('Clear your final argument and evidence selection?'))return;
     response.value='';response.dispatchEvent(new Event('input',{bubbles:true}));picked.clear();saveEvidence();
-    $('#evidence-picker button').forEach(btn=>btn.setAttribute('aria-pressed','false'));
+    $$('#evidence-picker button').forEach(btn=>btn.setAttribute('aria-pressed','false'));
     const defaultThesis=$('input[value="contradiction"]');defaultThesis.checked=true;defaultThesis.dispatchEvent(new Event('change',{bubbles:true}));updateVerdict();response.focus();sound();
   });
   // Reading progress is calculated solely from document scroll position and viewed sections.
