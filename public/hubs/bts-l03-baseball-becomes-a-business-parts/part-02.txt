@@ -80,7 +80,7 @@
         <div class="eyebrow">THE RESERVE RULE · 1879</div>
         <h1>Then the owners locked down the players</h1>
         <p class="lead">Owners had another problem: players could create bidding wars by moving to whoever paid more.</p>
-        <p class="bodycopy">The reserve system changed that. A club could list certain players as “reserved,” and the other clubs agreed not to negotiate with them. If nobody else is allowed to bid, the player loses most of his leverage.</p>
+        <p class="bodycopy">In 1879, National League owners agreed that each club could reserve five players for the 1880 season. The other clubs in the league agreed not to sign those players. With fewer teams able to make offers, those players had less power to ask for a raise.</p>
         <div class="reserve-flow">
           <span>Club reserves player</span><i>→</i><span>Other clubs back off</span><i>→</i><span>No bidding war</span><i>→</i><span>Owner has leverage</span>
         </div>
