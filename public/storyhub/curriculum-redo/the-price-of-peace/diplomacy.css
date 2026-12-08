@@ -1,0 +1,18 @@
+.hero-photo{background-image:linear-gradient(90deg,#201b26 0%,#201b26f0 28%,#30293768 60%,transparent 90%),url(assets/chamberlain.webp)!important;background-position:center,69% 41%!important}
+.hero{background:#201b26;border-bottom:1px solid #897179}
+.hero-caption a{color:inherit;text-decoration:underline}
+.section.dark{background-color:#20222b}
+.section.light{background-color:#f1e8dc}
+.archival-dispatch{min-width:0;margin:0;background:#241f28;color:#f0e6d9;border-top:2px solid #b69382}
+.archival-dispatch img{width:100%;height:auto;max-height:26rem;display:block;object-fit:contain;background:#191723}
+.archival-dispatch figcaption{padding:.65rem .85rem;font:500 .87rem/1.55 system-ui,sans-serif}
+.archival-dispatch a{color:#f0ca9d;text-decoration:underline}
+.dispatch-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15.5rem,100%),1fr));gap:clamp(.7rem,2.5vw,1.45rem);margin:1.3rem 0 2rem}
+.reading-note{border-left:3px solid #947056;background:#a9846222;padding:1rem 1.15rem;margin:1.3rem 0}
+.reading-note p{max-width:68ch}
+.reading-note h3{margin:0 0 .35rem;font-size:1.4rem}
+@media(max-width:390px){.topline{flex-wrap:wrap}.nav-mobile select{max-width:115px}.container,.section,.hero-content{min-width:0;max-width:100%}.section h2{overflow-wrap:anywhere}.hero-photo{background-image:linear-gradient(0deg,#201b26 0%,#201b26d9 25%,#30293757 62%,transparent 100%),url(assets/chamberlain.webp)!important}}
+.historical-photo.archival-dispatch figcaption{color:#f0e6d9}
+@media(max-width:390px){.treaty-grid{grid-template-columns:minmax(0,1fr)}.timeline-list>*{max-width:100%}.archival-dispatch{max-width:100%}}
+.historical-photo.archival-dispatch{transform:none;padding:0}
+.historical-photo.archival-dispatch img{height:auto;object-fit:contain}

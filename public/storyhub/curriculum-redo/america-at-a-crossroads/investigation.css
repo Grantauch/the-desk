@@ -1,0 +1,8 @@
+.hero{border-color:#9d7952;box-shadow:0 15px 38px #291e19aa}
+.hero figure img{filter:grayscale(.75) contrast(1.06)}
+.heroText h1{text-wrap:balance}
+.investigation-photo{margin:1.35rem 0 1.6rem}
+.investigation-photo figure{margin:0;border-top:3px solid #c19861;background:#2b2620;color:#f1e4cb}
+.investigation-photo img{display:block;width:100%;height:auto;max-height:25rem;object-fit:contain;background:#181613}
+.investigation-photo figcaption{padding:.65rem .85rem;font:500 .88rem/1.55 system-ui,sans-serif}
+.investigation-photo a{color:#f1cc88;text-decoration:underline}
