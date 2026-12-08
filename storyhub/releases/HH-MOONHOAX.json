@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-moon-hoax.html",
-      "bytes": 27408,
-      "sha256": "fc2a74bcf5e4b97d48b29c93d70de7614d98b48f3992bfb8933c0e6dda7f8701"
+      "bytes": 27384,
+      "sha256": "a9a68e42aa68ea9109f7d99a829f47bf931b3f7dd95262b208bc8c745e9ec108"
     },
     {
       "path": "/storyhub/hh/moon-hoax/assets/cover.webp",
@@ -48,6 +48,6 @@
       "height": 702
     }
   ],
-  "totalBytes": 1016299,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 1016275,
+  "sealedAt": "2026-12-08"
 }
