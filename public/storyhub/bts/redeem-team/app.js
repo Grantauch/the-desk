@@ -251,6 +251,38 @@
 
   // Five-question film room: evaluate once, reveal the reasoning, then permit reset.
   let answers=Array(data.quiz.length).fill(null),graded=false;
+  // Mirror the Film Room's button choices into real radio groups. The shared
+  // HallPass assignment saver includes these in autosave, restore and Turn In.
+  // They live outside quizContainer because renderQuiz rebuilds its buttons.
+  const quizSubmissionFields=document.createElement('div');
+  quizSubmissionFields.hidden=true;
+  quizSubmissionFields.id='redeemFilmRoomSubmissionFields';
+  $('quizContainer').insertAdjacentElement('afterend',quizSubmissionFields);
+  const quizRadioGroups=data.quiz.map((q,i)=>{
+    const group=document.createElement('fieldset');
+    const legend=document.createElement('legend');
+    legend.textContent=q.q;
+    group.append(legend);
+    const radios=q.options.map((option,j)=>{
+      const label=document.createElement('label');
+      const input=document.createElement('input');
+      input.type='radio';
+      input.name='bts-redeem-team-film-'+(i+1);
+      input.value=String(j);
+      label.append(input,document.createTextNode(String.fromCharCode(65+j)+' / '+option));
+      group.append(label);
+      return input;
+    });
+    group.addEventListener('change',()=>{
+      const selected=radios.findIndex(r=>r.checked);
+      answers[i]=selected===-1?null:selected;
+      graded=false;
+      $('quizResult').hidden=true;
+      renderQuiz();
+    });
+    quizSubmissionFields.append(group);
+    return radios;
+  });
   function renderQuiz(){
     $('quizContainer').textContent='';
     data.quiz.forEach((q,i)=>{
@@ -264,7 +296,7 @@
         btn.setAttribute('aria-pressed',String(answers[i]===j));
         if(answers[i]===j)btn.classList.add('selected');
         if(graded){btn.disabled=true;if(j===q.right)btn.classList.add('correct');else if(answers[i]===j)btn.classList.add('incorrect');}
-        btn.addEventListener('click',()=>{if(!graded){answers[i]=j;renderQuiz();const btn2=all('.quiz-question')[i]?.querySelectorAll('button')[j];btn2?.focus();}});
+        btn.addEventListener('click',()=>{if(!graded){const radio=quizRadioGroups[i][j];radio.checked=true;radio.dispatchEvent(new Event('change',{bubbles:true}));const btn2=all('.quiz-question')[i]?.querySelectorAll('button')[j];btn2?.focus();}});
         options.append(btn);
       });
       content.append(options);
@@ -285,23 +317,46 @@
     const p=document.createElement('p');p.textContent=score===5?'Use what you know to write your verdict.': 'Read the explanations beneath each question. Good historians check their claims against the record.';
     $('quizResult').append(strong,p);renderQuiz();$('quizResult').scrollIntoView({behavior:'smooth',block:'nearest'});
   });
-  $('resetQuiz').addEventListener('click',()=>{graded=false;answers=Array(data.quiz.length).fill(null);$('quizResult').hidden=true;renderQuiz();});
+  $('resetQuiz').addEventListener('click',()=>{graded=false;answers=Array(data.quiz.length).fill(null);$('quizResult').hidden=true;quizRadioGroups.forEach(group=>{const selected=group.find(r=>r.checked);if(selected){selected.checked=false;selected.dispatchEvent(new Event('change',{bubbles:true}));}});renderQuiz();});
   renderQuiz();
 
-  // Autosaved student exit ticket (when browser permits storage); no accounts or network transmission.
-  $('studentName').value=safeStore.get('name');
-  $('studentClaim').value=safeStore.get('claim');
-  let canSave=true;
-  function saveWriting(){
-    const a=safeStore.set('name',$('studentName').value);
-    const b=safeStore.set('claim',$('studentClaim').value);
-    canSave=a&&b;
-    $('saveStatus').textContent=canSave?'Saved on this device. Export a text file to turn it in.':'This browser has disabled local saving. Export your response before closing the page.';
+  // The shared HallPass saver owns drafts, account identity and Turn In.
+  // Do not auto-load an old device-wide draft into another student's account.
+  const legacyClaim=safeStore.get('claim');
+  $('studentClaim').value='';
+  function refreshHallPassStatus(){
+    const signedIn=window.__deskSave && typeof window.__deskSave.account==='function' && window.__deskSave.account();
+    $('saveStatus').textContent=signedIn
+      ? 'HallPass connected. Your verdict and Film Room answers sync automatically; press Turn In below when finished.'
+      : 'Use your HallPass code in the Turn In panel to save and submit your work.';
+    return Boolean(signedIn);
   }
-  $('studentName').addEventListener('input',saveWriting);
-  $('studentClaim').addEventListener('input',saveWriting);
+  window.addEventListener('desk-save:account',refreshHallPassStatus);
+  window.addEventListener('desk-save:reset',()=>{
+    graded=false;answers=Array(data.quiz.length).fill(null);$('quizResult').hidden=true;renderQuiz();
+    refreshHallPassStatus();
+  });
+  if(legacyClaim){
+    const recover=document.createElement('button');
+    recover.type='button';recover.className='quiet-button';
+    recover.textContent='RECOVER MY OLD DEVICE-ONLY DRAFT';
+    recover.hidden=true;
+    $('saveStatus').insertAdjacentElement('afterend',recover);
+    const showRecover=()=>{recover.hidden=!refreshHallPassStatus();};
+    window.addEventListener('desk-save:account',showRecover);
+    window.addEventListener('desk-save:reset',()=>{recover.hidden=true;});
+    recover.addEventListener('click',()=>{
+      if(!window.__deskSave || !window.__deskSave.account || !window.__deskSave.account())return;
+      if(!window.confirm('Only recover this earlier device-only response if it is yours. It will replace the verdict currently on screen. Continue?'))return;
+      $('studentClaim').value=legacyClaim;
+      $('studentClaim').dispatchEvent(new Event('input',{bubbles:true}));
+      safeStore.remove('claim');safeStore.remove('name');
+      recover.remove();
+    });
+  }
+  refreshHallPassStatus();
   function exportText(){
-    const name=$('studentName').value.trim();const claim=$('studentClaim').value.trim();
+    const account=window.__deskSave && typeof window.__deskSave.account==='function' ? window.__deskSave.account() : null;const name=account&&account.firstName||'';const claim=$('studentClaim').value.trim();
     const contents=['THE REDEEM TEAM — STORYHUB EXIT TICKET',`NAME: ${name||'(not entered)'}`,'','QUESTION: Which factor mattered most in the Redeem Team’s success? Use two facts and address a counterargument.','',claim||'(No response entered.)','','SOURCE: The Lesson Press | The Redeem Team | Beijing 2008'].join('\r\n');
     const file=new Blob([contents],{type:'text/plain;charset=utf-8'}), url=URL.createObjectURL(file);
     const a=document.createElement('a');a.href=url;a.download='redeem-team-verdict.txt';document.body.appendChild(a);a.click();a.remove();
