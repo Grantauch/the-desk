@@ -592,19 +592,19 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
       </div>
     </div>
 
-    <p>The simplest lesson was to keep the brush out of your mouth. After 1925 the lip pointing stopped. Decades later Argonne National Laboratory measured how much radium each generation of painters had absorbed.</p>
+    <p>Around 1925, many factories started telling painters not to shape their brushes with their lips. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10563809/#S4">Some painters reported doing it for another year or two.</a> Decades later, Argonne National Laboratory grouped the painters it measured by when they were hired. The later groups took in much less radium on average.</p>
 
     <div class="chartbox" id="cliff">
       <p class="ctitle">How much radium the painters absorbed</p>
       <p class="csub">Average radium taken into the body, in microcuries, for women grouped by the years they were hired. Measured cases only.</p>
-      <svg id="cliffsvg" viewBox="0 0 640 330" role="img" aria-labelledby="clt cld"><title id="clt">Average radium absorbed by hiring period</title><desc id="cld">Bar chart. Women hired before 1925 absorbed far more radium than women hired after.</desc></svg>
+      <svg id="cliffsvg" viewBox="0 0 640 330" role="img" aria-labelledby="clt cld"><title id="clt">Average radium absorbed by hiring period</title><desc id="cld">Bar chart of measured painters by hiring period. The average for the 1925 to 1929 group was much lower than for the 1920 to 1924 group.</desc></svg>
       <div class="guessrow" id="guessrow">
         <label for="guess" style="font-weight:700">Your guess for 1925 to 1929:</label>
         <input type="range" id="guess" min="0" max="80" step="1" value="60">
         <output id="guessout" for="guess">60</output>
         <button class="btn red" id="reveal" type="button">Reveal the rest</button>
       </div>
-      <p class="chartread" id="cliffread" aria-live="polite">The first three bars are women hired before the brush rule. Guess the fourth, then reveal.</p>
+      <p class="chartread" id="cliffread" aria-live="polite">The first three bars show painters hired before 1925. Guess the average for the 1925 to 1929 group, then reveal.</p>
     </div>
 
     <div class="inst" id="threshold">
@@ -925,7 +925,7 @@ textarea:focus{outline:3px solid var(--blood);outline-offset:1px}
         [0,20,40,60,80].forEach(function(v){mk(svg,'line',{x1:L,y1:y(v),x2:R,y2:y(v),stroke:'#d8ccb0','stroke-width':1});mk(svg,'text',{x:L-8,y:y(v)+4,'text-anchor':'end','font-size':12,fill:'#3b302a','font-family':F,'font-weight':700},v);});
         var rx=L+3*bw-2;parts.rule=mk(svg,'g',{opacity:done?1:0});
         mk(parts.rule,'line',{x1:rx,y1:T,x2:rx,y2:B,stroke:'#c8211a','stroke-width':3,'stroke-dasharray':'6 4'});
-        mk(parts.rule,'text',{x:rx+6,y:T+14,'font-size':13,fill:'#8d1410','font-family':'Bangers, Impact, sans-serif'},'LIPS STOP AFTER 1925');
+        mk(parts.rule,'text',{x:rx+6,y:T+14,'font-size':13,fill:'#8d1410','font-family':'Bangers, Impact, sans-serif'},'1925–29 GROUP');
         D.forEach(function(d,i){
           var x=L+i*bw+bw*.16,w=bw*.68;
           var r=mk(svg,'rect',{x:x,y:y(d[2]),width:w,height:B-y(d[2]),fill:i<3?'#c8211a':'#2f7a12'});bars.push(r);
