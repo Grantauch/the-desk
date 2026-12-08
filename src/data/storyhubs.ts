@@ -26,6 +26,23 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {
+    slug: 'bts-redeem-team',
+    href: '/storyhub/bts/redeem-team/',
+    title: 'The Redeem Team',
+    course: 'beyond the scoreboard',
+    unit: 'the olympics / the global game',
+    period: '1992–2008',
+    status: '30–40 minute interactive sports-history documentary',
+    edition: 'director’s cut · documentary',
+    question: 'What turns a roster of superstars into a team?',
+    blurb: 'Follow the U.S. basketball team from its Athens setback to its 2008 Olympic gold. Explore the roster, all eight Beijing games, the Spain final, and the evidence behind the comeback.',
+    cover: 'https://commons.wikimedia.org/wiki/Special:FilePath/Beijing_Olympics_Men%27s_Semifinal_Basketball_USA_huddle.jpg?width=960',
+    coverAlt: 'Authentic 2008 Beijing Olympic photograph of the U.S. men’s basketball team huddling',
+    topics: ['redeem team', 'kobe bryant', 'lebron james', 'dwyane wade', 'olympic basketball', '2008 beijing', '2004 athens', 'spain', 'leadership', 'international basketball'],
+    inside: ['Seven cinematic chapters with authenticated photography and historical evidence', 'Twelve player dossiers and a complete eight-game tournament explorer', 'Interactive gold-medal scoreboard, source analysis, knowledge check, and student exit ticket'],
+  },
+
+  {
     slug: 'ush9-roaring-twenties-nation-divided',
     href: '/storyhubs/roaring-twenties/',
     title: 'The Roaring Twenties: A Nation Divided',
