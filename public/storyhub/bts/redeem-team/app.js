@@ -342,36 +342,6 @@
   }
   $('exportResponse').addEventListener('click',exportText);
 
-  // Teacher drawer and verified answer key.
-  const drawer=$('teacherDrawer'),teacherToggle=$('teacherToggle');
-  let lastFocused=null;
-  function openTeacher(){lastFocused=document.activeElement;drawer.hidden=false;teacherToggle.setAttribute('aria-pressed','true');document.body.style.overflow='hidden';$('teacherClose').focus();}
-  function closeTeacher(){drawer.hidden=true;teacherToggle.setAttribute('aria-pressed','false');document.body.style.overflow='';if(lastFocused?.focus)lastFocused.focus();}
-  teacherToggle.addEventListener('click',()=>drawer.hidden?openTeacher():closeTeacher());
-  $('teacherClose').addEventListener('click',closeTeacher);
-  drawer.addEventListener('click',e=>{if(e.target===drawer)closeTeacher();});
-  document.addEventListener('keydown',e=>{
-    if(e.key==='Escape'&&!drawer.hidden)closeTeacher();
-    if(e.key==='Tab'&&!drawer.hidden){
-      const focusables=all('button,a[href],input,textarea,select,[tabindex]:not([tabindex="-1"])',drawer).filter(el=>!el.disabled&&!el.hidden);
-      if(!focusables.length)return;
-      const first=focusables[0],last=focusables[focusables.length-1];
-      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
-      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
-    }
-  });
-  data.quiz.forEach((q,i)=>{
-    const p=document.createElement('p');p.className='answer-row';
-    const strong=document.createElement('strong');strong.textContent=String(i+1)+'. '+String.fromCharCode(65+q.right)+' — '+q.options[q.right];
-    p.append(strong,document.createTextNode(' '+q.why));$('teacherAnswers').append(p);
-  });
-  $('teacherPrint').addEventListener('click',()=>{
-    document.body.classList.add('print-teacher-mode');
-    const cleanup=()=>document.body.classList.remove('print-teacher-mode');
-    window.addEventListener('afterprint',cleanup,{once:true});
-    window.print();
-    setTimeout(cleanup,2000);
-  });
   // Editorial chapter jump opens only when requested. Escape and link navigation close it.
   const chapterToggle=$('chapterMenuToggle'),chapterMenu=$('chapterMenu');
   if(chapterToggle&&chapterMenu){
