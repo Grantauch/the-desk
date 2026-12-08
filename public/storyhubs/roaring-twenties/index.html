@@ -178,7 +178,7 @@ main{margin-left:var(--rail)}.scene{scroll-margin-top:var(--bar)}.hero{height:ma
   // unattributed browser drafts into another student's signed-in session.
   function recordedChoice(id, prompt, parent, restore) {
     const field=document.createElement('textarea');
-    field.id=id; field.hidden=true; field.setAttribute('data-desk-generated','');
+    field.id=id; field.hidden=true; field.style.setProperty('display','none','important'); field.setAttribute('data-desk-generated','');
     field.setAttribute('data-q',prompt); parent.append(field);
     field.addEventListener('input',()=>restore(field.value));
     return value=>{if(field.value!==value){field.value=value;field.dispatchEvent(new Event('input',{bubbles:true}));}};
