@@ -1,7 +1,12 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 80,
+  "catalogueCount": 81,
   "hubs": [
+    {
+      "hub": "ush9-world-at-war.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
     {
       "hub": "bts-mosquito-bowl.html",
       "mode": "assignment",
