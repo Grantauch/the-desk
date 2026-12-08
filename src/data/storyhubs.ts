@@ -39,7 +39,7 @@ export const storyHubs: StoryHub[] = [
     cover: '/storyhub/covers/world-at-war.svg',
     coverAlt: 'World at War title against an archival-style wartime compass and gridded map',
     topics: ['world war ii', 'rise of dictators', 'appeasement', 'pearl harbor', 'stalingrad', 'battle of midway', 'd-day', 'japanese american incarceration', 'holocaust', 'atomic bomb', 'geneva conventions'],
-    inside: ['Nine chronological chapters and archival image exhibits', 'Interactive regime dossiers, diplomatic decision lab, chronology, war theater schematic, and Pacific battle ordering', 'Six evidence notes, concluding historical argument, locally saved progress, and exportable student notebook'],
+    inside: ['Nine chronological chapters and archival image exhibits', 'Interactive regime dossiers, diplomatic decision lab, chronology, war theater schematic, and Pacific battle ordering', 'Six evidence notes, concluding historical argument, PIN-based account saving and Turn In, and exportable student notebook'],
   },
 
   {
