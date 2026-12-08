@@ -214,14 +214,19 @@ main{margin-left:var(--rail)}.scene{scroll-margin-top:var(--bar)}.hero{height:ma
   }
   $$('img').forEach(preparePhoto);
   const teacher = $('#teacher-panel');
+  const teacherToggle = $('#teacher-toggle');
+  const teacherClose = $('#teacher-close');
   function setTeacherMode(on) {
+    const returnFocus = !on && teacher.contains(document.activeElement);
     document.body.classList.toggle('teacher-mode', on);
-    $('#teacher-toggle').setAttribute('aria-pressed', String(on));
-    $('#teacher-toggle').textContent = on ? 'TEACHER MODE ON' : 'TEACHER NOTES';
+    teacherToggle.setAttribute('aria-pressed', String(on));
+    teacherToggle.textContent = on ? 'TEACHER MODE ON' : 'TEACHER NOTES';
     teacher.hidden = !on;
+    if (on) teacherClose.focus();
+    else if (returnFocus) teacherToggle.focus();
   }
-  $('#teacher-toggle').addEventListener('click', () => setTeacherMode(teacher.hidden));
-  $('#teacher-close').addEventListener('click', () => setTeacherMode(false));
+  teacherToggle.addEventListener('click', () => setTeacherMode(teacher.hidden));
+  teacherClose.addEventListener('click', () => setTeacherMode(false));
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && !teacher.hidden) setTeacherMode(false); });
 
   // Timeline dates were verified against National Archives, LOC, Minnesota Law Library and NMAAHC.
