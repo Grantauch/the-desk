@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1942",
+  "title": "1942: Turning Tides",
+  "route": "/hubs/ush9-wwii-1942-turning-tides.html",
+  "files": [
+    {
+      "path": "/hubs/ush9-wwii-1942-turning-tides.html",
+      "bytes": 87186,
+      "sha256": "dce8ad45a2c377aff1cf06e6729bf36bca0d583d30ac4067056deb5195b9743e"
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/bataan-march.webp",
+      "assetId": "bataan-march",
+      "bytes": 129922,
+      "sha256": "2ba4e50b823e5aaf5343d742a3b3c0e0fab410a695e2de20c44295c3eee07ccb",
+      "width": 1024,
+      "height": 813
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/midway-rescue.webp",
+      "assetId": "midway-rescue",
+      "bytes": 116228,
+      "sha256": "e1039cdc750a943f67fec938b7c1f57ee03fb2848ccba08fd3871dcc871eddd8",
+      "width": 1024,
+      "height": 816
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/midway-battle.webp",
+      "assetId": "midway-battle",
+      "bytes": 78984,
+      "sha256": "d1a56374209d8896cc4186ad07013b50c36003006bac294616f85f29ee5aedaa",
+      "width": 640,
+      "height": 465
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/engine-install.webp",
+      "assetId": "engine-install",
+      "bytes": 73934,
+      "sha256": "0d0a5608a85fc2b891ce36a215efb5bdbd87f7dfcdb5ec9383cef73288a2291b",
+      "width": 832,
+      "height": 1024
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/machinist.webp",
+      "assetId": "machinist",
+      "bytes": 73464,
+      "sha256": "0824abf17ef5aa4c0262ad592716d4ae16de446159ca06671020535704e5767c",
+      "width": 1024,
+      "height": 837
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/electrical.webp",
+      "assetId": "electrical",
+      "bytes": 83312,
+      "sha256": "92e7ce457519de7d7032be9606b2f6912bae06d00ccbc8f4dae53556bab4daac",
+      "width": 1024,
+      "height": 819
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/hydropress.webp",
+      "assetId": "hydropress",
+      "bytes": 39262,
+      "sha256": "4b2eb0379903893a4a18697ebb965a7b3e93891a4e324acef33190a3f13fbd9f",
+      "width": 1024,
+      "height": 825
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/engine-detail.webp",
+      "assetId": "engine-detail",
+      "bytes": 95302,
+      "sha256": "1e1db8c550ac38f374c4d369c91ba3fde5697cf7536fa0cd5fcd62d79bfe6529",
+      "width": 1024,
+      "height": 822
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/hand-drill.webp",
+      "assetId": "hand-drill",
+      "bytes": 100866,
+      "sha256": "a779920a0db4830cfe2708d1f69b981dbb3405fae4efcfc33efc9c71dd5c4ae6",
+      "width": 1024,
+      "height": 821
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/landing-gear.webp",
+      "assetId": "landing-gear",
+      "bytes": 56360,
+      "sha256": "4cbf121c97046137a4ea774dab8cead5a83f64c458b7b97c2eae3d30194d4e86",
+      "width": 1024,
+      "height": 828
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/drill-stabilizer.webp",
+      "assetId": "drill-stabilizer",
+      "bytes": 91998,
+      "sha256": "a2cb209117b1830952df767a64ee22a94952705488fb420a0d13b4af270f3a50",
+      "width": 1024,
+      "height": 821
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/removal-arrival.webp",
+      "assetId": "removal-arrival",
+      "bytes": 166236,
+      "sha256": "481d88318483d0ed0ec4eeb77a44eba3862e517b8772800a501b2cedec44f6fc",
+      "width": 1024,
+      "height": 845
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/removal-family.webp",
+      "assetId": "removal-family",
+      "bytes": 186294,
+      "sha256": "bb43e07c32dc48c07c769da8700f488eb86a15f11ca3194d94aed72a7456df1b",
+      "width": 1024,
+      "height": 844
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/removal-station.webp",
+      "assetId": "removal-station",
+      "bytes": 188750,
+      "sha256": "58afc6d7bffd476284d83cffa476d4a7726268e22d81eac37b7d4aa1d847697c",
+      "width": 1024,
+      "height": 842
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/removal-information.webp",
+      "assetId": "removal-information",
+      "bytes": 203266,
+      "sha256": "8c1ba64721709a1ce8788fcbe808287a65a6b96c239962ff5f69f905da952b0c",
+      "width": 1024,
+      "height": 845
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/detroit-family.webp",
+      "assetId": "detroit-family",
+      "bytes": 126872,
+      "sha256": "5675ef59dc7130a87cb65226bd4c65aacd074caf7eadb5a47f99f7aa3c76580f",
+      "width": 1012,
+      "height": 1024
+    },
+    {
+      "path": "/storyhub/ush9/wwii1942/assets/detroit-housing.webp",
+      "assetId": "detroit-housing",
+      "bytes": 92660,
+      "sha256": "4b7a7c093a33cbafee339327c0fdab860809c684382ca32bf23eb4a1e23fed2e",
+      "width": 1024,
+      "height": 823
+    }
+  ],
+  "totalBytes": 1990896,
+  "sealedAt": "2026-12-09"
+}

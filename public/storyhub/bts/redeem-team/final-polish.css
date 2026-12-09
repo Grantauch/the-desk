@@ -203,3 +203,8 @@ section[id]{scroll-margin-top:88px}
 /* Large numerals stay inside their grid tracks at real desktop font fallbacks. */
 .finding-number{font-size:clamp(62px,7vw,98px);letter-spacing:-.055em;white-space:nowrap;max-width:100%;overflow:visible}
 @media(max-width:760px){.finding-number{font-size:74px}}
+
+/* The Coach K date and archival credit need separate lines on narrow screens. */
+@media screen and (max-width:520px) {
+  .wide-photo:has(img[src="assets/coach-k-huddle.webp"]) .image-chip { bottom:3.5rem; }
+}

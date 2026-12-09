@@ -1,0 +1,52 @@
+[
+  {
+    "theme": "dark",
+    "selector": "nav",
+    "ratio": 14.079613820009529
+  },
+  {
+    "theme": "dark",
+    "selector": "nav button",
+    "ratio": 13.089384112506423
+  },
+  {
+    "theme": "dark",
+    "selector": "#france .photo figcaption",
+    "ratio": 8.04254920171194
+  },
+  {
+    "theme": "dark",
+    "selector": ".field textarea",
+    "ratio": 14.370886732889542
+  },
+  {
+    "theme": "dark",
+    "selector": ".exhibit .tile",
+    "ratio": 14.079613820009529
+  },
+  {
+    "theme": "light",
+    "selector": "nav",
+    "ratio": 12.507206119074514
+  },
+  {
+    "theme": "light",
+    "selector": "nav button",
+    "ratio": 15.76026651444304
+  },
+  {
+    "theme": "light",
+    "selector": "#france .photo figcaption",
+    "ratio": 7.072042471600136
+  },
+  {
+    "theme": "light",
+    "selector": ".field textarea",
+    "ratio": 15.76026651444304
+  },
+  {
+    "theme": "light",
+    "selector": ".exhibit .tile",
+    "ratio": 12.507206119074514
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1942",
+  "course": "USH9",
+  "lessonCode": "WWII1942",
+  "title": "1942: Turning Tides",
+  "audience": "students",
+  "narrativeQuestion": "How did the course of the war begin to change in 1942, and what did that change cost?",
+  "chapters": [
+    {
+      "id": "chapter0",
+      "title": "The world on the edge",
+      "claim": "1942 began amid Axis expansion and mounting Allied resistance.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter1",
+      "title": "The Philippines fall",
+      "claim": "The fall of the Philippines exposed the human cost of Allied setbacks.",
+      "visualAnchorIds": [
+        "bataan-march"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter2",
+      "title": "The intelligence advantage",
+      "claim": "Intelligence, preparation and uncertainty shaped the outcome at Midway.",
+      "visualAnchorIds": [
+        "midway-rescue",
+        "midway-battle"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter3",
+      "title": "Voices that carried the war",
+      "claim": "The Guadalcanal campaign and Navajo code demonstrate the importance of logistics and communication.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter4",
+      "title": "A city in ruins",
+      "claim": "Stalingrad became a turning point on the Eastern Front, with the decisive conclusion in 1943.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter5",
+      "title": "The desert turns",
+      "claim": "El Alamein and Operation Torch increased Allied pressure in North Africa.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter6",
+      "title": "The factory floor",
+      "claim": "Industrial mobilization transformed American work and military supply.",
+      "visualAnchorIds": [
+        "engine-install",
+        "machinist",
+        "electrical",
+        "hydropress",
+        "engine-detail",
+        "hand-drill",
+        "landing-gear",
+        "drill-stabilizer"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter7",
+      "title": "Freedom, denied",
+      "claim": "Forced removal and housing discrimination exposed contradictions in American wartime ideals.",
+      "visualAnchorIds": [
+        "removal-arrival",
+        "removal-family",
+        "removal-station",
+        "removal-information",
+        "detroit-family",
+        "detroit-housing"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter8",
+      "title": "The paperwork of genocide",
+      "claim": "The Wannsee Conference illustrates bureaucratic coordination of genocide.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    },
+    {
+      "id": "chapter9",
+      "title": "Student dossier",
+      "claim": "Historical claims require specific evidence and explanation.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    }
+  ]
+}
