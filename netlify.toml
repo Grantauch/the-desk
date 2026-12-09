@@ -9,8 +9,8 @@
   # Once the domain points at that server, Netlify only builds when a function
   # changes, because every production deploy here costs 15 credits. Until the
   # domain moves, or if the lookup fails, this exits non-zero and Netlify builds
-  # exactly as before.
-  ignore = "test \"$(getent ahostsv4 grant-desk.com | awk 'NR==1{print $1}')\" = \"135.148.44.63\" && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- netlify/functions"
+  # exactly as before. Deploy previews on pull requests are free and always build.
+  ignore = "test \"$CONTEXT\" = production && test \"$(getent ahostsv4 grant-desk.com | awk 'NR==1{print $1}')\" = \"135.148.44.63\" && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- netlify/functions"
 
 [build.environment]
   # The Robber Barons Firebase web key is public by design and belongs in the page.
