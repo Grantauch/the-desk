@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1942",
+  "interactions": [
+    {
+      "id": "exhibit-0",
+      "chapterId": "chapter0",
+      "type": "timeline",
+      "teaches": "relate events across theaters",
+      "studentAction": "select a date",
+      "feedback": "dated explanation",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-1",
+      "chapterId": "chapter1",
+      "type": "evidence lens",
+      "teaches": "distinguish observation from inference",
+      "studentAction": "save evidence",
+      "feedback": "notebook entry",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-2",
+      "chapterId": "chapter2",
+      "type": "decision archive",
+      "teaches": "analyze intelligence and preparation",
+      "studentAction": "select an evidence card",
+      "feedback": "historical explanation",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-3",
+      "chapterId": "chapter3",
+      "type": "code room",
+      "teaches": "understand Navajo code",
+      "studentAction": "translate practice words",
+      "feedback": "correct-count feedback",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-4",
+      "chapterId": "chapter4",
+      "type": "cause and consequence",
+      "teaches": "explain the importance of Stalingrad",
+      "studentAction": "choose a question",
+      "feedback": "causal explanation",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-5",
+      "chapterId": "chapter5",
+      "type": "theater comparison",
+      "teaches": "compare turning points",
+      "studentAction": "select a theater",
+      "feedback": "comparative explanation",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-6",
+      "chapterId": "chapter6",
+      "type": "mobilization model",
+      "teaches": "understand tradeoffs in supply",
+      "studentAction": "allocate illustrative units",
+      "feedback": "updated allocation",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-7",
+      "chapterId": "chapter7",
+      "type": "source comparison",
+      "teaches": "evaluate contradictory wartime experiences",
+      "studentAction": "save comparison evidence",
+      "feedback": "notebook entry",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-8",
+      "chapterId": "chapter8",
+      "type": "document lab",
+      "teaches": "interpret institutional language",
+      "studentAction": "read adapted excerpt",
+      "feedback": "guided inquiry",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    },
+    {
+      "id": "exhibit-9",
+      "chapterId": "chapter9",
+      "type": "student dossier",
+      "teaches": "support claims with evidence",
+      "studentAction": "write responses",
+      "feedback": "completion progress and account submission",
+      "staticFallback": "chapter narrative and source context",
+      "identityFit": "documentary investigation",
+      "status": "implemented"
+    }
+  ]
+}

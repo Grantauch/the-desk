@@ -115,8 +115,15 @@ async function testUnitActions(page, route) {
 }
 
 async function testLibraryArchiveCredit(library) {
-  assert.deepEqual(await hrefsOf(library.locator(`[data-entry] ${archiveSources}`)), l015ArchiveLinks,
-    'Only the two exact archive source links are separate from the lesson route set');
+  const expected = storyHubs.flatMap(({ coverArchive }) => coverArchive ? [coverArchive.record, coverArchive.scan] : []);
+  assert.deepEqual((await hrefsOf(library.locator(`[data-entry] ${archiveSources}`))).sort(), expected.sort(),
+    'Exactly the catalog-declared archive links are separate from the lesson route set');
+  for (const hub of storyHubs.filter(({ coverArchive }) => coverArchive)) {
+    const entry = library.locator('[data-entry]').filter({ has: library.page().locator('a[href="' + hub.href + '"]') });
+    assert.equal(await entry.count(), 1, 'One archive card for ' + hub.slug);
+    assert.deepEqual(await hrefsOf(entry.locator(archiveSources)), [hub.coverArchive.record, hub.coverArchive.scan],
+      'Archive links match their own catalog card: ' + hub.slug);
+  }
   const card = library.locator('[data-entry]:has(a[href="/hubs/ush9-l015-who-showed-up.html"])');
   const credit = card.locator('figcaption.archive-credit');
   const label = credit.getByText('Wood engraving by M. B. Leiser · Harper’s Weekly, Aug. 11, 1877, pp. 624–625', { exact: true });
