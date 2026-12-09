@@ -1065,6 +1065,28 @@ export const storyHubs: StoryHub[] = [
   },
 
   {
+    slug: 'ush9-bytesize-cleveland-harrison',
+    href: '/hubs/ush9-bytesize-cleveland-harrison.html',
+    title: 'the sheriff and the general',
+    course: 'us history 9',
+    unit: 'bytesize / presidents 22 and 23',
+    period: '1885–1893',
+    status: 'interactive lesson',
+    bytesize: 'bytesize no. 3',
+    question: 'why did a president who won more popular votes lose the election, and what changed during the next four years?',
+    blurb: 'Follow Grover Cleveland and Benjamin Harrison through a contested political era: vetoes, the 1888 election, tariff debates, electricity in the White House, Indigenous sovereignty and the 1892 rematch.',
+    cover: '/storyhub/ush9/presidential-03/cleveland.jpg',
+    coverAlt: 'Archival cabinet-card portrait of Grover Cleveland by C. M. Bell, 1888',
+    coverArchive: { width: 690, height: 1024, credit: 'C. M. Bell, Library of Congress, Prints and Photographs Division; no known restrictions on publication.', record: 'https://www.loc.gov/item/2001696910/', scan: '/storyhub/ush9/presidential-03/cleveland.jpg' },
+    topics: ['grover cleveland', 'benjamin harrison', 'election of 1888', 'tariffs', 'dawes act', 'presidents'],
+    inside: [
+      'Seven short chapters and two archival presidential photographs.',
+      'Compare electoral and popular votes, explore a veto and model tariff costs.',
+      'Evaluate Indigenous sovereignty evidence and the 1892 electoral rematch.',
+      'Fact checks and written responses with the shared GrantDesk client.',
+    ],
+  },
+  {
     slug: 'ush9-bytesize-garfield-arthur',
     href: '/hubs/ush9-bytesize-garfield-arthur.html',
     title: 'the dark horse and the gentleman boss',
