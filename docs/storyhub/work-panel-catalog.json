@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 80,
+  "catalogueCount": 81,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -400,6 +400,11 @@
     {
       "hub": "hh-the-rise-of-the-mafia.html",
       "mode": "reading",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1941-infamy.html",
+      "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
   ]
