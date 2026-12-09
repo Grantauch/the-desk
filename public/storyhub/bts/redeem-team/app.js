@@ -144,7 +144,15 @@
   ];
   function photoInfo(file){
     const name=file.replaceAll(' ','_');
-    return {url:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(name)+'?width=960',page:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(name)};
+    const local = {
+      "Beijing_Olympics_Men's_Semifinal_Basketball_USA_huddle.jpg": ['assets/beijing-team-huddle.webp', 'RICHARD GILES'],
+      'Kobe_Bryant_Warming_Up_(2751978275).jpg': ['assets/kobe-warmup.webp', 'KRIS KRÜG'],
+    }[name];
+    return {
+      url: local?.[0] || 'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(name)+'?width=960',
+      page: 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(name),
+      localCredit: local?.[1],
+    };
   }
   function showPlayer(index){
     selectedPlayer=(index+data.players.length)%data.players.length;
@@ -162,7 +170,7 @@
     dossierPhoto.src=info.url;
     const dossierCredit=$('rosterArchiveCredit');
     dossierCredit.href=info.page;
-    dossierCredit.textContent=imageCredit+' · ORIGINAL PHOTO + LICENSE ↗';
+    dossierCredit.textContent=imageCredit+(info.localCredit ? ' · '+info.localCredit+' / CC BY-SA 2.0 · RESIZED WEBP ↗' : ' · ORIGINAL PHOTO + LICENSE ↗');
     $('dossierRole').textContent=p.role;
     $('dossierName').textContent=p.name;
     $('dossierSummary').textContent=p.summary;
