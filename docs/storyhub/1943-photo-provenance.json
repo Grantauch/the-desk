@@ -7,13 +7,6 @@
     "rights": "Imperial War Museums NA 5893, Charles James Dawson; Commons records expired UK Crown copyright (worldwide expiry stated)."
   },
   {
-    "id": "stalingrad-pows",
-    "caption": "German prisoners near the Stalingrad grain elevator, February 1943.",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/German_pows_stalingrad_1943.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:German_pows_stalingrad_1943.jpg",
-    "rights": "Commons PD-Russia-1996 tag explicitly claims U.S. public domain under URAA; provenance is a 2004 book scan and original publication history not independently established. Review before paid redistribution."
-  },
-  {
     "id": "stalingrad-factory",
     "caption": "The destroyed Red October factory in Stalingrad, January 21, 1943.",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/RIAN_archive_2383_The_ruins_of_Stalingrad.jpg",
@@ -106,6 +99,14 @@
     "caption": "Marines advance along the beach at Tarawa, November 1943.",
     "credit": "Library of Congress · LC-USZ62-93438",
     "rights": "LOC 93511676; official U.S. Marine Corps photograph, no known restrictions."
+  },
+  {
+    "id": "radar-plot",
+    "caption": "Signal Corps personnel use a radar plotting board at the aircraft warning center in Noumea, New Caledonia, 1943.",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c11000/3c11500/3c11521v.jpg",
+    "source": "https://www.loc.gov/pictures/item/94509448/",
+    "credit": "U.S. Army Signal Corps SC 209989.S / Library of Congress LC-USZ62-111521",
+    "rights": "Official Signal Corps photograph; Library of Congress record states no known restrictions on publication."
   },
   {
     "id": "tehran",

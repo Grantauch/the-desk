@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/ush9-wwii-1943.html",
-      "bytes": 167951,
-      "sha256": "483cc00d842c355ddc626b56cb1ada4540b245563c695b6f1fbefdb183badb28"
+      "bytes": 168015,
+      "sha256": "bae78a0ad48a5747f65cc1e5c2d15bd420503f761e12cdbc1073e3f66105ff57"
     },
     {
       "path": "/storyhub/ush9/1943/assets/sicily-ruins.webp",
@@ -20,14 +20,6 @@
       "sha256": "58cff77fc263bd4fba55daa814c950f79d38555a0f0e3987ec4202b547fda2ef",
       "width": 1300,
       "height": 1294
-    },
-    {
-      "path": "/storyhub/ush9/1943/assets/stalingrad-pows.webp",
-      "assetId": "stalingrad-pows",
-      "bytes": 47678,
-      "sha256": "62b1d320602b8b473a000f1206e5829e56ab4ffa301ae2f10ed0a93dc8c4015d",
-      "width": 628,
-      "height": 448
     },
     {
       "path": "/storyhub/ush9/1943/assets/stalingrad-factory.webp",
@@ -140,8 +132,16 @@
       "sha256": "23b40902a5c7759db2e3b61ed1035c4b3c63a9f0a3658f35d27a163a78c8be85",
       "width": 640,
       "height": 516
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/radar-plot.webp",
+      "assetId": "radar-plot",
+      "bytes": 97910,
+      "sha256": "413ca8db918b39fc3172abeeb40007ada5f99c6e0fee70c7a6a286a93271ef78",
+      "width": 1024,
+      "height": 816
     }
   ],
-  "totalBytes": 2507761,
+  "totalBytes": 2558057,
   "sealedAt": "2026-12-09"
 }
