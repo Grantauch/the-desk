@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1944",
+  "title": "1944: the great crusade",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "documentary",
+      "reflective"
+    ],
+    "paletteIntent": "olive, ivory and brass drawn from documentary prints; sober memorial section",
+    "typographyIntent": "editorial serif headlines with highly legible body copy",
+    "textureLanguage": [
+      "archival grain",
+      "matte photographic prints"
+    ],
+    "shapeLanguage": "document frames and clean archival captions",
+    "motionGrammar": [
+      "student-directed reveal",
+      "chronological state change"
+    ],
+    "interactionSignature": [
+      "source comparison",
+      "case analysis",
+      "timeline",
+      "evidence reports"
+    ],
+    "densityRhythm": "wide photographs alternating with focused exhibits and writing breaks",
+    "archivalBehavior": "local photographic derivatives, clear sources and explicit distinction between map reconstruction and photographs",
+    "endingLanguage": "evidence-based reflection and a final dispatch"
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "photographic grayscale and field-document olive",
+    "edgeTreatment": "thin archival frames",
+    "controlLanguage": "legible file tabs, chapter index and timeline controls",
+    "spacingLanguage": "spacious photographs, compact reports",
+    "transitionLanguage": "normal document scrolling"
+  }
+}

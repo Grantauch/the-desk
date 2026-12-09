@@ -26,6 +26,37 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {"slug": "ush9-1938-the-storm-gathers", "href": "/storyhub/curriculum-redo/1938-the-storm-gathers/", "title": "1938: The Storm Gathers", "course": "us history", "unit": "world war ii", "period": "1938", "status": "60-minute interactive documentary", "question": "Why did concessions fail to stop Nazi expansion in 1938?", "blurb": "Follow the Anschluss, Munich, the November pogrom and the Kindertransport through authentic archival photographs and interactive exhibits. Compare historical evidence and defend a decision.", "cover": "/storyhub/curriculum-redo/1938-the-storm-gathers/assets/munich-leaders.jpg", "coverAlt": "Historical photograph of the delegations at the Munich Conference in September 1938", "coverArchive": {"width": 800, "height": 548, "credit": "Bundesarchiv, Bild 183-R69173 / CC BY-SA 3.0 DE. Unmodified archive scan.", "record": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69173%2C_M%C3%BCnchener_Abkommen%2C_Staatschefs.jpg", "scan": "/storyhub/curriculum-redo/1938-the-storm-gathers/assets/munich-leaders.jpg"}, "topics": ["world war ii", "appeasement", "anschluss", "munich agreement", "kristallnacht", "kindertransport"], "inside": ["Seven chapters and nineteen historical image plates", "Eight interactive evidence activities and five assessed assignments", "GrantDesk HallPass PIN sign-in, autosave and Turn In"]},
+
+  {
+    "slug": "ush9-wwii-1944-great-crusade",
+    "href": "/hubs/ush9-wwii-1944-great-crusade.html",
+    "title": "1944: the great crusade",
+    "course": "us history 9",
+    "unit": "world war ii",
+    "period": "1944",
+    "status": "ready for release review",
+    "question": "How did the Allies turn the tide in 1944, and what did liberation demand?",
+    "blurb": "Ten chapters, twenty-five archival and commemorative photographs, five field reports, and evidence-based historical inquiry.",
+    "cover": "/storyhub/ush9/wwii1944/assets/plate-01.webp",
+    "coverAlt": "U.S. troops wading ashore at Omaha Beach, photographed by Robert F. Sargent",
+    "topics": [
+      "world war ii",
+      "d-day",
+      "bagration",
+      "holocaust",
+      "pacific theater",
+      "battle of the bulge"
+    ],
+    "inside": [
+      "Examine Allied deception and Eisenhowerâ€™s two letters.",
+      "Compare Normandy and Bagration.",
+      "Analyze the Auschwitz bombing debate with evidence and historical context.",
+      "Explore the Pacific campaign and the Battle of the Bulge.",
+      "Complete five reports and use shared account saving and Turn In."
+    ]
+  },
+
+
   {"slug": "curriculum-when-america-broke", "href": "/storyhub/curriculum-redo/when-america-broke/", "title": "When America Broke", "course": "us history", "unit": "depression and the new deal", "period": "1929–1941", "status": "interactive lesson", "question": "What happens to people when jobs, savings and homes disappear at the same time?", "blurb": "Follow the Depression through families, photographs and two economic simulations.", "cover": "/storyhub/curriculum-redo/when-america-broke/assets/breadline.webp", "coverAlt": "People line up outside a Chicago soup kitchen in 1931", "topics": ["bank runs", "dust bowl", "new deal"], "inside": ["Seven chapters and a downloadable evidence notebook", "Bank-run and family-budget simulations"]},
   {"slug": "curriculum-america-on-the-brink", "href": "/storyhub/curriculum-redo/america-on-the-brink/", "title": "America on the Brink", "course": "us history", "unit": "depression and the new deal", "period": "1929–1941", "status": "interactive lesson", "question": "Which problems should the government tackle first?", "blurb": "Investigate unemployment, the banking crisis and the decisions behind the New Deal.", "cover": "/storyhub/curriculum-redo/america-on-the-brink/assets/exchange.webp", "coverAlt": "A crowd gathers outside the New York Stock Exchange after the 1929 crash", "topics": ["banking", "unemployment", "new deal"], "inside": ["Archival photographs and a policy prioritization exercise", "Knowledge check and evidence dossier"]},
   {"slug": "curriculum-alphabet-soup", "href": "/storyhub/curriculum-redo/alphabet-soup/", "title": "Alphabet Soup", "course": "us history", "unit": "depression and the new deal", "period": "1933–1939", "status": "interactive lesson", "question": "Which New Deal program would actually help in this situation?", "blurb": "Match federal programs to the problems they were meant to solve and examine which people benefited.", "cover": "/storyhub/curriculum-redo/alphabet-soup/assets/paycheck.webp", "coverAlt": "A Works Progress Administration worker receives a paycheck", "topics": ["new deal agencies", "relief", "recovery", "reform"], "inside": ["New Deal case studies and a field guide", "Policy matching and an evidence-based exit response"]},
