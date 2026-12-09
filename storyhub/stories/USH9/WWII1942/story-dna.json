@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1942",
+  "title": "1942: Turning Tides",
+  "identity": {
+    "tone": "documentary and reflective",
+    "paletteIntent": "deep maritime teal, brass and parchment",
+    "typographyIntent": "editorial serif titles, legible body text",
+    "textureLanguage": "archival photographs and field dossiers",
+    "shapeLanguage": "photographic frames and document cards",
+    "motionGrammar": "student-controlled reveals and contextual navigation",
+    "interactionSignature": "timeline, code room, evidence notebook and comparative analysis",
+    "densityRhythm": "chapter narratives alternating with exhibits",
+    "archivalBehavior": "local reviewed archive assets with source links",
+    "endingLanguage": "evidence-based student dossier"
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "wartime photographic palette",
+    "edgeTreatment": "thin archive frames",
+    "controlLanguage": "context toolbar and exhibit controls",
+    "spacingLanguage": "responsive editorial grid",
+    "transitionLanguage": "reduced-motion-aware chapter scrolling"
+  }
+}
