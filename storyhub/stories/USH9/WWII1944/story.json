@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1944",
+  "course": "USH9",
+  "lessonCode": "WWII1944",
+  "title": "1944: the great crusade",
+  "audience": "students",
+  "narrativeQuestion": "How did the Allies turn the tide in 1944, and what did liberation demand?",
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Planning the impossible",
+      "claim": "Before a single landing, the Allies needed to assemble an invasion across the English Channel.",
+      "visualAnchorIds": [
+        "plate-02",
+        "plate-03",
+        "person-patton",
+        "person-garbo"
+      ],
+      "namedPeople": [
+        {
+          "name": "Dwight D. Eisenhower",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "plate-02"
+        },
+        {
+          "name": "George Patton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "person-patton"
+        },
+        {
+          "name": "Juan Pujol Garcia",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "person-garbo"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "The Great Crusade",
+      "claim": "Five beaches. One foothold. The largest amphibious invasion in history.",
+      "visualAnchorIds": [
+        "plate-01",
+        "plate-04"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "c3",
+      "title": "The people behind the invasion",
+      "claim": "The history of a campaign is also the history of individual choices.",
+      "visualAnchorIds": [
+        "plate-05",
+        "plate-06",
+        "person-steele",
+        "person-lambert",
+        "person-culin"
+      ],
+      "namedPeople": [
+        {
+          "name": "John Steele",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "person-steele"
+        },
+        {
+          "name": "Ray Lambert",
+          "anchorStatus": "planned",
+          "anchorNote": "Commemorative photograph shown; individual likeness still not verified."
+        },
+        {
+          "name": "Curtis Culin",
+          "anchorStatus": "planned",
+          "anchorNote": "Commemorative photograph shown; individual likeness still not verified."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "The other offensive",
+      "claim": "Operation Bagration shattered much of Germany’s Army Group Centre while the Western Allies fought in France.",
+      "visualAnchorIds": [
+        "plate-07"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "c5",
+      "title": "Auschwitz: the obligation to remember",
+      "claim": "The Holocaust continued even as Allied armies advanced. This exhibit addresses persecution and mass murder without graphic imagery or simulation.",
+      "visualAnchorIds": [
+        "plate-08",
+        "plate-09"
+      ],
+      "namedPeople": []
+    },
+    {
+      "id": "c6",
+      "title": "Resistance within Germany",
+      "claim": "The failure of a plot against Hitler revealed opposition inside the Nazi state.",
+      "visualAnchorIds": [
+        "plate-10"
+      ],
+      "namedPeople": [
+        {
+          "name": "Claus von Stauffenberg",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "plate-10"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "Paris is liberated",
+      "claim": "After years of occupation, resistance fighters and Allied forces helped restore French control of the capital.",
+      "visualAnchorIds": [
+        "plate-11",
+        "plate-12",
+        "person-leclerc",
+        "person-choltitz"
+      ],
+      "namedPeople": [
+        {
+          "name": "Philippe Leclerc",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "person-leclerc"
+        },
+        {
+          "name": "Dietrich von Choltitz",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "person-choltitz"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "title": "Closing the distance",
+      "claim": "The Allied advance toward Japan accelerated, while the Philippines became a major objective.",
+      "visualAnchorIds": [
+        "plate-13",
+        "plate-14",
+        "plate-15"
+      ],
+      "namedPeople": [
+        {
+          "name": "Douglas MacArthur",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "plate-15"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "title": "The last gamble",
+      "claim": "Germany’s final major offensive in the west surprised the Allies and brought fighting back into the winter forests.",
+      "visualAnchorIds": [
+        "plate-16",
+        "plate-17",
+        "plate-18",
+        "person-mcauliffe"
+      ],
+      "namedPeople": [
+        {
+          "name": "Anthony McAuliffe",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "person-mcauliffe"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "title": "A year that changed the war",
+      "claim": "The Allies had gained the initiative, but victory remained uncertain and the human cost was immense.",
+      "visualAnchorIds": [],
+      "namedPeople": []
+    }
+  ],
+  "accuracyNotes": [
+    "Mincemeat is a 1943 comparison, not part of Bodyguard.",
+    "Hungarian deportation dates are distinguished from the July 20 plot.",
+    "Counterfactuals are identified as possibilities.",
+    "The Bagration map is a later reconstruction.",
+    "Named-person portrait gaps remain explicitly planned."
+  ]
+}
