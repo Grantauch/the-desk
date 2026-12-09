@@ -1,0 +1,50 @@
+[
+  {
+    "theme": "dark",
+    "width": 1366,
+    "violations": [],
+    "passes": 27,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 165
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "violations": [],
+    "passes": 27,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 163
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 1366,
+    "violations": [],
+    "passes": 27,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 22
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "violations": [],
+    "passes": 27,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 19
+      }
+    ]
+  }
+]
