@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1943",
+  "title": "1943: Cracking the Fortress",
+  "route": "/hubs/ush9-wwii-1943.html",
+  "derivedFrom": {
+    "source": "docs/storyhub/1943-photo-provenance.json",
+    "note": "V5 classroom release candidate; original assessment identifiers preserved."
+  },
+  "files": [
+    {
+      "path": "/hubs/ush9-wwii-1943.html",
+      "bytes": 167951,
+      "sha256": "483cc00d842c355ddc626b56cb1ada4540b245563c695b6f1fbefdb183badb28"
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/sicily-ruins.webp",
+      "assetId": "sicily-ruins",
+      "bytes": 267178,
+      "sha256": "58cff77fc263bd4fba55daa814c950f79d38555a0f0e3987ec4202b547fda2ef",
+      "width": 1300,
+      "height": 1294
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/stalingrad-pows.webp",
+      "assetId": "stalingrad-pows",
+      "bytes": 47678,
+      "sha256": "62b1d320602b8b473a000f1206e5829e56ab4ffa301ae2f10ed0a93dc8c4015d",
+      "width": 628,
+      "height": 448
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/stalingrad-factory.webp",
+      "assetId": "stalingrad-factory",
+      "bytes": 162340,
+      "sha256": "64783c85ad870c452fac1dfafcd12dde0e2ced9de72dbee5754a42c90c10b77d",
+      "width": 1024,
+      "height": 686
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/kasserine.webp",
+      "assetId": "kasserine",
+      "bytes": 116826,
+      "sha256": "d5fcbb61f0680d652bd1d7f8153850f5a9f5cd331f71e6e297887cc7b76ae3c1",
+      "width": 640,
+      "height": 502
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/north-africa-pows.webp",
+      "assetId": "north-africa-pows",
+      "bytes": 80420,
+      "sha256": "8a6b625527cc6dbf3ec5d2688edc0ece2e1e7ba9fc71421f5d466ab320f27a79",
+      "width": 640,
+      "height": 512
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/warsaw-stroop.webp",
+      "assetId": "warsaw-stroop",
+      "bytes": 189700,
+      "sha256": "bccd080d24c8056d889d5b43d724735ffe62b460c611e0ea4c5fd07daf990ce7",
+      "width": 1800,
+      "height": 1318
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/gela.webp",
+      "assetId": "gela",
+      "bytes": 73820,
+      "sha256": "2abaed966ac896671ddebb778c2e08cb35316a5a1125bcea45fdf9999e6d323a",
+      "width": 1028,
+      "height": 530
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/sicily-tank.webp",
+      "assetId": "sicily-tank",
+      "bytes": 253618,
+      "sha256": "4ae9bc96ac108a6e3bbdf8026d8baa96e7e766e995c6451e88986732bd09bcef",
+      "width": 1800,
+      "height": 1436
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/sicily-signal.webp",
+      "assetId": "sicily-signal",
+      "bytes": 262012,
+      "sha256": "79bb0f5498e2a62d229a36364b961b1430305cb3cb7dcd49ba0224bee4b0857e",
+      "width": 1800,
+      "height": 2220
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/airmen-training.webp",
+      "assetId": "airmen-training",
+      "bytes": 118620,
+      "sha256": "8f88624eeaae601d805cf49a569b779e049537285af105e2a231951ace9ecc52",
+      "width": 1024,
+      "height": 810
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/factory.webp",
+      "assetId": "factory",
+      "bytes": 246114,
+      "sha256": "539a9fbae4136eaec1ac196c50ce020840dfa7e6842340c81872c50f5ff53070",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/detroit-medicine.webp",
+      "assetId": "detroit-medicine",
+      "bytes": 116904,
+      "sha256": "88ef7cb08c33f36e18189ca8753f93c5021fb1ea59ca0ee86cdb985bdd6f831e",
+      "width": 1024,
+      "height": 792
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/tarawa-wade.webp",
+      "assetId": "tarawa-wade",
+      "bytes": 102050,
+      "sha256": "3c811df4deb7e1d3dc4b305f09f9e52a31c392906a8c7485fbf1c1ecc061b36d",
+      "width": 1024,
+      "height": 778
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/tarawa.webp",
+      "assetId": "tarawa",
+      "bytes": 56264,
+      "sha256": "1d86ed42026fcfcad7c02a780c713e27383bd56f18f18a0de7c6b1731276af61",
+      "width": 640,
+      "height": 484
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/tehran.webp",
+      "assetId": "tehran",
+      "bytes": 139922,
+      "sha256": "9b98ebf064c50f07fe02137229a339a8242e4ceb3ae99b756b6a35a1c87bae26",
+      "width": 1024,
+      "height": 826
+    },
+    {
+      "path": "/storyhub/ush9/1943/assets/casablanca.webp",
+      "assetId": "casablanca",
+      "bytes": 106344,
+      "sha256": "23b40902a5c7759db2e3b61ed1035c4b3c63a9f0a3658f35d27a163a78c8be85",
+      "width": 640,
+      "height": 516
+    }
+  ],
+  "totalBytes": 2507761,
+  "sealedAt": "2026-12-09"
+}

@@ -1883,4 +1883,5 @@ export const storyHubs: StoryHub[] = [
       'A leaderboard before and after May 29, 2024.',
     ],
   },
+  {"slug":"ush9-wwii-1943","href":"/hubs/ush9-wwii-1943.html","title":"1943: Cracking the Fortress","course":"us history","unit":"world war ii","period":"1943","status":"interactive lesson","edition":"chronicle · archive edition","question":"How did the Allies begin to turn the tide of World War II in 1943?","blurb":"Investigate the war at a turning point through Stalingrad, North Africa, Sicily, the Warsaw Ghetto Uprising, Tuskegee, the home front, the Pacific and Tehran.","cover":"/storyhub/ush9/1943/assets/sicily-ruins.webp","coverAlt":"American troops in damaged Randazzo, Sicily, 1943","topics":["world war ii","1943","stalingrad","sicily","tuskegee airmen","home front","tehran"],"inside":["Ten historical chapters with sixteen locally hosted archival photographs","Interactive world atlas and primary-source exhibits","Five assessment files with GrantDesk account saving and Turn In"]},
 ];
