@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 82,
+  "catalogueCount": 83,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -409,6 +409,11 @@
     },
     {
       "hub": "ush9-wwii-1942-turning-tides.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1939.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
