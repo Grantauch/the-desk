@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1944",
+  "title": "1944: the great crusade",
+  "route": "/hubs/ush9-wwii-1944-great-crusade.html",
+  "files": [
+    {
+      "path": "/hubs/ush9-wwii-1944-great-crusade.html",
+      "bytes": 103481,
+      "sha256": "790cc4d1d0db6a68521c4d93e555b30fdb748ee247f315e009361d66d9454616"
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-01.webp",
+      "assetId": "plate-01",
+      "bytes": 191278,
+      "sha256": "2fed9ff6c19a9ffb241fbd0b9cf4809ecba40a04e5d5a32cf8f0ac2e58c56602",
+      "width": 1800,
+      "height": 1427
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-02.webp",
+      "assetId": "plate-02",
+      "bytes": 452054,
+      "sha256": "e56fb34c3c0fa5cca5f81fe9da9b4144724f2ff9e0e25f7ad8a50e72c6343a68",
+      "width": 1800,
+      "height": 1400
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-03.webp",
+      "assetId": "plate-03",
+      "bytes": 149350,
+      "sha256": "0ddc8efdea0c1c342c65f2478ba5b0525b76b7fd5641f2c5c20b7bc901bcedee",
+      "width": 600,
+      "height": 481
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-04.webp",
+      "assetId": "plate-04",
+      "bytes": 177330,
+      "sha256": "7f3c475f57cdb2baf758f2b3a7d013651ee6fabb713e5d55b6a68e6d1f689478",
+      "width": 1800,
+      "height": 1490
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-05.webp",
+      "assetId": "plate-05",
+      "bytes": 422464,
+      "sha256": "031a5287c046e70d33d13954f7b6d75bbcc9a98edfae3541dbb4fb6a68efe474",
+      "width": 1800,
+      "height": 1448
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-06.webp",
+      "assetId": "plate-06",
+      "bytes": 460912,
+      "sha256": "7e675013bcdae6b4e4b003240b893a0dd553037d4806d6288d4a30fbf16304b4",
+      "width": 1394,
+      "height": 1800
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-07.webp",
+      "assetId": "plate-07",
+      "bytes": 487108,
+      "sha256": "a75c12ec0b217d54038713158ec59b6ace531ae3c723af91413fd6250ea068b3",
+      "width": 1586,
+      "height": 1550
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-08.webp",
+      "assetId": "plate-08",
+      "bytes": 919852,
+      "sha256": "e7e744f2c815004e3e0de51ba5c7337889498c5ac7bd0a28c4c6946ae3ba2e18",
+      "width": 1800,
+      "height": 1478
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-09.webp",
+      "assetId": "plate-09",
+      "bytes": 26834,
+      "sha256": "6918d5e7dfc41390c13107c1569f8d0ad3f156fdd011225e3b0903b30037f705",
+      "width": 291,
+      "height": 370
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-10.webp",
+      "assetId": "plate-10",
+      "bytes": 309912,
+      "sha256": "e073cd39d316ff985fdb2a6e8458a26c70fed7a0ac8e1ae1a3faf84271d5eee4",
+      "width": 1352,
+      "height": 1800
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-11.webp",
+      "assetId": "plate-11",
+      "bytes": 440404,
+      "sha256": "2ec2a56474ded59c12982e55bcfa5465252bddb866eaa4b5a0a47f353088eda9",
+      "width": 1800,
+      "height": 1414
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-12.webp",
+      "assetId": "plate-12",
+      "bytes": 358750,
+      "sha256": "81d4b7b684fbb3a17605990a3ac433fcbc674edc4898d5f2740ae9b2965b8bb1",
+      "width": 1357,
+      "height": 1800
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-13.webp",
+      "assetId": "plate-13",
+      "bytes": 92944,
+      "sha256": "d43fc49797f8989d3e3c897dc305f1811877ce6365456ed8d05b7c5a69018aad",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-14.webp",
+      "assetId": "plate-14",
+      "bytes": 92720,
+      "sha256": "7bf07224d41039978c4015269810e1575031a3363ffeb1dd0c3576d89914aee0",
+      "width": 740,
+      "height": 594
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-15.webp",
+      "assetId": "plate-15",
+      "bytes": 129638,
+      "sha256": "df8754e8104b691daf262e32e9d173407cdee4d4c1118f3f48d0b421727c23d2",
+      "width": 1600,
+      "height": 1199
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-16.webp",
+      "assetId": "plate-16",
+      "bytes": 54668,
+      "sha256": "f8507edd73568ec3b0482ae4a71ce0c3ed67bc118054ea0efe8196201c06f75a",
+      "width": 693,
+      "height": 411
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-17.webp",
+      "assetId": "plate-17",
+      "bytes": 84120,
+      "sha256": "6520d4833e679c0f2bf7f11d55cc38d4178fdfa638576c7fb00a66570b096c6c",
+      "width": 750,
+      "height": 570
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/plate-18.webp",
+      "assetId": "plate-18",
+      "bytes": 347632,
+      "sha256": "91c13b7f5855ca53aad408af71867e4b7db1f53b19a33650bfb9e69829e38553",
+      "width": 1800,
+      "height": 1400
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-patton.webp",
+      "assetId": "person-patton",
+      "bytes": 91174,
+      "sha256": "b4dce35c779c550ad774cf208e78d02e357f5f1a04624f78a18589a663db2719",
+      "width": 766,
+      "height": 1000
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-garbo.webp",
+      "assetId": "person-garbo",
+      "bytes": 40144,
+      "sha256": "c0350cb8b0ce8beb332edd7fdb5e515d569675d1a66101ab6b00610b2b70526c",
+      "width": 546,
+      "height": 726
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-steele.webp",
+      "assetId": "person-steele",
+      "bytes": 143316,
+      "sha256": "f19db1966d3a1200bffbaeb67700f262683c102ef2e909fdfd8477d31018932b",
+      "width": 993,
+      "height": 1000
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-lambert.webp",
+      "assetId": "person-lambert",
+      "bytes": 98104,
+      "sha256": "bbef245dbbc81446a0630706441a659670454343ce4ee82864410dd06d19cd97",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-culin.webp",
+      "assetId": "person-culin",
+      "bytes": 184766,
+      "sha256": "a4d34bb55f6b6bbe7f5b47fc0151ff63e04ee67c98f8741d85f3f1dbe5dfdf81",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-leclerc.webp",
+      "assetId": "person-leclerc",
+      "bytes": 104610,
+      "sha256": "31248ba9f67d9ac13f895e5f600f01ff685c7b3532a3d598ff3f47fe775cbee1",
+      "width": 754,
+      "height": 1000
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-choltitz.webp",
+      "assetId": "person-choltitz",
+      "bytes": 37888,
+      "sha256": "2c9bb20385f9d36029960e0b0e8b080d0cc12f54d51aec9db615191a03dc0b75",
+      "width": 545,
+      "height": 800
+    },
+    {
+      "path": "/storyhub/ush9/wwii1944/assets/person-mcauliffe.webp",
+      "assetId": "person-mcauliffe",
+      "bytes": 58204,
+      "sha256": "1473df7906f6450711f9769ea3d797916401da66b5fbdaf4bdfdfa0d7adebe30",
+      "width": 806,
+      "height": 1000
+    }
+  ],
+  "totalBytes": 6059657,
+  "sealedAt": "2026-12-09"
+}
