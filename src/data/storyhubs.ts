@@ -25,6 +25,7 @@ export interface StoryHub {
 }
 
 export const storyHubs: StoryHub[] = [
+  {"slug": "ush9-wwii-1942-turning-tides", "href": "/hubs/ush9-wwii-1942-turning-tides.html", "title": "1942: Turning Tides", "course": "us history 9", "unit": "world war ii", "period": "1942", "status": "interactive lesson", "question": "How did the course of the war begin to change in 1942, and what did that change cost?", "blurb": "Investigate Midway, Guadalcanal, Stalingrad, North Africa, wartime mobilization and civil rights through historical evidence.", "cover": "/storyhub/ush9/wwii1942/assets/midway-battle.webp", "coverAlt": "Archival photograph of the Battle of Midway, June 1942", "topics": ["world war ii", "midway", "stalingrad", "el alamein", "navajo code talkers", "home front", "japanese american incarceration", "wannsee conference"], "inside": ["Ten chapters and 17 reviewed archival photographs", "Timeline, comparative exhibits, code room and mobilization model", "Five assessment activities with 12 responses and shared GrantDesk Turn In"]},
 
   {
     "slug": "ush9-wwii-1944-great-crusade",
