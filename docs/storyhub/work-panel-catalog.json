@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 84,
+  "catalogueCount": 85,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -414,6 +414,11 @@
     },
     {
       "hub": "ush9-wwii-1939.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1941-infamy.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
