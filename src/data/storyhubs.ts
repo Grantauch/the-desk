@@ -25,6 +25,7 @@ export interface StoryHub {
 }
 
 export const storyHubs: StoryHub[] = [
+  {"slug": "ush9-1938-the-storm-gathers", "href": "/storyhub/curriculum-redo/1938-the-storm-gathers/", "title": "1938: The Storm Gathers", "course": "us history", "unit": "world war ii", "period": "1938", "status": "60-minute interactive documentary", "question": "Why did concessions fail to stop Nazi expansion in 1938?", "blurb": "Follow the Anschluss, Munich, the November pogrom and the Kindertransport through authentic archival photographs and interactive exhibits. Compare historical evidence and defend a decision.", "cover": "/storyhub/curriculum-redo/1938-the-storm-gathers/assets/munich-leaders.jpg", "coverAlt": "Historical photograph of the delegations at the Munich Conference in September 1938", "coverArchive": {"width": 800, "height": 548, "credit": "Bundesarchiv, Bild 183-R69173 / CC BY-SA 3.0 DE. Unmodified archive scan.", "record": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69173%2C_M%C3%BCnchener_Abkommen%2C_Staatschefs.jpg", "scan": "/storyhub/curriculum-redo/1938-the-storm-gathers/assets/munich-leaders.jpg"}, "topics": ["world war ii", "appeasement", "anschluss", "munich agreement", "kristallnacht", "kindertransport"], "inside": ["Seven chapters and nineteen historical image plates", "Eight interactive evidence activities and five assessed assignments", "GrantDesk HallPass PIN sign-in, autosave and Turn In"]},
 
   {
     "slug": "ush9-wwii-1944-great-crusade",
