@@ -22,7 +22,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { classroom, PEOPLE, TEACHER, TEACHER_CONTRACT, setNoSchoolDays } = require('./lib/hall-pass-fixtures.cjs');
+const { classroom, PEOPLE, TEACHER, TEACHER_CONTRACT, setNoSchoolDays, setSchoolDays } = require('./lib/hall-pass-fixtures.cjs');
 
 /* ------------------------------------------------------------------ runner -- */
 
@@ -1045,13 +1045,162 @@ test('a streak is flagged at risk on a school day before the student checks in',
 });
 
 test('a missed school day does break the streak', () => {
-  // Tue Sep 8, nothing on Wed Sep 9, back on Thu Sep 10. All three are school days.
+  // Tue Sep 8, nothing from Ada on Wed Sep 9 while a classmate checks in, back on Thu Sep 10.
   const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
   c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-09T11:30:00Z'));
+  c.checkIn(PEOPLE.alan, 'Period 1');
   c.harness.clock.set(new Date('2026-09-10T11:30:00Z'));
   const thursday = c.checkIn(PEOPLE.ada, 'Period 1');
   assert.equal(thursday.state.streak.current, 1, 'a skipped school day must reset the streak');
   assert.equal(thursday.state.streak.best, 1);
+});
+
+test('a school day the class never ran check-in holds every streak in that class', () => {
+  // Nobody in Period 1 checks in on Wed Sep 9 (a sub day or an assembly). That is not a student miss.
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-10T11:30:00Z'));
+  const thursday = c.checkIn(PEOPLE.ada, 'Period 1');
+  assert.equal(thursday.state.streak.current, 2, 'a day the class did not meet must not break the streak');
+  assert.equal(thursday.state.streak.trail.find((day) => day.d === '2026-09-09').s, 'O');
+});
+
+test('a class-wide skip in one class does not protect a miss in another class', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z'), memberships: [
+    [PEOPLE.ada, 'Period 1'], [PEOPLE.alan, 'Period 1'], [PEOPLE.grace, 'Period 3'],
+  ] });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-09T14:10:00Z')); // Period 3 meets; Period 1 never ran check-in
+  c.checkIn(PEOPLE.grace, 'Period 3');
+  c.harness.clock.set(new Date('2026-09-10T11:30:00Z'));
+  assert.equal(c.checkIn(PEOPLE.ada, 'Period 1').state.streak.current, 2,
+    'another class meeting that day must not count against Period 1');
+});
+
+test('an unreviewed late sign-in holds the streak instead of ending it', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-09T11:30:00Z'));
+  c.checkIn(PEOPLE.alan, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-09T11:50:00Z')); // after the on-time window, class still meeting
+  const late = c.checkIn(PEOPLE.ada, 'Period 1');
+  assert.equal(String(c.checkIns().find((row) => String(row['Student Email']) === PEOPLE.ada.email && String(row.Date) === '2026-09-09').Status), 'LATE_PENDING');
+  assert.equal(late.state.streak.current, 1, 'a late day adds nothing until the teacher awards the point');
+  assert.equal(late.state.streak.heldToday, true);
+  c.harness.clock.set(new Date('2026-09-10T11:30:00Z'));
+  assert.equal(c.checkIn(PEOPLE.ada, 'Period 1').state.streak.current, 2,
+    'being present but late must never erase the streak');
+});
+
+test('a teacher-marked absence holds the streak', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-09T11:30:00Z'));
+  c.checkIn(PEOPLE.alan, 'Period 1');
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('teacherMarkStudentAbsent', c.key(PEOPLE.ada, 'Period 1'), TEACHER_CONTRACT);
+  c.harness.clock.set(new Date('2026-09-10T11:30:00Z'));
+  assert.equal(c.checkIn(PEOPLE.ada, 'Period 1').state.streak.current, 2);
+});
+
+test('five straight days earn a shield that covers one missed day', () => {
+  // Tue Sep 8 to Mon Sep 14 is five school days. Ada misses Tue Sep 15 while Alan checks in.
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  let state;
+  for (const day of ['08', '09', '10', '11', '14']) {
+    c.harness.clock.set(new Date(`2026-09-${day}T11:30:00Z`));
+    state = c.checkIn(PEOPLE.ada, 'Period 1').state;
+  }
+  assert.equal(state.streak.current, 5);
+  assert.equal(state.streak.shields, 1, 'the fifth day earns a shield');
+  c.harness.clock.set(new Date('2026-09-15T11:30:00Z'));
+  c.checkIn(PEOPLE.alan, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-16T11:30:00Z'));
+  state = c.checkIn(PEOPLE.ada, 'Period 1').state;
+  assert.equal(state.streak.current, 6, 'the shield keeps the streak alive through the miss');
+  assert.equal(state.streak.shields, 0, 'the shield is spent');
+  assert.equal(state.streak.shieldsUsed, 1);
+  assert.equal(state.streak.trail.find((day) => day.d === '2026-09-15').s, 'S');
+  // A second miss with no shield left ends the streak.
+  c.harness.clock.set(new Date('2026-09-17T11:30:00Z'));
+  c.checkIn(PEOPLE.alan, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-18T11:30:00Z'));
+  state = c.checkIn(PEOPLE.ada, 'Period 1').state;
+  assert.equal(state.streak.current, 1);
+  assert.equal(state.streak.best, 6);
+});
+
+test('at most two shields are banked', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  setSchoolDays(c.harness, []);
+  let state;
+  let date = new Date('2026-09-08T11:30:00Z');
+  let counted = 0;
+  while (counted < 16) {
+    c.harness.clock.set(date);
+    c.harness.newRequest();
+    const day = date.getUTCDay();
+    if (day !== 0 && day !== 6 && !['2026-09-07'].includes(date.toISOString().slice(0, 10))) {
+      state = c.checkIn(PEOPLE.ada, 'Period 1').state;
+      counted += 1;
+    }
+    date = new Date(date.getTime() + 86400000);
+  }
+  assert.equal(state.streak.current, 16);
+  assert.equal(state.streak.shields, 2, 'fifteen days earn three shields but only two can be held');
+});
+
+test('a check-in still waiting in the inbox already counts on screen', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-09T11:30:00Z'));
+  c.harness.newRequest();
+  const student = c.harness.call('getStudentByKey_', c.key(PEOPLE.ada, 'Period 1'));
+  const pendingEntry = { checkInId: 'pending-ada', dateKey: '2026-09-09', checkInTime: new Date('2026-09-09T11:30:00Z'),
+    studentEmail: PEOPLE.ada.email, studentName: PEOPLE.ada.name, classPeriod: 'Period 1', studentKey: student.key,
+    method: 'pin', point: 1, status: 'CHECKED_IN' };
+  const summary = c.harness.call('readCheckInSummaryMap_').get(student.key);
+  const withInbox = c.harness.call('summaryWithStreakEntry_', summary, pendingEntry);
+  const streak = c.harness.call('streakFromCheckInSummary_', withInbox, '2026-09-09');
+  assert.equal(streak.current, 2);
+  assert.equal(streak.previous, 1, 'the screen can count up from yesterday');
+  assert.equal(streak.checkedInToday, true);
+});
+
+test('changing the streak rules rebuilds old summaries from the untouched log', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  c.harness.clock.set(new Date('2026-09-10T11:30:00Z'));
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  const key = c.key(PEOPLE.ada, 'Period 1');
+  const summaryKey = c.harness.call('checkInSummaryPropertyKey_', key);
+  // Simulate the old release: a v1 summary that had reset to 1 and an older index fingerprint.
+  c.harness.properties.setProperty(summaryKey, JSON.stringify({ v: 1, studentKey: key, current: 1, best: 1, lastCountedDate: '2026-09-10' }));
+  c.harness.properties.setProperty('CHECKIN_INDEX_SCHEMA', 'old-release-fingerprint');
+  c.harness.newRequest();
+  const state = c.harness.call('getCheckInState_', c.harness.call('getStudentByKey_', key), '', 'pin');
+  assert.equal(state.streak.current, 2, 'the class-skipped Wednesday no longer breaks the restored streak');
+  const rebuilt = JSON.parse(c.harness.properties.getProperty(summaryKey));
+  assert.equal(rebuilt.v, 2);
+  assert.ok(rebuilt.days.startsWith('2026-09-08|'));
+});
+
+test('the packed day record round-trips a full school year', () => {
+  const c = classroom();
+  const days = new Map();
+  let date = new Date('2026-08-25T12:00:00Z');
+  const codes = ['C', 'H', 'A', 'C', 'C'];
+  let index = 0;
+  while (date <= new Date('2027-06-08T12:00:00Z')) {
+    if (date.getUTCDay() !== 0 && date.getUTCDay() !== 6) days.set(date.toISOString().slice(0, 10), codes[index++ % codes.length]);
+    date = new Date(date.getTime() + 86400000);
+  }
+  const packed = c.harness.call('encodeStreakDays_', days);
+  assert.ok(packed.length < 120, `a year must pack small, got ${packed.length}`);
+  const decoded = c.harness.call('decodeStreakDays_', packed);
+  assert.deepEqual(JSON.parse(JSON.stringify([...decoded.entries()].sort())), JSON.parse(JSON.stringify([...days.entries()].sort())));
 });
 
 test('a reduced day still counts as a school day', () => {
