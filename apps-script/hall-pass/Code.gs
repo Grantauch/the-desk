@@ -40,6 +40,11 @@ const GD_CLEANUP_TRIGGER_ID_PROPERTY = 'DAILY_CLEANUP_TRIGGER_ID';
 const GD_BACKGROUND_TRIGGER_AUDIT_PROPERTY = 'BACKGROUND_TRIGGER_AUDIT_AT';
 const GD_BACKGROUND_TRIGGER_AUDIT_MS = 60 * 60 * 1000;
 const GD_CHECKIN_SUMMARY_PREFIX = 'checkin-summary:';
+// Streak rules version. Changing it rebuilds every student's summary from the
+// untouched Daily Check-ins log, which is how lost streaks are restored.
+const GD_STREAK_RULES_VERSION = 'streak-v2-2026-12-10';
+const GD_STREAK_SHIELD_EVERY = 5;
+const GD_STREAK_SHIELD_MAX = 2;
 const GD_CHECKLING_PREFIX = 'checkling-v1:';
 const GD_CHECKLING_STAGES = [
   {label:'Hatchling', min:0, scale:0.82, habitat:'meadow', home:'Morning meadow', keepsake:'First hello', symbol:'✦'},
@@ -1579,26 +1584,29 @@ function getCheckInState_(student,pinToken,method) {
   const checkIn=todayCheckIns.find((entry)=>entry.studentKey===student.key&&checkInStatusIsRecorded_(entry.status));
   const absence=todayCheckIns.find((entry)=>entry.studentKey===student.key&&entry.status==='ABSENT');
   const sessionEligibility=studentActionEligibility_(student,GD_STUDENT_ACTIONS.CHECKIN);
-  const summary=readCheckInSummaryMap_().get(student.key)||emptyCheckInSummary_(student.key);
+  const summaryMap=readCheckInSummaryMap_();
+  // A check-in still waiting in the durable inbox already counts on screen.
+  const summary=checkIn?summaryWithStreakEntry_(summaryMap.get(student.key),checkIn):(summaryMap.get(student.key)||emptyCheckInSummary_(student.key));
+  const streak=streakFromCheckInSummary_(summary,todayKey,null,classMeetingDaysFromSummaries_(summaryMap,todayCheckIns));
   return {ok:true,mode:'checkin',recognized:true,appTitle:'Daily Check-in',student:{key:student.key,name:student.name,classPeriod:student.classPeriod},
     pinToken:pinToken||'',method,dateKey:todayKey,pointValue:numberSetting_(settings,'CHECKIN_POINT_VALUE',1),checkedIn:Boolean(checkIn),
     lateCheckIn:Boolean(checkIn&&checkInStatusIsLate_(checkIn.status)),lateReviewStatus:checkIn&&checkInStatusIsLate_(checkIn.status)?checkIn.status:'',
     attendanceLocked:Boolean(absence&&!checkIn&&!sessionEligibility.late),priorAbsence:Boolean(absence&&!checkIn),sessionEligibility,
-    checkIn:checkIn?clientCheckIn_(checkIn):null,streak:streakFromCheckInSummary_(summary,todayKey),
-    checkling:getChecklingState_(student,summary,checkIn,todayKey),serverNow:new Date().toISOString()};
+    checkIn:checkIn?clientCheckIn_(checkIn):null,streak,
+    checkling:getChecklingState_(student,summary,checkIn,todayKey,streak),serverNow:new Date().toISOString()};
 }
 
 /** Optional companion preferences only. Attendance remains the sole authority
  * for points, dates and streaks; the pet never writes an attendance event.
  * No new workbook columns or migration, no browser-local student profile.
  */
-function getChecklingState_(student, summary, checkIn, todayKey) {
+function getChecklingState_(student, summary, checkIn, todayKey, officialStreak) {
   try {
     const raw = PropertiesService.getScriptProperties().getProperty(GD_CHECKLING_PREFIX + student.key);
     let saved = null;
     try { saved = raw ? JSON.parse(raw) : null; } catch (error) { /* allow the student to choose again */ }
     const species = ['mochi', 'bolt', 'zee', 'ember'];
-    const streak = streakFromCheckInSummary_(summary, todayKey);
+    const streak = officialStreak || streakFromCheckInSummary_(summary, todayKey);
     const best = Math.max(0, Number(streak.best) || 0);
     const stages = GD_CHECKLING_STAGES;
     const stage = stages.filter((entry) => best >= entry.min).pop();
@@ -4743,6 +4751,7 @@ function getTeacherState_(options) {
   const todayKey = dateKey_(new Date());
   const todayEntries = readCheckInsForDateIncludingPending_(todayKey);
   const summaryMap = readCheckInSummaryMap_();
+  const classDaysToday = classMeetingDaysFromSummaries_(summaryMap, todayEntries);
   const googleVerified = new Set([...summaryMap.values()].filter((summary) => summary.googleVerified).map((summary) => summary.studentEmail));
   const checkInsToday = todayEntries.filter((checkIn) => checkInStatusIsRecorded_(checkIn.status)).sort((a, b) => a.checkInTime - b.checkInTime);
   const lateCheckInsToday = checkInsToday.filter((checkIn) => checkInStatusIsLate_(checkIn.status));
@@ -4813,11 +4822,11 @@ function getTeacherState_(options) {
     classNames,
     checkInsToday: checkInsToday.map((checkIn) => ({
       ...clientCheckIn_(checkIn),
-      streak: streakFromCheckInSummary_(summaryMap.get(checkIn.studentKey), todayKey),
+      streak: streakFromCheckInSummary_(summaryWithStreakEntry_(summaryMap.get(checkIn.studentKey), checkIn), todayKey, null, classDaysToday),
     })),
     lateCheckInsToday: lateCheckInsToday.map((checkIn) => ({
       ...clientCheckIn_(checkIn),
-      streak: streakFromCheckInSummary_(summaryMap.get(checkIn.studentKey), todayKey),
+      streak: streakFromCheckInSummary_(summaryWithStreakEntry_(summaryMap.get(checkIn.studentKey), checkIn), todayKey, null, classDaysToday),
     })),
     pendingLateCheckIns: pendingLateCheckIns.map(clientCheckIn_),
     absentToday: absencesToday.map(clientCheckIn_),
@@ -4839,55 +4848,40 @@ function teacherPinEmailStatus(clientContract) {
 
 /* -------------------------------------------------------------- streaks ---- */
 
-/** One pass over attendance using the official district school-day calendar. */
-function buildStreakIndex_(checkIns, calendarValue) {
+/**
+ * One pass over attendance using the official district school-day calendar and
+ * the same rule engine as the live index. With classAware, a date nobody in a
+ * class checked in holds that class's streaks instead of breaking them.
+ */
+function buildStreakIndex_(checkIns, calendarValue, classAware) {
   const calendar = calendarValue || getSchoolCalendarIndex_();
   const byStudent = new Map();
+  const classDays = new Map();
   checkIns.forEach((entry) => {
-    if (!checkInStatusCountsForStreak_(entry.status)) return;
     if (!isSchoolDayKey_(entry.dateKey, calendar)) return;
-    if (!byStudent.has(entry.studentKey)) byStudent.set(entry.studentKey, new Set());
-    byStudent.get(entry.studentKey).add(entry.dateKey);
+    const code = streakDayCode_(entry.status);
+    if (!code) return;
+    if (!byStudent.has(entry.studentKey)) byStudent.set(entry.studentKey, new Map());
+    mergeStreakDay_(byStudent.get(entry.studentKey), entry.dateKey, code);
+    if (code === 'C' || code === 'H') {
+      const classKey = streakClassKey_(entry.studentKey);
+      if (!classDays.has(classKey)) classDays.set(classKey, new Set());
+      classDays.get(classKey).add(entry.dateKey);
+    }
   });
   return {
     streakFor(studentKey, todayKey) {
-      const daySet = byStudent.get(studentKey) || new Set();
-      return computeStreak_(daySet, todayKey, calendar);
+      const days = byStudent.get(studentKey) || new Map();
+      return computeStreakFromDays_(days, classAware ? (classDays.get(streakClassKey_(studentKey)) || new Set()) : null, todayKey, calendar);
     },
   };
 }
 
+/** Counted dates only, strict: kept for callers that hold a plain Set of dates. */
 function computeStreak_(daySet, todayKey, calendarValue) {
-  const calendar = calendarValue || getSchoolCalendarIndex_();
-  const checkedInToday = daySet.has(todayKey);
-  const todayIsSchoolDay = isSchoolDayKey_(todayKey, calendar);
-  const targetKey = checkedInToday && todayIsSchoolDay ? todayKey : previousSchoolDayKey_(todayKey, calendar);
-
-  let current = 0;
-  let cursor = targetKey;
-  while (daySet.has(cursor)) {
-    current += 1;
-    cursor = previousSchoolDayKey_(cursor, calendar);
-  }
-
-  const days = [...daySet].filter((key) => isSchoolDayKey_(key, calendar)).sort();
-  let best = 0;
-  let run = 0;
-  let previous = '';
-  days.forEach((key) => {
-    run = previous && nextSchoolDayKey_(previous, calendar) === key ? run + 1 : 1;
-    best = Math.max(best, run);
-    previous = key;
-  });
-
-  return {
-    current,
-    best: Math.max(best, current),
-    checkedInToday,
-    weekendProtected: !todayIsSchoolDay,
-    nonSchoolDayProtected: !todayIsSchoolDay,
-    atRiskToday: todayIsSchoolDay && !checkedInToday && current > 0,
-  };
+  const days = new Map();
+  daySet.forEach((key) => days.set(key, 'C'));
+  return computeStreakFromDays_(days, null, todayKey, calendarValue);
 }
 
 function isWeekdayKey_(key) {
@@ -5183,17 +5177,189 @@ function checkInSummaryPropertyKey_(studentKey) { return GD_CHECKIN_SUMMARY_PREF
 function lateReviewPropertyKey_(checkInId) { return GD_LATE_REVIEW_PREFIX + String(checkInId || ''); }
 
 function emptyCheckInSummary_(studentKey) {
-  return { v:1, studentKey:String(studentKey||''), studentEmail:'', studentName:'', classPeriod:'',
-    current:0, best:0, lastCountedDate:'', googleVerified:false };
+  return { v:2, studentKey:String(studentKey||''), studentEmail:'', studentName:'', classPeriod:'',
+    current:0, best:0, lastCountedDate:'', googleVerified:false, days:'' };
 }
 
 function parseCheckInSummary_(studentKey, raw) {
   try {
     const parsed=JSON.parse(String(raw||''));
-    if(!parsed || parsed.v!==1 || String(parsed.studentKey||'')!==String(studentKey||'')) return null;
+    if(!parsed || parsed.v!==2 || String(parsed.studentKey||'')!==String(studentKey||'')) return null;
     return {...emptyCheckInSummary_(studentKey),...parsed,current:Math.max(0,Number(parsed.current||0)),
-      best:Math.max(0,Number(parsed.best||0)),googleVerified:Boolean(parsed.googleVerified)};
+      best:Math.max(0,Number(parsed.best||0)),googleVerified:Boolean(parsed.googleVerified),days:String(parsed.days||'')};
   } catch(error){ return null; }
+}
+
+/* ------------------------------------------------- streak day record ---- */
+/*
+ * Each summary keeps a compact record of the student's own attendance codes so
+ * the streak can be recomputed from facts at read time instead of trusting a
+ * stored counter. Format: "<first date>|<packed>", three calendar days per
+ * character, two bits a day: 0 nothing, 1 teacher-marked absent, 2 late sign-in
+ * without an awarded point, 3 counted check-in. About 100 characters covers a
+ * whole school year, so the Script Properties store stays small.
+ */
+const GD_STREAK_PACK_ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+const GD_STREAK_CODE_VALUE = { A:1, H:2, C:3 };
+const GD_STREAK_VALUE_CODE = ['', 'A', 'H', 'C'];
+
+function streakDayCode_(statusValue) {
+  const status = String(statusValue || '').trim().toUpperCase();
+  if (status === 'CHECKED_IN' || status === 'LATE_APPROVED') return 'C';
+  if (status === 'LATE_PENDING' || status === 'LATE_NO_POINT') return 'H';
+  if (status === 'ABSENT') return 'A';
+  return '';
+}
+
+function streakDayNumber_(key) {
+  const date = dateFromKey_(key);
+  return isNaN(date) ? NaN : Math.floor(date.getTime() / 86400000);
+}
+
+function streakKeyFromDayNumber_(dayNumber) {
+  return utcDateKey_(new Date(dayNumber * 86400000 + 43200000));
+}
+
+function decodeStreakDays_(text) {
+  const days = new Map();
+  const parts = String(text || '').split('|');
+  if (parts.length !== 2) return days;
+  const base = streakDayNumber_(parts[0]);
+  if (!Number.isFinite(base)) return days;
+  for (let index = 0; index < parts[1].length; index += 1) {
+    const value = GD_STREAK_PACK_ALPHABET.indexOf(parts[1].charAt(index));
+    if (value <= 0) continue;
+    for (let slot = 0; slot < 3; slot += 1) {
+      const code = GD_STREAK_VALUE_CODE[(value >> (slot * 2)) & 3];
+      if (code) days.set(streakKeyFromDayNumber_(base + index * 3 + slot), code);
+    }
+  }
+  return days;
+}
+
+function encodeStreakDays_(days) {
+  const entries = [...days.entries()]
+    .filter(([key, code]) => GD_STREAK_CODE_VALUE[code] && Number.isFinite(streakDayNumber_(key)))
+    .sort((a, b) => a[0].localeCompare(b[0]));
+  if (!entries.length) return '';
+  const base = streakDayNumber_(entries[0][0]);
+  const values = [];
+  entries.forEach(([key, code]) => {
+    const offset = streakDayNumber_(key) - base;
+    const cell = Math.floor(offset / 3);
+    while (values.length <= cell) values.push(0);
+    values[cell] |= GD_STREAK_CODE_VALUE[code] << ((offset % 3) * 2);
+  });
+  return `${entries[0][0]}|${values.map((value) => GD_STREAK_PACK_ALPHABET.charAt(value)).join('')}`;
+}
+
+/** Keep the strongest fact for a date: counted beats late-held beats absent. */
+function mergeStreakDay_(days, dateKey, code) {
+  if (!code || !dateKey) return days;
+  const existing = days.get(dateKey) || '';
+  if ((GD_STREAK_CODE_VALUE[code] || 0) > (GD_STREAK_CODE_VALUE[existing] || 0)) days.set(dateKey, code);
+  return days;
+}
+
+/** A copy of a summary that also carries one more attendance fact (used for an inbox entry not yet written). */
+function summaryWithStreakEntry_(summary, entry) {
+  const base = summary || emptyCheckInSummary_(entry && entry.studentKey);
+  const code = streakDayCode_(entry && entry.status);
+  if (!code || !entry.dateKey) return base;
+  const days = mergeStreakDay_(decodeStreakDays_(base.days), entry.dateKey, code);
+  return {...base, days: encodeStreakDays_(days)};
+}
+
+function streakClassKey_(studentKey) {
+  const text = String(studentKey || '');
+  const at = text.indexOf('::');
+  return at < 0 ? '' : text.slice(at + 2);
+}
+
+/**
+ * The dates each class actually ran Daily Check-In, taken from every student's
+ * record. A date nobody in a class signed in for (sub day, assembly, testing,
+ * an unlisted closure) is not held against anyone in that class.
+ */
+function classMeetingDaysFromSummaries_(summaryMap, extraEntries) {
+  const byClass = new Map();
+  const add = (studentKey, dateKey, code) => {
+    if (code !== 'C' && code !== 'H') return;
+    const classKey = streakClassKey_(studentKey);
+    if (!classKey) return;
+    if (!byClass.has(classKey)) byClass.set(classKey, new Set());
+    byClass.get(classKey).add(dateKey);
+  };
+  (summaryMap ? [...summaryMap.values()] : []).forEach((summary) => {
+    decodeStreakDays_(summary.days).forEach((code, dateKey) => add(summary.studentKey, dateKey, code));
+  });
+  (extraEntries || []).forEach((entry) => add(entry.studentKey, entry.dateKey, streakDayCode_(entry.status)));
+  return byClass;
+}
+
+/**
+ * The one streak rule. Walk the student's school days in order:
+ * - a counted check-in grows the streak, and every GD_STREAK_SHIELD_EVERY days
+ *   earns a shield (up to GD_STREAK_SHIELD_MAX);
+ * - a late sign-in still waiting for (or denied) a point, or a teacher-marked
+ *   absence, holds the streak where it is;
+ * - a school day the class never ran check-in holds it too;
+ * - any other missed school day spends a shield, or ends the streak.
+ * Today is never judged until it is over.
+ */
+function computeStreakFromDays_(days, classDays, todayKey, calendarValue) {
+  const calendar = calendarValue || getSchoolCalendarIndex_();
+  const todayIsSchoolDay = isSchoolDayKey_(todayKey, calendar);
+  const todayCode = todayIsSchoolDay ? (days.get(todayKey) || '') : '';
+  const result = {
+    current: 0, best: 0, previous: 0, checkedInToday: todayCode === 'C', heldToday: todayCode === 'H',
+    weekendProtected: !todayIsSchoolDay, nonSchoolDayProtected: !todayIsSchoolDay, atRiskToday: false,
+    shields: 0, shieldMax: GD_STREAK_SHIELD_MAX, shieldEvery: GD_STREAK_SHIELD_EVERY, shieldsUsed: 0,
+    protectedDays: 0, nextShieldIn: GD_STREAK_SHIELD_EVERY, trail: [], rules: GD_STREAK_RULES_VERSION,
+  };
+  const firstKey = [...days.keys()].filter((key) => key <= todayKey && isSchoolDayKey_(key, calendar)).sort()[0];
+  if (!firstKey) return result;
+  let run = 0, best = 0, shields = 0;
+  const trail = [];
+  for (let cursor = firstKey, guard = 0; cursor && cursor <= todayKey && guard < 800; guard += 1) {
+    const code = days.get(cursor) || '';
+    if (cursor === todayKey) {
+      result.previous = run;
+      if (code === 'C') { run += 1; if (run % GD_STREAK_SHIELD_EVERY === 0 && shields < GD_STREAK_SHIELD_MAX) shields += 1; trail.push({ d: cursor, s: 'C' }); }
+      else if (code === 'H') trail.push({ d: cursor, s: 'H' });
+      break;
+    }
+    if (code === 'C') {
+      run += 1;
+      if (run % GD_STREAK_SHIELD_EVERY === 0 && shields < GD_STREAK_SHIELD_MAX) shields += 1;
+      trail.push({ d: cursor, s: 'C' });
+    } else if (code === 'H' || code === 'A') {
+      if (run > 0) result.protectedDays += 1;
+      trail.push({ d: cursor, s: 'H' });
+    } else if (classDays && !classDays.has(cursor)) {
+      if (run > 0) result.protectedDays += 1;
+      trail.push({ d: cursor, s: 'O' });
+    } else if (run > 0 && shields > 0) {
+      shields -= 1;
+      result.shieldsUsed += 1;
+      trail.push({ d: cursor, s: 'S' });
+    } else {
+      run = 0;
+      shields = 0;
+      trail.push({ d: cursor, s: 'X' });
+    }
+    best = Math.max(best, run);
+    cursor = nextSchoolDayKey_(cursor, calendar);
+  }
+  best = Math.max(best, run);
+  result.current = run;
+  result.best = best;
+  if (todayCode !== 'C') result.previous = run;
+  result.shields = shields;
+  result.nextShieldIn = shields >= GD_STREAK_SHIELD_MAX ? 0 : GD_STREAK_SHIELD_EVERY - (run % GD_STREAK_SHIELD_EVERY);
+  result.atRiskToday = todayIsSchoolDay && todayCode !== 'C' && todayCode !== 'H' && run > 0;
+  result.trail = trail.slice(-14);
+  return result;
 }
 
 function writeCheckInSummary_(summary) {
@@ -5226,6 +5392,9 @@ function buildCheckInSummaryForEntries_(studentKey, entries, calendarValue) {
   }
   const days=[...new Set(ordered.filter((entry)=>checkInStatusCountsForStreak_(entry.status)&&isSchoolDayKey_(entry.dateKey,calendar))
     .map((entry)=>entry.dateKey))].sort();
+  const record=new Map();
+  ordered.forEach((entry)=>{ if(isSchoolDayKey_(entry.dateKey,calendar)) mergeStreakDay_(record,entry.dateKey,streakDayCode_(entry.status)); });
+  summary.days=encodeStreakDays_(record);
   let previous='',run=0;
   days.forEach((key)=>{ run=previous&&nextSchoolDayKey_(previous,calendar)===key?run+1:1; summary.best=Math.max(summary.best,run); previous=key; });
   if(days.length){
@@ -5247,6 +5416,7 @@ function checkInOperationalIndexVersion_() {
   ]);
   const payload = JSON.stringify([
     GD_SCHEMA_VERSION,
+    GD_STREAK_RULES_VERSION,
     String(calendar.startKey || ''),
     String(calendar.endKey || ''),
     activeKeys,
@@ -5319,6 +5489,7 @@ function updateCheckInOperationalIndex_(entry) {
   summary.studentEmail=entry.studentEmail||summary.studentEmail; summary.studentName=entry.studentName||summary.studentName;
   summary.classPeriod=entry.classPeriod||summary.classPeriod;
   if(String(entry.method||'').toLowerCase()==='google') summary.googleVerified=true;
+  if(streakDayCode_(entry.status)) summary.days=summaryWithStreakEntry_(summary,entry).days;
   const normalizedStatus = String(entry.status || '').toUpperCase();
   if (normalizedStatus === 'LATE_APPROVED' || normalizedStatus === 'LATE_NO_POINT') {
     rebuildCheckInSummaryForStudent_(entry.studentKey);
@@ -5347,8 +5518,16 @@ function readCheckInSummaryMap_() {
   }); return map;
 }
 
-function streakFromCheckInSummary_(summaryValue,todayKey,calendarValue) {
+/**
+ * classDaysValue: the Map from classMeetingDaysFromSummaries_. When it is
+ * missing, the class-did-not-meet hold is not applied (strict counting).
+ */
+function streakFromCheckInSummary_(summaryValue,todayKey,calendarValue,classDaysValue) {
   const calendar=calendarValue||getSchoolCalendarIndex_(); const summary=summaryValue||emptyCheckInSummary_('');
+  if(summary.v===2||(typeof summary.days==='string'&&summary.days)){
+    const classDays=classDaysValue instanceof Map?(classDaysValue.get(streakClassKey_(summary.studentKey))||new Set()):null;
+    return computeStreakFromDays_(decodeStreakDays_(summary.days),classDays,todayKey,calendar);
+  }
   const todayIsSchoolDay=isSchoolDayKey_(todayKey,calendar); const checkedInToday=Boolean(summary.lastCountedDate===todayKey);
   let current=Number(summary.current||0);
   if(todayIsSchoolDay&&!checkedInToday&&summary.lastCountedDate){
@@ -6810,6 +6989,9 @@ function dailyCleanup(event) {
     expirePreviousDayPasses_();
     const snapshot=getPassSnapshot_(); reapExpiredQueue_(snapshot.expiredQueue);
     purgeOldPasses_(); purgeOldQueue_(); purgeExpiredActionProofs_();
+    // Rebuild the streak index overnight after a release or roster change, so the
+    // first students of the day never wait on it.
+    try{gdClearMemo_();ensureCheckInOperationalIndex_();}catch(error){ /* the next read retries */ }
     PropertiesService.getScriptProperties().setProperty('LAST_PURGE',dateKey_(new Date()));
   });
 }

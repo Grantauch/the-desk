@@ -25,10 +25,68 @@ export interface StoryHub {
 }
 
 export const storyHubs: StoryHub[] = [
+  {
+    slug: 'ush9-harlem-sound-1',
+    href: '/hubs/ush9-harlem-sound-1.html',
+    title: 'the sound of harlem, part one',
+    course: 'us history 9',
+    unit: 'the 1920s',
+    period: '1910–1925',
+    status: 'interactive lesson · part one of two',
+    question: 'How did the Great Migration and the first blues records give Black Americans a new voice?',
+    blurb: 'Ride the rails north with the Great Migration, march with the Harlem Hellfighters, and hear the first blues records on real recordings from 1920 to 1925 while music notes flock like birds across the page.',
+    cover: '/hubs/harlem-sound/family.webp',
+    coverAlt: 'A family just arrived in Chicago from the rural South, 1922',
+    topics: ['harlem renaissance', 'great migration', 'blues', 'bessie smith', 'mamie smith', 'black swan records'],
+    inside: [
+      'Seven recordings and a 1929 film clip, all in the public domain.',
+      'A migration map, a sorter of migrants\' own answers, a twelve bar blues builder and a blues piano to play.',
+      'Eleven written responses with GrantDesk Turn In.',
+    ],
+  },
+  {
+    slug: 'ush9-harlem-sound-2',
+    href: '/hubs/ush9-harlem-sound-2.html',
+    title: 'the sound of harlem, part two',
+    course: 'us history 9',
+    unit: 'the 1920s',
+    period: '1921–1929',
+    status: 'interactive lesson · part two of two',
+    question: 'How did Harlem\'s musicians and poets change the sound of America?',
+    blurb: 'Stride piano at rent parties, jazz bands growing big enough to swing, a night on Lenox Avenue and the poets who wrote like musicians, with a 1920s beat maker and poems whose words fly in like birds.',
+    cover: '/hubs/harlem-sound/film-stage.webp',
+    coverAlt: 'A jazz orchestra on a nightclub stage in the 1929 film Black and Tan',
+    topics: ['harlem renaissance', 'jazz', 'duke ellington', 'langston hughes', 'savoy ballroom', 'cotton club'],
+    inside: [
+      'Five recordings and a 1929 film clip, all in the public domain.',
+      'Two bands compared, a swing switch, a Harlem night map and a 1920s beat maker.',
+      'Eleven written responses with GrantDesk Turn In.',
+    ],
+  },
+  {"slug":"ush9-wwii-1943","href":"/hubs/ush9-wwii-1943.html","title":"1943: Cracking the Fortress","course":"us history","unit":"world war ii","period":"1943","status":"interactive lesson","edition":"chronicle · archive edition","question":"How did the Allies begin to turn the tide of World War II in 1943?","blurb":"Investigate the war at a turning point through Stalingrad, North Africa, Sicily, the Warsaw Ghetto Uprising, Tuskegee, the home front, the Pacific and Tehran.","cover":"/storyhub/ush9/1943/assets/sicily-ruins.webp","coverAlt":"American troops in damaged Randazzo, Sicily, 1943","topics":["world war ii","1943","stalingrad","sicily","tuskegee airmen","home front","tehran"],"inside":["Ten historical chapters with sixteen locally hosted archival photographs","Interactive world atlas and primary-source exhibits","Five assessment files with GrantDesk account saving and Turn In"]},
   {"slug":"ush9-wwii-1941-infamy","href":"/hubs/ush9-wwii-1941-infamy.html","title":"1941: Infamy","course":"us history","unit":"world war ii","period":"1941–1942","status":"45–60 minute interactive lesson","question":"Was American entry into World War II inevitable?","blurb":"Investigate neutrality, Lend-Lease, Pearl Harbor, the American response, and the consequences of wartime policy through archival photographs and interactive exhibits.","cover":"/storyhub/ush9/1941-infamy/assets/arizona.jpg","coverAlt":"Archival photograph of the wreckage of USS Arizona at Pearl Harbor","topics":["world war ii","1941","pearl harbor","lend-lease","doris miller","atlantic charter","executive order 9066"],"inside":["Twelve chapters and seventeen archival photographs","Interactive evidence collection, primary-source analysis and five field reports","Thirteen written responses with GrantDesk Turn In"]},
   {"slug": "ush9-wwii-1939", "href": "/hubs/ush9-wwii-1939.html", "title": "1939: The World Ignites", "course": "us history", "unit": "world war ii", "period": "1939", "status": "interactive documentary", "question": "Why did the promises of peace fail in 1939?", "blurb": "Ten chapters explore the German–Soviet pact, invasion of Poland, Phoney War, Winter War and American neutrality through archival photographs and interactive evidence.", "cover": "/storyhub/curriculum-redo/1939-the-world-ignites/assets/border.jpg", "coverAlt": "German soldiers at a Polish border barrier, September 1, 1939. A German wartime press photograph.", "coverArchive": {"width": 797, "height": 527, "credit": "Bundesarchiv, Bild 146-1979-056-18A / Hans Sönnke / CC BY-SA 3.0 DE; archive file unmodified.", "record": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-056-18A%2C_Polen%2C_Schlagbaum%2C_deutsche_Soldaten.jpg", "scan": "/storyhub/curriculum-redo/1939-the-world-ignites/assets/border.jpg"}, "topics": ["world war ii", "poland", "winter war", "neutrality", "molotov-ribbentrop pact"], "inside": ["Ten chapters and 16 distinct archival photographs", "Interactive map, document analysis, evidence letter and vocabulary review", "GrantDesk HallPass PIN, autosave, recovery and Turn In"]},
   {"slug": "ush9-wwii-1942-turning-tides", "href": "/hubs/ush9-wwii-1942-turning-tides.html", "title": "1942: Turning Tides", "course": "us history 9", "unit": "world war ii", "period": "1942", "status": "interactive lesson", "question": "How did the course of the war begin to change in 1942, and what did that change cost?", "blurb": "Investigate Midway, Guadalcanal, Stalingrad, North Africa, wartime mobilization and civil rights through historical evidence.", "cover": "/storyhub/ush9/wwii1942/assets/midway-battle.webp", "coverAlt": "Archival photograph of the Battle of Midway, June 1942", "topics": ["world war ii", "midway", "stalingrad", "el alamein", "navajo code talkers", "home front", "japanese american incarceration", "wannsee conference"], "inside": ["Ten chapters and 17 reviewed archival photographs", "Timeline, comparative exhibits, code room and mobilization model", "Five assessment activities with 12 responses and shared GrantDesk Turn In"]},
   {"slug": "ush9-1938-the-storm-gathers", "href": "/storyhub/curriculum-redo/1938-the-storm-gathers/", "title": "1938: The Storm Gathers", "course": "us history", "unit": "world war ii", "period": "1938", "status": "60-minute interactive documentary", "question": "Why did concessions fail to stop Nazi expansion in 1938?", "blurb": "Follow the Anschluss, Munich, the November pogrom and the Kindertransport through authentic archival photographs and interactive exhibits. Compare historical evidence and defend a decision.", "cover": "/storyhub/curriculum-redo/1938-the-storm-gathers/assets/munich-leaders.jpg", "coverAlt": "Historical photograph of the delegations at the Munich Conference in September 1938", "coverArchive": {"width": 800, "height": 548, "credit": "Bundesarchiv, Bild 183-R69173 / CC BY-SA 3.0 DE. Unmodified archive scan.", "record": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69173%2C_M%C3%BCnchener_Abkommen%2C_Staatschefs.jpg", "scan": "/storyhub/curriculum-redo/1938-the-storm-gathers/assets/munich-leaders.jpg"}, "topics": ["world war ii", "appeasement", "anschluss", "munich agreement", "kristallnacht", "kindertransport"], "inside": ["Seven chapters and nineteen historical image plates", "Eight interactive evidence activities and five assessed assignments", "GrantDesk HallPass PIN sign-in, autosave and Turn In"]},
+
+  {
+    slug: 'ush9-the-piece-of-paper',
+    href: '/hubs/ush9-the-piece-of-paper.html',
+    title: 'the piece of paper',
+    course: 'us history 9',
+    unit: 'world war ii',
+    period: '1938–1939',
+    status: 'interactive source',
+    question: 'What was the promise Chamberlain brought home from Munich worth?',
+    blurb: 'Read the declaration Chamberlain waved at Heston Aerodrome, mark the sentence he was counting on, then follow it through five dates to September 1939 as the paper is crushed.',
+    cover: '/storyhub/curriculum-redo/1939-the-world-ignites/assets/heston-nac.jpg',
+    coverAlt: 'Neville Chamberlain at Heston Aerodrome holding up the signed declaration, 30 September 1938',
+    topics: ['world war ii', 'appeasement', 'munich agreement', 'neville chamberlain', 'primary source'],
+    inside: [
+      'The full text of the Anglo-German Declaration of 30 September 1938.',
+      'Five dates from Heston to the declaration of war in September 1939.',
+    ],
+  },
 
   {
     "slug": "ush9-wwii-1944-great-crusade",

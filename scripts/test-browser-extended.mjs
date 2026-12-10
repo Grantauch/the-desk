@@ -188,15 +188,29 @@ async function testLibrary(page, viewport) {
   assert.deepEqual(await visibleTitles(), firstLook.slice(0, pageSize));
 
   const pearlHarbor = library.locator('[data-entry]:visible a[href="/hubs/hh-dont-worry-about-it.html"]');
+  // The catalog grows; an eligible result may be on a later page.
+  // Count it across all visible result pages, not just the first viewport.
+  async function countPearlHarborAcrossPages() {
+    let matches = 0;
+    let pages = 0;
+    do {
+      matches += await pearlHarbor.count();
+      pages++;
+      assert.ok(pages <= storyHubs.length + 1, 'Search pagination terminates');
+      if (!(await next.isVisible()) || await next.isDisabled()) break;
+      await next.click();
+    } while (true);
+    return matches;
+  }
   for (const alias of ['WWI', 'WW1', 'World War I', 'World War One', 'Great War']) {
     await search.fill(`${alias} Pearl Harbor`);
-    assert.equal(await pearlHarbor.count(), 0, `Pearl Harbor does not match ${alias}`);
+    assert.equal(await countPearlHarborAcrossPages(), 0, `Pearl Harbor does not match ${alias}`);
     await search.fill(`${alias} Somme Lochnagar`);
     assert.deepEqual(await visibleTitles(), ['Over the Somme']);
   }
   for (const alias of ['WWII', 'WW2', 'World War II', 'World War Two']) {
     await search.fill(`${alias} Pearl Harbor`);
-    assert.equal(await pearlHarbor.count(), 1, `Pearl Harbor matches ${alias}`);
+    assert.equal(await countPearlHarborAcrossPages(), 1, `Pearl Harbor matches ${alias}`);
     await search.fill(`${alias} Somme Lochnagar`);
     assert.deepEqual(await visibleTitles(), []);
   }

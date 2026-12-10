@@ -108,6 +108,8 @@ test('stage follows the official best school-day streak and survives a missed sc
     c.checkIn(PEOPLE.ada, 'Period 1');
   }
   assert.equal(identify(c).checkling.stage, 'Sprout');
+  c.harness.clock.set(new Date('2026-09-11T11:30:00Z'));
+  c.checkIn(PEOPLE.alan, 'Period 1'); // the class met Friday; Ada missed it
   c.harness.clock.set(new Date('2026-09-14T11:30:00Z'));
   const resumed = c.checkIn(PEOPLE.ada, 'Period 1').state;
   assert.equal(resumed.streak.current, 1);
@@ -203,6 +205,8 @@ test('habitats and keepsakes unlock only from the official best streak', () => {
   assert.equal(saved.checkling.journey.filter(entry => entry.unlocked).length,2);
   assert.equal(c.checkIns().length,3);
   assert.equal(c.checkIns().reduce((sum,row)=>sum+row.Point,0),3);
+  c.harness.clock.set(new Date('2026-09-11T11:30:00Z'));
+  c.checkIn(PEOPLE.alan,'Period 1'); // the class met Friday; Ada missed it
   c.harness.clock.set(new Date('2026-09-14T11:30:00Z'));
   c.checkIn(PEOPLE.ada,'Period 1');
   const afterMiss = identify(c);
