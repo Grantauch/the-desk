@@ -484,6 +484,69 @@
         .kiosk-mode .pin-box .pin-help { grid-column:1 / -1; }
         .kiosk-mode .kiosk-tools { margin:0; }
       }
+
+      /* Streak hearth: the flame grows every counted school day and changes look at each level. */
+      .hearth { --glow:rgba(120,120,140,.35); --f1:#5d6170; --f2:#8f94a3; --f3:#dfe2ea; --flame-size:64px;
+        position:relative; display:grid; grid-template-columns:auto 1fr; gap:6px 20px; align-items:center; padding:20px 22px 18px;
+        border:1px solid rgba(255,255,255,.08); border-radius:18px; overflow:hidden; isolation:isolate; color:#f4efe8;
+        background:radial-gradient(90% 120% at 8% 100%, var(--glow) 0%, transparent 62%), linear-gradient(160deg,#17141d 0%,#211b26 58%,#110e15 100%);
+        box-shadow:0 26px 60px -38px var(--glow); }
+      .hearth[data-tier="1"] { --glow:rgba(249,115,22,.42); --f1:#c2410c; --f2:#f97316; --f3:#fde68a; }
+      .hearth[data-tier="2"] { --glow:rgba(239,68,68,.48); --f1:#b91c1c; --f2:#f97316; --f3:#fef08a; }
+      .hearth[data-tier="3"] { --glow:rgba(244,63,94,.55); --f1:#9f1239; --f2:#f43f5e; --f3:#fdba74; }
+      .hearth[data-tier="4"] { --glow:rgba(217,70,239,.55); --f1:#7e22ce; --f2:#ec4899; --f3:#fed7aa; }
+      .hearth[data-tier="5"] { --glow:rgba(99,102,241,.6); --f1:#1d4ed8; --f2:#8b5cf6; --f3:#e0e7ff; }
+      .hearth[data-tier="6"] { --glow:rgba(34,211,238,.6); --f1:#0e7490; --f2:#22d3ee; --f3:#f0fdff; }
+      .hearth[data-tier="7"] { --glow:rgba(250,204,21,.65); --f1:#a16207; --f2:#facc15; --f3:#fffbeb; }
+      .hearth-flame { position:relative; display:grid; width:calc(var(--flame-size) + 24px); height:calc(var(--flame-size) * 1.3 + 10px); place-items:end center; grid-row:span 3; }
+      .hearth-flame svg { width:var(--flame-size); height:auto; overflow:visible; filter:drop-shadow(0 0 14px var(--glow)) drop-shadow(0 0 34px var(--glow)); transform-origin:50% 100%; }
+      .hearth-flame .fl-outer { transform-origin:50% 100%; animation:hearth-flicker 2.6s ease-in-out infinite; }
+      .hearth-flame .fl-inner { transform-origin:50% 100%; animation:hearth-flicker 1.9s ease-in-out infinite reverse; }
+      .hearth-flame .fl-core { fill:var(--f3); opacity:.9; transform-origin:50% 100%; animation:hearth-flicker 1.4s ease-in-out infinite; }
+      .hearth[data-tier="0"] .hearth-flame .fl-outer, .hearth[data-tier="0"] .hearth-flame .fl-inner, .hearth[data-tier="0"] .hearth-flame .fl-core { animation:none; }
+      .hearth-flame::after { position:absolute; bottom:2px; left:50%; width:calc(var(--flame-size) * .9); height:10px; border-radius:50%; background:radial-gradient(closest-side, var(--glow), transparent); transform:translateX(-50%); content:''; }
+      .hearth-ray { position:absolute; left:50%; bottom:40%; width:2px; height:calc(var(--flame-size) * .95); background:linear-gradient(to top, var(--f3), transparent); opacity:.0; transform-origin:50% 100%; }
+      .hearth[data-tier="6"] .hearth-ray, .hearth[data-tier="7"] .hearth-ray { opacity:.55; animation:hearth-rays 9s linear infinite; }
+      .hearth-ember { position:absolute; bottom:30%; left:50%; width:4px; height:4px; border-radius:50%; background:var(--f3); box-shadow:0 0 6px var(--f2); opacity:0; animation:hearth-rise 2.8s ease-out infinite; }
+      .hearth-count { display:flex; align-items:baseline; gap:10px; }
+      .hearth-number { font:900 clamp(46px, 9vw, 64px)/.9 var(--display); letter-spacing:-.05em; font-variant-numeric:tabular-nums; color:#fff; text-shadow:0 0 22px var(--glow); }
+      .hearth-unit { color:#d8cfc5; font:800 11px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing:.12em; text-transform:uppercase; }
+      .hearth-level { justify-self:start; display:inline-flex; align-items:center; gap:7px; padding:5px 10px; border:1px solid color-mix(in srgb, var(--f2) 55%, transparent); border-radius:999px; background:color-mix(in srgb, var(--f1) 30%, transparent); color:var(--f3); font:800 10px/1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing:.14em; text-transform:uppercase; }
+      .hearth-copy { margin:2px 0 0; color:#e3dbd2; font-size:13.5px; line-height:1.5; }
+      .hearth-meter { grid-column:1 / -1; display:grid; gap:7px; margin-top:12px; }
+      .hearth-bar { height:7px; border-radius:99px; background:rgba(255,255,255,.08); overflow:hidden; }
+      .hearth-bar span { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg, var(--f1), var(--f2), var(--f3)); box-shadow:0 0 12px var(--glow); }
+      .hearth-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 16px; color:#cfc5bb; font-size:12px; }
+      .hearth-shields { display:inline-flex; align-items:center; gap:6px; }
+      .hearth-shield { width:18px; height:20px; }
+      .hearth-shield path { fill:rgba(255,255,255,.1); stroke:rgba(255,255,255,.28); stroke-width:1.5; }
+      .hearth-shield.is-ready path { fill:var(--f2); stroke:var(--f3); filter:drop-shadow(0 0 5px var(--glow)); }
+      .hearth-trail { grid-column:1 / -1; display:flex; gap:5px; margin-top:4px; }
+      .hearth-day { flex:1 1 0; min-width:10px; max-width:34px; height:9px; border-radius:3px; background:rgba(255,255,255,.07); }
+      .hearth-day.is-c { background:linear-gradient(180deg, var(--f3), var(--f2)); box-shadow:0 0 8px var(--glow); }
+      .hearth-day.is-h { background:transparent; box-shadow:inset 0 0 0 1.5px var(--f2); }
+      .hearth-day.is-o { background:repeating-linear-gradient(135deg, rgba(255,255,255,.14) 0 3px, transparent 3px 6px); }
+      .hearth-day.is-s { background:transparent; box-shadow:inset 0 0 0 1.5px #93c5fd; }
+      .hearth-day.is-x { background:rgba(255,255,255,.04); }
+      .hearth-legend { grid-column:1 / -1; margin:0; color:#a99f95; font-size:11px; line-height:1.4; }
+      .hearth-burst { position:absolute; inset:0; pointer-events:none; z-index:3; }
+      .hearth-spark { position:absolute; left:var(--x); top:var(--y); width:var(--s); height:var(--s); border-radius:50%; background:var(--c); box-shadow:0 0 8px var(--c); animation:hearth-burst 1.15s cubic-bezier(.15,.7,.3,1) forwards; }
+      .hearth-banner { position:absolute; top:14px; right:14px; z-index:4; padding:7px 11px; border-radius:10px; background:var(--f3); color:#1a1220; font:900 12px/1.1 var(--display); letter-spacing:.02em; text-transform:uppercase; box-shadow:0 10px 30px -8px var(--glow); animation:hearth-banner 3.4s ease forwards; }
+      .hearth.is-flaring .hearth-flame svg { animation:hearth-flare 1s cubic-bezier(.2,1.6,.4,1); }
+      .hearth.is-flaring .hearth-number { animation:hearth-pop .7s cubic-bezier(.2,1.8,.4,1); }
+      .hearth.is-levelup { animation:hearth-flash 1.2s ease; }
+      .hearth.is-held .hearth-flame svg { animation:hearth-guard 1.4s ease; }
+      @keyframes hearth-flicker { 0%,100% { transform:scale(1,1) skewX(0); } 25% { transform:scale(.97,1.04) skewX(-2deg); } 50% { transform:scale(1.02,.97) skewX(1.5deg); } 75% { transform:scale(.98,1.03) skewX(-1deg); } }
+      @keyframes hearth-rise { 0% { opacity:0; transform:translate(0,0) scale(1); } 15% { opacity:.9; } 100% { opacity:0; transform:translate(var(--dx, 6px), calc(var(--flame-size) * -1.2)) scale(.4); } }
+      @keyframes hearth-rays { to { transform:translateX(-50%) rotate(360deg); } }
+      @keyframes hearth-burst { 0% { opacity:1; transform:translate(0,0) scale(1); } 100% { opacity:0; transform:translate(var(--tx), var(--ty)) scale(.2); } }
+      @keyframes hearth-flare { 0% { transform:scale(1); } 35% { transform:scale(1.45, 1.6); } 100% { transform:scale(1); } }
+      @keyframes hearth-pop { 0% { transform:scale(1); } 40% { transform:scale(1.28); } 100% { transform:scale(1); } }
+      @keyframes hearth-flash { 0% { box-shadow:0 0 0 0 var(--glow); } 30% { box-shadow:0 0 0 6px var(--f2), 0 0 90px 10px var(--glow); } 100% { box-shadow:0 26px 60px -38px var(--glow); } }
+      @keyframes hearth-guard { 0%,100% { transform:scale(1); } 40% { transform:scale(1.15); filter:drop-shadow(0 0 22px #93c5fd); } }
+      @keyframes hearth-banner { 0% { opacity:0; transform:translateY(-8px) scale(.9); } 12% { opacity:1; transform:none; } 82% { opacity:1; } 100% { opacity:0; transform:translateY(-4px); } }
+      @media (max-width:520px) { .hearth { grid-template-columns:1fr; justify-items:start; } .hearth-flame { grid-row:auto; justify-self:center; } }
+      @media (prefers-reduced-motion:reduce) { .hearth *, .hearth { animation:none !important; } .hearth-ember, .hearth-burst { display:none; } }
     </style>
   </head>
   <body data-site-brand="<?= siteBrand ?>">
@@ -956,6 +1019,7 @@
           return;
         }
         if (action === 'CHECKIN') {
+          celebrateNextCheckIn = true;
           renderCheckIn();
           if (sharedDevice()) scheduleHandoff(state.actionOutcome && state.actionOutcome.kind === 'LATE_CHECK_IN_RECORDED' ? 'Late sign-in recorded. This screen clears itself for the next student.' : 'Recorded. This screen clears itself for the next student.', HANDOFF_AFTER_CHECKIN_MS);
           return;
@@ -1220,6 +1284,140 @@
         holder.appendChild(note);
       };
 
+      /* Streak hearth. Levels, the growing flame and the sign-in celebration. */
+      const STREAK_LEVELS = [
+        { min: 0, name: 'spark' }, { min: 1, name: 'kindling' }, { min: 5, name: 'flame' }, { min: 10, name: 'blaze' },
+        { min: 20, name: 'inferno' }, { min: 30, name: 'wildfire' }, { min: 50, name: 'supernova' }, { min: 100, name: 'legend' },
+      ];
+      const STREAK_MILESTONES = [3, 5, 10, 15, 20, 25, 30, 40, 50, 60, 75, 100, 125, 150, 180];
+      let celebrateNextCheckIn = false;
+      let hearthSerial = 0;
+      const streakTier = (days) => {
+        const value = Math.max(0, Number(days) || 0);
+        let tier = 0;
+        STREAK_LEVELS.forEach((level, index) => { if (value >= level.min) tier = index; });
+        return tier;
+      };
+      const plural = (count, word) => `${count} ${word}${Number(count) === 1 ? '' : 's'}`;
+      const streakCopy = (streak, late, lateApproved) => {
+        const current = Number(streak.current) || 0;
+        const best = Number(streak.best) || 0;
+        const tier = streakTier(current);
+        const next = STREAK_LEVELS[tier + 1];
+        const toNext = next ? `${plural(next.min - current, 'more day')} to ${next.name}.` : 'Top level reached.';
+        const shieldNote = Number(streak.shields) > 0 ? ` ${streak.shields === 1 ? 'A shield is' : `${streak.shields} shields are`} ready if you miss a day.` : '';
+        if (late && !lateApproved) return `Late sign-ins never break your streak. Today adds a day if your teacher awards the point.${shieldNote}`;
+        if (streak.nonSchoolDayProtected) return `No school today, so your streak is safe. Best: ${plural(best, 'day')}.`;
+        if (streak.checkedInToday) return `Today is locked in. ${toNext} Best: ${plural(best, 'day')}.`;
+        if (current) return `Check in today to keep it going. ${toNext}${shieldNote}`;
+        return 'Check in today to light your streak. Weekends, days off and days your class skips check-in never break it.';
+      };
+      const shieldSvg = (ready) => `<svg class="hearth-shield ${ready ? 'is-ready' : ''}" viewBox="0 0 20 22" aria-hidden="true"><path d="M10 1.5 2.5 4.5v6c0 5 3.4 8.6 7.5 10 4.1-1.4 7.5-5 7.5-10v-6z"></path></svg>`;
+      const trailLabel = { C: 'checked in', H: 'held, streak safe', O: 'class skipped check-in, streak safe', S: 'missed, a shield saved it', X: 'missed' };
+      const renderStreakHearth = (streak, late, lateApproved) => {
+        const current = Math.max(0, Number(streak.current) || 0);
+        const tier = streakTier(current);
+        const level = STREAK_LEVELS[tier];
+        const next = STREAK_LEVELS[tier + 1];
+        const progress = next ? Math.round(((current - level.min) / (next.min - level.min)) * 100) : 100;
+        const size = Math.round(72 + Math.min(current, 100) * 0.6);
+        const shieldMax = Number(streak.shieldMax) || 2;
+        const shields = Math.max(0, Math.min(shieldMax, Number(streak.shields) || 0));
+        const nextShieldIn = Number(streak.nextShieldIn) || 0;
+        const trail = Array.isArray(streak.trail) ? streak.trail.slice(-10) : [];
+        const embers = tier >= 3 ? Array.from({ length: Math.min(9, tier * 2 - 2) }, (_, index) =>
+          `<i class="hearth-ember" style="animation-delay:${(index * 0.37).toFixed(2)}s;--dx:${((index % 2 ? 1 : -1) * (6 + index * 3))}px"></i>`).join('') : '';
+        hearthSerial += 1;
+        const gradOuter = `hearth-grad-outer-${hearthSerial}`;
+        const gradInner = `hearth-grad-inner-${hearthSerial}`;
+        const rays = tier >= 6 ? Array.from({ length: 6 }, (_, index) => `<i class="hearth-ray" style="transform:translateX(-50%) rotate(${index * 60}deg)"></i>`).join('') : '';
+        return `
+          <div class="hearth" data-tier="${tier}" style="--flame-size:${size}px" role="status" aria-live="polite">
+            <div class="hearth-flame" aria-hidden="true">${rays}${embers}
+              <svg viewBox="0 0 100 130">
+                <defs>
+                  <linearGradient id="${gradOuter}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--f1)"></stop><stop offset="1" stop-color="var(--f2)"></stop></linearGradient>
+                  <linearGradient id="${gradInner}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--f2)"></stop><stop offset="1" stop-color="var(--f3)"></stop></linearGradient>
+                </defs>
+                <path class="fl-outer" fill="url(#${gradOuter})" d="M50 4C58 30 86 44 86 84c0 25-17 42-36 42S14 109 14 84c0-17 8-28 16-36 1 10 5 17 12 20-4-24 2-44 8-64z"></path>
+                <path class="fl-inner" fill="url(#${gradInner})" d="M51 40c5 17 22 27 22 50 0 16-10 26-23 26s-23-10-23-25c0-10 5-17 10-21 1 7 4 11 9 13-2-16 1-30 5-43z"></path>
+                <path class="fl-core" d="M50 78c3 9 12 14 12 25 0 8-5 13-12 13s-12-5-12-13c0-5 3-9 6-11 0 4 2 6 4 7-1-8 0-15 2-21z"></path>
+              </svg>
+            </div>
+            <span class="hearth-level">level · ${escapeHtml(level.name)}</span>
+            <div class="hearth-count"><span class="hearth-number">${current}</span><span class="hearth-unit">school-day<br>streak</span></div>
+            <p class="hearth-copy">${escapeHtml(streakCopy(streak, late, lateApproved))}</p>
+            <div class="hearth-meter">
+              <div class="hearth-bar" role="progressbar" aria-label="${next ? `progress to ${escapeHtml(next.name)}` : 'top level'}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${progress}"><span style="width:${Math.max(4, progress)}%"></span></div>
+              <div class="hearth-row">
+                <span>${next ? `${escapeHtml(level.name)} → ${escapeHtml(next.name)} at ${next.min}` : 'every level unlocked'}</span>
+                <span class="hearth-shields" title="Every ${Number(streak.shieldEvery) || 5} straight days earns a shield. A shield covers one missed day.">${Array.from({ length: shieldMax }, (_, index) => shieldSvg(index < shields)).join('')}
+                  <span>${shields >= shieldMax ? 'shields full' : current ? `next shield in ${plural(nextShieldIn, 'day')}` : 'shields'}</span></span>
+              </div>
+            </div>
+            ${trail.length ? `<div class="hearth-trail" aria-label="Your last ${trail.length} school days">${trail.map(day =>
+              `<span class="hearth-day is-${escapeHtml(String(day.s || 'x').toLowerCase())}" title="${escapeHtml(day.d)} · ${escapeHtml(trailLabel[day.s] || '')}"></span>`).join('')}</div>
+              <p class="hearth-legend">Late sign-ins, days your teacher marks you absent and days your class skips check-in hold your streak. A shield covers one missed day.</p>` : ''}
+          </div>`;
+      };
+      window.__hearthPreview = (streak) => renderStreakHearth(streak, false, false);
+      const celebrateStreak = (streak, late) => {
+        const hearth = document.querySelector('.hearth');
+        if (!hearth) return;
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (late || !streak.checkedInToday) {
+          if (!reduce) hearth.classList.add('is-held');
+          return;
+        }
+        const current = Math.max(0, Number(streak.current) || 0);
+        const previous = Math.max(0, Math.min(current, Number(streak.previous) || 0));
+        const number = hearth.querySelector('.hearth-number');
+        const tier = streakTier(current);
+        const levelUp = tier > streakTier(previous) && tier > 0;
+        const milestone = STREAK_MILESTONES.includes(current) && current > previous;
+        const shieldEarned = current > previous && current % (Number(streak.shieldEvery) || 5) === 0 && Number(streak.shields) > 0;
+        const banner = levelUp ? `level up · ${STREAK_LEVELS[tier].name}` : milestone ? `${current} days!` : shieldEarned ? '+1 shield' : '';
+        if (banner) {
+          const tag = document.createElement('span');
+          tag.className = 'hearth-banner';
+          tag.textContent = banner;
+          hearth.appendChild(tag);
+        }
+        if (reduce) return;
+        if (number && current > previous) {
+          const started = performance.now();
+          number.textContent = String(previous);
+          const step = (now) => {
+            const t = Math.min(1, (now - started) / 650);
+            number.textContent = String(Math.round(previous + (current - previous) * t));
+            if (t < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        }
+        hearth.classList.add('is-flaring');
+        if (levelUp) hearth.classList.add('is-levelup');
+        const flame = hearth.querySelector('.hearth-flame');
+        const box = hearth.getBoundingClientRect();
+        const origin = flame ? flame.getBoundingClientRect() : box;
+        const x = origin.left - box.left + origin.width / 2;
+        const y = origin.top - box.top + origin.height * 0.45;
+        const burst = document.createElement('div');
+        burst.className = 'hearth-burst';
+        const colors = getComputedStyle(hearth);
+        const palette = ['--f1', '--f2', '--f3'].map(name => colors.getPropertyValue(name).trim() || '#f97316');
+        const count = Math.min(70, 14 + tier * 7 + (milestone ? 18 : 0) + (levelUp ? 18 : 0));
+        for (let index = 0; index < count; index += 1) {
+          const spark = document.createElement('i');
+          const angle = (Math.PI * 2 * index) / count + Math.random() * 0.5;
+          const distance = 40 + Math.random() * (60 + tier * 22);
+          spark.className = 'hearth-spark';
+          spark.style.cssText = `--x:${x}px;--y:${y}px;--s:${(3 + Math.random() * (4 + tier)).toFixed(1)}px;--c:${palette[index % 3]};--tx:${(Math.cos(angle) * distance).toFixed(0)}px;--ty:${(Math.sin(angle) * distance - 30).toFixed(0)}px;animation-delay:${(Math.random() * 0.15).toFixed(2)}s`;
+          burst.appendChild(spark);
+        }
+        hearth.appendChild(burst);
+        setTimeout(() => { burst.remove(); hearth.classList.remove('is-flaring', 'is-levelup'); }, 1600);
+      };
+
       const renderCheckIn = () => {
         closePixelCamp();
         clearError();
@@ -1234,15 +1432,8 @@
         const recordedPoint = state.checkIn ? Number(state.checkIn.point || 0) : Number(state.pointValue || 0);
         const pointLabel = late ? (lateApproved ? `+${escapeHtml(recordedPoint)}` : lateNoPoint ? '0' : 'late') : `+${escapeHtml(state.pointValue)}`;
         const streak = state.streak || { current: 0, best: 0, checkedInToday: false, nonSchoolDayProtected: false, atRiskToday: false };
-        const streakMessage = late && !lateApproved
-          ? `Your late sign-in is recorded. Today joins the streak only if your teacher awards the point. Best streak: ${escapeHtml(streak.best)} school day${Number(streak.best) === 1 ? '' : 's'}.`
-          : streak.nonSchoolDayProtected
-            ? 'Non-school day protected. Weekends and official calendar closures never break the count.'
-            : streak.checkedInToday
-              ? `Today is locked in. Best streak: ${escapeHtml(streak.best)} school day${Number(streak.best) === 1 ? '' : 's'}.`
-              : streak.current
-                ? `Check in today to keep it going. Best streak: ${escapeHtml(streak.best)} school days.`
-                : 'Check in today to begin a school-day streak. Weekends and official no-school days never break it.';
+        const celebrate = celebrateNextCheckIn;
+        celebrateNextCheckIn = false;
         const eligibility = state.sessionEligibility || { allowed: false, late: false, message: '' };
         const actionIsLate = !state.checkedIn && Boolean(eligibility.late);
         const recordedMessage = late
@@ -1264,10 +1455,7 @@
               </div>
               <span class="status-dot ${state.checkedIn && !late ? '' : 'busy'}">${state.checkedIn ? late ? 'late recorded' : 'checked in' : state.attendanceLocked ? 'see your teacher' : actionIsLate ? 'late window' : 'not checked in yet'}</span>
             </div>
-            <div class="streak-card" role="status">
-              <span class="streak-number">${escapeHtml(streak.current)}</span>
-              <div><h3>school-day streak.</h3><p>${streakMessage}</p></div>
-            </div>
+            ${renderStreakHearth(streak, late, lateApproved)}
             ${state.checkedIn ? `
               <div class="checkin-confirm ${late ? 'late' : ''}" role="status">
                 <span class="checkin-point">${pointLabel}</span>
@@ -1328,6 +1516,7 @@
         if (pinButton) pinButton.addEventListener('click', () => resetToPin('Use your 5- or 6-digit student PIN. It works in all your classes.'));
         renderCheckling();
         armIdleReset();
+        if (celebrate) celebrateStreak(streak, late && !lateApproved);
       };
 
       /* Checkling is a companion to the signed-in student's official record.
@@ -2526,7 +2715,7 @@
             </section>
             <details class="subcard log" id="late-checkins-details" data-teacher-details style="margin-top:18px" ${pendingLateCheckIns.length ? 'open' : ''}>
               <summary>late sign-ins · ${escapeHtml(lateCheckInsToday.length)} today · ${escapeHtml(pendingLateCheckIns.length)} unresolved across all days</summary>
-              <p class="message" style="margin:12px 0">Late students are recorded immediately while their class is meeting. Unresolved late arrivals stay here across school days until you decide them. Awarding the point also counts that date toward the student’s check-in streak; keeping no point preserves the late record at zero.</p>
+              <p class="message" style="margin:12px 0">Late students are recorded immediately while their class is meeting. Unresolved late arrivals stay here across school days until you decide them. Awarding the point adds that date to the student’s check-in streak. Keeping no point leaves the late record at zero, and the streak is held, not broken, either way.</p>
               ${pendingLateCheckIns.length ? `
                 <div class="notice warning" style="margin:12px 0">
                   <h3>${escapeHtml(pendingLateCheckIns.length)} arrivals need review.</h3>
