@@ -536,7 +536,7 @@ if($('#itooPoem'))WordFlock($('#itooPoem'),ITOO,null);
 if($('#riversText'))$('#riversText').textContent=RIVERS.map(l=>l.trim()).join('\n');if($('#itooText'))$('#itooText').textContent=ITOO.join('\n');
 
 /* ---------- portrait frames: initials until a photo file is set in data-photo ---------- */
-$$('.who').forEach(f=>{const p=f.dataset.photo;if(!p)return;const im=new Image();im.alt=f.dataset.name||'';im.src=p;im.decoding='async';f.querySelector('.ph').prepend(im);f.classList.add('has')});
+$$('.who').forEach(f=>{const p=f.dataset.photo;if(!p)return;const im=new Image();im.alt=f.dataset.name||'';im.src=p;im.decoding='async';if(f.dataset.pos)im.style.objectPosition=f.dataset.pos;f.querySelector('.ph').prepend(im);f.classList.add('has')});
 
 /* ---------- blues piano ---------- */
 (()=>{
