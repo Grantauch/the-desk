@@ -162,4 +162,46 @@ await test('a catalog entry written with quoted keys still counts as catalogued'
   assert.ok(result.routes.includes('/hubs/hh-l02.html'));
 });
 
+await test('a StoryHub media folder used only by catalogued hubs stays in fast lane', () => {
+  const f = createFixture();
+  write(f.base, 'public/hubs/ush9-l015.html', '<!doctype html><h1>L015</h1><img src="l015-media/a.webp">\n');
+  write(f.base, 'public/hubs/l015-media/a.webp', 'one\n');
+  const start = commit(f.base, 'media');
+  write(f.base, 'public/hubs/l015-media/a.webp', 'two\n');
+  write(f.base, 'public/hubs/l015-media/hub.js', 'export const x = 1;\n');
+  const head = commit(f.base, 'media edit');
+  const result = classifyRelease({ projectRoot: f.base, baseRef: start, headRef: head });
+  assert.equal(result.mode, 'storyhub');
+  assert.ok(result.routes.includes('/hubs/ush9-l015.html'));
+});
+
+await test('a hub folder with its own page, like a game, requires full lane', () => {
+  const f = createFixture();
+  write(f.base, 'public/hubs/ush9-l015.html', '<!doctype html><a href="game-folder/index.html">play</a>\n');
+  write(f.base, 'public/hubs/game-folder/index.html', '<!doctype html>\n');
+  write(f.base, 'public/hubs/game-folder/game.js', 'one\n');
+  const start = commit(f.base, 'game');
+  write(f.base, 'public/hubs/game-folder/game.js', 'two\n');
+  const head = commit(f.base, 'game edit');
+  assert.equal(classifyRelease({ projectRoot: f.base, baseRef: start, headRef: head }).mode, 'full');
+});
+
+await test('a media folder shared with a page outside the StoryHub catalog requires full lane', () => {
+  const f = createFixture();
+  write(f.base, 'public/hubs/ush9-l015.html', '<img src="shared-art/a.webp">\n');
+  write(f.base, 'public/hubs/some-game.html', '<img src="/hubs/shared-art/a.webp">\n');
+  write(f.base, 'public/hubs/shared-art/a.webp', 'one\n');
+  const start = commit(f.base, 'shared');
+  write(f.base, 'public/hubs/shared-art/a.webp', 'two\n');
+  const head = commit(f.base, 'shared edit');
+  assert.equal(classifyRelease({ projectRoot: f.base, baseRef: start, headRef: head }).mode, 'full');
+});
+
+await test('a folder no page uses requires full lane', () => {
+  const f = createFixture();
+  write(f.base, 'public/hubs/orphan/a.webp', 'one\n');
+  const head = commit(f.base, 'orphan');
+  assert.equal(classifyRelease({ projectRoot: f.base, baseRef: f.initial, headRef: head }).mode, 'full');
+});
+
 console.log(`Release lane classifier: ${passed}/${passed} fixture groups passed.`);
