@@ -62,6 +62,12 @@
     .archive-photo figcaption strong{display:block}
     .archive-photo a{display:inline-block;text-underline-offset:.2em;padding-block:.35rem}
     @media(max-width:800px){.archive-photo{margin-inline:0}}
+    .signal-compare{max-width:48rem;margin:1.8rem 0 2.25rem min(11rem,14vw);padding:clamp(.8rem,2.6vw,1.6rem);border:1px solid var(--brass);background:#141818;color:var(--glass)}
+    .signal-compare figcaption{font:800 .76rem/1.4 ui-monospace,monospace;letter-spacing:.09em;color:var(--brass2);text-transform:uppercase;margin-bottom:.8rem}
+    .signal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.55rem}
+    .signal-example{padding:.85rem;background:#ffffff0d;border-top:2px solid var(--brass2)}.signal-example strong{display:block;color:#fff;font-size:1.13rem}.signal-example p{margin:.42rem 0 0;color:var(--glass);font-size:.94rem}
+    .paper-record ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:.7rem;padding:0;margin:0}.paper-record li{border-top:2px solid #80632d;padding-top:.5rem;font:inherit}.paper-record li span{display:block;font-size:.76rem;color:#665e50;margin-bottom:.22rem}
+    @media(max-width:800px){.signal-compare{margin-left:0}}
   </style>
 </head>
 <body>
@@ -122,6 +128,13 @@
     <section class="chapter wrap" id="rule">
       <header class="chapter-head"><span class="frequency">NEWSROOM STANDARD<br>LOCK SIGNAL</span><h2>The rule.</h2></header>
       <div class="story"><p class="lead">If information came from a source who would not be named, the Washington Post did not run it until a second source, independent of the first, confirmed it.</p><p>Two people who heard the same third person are one source and an echo. A person who agrees after you reveal what you already know may only be agreeing with you.</p><p>The rule killed stories reporters believed were true. That cost was the point. A standard matters because it can stop you from doing what you want.</p></div>
+      <figure class="signal-compare">
+        <figcaption>Count the origins, not the voices</figcaption>
+        <div class="signal-grid">
+          <div class="signal-example"><strong>One source and an echo</strong><p>One witness tells two people. They both repeat it. The story still starts with one witness.</p></div>
+          <div class="signal-example"><strong>Two independent sources</strong><p>Two witnesses each saw it for themselves. Neither got the account from the other.</p></div>
+        </div>
+      </figure>
       <aside class="plain-talk" aria-labelledby="plain-5"><h3 id="plain-5">Why use a source who will not be named?</h3><p>The people who know what happened inside a powerful organization usually work there. Speaking publicly may cost a job or worse. If newspapers printed only what named officials volunteered, almost nothing about the inside of government would reach the public.</p><p>An anonymous source is therefore useful and risky at once. The two-source rule is the safety system attached to that tool. Protecting a name does not mean skipping confirmation. One unnamed person is still one person.</p></aside>
       <div class="instrument" id="sourceTool">
         <div class="instrument__head"><div><h3>How many sources is this actually?</h3><p>Group statements by origin, not by speaker.</p></div><button class="control" id="groupSources">group shared origins</button></div>
@@ -135,7 +148,7 @@
     <section class="chapter wrap" id="paper">
       <header class="chapter-head"><span class="frequency">RECORD WORK<br>1972–1973</span><h2>Not a garage. Paper.</h2></header>
       <div class="story"><p class="lead">The popular picture is a shadowed parking garage and a source in a trench coat. The actual work was campaign filings, phone records, payrolls, and repeat interviews.</p><p>A record holds still. A phone log shows the same call every time you look. That makes a witness more useful because the question can become exact: why did this number call that number on this date?</p><p>John Dean suspected Nixon had recorded one of their conversations. Senate investigators asked former White House aide Alexander Butterfield directly about recordings, and he told them about the taping system. He confirmed it publicly on July 16, 1973. That gave the committee new evidence to look for.</p></div>
-      <div class="paper-record">RECORD → SPECIFIC QUESTION → INDEPENDENT ANSWER → NEW RECORD<cite>Explanatory process diagram, not a quotation or facsimile.</cite></div>
+      <div class="paper-record"><ol role="list"><li><span>01</span>Record</li><li><span>02</span>Specific question</li><li><span>03</span>Independent answer</li><li><span>04</span>New record</li></ol><cite>Explanatory process diagram, not a quotation or facsimile.</cite></div>
     </section>
 
     <section class="chapter chapter--glass" id="disproof">

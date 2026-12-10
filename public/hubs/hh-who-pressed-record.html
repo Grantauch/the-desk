@@ -198,6 +198,8 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
 .saved{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--light);font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-left:4px solid var(--red);opacity:0;transition:opacity .3s;pointer-events:none;z-index:40}
 .saved.show{opacity:1}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.hero{position:relative}}
+    .archive-gap{margin:1.25rem 0;padding:clamp(.7rem,2vw,1.2rem);background:var(--ink);color:#f0ede6;border-left:7px solid var(--red)}
+    .archive-gap figcaption{padding:0 0 .6rem;font-weight:700}.archive-gap p{font-size:.9rem;margin:.72rem 0 .28rem}.archive-gap .gap-track{height:.54rem;background:#3b3936;border-radius:2px;overflow:hidden}.archive-gap .gap-track span{display:block;height:100%;background:#edab63}.archive-gap [data-short] .gap-track span{width:27.027%}.archive-gap [data-full] .gap-track span{width:100%}
 </style>
 </head>
 <body>
@@ -302,6 +304,12 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
       <p>Four days later his lawyers told Judge John Sirica that one tape had a problem. On a June 20, 1972 conversation between Nixon and Haldeman, three days after the break in, 18 and a half minutes of voices had been replaced by a loud buzz. Haldeman's own handwritten notes from that meeting show that Watergate was one of the topics.</p>
       <p>Nixon's secretary, Rose Mary Woods, testified that she may have erased about five minutes by accident. She said she reached for a ringing phone while her foot was still on the recorder's pedal.</p>
       <figure class="photo"><img src="/storyhub/hh/who-pressed-record/assets/t06-woods-stretch.jpg" alt="Rose Mary Woods at her office desk stretching her arm far to the left toward a telephone while her foot reaches toward a pedal under a tape recorder." loading="lazy" width="1354" height="824"><figcaption>Rose Mary Woods demonstrates how she says the erasure happened. The pose became known as the Rose Mary Stretch.<span class="credit">1973 · National Archives</span></figcaption></figure>
+
+      <figure class="archive-gap">
+        <figcaption>Woods's account covers only part of the gap</figcaption>
+          <div data-short><p>About 5 minutes Woods said she might have erased</p><div class="gap-track" aria-hidden="true"><span></span></div></div>
+          <div data-full><p>18½ minutes missing from the tape</p><div class="gap-track" aria-hidden="true"><span></span></div></div>
+      </figure>
 
       <div class="panel" id="gap">
         <div class="ptop"><b>The 18 and a Half Minutes</b><span>June 20, 1972 · Nixon and Haldeman</span></div>
