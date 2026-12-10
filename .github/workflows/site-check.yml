@@ -42,9 +42,6 @@ jobs:
       - name: Install locked dependencies
         run: npm ci --include=dev
 
-      - name: Verify ICEBREAK physics, gameplay and progression
-        run: npm run icebreak:test
-
       - name: Report dependency advisories
         run: npm run security:audit:report
 
@@ -74,7 +71,14 @@ jobs:
           echo "Reason: ${{ steps.lane.outputs.reason }}"
           echo "Routes: ${{ steps.lane.outputs.routes }}"
 
+      # Game suites run only in the full lane. A StoryHub-only release never
+      # touches these games, so they must not hold up a lesson going live.
+      - name: Verify ICEBREAK physics, gameplay and progression
+        if: steps.lane.outputs.mode != 'storyhub'
+        run: npm run icebreak:test
+
       - name: Check Dry County businesses, progression and saves
+        if: steps.lane.outputs.mode != 'storyhub'
         run: npm run dry-county:test
 
       - name: Verify StoryHub-only release
@@ -135,7 +139,7 @@ jobs:
           fi
 
       - name: Exercise ICEBREAK WebGL, Canvas, touch layouts and game progression
-        if: steps.browser.outputs.needed == 'true'
+        if: steps.browser.outputs.needed == 'true' && steps.lane.outputs.mode != 'storyhub'
         run: npm run icebreak:browser
 
       - name: Check changed StoryHub pages in a real browser
