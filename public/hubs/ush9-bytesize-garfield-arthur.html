@@ -398,7 +398,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
         <p class="small" style="margin-top:6px">Drag the coil, or click the body and use the arrow keys.</p>
       </div>
       <div>
-        <p class="ask">Sweep the coil over him like Bell did on August 1. Listen for the hum.</p>
+        <p class="ask">Sweep the coil over him like Bell did on August 1. Watch the meter and the text indicating a possible hum. This simulation has no audio.</p>
         <div class="meter2" aria-hidden="true"><i id="fb-m"></i></div>
         <p class="hum" id="fb-hum" aria-live="polite">Silent</p>
         <button class="btn" type="button" id="fb-go">Show the autopsy</button>
@@ -455,11 +455,12 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 
 <!-- WRITING -->
 <div class="wrap"><section class="card" aria-labelledby="yt">
-  <div class="tag"><span class="no">Your Turn</span><span class="who">Three questions and a card</span></div>
+  <div class="tag"><span class="no">Your Turn</span><span class="who">Four questions and a card</span></div>
   <h2 id="yt">Back of the Card</h2>
   <div class="q"><label for="q1"><span class="n">1</span>Why did Guiteau think he deserved a government job?</label><textarea id="q1" data-q="q1"></textarea></div>
   <div class="q"><label for="q2"><span class="n">2</span>What did the autopsy find was the immediate cause of Garfield’s death? What else had gone wrong after he was shot?</label><textarea id="q2" data-q="q2"></textarea></div>
   <div class="q"><label for="q3"><span class="n">3</span>Which of Arthur's choices surprised you most, and why?</label><textarea id="q3" data-q="q3"></textarea></div>
+  <div class="q"><label for="q4"><span class="n">4</span>Did Arthur change after becoming president? Use two decisions, including a contradiction or limitation, to support your judgment.</label><textarea id="q4" data-q="q4"></textarea></div>
   <div class="cardback">
     <p style="font-family:'Abril Fatface',Georgia,serif;font-size:1.3rem;margin-bottom:4px;color:var(--pulse2)">Write the back of a trading card</p>
     <p style="margin-bottom:10px">Pick Garfield or Arthur. In 50 to 100 words, give two facts that mattered and one weird one.</p>
@@ -467,7 +468,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
     <textarea id="essay" data-q="CARD" aria-label="The back of your trading card"></textarea>
   </div>
   <div class="actions">
-    <p>Copy everything and paste it into the Classroom assignment. Your work saves in this browser as you type.</p>
+    <p>Copy everything and paste it into the Classroom assignment. Drafts are saved in this tab; use the assignment saving and submission controls when available. Copy your answers before closing.</p>
     <button class="btn" id="copy" type="button">Copy my answers</button>
   </div>
 </section></div>
@@ -486,7 +487,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 
 <footer class="endbar">
   <span class="fin">That's the Byte.</span>
-  <p>StoryHub ByteSize No. 2 &middot; <a href="/storyhubs/">All StoryHubs</a> &middot; <a href="/hubs/ush9-bytesize-grant-hayes.html">No. 1, Grant and Hayes</a> &middot; <a href="/us-history/">US History 9</a></p>
+  <p>StoryHub ByteSize No. 2 &middot; <a href="/storyhubs/">All StoryHubs</a> &middot; <a href="/hubs/ush9-bytesize-grant-hayes.html">No. 1, Grant and Hayes</a> &middot; <a href="/hubs/ush9-bytesize-cleveland-harrison.html">No. 3, Cleveland and Harrison</a> &middot; <a href="/us-history/">US History 9</a></p>
 </footer>
 <div class="saved" id="toast">Draft updated</div>
 
@@ -682,14 +683,16 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
   count();
   fields.forEach(function(e){e.addEventListener('input',queueSave);});
   essay.addEventListener('input',count);
+  window.addEventListener('pagehide',function(){clearTimeout(sT);save();});
+  document.addEventListener('visibilitychange',function(){if(document.hidden){clearTimeout(sT);save();}});
   $('copy').addEventListener('click',function(){
     var btn=this;function g(id){var e=$(id);return e?e.value.trim():'';}
     var out=['THE DARK HORSE AND THE GENTLEMAN BOSS: Garfield and Arthur (StoryHub ByteSize No. 2)','Name: '+(g('f-name')||'______')+'   Hour: '+(g('f-hour')||'___')+'   Date: '+(g('f-date')||'______'),'','QUESTIONS'];
-    ['q1','q2','q3'].forEach(function(id,i){out.push('Q'+(i+1)+'. '+(g(id)||'[no answer]'));out.push('');});
+    ['q1','q2','q3','q4'].forEach(function(id,i){out.push('Q'+(i+1)+'. '+(g(id)||'[no answer]'));out.push('');});
     out.push('BACK OF THE CARD   Word count: '+wc.textContent);out.push('');out.push(essay.value.trim()||'[no response]');
     var text=out.join('\n');
     function done(ok){btn.textContent=ok?'Copied. Now paste it':'Press Ctrl and C';btn.classList.toggle('done',ok);setTimeout(function(){btn.textContent='Copy my answers';btn.classList.remove('done');},3200);}
-    function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done(ok);}
+    function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}if(ok){document.body.removeChild(ta);done(true);}else{ta.style.cssText='display:block;position:relative;width:100%;min-height:12rem;opacity:1';ta.readOnly=true;ta.setAttribute('data-desk-skip','');ta.setAttribute('aria-label','Select and manually copy your answers');btn.parentNode.appendChild(ta);ta.focus();ta.select();btn.textContent='Select and copy the text below';}}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},fallback);}else fallback();
   });
 })();

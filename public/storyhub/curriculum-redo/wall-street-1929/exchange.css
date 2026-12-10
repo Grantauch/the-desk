@@ -1,0 +1,39 @@
+#storyArea{border-color:#826538}
+.chapter-scene{background:#201d12}
+.ticker-context{border-top:1px solid #8e7349;margin-top:1.4rem;padding-top:1rem}
+.ticker-context>p{max-width:72ch}
+.ticker-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14.5rem,100%),1fr));gap:1rem;margin:1rem 0}
+.ticker-photo{min-width:0;margin:0;background:#2a261b;color:#f4e8ca;border-top:2px solid #b39253}
+.ticker-photo img{width:100%;max-height:23rem;height:auto;object-fit:contain;background:#19170f}
+.ticker-photo figcaption{padding:.65rem .8rem;font:500 .85rem/1.5 system-ui,sans-serif}
+.ticker-photo a{color:#f0c26d;text-decoration:underline}
+
+/* Inline comparison: the split portfolio loses half as much in this example. */
+body[data-phase="2"] #lessonBrief .example-lines > div {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;
+  gap:.35rem .7rem;padding:.55rem 0;
+}
+body[data-phase="2"] #lessonBrief .example-lines > div::after {
+  content:"";grid-column:1/-1;display:block;height:.55rem;border-radius:2px;
+  border:1px solid #6a533d;background:
+    linear-gradient(90deg,#70453b 0 var(--loss-fill),transparent var(--loss-fill) 100%),
+    #e7d5ae;
+}
+body[data-phase="2"] #lessonBrief .example-lines > div:first-child { --loss-fill:100%; }
+body[data-phase="2"] #lessonBrief .example-lines > div:last-child { --loss-fill:50%; }
+
+/* Present the historical evidence as a contact sheet, not cropped thumbnails. */
+#historicalFrames .ticker-photo {
+  display:flex;flex-direction:column;border:1px solid #92754a;border-top:3px solid #bc9c5a;
+  border-radius:3px;background:#211c13;box-shadow:0 6px 16px #0003;
+}
+#historicalFrames .ticker-photo img {
+  display:block;inline-size:100%;block-size:clamp(9.5rem,18vw,14rem);
+  max-height:none;object-fit:contain;padding:.45rem;background:#17140e;
+}
+#historicalFrames .ticker-photo figcaption {
+  flex:1;font-size:.95rem;line-height:1.52;border-top:1px solid #66543a;
+}
+#historicalFrames .ticker-photo a:focus-visible {
+  outline:2px solid #f0c26d;outline-offset:3px;
+}

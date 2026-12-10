@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII1944",
+  "interactions": [
+    {
+      "id": "c1-exhibit",
+      "chapterId": "c1",
+      "type": "case files",
+      "teaches": "distinguish authentic from unsupported deception claims",
+      "studentAction": "open files and choose a claim",
+      "feedback": "evidence and choice state",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    },
+    {
+      "id": "c2-exhibit",
+      "chapterId": "c2",
+      "type": "beach comparison",
+      "teaches": "recognize coalition geography",
+      "studentAction": "select a beach",
+      "feedback": "country and location context",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    },
+    {
+      "id": "c3-exhibit",
+      "chapterId": "c3",
+      "type": "equipment comparison",
+      "teaches": "understand terrain as an obstacle",
+      "studentAction": "toggle equipment adaptation",
+      "feedback": "diagram and explanatory text",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    },
+    {
+      "id": "c4-exhibit",
+      "chapterId": "c4",
+      "type": "front comparison",
+      "teaches": "recognize multiple fronts",
+      "studentAction": "select a front",
+      "feedback": "historical significance",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    },
+    {
+      "id": "c6-exhibit",
+      "chapterId": "c6",
+      "type": "counterfactual archive",
+      "teaches": "separate known outcomes from conjecture",
+      "studentAction": "expand questions",
+      "feedback": "constraints and uncertainty",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    },
+    {
+      "id": "c8-exhibit",
+      "chapterId": "c8",
+      "type": "causal milestones",
+      "teaches": "understand geography and air bases",
+      "studentAction": "choose a milestone",
+      "feedback": "consequence text",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    },
+    {
+      "id": "c9-exhibit",
+      "chapterId": "c9",
+      "type": "chronology",
+      "teaches": "distinguish surprise from eventual outcome",
+      "studentAction": "choose a timeline stage",
+      "feedback": "date and explanation",
+      "staticFallback": "chapter narrative and source captions",
+      "identityFit": "documentary exhibit",
+      "status": "implemented"
+    }
+  ]
+}

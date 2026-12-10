@@ -411,7 +411,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 <div class="wrap"><section class="card" aria-labelledby="b4">
   <div class="tag"><span class="no">Byte 04</span><span class="who">Grant</span><span>1872</span><span class="time">2 min</span></div>
   <h2 id="b4">Pulled Over at 13th and M</h2>
-  <p class="lead">People on 13th Street in Washington were tired of drivers racing their carriages. Officer William West, a Black Union Army veteran, was put on the corner of 13th and M.</p>
+  <p class="lead">According to Officer William West's account published in 1908, people on 13th Street in Washington were tired of drivers racing their carriages. Officer William West, a Black Union Army veteran, was put on the corner of 13th and M.</p>
 
   <div class="inst" id="stop">
     <span class="lab">The Traffic Stop</span>
@@ -437,9 +437,9 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
         <p id="stop-t"></p>
         <blockquote>"I am very sorry, Mr. President, to have to do it, for you are the chief of the nation, and I am nothing but a policeman, but duty is duty, sir."<cite>William West, <i>Evening Star</i>, 1908</cite></blockquote>
         <div class="chips">
-          <div>West rode to the station in Grant's own carriage.</div>
+          <div>In West's later account, he rode to the station in Grant's own carriage.</div>
           <div>Grant paid $20 and skipped court.</div>
-          <div>When West's job was threatened, Grant made sure he kept it.</div>
+          <div>West also recalled that Grant protected his job. The account was published decades later; contemporaneous evidence has not established this particular incident.</div>
         </div>
         <div class="row"><button class="btn ghost" type="button" id="stop-reset">Run the stop again</button></div>
       </div>
@@ -553,11 +553,12 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 
 <!-- WRITING -->
 <div class="wrap"><section class="card" aria-labelledby="yt">
-  <div class="tag"><span class="no">Your Turn</span><span class="who">Three questions and a card</span></div>
+  <div class="tag"><span class="no">Your Turn</span><span class="who">Four questions and a card</span></div>
   <h2 id="yt">Back of the Card</h2>
   <div class="q"><label for="q1"><span class="n">1</span>What did Grant do about the Klan?</label><textarea id="q1" data-q="q1"></textarea></div>
   <div class="q"><label for="q2"><span class="n">2</span>Tilden needed one of the twenty disputed votes. How did Hayes get all twenty?</label><textarea id="q2" data-q="q2"></textarea></div>
   <div class="q"><label for="q3"><span class="n">3</span>What did Hayes do with the troops guarding the statehouses, and what happened to Black voting rights in the years that followed?</label><textarea id="q3" data-q="q3"></textarea></div>
+  <div class="q"><label for="q4"><span class="n">4</span>Compare how Grant and Hayes affected American democracy. Use two specific pieces of evidence to support your judgment.</label><textarea id="q4" data-q="q4"></textarea></div>
   <div class="cardback">
     <p class="sc" style="font-size:1.2rem;margin-bottom:4px;color:var(--verm2)">Write the back of a trading card</p>
     <p style="margin-bottom:10px">Pick Grant or Hayes. In 50 to 100 words, give two facts that mattered and one weird one.</p>
@@ -565,7 +566,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
     <textarea id="essay" data-q="CARD" aria-label="The back of your trading card"></textarea>
   </div>
   <div class="actions">
-    <p>Copy everything and paste it into the Classroom assignment. Your work saves in this browser as you type.</p>
+    <p>Copy everything and paste it into the Classroom assignment. Drafts are saved in this tab; use the assignment saving and submission controls when available. Copy your answers before closing.</p>
     <button class="btn" id="copy" type="button">Copy my answers</button>
   </div>
 </section></div>
@@ -585,7 +586,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 
 <footer class="endbar">
   <span class="fin">That's the Byte.</span>
-  <p>StoryHub ByteSize No. 1 &middot; <a href="/storyhubs/">All StoryHubs</a> &middot; <a href="/us-history/">US History 9</a></p>
+  <p>StoryHub ByteSize No. 1 &middot; <a href="/storyhubs/">All StoryHubs</a> &middot; <a href="/hubs/ush9-bytesize-garfield-arthur.html">No. 2, Garfield and Arthur</a> &middot; <a href="/us-history/">US History 9</a></p>
 </footer>
 <div class="saved" id="toast">Draft updated</div>
 
@@ -666,7 +667,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
     };
     var NAME={d:'disputed',t:'Tilden',h:'Hayes'};
     var sts=[].slice.call(document.querySelectorAll('.st'));
-    var locked=false;
+    var locked=false,run=0,timer=null,popTimer=null;
     function tot(){
       var t=184,h=165,d=0;
       sts.forEach(function(b){var v=V[b.dataset.k];if(b.dataset.v==='t')t+=v;else if(b.dataset.v==='h')h+=v;else d+=v;});
@@ -694,20 +695,22 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
       draw();
     });});
     $('commish').addEventListener('click',function(){
-      locked=true;
-      var i=0;
+      if(locked)return;
+      locked=true;this.disabled=true;
+      var token=++run,i=0;
       function step(){
-        if(i<sts.length){sts[i].dataset.v='h';i++;draw();setTimeout(step,reduce?0:420);return;}
+        if(token!==run)return;
+        if(i<sts.length){sts[i].dataset.v='h';i++;draw();timer=setTimeout(step,reduce?0:420);return;}
         draw();
         $('count-r').hidden=false;$('popbar').hidden=false;
         $('why').textContent='The commission ruled on the four cases in February. Its final vote in each case was 8 to 7 for Hayes.';
-        setTimeout(function(){$('pb-t').style.width='100%';$('pb-h').style.width=(4.034/4.288*100).toFixed(1)+'%';},reduce?0:60);
+        popTimer=setTimeout(function(){if(token!==run)return;$('pb-t').style.width='100%';$('pb-h').style.width=(4.034/4.288*100).toFixed(1)+'%';},reduce?0:60);
         this_btn.disabled=true;
       }
       var this_btn=this;step();
     });
     $('clear').addEventListener('click',function(){
-      locked=false;$('commish').disabled=false;
+      ++run;clearTimeout(timer);clearTimeout(popTimer);locked=false;$('commish').disabled=false;
       sts.forEach(function(b){b.dataset.v='d';});
       $('count-r').hidden=true;$('popbar').hidden=true;$('pb-t').style.width='0';$('pb-h').style.width='0';
       $('why').textContent='Congress received competing claims from four states. Tap a state to see what was disputed.';
@@ -765,14 +768,16 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
   count();
   fields.forEach(function(e){e.addEventListener('input',queueSave);});
   essay.addEventListener('input',count);
+  window.addEventListener('pagehide',function(){clearTimeout(sT);save();});
+  document.addEventListener('visibilitychange',function(){if(document.hidden){clearTimeout(sT);save();}});
   $('copy').addEventListener('click',function(){
     var btn=this;function g(id){var e=$(id);return e?e.value.trim():'';}
     var out=['THE GENERAL AND HIS FRAUDULENCY: Grant and Hayes (StoryHub ByteSize No. 1)','Name: '+(g('f-name')||'______')+'   Hour: '+(g('f-hour')||'___')+'   Date: '+(g('f-date')||'______'),'','QUESTIONS'];
-    ['q1','q2','q3'].forEach(function(id,i){out.push('Q'+(i+1)+'. '+(g(id)||'[no answer]'));out.push('');});
+    ['q1','q2','q3','q4'].forEach(function(id,i){out.push('Q'+(i+1)+'. '+(g(id)||'[no answer]'));out.push('');});
     out.push('BACK OF THE CARD   Word count: '+wc.textContent);out.push('');out.push(essay.value.trim()||'[no response]');
     var text=out.join('\n');
     function done(ok){btn.textContent=ok?'Copied. Now paste it':'Press Ctrl and C';btn.classList.toggle('done',ok);setTimeout(function(){btn.textContent='Copy my answers';btn.classList.remove('done');},3200);}
-    function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done(ok);}
+    function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.top='0';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}if(ok){document.body.removeChild(ta);done(true);}else{ta.style.cssText='display:block;position:relative;width:100%;min-height:12rem;opacity:1';ta.readOnly=true;ta.setAttribute('data-desk-skip','');ta.setAttribute('aria-label','Select and manually copy your answers');btn.parentNode.appendChild(ta);ta.focus();ta.select();btn.textContent='Select and copy the text below';}}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},fallback);}else fallback();
   });
 })();

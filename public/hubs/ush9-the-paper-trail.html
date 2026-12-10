@@ -241,11 +241,11 @@ table.bill{width:100%;border-collapse:collapse;font-family:"Courier Prime",monos
     </div>
     <div class="reveal">
       <figure class="plate small"><img src="/storyhub/ush9/the-paper-trail/assets/rockefeller.webp" alt="Portrait of John D. Rockefeller with a gray mustache" loading="lazy"><figcaption class="label">John D. Rockefeller. Colorized.</figcaption></figure>
-      <div class="tabs" role="tablist">
-        <button class="tab" role="tab" aria-selected="true" data-v="ind">The independent</button>
-        <button class="tab" role="tab" aria-selected="false" data-v="roc">Rockefeller</button>
+      <div class="tabs" role="tablist" aria-label="Cleveland refinery buyouts: two perspectives">
+        <button type="button" class="tab" id="view-ind" role="tab" aria-selected="true" aria-controls="view" tabindex="0" data-v="ind">The independent</button>
+        <button type="button" class="tab" id="view-roc" role="tab" aria-selected="false" aria-controls="view" tabindex="-1" data-v="roc">Rockefeller</button>
       </div>
-      <div class="view" id="view" role="tabpanel" aria-live="polite"></div>
+      <div class="view" id="view" role="tabpanel" aria-live="polite" aria-labelledby="view-ind" tabindex="0"></div>
     </div>
   </div>
 </section>
@@ -449,8 +449,28 @@ table.bill{width:100%;border-collapse:collapse;font-family:"Courier Prime",monos
     roc:'<h3>Ending the chaos</h3><p>Rockefeller believed there were far too many refiners, prices swung wildly, and the industry was wasting itself. Combining them into one efficient company cut costs at every step. Many sellers took Standard stock and became rich. Kerosene fell from about 26 cents a gallon in 1870 to about 8 cents in 1885, and families across the country lit their homes for less.</p>'
   };
   var view=document.getElementById('view'), tabs=document.querySelectorAll('[role=tab][data-v]');
-  function show(v){ view.innerHTML=views[v]; tabs.forEach(function(t){ t.setAttribute('aria-selected', t.getAttribute('data-v')===v); }); }
-  tabs.forEach(function(t){ t.addEventListener('click',function(){ show(t.getAttribute('data-v')); }); }); show('ind');
+  function show(v){
+    view.innerHTML=views[v];
+    tabs.forEach(function(t){
+      var active=t.getAttribute('data-v')===v;
+      t.setAttribute('aria-selected', String(active)); t.tabIndex=active?0:-1;
+      if(active) view.setAttribute('aria-labelledby',t.id);
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){ show(t.getAttribute('data-v')); });
+    t.addEventListener('keydown',function(e){
+      if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey) return;
+      var next;
+      if(e.key==='ArrowRight') next=(i+1)%tabs.length;
+      else if(e.key==='ArrowLeft') next=(i+tabs.length-1)%tabs.length;
+      else if(e.key==='Home') next=0;
+      else if(e.key==='End') next=tabs.length-1;
+      else return;
+      e.preventDefault();
+      show(tabs[next].getAttribute('data-v')); tabs[next].focus();
+    });
+  }); show('ind');
 
   // claims
   document.querySelectorAll('.claim').forEach(function(c){

@@ -1,0 +1,41 @@
+1938: THE STORM GATHERS — V0.7 RELEASE CANDIDATE
+Teacher guide and release checklist
+
+Grade 9 U.S. History | Suggested duration: 60 minutes
+Essential question: Why did concessions fail to stop Nazi expansion in 1938?
+Learning evidence: students distinguish observation from interpretation, identify the major turning points, and defend an argument with two facts.
+
+PACING
+0–15 minutes: sign in with HallPass PIN, opening context, Anschluss.
+15–35 minutes: Munich, excluded voices, Kristallnacht evidence; primary source and OPTIC tasks.
+35–50 minutes: Kindertransport, decision laboratory, memo and vocabulary.
+50–60 minutes: reflection, review, Turn In and receipt.
+These are suggested pacing targets, not timed locks. Allow additional time as needed.
+
+SCORING SUGGESTION (20 points)
+1. Primary source (4): identifies tone and textual evidence, explains intended outcome, and offers a historically informed response.
+2. OPTIC (4): identifies observable evidence, uses relevant context, explains a conclusion and acknowledges a limitation.
+3. Memo (5): clear position (1), two accurate facts (2), reasoning (1), coherent 5–7 sentence memo (1).
+4. Vocabulary/facts (4): five definitions and five fact responses, proportional credit.
+5. Reflection (3): specific learning, surprises, unresolved question and justified final reflection.
+The page checks matching terms, not the quality of written arguments. Teacher judgment remains necessary.
+
+KEY CONCEPTS
+Appeasement: concessions to avoid conflict. Anschluss: Nazi Germany's annexation of Austria. Kristallnacht: organized anti-Jewish violence on November 9–10, 1938. Kindertransport: rescue transports bringing nearly 10,000 primarily Jewish children to Britain. Munich Agreement: September 1938 agreement transferring the Sudetenland.
+Fact answers: Sudetenland; Neville Chamberlain; approximately 30,000 arrests; one billion Reichsmarks; 669 children rescued through Winton's network.
+Historical corrections relative to supplied slides: distinguish Heston arrival from Downing Street speech, distinguish arrest totals from concentration-camp incarceration, report the fine in historical currency, and treat counterfactual coup success as uncertain rather than guaranteed. The refugee rescue photograph documents children, not their inferred feelings. All primary-source imagery remains documentary, with the satirical composite labeled separately.
+
+ARCHIVE AND RIGHTS
+19 image plates: 18 documentary photographs and one labeled photomontage. All assets local. The photo manifest identifies archive records, rights statements, image dimensions and hashes. Source statements are not a legal opinion or permission for every territory. The original teacher-supplied photo of uncertain rights is not distributed. Preserve original image credits and applicable share-alike terms.
+
+HOSTED RELEASE
+Suggested route: /storyhub/curriculum-redo/1938-the-storm-gathers/ (verify catalogue routing before publishing).
+Assignment ID: ush9-1938-the-storm-gathers. Preserve it and the 25 field IDs.
+Install index.html and assets/ together on the GrantDesk origin. Use the official /hubs/desk-save.js script, not a fabricated endpoint. Exclude QA and development notes from the public student page. Do not copy the offline preview to the hosted route.
+Confirm catalogue registration, assignment ID, school-network asset loading, and a designated synthetic/test account receipt before replacing the PowerPoints. Do not submit with real student credentials as a test.
+If network access fails, keep answers on screen, use official GrantDesk recovery controls when available, and export a copy before navigating away. Offline preview is not a submission system.
+
+RELEASE EVIDENCE
+Prior repository-runtime 7/7 scenario suite. Actual live-served runtime copied into isolated local synthetic QA; 7/7 against V0.6, and additional PIN-first and offline recovery tests passed against V0.7. See QA logs for final V0.7 regression. No real student data was accessed or submitted.
+Axe WCAG A/AA scans and six viewport widths do not replace a physical Chromebook or assistive-technology evaluation.
+Final production gate: NOT deployed; physical school Chromebook and authorized production test-account end-to-end checks not performed.

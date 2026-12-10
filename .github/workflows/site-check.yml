@@ -20,7 +20,8 @@ jobs:
     # Keep all gates, including 600 balance games and the five-real-minute town
     # observation. The full suite exceeded 30 minutes in run 39816669934.
     # Run 43068266893 reached 45 minutes in the final browser suite.
-    timeout-minutes: 65
+    # Run 48545288505 (PR 832) was cancelled at 65 minutes in the last browser step.
+    timeout-minutes: 90
     steps:
       - name: Check out the site
         uses: actions/checkout@v7
@@ -41,9 +42,6 @@ jobs:
 
       - name: Install locked dependencies
         run: npm ci --include=dev
-
-      - name: Verify ICEBREAK physics, gameplay and progression
-        run: npm run icebreak:test
 
       - name: Report dependency advisories
         run: npm run security:audit:report
@@ -74,7 +72,14 @@ jobs:
           echo "Reason: ${{ steps.lane.outputs.reason }}"
           echo "Routes: ${{ steps.lane.outputs.routes }}"
 
+      # Game suites run only in the full lane. A StoryHub-only release never
+      # touches these games, so they must not hold up a lesson going live.
+      - name: Verify ICEBREAK physics, gameplay and progression
+        if: steps.lane.outputs.mode != 'storyhub'
+        run: npm run icebreak:test
+
       - name: Check Dry County businesses, progression and saves
+        if: steps.lane.outputs.mode != 'storyhub'
         run: npm run dry-county:test
 
       - name: Verify StoryHub-only release
@@ -135,7 +140,7 @@ jobs:
           fi
 
       - name: Exercise ICEBREAK WebGL, Canvas, touch layouts and game progression
-        if: steps.browser.outputs.needed == 'true'
+        if: steps.browser.outputs.needed == 'true' && steps.lane.outputs.mode != 'storyhub'
         run: npm run icebreak:browser
 
       - name: Check changed StoryHub pages in a real browser

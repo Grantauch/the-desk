@@ -1,12 +1,7 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 81,
+  "catalogueCount": 90,
   "hubs": [
-    {
-      "hub": "ush9-world-at-war.html",
-      "mode": "assignment",
-      "legacyStorageMovedToTab": false
-    },
     {
       "hub": "bts-mosquito-bowl.html",
       "mode": "assignment",
@@ -405,6 +400,56 @@
     {
       "hub": "hh-the-rise-of-the-mafia.html",
       "mode": "reading",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1944-great-crusade.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1942-turning-tides.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1939.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1941-infamy.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1943.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-the-piece-of-paper.html",
+      "mode": "reading",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-harlem-sound-1.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-harlem-sound-2.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-bytesize-cleveland-harrison.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-world-at-war.html",
+      "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
   ]

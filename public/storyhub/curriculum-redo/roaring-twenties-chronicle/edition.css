@@ -1,0 +1,8 @@
+.hero-new,.chapter-hero{background-color:#163330;border:1px solid #c6ac6c}
+.hero-new::before,.chapter-hero::before{filter:grayscale(1) contrast(1.12)}
+.chapter-heading h1{text-wrap:balance}
+.photo-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr));gap:1rem;margin:1.3rem 0}
+.column-photo{min-width:0;margin:0;background:#1d382f;color:#f6ead2;border-top:3px solid #bba25f}
+.column-photo img{display:block;width:100%;height:auto;max-height:23rem;object-fit:contain;background:#10271f}
+.column-photo figcaption{padding:.65rem .9rem;font:500 .88rem/1.55 system-ui,sans-serif}
+.column-photo a{color:#f0d487;text-decoration:underline;text-underline-offset:.16em}
