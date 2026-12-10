@@ -28,7 +28,10 @@
       "title": "Peace at what price?",
       "claim": "Munich shows the risks of diplomacy under threat.",
       "namedPeople": [],
-      "visualAnchorIds": [],
+      "visualAnchorIds": [
+        "munich",
+        "heston"
+      ],
       "interactionIds": []
     },
     {
@@ -36,7 +39,11 @@
       "title": "The world ignites",
       "claim": "Multiple invasions widened the war through December 1941.",
       "namedPeople": [],
-      "visualAnchorIds": [],
+      "visualAnchorIds": [
+        "pact",
+        "border",
+        "pearl"
+      ],
       "interactionIds": []
     },
     {
@@ -44,7 +51,10 @@
       "title": "The tide turns",
       "claim": "Different fronts and campaigns changed wartime momentum.",
       "namedPeople": [],
-      "visualAnchorIds": [],
+      "visualAnchorIds": [
+        "midway",
+        "stalingrad"
+      ],
       "interactionIds": []
     },
     {
@@ -52,7 +62,12 @@
       "title": "Freedom at home?",
       "claim": "War mobilization coexisted with discrimination and incarceration.",
       "namedPeople": [],
-      "visualAnchorIds": [],
+      "visualAnchorIds": [
+        "rosie",
+        "tuskegee",
+        "manzanar",
+        "removal"
+      ],
       "interactionIds": []
     },
     {
@@ -60,7 +75,10 @@
       "title": "Across an ocean",
       "claim": "Geography, logistics and heavy casualties shaped the Pacific campaign.",
       "namedPeople": [],
-      "visualAnchorIds": [],
+      "visualAnchorIds": [
+        "bataan",
+        "tarawa"
+      ],
       "interactionIds": []
     },
     {
@@ -68,7 +86,9 @@
       "title": "Victory was not the end",
       "claim": "Liberation, genocide, trials, and laws reveal the moral stakes of war.",
       "namedPeople": [],
-      "visualAnchorIds": [],
+      "visualAnchorIds": [
+        "omaha"
+      ],
       "interactionIds": []
     },
     {
