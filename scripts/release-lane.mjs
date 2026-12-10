@@ -162,6 +162,28 @@ const safeWorkPanelChange = ({ baseText, targetText, targetCatalog }) => {
 
 const routeForHubPath = path => path.startsWith('public/hubs/') ? `/${path.slice('public/'.length)}` : null;
 
+const listAt = (projectRoot, ref, prefix, { index = false } = {}) => names(index
+  ? git(projectRoot, ['ls-files', '-z', '--', prefix], { allowFailure: true })
+  : git(projectRoot, ['ls-tree', '-r', '-z', '--name-only', ref, '--', prefix], { allowFailure: true }));
+
+// A StoryHub's own media folder (public/hubs/<folder>/) rides the fast lane
+// only when the folder holds no page of its own, at least one catalogued
+// StoryHub uses it, and no other hub page or site source does. Anything
+// else, such as a game folder, fails closed to the full lane.
+const hubMediaRoutes = ({ projectRoot, headRef, targetOptions, targetCatalog, folder }) => {
+  const inside = listAt(projectRoot, headRef, `public/hubs/${folder}/`, targetOptions);
+  if (inside.some(path => /\.html?$/i.test(path))) return null;
+  const pattern = new RegExp(`(^|[^A-Za-z0-9_-])${folder.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/`);
+  const pages = listAt(projectRoot, headRef, 'public/hubs/', targetOptions).filter(path => /^public\/hubs\/[^/]+\.html$/.test(path));
+  const users = pages.filter(path => pattern.test(readAt(projectRoot, headRef, path, targetOptions)));
+  if (!users.length) return null;
+  const routes = users.map(routeForHubPath);
+  if (routes.some(route => !targetCatalog.has(route))) return null;
+  const sources = listAt(projectRoot, headRef, 'src/', targetOptions).filter(path => path !== 'src/data/storyhubs.ts');
+  if (sources.some(path => readAt(projectRoot, headRef, path, targetOptions).includes(`/hubs/${folder}/`))) return null;
+  return routes;
+};
+
 export function classifyRelease({ projectRoot = root, baseRef, headRef = 'HEAD', index = false } = {}) {
   if (!baseRef) return { mode: 'full', routes: [], changed: [], disallowed: ['missing base ref'], reason: 'No comparison base was available.' };
   const diffArgs = index
@@ -180,6 +202,7 @@ export function classifyRelease({ projectRoot = root, baseRef, headRef = 'HEAD',
   const knownHubPaths = new Set([...baseCatalog, ...targetCatalog].map(route => `public${route}`));
   const routes = new Set(['/storyhubs/']);
   const disallowed = [];
+  const mediaCache = new Map();
 
   for (const path of changed) {
     if (path === 'src/data/storyhubs.ts') continue;
@@ -189,6 +212,12 @@ export function classifyRelease({ projectRoot = root, baseRef, headRef = 'HEAD',
       const route = routeForHubPath(path);
       if (route && targetCatalog.has(route)) routes.add(route);
       continue;
+    }
+    const media = /^public\/hubs\/([^/]+)\/.+/.exec(path);
+    if (media) {
+      if (!mediaCache.has(media[1])) mediaCache.set(media[1], hubMediaRoutes({ projectRoot, headRef, targetOptions, targetCatalog, folder: media[1] }));
+      const used = mediaCache.get(media[1]);
+      if (used) { used.forEach(route => routes.add(route)); continue; }
     }
     if (path === workPanelPath) {
       const baseText = readAt(projectRoot, baseRef, path);

@@ -5,7 +5,7 @@ Personal classroom website for a social studies teacher (US History 9, Hidden Hi
 ## Stack
 
 - Astro 7 (static output), Tailwind CSS 4 via `@tailwindcss/vite`
-- Deployed on Netlify from GitHub (`Grantauch/the-desk`). Every push to `main` rebuilds the site.
+- Served from grant-server since Dec 9 2026, not Netlify. The server builds `main` of `Grantauch/the-desk` and publishes it within about a minute of a merge. Only the site's functions, the editor sign in and form posts still run on the Netlify project, passed through by the server.
 - Local commands: `npm run dev` (localhost:4321), `npm run build`, `npm run preview`
 
 ## Where things live
@@ -94,7 +94,9 @@ Verification must not change tracked source or data. Netlify, GitHub Actions, an
 
 ## Deploy
 
-Stage only the paths you actually changed and read `git diff --cached` before committing. Upload a review branch and open a pull request; protected main requires the GitHub `build` check, which also runs `browser:test`. Never bypass protection. Local publishing shortcuts upload the verified commit to a review branch and preserve local work, including edits made during upload. Merge with a merge commit so the authoring checkout can later fast-forward; never reset it to discard pending work. Confirm the exact Netlify production commit separately.
+Stage only the paths you actually changed and read `git diff --cached` before committing. Upload a review branch and open a pull request; protected main requires the GitHub `build` check, which also runs `browser:test`. Never bypass protection. Local publishing shortcuts upload the verified commit to a review branch and preserve local work, including edits made during upload. Merge with a merge commit so the authoring checkout can later fast-forward; never reset it to discard pending work. After a merge, open the live grant-desk.com page to confirm it published.
+
+The `build` check picks a lane with `scripts/release-lane.mjs`. A StoryHub-only change (a catalogued hub page, its own media folder under `public/hubs/<folder>/` that only catalogued hubs use, `public/storyhub/`, StoryHub manifests or the catalog) takes the fast lane: Turn In tests, StoryHub validation, the site build and a browser check of just the changed hubs, so a lesson fix can go live in minutes. Anything else, including any game, takes the full lane with every suite. `npm run release:classify -- --base origin/main` shows which lane a branch will take.
 
 `npm run browser:test` uses the built site: nine routes at 320, 390, and 1440 pixels; full-page WCAG A/AA and contrast; search focus/Enter/Escape; course/calendar agreement; timer pause/reset/fullscreen; first-screen daily actions with ordinary and reduced motion. External services are stubbed offline, so no student service is contacted. Screenshots and accessibility reports are in `browser-results/`, with traces on failure; GitHub retains these artifacts for seven days.
 
