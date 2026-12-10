@@ -20,7 +20,8 @@ jobs:
     # Keep all gates, including 600 balance games and the five-real-minute town
     # observation. The full suite exceeded 30 minutes in run 39816669934.
     # Run 43068266893 reached 45 minutes in the final browser suite.
-    timeout-minutes: 65
+    # Run 48545288505 (PR 832) was cancelled at 65 minutes in the last browser step.
+    timeout-minutes: 90
     steps:
       - name: Check out the site
         uses: actions/checkout@v7
