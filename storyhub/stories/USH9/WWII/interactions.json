@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WWII",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "origins",
+      "type": "regime-dossier",
+      "teaches": "Compare different authoritarian governments to resist flattening their ideology.",
+      "studentAction": "Select governments",
+      "feedback": "Events and policy context update",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    },
+    {
+      "id": "I02",
+      "chapterId": "appeasement",
+      "type": "munich-lab",
+      "teaches": "Compare costs and consequences of different 1938 diplomatic approaches.",
+      "studentAction": "Select strategy",
+      "feedback": "Feedback shows historically plausible tradeoffs",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    },
+    {
+      "id": "I03",
+      "chapterId": "outbreak",
+      "type": "dispatches",
+      "teaches": "Track war escalation across a dated chronology.",
+      "studentAction": "Open dated dispatch",
+      "feedback": "Cause and consequence are revealed",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    },
+    {
+      "id": "I04",
+      "chapterId": "turning",
+      "type": "theater-map",
+      "teaches": "Compare European and Pacific campaign logistics.",
+      "studentAction": "Select theater",
+      "feedback": "Map routes and explanatory text change",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    },
+    {
+      "id": "I05",
+      "chapterId": "homefront",
+      "type": "order-source",
+      "teaches": "Distinguish original executive order text from discriminatory implementation.",
+      "studentAction": "Choose supported interpretation",
+      "feedback": "Feedback clarifies source claims",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    },
+    {
+      "id": "I06",
+      "chapterId": "pacific",
+      "type": "pacific-sequence",
+      "teaches": "Order four campaigns and understand the limits of the sequence.",
+      "studentAction": "Move events with keyboard-accessible buttons",
+      "feedback": "Specific ordering feedback and dates",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    },
+    {
+      "id": "I07",
+      "chapterId": "aftermath",
+      "type": "atomic-claims",
+      "teaches": "Evaluate the historiographical uncertainty surrounding 1945 surrender.",
+      "studentAction": "Select a claim",
+      "feedback": "Evidence feedback distinguishes settled facts and contested interpretations",
+      "staticFallback": "The chapter contains the full chronology and argument in accessible prose before the interaction.",
+      "identityFit": "Historical dossiers and dispatch navigation.",
+      "status": "candidate"
+    }
+  ]
+}

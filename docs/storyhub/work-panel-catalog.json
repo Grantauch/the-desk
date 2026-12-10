@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 89,
+  "catalogueCount": 90,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -444,6 +444,11 @@
     },
     {
       "hub": "ush9-bytesize-cleveland-harrison.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-world-at-war.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
