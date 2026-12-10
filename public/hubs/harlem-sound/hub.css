@@ -1,0 +1,252 @@
+
+/* VOICE: a late night radio host telling young listeners a true story, warm and exact.
+   IDEA: the page behaves like a Harlem dance hall mural that can hear. Notes flock like birds and move to the records.
+   PICTURE: a full screen canvas sky of music notes over concentric sound rings, reacting to the audio analyser.
+   COLOUR and TYPE: violet night ground, gold notes, rose accent, cream text. Bodoni Moda for headlines, Libre Franklin for reading.
+   LAYOUT: chapters stacked down the page, story text in dark panels, players and interactives full width, a who what when where dock fixed at the bottom. */
+:root{color-scheme:dark;--bg:#060508;--bg2:#0d0b10;--panel:linear-gradient(180deg,rgba(13,11,15,.94),rgba(6,5,8,.97));--ink:#eee5d4;--mute:#b3a998;--gold:#e9b44c;--rose:#cf6448;--sky:#86a6c8;--line:rgba(233,180,76,.26)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Libre Franklin",system-ui,sans-serif;overflow-x:clip;padding-top:64px}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.8vw,54px);margin:.15em 0 .45em}
+h3{font-size:clamp(24px,2.8vw,32px);margin:1.4em 0 .5em}
+a{color:var(--gold)}
+button{font:inherit;color:inherit}
+.btn{min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer;font-weight:600}
+.btn.solid{background:var(--gold);color:#120c06}
+.btn:hover{background:rgba(233,180,76,.16)}.btn.solid:hover{background:#f4c766}
+.btn[aria-pressed=true]{background:var(--gold);color:#120c06}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+main{position:relative;z-index:1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.panel{background:var(--panel);border:1px solid rgba(233,180,76,.11);border-radius:18px;padding:clamp(18px,3vw,36px);box-shadow:0 40px 90px rgba(0,0,0,.65)}
+.prose{max-width:68ch}.prose p{margin:0 0 1em}
+.ch{padding:clamp(56px,9vw,120px) 0 0}
+.yr{font:italic 600 clamp(40px,7vw,86px)/1 "Bodoni Moda",Georgia,serif;color:var(--gold);margin:0}
+.read{min-height:44px;border:1px solid rgba(255,255,255,.22);background:transparent;border-radius:999px;padding:8px 14px;cursor:pointer;color:var(--mute);font-size:15px}
+.read[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10px;background:#000;filter:contrast(1.1) brightness(.92) sepia(.18);box-shadow:0 18px 50px rgba(0,0,0,.7)}
+video{filter:contrast(1.08) sepia(.12)}
+.vign{position:fixed;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse 80% 75% at 50% 45%,transparent 50%,rgba(0,0,0,.72) 100%)}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:3;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 45% 55% at 74% 48%,rgba(233,180,76,.1),transparent 70%)}
+.hero{position:relative}
+figcaption{font-size:14px;line-height:1.45;color:var(--mute);margin-top:8px}
+.tall img{max-height:560px;object-fit:contain}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(18px,3vw,40px);align-items:start}
+.stackgap>*+*{margin-top:clamp(18px,2.6vw,30px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+blockquote{margin:1.2em 0;padding:4px 0 4px 20px;border-left:3px solid var(--rose);font:italic 500 clamp(20px,2.2vw,25px)/1.4 "Bodoni Moda",Georgia,serif}
+blockquote cite{display:block;margin-top:8px;font:400 15px/1.4 "Libre Franklin",sans-serif;color:var(--mute)}
+.kick{color:var(--mute);margin:0 0 6px}
+.note{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+
+.hero{min-height:calc(100svh - 64px);display:grid;align-items:center;padding:28px 0 40px}
+.hero .wrap{width:100%}
+.herotext{max-width:600px}
+.hero h1{font-size:clamp(50px,7.2vw,104px);letter-spacing:-.01em;margin:.06em 0 .22em}
+.hero h1 em{display:block;font-weight:600;color:var(--gold)}
+.lede{font-size:clamp(17px,1.5vw,20px);max-width:46ch;margin:0}
+.herobtns{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:26px;font-size:15px}
+.toc a{color:var(--mute);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.2);padding:6px 0}
+.toc a:hover{color:var(--gold)}
+@media(max-width:860px){.hero{align-items:start;padding-top:28px}.herotext{max-width:none}.hero{min-height:auto;padding-bottom:6vh}}
+
+
+.mapbox .fig{background:#08070a;border-radius:14px}
+#north .panel{background:rgba(10,9,13,.985)}
+.mapbox{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+@media(max-width:860px){.mapbox{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative}.fig canvas{display:block;width:100%}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.seg .btn{padding:8px 16px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.2em;gap:10px;align-items:center;font-size:15px}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.track{height:14px;background:rgba(255,255,255,.08);border-radius:7px;overflow:hidden}
+.track span{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--gold));border-radius:7px;transition:width .7s ease}
+.callout{border-left:3px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;font-size:16px}
+.mini{margin-top:18px}
+.mini h4{margin:0 0 8px;font:600 15px/1.3 "Libre Franklin",sans-serif;color:var(--mute)}
+
+
+.predict{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.pile{display:flex;flex-wrap:wrap;gap:8px}
+.ans{font-size:15px;line-height:1.35;padding:8px 12px;border-radius:12px;background:rgba(244,236,221,.08);border:1px solid rgba(244,236,221,.14);transition:transform .5s ease,opacity .5s}
+.ans b{color:var(--gold);font-weight:700;margin-right:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.col h4{margin:0 0 6px;font:700 16px/1.3 "Libre Franklin",sans-serif}
+.col .cnt{display:block;font:800 44px/1 "Bodoni Moda",serif;color:var(--gold)}
+.col .ans{display:block;margin-top:8px}
+.col .track{margin:8px 0 4px}
+.scroller{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.scroller>*{flex:0 0 min(420px,86%);scroll-snap-align:start}
+.qcard{background:rgba(244,236,221,.07);border:1px solid var(--line);border-radius:14px;padding:18px;font:italic 500 19px/1.45 "Bodoni Moda",serif}
+.qcard small{display:block;margin-top:10px;font:400 14px/1.4 "Libre Franklin",sans-serif;color:var(--mute);font-style:normal}
+.navbtns{display:flex;gap:8px;margin-top:8px}
+
+
+.rec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,2.4vw,24px);align-items:center;background:rgba(244,236,221,.05);border:1px solid var(--line);border-radius:18px;padding:clamp(14px,2vw,20px)}
+.ring{width:clamp(112px,14vw,150px);aspect-ratio:1;border-radius:50%;padding:5px;background:conic-gradient(var(--gold) calc(var(--p,0)*360deg),rgba(255,255,255,.1) 0)}
+.disc{width:100%;height:100%;border-radius:50%;border:0;cursor:pointer;position:relative;padding:0;background:radial-gradient(circle,#0000 0 31%,#000 31.5%),repeating-radial-gradient(circle,#1a1a1d 0 1.5px,#0e0e10 1.5px 3.2px);box-shadow:inset 0 0 0 1px #000,0 10px 24px rgba(0,0,0,.45)}
+.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(135deg,rgba(255,255,255,.14),transparent 40%,transparent 60%,rgba(255,255,255,.08))}
+.lab{position:absolute;inset:31%;border-radius:50%;background:var(--lab,#9e2b25);display:grid;place-content:center;color:#fff3dc;font:italic 700 16px/1 "Bodoni Moda",serif}
+.lab::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:#0c0a12}
+.rec.on .disc{animation:spin 1.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rt{font:800 clamp(22px,2.4vw,28px)/1.1 "Bodoni Moda",serif;margin:0}
+.ra{margin:4px 0 10px;color:var(--mute);font-size:15px}
+.ctrl{display:flex;align-items:center;gap:12px}
+.pbtn{min-width:96px}
+.bar{flex:1;height:10px;border-radius:5px;background:rgba(255,255,255,.12);cursor:pointer;overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--gold)}
+.tm{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.listen{margin:12px 0 0;font-size:16px}.listen b{color:var(--gold)}
+@media(max-width:560px){.rec{grid-template-columns:minmax(0,1fr)}.ring{width:132px}}
+video{display:block;width:100%;border-radius:10px;background:#000;aspect-ratio:4/3}
+
+
+.twelve{display:grid;gap:10px;margin:8px 0 14px}
+.trow{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:12px;align-items:center}
+.tag{font:800 26px/1 "Bodoni Moda",serif;color:var(--gold);text-align:center}
+.trow.b .tag{color:var(--rose)}
+.bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.bars i{font-style:normal;text-align:center;padding:10px 0;border-radius:8px;background:rgba(255,255,255,.07);font-size:15px;font-weight:600;position:relative;transition:background .15s,transform .15s}
+.bars i:nth-child(n+3){background:rgba(134,166,200,.1)}
+.bars i.hit{background:var(--gold)!important;color:#120c06;transform:translateY(-2px)}
+.lyr{grid-column:2;margin:2px 0 4px;font:italic 500 clamp(18px,2vw,22px)/1.35 "Bodoni Moda",serif;transition:color .2s}
+.trow.live .lyr{color:var(--gold)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin:6px 0 12px}
+.legend span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px;background:rgba(255,255,255,.18)}
+.legend span.ans2::before{background:rgba(134,166,200,.35)}
+
+
+.keys{position:relative;height:150px;display:flex;user-select:none;margin:8px 0 12px;border-radius:0 0 8px 8px;overflow:hidden}
+.keys .w{flex:1;background:#f3eadb;border:1px solid #2a2140;border-top:0;border-radius:0 0 6px 6px;position:relative;transition:background .08s}
+.keys .w.hit{background:var(--gold)}
+.keys .k{position:absolute;top:0;width:calc(100%/22*.62);height:62%;background:#151018;border-radius:0 0 4px 4px;z-index:2;transform:translateX(-50%);transition:background .08s}
+.keys .k.hit{background:var(--rose)}
+.klab{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:13px;color:#4a3d63}
+.slide{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 14px}
+.slide input{flex:1;min-width:180px;accent-color:var(--gold);height:44px}
+.slide output{min-width:7em;font-weight:600}
+
+
+.bands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+@media(max-width:860px){.bands{grid-template-columns:minmax(0,1fr)}}
+.band{border-radius:18px;border:1px solid var(--line);padding:clamp(14px,2vw,20px);background:rgba(244,236,221,.04)}
+.band.sel{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.band .rec{background:none;border:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{font-size:14px;line-height:1.3;padding:6px 10px;border-radius:10px;border:1px solid rgba(255,255,255,.12)}
+.chip b{display:block;font-weight:700}
+.chip.brass{background:rgba(233,180,76,.16)}.chip.reeds{background:rgba(207,100,72,.18)}.chip.rhythm{background:rgba(134,166,200,.16)}
+#bandfly{display:block;width:100%;height:220px}
+.swingrow{position:relative;height:64px;margin:10px 0;border-radius:10px;background:rgba(255,255,255,.05)}
+.swingrow i{position:absolute;top:50%;width:22px;height:22px;margin:-11px;border-radius:50%;background:rgba(244,236,221,.5);transition:left .25s ease}
+.swingrow i.on{background:var(--gold);box-shadow:0 0 14px var(--gold)}
+.swingrow i.off{width:16px;height:16px;margin:-8px;background:rgba(207,100,72,.75)}
+.swingrow b{position:absolute;top:0;bottom:0;width:1px;background:rgba(255,255,255,.18)}
+
+
+.hmap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+@media(max-width:860px){.hmap{grid-template-columns:minmax(0,1fr)}}
+.venues{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.venues button{min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:transparent;cursor:pointer;font-size:15px}
+.venues button[aria-pressed=true]{background:var(--gold);color:#120c06;border-color:var(--gold)}
+.vcard h4{font:800 26px/1.1 "Bodoni Moda",serif;margin:4px 0 6px}
+.vcard .vy{color:var(--gold);font-weight:700;margin:0}
+.vcard .hear{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.vcard .hear b{color:var(--gold)}
+
+
+.poem{position:relative;border-radius:14px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.06);touch-action:pan-y}
+.poem canvas{display:block;width:100%}
+.pctl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.gloss{margin-top:12px;min-height:3em}
+.gloss h4{margin:0 0 4px;font:800 22px/1.1 "Bodoni Moda",serif;color:var(--gold)}
+details{margin-top:12px}summary{cursor:pointer;color:var(--mute);min-height:44px;display:flex;align-items:center}
+details p{font:italic 500 18px/1.5 "Bodoni Moda",serif;white-space:pre-line;margin:6px 0}
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.voice{border:1px solid var(--line);border-radius:16px;padding:18px;background:rgba(244,236,221,.04)}
+.voice h4{margin:0 0 6px;font:800 22px/1.15 "Bodoni Moda",serif}
+.voice p{margin:0 0 .8em;font-size:16px}
+.voice q{font:italic 500 18px/1.4 "Bodoni Moda",serif;color:var(--gold)}
+
+
+.qs{display:grid;gap:12px;counter-reset:q}
+.qs li{list-style:none;padding:16px 18px 16px 56px;position:relative;border:1px solid var(--line);border-radius:14px;background:rgba(244,236,221,.04)}
+.qs li::before{counter-increment:q;content:counter(q);position:absolute;left:16px;top:12px;font:800 26px/1 "Bodoni Moda",serif;color:var(--gold)}
+.src{font-size:14px;color:var(--mute)}.src li{margin-bottom:4px}
+
+
+.dock{position:fixed;left:0;right:0;top:0;z-index:30;display:flex;align-items:center;gap:8px;padding:8px max(2vw,10px);background:rgba(4,4,6,.97);border-bottom:1px solid var(--line)}
+.dock .ctx{display:flex;gap:6px}
+.dock .ctx button{min-height:44px;min-width:44px;padding:6px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:transparent;cursor:pointer;font-weight:600;font-size:15px}
+.dock .ctx button[aria-expanded=true]{background:var(--gold);color:#120c06;border-color:var(--gold)}
+.np{flex:1;display:flex;align-items:center;gap:10px;justify-content:flex-end;font-size:14px;color:var(--mute)}
+.np .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:36ch}
+.np .t b{color:var(--ink)}
+.np button{min-height:44px;min-width:44px;border-radius:50%;border:1px solid var(--gold);background:transparent;cursor:pointer;color:var(--gold);font-size:16px}
+.lvl{width:44px;height:26px;display:flex;align-items:end;gap:3px}
+.lvl i{flex:1;background:var(--gold);border-radius:2px;height:10%;transition:height .08s}
+.pop{position:fixed;left:max(2vw,10px);top:68px;z-index:31;max-width:min(440px,92vw);background:#0e0c12;border:1px solid var(--gold);border-radius:16px;padding:16px 18px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.pop h5{margin:0 0 6px;font:800 22px/1.1 "Bodoni Moda",serif;color:var(--gold)}
+.pop p{margin:0}
+@media(max-width:600px){.np .t{display:none}.dock .ctx button{padding:6px 9px;font-size:14px}}
+
+/* chapter title bands where the flock spells a word */
+.ftitle{min-height:62vh;display:flex;align-items:flex-end;justify-content:center;padding:0 16px 4vh;pointer-events:none}
+.ftitle p{margin:0;color:var(--mute);font:italic 600 clamp(17px,1.6vw,20px)/1.3 "Bodoni Moda",serif;text-align:center}
+.ftitle .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:600px){.ftitle{min-height:46vh}}
+/* questions */
+.qbox{margin-top:clamp(18px,2.6vw,28px);border-top:1px solid var(--line);padding-top:18px;display:grid;gap:18px}
+.qbox h4{margin:0;font:800 22px/1.15 "Bodoni Moda",serif;color:var(--gold)}
+.q label{display:block;font-weight:600;margin-bottom:8px;line-height:1.45}
+.q textarea{width:100%;min-height:120px;resize:vertical;font:16px/1.55 "Libre Franklin",sans-serif;color:var(--ink);background:rgba(0,0,0,.45);border:1px solid rgba(233,180,76,.28);border-radius:12px;padding:12px 14px}
+.q textarea:focus{outline:3px solid var(--sky);outline-offset:2px;border-color:transparent}
+.q small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+/* blues piano */
+.pkeys{position:relative;height:190px;display:flex;user-select:none;touch-action:none;margin:10px 0 14px;border-radius:0 0 10px 10px;overflow:hidden}
+.pkeys button{border:0;padding:0;cursor:pointer;font:600 14px/1 "Libre Franklin",sans-serif}
+.pkeys .w{flex:1;background:#eee5d4;border:1px solid #1a1410;border-top:0;border-radius:0 0 8px 8px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:10px;gap:4px;color:#3a2f22;transition:background .1s}
+.pkeys .b{position:absolute;top:0;width:calc(100%/10*.6);height:60%;transform:translateX(-50%);z-index:2;background:#0d0b0a;color:#bdb3a3;border-radius:0 0 6px 6px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:8px;gap:3px}
+.pkeys .next{background:var(--gold)!important;color:#120c06!important;box-shadow:0 0 22px var(--gold)}
+.pkeys .down{filter:brightness(.8)}
+.pkeys .blue{box-shadow:inset 0 -8px 0 var(--rose)}
+.pkeys .dim{opacity:.35}
+.pkeys i{font-style:normal;font-size:13px;opacity:.75}
+.phr{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
+.phr span{padding:6px 12px;border-radius:999px;border:1px solid var(--line);font-weight:700}
+.phr span.on{background:var(--gold);color:#120c06}.phr span.done{border-color:var(--gold);color:var(--gold)}
+/* beat maker */
+.bm{overflow-x:auto;padding-bottom:6px}
+.bmgrid{display:grid;grid-template-columns:7.2em repeat(16,minmax(34px,1fr));gap:5px;min-width:720px}
+.bmgrid .lab2{font-size:15px;font-weight:600;align-self:center}
+.bmgrid button{min-height:40px;border-radius:7px;border:1px solid rgba(233,180,76,.18);background:rgba(255,255,255,.05);cursor:pointer;padding:0}
+.bmgrid button:nth-of-type(4n+1){border-color:rgba(233,180,76,.38)}
+.bmgrid button[aria-pressed=true]{background:var(--gold);border-color:var(--gold)}
+.bmgrid button.now{outline:2px solid var(--sky);outline-offset:-2px}
+.bmgrid button[aria-pressed=true].now{background:#fff3cf;box-shadow:0 0 16px var(--gold)}
+.bmrow{display:contents}
+.bmctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.partnav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+
+/* portrait frames */
+.people{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 4px}
+.who{display:flex;align-items:center;gap:12px;margin:0;min-width:0}
+.who .ph{width:72px;height:72px;flex:none;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#2a2216,#0d0b08);box-shadow:0 0 0 2px var(--gold),0 10px 24px rgba(0,0,0,.6)}
+.who .ph img{width:100%;height:100%;object-fit:cover;filter:sepia(.15) contrast(1.05)}
+.who .ph b{font:italic 700 26px/1 "Bodoni Moda",serif;color:var(--gold)}
+.who.has .ph b{display:none}
+.who figcaption{margin:0;font-size:15px;line-height:1.3;color:var(--mute)}
+.who figcaption strong{display:block;color:var(--ink);font-size:16px}
+.voice .who{margin-bottom:12px}.voice .who .ph{width:84px;height:84px}
