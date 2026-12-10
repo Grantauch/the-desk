@@ -1187,6 +1187,21 @@ test('changing the streak rules rebuilds old summaries from the untouched log', 
   assert.ok(rebuilt.days.startsWith('2026-09-08|'));
 });
 
+test('the overnight cleanup rebuilds a stale streak index before school', () => {
+  const c = classroom({ now: new Date('2026-09-08T11:30:00Z') });
+  c.checkIn(PEOPLE.ada, 'Period 1');
+  const key = c.key(PEOPLE.ada, 'Period 1');
+  const summaryKey = c.harness.call('checkInSummaryPropertyKey_', key);
+  c.harness.properties.setProperty(summaryKey, JSON.stringify({ v: 1, studentKey: key, current: 0, best: 0 }));
+  c.harness.properties.setProperty('CHECKIN_INDEX_SCHEMA', 'old-release-fingerprint');
+  c.harness.clock.set(new Date('2026-09-09T07:00:00Z'));
+  c.harness.newRequest();
+  c.harness.signInAs(TEACHER);
+  c.harness.call('dailyCleanup');
+  assert.notEqual(c.harness.properties.getProperty('CHECKIN_INDEX_SCHEMA'), 'old-release-fingerprint');
+  assert.equal(JSON.parse(c.harness.properties.getProperty(summaryKey)).v, 2);
+});
+
 test('the packed day record round-trips a full school year', () => {
   const c = classroom();
   const days = new Map();

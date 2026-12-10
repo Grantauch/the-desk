@@ -6989,6 +6989,9 @@ function dailyCleanup(event) {
     expirePreviousDayPasses_();
     const snapshot=getPassSnapshot_(); reapExpiredQueue_(snapshot.expiredQueue);
     purgeOldPasses_(); purgeOldQueue_(); purgeExpiredActionProofs_();
+    // Rebuild the streak index overnight after a release or roster change, so the
+    // first students of the day never wait on it.
+    try{gdClearMemo_();ensureCheckInOperationalIndex_();}catch(error){ /* the next read retries */ }
     PropertiesService.getScriptProperties().setProperty('LAST_PURGE',dateKey_(new Date()));
   });
 }
