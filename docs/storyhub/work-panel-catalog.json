@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 85,
+  "catalogueCount": 86,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -425,6 +425,11 @@
     {
       "hub": "ush9-wwii-1943.html",
       "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-the-piece-of-paper.html",
+      "mode": "reading",
       "legacyStorageMovedToTab": false
     }
   ]
