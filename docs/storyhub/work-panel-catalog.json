@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 88,
+  "catalogueCount": 89,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -439,6 +439,11 @@
     },
     {
       "hub": "ush9-harlem-sound-2.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-bytesize-cleveland-harrison.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
