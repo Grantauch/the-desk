@@ -26,6 +26,25 @@ export interface StoryHub {
 
 export const storyHubs: StoryHub[] = [
   {
+    slug: 'ush9-indianapolis',
+    href: '/hubs/ush9-indianapolis.html',
+    title: 'indianapolis: four days, five nights',
+    course: 'us history 9',
+    unit: 'world war ii',
+    period: '1945',
+    status: 'interactive documentary · html in canvas',
+    question: 'What happened to the men of USS Indianapolis in the four days before anyone came looking for them?',
+    blurb: 'The whole page sits behind live water on glass. Oil, sun, a squall and a searchlight change the glass as the story moves from the torpedoes of July 30, 1945 through four days in the Philippine Sea, the court martial of Captain McVay and the boy whose school project cleared his name.',
+    cover: '/hubs/indianapolis/cover.webp',
+    coverAlt: 'The title Indianapolis seen through water drops on glass, over a 1945 Navy photograph of the cruiser',
+    topics: ['world war ii', 'uss indianapolis', 'pacific war', 'charles mcvay', 'court martial', 'primary source'],
+    inside: [
+      'Sixteen chapters and fourteen U.S. Navy and National Archives photographs.',
+      'A voyage map, a zigzag comparison, a drift map with an hours slider and a grid of all 1,195 men aboard.',
+      'Six written responses with GrantDesk Turn In.',
+    ],
+  },
+  {
     slug: 'ush9-world-at-war',
     href: '/hubs/ush9-world-at-war.html',
     title: 'World at War: The Decisions That Changed the Century',

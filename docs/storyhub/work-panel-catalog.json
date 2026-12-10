@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 90,
+  "catalogueCount": 91,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -449,6 +449,11 @@
     },
     {
       "hub": "ush9-world-at-war.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-indianapolis.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
