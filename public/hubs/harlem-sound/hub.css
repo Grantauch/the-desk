@@ -244,10 +244,16 @@ details p{font:italic 500 18px/1.5 "Bodoni Moda",serif;white-space:pre-line;marg
 .people{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 4px}
 .who{display:flex;align-items:center;gap:12px;margin:0;min-width:0}
 .who .ph{width:72px;height:72px;flex:none;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#2a2216,#0d0b08);box-shadow:0 0 0 2px var(--gold),0 10px 24px rgba(0,0,0,.6)}
-.who .ph img{width:100%;height:100%;object-fit:cover;filter:sepia(.15) contrast(1.05)}
+.who .ph img{width:100%;height:100%;object-fit:cover;transition:filter .4s,transform .4s}
 .who .ph b{font:italic 700 26px/1 "Bodoni Moda",serif;color:var(--gold)}
 .who.has .ph b{display:none}
 .who figcaption{margin:0;font-size:15px;line-height:1.3;color:var(--mute)}
 .who figcaption strong{display:block;color:var(--ink);font-size:16px}
 .voice .who{margin-bottom:12px}.voice .who .ph{width:84px;height:84px}
 @media (max-height:820px) and (min-width:861px){.hero{padding-top:4px}.hero h1{font-size:clamp(46px,min(7.2vw,10vh),104px);margin:.02em 0 .14em}}
+/* on air: portraits of the people on the record that is playing glow with the sound */
+.who .ph{transition:box-shadow .3s}
+.who.onair .ph{box-shadow:0 0 0 2px var(--gold),0 0 calc(10px + 34px*var(--lv,.4)) calc(1px + 6px*var(--lv,.4)) rgba(233,180,76,.5),0 10px 24px rgba(0,0,0,.6)}
+.who.onair .ph img{filter:brightness(1.12) contrast(1.06);transform:scale(calc(1.02 + .05*var(--lv,0)))}
+.who.onair figcaption strong{color:var(--gold)}
+.who.onair figcaption::after{content:"Playing now";display:block;margin-top:3px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}

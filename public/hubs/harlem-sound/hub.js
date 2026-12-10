@@ -36,7 +36,10 @@ function readLevel(){
 /* ---------- media players ---------- */
 const media=[];let current=null;
 function stopAllExcept(el){media.forEach(m=>{if(m.el!==el&&!m.el.paused)m.el.pause()});synth.stopAll()}
-function refreshPlaying(){anyPlaying=media.some(m=>!m.el.paused)||synth.active();updateDock()}
+/* portraits go on air: whoever made the record that is playing glows with the sound */
+const CREW={'Crazy Blues':['Perry Bradford'],'St. Louis Blues':['W. C. Handy','Louis Armstrong'],'St. Louis Blues, the 1929 film':['W. C. Handy'],'Dipper Mouth Blues':['King Oliver','Louis Armstrong','Lil Hardin'],'Sugar Foot Stomp':['Fletcher Henderson','Don Redman','Louis Armstrong'],'Black and Tan, the 1929 film':['Duke Ellington']};
+function onAir(){const live=media.filter(m=>!m.el.paused);$$('.who').forEach(f=>{const n=f.dataset.name||'';const on=live.some(m=>(m.artist||'').includes(n)||(CREW[m.title]||[]).includes(n));f.classList.toggle('onair',on)})}
+function refreshPlaying(){anyPlaying=media.some(m=>!m.el.paused)||synth.active();onAir();updateDock()}
 function register(el,ui,title,artist){
  const m={el,ui,title,artist};media.push(m);
  el.addEventListener('play',()=>{ensureAudio();hook(el);stopAllExcept(el);current=m;ui&&ui.classList.add('on');setPbtn(ui,true);refreshPlaying()});
@@ -187,7 +190,7 @@ function updateDock(){
  else{npT.textContent='Nothing playing';npB.disabled=true;npB.textContent='▶'}
 }
 npB.addEventListener('click',()=>{if(synth.active()){synth.stopAll();return}if(!current)return;ensureAudio();if(current.el.paused)current.el.play().catch(()=>{});else current.el.pause()});
-let lvT=0;function dockLevel(){if(++lvT%3)return;const l=A.level;bars.forEach((b,i)=>{b.style.height=(10+90*clamp(l*(0.6+((i*37)%5)/6)+(anyPlaying?Math.random()*.15:0),0,1))+'%'})}
+let lvT=0;function dockLevel(){if(++lvT%3)return;const l=A.level;if(!RM)document.documentElement.style.setProperty('--lv',clamp(l,0,1).toFixed(2));bars.forEach((b,i)=>{b.style.height=(10+90*clamp(l*(0.6+((i*37)%5)/6)+(anyPlaying?Math.random()*.15:0),0,1))+'%'})}
 let ctxSec=$('#top');const pop=$('#pop');let popK=null;
 const heads={who:'Who',what:'What',when:'When',where:'Where'};
 function showPop(k){popK=k;$$('#ctx button').forEach(b=>b.setAttribute('aria-expanded',String(b.dataset.k===k)));if(!k){pop.hidden=true;return}$('#popH').textContent=heads[k];$('#popP').textContent=ctxSec.dataset[k]||'';pop.hidden=false}
@@ -536,7 +539,7 @@ if($('#itooPoem'))WordFlock($('#itooPoem'),ITOO,null);
 if($('#riversText'))$('#riversText').textContent=RIVERS.map(l=>l.trim()).join('\n');if($('#itooText'))$('#itooText').textContent=ITOO.join('\n');
 
 /* ---------- portrait frames: initials until a photo file is set in data-photo ---------- */
-$$('.who').forEach(f=>{const p=f.dataset.photo;if(!p)return;const im=new Image();im.alt=f.dataset.name||'';im.src=p;im.decoding='async';f.querySelector('.ph').prepend(im);f.classList.add('has')});
+$$('.who').forEach(f=>{const p=f.dataset.photo;if(!p)return;const im=new Image();im.alt=f.dataset.name||'';im.src=p;im.decoding='async';if(f.dataset.pos)im.style.objectPosition=f.dataset.pos;f.querySelector('.ph').prepend(im);f.classList.add('has')});
 
 /* ---------- blues piano ---------- */
 (()=>{
