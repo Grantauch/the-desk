@@ -47,7 +47,7 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 
 | Code | Standard | Hubs | Status |
 | --- | --- | --- | --- |
-| 8.1.1 | Origins of the Cold War | none | gap |
+| 8.1.1 | Origins of the Cold War | after the handshake | covered |
 | 8.1.2 | Cold War foreign policy and containment | none | gap |
 | 8.1.3 | End of the Cold War | none | gap |
 | 8.2.1 | Demographic changes | none | gap |
@@ -90,3 +90,4 @@ The series is built in the order the class will meet it, so the next unit taught
 | Code | Hub | Live page |
 | --- | --- | --- |
 | 7.2.4 | the paper wall | https://grant-desk.com/hubs/ush9-the-paper-wall.html |
+| 8.1.1 | after the handshake | https://grant-desk.com/hubs/ush9-after-the-handshake.html |
