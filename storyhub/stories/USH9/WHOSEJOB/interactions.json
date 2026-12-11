@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WHOSEJOB",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "notes",
+      "type": "html-in-canvas engraving plate",
+      "teaches": "That each presidency had a public promise, and that the photographs are evidence behind the slogans",
+      "studentAction": "Moves across or taps one of three notes",
+      "feedback": "The live HTML note is drawn through a WebGL shader as an intaglio banknote engraving, and a burin line wipes it back to the photograph",
+      "staticFallback": "Where HTML in canvas is unavailable the notes are ordinary HTML cards with grayscale photographs, and all text is real text",
+      "identityFit": "Treasury engraving language native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "poverty",
+      "type": "line-chart-year-scrubber",
+      "teaches": "How poverty fell among all Americans and fastest among the old between 1959 and 1989, and who was president at each point",
+      "studentAction": "Chooses a group and moves a year slider",
+      "feedback": "The chart marks the year and a sentence gives both rates and the president",
+      "staticFallback": "The readout states every value in words",
+      "identityFit": "Ledger keys and green ink lines",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "choosing",
+      "type": "attribution-sort",
+      "teaches": "How each president's view of government shows in his own sentences",
+      "studentAction": "Assigns eight quotations to Roosevelt, Johnson or Reagan",
+      "feedback": "Each strip reveals the speaker, date and what gave it away, with a running tally",
+      "staticFallback": "Each strip answers independently with a text explanation",
+      "identityFit": "Ledger keys",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "misery",
+      "type": "stacked-bar-reader",
+      "teaches": "What stagflation was and why 1980 voters wanted change",
+      "studentAction": "Chooses a year from 1965 to 1988",
+      "feedback": "The bar is outlined and a sentence explains inflation plus unemployment for that year",
+      "staticFallback": "All values are in the bar labels and readout",
+      "identityFit": "Ledger bars in seal red and treasury green",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "problem",
+      "type": "dual-line-chart",
+      "teaches": "That Reagan cut tax rates far more than he cut spending",
+      "studentAction": "Chooses Roosevelt, Johnson or Reagan",
+      "feedback": "His years are shaded and a sentence describes both lines",
+      "staticFallback": "The readout carries the figures in words",
+      "identityFit": "Ledger keys and engraved lines",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "cuts",
+      "type": "classification-ledger",
+      "teaches": "Which programs came from which era and which ones survived the Reagan years",
+      "studentAction": "Stamps each of nine programs New Deal, Great Society or Reagan years",
+      "feedback": "The correct era is stamped and a kept, cut, grew or created verdict appears",
+      "staticFallback": "Each row works independently and explains itself in text",
+      "identityFit": "Rubber stamp buttons in a ledger table",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "compare",
+      "type": "three-column-comparison",
+      "teaches": "How the three answers differ on jobs, old age, poverty, taxes and results",
+      "studentAction": "Chooses one of five questions",
+      "feedback": "Three columns show each president's words and actions",
+      "staticFallback": "The default question is shown without any action",
+      "identityFit": "Ledger keys and colored column rules",
+      "status": "implemented"
+    }
+  ]
+}
