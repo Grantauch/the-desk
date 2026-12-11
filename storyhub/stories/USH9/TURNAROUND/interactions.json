@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-TURNAROUND",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "court",
+      "type": "dot-grid-comparison",
+      "teaches": "How little Brown changed Southern schools for ten years, and how the 1964 law's threat to federal money started to move the numbers",
+      "studentAction": "Chooses one of three school years",
+      "feedback": "A grid of 1,000 squares turns green for each Black student per 1,000 attending school with white students, with a sentence giving the share and the reason",
+      "staticFallback": "The readout gives each figure in words and the grid has a text label",
+      "identityFit": "Square keys with a hard offset shadow and bus green squares native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "montgomery",
+      "type": "stepped-diagram",
+      "teaches": "That the white section was wherever the driver put the line, so the arrest report's phrase was true and misleading",
+      "studentAction": "Steps through four stops on a top down plan of the bus",
+      "feedback": "Seats fill with white and Black riders, the driver's line slides back a row, and a caption tells what happened at each stop",
+      "staticFallback": "Every stop's caption is plain text, and the first stop shows without any action",
+      "identityFit": "A bus plan in the green of Bus No. 2857 with a rust dashed line like a registrar's mark",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "bill",
+      "type": "regroup-sort",
+      "teaches": "That region explains the Civil Rights Act vote far better than party, because Southern Democrats were the heart of the opposition",
+      "studentAction": "Sorts the House and Senate votes all together, by party, by region, and by both",
+      "feedback": "Green and red squares regroup under new headings with counts and percentages and a sentence on what the sort shows",
+      "staticFallback": "Counts are printed in every heading and the readout explains each sort",
+      "identityFit": "Square ballots and square keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "test",
+      "type": "html-in-canvas-simulation",
+      "teaches": "How a literacy test let a registrar reject any applicant, by making the student take a re-created Alabama test",
+      "studentAction": "Takes dictation of Section 260 as the registrar reads it word by word, answers eight questions, and hands the test in",
+      "feedback": "The page counts the words matched and the answers that fit the workbook, then stamps the sheet Not accepted with no reason and shows Section 20 for comparison",
+      "staticFallback": "The same form works as plain HTML styled as paper where HTML in canvas is missing or fails, and with reduced motion the dictation is slower and the sheet does not animate",
+      "identityFit": "The test is a live form printed on a mimeographed sheet through a WebGL stencil ink shader, the hub's signature effect",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "ballot",
+      "type": "before-after-bars",
+      "teaches": "How fast Black registration rose in the South after the Voting Rights Act, and where it rose most",
+      "studentAction": "Switches between March 1965 and September 1967",
+      "feedback": "Bars for eleven states grow to the new share with a dashed line at half and a sentence on the biggest changes",
+      "staticFallback": "Every percentage is printed beside its bar and the readout names the key changes",
+      "identityFit": "Bus green bars with Mississippi in registrar rust",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "montgomery",
+      "type": "html-in-canvas-print",
+      "teaches": "That the boycott was organized on paper overnight, by Jo Ann Robinson's mimeographed leaflet",
+      "studentAction": "Opens the page and reads the leaflet as it prints",
+      "feedback": "The leaflet's real text rolls off a mimeograph drum with spreading ink, pressure bands and missed letters",
+      "staticFallback": "Plain HTML leaflet styled as paper, no motion with reduced motion",
+      "identityFit": "The hero object of the hub, the same mimeograph shader as the test",
+      "status": "implemented"
+    }
+  ]
+}
