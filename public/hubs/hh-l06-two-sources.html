@@ -68,7 +68,15 @@
     .signal-example{padding:.85rem;background:#ffffff0d;border-top:2px solid var(--brass2)}.signal-example strong{display:block;color:#fff;font-size:1.13rem}.signal-example p{margin:.42rem 0 0;color:var(--glass);font-size:.94rem}
     .paper-record ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:.7rem;padding:0;margin:0}.paper-record li{border-top:2px solid #80632d;padding-top:.5rem;font:inherit}.paper-record li span{display:block;font-size:.76rem;color:#665e50;margin-bottom:.22rem}
     @media(max-width:800px){.signal-compare{margin-left:0}}
-  </style>
+  .answers{padding:6rem 0}
+.answers .ans{background:var(--case2);border:1px solid var(--line);padding:1.2rem 1.3rem;margin-top:1.2rem}
+.answers .ans-tag{display:block;text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.72rem;color:var(--soft);margin-bottom:.4rem}
+.answers label{display:block;font:1.12rem/1.5 Georgia,'Times New Roman',serif;color:var(--glass);margin-bottom:.7rem}
+.answers .ans-hint{display:block;font-family:Arial,Helvetica,sans-serif;font-size:.9rem;color:var(--soft);margin-top:.3rem}
+.answers textarea{width:100%;box-sizing:border-box;min-height:10em;border:1px solid var(--soft);background:var(--case);color:var(--glass);padding:.75rem .85rem;font:1.02rem/1.55 Georgia,'Times New Roman',serif;resize:vertical}
+.answers textarea:focus-visible{outline:3px solid var(--brass2);outline-offset:2px}
+.answers .desk-turnin-slot{margin-top:2rem}
+</style>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to the story</a>
@@ -179,10 +187,40 @@
       <tr><td>Fans discovered the famous clues.</td><td>Fred LaBour says he invented most of the shared list as satire, and later readers checked it downstream.</td><td>Section 2</td></tr><tr><td>So many people found them that something had to be there.</td><td>The branches trace to the same Michigan origins. Repetition is not independence.</td><td>Section 3</td></tr><tr><td>A magazine proved the rumor false and ended it.</td><td><i>Life</i> showed McCartney alive in November 1969, and people kept believing anyway. The rumor faded later as interest died down.</td><td>Section 7</td></tr><tr><td>Watergate was solved by one man in a garage.</td><td>Records, repeat interviews, newsroom rules, hearings, courts, and tapes built the case.</td><td>Sections 4 to 6</td></tr><tr><td>Two sources means a story is true.</td><td>It means the source structure meets a publishing standard. That is not certainty.</td><td>Section 5</td></tr><tr><td>The reporters were smarter.</td><td>The difference was a procedure that separated an origin from an echo.</td><td>Section 8</td></tr>
     </tbody></table></div></section>
 
-    <section class="appendix wrap sources" id="sources"><h2>Where the record comes from.</h2><ul><li>WKNR Detroit broadcast material from October 12, 1969 and later accounts of Russ Gibb's response.</li><li>Fred LaBour's October 14, 1969 Michigan Daily article and his later accounts of writing satire and inventing clues.</li><li><i>Life</i> magazine's November 1969 coverage showing Paul McCartney alive.</li><li><i>Michigan Today</i>, University of Michigan, November 2009, on Fred LaBour's article and his later career.</li><li><i>Washington Post</i> Watergate reporting and accounts of the newsroom's independent-source standard.</li><li>Senate Watergate Committee testimony of Alexander Butterfield, July 16, 1973; <a href="https://www.senate.gov/about/resources/pdf/watergate-final-report-1974.pdf#page=7">the committee’s final report on how staff discovered the tapes</a>.</li><li>National Archives Watergate records and Nixon tapes resources; <i>United States v. Nixon</i> (1974).</li></ul><p class="source-note">The radio dial, the name cards and the two diagrams are drawings, not archival photographs or copies of documents. Accounts differ on the order in which stations picked up the rumor, so no station by station timeline appears here.</p></section>
+    <section class="appendix wrap answers" id="questions"><h2>Questions</h2><p>Answer each question in your own words, about 100 to 150 words each.</p>
+      <div class="ans">
+        <span class="ans-tag">Question 1</span>
+        <label for="ts-q1">Fred LaBour says he made up most of the clues in his October 14, 1969 Michigan Daily review as a joke. Explain how readers in California came to treat those clues as real news.<span class="ans-hint">Use Russ Gibb and WKNR in your answer.</span></label>
+        <textarea id="ts-q1" name="Paul Is Dead and Watergate: question 1" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 2</span>
+        <label for="ts-q2">Fans in Cleveland and Sacramento found the same clues without knowing each other. Why does that agreement not count as two independent sources?<span class="ans-hint">Explain where each group got its checklist.</span></label>
+        <textarea id="ts-q2" name="Paul Is Dead and Watergate: question 2" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 3</span>
+        <label for="ts-q3">Ben Bradlee's editors would not print information from an unnamed source until a second, independent source confirmed it. Explain why the Post used that rule, and what went wrong with the October 25, 1972 story about H. R. Haldeman.<span class="ans-hint">About 100 to 150 words.</span></label>
+        <textarea id="ts-q3" name="Paul Is Dead and Watergate: question 3" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 4</span>
+        <label for="ts-q4">On August 1, 1972 Woodward and Bernstein reported that a $25,000 check for Nixon's reelection campaign landed in Bernard Barker's bank account. Why was a bank record so useful to the reporters?<span class="ans-hint">Compare a record with a witness.</span></label>
+        <textarea id="ts-q4" name="Paul Is Dead and Watergate: question 4" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 5</span>
+        <label for="ts-q5">Life put Paul McCartney on its November 7, 1969 cover with his family, and some believers said the man in the pictures was a lookalike. Why is a claim that no evidence can touch a weak claim?<span class="ans-hint">Name a finding that would have ended the Watergate reporting if it had turned up.</span></label>
+        <textarea id="ts-q5" name="Paul Is Dead and Watergate: question 5" rows="6"></textarea>
+      </div>
+      <div data-desk-turnin class="desk-turnin-slot" aria-label="Student Turn In"></div>
+</section>
+
+    
+<section class="appendix wrap sources" id="sources"><h2>Where the record comes from.</h2><ul><li>WKNR Detroit broadcast material from October 12, 1969 and later accounts of Russ Gibb's response.</li><li>Fred LaBour's October 14, 1969 Michigan Daily article and his later accounts of writing satire and inventing clues.</li><li><i>Life</i> magazine's November 1969 coverage showing Paul McCartney alive.</li><li><i>Michigan Today</i>, University of Michigan, November 2009, on Fred LaBour's article and his later career.</li><li><i>Washington Post</i> Watergate reporting and accounts of the newsroom's independent-source standard.</li><li>Senate Watergate Committee testimony of Alexander Butterfield, July 16, 1973; <a href="https://www.senate.gov/about/resources/pdf/watergate-final-report-1974.pdf#page=7">the committee’s final report on how staff discovered the tapes</a>.</li><li>National Archives Watergate records and Nixon tapes resources; <i>United States v. Nixon</i> (1974).</li></ul><p class="source-note">The radio dial, the name cards and the two diagrams are drawings, not archival photographs or copies of documents. Accounts differ on the order in which stations picked up the rumor, so no station by station timeline appears here.</p></section>
   </main>
 
-  <aside class="notes" id="notes" aria-label="Private notes saved on this device"><button class="notes__head" id="notesToggle" aria-expanded="false"><span>your notes · saved on this device</span><span aria-hidden="true">↑</span></button><textarea id="notesText" aria-label="StoryHub notes" placeholder="Write the source question you want to remember..."></textarea><div class="notes__actions"><button class="control" id="copyNotes">copy notes</button><button class="control" id="downloadNotes">download</button></div></aside>
+  <aside class="notes" id="notes" aria-label="Private notes saved on this device" data-desk-skip><button class="notes__head" id="notesToggle" aria-expanded="false"><span>your notes · saved on this device</span><span aria-hidden="true">↑</span></button><textarea id="notesText" aria-label="StoryHub notes" placeholder="Write the source question you want to remember..."></textarea><div class="notes__actions"><button class="control" id="copyNotes">copy notes</button><button class="control" id="downloadNotes">download</button></div></aside>
   <noscript><style>.trace-step{opacity:1}.test-field div{display:block}.notes{display:none}</style></noscript>
   <script>
     const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];

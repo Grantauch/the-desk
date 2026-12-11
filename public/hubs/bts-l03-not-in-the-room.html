@@ -77,7 +77,15 @@
     @media(max-width:480px){.crumb{display:none}.bid-grid,.occupation-list{grid-template-columns:1fr}.instrument__head{display:block}.instrument__head .reset{margin-top:1rem}.identity-placeholder{grid-template-columns:1fr}.identity-placeholder__mark{min-height:6rem}.hero-ledger__row{grid-template-columns:4.2rem 1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.notes{transition:none}.point{opacity:1;transform:translate(-50%,-50%) scale(1)}}
     @media print{.topbar,.notes,.reset,.advance,.market-switch,.occupation-list{display:none!important}body{background:#fff}.chapter,.appendix{break-inside:avoid}.instrument,.hero-ledger,.plain-talk{box-shadow:none}.point{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-  </style>
+  .answers{padding:6rem 0}
+.answers .ans{background:var(--paper-light);border:1px solid var(--faded);padding:1.2rem 1.3rem;margin-top:1.2rem}
+.answers .ans-tag{display:block;text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.72rem;color:var(--faded);margin-bottom:.4rem}
+.answers label{display:block;font:1.12rem/1.5 Georgia,'Times New Roman',serif;color:var(--ink);margin-bottom:.7rem}
+.answers .ans-hint{display:block;font-family:Arial,Helvetica,sans-serif;font-size:.9rem;color:var(--faded);margin-top:.3rem}
+.answers textarea{width:100%;box-sizing:border-box;min-height:10em;border:1px solid var(--faded);background:var(--white);color:var(--ink);padding:.75rem .85rem;font:1.02rem/1.55 Georgia,'Times New Roman',serif;resize:vertical}
+.answers textarea:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.answers .desk-turnin-slot{margin-top:2rem}
+</style>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to the story</a>
@@ -256,10 +264,40 @@
       <tr><td>The National League invented professional baseball.</td><td>Professional baseball came first. The League made club-owner control durable.</td><td>Section 1</td></tr><tr><td>Hulbert locked the door until the deal was done.</td><td>The meeting and date are documented. The locked door comes from later memoir.</td><td>Section 2</td></tr><tr><td>The constitution was about playing rules.</td><td>It also set entry, territory, product standards, a national title, and owner governance.</td><td>Section 3</td></tr><tr><td>Players signed the reserve rule.</td><td>Owners agreed among themselves not to bid for listed players.</td><td>Section 5</td></tr><tr><td>The owners were simply villains.</td><td>The instability was real and the fixes worked. The documented finding is the direction of the power transfer.</td><td>Section 10</td></tr><tr><td>Sports leagues naturally became closed franchises.</td><td>The documents restrict entry, territory, and labor bidding. Other structures were possible.</td><td>Section 10</td></tr>
     </tbody></table></div></section>
 
-    <section class="appendix page sources" id="sources"><h2>Where the record comes from.</h2><ul><li><i>Constitution of the National League of Professional Base Ball Clubs</i>, 1876.</li><li>Society for American Baseball Research material on William Hulbert, the founding meeting, enforcement, and the reserve agreement. See also <a href="https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5655288_003/ldpd_5655288_003.pdf#page=43">the period account in the <i>New York Clipper Annual</i></a>.</li><li>National Baseball Hall of Fame material on Hulbert's presidency and league expulsions.</li><li>Period scored programs and <i>Sporting Life</i> advertising for the measured-audience section.</li><li>Library of Congress material on box scores and the sporting press.</li></ul><p class="source-note">The Hulbert portrait is a small local public-domain derivative and is not enlarged. The interactive diagrams are native HTML explanations, not archival evidence. Exact Cincinnati expulsion dating and broad salary comparisons remain deliberately bounded where accounts differ.</p></section>
+    <section class="appendix page answers" id="questions"><h2>Questions</h2><p>Answer each question in your own words, about 100 to 150 words each.</p>
+      <div class="ans">
+        <span class="ans-tag">Question 1</span>
+        <label for="nl-q1">Professional baseball already existed when William Hulbert called owners to the Grand Central Hotel on February 2, 1876. Describe the problems the owners wanted the National League to fix.<span class="ans-hint">Use one example of a club or player that hurt the schedule.</span></label>
+        <textarea id="nl-q1" name="The National League of 1876: question 1" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 2</span>
+        <label for="nl-q2">"One club per city" never names a winner. Explain who the rule protected, and what the word franchise means in baseball.<span class="ans-hint">About 100 to 150 words.</span></label>
+        <textarea id="nl-q2" name="The National League of 1876: question 2" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 3</span>
+        <label for="nl-q3">In September 1879 the owners agreed that each club could keep five players on a reserve list. Explain how that rule held down pay even though no owner had to cut anyone's wages.<span class="ans-hint">Use what happens to a player's pay when four clubs can bid for him.</span></label>
+        <textarea id="nl-q3" name="The National League of 1876: question 3" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 4</span>
+        <label for="nl-q4">Under Hulbert the league expelled Cincinnati and refused beer sales and Sunday games, even though both brought in money. Why would owners give up that money?<span class="ans-hint">Explain who the league wanted to win over.</span></label>
+        <textarea id="nl-q4" name="The National League of 1876: question 4" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 5</span>
+        <label for="nl-q5">A reserved ballplayer could earn more than a machinist and still have less freedom to change jobs. Who had the better deal? Explain your answer using both pay and freedom.<span class="ans-hint">Take a clear side.</span></label>
+        <textarea id="nl-q5" name="The National League of 1876: question 5" rows="6"></textarea>
+      </div>
+      <div data-desk-turnin class="desk-turnin-slot" aria-label="Student Turn In"></div>
+</section>
+
+    
+<section class="appendix page sources" id="sources"><h2>Where the record comes from.</h2><ul><li><i>Constitution of the National League of Professional Base Ball Clubs</i>, 1876.</li><li>Society for American Baseball Research material on William Hulbert, the founding meeting, enforcement, and the reserve agreement. See also <a href="https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5655288_003/ldpd_5655288_003.pdf#page=43">the period account in the <i>New York Clipper Annual</i></a>.</li><li>National Baseball Hall of Fame material on Hulbert's presidency and league expulsions.</li><li>Period scored programs and <i>Sporting Life</i> advertising for the measured-audience section.</li><li>Library of Congress material on box scores and the sporting press.</li></ul><p class="source-note">The Hulbert portrait is a small local public-domain derivative and is not enlarged. The interactive diagrams are native HTML explanations, not archival evidence. Exact Cincinnati expulsion dating and broad salary comparisons remain deliberately bounded where accounts differ.</p></section>
   </main>
 
-  <aside class="notes" id="notes" aria-label="Private notes saved on this device">
+  <aside class="notes" id="notes" aria-label="Private notes saved on this device" data-desk-skip>
     <button class="notes__head" id="notesToggle" aria-expanded="false"><span>your notes · saved on this device</span><span aria-hidden="true">↑</span></button>
     <textarea id="notesText" aria-label="StoryHub notes" placeholder="Write the detail you would want tomorrow..."></textarea>
     <div class="notes__actions"><button class="reset" id="copyNotes">copy notes</button><button class="reset" id="downloadNotes">download</button></div>
