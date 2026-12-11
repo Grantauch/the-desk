@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Self-Evident | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on America's founding ideals, from the Declaration of Independence to the Reconstruction amendments, and the people who held the country to its own words, 1776 to 1877.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Spectral:ital,wght@0,400;0,600;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#130e09;--night2:#1b140d;--wood:#241a11;--line:#3a2c1e;--ink:#f1e6cf;--soft:#c2b293;--faint:#8c7b60;
+  --vellum:#efe2c2;--vellum2:#e4d2a8;--gall:#2b1d12;--sepia:#6e5134;--wax:#a3301f;--wax2:#7a2014;--flame:#f2b544;--gold:#d9a441;--verd:#5f8a6a;
+  --fell:'IM Fell English',Georgia,serif;--sc:'IM Fell English SC',Georgia,serif;--body:'Spectral',Georgia,serif;--mono:'Courier Prime','Courier New',monospace;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--night);color:var(--ink);font:400 1.12rem/1.68 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  radial-gradient(ellipse 70% 50% at 50% -10%,rgba(242,181,68,.10),transparent 70%),
+  repeating-linear-gradient(90deg,rgba(255,220,160,.018) 0 2px,transparent 2px 7px,rgba(0,0,0,.05) 7px 9px,transparent 9px 23px)}
+main{position:relative;z-index:2}
+a{color:var(--flame)}
+:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--vellum);color:var(--gall);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:8vh 0 6vh;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,5vw,64px);align-items:center}
+.kick{font:400 .82rem/1.4 var(--mono);letter-spacing:.14em;color:var(--soft);text-transform:uppercase;margin-bottom:18px}
+h1{font:400 clamp(3.4rem,10vw,8rem)/.86 var(--fell);margin:0 0 22px;letter-spacing:-.01em}
+h1 i{display:block;font-size:.34em;line-height:1.1;color:var(--flame);margin-top:16px;font-style:italic}
+.lede{font-size:clamp(1.1rem,1.6vw,1.28rem);max-width:34em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.toc a{font:400 .78rem/1 var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:9px 11px;background:rgba(255,220,160,.03)}
+.toc a:hover{border-color:var(--flame);color:var(--flame)}
+.hint{font:400 .78rem/1.4 var(--mono);color:var(--faint);margin-top:10px}
+
+/* documents on vellum: these are what the candle reads */
+.doc{position:relative;background:var(--vellum);color:var(--gall);padding:clamp(20px,3.2vw,38px) clamp(20px,3.4vw,42px);font:400 1.18rem/1.62 var(--fell);box-shadow:0 22px 50px rgba(0,0,0,.55);
+  background-image:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.35),transparent 55%),radial-gradient(ellipse at 85% 90%,rgba(120,80,30,.22),transparent 60%),repeating-linear-gradient(0deg,rgba(110,81,52,.05) 0 1px,transparent 1px 4px)}
+.doc .src{display:block;font:400 .74rem/1.4 var(--mono);letter-spacing:.08em;color:var(--sepia);margin-top:14px;text-transform:uppercase}
+.doc .head{font:400 .9rem/1.2 var(--sc);letter-spacing:.12em;color:var(--wax2);margin-bottom:10px;display:block}
+.doc mark{background:none;color:var(--wax2);text-decoration:underline 2px rgba(163,48,31,.55);text-underline-offset:4px}
+.doc.big{font-size:clamp(1.25rem,2vw,1.55rem);line-height:1.5}
+.doc del{text-decoration:line-through 2px var(--wax);color:#5a4630}
+/* plain page version of the candle: a warm pool of light on the paper */
+.doc::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 70% at 45% 40%,transparent 40%,rgba(40,22,8,.28) 100%)}
+canvas.candle{display:block;width:100%;touch-action:pan-y;box-shadow:0 22px 50px rgba(0,0,0,.55)}
+canvas.candle.flame{cursor:none}
+canvas.candle > .doc{box-shadow:none}
+canvas.candle > .doc::after{display:none}
+.lit-note{font:400 .74rem/1.3 var(--mono);color:var(--faint);margin-top:8px}
+
+/* sections */
+section.ex{padding:clamp(64px,10vh,120px) 0 clamp(40px,6vh,72px);position:relative}
+.docket{display:flex;flex-wrap:wrap;gap:4px 18px;font:400 .78rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:28px}
+.docket .no{color:var(--flame)}
+h2{font:400 clamp(2.4rem,5.6vw,4.2rem)/1 var(--fell);margin:0 0 22px}
+h3{font:400 1.6rem/1.15 var(--fell);margin:0 0 10px}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,54px);align-items:start}
+.prose{max-width:40em}
+.pull{font:italic 400 1.4rem/1.45 var(--fell);color:var(--vellum);border-left:3px solid var(--wax);padding-left:18px;margin:22px 0}
+.pull small{display:block;font:400 .74rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:6px;letter-spacing:.06em}
+figure.plate{margin:0 0 20px;background:#0c0905;padding:10px;border:1px solid var(--line);position:relative}
+figure.plate::before,figure.plate::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--gold);opacity:.75}
+figure.plate::before{left:-3px;top:-3px;border-right:0;border-bottom:0}
+figure.plate::after{right:-3px;bottom:-3px;border-left:0;border-top:0}
+figure.plate img{display:block;width:100%;height:auto;filter:sepia(.18) contrast(1.03)}
+figure.plate figcaption{font:400 .8rem/1.45 var(--mono);color:var(--soft);padding:10px 4px 2px}
+figure.plate figcaption b{color:var(--ink);font-weight:700}
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* instruments */
+.inst{background:var(--night2);border:1px solid var(--line);border-top:3px solid var(--flame);padding:clamp(16px,2.6vw,28px);margin:30px 0 0}
+.inst h4{margin:0 0 4px;font:700 .8rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--flame)}
+.inst .how{font:400 .86rem/1.5 var(--mono);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.key{font:400 .86rem/1 var(--mono);background:transparent;color:var(--ink);border:1px solid #5a4630;padding:10px 13px;cursor:pointer;border-radius:2px}
+.key:hover{border-color:var(--flame)}
+.key[aria-pressed=true]{background:var(--vellum);color:var(--gall);border-color:var(--vellum)}
+.readout{font:400 1rem/1.55 var(--body);background:rgba(239,226,194,.06);border-left:3px solid var(--gold);padding:12px 16px;margin-top:14px;min-height:3em}
+.readout b{color:var(--flame)}
+
+/* clause finder */
+.clauses{display:flex;flex-direction:column;gap:10px}
+.clause{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:start;background:var(--vellum);color:var(--gall);padding:14px 16px;font:400 1.02rem/1.5 var(--fell)}
+.clause .cite{display:block;font:400 .72rem/1.3 var(--mono);color:var(--sepia);letter-spacing:.06em;margin-bottom:4px;text-transform:uppercase}
+.clause .pick{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.clause .pick .key{color:var(--gall);border-color:#a48b63;font-size:.76rem;padding:8px 9px}
+.clause .pick .key[aria-pressed=true]{background:var(--gall);color:var(--vellum)}
+.clause .why{grid-column:1/-1;font:400 .95rem/1.5 var(--body);border-top:1px dashed #b39d74;padding-top:8px;display:none}
+.clause.done .why{display:block}
+.clause.right{box-shadow:inset 5px 0 0 var(--verd)}
+.clause.wrong{box-shadow:inset 5px 0 0 var(--wax)}
+
+/* gettysburg */
+.yearline{display:flex;gap:8px;flex-wrap:wrap}
+.echo span[data-e]{cursor:pointer;border-bottom:2px dotted #a48b63}
+.echo span[data-e].on{background:rgba(217,164,65,.35);border-bottom-color:var(--wax)}
+
+/* house vote */
+.house{display:flex;flex-wrap:wrap;gap:3px;max-width:640px;margin:6px 0 10px}
+.house i{width:12px;height:12px;border-radius:50%;background:#3b2e21}
+.house i.y{background:var(--gold)}.house i.n{background:var(--wax)}.house i.a{background:transparent;border:1px solid #5a4630}
+.house i.line{outline:2px solid var(--vellum);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font:400 .82rem/1.3 var(--mono);color:var(--soft)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+
+/* shield diagram */
+.shield{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:stretch;text-align:center;font:400 .95rem/1.35 var(--mono)}
+.shield div{border:1px solid var(--line);padding:16px 10px;background:rgba(239,226,194,.04);transition:background .4s,border-color .4s,opacity .4s}
+.shield div b{display:block;font:400 1.3rem/1.1 var(--fell);margin-bottom:6px;color:var(--vellum)}
+.shield div.guard{background:rgba(95,138,106,.22);border-color:var(--verd)}
+.shield div.open{background:rgba(163,48,31,.18);border-color:var(--wax)}
+
+/* votes */
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar h5{margin:0 0 6px;font:700 .8rem/1.3 var(--mono);letter-spacing:.06em;color:var(--ink)}
+.bar h5 small{font-weight:400;color:var(--soft)}
+.track{display:flex;height:30px;background:#2a2017;overflow:hidden}
+.track span{display:flex;align-items:center;padding:0 8px;font:700 .78rem/1 var(--mono);white-space:nowrap;transition:width 1s ease}
+.track .yes{background:var(--gold);color:var(--gall)}.track .no{background:var(--wax2);color:var(--vellum)}
+
+/* the ledger */
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,40px);align-items:start}
+.ledger-doc{position:sticky;top:24px}
+.ledger-doc .doc{min-height:340px}
+.spot{position:absolute;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);transition:width .8s,height .8s,opacity .8s}
+.spot.burn{background:radial-gradient(circle,#0b0703 0 38%,#2a1408 48%,rgba(160,70,20,.85) 54%,rgba(90,45,15,.45) 62%,transparent 72%)}
+.spot.gild{background:radial-gradient(circle,rgba(240,196,90,.85) 0 30%,rgba(217,164,65,.45) 52%,transparent 70%);mix-blend-mode:multiply}
+canvas.candle ~ .spot{display:none}
+.events{display:flex;flex-direction:column;gap:8px}
+.ev{background:var(--night2);border:1px solid var(--line);padding:10px 12px}
+.ev p{margin:0 0 8px;font-size:.98rem;line-height:1.45}
+.ev p b{font:700 .8rem/1 var(--mono);color:var(--flame);margin-right:6px}
+.ev .keys{margin:0}
+.ev .key{font-size:.74rem;padding:7px 10px}
+.ev .rec{display:none;font:400 .88rem/1.45 var(--body);color:var(--soft);margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+.ledger.shown .ev .rec{display:block}
+.tally{font:400 .9rem/1.5 var(--mono);color:var(--soft);margin-top:12px}
+
+/* questions */
+.qbox{background:var(--vellum);color:var(--gall);padding:clamp(18px,3vw,30px);margin:34px 0 0;box-shadow:0 14px 34px rgba(0,0,0,.45);position:relative}
+.qbox::before{content:"";position:absolute;right:22px;top:-14px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#c94a33,var(--wax2));box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.qbox h4{font:400 .9rem/1 var(--sc);letter-spacing:.14em;color:var(--wax2);margin:0 0 14px}
+.q label{display:block;font:600 1.05rem/1.45 var(--body);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--body);padding:12px;border:1px solid #b39d74;background:#fbf5e6;color:var(--gall);resize:vertical;min-height:7.5em}
+.q small{display:block;font:400 .74rem/1.3 var(--mono);color:#6e5d43;margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--night2);border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px 16px;font-size:1rem;line-height:1.5}
+.term b{display:block;font:400 1.35rem/1.1 var(--fell);margin-bottom:6px;color:var(--vellum)}
+.term i{display:block;font:400 .78rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:26px}
+.tl div{border-top:3px solid var(--line);padding-top:8px;font:400 .82rem/1.4 var(--mono);color:var(--soft)}
+.tl div b{display:block;color:var(--ink);font-weight:700;margin-bottom:2px}
+.tl div.hot{border-top-color:var(--flame)}
+
+footer{padding:60px 0 120px;border-top:1px solid var(--line);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:700 .8rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(19,14,9,.97) 60%,rgba(19,14,9,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:400 .8rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid #5a4630;padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--vellum);color:var(--gall);border-color:var(--vellum)}
+.castnow{font:400 .78rem/1.2 var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--vellum);color:var(--gall);padding:16px 18px;font:400 1rem/1.5 var(--body);box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.castpanel b{display:block;font:400 .85rem/1 var(--sc);letter-spacing:.14em;color:var(--wax2);margin-bottom:8px}
+
+@media (max-width:860px){
+  .hero .wrap,.two,.ledger{grid-template-columns:1fr}
+  .plates{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .shield{grid-template-columns:1fr}
+  .clause{grid-template-columns:1fr}
+  .clause .pick{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#declaration">Skip to the first document</a>
+<main>
+
+<header class="hero" id="top" data-who="Thomas Jefferson and the Second Continental Congress, and everyone the Declaration did and did not name." data-what="The promise in the Declaration of Independence, and the people who spent the next century holding the country to it." data-when="1776 to 1877" data-where="Philadelphia, then the whole country, with a stop in Battle Creek, Michigan." data-title="Self-evident">
+ <div class="wrap">
+  <div>
+   <div class="kick">U.S. History 9 · Foundations · Michigan F1.1</div>
+   <h1>Self-evident<i>The words, and the people who made the country keep them</i></h1>
+   <p class="lede">In 1776 fifty-six men signed a sentence saying that all men are created equal. About one in five people in their colonies was enslaved. Over the next hundred years Americans wrote the promise again and again, into a Constitution, a Bill of Rights, a speech at a cemetery and three amendments. Each time, someone had to decide who the words were for.</p>
+   <p class="lede">Read each document by candlelight. Then decide which way the country moved.</p>
+   <nav class="toc" aria-label="Documents in this lesson">
+    <a href="#declaration">01 1776</a><a href="#people">02 1787</a><a href="#freeman">03 1781</a><a href="#fourth">04 1852</a><a href="#truth">05 Michigan</a><a href="#gettysburg">06 1863</a><a href="#thirteenth">07 1865</a><a href="#citizens">08 1868</a><a href="#ballot">09 1870</a><a href="#colfax">10 1873</a><a href="#ledger">The ledger</a>
+   </nav>
+  </div>
+  <div>
+   <div class="doc big" id="heroDoc" data-candle="hero">
+    <span class="head">In Congress, July 4, 1776</span>
+    We hold these truths to be self-evident, that <mark>all men are created equal</mark>, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the <mark>consent of the governed</mark>.
+    <span class="src">The Declaration of Independence, second paragraph</span>
+   </div>
+   <p class="hint" id="heroHint">Move the pointer or your finger over the page to carry the candle.</p>
+  </div>
+ </div>
+</header>
+
+<section class="ex" id="declaration" data-who="Thomas Jefferson, 33, a Virginia planter who enslaved about 200 people at the time, the Committee of Five, and the Second Continental Congress." data-what="Congress edits Jefferson's draft of the Declaration and cuts his attack on the slave trade." data-when="June 11 to July 4, 1776" data-where="Philadelphia, Pennsylvania">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 01</span><span>July 4, 1776</span><span>Philadelphia</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>The sentence</h2>
+    <p>Congress gave Thomas Jefferson about two and a half weeks to draft a statement explaining why the colonies were breaking from Britain. Most of what he wrote was a list of complaints against King George III. The part Americans remember is the second paragraph, which makes three claims: people are born equal, they have rights no government can give or take away, and a government is only legitimate if the people it governs agree to it.</p>
+    <p>Jefferson was 33. He enslaved about 200 people at Monticello in 1776, and more than 600 over his lifetime. Roughly 500,000 of the 2.5 million people in the thirteen colonies were enslaved, about one in five.</p>
+    <p>Jefferson's draft had one more charge against the king. He blamed George III for the Atlantic slave trade. Congress cut that passage. In his autobiography, written in 1821, Jefferson explained why.</p>
+    <blockquote class="pull">The clause too, reprobating the enslaving the inhabitants of Africa, was struck out in complaisance to South Carolina and Georgia, who had never attempted to restrain the importation of slaves, and who on the contrary still wished to continue it. Our northern brethren also I believe felt a little tender under those censures.<small>Thomas Jefferson, Autobiography, 1821</small></blockquote>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/declaration-1776.webp" width="871" height="552" alt="An engraving of the Continental Congress in a paneled hall, with Jefferson and the drafting committee standing before John Hancock's desk." loading="lazy"><figcaption><b>The committee presents the draft.</b> A print made for the 1876 centennial from John Trumbull's painting. Library of Congress, LC-DIG-pga-02322.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/jefferson-1801.webp" width="391" height="601" alt="An engraved full length portrait of Thomas Jefferson standing beside a table with papers." loading="lazy"><figcaption><b>Thomas Jefferson</b>, about 1801, the year he became president. Library of Congress, LC-DIG-ppmsca-15715.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="cutInst">
+   <h4>Instrument 01 · The cut</h4>
+   <p class="how">Switch between the paragraph Jefferson wrote and the one Congress approved. The struck lines are the ones Congress removed.</p>
+   <div class="keys" role="group" aria-label="Which version">
+    <button type="button" class="key" data-v="draft" aria-pressed="true">Jefferson's draft</button>
+    <button type="button" class="key" data-v="final" aria-pressed="false">What Congress kept</button>
+   </div>
+   <div class="doc" id="cutDoc" data-candle="cut">
+    <span class="head">From the list of charges against the king</span>
+    <span id="cutText">He has excited domestic insurrections amongst us, and has endeavoured to bring on the inhabitants of our frontiers, the merciless Indian Savages. <del>He has waged cruel war against human nature itself, violating its most sacred rights of life and liberty in the persons of a distant people who never offended him, captivating and carrying them into slavery in another hemisphere, or to incur miserable death in their transportation thither.</del></span>
+    <span class="src">Draft spelling modernized. Library of Congress, Jefferson's rough draft.</span>
+   </div>
+   <div class="readout" id="cutRead" aria-live="polite">Jefferson called slavery a <b>cruel war against human nature</b> and blamed the king for it. Congress removed the whole passage. Notice two things. The charge blamed Britain for a trade that American colonists ran and profited from. And the charge Congress kept, right beside it, describes Native Americans as "merciless Indian Savages."</div>
+  </div>
+  <div class="qbox"><h4>Note on Document 01</h4>
+   <div class="q"><label for="q-decl-1">Congress approved "all men are created equal" and cut the attack on the slave trade in the same week. What does that pair of decisions tell you about who the delegates meant by "all men"? Use one fact from this section.</label><textarea id="q-decl-1" rows="5" data-q="Congress approved &quot;all men are created equal&quot; and cut the attack on the slave trade in the same week. What does that pair of decisions tell you about who the delegates meant by &quot;all men&quot;? Use one fact from this section."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="people" data-who="The fifty-five delegates to the Constitutional Convention, James Madison, and the members of the first Congress who wrote the Bill of Rights." data-what="The Constitution protects slavery without using the word, and the Bill of Rights limits only the national government." data-when="Summer 1787, and December 15, 1791" data-where="Philadelphia, then New York" data-title="We the People">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 02</span><span>September 17, 1787 · December 15, 1791</span><span>Philadelphia and New York</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>We the People</h2>
+    <div class="doc" data-candle="preamble">
+     <span class="head">Preamble to the Constitution</span>
+     We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.
+    </div>
+    <p style="margin-top:22px">The Declaration said government needs the consent of the governed. The Constitution opens by naming who gives that consent: "We the People." It never says which people. It also never uses the word slave. The delegates wrote around it, with phrases like "other Persons" and "Person held to Service or Labour."</p>
+   </div>
+   <div class="prose">
+    <h3>A Bill of Rights, and its limit</h3>
+    <p>Several states ratified the Constitution only after being promised a list of rights. James Madison drafted it, and ten amendments were ratified on December 15, 1791. Read how the First Amendment begins.</p>
+    <blockquote class="pull">Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.<small>First Amendment, 1791</small></blockquote>
+    <p><b>Congress</b> shall make no law. The Bill of Rights protected people from the national government. It said nothing about what a state could do to them. In 1833, in Barron v. Baltimore, the Supreme Court confirmed it: a state could take away rights the Bill of Rights listed, and federal courts would not step in. That limit lasted until 1868. Document 08 shows what changed it.</p>
+   </div>
+  </div>
+  <div class="inst" id="clauseInst">
+   <h4>Instrument 02 · The word that isn't there</h4>
+   <p class="how">Six clauses from the Constitution of 1787. Decide whether each one protected slavery. None of them says the word.</p>
+   <div class="clauses" id="clauses"></div>
+   <div class="readout" id="clauseRead" aria-live="polite">Make a call on each clause.</div>
+  </div>
+  <div class="qbox"><h4>Note on Document 02</h4>
+   <div class="q"><label for="q-people-1">The Constitution protected slavery in three places without ever writing the word. Why might the delegates have chosen words like "other Persons" instead? What does that choice suggest about how they felt about slavery and the ideals of 1776?</label><textarea id="q-people-1" rows="5" data-q="The Constitution protected slavery in three places without ever writing the word. Why might the delegates have chosen words like &quot;other Persons&quot; instead? What does that choice suggest about how they felt about slavery and the ideals of 1776?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="freeman" data-who="Elizabeth Freeman, called Mum Bett, an enslaved woman in Sheffield, Massachusetts, her lawyer Theodore Sedgwick, and John Ashley, who enslaved her." data-what="Freeman sues for her freedom using the new Massachusetts constitution's words, and wins." data-when="1780 to August 1781" data-where="Sheffield and Great Barrington, Massachusetts" data-title="One minute's freedom">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 03</span><span>August 1781</span><span>Great Barrington, Massachusetts</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>One minute's freedom</h2>
+    <p>The ideals did not wait for national leaders. In 1780 Massachusetts adopted a state constitution that began, "All men are born free and equal." Elizabeth Freeman, an enslaved woman in the house of John Ashley in Sheffield, heard it read aloud. She could not read, but she understood it. She went to a lawyer in the next town, Theodore Sedgwick, and asked whether those words were meant for her.</p>
+    <p>Sedgwick took the case. In August 1781 a county jury in Great Barrington declared Freeman and an enslaved man named Brom free and ordered Ashley to pay them thirty shillings in damages. Over the next two years, the Quock Walker cases settled the question for the whole state: under its own constitution, Massachusetts could not hold people in slavery.</p>
+    <p>Freeman chose her own last name. Years later she told Sedgwick's daughter Catharine what freedom had meant to her. Catharine wrote it down.</p>
+   </div>
+   <div>
+    <div class="doc big" data-candle="freeman">
+     <span class="head">Elizabeth Freeman, as remembered by Catharine Sedgwick</span>
+     Any time, any time while I was a slave, if one minute's freedom had been offered to me, and I had been told I must die at the end of that minute, I would have taken it, just to stand one minute on God's earth a free woman. I would.
+     <span class="src">Catharine Sedgwick, "Slavery in New England," 1853</span>
+    </div>
+    <p class="lit-note">No photograph of Elizabeth Freeman exists. The only likeness is a small watercolor painted by Susan Sedgwick in 1811.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on Document 03</h4>
+   <div class="q"><label for="q-freeman-1">The men who wrote "all men are born free and equal" into the Massachusetts constitution were not trying to end slavery. Elizabeth Freeman used their words to do it anyway. Explain how she did it, and what her case shows about who gets to decide what an ideal means.</label><textarea id="q-freeman-1" rows="5" data-q="The men who wrote &quot;all men are born free and equal&quot; into the Massachusetts constitution were not trying to end slavery. Elizabeth Freeman used their words to do it anyway. Explain how she did it, and what her case shows about who gets to decide what an ideal means."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="fourth" data-who="Frederick Douglass, who escaped slavery in Maryland in 1838, speaking to the Rochester Ladies' Anti-Slavery Society." data-what="Douglass asks what the Fourth of July means to the enslaved, and still calls the Constitution a liberty document." data-when="July 5, 1852" data-where="Corinthian Hall, Rochester, New York" data-title="Whose Fourth of July?">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 04</span><span>July 5, 1852</span><span>Rochester, New York</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Whose Fourth of July?</h2>
+    <p>Frederick Douglass escaped slavery in Maryland in 1838 at about 20. By 1852 he was the most famous Black speaker in America and ran his own newspaper in Rochester, New York. The women of the Rochester Ladies' Anti-Slavery Society asked him to give their Independence Day address. He spoke on July 5, because July 4 fell on a Sunday, and about 600 people paid twelve and a half cents to hear him.</p>
+    <p>He began by praising the founders. Then he turned on the audience.</p>
+    <div class="doc" data-candle="douglass">
+     <span class="head">Frederick Douglass, Corinthian Hall</span>
+     What, to the American slave, is your 4th of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim. To him, your celebration is a sham; your boasted liberty, an unholy license.
+     <span class="src">"What to the Slave is the Fourth of July?" July 5, 1852</span>
+    </div>
+    <p style="margin-top:22px">Douglass did not throw the founding documents away. Near the end he argued the opposite of what many abolitionists believed. Read rightly, he said, the Constitution did not protect slavery at all.</p>
+    <blockquote class="pull">Interpreted as it ought to be interpreted, the Constitution is a glorious liberty document.<small>Douglass, the same speech</small></blockquote>
+    <p>He closed: "I do not despair of this country." His method was the same one Elizabeth Freeman used. Take the nation's own words seriously, and make the nation live up to them.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/douglass-1850s.webp" width="732" height="943" alt="An engraved portrait of a young Frederick Douglass with thick dark hair, in a high collar and bow tie." loading="lazy"><figcaption><b>Frederick Douglass</b> as a young man, the engraving used in his 1845 Narrative. Library of Congress, cph 3a53079.</figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on Document 04</h4>
+   <div class="q"><label for="q-fourth-1">Douglass called the Fourth of July a sham and the Constitution a glorious liberty document in the same speech. How can both be true in his argument? Quote one line from this section.</label><textarea id="q-fourth-1" rows="5" data-q="Douglass called the Fourth of July a sham and the Constitution a glorious liberty document in the same speech. How can both be true in his argument? Quote one line from this section."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="truth" data-who="Sojourner Truth, born Isabella around 1797 in Ulster County, New York, who made her home in Battle Creek, Michigan, from 1857 until her death in 1883." data-what="A woman who was enslaved for almost thirty years campaigns for abolition and women's rights, meets Lincoln, and tries to vote." data-when="1826 to 1883" data-where="New York, Akron, Washington, and Battle Creek, Michigan" data-title="Sojourner, of Battle Creek">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 05</span><span>1851 to 1872</span><span>Battle Creek, Michigan</span></div>
+  <div class="two">
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/truth-1864.webp" width="657" height="1024" alt="Sojourner Truth seated in a white cap and shawl with knitting in her lap, above the printed words I sell the shadow to support the substance." loading="lazy"><figcaption><b>Sojourner Truth, 1864.</b> She sold these cards at her lectures to pay her way. The caption is hers. Library of Congress, LC-DIG-ppmsca-08978.</figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>Sojourner, of Battle Creek</h2>
+    <p>She was born Isabella, enslaved in Ulster County, New York, around 1797, and sold away from her parents at about nine. Late in 1826 she walked off with her infant daughter, a year before New York's law freed her. When she learned her five year old son Peter had been illegally sold to Alabama, she went to court and won him back. She renamed herself Sojourner Truth in 1843 and began to travel and preach against slavery.</p>
+    <p>At a women's rights convention in Akron, Ohio, in May 1851, she spoke about equality for women. The famous version with the line "Ain't I a Woman?" was written twelve years later by someone else. A reporter who was in the room printed this:</p>
+    <div class="doc" data-candle="truth">
+     <span class="head">Sojourner Truth, Akron, Ohio</span>
+     I have as much muscle as any man, and can do as much work as any man. I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?
+     <span class="src">Anti-Slavery Bugle, June 21, 1851</span>
+    </div>
+    <p style="margin-top:22px"><b>In 1857 she moved to Michigan</b>, first to the village of Harmonia and then into Battle Creek. From there she went to Washington during the war, met President Lincoln in October 1864, worked with people freed from slavery, and in 1865 had a streetcar conductor arrested for trying to throw her off a Washington car. She collected petitions asking Congress to give western land to freedpeople.</p>
+    <p>In November 1872 she went to the polls in Battle Creek to vote for Ulysses Grant. The Fifteenth Amendment had just opened voting to Black men. She was a woman, and she was turned away. She died in Battle Creek in 1883 and is buried in Oak Hill Cemetery.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on Document 05</h4>
+   <div class="q"><label for="q-truth-1">Sojourner Truth was turned away from the polls in Battle Creek two years after the Fifteenth Amendment. What does her life tell you about which ideals were moving forward by 1872 and for whom? Use two events from her story.</label><textarea id="q-truth-1" rows="5" data-q="Sojourner Truth was turned away from the polls in Battle Creek two years after the Fifteenth Amendment. What does her life tell you about which ideals were moving forward by 1872 and for whom? Use two events from her story."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="gettysburg" data-who="President Abraham Lincoln, the orator Edward Everett, and about 15,000 people at the new Soldiers' National Cemetery." data-what="Lincoln's two minute address at the dedication of a cemetery for Union soldiers killed four months earlier." data-when="November 19, 1863" data-where="Gettysburg, Pennsylvania" data-title="A new birth of freedom">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 06</span><span>November 19, 1863</span><span>Gettysburg, Pennsylvania</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>A new birth of freedom</h2>
+    <p>More than 50,000 men were killed, wounded or captured at Gettysburg in July 1863. Four months later about 15,000 people gathered to dedicate a cemetery for the Union dead. The main speaker, Edward Everett, talked for two hours. Lincoln spoke for about two minutes. He had already signed the Emancipation Proclamation that January, and the war was now a war against slavery as well as for the Union.</p>
+    <p>Lincoln's speech has 272 words. It never names Gettysburg, the Confederacy or slavery. Its first sentence picks a birthday for the nation.</p>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/gettysburg-1863.webp" width="1024" height="756" alt="A large crowd of people and soldiers stands in a bare field around a speakers' platform under a gray sky." loading="lazy"><figcaption><b>The crowd at the dedication</b>, November 19, 1863. Library of Congress, LC-DIG-ppmsca-32847.</figcaption></figure>
+   </div>
+   <div>
+    <div class="doc echo" id="gaDoc" data-candle="gettysburg">
+     <span class="head">Address at Gettysburg, the Bliss copy</span>
+     <span data-e="1776">Four score and seven years ago</span> our fathers brought forth on this continent, a new nation, <span data-e="liberty">conceived in Liberty</span>, and <span data-e="equal">dedicated to the proposition that all men are created equal</span>.
+     Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure. We are met on a great battle-field of that war. We have come to dedicate a portion of that field, as a final resting place for those who here gave their lives that that nation might live. It is altogether fitting and proper that we should do this.
+     But, in a larger sense, we can not dedicate, we can not consecrate, we can not hallow this ground. The brave men, living and dead, who struggled here, have consecrated it, far above our poor power to add or detract. The world will little note, nor long remember what we say here, but it can never forget what they did here. It is for us the living, rather, to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced. It is rather for us to be here dedicated to the great task remaining before us, that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion, that we here highly resolve that these dead shall not have died in vain, that this nation, under God, shall have <span data-e="birth">a new birth of freedom</span>, and that <span data-e="consent">government of the people, by the people, for the people</span>, shall not perish from the earth.
+     <span class="src">Abraham Lincoln, November 19, 1863</span>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="gaInst">
+   <h4>Instrument 03 · Count back</h4>
+   <p class="how">A score is twenty years. Which founding document did Lincoln point to? Choose a year, then tap the underlined phrases in the address to see where each one comes from.</p>
+   <div class="keys yearline" role="group" aria-label="Choose the founding year">
+    <button type="button" class="key" data-y="1776" aria-pressed="false">1776 Declaration</button>
+    <button type="button" class="key" data-y="1787" aria-pressed="false">1787 Constitution</button>
+    <button type="button" class="key" data-y="1791" aria-pressed="false">1791 Bill of Rights</button>
+   </div>
+   <div class="readout" id="gaRead" aria-live="polite">Four score and seven is 4 × 20 + 7 = 87 years. Count back from 1863.</div>
+  </div>
+  <figure class="plate" style="max-width:420px;margin-top:26px"><img src="/storyhub/ush9/self-evident/assets/lincoln-1863.webp" width="795" height="1024" alt="Abraham Lincoln seated beside a small table in an oval photograph, a hand resting on a book." loading="lazy"><figcaption><b>Abraham Lincoln</b>, photographed by Alexander Gardner on November 8, 1863, eleven days before Gettysburg. Library of Congress, LC-DIG-ppmsca-19191.</figcaption></figure>
+  <div class="qbox"><h4>Note on Document 06</h4>
+   <div class="q"><label for="q-ga-1">Lincoln dated the nation's birth to 1776, the Declaration, and not to 1787, the Constitution, which still protected slavery. Why does that choice matter? What was the "new birth of freedom" he asked for?</label><textarea id="q-ga-1" rows="5" data-q="Lincoln dated the nation's birth to 1776, the Declaration, and not to 1787, the Constitution, which still protected slavery. Why does that choice matter? What was the &quot;new birth of freedom&quot; he asked for?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="thirteenth" data-who="The House of Representatives, President Lincoln, Black spectators in the House galleries, and the legislatures that ratified the amendment, Michigan's among the first." data-what="The Thirteenth Amendment ends slavery in the United States, with an exception." data-when="January 31, 1865, ratified December 6, 1865" data-where="The Capitol, Washington, and the state capitals" data-title="Neither slavery">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 07</span><span>January 31, 1865</span><span>House of Representatives</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Neither slavery</h2>
+    <p>The Emancipation Proclamation freed people only in Confederate territory, and only as a war measure. A court could undo it once the war ended. An amendment could not be undone so easily. The Senate passed one in April 1864. In June the House voted it down. Lincoln won reelection in November and pushed the old House to try again before its term ran out.</p>
+    <p>On January 31, 1865, the roll was called. When the Speaker announced the result, the floor and the galleries, where Black Washingtonians had been allowed to sit for the first time, broke into cheers. Michigan's legislature ratified within days. The amendment became law on December 6, 1865.</p>
+    <div class="doc" id="xiiiDoc" data-candle="xiii">
+     <span class="head">Thirteenth Amendment, Section 1</span>
+     Neither slavery nor involuntary servitude, <span id="exClause">except as a punishment for crime whereof the party shall have been duly convicted</span>, shall exist within the United States, or any place subject to their jurisdiction.
+    </div>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/house-1865.webp" width="719" height="707" alt="A crowded engraving of the House chamber with members on the floor and spectators in the galleries waving hats and handkerchiefs." loading="lazy"><figcaption><b>The House on January 31, 1865</b>, from Harper's Weekly. Library of Congress, cph 3c27599.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="voteInst">
+   <h4>Instrument 04 · The roll call</h4>
+   <p class="how">An amendment needs two thirds of the members voting. Press Call the roll to see the January 31 vote, member by member.</p>
+   <div class="keys"><button type="button" class="key" id="callRoll" aria-pressed="false">Call the roll</button><button type="button" class="key" id="readEx" aria-pressed="false">Read the exception</button></div>
+   <div class="house" id="house" role="img" aria-label="183 dots: 119 yes votes, 56 no votes and 8 members not voting"></div>
+   <div class="legend"><span><i style="background:var(--gold)"></i>Yes</span><span><i style="background:var(--wax)"></i>No</span><span><i style="border:1px solid #5a4630"></i>Not voting</span><span><i style="background:#3b2e21;outline:2px solid var(--vellum)"></i>The 117th vote, two thirds of those voting</span></div>
+   <div class="readout" id="voteRead" aria-live="polite">183 members. Press Call the roll.</div>
+  </div>
+  <figure class="plate" style="margin-top:26px"><img src="/storyhub/ush9/self-evident/assets/emancipation-1865.webp" width="1024" height="774" alt="A large illustration by Thomas Nast with a central scene of a Black family at home, surrounded by smaller scenes of slavery on one side and of free life, school and wages on the other, with a small portrait of Lincoln below." loading="lazy"><figcaption><b>Emancipation</b>, Thomas Nast, 1865. On the left, slavery. On the right, the future Nast imagined: school, wages, a family at home. Library of Congress, LC-DIG-pga-03898.</figcaption></figure>
+  <div class="qbox"><h4>Note on Document 07</h4>
+   <div class="q"><label for="q-xiii-1">The Thirteenth Amendment ended slavery "except as a punishment for crime." Explain how Southern states used that exception within a year, and whether the amendment moved the country toward its ideals, away from them, or both.</label><textarea id="q-xiii-1" rows="5" data-q="The Thirteenth Amendment ended slavery &quot;except as a punishment for crime.&quot; Explain how Southern states used that exception within a year, and whether the amendment moved the country toward its ideals, away from them, or both."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="citizens" data-who="Congress, led by Republicans such as Thaddeus Stevens and Charles Sumner, the state legislatures, and about four million people freed from slavery." data-what="The Fourteenth Amendment makes everyone born in the country a citizen and forbids states to deny equal protection of the laws." data-when="Passed by Congress June 13, 1866, ratified July 9, 1868" data-where="Washington and the states" data-title="All persons born">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 08</span><span>July 9, 1868</span><span>Ratified by the states</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>All persons born</h2>
+    <p>In 1857, in Dred Scott v. Sandford, Chief Justice Roger Taney wrote that Black Americans, free or enslaved, could never be citizens, and had "no rights which the white man was bound to respect." After the war, Southern states passed Black Codes that limited where freedpeople could work, live and travel. Congress answered with the Fourteenth Amendment.</p>
+    <div class="doc" data-candle="xiv">
+     <span class="head">Fourteenth Amendment, Section 1</span>
+     All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. <mark>No State shall</mark> make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.
+    </div>
+    <p style="margin-top:22px">The first sentence overturned Dred Scott. The second did something new. The Bill of Rights began "Congress shall make no law." This amendment says "No State shall." For the first time, the national Constitution protected people from their own state governments.</p>
+    <p>There was a catch in Section 2. To punish states that kept Black men from voting, it counted the "male inhabitants" of each state. The word male entered the Constitution for the first time. Women's rights leaders who had worked beside abolitionists for twenty years felt betrayed.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/first-vote-1867.webp" width="479" height="576" alt="An engraving of a line of Black men waiting to drop ballots into a box, led by an older laborer, a well dressed man and a Union soldier." loading="lazy"><figcaption><b>The First Vote</b>, Alfred Waud, Harper's Weekly, November 16, 1867. The Reconstruction Acts let Black men vote in the former Confederate states before any amendment required it. Library of Congress, cph 3a29923.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="shieldInst">
+   <h4>Instrument 05 · Who can take your rights?</h4>
+   <p class="how">Choose a year. The green boxes are the governments the Constitution stopped from taking your rights to speech, a fair trial and equal treatment. Red boxes could still take them.</p>
+   <div class="keys" role="group" aria-label="Choose a year">
+    <button type="button" class="key" data-s="1791" aria-pressed="true">1791</button>
+    <button type="button" class="key" data-s="1833" aria-pressed="false">1833</button>
+    <button type="button" class="key" data-s="1868" aria-pressed="false">1868</button>
+   </div>
+   <div class="shield" id="shield">
+    <div id="shFed"><b>The national government</b>Congress, the president, federal courts</div>
+    <div id="shState"><b>Your state</b>Its legislature, police, courts and sheriffs</div>
+    <div id="shPriv"><b>Private people</b>A mob, an employer, a night rider</div>
+   </div>
+   <div class="readout" id="shRead" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Note on Document 08</h4>
+   <div class="q"><label for="q-xiv-1">The Fourteenth Amendment changed "Congress shall make no law" into "No State shall." Why did that change matter so much to a freedperson living in Mississippi in 1868? Then explain why the same amendment disappointed women's rights leaders.</label><textarea id="q-xiv-1" rows="5" data-q="The Fourteenth Amendment changed &quot;Congress shall make no law&quot; into &quot;No State shall.&quot; Why did that change matter so much to a freedperson living in Mississippi in 1868? Then explain why the same amendment disappointed women's rights leaders."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="ballot" data-who="Black men across the country, the voters of Michigan, and the women's rights leaders Elizabeth Cady Stanton and Susan B. Anthony, who opposed an amendment that left women out." data-what="The Fifteenth Amendment bars denying the vote because of race, and Michigan's voters finally agree." data-when="Ratified February 3, 1870, Michigan vote November 1870" data-where="Washington, Baltimore and Michigan" data-title="The right to vote">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 09</span><span>February 3, 1870</span><span>Michigan and the nation</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>The right to vote</h2>
+    <div class="doc" data-candle="xv">
+     <span class="head">Fifteenth Amendment, Section 1</span>
+     The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.
+    </div>
+    <p style="margin-top:22px">The amendment was ratified on February 3, 1870. In May, Black communities across the country held parades. It did not say everyone could vote. It listed three reasons a state could not use. States could still turn people away for being women, or later for failing a literacy test or not paying a poll tax.</p>
+    <p>The women's movement split over it. Elizabeth Cady Stanton and Susan B. Anthony refused to support an amendment that left women out. Frederick Douglass, a supporter of women's suffrage since 1848, backed it anyway. Black men, he argued, were being hunted and killed in the South, and needed the ballot to protect themselves now.</p>
+    <h3 style="margin-top:28px">Michigan said no, twice</h3>
+    <p>Michigan was a free state, and it was not a state where Black men could vote. Its constitution limited the vote to white men. Michigan's voters were asked to change that three times.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/fifteenth-1870.webp" width="1024" height="789" alt="A colorful lithograph of a parade of Black citizens under American flags, framed by small scenes of schools, churches, voting, and portraits of Lincoln, John Brown, Frederick Douglass and Hiram Revels." loading="lazy"><figcaption><b>The Fifteenth Amendment, celebrated May 19, 1870.</b> The center shows the parade in Baltimore. The corners show what supporters hoped the vote would bring: schools, churches, a family, a seat in Congress. Library of Congress, LC-DIG-pga-01767.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="miInst">
+   <h4>Instrument 06 · Michigan at the polls</h4>
+   <p class="how">Three statewide votes on letting Black men vote in Michigan. Only men could cast these ballots.</p>
+   <div class="keys" role="group" aria-label="Choose a Michigan vote">
+    <button type="button" class="key" data-m="1850" aria-pressed="false">1850</button>
+    <button type="button" class="key" data-m="1868" aria-pressed="false">1868</button>
+    <button type="button" class="key" data-m="1870" aria-pressed="false">1870</button>
+    <button type="button" class="key" data-m="all" aria-pressed="true">All three</button>
+   </div>
+   <div class="bars" id="miBars"></div>
+   <div class="readout" id="miRead" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Note on Document 09</h4>
+   <div class="q"><label for="q-xv-1">Michigan voters rejected Black suffrage in 1850 and 1868, then approved it in November 1870, nine months after the Fifteenth Amendment already required it. What do the three Michigan votes tell you about whether the ideals moved forward because people's minds changed or because the Constitution forced the change?</label><textarea id="q-xv-1" rows="5" data-q="Michigan voters rejected Black suffrage in 1850 and 1868, then approved it in November 1870, nine months after the Fifteenth Amendment already required it. What do the three Michigan votes tell you about whether the ideals moved forward because people's minds changed or because the Constitution forced the change?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="colfax" data-who="The Black men who defended the Grant Parish courthouse, the white militia that attacked them, federal prosecutors, the Supreme Court under Chief Justice Morrison Waite, and President Rutherford B. Hayes." data-what="The Colfax massacre, the Supreme Court decision that freed its killers, and the end of federal protection in the South." data-when="April 13, 1873, to April 1877" data-where="Colfax, Louisiana, and Washington" data-title="Worse than slavery">
+ <div class="wrap">
+  <div class="docket"><span class="no">Document 10</span><span>April 13, 1873 · March 27, 1876 · April 1877</span><span>Colfax, Louisiana</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Worse than slavery</h2>
+    <p>After a disputed Louisiana election in 1872, Black men, many of them former soldiers, held the courthouse in Colfax to protect the Republican officials. On Easter Sunday, April 13, 1873, an armed white militia attacked with a cannon and set the building on fire. At least 62 Black men were killed and perhaps more than 150, many after they had surrendered.</p>
+    <p>Federal prosecutors charged the attackers under the Enforcement Act of 1870, a law Congress passed to back up the new amendments. Three were convicted. In 1876, in United States v. Cruikshank, the Supreme Court threw out the convictions. The Fourteenth Amendment says "No State shall," the Court reasoned. The killers were private men, not a state. The federal government had no power to punish them for violating rights. That was Louisiana's job, and Louisiana would not do it.</p>
+    <p>After the disputed presidential election of 1876, President Rutherford B. Hayes withdrew federal troops from the last Southern statehouses in April 1877. Reconstruction was over. The amendments stayed in the Constitution. For most Black Southerners, the protection they promised would not be enforced for nearly ninety years.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/colfax-1873.webp" width="719" height="461" alt="An engraving of Black men and women gathering the bodies of the dead and wounded in an open field." loading="lazy"><figcaption><b>The Louisiana murders: gathering the dead and wounded</b>, Harper's Weekly, May 10, 1873. Library of Congress, cph 3c11154.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/self-evident/assets/worse-1874.webp" width="778" height="676" alt="A Thomas Nast cartoon of a White League man and a hooded Klansman shaking hands over a shield showing a terrified Black family, under the words worse than slavery." loading="lazy"><figcaption><b>The Union as it was: the lost cause, worse than slavery</b>, Thomas Nast, Harper's Weekly, October 24, 1874. Library of Congress, cph 3c28619.</figcaption></figure>
+   </div>
+  </div>
+  <div class="two" style="margin-top:20px">
+   <div class="prose">
+    <p>Frederick Douglass lived to see both halves. In March 1877, the same spring the troops left, Hayes appointed him U.S. Marshal for the District of Columbia, a federal office no Black man had held. A man born enslaved now served the federal courts. In the states where most Black Americans lived, those courts had just been told they could not protect them.</p>
+   </div>
+   <figure class="plate" style="max-width:300px"><img src="/storyhub/ush9/self-evident/assets/douglass-1877.webp" width="471" height="777" alt="Frederick Douglass, white haired, seated in a dark suit." loading="lazy"><figcaption><b>Frederick Douglass</b>, about 1877. Library of Congress, Brady-Handy Collection, LC-DIG-cwpbh-05089.</figcaption></figure>
+  </div>
+  <div class="qbox"><h4>Note on Document 10</h4>
+   <div class="q"><label for="q-colfax-1">The Fourteenth Amendment was still in the Constitution after 1876. Explain how the Cruikshank decision and the end of Reconstruction made its promise hard to use. Is a right real if no government will enforce it?</label><textarea id="q-colfax-1" rows="5" data-q="The Fourteenth Amendment was still in the Constitution after 1876. Explain how the Cruikshank decision and the end of Reconstruction made its promise hard to use. Is a right real if no government will enforce it?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="ledger" data-who="You, and everyone in these ten documents." data-what="Your judgment of which way the country moved on its own ideals between 1776 and 1877." data-when="1776 to 1877" data-where="Your desk" data-title="The ledger">
+ <div class="wrap">
+  <div class="docket"><span class="no">The ledger</span><span>1776 to 1877</span><span>Toward or away</span></div>
+  <h2>The ledger</h2>
+  <p class="prose">Ten moments from this lesson. For each one, decide whether it moved the country toward the promise in the Declaration or away from it. Every step away burns a hole in the page. Every step toward gilds it. When you have judged all ten, compare your ledger with how most historians read the record.</p>
+  <div class="ledger" id="ledgerBox">
+   <div class="ledger-doc" id="ledgerDocWrap">
+    <div class="doc big" id="ledgerDoc" data-candle="ledger">
+     <span class="head">The promise, as you find it in 1877</span>
+     We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed.
+     <span class="src" id="ledgerMark">Nothing judged yet</span>
+    </div>
+   </div>
+   <div>
+    <div class="events" id="events"></div>
+    <div class="keys" style="margin-top:12px"><button type="button" class="key" id="showRec" aria-pressed="false">Compare with the record</button><button type="button" class="key" id="resetLedger">Start over</button></div>
+    <p class="tally" id="tally" aria-live="polite"></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="terms" data-who="Everyone you met in these documents." data-what="Key terms, each tied to something you already read." data-when="1776 to 1877" data-where="From Philadelphia to Battle Creek" data-title="Terms">
+ <div class="wrap">
+  <div class="docket"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="terms">
+   <div class="term"><b>Unalienable rights</b>Rights people are born with that no government can give or take away. <i>Life, liberty and the pursuit of happiness. Document 01.</i></div>
+   <div class="term"><b>Consent of the governed</b>The idea that a government's power is fair only if the people it rules agree to it. <i>Declaration, Document 01. "We the People," Document 02.</i></div>
+   <div class="term"><b>Three-fifths clause</b>The rule that counted each enslaved person as three fifths of a person when dividing seats in the House. <i>Article I. Document 02.</i></div>
+   <div class="term"><b>Bill of Rights</b>The first ten amendments, ratified in 1791. Until 1868 they limited only the national government. <i>Barron v. Baltimore, 1833. Documents 02 and 08.</i></div>
+   <div class="term"><b>Abolition</b>The movement to end slavery completely. <i>Douglass, Truth. Documents 04 and 05.</i></div>
+   <div class="term"><b>Emancipation</b>Freeing people from slavery. <i>The 1863 Proclamation and the 1865 amendment. Documents 06 and 07.</i></div>
+   <div class="term"><b>Black Codes</b>Southern state laws of 1865 and 1866 that controlled where freedpeople could work and live and punished them as vagrants. <i>Documents 07 and 08.</i></div>
+   <div class="term"><b>Equal protection</b>The Fourteenth Amendment's rule that a state must apply its laws the same way to every person. <i>Document 08.</i></div>
+   <div class="term"><b>Suffrage</b>The right to vote. <i>Michigan 1850, 1868 and 1870. Sojourner Truth in 1872. Document 09.</i></div>
+   <div class="term"><b>Reconstruction</b>The rebuilding of the Union from 1865 to 1877, when the national government tried to protect the rights of freedpeople in the South. <i>Documents 07 through 10.</i></div>
+  </div>
+  <div class="tl" aria-label="Timeline">
+   <div class="hot"><b>1776</b>Declaration of Independence</div>
+   <div><b>1781</b>Elizabeth Freeman wins her freedom</div>
+   <div><b>1787</b>Constitution written</div>
+   <div><b>1791</b>Bill of Rights</div>
+   <div><b>1850</b>Michigan voters reject Black suffrage</div>
+   <div><b>1852</b>Douglass in Rochester</div>
+   <div><b>1857</b>Dred Scott. Truth moves to Michigan</div>
+   <div class="hot"><b>1863</b>Emancipation. Gettysburg</div>
+   <div class="hot"><b>1865</b>Thirteenth Amendment</div>
+   <div class="hot"><b>1868</b>Fourteenth Amendment</div>
+   <div class="hot"><b>1870</b>Fifteenth Amendment. Michigan says yes</div>
+   <div><b>1873</b>Colfax</div>
+   <div><b>1877</b>Reconstruction ends</div>
+  </div>
+ </div>
+</section>
+
+<section class="ex" id="close" data-who="You." data-what="Your judgment about the founding ideals between 1776 and 1877." data-when="Now" data-where="Your desk." data-title="Your judgment">
+ <div class="wrap">
+  <div class="docket"><span class="no">Last page</span><span>Your judgment</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Who kept the promise?</h2>
+   <p>The men who wrote the Declaration did not mean "all men" to include everyone. The country moved closer to the promise anyway, not because of a straight line of progress but because people the words left out kept reading the words aloud. Elizabeth Freeman in a county court. Douglass in Rochester. Truth at a polling place in Battle Creek. Black soldiers, voters and officeholders during Reconstruction. Each time the country moved forward, it also found a way to step back: the exception clause, the word male, a Supreme Court that said the national government could not stop a massacre.</p>
+  </div>
+  <div class="qbox"><h4>Final note</h4>
+   <div class="q"><label for="q-close-1">Between 1776 and 1877, did the United States move toward its founding ideals, away from them, or both? Take a position. Support it with at least three documents from this lesson, and name one person who did more to make the ideals real than the people who wrote them.</label><textarea id="q-close-1" rows="7" data-q="Between 1776 and 1877, did the United States move toward its founding ideals, away from them, or both? Take a position. Support it with at least three documents from this lesson, and name one person who did more to make the ideals real than the people who wrote them."></textarea><small>About 200 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>The Declaration of Independence, engrossed copy, and Jefferson's original rough draft, Library of Congress. Thomas Jefferson, Autobiography (1821).</li>
+   <li>Constitution of the United States, Article I sections 2 and 9, Article IV section 2, and the Bill of Rights, National Archives. Barron v. Baltimore, 32 U.S. 243 (1833).</li>
+   <li>Massachusetts Constitution of 1780. Brom and Bett v. Ashley (1781), Berkshire County court records. Catharine Sedgwick, "Slavery in New England," Bentley's Miscellany, 1853.</li>
+   <li>Frederick Douglass, "What to the Slave is the Fourth of July?" July 5, 1852, as printed by the Rochester Ladies' Anti-Slavery Society.</li>
+   <li>Sojourner Truth, Akron speech as reported by Marius Robinson, Anti-Slavery Bugle, June 21, 1851. Narrative of Sojourner Truth (1850, with the 1875 Book of Life). Sojourner Truth Memorial Committee timeline, Battle Creek.</li>
+   <li>Abraham Lincoln, Address at Gettysburg, Bliss copy, 1864.</li>
+   <li>House Journal, 38th Congress, 2nd session, January 31, 1865 (119 yeas, 56 nays). Thirteenth, Fourteenth and Fifteenth Amendments, National Archives. Mississippi vagrancy law of November 1865.</li>
+   <li>Dred Scott v. Sandford, 60 U.S. 393 (1857). United States v. Cruikshank, 92 U.S. 542 (1876). Eric Foner, Reconstruction: America's Unfinished Revolution (1988) and The Second Founding (2019), for Colfax and the end of Reconstruction.</li>
+   <li>Michigan statewide votes of 1850 (12,840 for, 32,026 against), 1868 (constitution, 71,733 for, 110,582 against) and 1870 (54,105 for, 50,598 against), Michigan Manual.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress Prints and Photographs Division, all with no known restrictions on publication: the Declaration print (pga-02322), Jefferson (ppmsca-15715), Douglass engraving (3a53079), Sojourner Truth (ppmsca-08978), Gettysburg crowd (ppmsca-32847), Lincoln by Gardner (ppmsca-19191), the House on January 31, 1865 (3c27599), Nast's Emancipation (pga-03898), The First Vote (3a29923), the Fifteenth Amendment celebration (pga-01767), the Louisiana murders (3c11154), Nast's Worse than Slavery (3c28619) and Douglass about 1877 (cwpbh-05089).</li>
+  </ul>
+  <p>Michigan standard F1.1, core ideals in the founding and Reconstruction documents. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ------------------------------------------------ cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ================================================================
+   HTML-in-canvas: the candle.
+   Each .doc[data-candle] is a real HTML element. Where the browser
+   supports HTML-in-canvas, it moves inside a <canvas> and the canvas
+   paints it by candlelight: a flickering pool of warm light that
+   follows the reader, heat shimmer over the ink near the flame, ink
+   that rises onto the page the first time it is seen, and, on the
+   ledger, real burns and gilding. The text stays real, selectable
+   text for screen readers and Read aloud. Everywhere else the plain
+   page is the whole lesson. #flat in the address forces the plain page.
+   ================================================================ */
+var HIC=(function(){
+  if(/[#&]flat\b/.test(location.hash))return null;
+  try{
+    var cp=HTMLCanvasElement.prototype,c2=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;
+    if(!c2)return null;
+    var draw='drawElementImage' in c2?'drawElementImage':('drawElement' in c2?'drawElement':null);
+    var paint='requestPaint' in cp||'onpaint' in cp;
+    var c=document.createElement('canvas');c.setAttribute('content','drawable');
+    var markup=c.content==='drawable'||('layoutSubtree' in cp);
+    return draw&&paint&&markup?{draw:draw}:null;
+  }catch(e){return null}
+})();
+var candles=[];
+function Candle(el,opt){
+  opt=opt||{};
+  var self=this,home=el.parentNode,next=el.nextSibling;
+  var cv=document.createElement('canvas');
+  cv.className='candle'+(opt.hero?' flame':'');
+  cv.setAttribute('content','drawable');cv.setAttribute('layoutsubtree','');
+  var ctx=cv.getContext('2d');
+  if(!ctx||typeof ctx[HIC.draw]!=='function')throw new Error('no 2d draw');
+  home.insertBefore(cv,el);cv.appendChild(el);el.setAttribute('drawable','');
+  var W=1,H=1,dpr=1,painted=0,dead=false,visible=false,born=performance.now();
+  var light={x:.5,y:.4,tx:.5,ty:.4,on:false,last:0};
+  var reveal=reduce||opt.noReveal?1:0,revealing=false;
+  self.el=el;self.cv=cv;self.marks=[];self.dirty=true;
+  function size(){
+    if(dead)return;
+    W=Math.max(1,cv.clientWidth);el.style.width=W+'px';
+    H=Math.max(1,el.offsetHeight);cv.style.height=H+'px';
+    dpr=Math.min(2,window.devicePixelRatio||1);
+    var pw=Math.round(W*dpr),ph=Math.round(H*dpr);
+    if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}
+    self.dirty=true;ask();
+  }
+  function ask(){if(!dead&&cv.requestPaint)try{cv.requestPaint()}catch(e){}}
+  self.ask=ask;
+  function pos(e){var r=cv.getBoundingClientRect();light.tx=(e.clientX-r.left)/r.width;light.ty=(e.clientY-r.top)/r.height;light.on=true;light.last=performance.now();ask()}
+  cv.addEventListener('pointermove',pos);cv.addEventListener('pointerdown',pos);
+  cv.addEventListener('pointerleave',function(){light.on=false});
+  if('ResizeObserver' in window){var ro=new ResizeObserver(size);ro.observe(cv);ro.observe(el)}else addEventListener('resize',size);
+  self.size=size;
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible){if(!revealing&&reveal<1){revealing=true;born=performance.now()}ask()}},{rootMargin:'80px'}).observe(cv);else visible=true;
+  function strip(y0,h0,dx){ctx.save();ctx.beginPath();ctx.rect(0,y0,W,h0);ctx.clip();ctx[HIC.draw](el,dx,0);ctx.restore()}
+  cv.onpaint=function(){
+    if(dead)return;
+    try{
+      var t=performance.now(),s=t/1000;
+      if(revealing&&reveal<1)reveal=Math.min(1,(t-born)/1600);
+      if(!light.on||t-light.last>2600){ // the candle drifts when no one carries it
+        light.tx=.5+.32*Math.sin(s*.31)+.08*Math.sin(s*1.3);light.ty=.42+.22*Math.sin(s*.23+1);
+      }
+      var k=reduce?1:.12;light.x+=(light.tx-light.x)*k;light.y+=(light.ty-light.y)*k;
+      ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+      var lx=light.x*W,ly=light.y*H,edge=reveal*(H+40)-20;
+      // 1. the page itself, drawn in strips so the ink near the flame shimmers
+      if(reduce){ctx[HIC.draw](el,0,0)}
+      else{
+        var band=12;
+        for(var y=0;y<H;y+=band){
+          if(y>edge)break;
+          var d=Math.abs(y-ly)/H,near=Math.max(0,1-d*3.2);
+          var dx=Math.sin(s*6.1+y*.09)*.9*near+Math.sin(s*2.3+y*.031)*.35;
+          strip(y,Math.min(band,edge-y+1),dx);
+        }
+        if(reveal<1){ // wet ink line where the page is still appearing
+          var g0=ctx.createLinearGradient(0,edge-18,0,edge+2);g0.addColorStop(0,'rgba(43,29,18,0)');g0.addColorStop(1,'rgba(43,29,18,.55)');
+          ctx.fillStyle=g0;ctx.fillRect(0,edge-18,W,20);
+        }
+      }
+      // 3. candlelight: darken everything the flame does not reach
+      var fl=reduce?1:(.94+.04*Math.sin(s*9.3)+.03*Math.sin(s*23.7)+.02*Math.sin(s*3.1));
+      var R=Math.max(W,H)*(opt.hero?.62:.78)*fl;
+      ctx.save();ctx.globalCompositeOperation='multiply';
+      var lg=ctx.createRadialGradient(lx,ly,0,lx,ly,R);
+      lg.addColorStop(0,'#fff6e2');lg.addColorStop(.3,'#f6e0b4');lg.addColorStop(.62,'#a98358');lg.addColorStop(1,'#3a2816');
+      ctx.fillStyle=lg;ctx.fillRect(0,0,W,H);ctx.restore();
+      ctx.save();ctx.globalCompositeOperation='screen';
+      var gl=ctx.createRadialGradient(lx,ly,0,lx,ly,R*.4);gl.addColorStop(0,'rgba(255,190,90,'+(.16*fl)+')');gl.addColorStop(1,'rgba(255,190,90,0)');
+      ctx.fillStyle=gl;ctx.fillRect(0,0,W,H);ctx.restore();
+      // 4b. gilding (the ledger): steps toward, laid on the lit page as gold leaf
+      self.marks.forEach(function(m){
+        if(m.kind==='burn')return;m.r+=(m.to-m.r)*(reduce?.5:.04);var r=m.r*Math.min(W,H)*.12,x=m.x*W,y=m.y*H;if(r<.5)return;
+          ctx.save();ctx.globalCompositeOperation='overlay';var gg=ctx.createRadialGradient(x,y,0,x,y,r);gg.addColorStop(0,'rgba(255,196,64,.95)');gg.addColorStop(.55,'rgba(240,170,50,.6)');gg.addColorStop(1,'rgba(217,164,65,0)');ctx.fillStyle=gg;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();ctx.restore();
+          ctx.save();ctx.globalCompositeOperation='screen';var sh=.5+.5*Math.sin(s*1.7+m.seed);var sg=ctx.createRadialGradient(x-r*.3,y-r*.3,0,x,y,r*.9);sg.addColorStop(0,'rgba(255,236,170,'+(.25+.25*sh)+')');sg.addColorStop(1,'rgba(255,236,170,0)');ctx.fillStyle=sg;ctx.beginPath();ctx.arc(x,y,r*.9,0,Math.PI*2);ctx.fill();ctx.restore();
+      });
+      // 5. burns (the ledger): steps away, cut through the lit page
+      self.marks.forEach(function(m){
+        if(m.kind!=='burn')return;m.r+=(m.to-m.r)*(reduce?.5:.04);var r=m.r*Math.min(W,H)*.12,x=m.x*W,y=m.y*H;if(r<.5)return;
+          ctx.save();ctx.globalCompositeOperation='destination-out';var hg=ctx.createRadialGradient(x,y,0,x,y,r);hg.addColorStop(0,'rgba(0,0,0,1)');hg.addColorStop(.62,'rgba(0,0,0,1)');hg.addColorStop(.72,'rgba(0,0,0,0)');ctx.fillStyle=hg;ctx.beginPath();
+          for(var a=0;a<=24;a++){var an=a/24*Math.PI*2,rr=r*(.92+.08*Math.sin(an*5+m.seed)+.05*Math.sin(an*11+m.seed*2));ctx[a?'lineTo':'moveTo'](x+Math.cos(an)*rr,y+Math.sin(an)*rr)}
+          ctx.fill();ctx.restore();
+          var cg=ctx.createRadialGradient(x,y,r*.55,x,y,r*1.25);cg.addColorStop(0,'rgba(20,9,3,.95)');cg.addColorStop(.25,'rgba(70,32,10,.8)');cg.addColorStop(.6,'rgba(120,70,30,.35)');cg.addColorStop(1,'rgba(120,70,30,0)');
+          ctx.fillStyle=cg;ctx.beginPath();ctx.arc(x,y,r*1.25,0,Math.PI*2);ctx.arc(x,y,r*.6,0,Math.PI*2,true);ctx.fill('evenodd');
+          if(!reduce){ctx.save();ctx.globalCompositeOperation='lighter';var f=.45+.35*Math.sin(s*7+m.seed)*Math.sin(s*3.1+m.seed);ctx.strokeStyle='rgba(255,'+(110+Math.round(60*f))+',30,'+(.35*f+.15)+')';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,r*.68,0,Math.PI*2);ctx.stroke();ctx.restore()}
+      });
+      // 4. the flame itself, where the reader is holding it
+      if(opt.hero&&light.on&&!reduce){
+        ctx.save();ctx.globalCompositeOperation='lighter';
+        var fh=26+4*Math.sin(s*11),fw=8+1.5*Math.sin(s*7);
+        var fg=ctx.createRadialGradient(lx,ly-fh*.45,1,lx,ly-fh*.3,fh);fg.addColorStop(0,'rgba(255,250,220,.95)');fg.addColorStop(.35,'rgba(255,196,80,.75)');fg.addColorStop(1,'rgba(255,120,20,0)');
+        ctx.fillStyle=fg;ctx.beginPath();ctx.moveTo(lx,ly-fh);ctx.bezierCurveTo(lx+fw,ly-fh*.5,lx+fw,ly,lx,ly);ctx.bezierCurveTo(lx-fw,ly,lx-fw,ly-fh*.5,lx,ly-fh);ctx.fill();ctx.restore();
+      }
+      // keep the real element's hit area where it is drawn, so its links and buttons work
+      ctx.globalAlpha=.003;ctx[HIC.draw](el,0,0);ctx.globalAlpha=1;
+      painted++;self.dirty=false;
+    }catch(err){self.undo(err)}
+  };
+  self.loop=function(){if(dead)return;var busy=!reduce||self.dirty||(reveal<1)||self.marks.some(function(m){return Math.abs(m.to-m.r)>.01});if(visible&&busy)ask()};
+  self.undo=function(err){
+    if(dead)return;dead=true;
+    try{if(err)console.info('[self-evident] plain page for this document:',err&&err.message||err)}catch(e){}
+    el.removeAttribute('drawable');el.style.width='';
+    home.insertBefore(el,cv);cv.remove();
+  };
+  size();
+  setTimeout(function(){if(!painted)self.undo('no paint event')},3500);
+}
+if(HIC){
+  $$('.doc[data-candle]').forEach(function(el){
+    try{candles.push(new Candle(el,{hero:el.getAttribute('data-candle')==='hero'}))}catch(e){}
+  });
+  (function tick(){candles.forEach(function(c){c.loop()});requestAnimationFrame(tick)})();
+  document.documentElement.classList.add('candlelit');
+}
+function candleFor(el){for(var i=0;i<candles.length;i++)if(candles[i].el===el)return candles[i];return null}
+function repaint(el){var c=candleFor(el);if(c){c.dirty=true;if(c.size)c.size();c.ask()}}
+if(!HIC){var hh=$('#heroHint');if(hh)hh.textContent='Read the sentence the whole lesson is about.'}
+
+/* ------------------------------------------------ Instrument 01: the cut */
+(function(){
+  var box=$('#cutInst'),txt=$('#cutText'),read=$('#cutRead');
+  var draftHTML=txt.innerHTML;
+  var finalHTML='He has excited domestic insurrections amongst us, and has endeavoured to bring on the inhabitants of our frontiers, the merciless Indian Savages, whose known rule of warfare, is an undistinguished destruction of all ages, sexes and conditions.';
+  var notes={draft:read.innerHTML,final:'This is the charge as Congress approved it on July 4. The slave trade is gone. The words about Native Americans stayed, and grew. The finished Declaration names three groups of people: the colonists, the king, and the "merciless Indian Savages." It never mentions the 500,000 people enslaved in the colonies.'};
+  $$('.key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);var v=b.getAttribute('data-v');txt.innerHTML=v==='draft'?draftHTML:finalHTML;read.innerHTML=notes[v];repaint($('#cutDoc'))})});
+})();
+
+/* ------------------------------------------------ Instrument 02: the word that isn't there */
+(function(){
+  var C=[
+    {cite:'Article I, Section 2',t:'Representatives and direct Taxes shall be apportioned among the several States ... according to their respective Numbers, which shall be determined by adding to the whole Number of free Persons ... three fifths of all other Persons.',p:true,w:'Protected slavery. "All other Persons" meant enslaved people. Counting them as three fifths gave slaveholding states more seats in the House and more votes for president, power based on people who could not vote.'},
+    {cite:'Article I, Section 8',t:'To establish an uniform Rule of Naturalization, and uniform Laws on the subject of Bankruptcies throughout the United States.',p:false,w:'Did not. This lets Congress decide how immigrants become citizens. In 1790 Congress limited naturalization to "free white persons," but that limit was in the law, not in this clause.'},
+    {cite:'Article I, Section 9',t:'The Migration or Importation of such Persons as any of the States now existing shall think proper to admit, shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight.',p:true,w:'Protected slavery. "Such Persons" were Africans brought in by the slave trade. Congress could not ban the trade for twenty years, and Article V forbade amending this clause before 1808. Congress banned the trade on the first day it could, January 1, 1808.'},
+    {cite:'Article I, Section 9',t:'The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it.',p:false,w:'Did not. Habeas corpus lets a prisoner demand to know why they are being held. It protects liberty. Lincoln suspended it during the Civil War.'},
+    {cite:'Article IV, Section 2',t:'No Person held to Service or Labour in one State, under the Laws thereof, escaping into another, shall ... be discharged from such Service or Labour, but shall be delivered up on Claim of the Party to whom such Service or Labour may be due.',p:true,w:'Protected slavery. This is the fugitive slave clause. A person who escaped to a free state was not free there and had to be returned. It was the basis for the Fugitive Slave Acts of 1793 and 1850.'},
+    {cite:'Article II, Section 1',t:'No Person except a natural born Citizen, or a Citizen of the United States, at the time of the Adoption of this Constitution, shall be eligible to the Office of President.',p:false,w:'Did not. This sets who can be president. It says nothing about slavery.'}
+  ];
+  var box=$('#clauses'),read=$('#clauseRead'),got=0,done=0;
+  C.forEach(function(c,i){
+    var d=document.createElement('div');d.className='clause';
+    d.innerHTML='<div><span class="cite">'+c.cite+'</span>'+c.t+'</div><div class="pick" role="group" aria-label="Did this clause protect slavery?"><button type="button" class="key" data-a="1" aria-pressed="false">Protected slavery</button><button type="button" class="key" data-a="0" aria-pressed="false">Did not</button></div><div class="why">'+c.w+'</div>';
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){
+      if(d.classList.contains('done'))return;
+      press(d,b);var ok=(b.getAttribute('data-a')==='1')===c.p;d.classList.add('done',ok?'right':'wrong');done++;if(ok)got++;
+      read.innerHTML=done<C.length?('You have judged '+done+' of 6. <b>'+got+' right</b> so far.'):('<b>'+got+' of 6.</b> Three clauses protected slavery: the three-fifths clause, the slave trade clause and the fugitive slave clause. The word slave does not appear in the Constitution until the Thirteenth Amendment abolished it in 1865.');
+    })});
+    box.appendChild(d);
+  });
+})();
+
+/* ------------------------------------------------ Instrument 03: count back */
+(function(){
+  var box=$('#gaInst'),read=$('#gaRead');
+  var Y={'1776':'<b>Right.</b> 1863 minus 87 is 1776. Lincoln made the Declaration, with its promise that all men are created equal, the nation\'s birth certificate, and not the Constitution of 1787, which protected slavery.','1787':'Not quite. 1863 minus 87 is 1776, not 1787. Lincoln skipped past the Constitution, which still protected slavery when he spoke, and went back to the Declaration.','1791':'Not quite. 1863 minus 87 is 1776. Lincoln pointed past both the Constitution and the Bill of Rights to the Declaration.'};
+  var E={'1776':'"Four score and seven years ago" counts back 87 years to 1776.','liberty':'"Conceived in Liberty" echoes the Declaration\'s list of rights: life, <b>liberty</b> and the pursuit of happiness.','equal':'Word for word from the Declaration: "all men are created equal." Lincoln calls it a <b>proposition</b>, something to be tested and proven, not a fact already true.','birth':'"A new birth of freedom" is Lincoln\'s own phrase. The nation would be born a second time, now without slavery.','consent':'"Government of the people, by the people, for the people" is the Declaration\'s <b>consent of the governed</b>, and the Preamble\'s "We the People," in Lincoln\'s words.'};
+  $$('.yearline .key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);read.innerHTML=Y[b.getAttribute('data-y')]})});
+  $$('#gaDoc [data-e]').forEach(function(sp){sp.setAttribute('tabindex','0');sp.setAttribute('role','button');
+    function go(){$$('#gaDoc [data-e]').forEach(function(x){x.classList.toggle('on',x===sp)});read.innerHTML=E[sp.getAttribute('data-e')];repaint($('#gaDoc'))}
+    sp.addEventListener('click',go);sp.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});
+  });
+})();
+
+/* ------------------------------------------------ Instrument 04: the roll call */
+(function(){
+  var house=$('#house'),read=$('#voteRead'),dots=[],YES=119,NO=56,ABS=8,N=YES+NO+ABS,timer=null;
+  for(var i=0;i<N;i++){var d=document.createElement('i');house.appendChild(d);dots.push(d)}
+  function show(n){dots.forEach(function(d,i){d.className=i<n?(i<YES?'y':(i<YES+NO?'n':'a')):'';if(i===116)d.classList.add('line')})}
+  show(0);
+  $('#callRoll').addEventListener('click',function(){
+    var b=this;b.setAttribute('aria-pressed','true');clearInterval(timer);
+    var n=0,step=reduce?N:3;read.textContent='Calling the roll...';
+    timer=setInterval(function(){n=Math.min(N,n+step);show(n);if(n>=N){clearInterval(timer);read.innerHTML='<b>119 yes, 56 no, 8 not voting.</b> Two thirds of the 175 members voting is 117. The amendment passed with <b>two votes to spare</b>. Sixteen Democrats crossed over to vote yes, some after quiet promises of jobs and favors from the Lincoln administration.'}},reduce?0:40);
+  });
+  $('#readEx').addEventListener('click',function(){
+    var on=this.getAttribute('aria-pressed')!=='true';this.setAttribute('aria-pressed',String(on));
+    var ex=$('#exClause');ex.style.background=on?'rgba(163,48,31,.25)':'';repaint($('#xiiiDoc'));
+    read.innerHTML=on?'<b>The exception.</b> Slavery could still be a punishment for a crime. In November 1865 Mississippi made it a crime for a freedman to be found "with no lawful employment or business." Anyone who could not pay the fine could be hired out to whoever paid it. Other states followed, and convict leasing sent thousands of Black prisoners to work in mines, fields and railroad camps into the 1900s.':'Press Call the roll, or read the exception again.';
+  });
+})();
+
+/* ------------------------------------------------ Instrument 05: who can take your rights */
+(function(){
+  var box=$('#shieldInst'),read=$('#shRead');
+  var S={'1791':[1,0,0,'In 1791 the Bill of Rights stopped only the national government. "Congress shall make no law." Your state could close your newspaper or your church, and the national Constitution would not stop it.'],
+         '1833':[1,0,0,'In Barron v. Baltimore the Supreme Court said so outright. The Bill of Rights limits the national government, not the states. For a free Black man in a Southern state, or an abolitionist in one, the Bill of Rights offered no protection.'],
+         '1868':[1,1,0,'The Fourteenth Amendment added "No State shall." Now federal courts could stop a state from denying any person due process or equal protection. Private people were still not covered. In 1876 the Supreme Court used that gap to free the men convicted for Colfax. See Document 10.']};
+  function set(y){var s=S[y];['#shFed','#shState','#shPriv'].forEach(function(id,i){var e=$(id);e.className=s[i]?'guard':'open'});read.textContent=s[3]}
+  $$('.key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);set(b.getAttribute('data-s'))})});
+  set('1791');
+})();
+
+/* ------------------------------------------------ Instrument 06: Michigan at the polls */
+(function(){
+  var V={'1850':{y:12840,n:32026,t:'1850 · Equal suffrage to colored persons?',r:'<b>1850: no, about 5 to 2.</b> Michigan voters adopted a new state constitution the same day and kept the word "white" in its voting clause.'},
+         '1868':{y:71733,n:110582,t:'1868 · A new state constitution with impartial suffrage',r:'<b>1868: no.</b> A convention wrote a new constitution that let Black men vote. Voters rejected the whole document. Opponents campaigned against it largely because of the suffrage clause.'},
+         '1870':{y:54105,n:50598,t:'1870 · Equal suffrage amendment',r:'<b>1870: yes, by 3,507 votes.</b> Nine months after the Fifteenth Amendment had already made race-based voting rules unconstitutional, Michigan voters narrowly removed the word "white" from their own constitution.'}};
+  var box=$('#miInst'),bars=$('#miBars'),read=$('#miRead');
+  function bar(k){var v=V[k],T=v.y+v.n,py=v.y/T*100;
+    return '<div class="bar"><h5>'+v.t+' <small>'+fmt(T)+' votes cast</small></h5><div class="track"><span class="yes" style="width:'+py.toFixed(1)+'%">Yes '+fmt(v.y)+'</span><span class="no" style="width:'+(100-py).toFixed(1)+'%">No '+fmt(v.n)+'</span></div></div>'}
+  function set(k){if(k==='all'){bars.innerHTML=bar('1850')+bar('1868')+bar('1870');read.innerHTML='Three votes in twenty years. In 1850 and 1868 Michigan said no. In 1870, after the national Constitution already required it, Michigan said yes by about 3 percent.'}else{bars.innerHTML=bar(k);read.innerHTML=V[k].r}}
+  $$('.key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);set(b.getAttribute('data-m'))})});
+  set('all');
+})();
+
+/* ------------------------------------------------ The ledger: burns and gilding */
+(function(){
+  var EV=[
+    {y:'1776',t:'Congress cuts Jefferson\'s attack on the slave trade from the Declaration.',a:'away',x:.18,y2:.2,r:'Away. The promise was written, but Congress would not even blame anyone for the slave trade.'},
+    {y:'1781',t:'A Massachusetts jury frees Elizabeth Freeman under her state\'s new constitution.',a:'toward',x:.78,y2:.16,r:'Toward. A woman the founders did not have in mind made their words mean her.'},
+    {y:'1787',t:'The Constitution counts enslaved people as three fifths and protects the slave trade until 1808.',a:'away',x:.42,y2:.36,r:'Away. Slavery was written into the structure of the national government.'},
+    {y:'1791',t:'The Bill of Rights protects speech, religion, the press and fair trials from Congress.',a:'toward',x:.72,y2:.44,r:'Toward, with a limit. Real protections, but only against the national government until 1868.'},
+    {y:'1850',t:'Michigan\'s voters reject equal suffrage for Black men, 32,026 to 12,840.',a:'away',x:.22,y2:.56,r:'Away. In a free state, most voters still did not think consent of the governed included Black men.'},
+    {y:'1857',t:'Dred Scott: the Supreme Court rules Black Americans can never be citizens.',a:'away',x:.58,y2:.64,r:'Away. The highest court in the country wrote Black Americans out of "We the People."'},
+    {y:'1863',t:'Lincoln tells the country it was founded on "the proposition that all men are created equal."',a:'toward',x:.86,y2:.72,r:'Toward. Lincoln made the Declaration\'s promise the purpose of the war.'},
+    {y:'1865',t:'The Thirteenth Amendment ends slavery, except as punishment for crime.',a:'toward',x:.3,y2:.8,r:'Toward, with a loophole that Black Codes and convict leasing used within months.'},
+    {y:'1868–70',t:'The Fourteenth and Fifteenth Amendments make freedpeople citizens and voters. Michigan finally agrees.',a:'toward',x:.66,y2:.86,r:'Toward. The biggest step in this lesson. Women were still left out, and the word male entered the Constitution.'},
+    {y:'1873–77',t:'Colfax, the Cruikshank decision and the end of Reconstruction.',a:'away',x:.12,y2:.9,r:'Away. The rights stayed on paper while the national government stopped enforcing them.'}
+  ];
+  var list=$('#events'),doc=$('#ledgerDoc'),wrap=$('#ledgerDocWrap'),tally=$('#tally'),box=$('#ledgerBox'),mark=$('#ledgerMark');
+  var choice={},spots={};
+  function candle(){return candleFor(doc)}
+  function place(i,kind){
+    var e=EV[i],c=candle();
+    if(c){var m=null;c.marks.forEach(function(q){if(q.i===i)m=q});if(!m){m={i:i,x:e.x,y:e.y2,r:0,to:0,seed:i*1.7+.4,kind:kind};c.marks.push(m)}m.kind=kind||m.kind;m.to=kind?1:0;c.dirty=true;c.ask();return}
+    var s=spots[i];if(!s){s=document.createElement('div');s.className='spot';wrap.appendChild(s);spots[i]=s}
+    if(!kind){s.style.width=s.style.height='0px';return}
+    var sz=Math.min(doc.offsetWidth,doc.offsetHeight)*.32;
+    s.className='spot '+(kind==='away'?'burn':'gild');s.style.left=(e.x*100)+'%';s.style.top=(e.y2*100)+'%';s.style.width=s.style.height=sz+'px';
+  }
+  function update(){
+    var n=0,aw=0,tw=0,match=0;Object.keys(choice).forEach(function(k){n++;if(choice[k]==='away')aw++;else tw++;if(choice[k]===EV[k].a)match++});
+    mark.textContent=n?('Judged '+n+' of 10 · '+tw+' toward · '+aw+' away'):'Nothing judged yet';
+    tally.innerHTML=n<10?('You have judged '+n+' of 10.'):('Your ledger: '+tw+' toward, '+aw+' away. '+(box.classList.contains('shown')?('You matched the record on '+match+' of 10. The record reads 5 toward and 5 away, but look at where they fall: the biggest steps toward came in a burst between 1863 and 1870, and the step away after 1873 undid much of their force.'):'Press Compare with the record.'));
+    repaint(doc);
+  }
+  EV.forEach(function(e,i){
+    var d=document.createElement('div');d.className='ev';
+    d.innerHTML='<p><b>'+e.y+'</b>'+e.t+'</p><div class="keys" role="group" aria-label="'+e.y+': toward or away?"><button type="button" class="key" data-a="toward" aria-pressed="false">Toward</button><button type="button" class="key" data-a="away" aria-pressed="false">Away</button></div><div class="rec">'+e.r+'</div>';
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){press(d,b);var a=b.getAttribute('data-a');choice[i]=a;place(i,a);update()})});
+    list.appendChild(d);
+  });
+  // plain page spots use 'away'/'toward' naming
+  var oldPlace=place;place=function(i,kind){if(candle())return oldPlace(i,kind==='away'?'burn':kind==='toward'?'gild':kind);return oldPlace(i,kind==='burn'?'away':kind==='gild'?'toward':kind)};
+  $('#showRec').addEventListener('click',function(){var on=!box.classList.contains('shown');box.classList.toggle('shown',on);this.setAttribute('aria-pressed',String(on));update()});
+  $('#resetLedger').addEventListener('click',function(){choice={};$$('.ev .key',list).forEach(function(b){b.setAttribute('aria-pressed','false')});EV.forEach(function(e,i){place(i,null)});box.classList.remove('shown');$('#showRec').setAttribute('aria-pressed','false');update()});
+  update();
+})();
+
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 94,
+  "catalogueCount": 95,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -469,6 +469,11 @@
     },
     {
       "hub": "ush9-after-the-handshake.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-self-evident.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
