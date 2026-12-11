@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WHOSEJOB",
+  "course": "USH9",
+  "lessonCode": "WHOSEJOB",
+  "title": "whose job is it?",
+  "audience": "students",
+  "narrativeQuestion": "Roosevelt, Johnson and Reagan each won landslides with a different answer to one question: what does the federal government owe its people? What did each one build, cut or keep?",
+  "standards": [
+    "MI USHG 8.2.3 Domestic policies of the New Deal, the Great Society and the Reagan administration compared"
+  ],
+  "chapters": [
+    {
+      "id": "notes",
+      "title": "Three promises",
+      "claim": "Three presidents gave three different answers about the job of the federal government, and all three won in landslides.",
+      "namedPeople": [
+        {
+          "name": "Franklin Roosevelt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A05",
+        "A12"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "action",
+      "title": "Action, and action now",
+      "claim": "In 1933 Roosevelt asked for wartime powers against the Depression, and Congress built relief, jobs and bank insurance in a hundred days.",
+      "namedPeople": [
+        {
+          "name": "Herbert Hoover",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Franklin Roosevelt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "security",
+      "title": "A floor under old age",
+      "claim": "The Social Security Act of 1935 made old age and job loss a shared federal insurance, though it first left out farm and household workers.",
+      "namedPeople": [
+        {
+          "name": "John Today",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Ida May Fuller",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03",
+        "A04"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "poverty",
+      "title": "The Great Society",
+      "claim": "Johnson named the Great Society in Ann Arbor and built Medicare, Medicaid, Head Start and food stamps, and poverty among older Americans fell by two thirds.",
+      "namedPeople": [
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "choosing",
+      "title": "A time for choosing",
+      "claim": "In 1964 Reagan answered Johnson that a distant government planning lives was a threat to self government.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Barry Goldwater",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "misery",
+      "title": "The misery index",
+      "claim": "Stagflation in the 1970s broke the New Deal rule of spending out of bad times and set up Reagan's victory.",
+      "namedPeople": [
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "problem",
+      "title": "Government is the problem",
+      "claim": "Reagan cut the top tax rate from 70 to 28 percent, but federal spending as a share of the economy did not fall.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09",
+        "A12",
+        "V01"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "cuts",
+      "title": "The knife and the controllers",
+      "claim": "Reagan fired 11,345 striking controllers and cut programs for the poor while military spending rose.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "William French Smith",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Drew Lewis",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "macomb",
+      "title": "The Reagan Democrats",
+      "claim": "Macomb County autoworker families who voted for Kennedy voted for Reagan, and the 1982 recession hit Michigan hardest.",
+      "namedPeople": [
+        {
+          "name": "Stanley Greenberg",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "kept",
+      "title": "What stayed",
+      "claim": "Reagan rescued Social Security in 1983, and the largest New Deal and Great Society programs outlived him while the debt tripled.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Tip O'Neill",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Alan Greenspan",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11",
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "compare",
+      "title": "Three answers, side by side",
+      "claim": "On jobs, old age, poverty and taxes the three presidents gave different answers, in their own words and in their laws.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I07"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "Federal outlays as a share of GDP use the FRED series FYONGDA188S from OMB historical tables, rounded to one decimal. Older OMB editions give slightly higher wartime values.",
+    "Top marginal rates are statutory rates for the highest bracket. The 1981 rate of 70 percent was 69.125 percent in effect for that year.",
+    "Inflation and unemployment are annual averages from the Bureau of Labor Statistics.",
+    "Michigan's 17 percent is the March 1982 rate reported by UPI. The yearly average for 1982 was lower.",
+    "Macomb County percentages are rounded presidential returns for 1960 and 1984.",
+    "The film excerpt begins at the start of the address; the page says the 'government is the problem' line comes a few minutes in rather than giving an exact time.",
+    "The engraving effect is decorative and changes no historical content. All words on the notes are real HTML text.",
+    "John Today's photograph is identified only by its original FSA caption; the page does not claim a location for it."
+  ]
+}
