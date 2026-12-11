@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-FINEPRINT",
+  "identity": {
+    "tone": [
+      "forensic",
+      "quiet anger",
+      "legal close reading",
+      "Michigan grounded"
+    ],
+    "paletteIntent": "Ledger paper and iron gall ink, with clerk's red for the fine print that does harm and the plat teal and rose from the hand colored Isabella County survey maps for land.",
+    "typographyIntent": "Libre Caslon, the face of nineteenth century statute books and court reporters, for everything a lawmaker or judge wrote; Courier Prime for clerk's labels, slugs and registrar's stamps.",
+    "textureLanguage": [
+      "ruled ledger lines",
+      "red margin rule",
+      "survey grid",
+      "typed carbon list",
+      "statute fine print"
+    ],
+    "shapeLanguage": "Clause slugs ruled like a statute book, square plat tiles, paper plates with narrow borders, a round brass loupe as the one curved form.",
+    "motionGrammar": [
+      "a brass glass that glides over the text and settles on each clause",
+      "surplus squares that loosen and fall away from the plat",
+      "no motion when reduced motion is set; the glass jumps and squares simply clear"
+    ],
+    "interactionSignature": [
+      "magnify the fine print",
+      "walk an applicant through each clause",
+      "divide a reservation and watch the surplus go",
+      "sort who said it"
+    ],
+    "densityRhythm": "Dense legal text in the instruments and plates, then long readable prose columns, then a single question in a red margin note at the end of each clause.",
+    "archivalBehavior": "Every picture is an archival plate with its archive number; documents are retyped as live HTML so they can be read, magnified and cut apart.",
+    "endingLanguage": "The last word turns the student into the reader of the fine print: name a fair sounding law, what it did, who saw through it and how they fought back."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The clerk's red comes from ruled registration ledgers; the teal and rose are sampled from the hand coloring on the Isabella County plats (A07, A08).",
+    "edgeTreatment": "Square paper edges with hairline borders and soft drop shadows, like loose documents on a desk; no rounded corners except the loupe.",
+    "controlLanguage": "Controls are clerk's keys in typewriter type that turn to black ink when pressed, and a brass range slider for families.",
+    "spacingLanguage": "Statute book margins: generous outer space, tight inner leading in documents, ruled slugs at the top of every clause.",
+    "transitionLanguage": "Sections are separated by heavy rules and clause numbers instead of fades; motion lives only inside the two canvas instruments."
+  },
+  "referenceImplementation": false
+}
