@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HOLDLINE",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas radar sweep",
+      "teaches": "That containment was a watch kept on the whole world, and that each place on the scope was a crisis",
+      "studentAction": "Reads the title while the sweep turns, and uses the track links inside it",
+      "feedback": "The live title block is drawn into a canvas as a phosphor radar scope: the sweep lights the words as it passes, they fade like old radar phosphor, and contacts named Seoul, Berlin, Havana, Tehran and Guatemala flash and fade",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the title is ordinary HTML over a CSS scope whose sweep turns (or stays still with reduced motion). The links work the same either way",
+      "identityFit": "The radar room that names the hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "korea",
+      "type": "dated front line map",
+      "teaches": "How far the front moved in a year, and how the war ended almost where it began",
+      "studentAction": "Chooses one of six dates from June 1950 to July 1953",
+      "feedback": "The red front line redraws itself, arrows show who was attacking, and a dated caption explains the move",
+      "staticFallback": "Each date is a button with a written caption; the map has a text description for every date",
+      "identityFit": "Grease pencil front lines on a phosphor map",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "arms",
+      "type": "stockpile squares",
+      "teaches": "The size and imbalance of the two nuclear arsenals from 1945 to 1962",
+      "studentAction": "Slides through the years",
+      "feedback": "Squares of 100 warheads fill in for each country, with the totals, the ratio and the event of that year",
+      "staticFallback": "The totals and the year note are written text, and each grid has a text label",
+      "identityFit": "Square readouts in the scope palette",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "covert",
+      "type": "short run and long run toggle",
+      "teaches": "That covert victories in Iran and Guatemala had long term costs",
+      "studentAction": "Switches between the short run and the long run",
+      "feedback": "Two case cards change from the immediate results in 1953 and 1954 to what followed over decades",
+      "staticFallback": "Both views are buttons with full text",
+      "identityFit": "Case file cards",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "photos",
+      "type": "light table with interpreter markers",
+      "teaches": "How photo interpreters read the reconnaissance film and what each piece of equipment meant",
+      "studentAction": "Chooses one of three photographs and presses numbered markers",
+      "feedback": "The note explains each marked item and the photo's date and flight",
+      "staticFallback": "Markers are real buttons with labels, and every note is written text",
+      "identityFit": "The interpreters' light table",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "photos",
+      "type": "html-in-canvas interpreter's loupe",
+      "teaches": "That the photographs held more detail than the eye could see, which is why the interpreters used loupes",
+      "studentAction": "Moves across a photograph, taps it, or tabs to a marker",
+      "feedback": "A ringed loupe follows the pointer and redraws the live light table at three times size (two and a half on a phone), sampled from the full size scan, with a reticle and the name of the nearest marker; markers under the lens turn into thin grease pencil rings so the evidence shows",
+      "staticFallback": "Without HTML in canvas the light table is the plain photograph with markers, and the notes carry the same information",
+      "identityFit": "A photo interpreter's loupe on the light table",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "photos",
+      "type": "missile range rings",
+      "teaches": "Which American cities, including Detroit, the Soviet missiles in Cuba could reach",
+      "studentAction": "Turns the medium and intermediate range rings on and off",
+      "feedback": "Rings appear on a map centered on western Cuba, cities inside turn red, and the caption lists them with Detroit's distance",
+      "staticFallback": "The caption names every city in range and gives Detroit's and Washington's distances in text",
+      "identityFit": "Range rings in alert red and grease pencil yellow",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "days",
+      "type": "ExComm decision console",
+      "teaches": "The choices Kennedy faced on October 16, 24 and 27 and what the ExComm did not know",
+      "studentAction": "Chooses a recommendation for each day and moves day by day",
+      "feedback": "The console shows what happened and what nobody in the room knew, then compares the student's choices with Kennedy's",
+      "staticFallback": "All steps are buttons and text, and the border color marks the alert level",
+      "identityFit": "A phosphor console with DEFCON readouts",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "days",
+      "type": "html-in-canvas signal loss",
+      "teaches": "How the danger rose through the thirteen days and broke on October 28",
+      "studentAction": "Moves through the days on the console",
+      "feedback": "The live console is drawn through a degrading signal: scanlines, color split and brief band tears grow with the alert level, peak on Black Saturday, and clear with a bright sweep when Moscow radio announces the missiles will leave",
+      "staticFallback": "Without HTML in canvas the console is plain HTML. With reduced motion only still scanlines and a red glow remain. The tears are brief and the text stays readable",
+      "identityFit": "A CRT screen in the radar room",
+      "status": "implemented"
+    }
+  ]
+}

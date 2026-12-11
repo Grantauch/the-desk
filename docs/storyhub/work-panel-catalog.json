@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 96,
+  "catalogueCount": 97,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -479,6 +479,11 @@
     },
     {
       "hub": "ush9-nobody-turn-me-around.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-hold-the-line.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
