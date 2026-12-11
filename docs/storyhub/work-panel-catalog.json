@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 97,
+  "catalogueCount": 98,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -484,6 +484,11 @@
     },
     {
       "hub": "ush9-self-evident.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-government-of-laws.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LAWS",
+  "title": "a government of laws",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a courtroom sketch artist's pad and an evidence room: calm, exact and a little dry, letting the record speak"
+    ],
+    "paletteIntent": "off white drawing paper and graphite gray for nearly everything, manila for evidence tags, a red thread for warnings and Republicans on the vote board, and a single federal ink blue for the law",
+    "typographyIntent": "a nineteenth century legal display serif for headings, a typewriter monospace for dockets, transcripts and labels, a readable book serif for the narrative, and a quick hand for the artist's margin notes",
+    "textureLanguage": [
+      "paper grain",
+      "spiral holes on the sketch pad",
+      "manila tags with a punched hole",
+      "ruled legal pad lines behind the writing boxes"
+    ],
+    "shapeLanguage": "flat rectangles with hard offset shadows like stacked documents, notched evidence tags, round seats on the committee board",
+    "motionGrammar": [
+      "sketch: cards are drawn in wobbling graphite and cross hatching from the top down, then inked",
+      "scrub: a playhead moves along a tape",
+      "no ambient motion otherwise"
+    ],
+    "interactionSignature": [
+      "open the evidence tag",
+      "read both records",
+      "call the witness",
+      "find the gap",
+      "name the check",
+      "count the seats",
+      "give your verdict"
+    ],
+    "densityRhythm": "Ten numbered parts of a case file, each a reading block with a primary source, most with an instrument and a brief for the court, then an index of terms and a final ruling.",
+    "archivalBehavior": "Every quotation carries speaker, place and date. Trial exhibits keep their exhibit numbers. Uncertain dates are given only to the month.",
+    "endingLanguage": "The student rules on whether the constitutional system worked, using at least three checks."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Joseph Papin's ink and gray wash drawings, the manila evidence tags on the trial exhibits, and the blue of federal court seals",
+    "edgeTreatment": "Thin graphite borders with hard offset shadows; exhibit plates get a notched manila tag outside the picture",
+    "controlLanguage": "Square typewriter keys that turn graphite when chosen, manila tag buttons, an ink blue slider",
+    "spacingLanguage": "Each section is a numbered part of the case with a docket caption naming place and date",
+    "transitionLanguage": "The sketch artist's drawing and inking, drawn with HTML in canvas; everything else changes only when the student acts"
+  }
+}

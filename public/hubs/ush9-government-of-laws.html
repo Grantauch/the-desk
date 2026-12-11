@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Government of Laws | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on Watergate and the constitutional crisis of 1972 to 1974: the break-in, the cover-up, the Senate hearings, the Saturday Night Massacre, United States v. Nixon, the articles of impeachment, the resignation, and Gerald Ford of Grand Rapids and the pardon.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Spectral:ital,wght@0,400;0,600;1,400&family=Cutive+Mono&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2eee4;--paper2:#e9e3d5;--sheet:#fbf9f3;--graphite:#2a2926;--pencil:#5f5c55;--faint:#8b877d;--rule:#cfc8b8;
+  --tag:#e8d29c;--tag2:#d8bd7a;--string:#a8322a;--ink:#20397f;--ink2:#2f4fa6;--gold:#9b7a2d;--ok:#2d6a4a;
+  --serif:'Spectral',Georgia,serif;--head:'Old Standard TT','Bodoni MT',Georgia,serif;--mono:'Cutive Mono','Courier New',monospace;--hand:'Caveat','Comic Sans MS',cursive;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--graphite);font:400 1.12rem/1.66 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;background:
+  radial-gradient(circle at 20% 10%,rgba(255,255,255,.7),transparent 40%),
+  repeating-linear-gradient(0deg,rgba(0,0,0,.018) 0 1px,transparent 1px 3px),
+  repeating-linear-gradient(90deg,rgba(0,0,0,.012) 0 1px,transparent 1px 4px)}
+main{position:relative;z-index:2}
+a{color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink2);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--graphite);color:var(--sheet);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:9vh 0 7vh;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+.docket{font:400 .86rem/1.4 var(--mono);color:var(--pencil);letter-spacing:.06em;margin-bottom:18px;border-top:1px solid var(--graphite);border-bottom:1px solid var(--graphite);padding:6px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font:700 clamp(2.9rem,7.6vw,6.2rem)/.95 var(--head);letter-spacing:-.015em;margin:0 0 18px}
+h1 i{font-weight:400;display:block;color:var(--ink)}
+.sub{font:400 1rem/1.4 var(--mono);color:var(--pencil);margin:0 0 22px}
+.lede{font-size:1.2rem;max-width:34em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:24px}
+.toc a{font:400 .82rem/1 var(--mono);color:var(--graphite);text-decoration:none;border:1px solid var(--graphite);padding:8px 10px;background:var(--sheet)}
+.toc a:hover{background:var(--graphite);color:var(--sheet)}
+
+/* the sketch pad: real HTML drawn by the sketch artist */
+.pad{position:relative;background:var(--sheet);box-shadow:0 1px 0 #d7d0bf,0 18px 40px rgba(60,50,30,.22);border:1px solid #d8d1c1}
+.pad::before{content:"";position:absolute;left:0;right:0;top:-10px;height:16px;background:repeating-linear-gradient(90deg,transparent 0 14px,#6a655c 14px 18px,transparent 18px 28px);opacity:.75}
+.pad .stage{position:relative;overflow:hidden}
+.pad canvas.sk{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pad .who-line{display:flex;justify-content:space-between;font:400 .78rem/1.3 var(--mono);color:var(--pencil);padding:8px 14px;border-top:1px dashed var(--rule)}
+.sheet{padding:clamp(18px,3vw,30px);background:var(--sheet);color:var(--graphite);font-family:var(--serif)}
+.sheet .room{font:400 .82rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--pencil);margin:0 0 10px}
+.sheet .speaker{font:700 1.5rem/1.1 var(--head);margin:0 0 12px}
+.sheet .speaker small{display:block;font:400 .9rem/1.3 var(--mono);color:var(--pencil);margin-top:6px}
+.sheet .said{font:400 1.32rem/1.42 var(--head);font-style:italic;margin:0 0 14px;border-left:4px solid var(--graphite);padding-left:14px}
+.sheet .note{font:600 1.3rem/1.2 var(--hand);color:var(--ink);margin:0;transform:rotate(-1.2deg)}
+.hero .sheet .said{font-size:1.7rem}
+.pad.flat .stage{background:repeating-linear-gradient(0deg,rgba(32,57,127,.05) 0 1px,transparent 1px 28px)}
+.pad .reveal{animation:none}
+.pad:not(.live) .sheet{animation:drawin 1s ease-out both}
+@keyframes drawin{from{opacity:0;filter:blur(2px) grayscale(1)}to{opacity:1;filter:none}}
+
+/* sections */
+.seg{position:relative;padding:clamp(60px,10vh,110px) 0}
+.caption{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font:400 .86rem/1.3 var(--mono);color:var(--pencil);margin-bottom:24px;padding:6px 0;border-top:2px solid var(--graphite);border-bottom:1px solid var(--graphite)}
+.caption .no{color:var(--sheet);background:var(--graphite);padding:3px 8px}
+h2{font:700 clamp(2.1rem,4.8vw,3.6rem)/1.02 var(--head);margin:0 0 20px;letter-spacing:-.01em}
+h3{font:700 1.35rem/1.2 var(--head);margin:28px 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.stack{display:grid;gap:22px}
+blockquote{margin:1.3em 0;padding:2px 0 2px 18px;border-left:3px solid var(--graphite);font:400 1.18rem/1.5 var(--head);font-style:italic}
+blockquote cite{display:block;font:400 .82rem/1.4 var(--mono);font-style:normal;color:var(--pencil);margin-top:8px}
+blockquote.big{font-size:clamp(1.35rem,2.6vw,1.8rem);border-left-width:5px}
+.plate{margin:0;background:#fff;padding:10px 10px 0;border:1px solid #d8d1c1;box-shadow:0 10px 24px rgba(60,50,30,.16);position:relative}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .84rem/1.45 var(--mono);color:var(--graphite);padding:10px 4px 12px}
+.plate figcaption small{display:block;color:var(--pencil);font-size:.74rem;margin-top:4px}
+.plate.sm{max-width:400px}
+.plate.ex::after{content:attr(data-ex);position:absolute;right:-8px;top:18px;font:600 1.15rem/1 var(--hand);background:var(--tag);color:var(--graphite);padding:8px 12px 8px 20px;border-radius:0 6px 6px 0;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);box-shadow:0 4px 8px rgba(0,0,0,.18);transform:rotate(4deg)}
+.fact{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.fact div{border:1px solid var(--graphite);background:var(--sheet);padding:10px 14px;min-width:120px}
+.fact b{display:block;font:700 1.9rem/1 var(--head)}
+.fact span{font:400 .78rem/1.3 var(--mono);color:var(--pencil)}
+
+/* instruments */
+.desk{background:var(--sheet);border:1px solid var(--graphite);padding:clamp(16px,2.6vw,26px);margin-top:30px;box-shadow:6px 6px 0 var(--graphite)}
+.lab{font:400 .86rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--string);margin:0 0 10px}
+.how{font:400 .98rem/1.5 var(--serif);color:var(--pencil);margin:0 0 14px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.key{font:400 .92rem/1.15 var(--mono);background:var(--sheet);color:var(--graphite);border:1px solid var(--graphite);padding:10px 13px;cursor:pointer;text-align:left}
+.key:hover{background:var(--paper2)}
+.key[aria-pressed=true]{background:var(--graphite);color:var(--sheet)}
+.readout{font:400 1rem/1.55 var(--serif);color:var(--graphite);background:var(--paper);border-left:4px solid var(--ink);padding:12px 14px;margin:12px 0 0;min-height:3.2em}
+.readout b{font-family:var(--head)}
+input[type=range]{width:100%;accent-color:var(--ink)}
+
+/* evidence locker */
+.locker{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tagbtn{position:relative;font:600 1.3rem/1.15 var(--hand);text-align:left;background:var(--tag);color:var(--graphite);border:0;padding:16px 16px 16px 34px;cursor:pointer;clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%);box-shadow:inset 0 -3px 0 var(--tag2);min-height:76px}
+.tagbtn::before{content:"";position:absolute;left:12px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2px var(--tag2)}
+.tagbtn small{display:block;font:400 .78rem/1.3 var(--mono);color:#5a4a20;margin-top:6px}
+.tagbtn[aria-pressed=true]{background:var(--graphite);color:var(--tag);box-shadow:none}
+.tagbtn[aria-pressed=true] small{color:var(--tag2)}
+.tagout{margin-top:16px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start}
+.tagout img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:#fff}
+.tagout h4{font:700 1.2rem/1.2 var(--head);margin:0 0 8px}
+.tagout p{margin:0 0 .7em}
+.tagout .proves{font:400 .95rem/1.5 var(--mono);background:var(--paper);padding:10px 12px;border-left:4px solid var(--string)}
+
+/* two track timeline */
+.tracks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:12px}
+.track{border:1px solid var(--graphite);padding:14px 16px;background:var(--sheet);min-height:11em}
+.track h4{font:400 .82rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;color:var(--pencil)}
+.track.secret{background:var(--graphite);color:var(--sheet)}
+.track.secret h4{color:var(--tag)}
+.track p{margin:0}
+.when{font:700 1.4rem/1.2 var(--head);margin:4px 0 6px}
+.gapbar{height:10px;background:var(--paper2);border:1px solid var(--graphite);margin-top:12px;position:relative}
+.gapbar i{position:absolute;left:0;top:0;bottom:0;background:var(--string);transition:width .4s}
+.gaplab{font:400 .82rem/1.3 var(--mono);color:var(--pencil);margin-top:6px}
+
+/* witness table */
+.bench{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:22px;align-items:start}
+.witnesses{display:grid;gap:8px}
+.witnesses .key{display:block;width:100%}
+.witnesses .key small{display:block;font-size:.76rem;opacity:.8;margin-top:3px}
+.sknote{font:400 .8rem/1.45 var(--mono);color:var(--faint);margin-top:10px}
+
+/* tape */
+.tape{margin-top:8px}
+.reel{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.reel span{width:56px;height:56px;border-radius:50%;border:3px solid var(--graphite);background:radial-gradient(circle,var(--graphite) 0 12%,var(--sheet) 13% 30%,var(--graphite) 31% 34%,var(--sheet) 35%);flex:none}
+.strip{position:relative;height:46px;background:linear-gradient(#5b4632,#3e2f22);border:1px solid var(--graphite);overflow:hidden}
+.strip .hum{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(90deg,#c9b38a 0 2px,#7a6447 2px 5px);opacity:.95}
+.strip .head{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--string);box-shadow:0 0 0 2px rgba(255,255,255,.5)}
+.strip .tick{position:absolute;bottom:2px;font:400 .66rem/1 var(--mono);color:#e9dcc0}
+.typed{font:400 1.02rem/1.6 var(--mono);background:var(--paper);padding:12px 14px;border:1px dashed var(--rule);margin-top:12px;min-height:5.2em;white-space:pre-wrap}
+
+/* checks sorter */
+.sorter{display:grid;gap:10px}
+.act{border:1px solid var(--rule);background:var(--paper);padding:12px 14px}
+.act p{margin:0 0 8px;font-weight:600}
+.act .keys{margin:0}
+.act .read{font:400 .92rem/1.45 var(--serif);color:var(--ink);margin-top:8px}
+.tally{font:400 .9rem/1.4 var(--mono);color:var(--pencil);margin-top:12px}
+
+/* committee board */
+.board{display:grid;gap:16px}
+.art h4{font:700 1.1rem/1.25 var(--head);margin:0 0 4px}
+.art h4 small{font:400 .82rem/1.3 var(--mono);color:var(--pencil);display:block}
+.seats{display:grid;grid-template-columns:repeat(19,minmax(0,1fr));gap:4px;max-width:620px;margin-top:8px}
+.seats i{aspect-ratio:1;border-radius:50%;border:2px solid var(--graphite);position:relative}
+.seats i.y{background:var(--graphite)}
+.seats i.n{background:var(--sheet)}
+.seats i.mi{box-shadow:0 0 0 3px var(--tag),0 0 0 4px var(--graphite)}
+.seats i.r{border-color:var(--string)}
+.seats i.r.y{background:var(--string)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font:400 .82rem/1.3 var(--mono);color:var(--pencil);margin:4px 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--graphite);vertical-align:-2px;margin-right:6px}
+
+/* pardon */
+.verdict{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.poll svg{display:block;width:100%;height:auto}
+.poll .yr{font:400 11px var(--mono);fill:#5f5c55}
+
+/* questions */
+.qbox{background:var(--sheet);color:var(--graphite);padding:clamp(18px,3vw,30px);margin:34px 0 0;border:1px solid var(--graphite);position:relative;background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(32,57,127,.10) 31px 32px)}
+.qbox::before{content:"";position:absolute;left:46px;top:0;bottom:0;width:1px;background:rgba(168,50,42,.35)}
+.qbox h4{font:400 .86rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--string);margin:0 0 14px;padding-left:44px}
+.q{padding-left:44px}
+.q label{display:block;font:600 1.06rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1.02rem/1.55 var(--serif);padding:12px;border:1px solid var(--graphite);background:#fffdf8;color:var(--graphite);resize:vertical;min-height:7.5em}
+.q small{display:block;font:400 .8rem/1.3 var(--mono);color:var(--pencil);margin-top:6px}
+
+/* terms, footer */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--sheet);border:1px solid var(--graphite);padding:14px 16px;font-size:1rem;line-height:1.5}
+.term b{display:block;font:700 1.2rem/1.15 var(--head);margin-bottom:6px}
+.term i{display:block;font:400 .8rem/1.4 var(--mono);font-style:normal;color:var(--pencil);margin-top:8px}
+footer{padding:60px 0 120px;border-top:2px solid var(--graphite);margin-top:40px;font-size:.95rem;color:var(--pencil)}
+footer h3{font:400 .86rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(242,238,228,.97) 60%,rgba(242,238,228,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:400 .86rem/1 var(--mono);background:var(--sheet);color:var(--graphite);border:1px solid var(--graphite);padding:9px 13px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--graphite);color:var(--sheet)}
+.castnow{font:400 .84rem/1.2 var(--mono);color:var(--pencil);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--graphite);color:var(--sheet);padding:16px 18px;font:400 1rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.castpanel b{display:block;font:400 .82rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--tag);margin-bottom:8px}
+
+@media (max-width:900px){
+  .hero .wrap,.cols,.cols.flip,.bench,.verdict,.tracks,.tagout{grid-template-columns:minmax(0,1fr)}
+  .castnow{display:none}
+}
+@media (max-width:560px){
+  .seats{grid-template-columns:repeat(13,minmax(0,1fr))}
+  .q,.qbox h4{padding-left:0}.qbox::before{display:none}
+  .hero .sheet .said{font-size:1.3rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#breakin">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="A Government of Laws" data-who="President Richard Nixon and his aides, the Watergate burglars, reporters, a Senate committee, special prosecutors, the Supreme Court, the House Judiciary Committee, and Gerald Ford of Grand Rapids." data-what="How a burglary became a constitutional crisis, and how the other branches of government, the press and the public held a President to the law." data-when="June 1972 to September 1974" data-where="The Watergate office building, the White House, the Senate Caucus Room, the Supreme Court and the House Judiciary Committee in Washington, D.C., and Grand Rapids, Michigan.">
+ <div class="wrap">
+  <div>
+   <div class="docket"><span>U.S. History 9 · Unit 9</span><span>Docket 1972–1974</span></div>
+   <h1>A Government <i>of Laws</i></h1>
+   <p class="sub">Watergate and the constitutional crisis</p>
+   <p class="lede">In June 1972 five men were caught inside an office building in Washington with lock picks and listening devices. Twenty-six months later the President of the United States resigned. In between, Congress, the courts, the press and ordinary citizens had to answer a question the Constitution had never fully settled: is the President above the law?</p>
+   <nav class="toc" aria-label="Parts of this lesson">
+    <a href="#breakin">01 Break-in</a><a href="#coverup">02 Cover-up</a><a href="#hearings">03 Hearings</a><a href="#massacre">04 Massacre</a><a href="#ford">05 Grand Rapids</a><a href="#court">06 The Court</a><a href="#impeach">07 Impeachment</a><a href="#resign">08 Resignation</a><a href="#pardon">09 Pardon</a><a href="#after">10 After</a>
+   </nav>
+  </div>
+  <div class="pad" id="heroPad" aria-hidden="true">
+   <div class="stage"><div class="sheet">
+    <p class="room">Senate Caucus Room · June 1973</p>
+    <p class="speaker">Senator Howard Baker<small>Republican of Tennessee, vice chairman</small></p>
+    <p class="said">"What did the President know, and when did he know it?"</p>
+    <p class="note">the question of the summer</p>
+   </div></div>
+   <div class="who-line"><span>Courtroom sketch</span><span>Drawn as you watch</span></div>
+  </div>
+ </div>
+</header>
+
+<section class="seg" id="breakin" data-who="Security guard Frank Wills, the five burglars, including James McCord of the Committee for the Re-Election of the President, and their bosses G. Gordon Liddy and E. Howard Hunt." data-what="A break-in at the Democratic National Committee and the evidence police found on the burglars." data-when="June 17, 1972, about 2:30 in the morning" data-where="The sixth floor of the Watergate office building in Washington, D.C., and the Howard Johnson's motel across the street.">
+ <div class="wrap">
+  <div class="caption"><span class="no">01</span><span>The Watergate, Washington</span><span>June 17, 1972</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The break-in</h2>
+    <p>Just after midnight on June 17, 1972, a security guard named Frank Wills was making his rounds at the Watergate, an office and apartment complex beside the Potomac River. He found tape across the latch of a stairwell door, holding it open. He pulled it off. When he came back, someone had taped it again. He called the police.</p>
+    <p>At about 2:30 a.m. officers found five men in business suits and rubber gloves inside the offices of the Democratic National Committee on the sixth floor. They carried cameras, lock picks, walkie-talkies, listening devices and about $2,300 in cash, most of it in new $100 bills with serial numbers in order.</p>
+    <p>One of the five, James McCord, was the security coordinator for the Committee for the Re-Election of the President, President Richard Nixon's campaign. Two of the others carried address books with the name and White House phone number of E. Howard Hunt, a former CIA officer who worked for the White House.</p>
+    <p>Nixon's press secretary, Ron Ziegler, refused to comment on what he called "a third-rate burglary attempt." That November, Nixon won reelection in a landslide, carrying 49 of 50 states.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate ex" data-ex="Exhibit 2"><img src="/storyhub/ush9/government-of-laws/assets/watergate-exhibit-2.webp" width="1100" height="867" alt="An aerial photograph of the curving Watergate office buildings beside a street, with a typed evidence label in the corner." loading="lazy"><figcaption>The Watergate office buildings, entered as Government Exhibit 2 in the trial of the burglars.<small>United States v. Liddy, Records of District Courts, National Archives 245245171</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The evidence locker</p>
+   <p class="how">Open each evidence tag. Read what investigators found and decide what it pointed to.</p>
+   <div class="locker" role="group" aria-label="Evidence tags" id="locker"></div>
+   <div class="tagout" id="tagout" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-breakin-1">Which piece of evidence do you think did the most to connect the burglars to the President's campaign and the White House? Explain the trail it opened for investigators.</label><textarea id="q-breakin-1" rows="5" data-q="Which piece of evidence do you think did the most to connect the burglars to the President's campaign and the White House? Explain the trail it opened for investigators."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="coverup" data-who="President Nixon, chief of staff H. R. Haldeman, White House counsel John Dean, reporters Bob Woodward and Carl Bernstein, and an FBI official later known to be Mark Felt." data-what="The effort to hide the White House's link to the break-in, and what the public was told at each step." data-when="June 1972 to April 1973" data-where="The Oval Office, the Washington Post newsroom and the courtroom of Judge John Sirica.">
+ <div class="wrap">
+  <div class="caption"><span class="no">02</span><span>The Oval Office</span><span>June 23, 1972</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate ex" data-ex="Exhibit 57"><img src="/storyhub/ush9/government-of-laws/assets/lock-picks.webp" width="1100" height="844" alt="A row of slim metal lock picks above a small black leather case." loading="lazy"><figcaption>Lock picks taken from the burglars, Government Exhibit 57.<small>United States v. Liddy, National Archives 245243580</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The cover-up</h2>
+    <p>Six days after the arrests, Nixon met with his chief of staff, H. R. Haldeman, in the Oval Office. A hidden microphone recorded them. The FBI was tracing the burglars' money back to the reelection campaign. Haldeman proposed a way to stop it: have the deputy director of the CIA, Vernon Walters, tell the acting FBI director, Pat Gray, that the investigation would expose secret CIA business.</p>
+    <blockquote>Haldeman: "...the way to handle this now is for us to have Walters call Pat Gray and just say, 'Stay the hell out of this.'"<br>Nixon: "All right, fine."<cite>Oval Office conversation, June 23, 1972, released August 5, 1974</cite></blockquote>
+    <p>Using the CIA to block an FBI investigation was obstruction of justice. Americans would not hear this tape for more than two years.</p>
+    <p>In public, Nixon said on August 29, 1972, that an investigation by his counsel, John Dean, showed that "no one in the White House staff, no one in this Administration, presently employed, was involved in this very bizarre incident." Meanwhile campaign money was paid secretly to the burglars to keep them quiet. Two young reporters at the Washington Post, Bob Woodward and Carl Bernstein, kept following the money with the help of a secret source inside the FBI. In 2005 he was revealed to be the FBI's second in command, Mark Felt.</p>
+    <p>In January 1973 the burglars, Liddy and Hunt were convicted or pleaded guilty before Judge John Sirica. Then McCord wrote a letter to the judge: people higher up had pressured the defendants to plead guilty and stay silent, and witnesses had lied. The cover-up began to crack. On April 30, 1973, Haldeman and domestic adviser John Ehrlichman resigned and Dean was fired.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Two records</p>
+   <p class="how">Move through the months. The left page is what the public was told at the time. The right page is what the secret record shows was happening. Watch the gap.</p>
+   <input type="range" id="tl" min="0" max="7" step="1" value="0" aria-label="Month" data-desk-skip>
+   <div class="tracks">
+    <div class="track"><h4>The public record</h4><p class="when" id="tlWhen"></p><p id="tlPub" aria-live="polite"></p></div>
+    <div class="track secret"><h4>The secret record</h4><p class="when" id="tlWhen2"></p><p id="tlSec" aria-live="polite"></p></div>
+   </div>
+   <div class="gapbar" aria-hidden="true"><i id="gapI"></i></div>
+   <p class="gaplab" id="gapLab"></p>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-coverup-1">Historians often say the cover-up was worse than the crime. Using the two records, explain what that means. Why might a President who won 49 states have risked a cover-up at all?</label><textarea id="q-coverup-1" rows="6" data-q="Historians often say the cover-up was worse than the crime. Using the two records, explain what that means. Why might a President who won 49 states have risked a cover-up at all?"></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="hearings" data-who="Senator Sam Ervin of North Carolina, Senator Howard Baker of Tennessee, former White House counsel John Dean, and White House aide Alexander Butterfield." data-what="The televised Senate Watergate hearings and the discovery of the White House taping system." data-when="May 17 to August 1973" data-where="The Senate Caucus Room in Washington, broadcast on all three television networks and public television.">
+ <div class="wrap">
+  <div class="caption"><span class="no">03</span><span>Senate Caucus Room</span><span>Summer 1973</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The witness table</h2>
+    <p>In February 1973 the Senate voted 77 to 0 to create a special committee to investigate the 1972 campaign. Its chairman was Sam Ervin, a 76 year old Democrat from North Carolina who called himself a country lawyer and quoted the Bible and the Constitution from memory. Its vice chairman was Howard Baker, a Republican from Tennessee. Starting on May 17, 1973, the hearings were broadcast live. Millions of Americans watched through the summer, and courtroom artists drew the witnesses for the evening papers.</p>
+    <p>In June, John Dean, the fired White House counsel, read a 245 page statement over a full day. He testified that he had warned the President in March 1973 that "there was a cancer growing on the presidency," and that Nixon had known about the cover-up and the hush money. It was Dean's word against the President's.</p>
+    <p>Then, on July 16, a little known aide named Alexander Butterfield was asked whether there were listening devices in the Oval Office. There were. Since 1971 a voice activated system had recorded nearly every conversation in the President's offices. Suddenly there was a way to find out who was telling the truth.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/sketch-committee.webp" width="1024" height="819" alt="A loose ink sketch of several senators seated at a long table, leaning toward one another and toward microphones." loading="lazy"><figcaption>Fred Thompson and senators of the Watergate committee, sketched during the hearings, 1973.<small>Joseph Papin, Courtroom Illustration Drawing Collection, Library of Congress</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/sketch-cameras.webp" width="1024" height="812" alt="A sketch in gray wash of television cameras on tripods and a cameraman seated on a platform." loading="lazy"><figcaption>Television cameras at the hearings, 1973.<small>Joseph Papin, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Call the witness</p>
+   <p class="how">Call each witness to the table. The sketch artist draws what was said, and the note in the margin tells you why it mattered.</p>
+   <div class="bench">
+    <div class="pad" id="witnessPad">
+     <div class="stage"><div class="sheet" id="wSheet" aria-live="polite">
+      <p class="room" id="wRoom"></p>
+      <p class="speaker" id="wWho"></p>
+      <p class="said" id="wSaid"></p>
+      <p class="note" id="wNote"></p>
+     </div></div>
+     <div class="who-line"><span id="wDate"></span><span>Sketch</span></div>
+    </div>
+    <div>
+     <div class="witnesses" role="group" aria-label="Witnesses" id="witnesses"></div>
+     <p class="sknote" id="sknote">Where the browser supports HTML in canvas, each card is drawn by a WebGL sketch artist: pencil edges and cross hatching first, then ink. Everywhere else the same words appear on plain paper.</p>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-hearings-1">Butterfield's answer took a few seconds. Why did the existence of the tapes change the whole investigation? Use Dean's testimony and Baker's question in your answer.</label><textarea id="q-hearings-1" rows="5" data-q="Butterfield's answer took a few seconds. Why did the existence of the tapes change the whole investigation? Use Dean's testimony and Baker's question in your answer."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="massacre" data-who="Special prosecutor Archibald Cox, Attorney General Elliot Richardson, Deputy Attorney General William Ruckelshaus, Solicitor General Robert Bork, President Nixon and his secretary Rose Mary Woods." data-what="The fight over the tapes, the firing of the special prosecutor, and the gap in a key recording." data-when="July 1973 to January 1974" data-where="The Justice Department and the White House in Washington, and Walt Disney World in Florida.">
+ <div class="wrap">
+  <div class="caption"><span class="no">04</span><span>Justice Department</span><span>October 20, 1973</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/cox-1973.webp" width="698" height="1024" alt="Archibald Cox in a bow tie and glasses speaking at a press conference." loading="lazy"><figcaption>Special prosecutor Archibald Cox at a news conference, June 4, 1973.<small>Warren K. Leffler, U.S. News &amp; World Report Collection, Library of Congress</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The Saturday Night Massacre</h2>
+    <p>To win confirmation, Nixon's new attorney general, Elliot Richardson, had promised the Senate an independent special prosecutor. He chose Archibald Cox, a Harvard law professor. Cox subpoenaed the tapes. Nixon refused, claiming executive privilege, the right of a President to keep his conversations confidential. Judge Sirica and a federal appeals court ordered him to hand them over.</p>
+    <p>On Saturday, October 20, 1973, Nixon ordered Richardson to fire Cox. Richardson refused and resigned. His deputy, William Ruckelshaus, refused and was fired. The third ranking official, Solicitor General Robert Bork, carried out the order. FBI agents sealed Cox's offices that night.</p>
+    <p>The public reaction was enormous. Telegrams poured into Congress, and for the first time serious talk of impeachment began in the House. Nixon gave up the subpoenaed tapes and a new special prosecutor, Leon Jaworski, was appointed. On November 17, 1973, Nixon told a meeting of newspaper editors at Walt Disney World:</p>
+    <blockquote>"People have got to know whether or not their President is a crook. Well, I'm not a crook."<cite>Richard Nixon, Associated Press Managing Editors meeting, Orlando, Florida, November 17, 1973</cite></blockquote>
+    <p>Days later his lawyers revealed that one subpoenaed tape, from June 20, 1972, had a gap of 18 and a half minutes where a conversation with Haldeman should have been.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The eighteen and a half minutes</p>
+   <p class="how">Drag the playhead along the tape of June 20, 1972, three days after the break-in. The pale stretch is the gap.</p>
+   <div class="tape">
+    <div class="reel"><span aria-hidden="true"></span><input type="range" id="tp" min="0" max="100" step="1" value="0" aria-label="Playhead position on the June 20, 1972 tape" data-desk-skip><span aria-hidden="true"></span></div>
+    <div class="strip" id="strip" aria-hidden="true"><div class="hum" style="left:38%;width:30%"></div><div class="head" id="tphead"></div></div>
+    <div class="typed" id="tpout" aria-live="polite"></div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-massacre-1">Richardson and Ruckelshaus gave up their jobs rather than fire Cox. What principle were they protecting? What does the Saturday Night Massacre show about the limits of a President's power over the people who investigate him?</label><textarea id="q-massacre-1" rows="6" data-q="Richardson and Ruckelshaus gave up their jobs rather than fire Cox. What principle were they protecting? What does the Saturday Night Massacre show about the limits of a President's power over the people who investigate him?"></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="ford" data-who="Gerald R. Ford, the Republican leader of the House from Grand Rapids, Vice President Spiro Agnew, Democrat Richard Vander Veen and the voters of Michigan's Fifth District." data-what="Michigan's congressman becomes the first Vice President chosen under the 25th Amendment, and his old district sends a message." data-when="October 1973 to February 1974" data-where="The White House, the Capitol, and Grand Rapids, Michigan.">
+ <div class="wrap">
+  <div class="caption"><span class="no">05</span><span>Grand Rapids, Michigan</span><span>October 1973</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The congressman from Grand Rapids</h2>
+    <p>In the middle of all this, a second scandal struck the White House. Vice President Spiro Agnew was under investigation for taking bribes as a Maryland official, some of them in envelopes delivered to his vice presidential office. On October 10, 1973, he pleaded no contest to a charge of income tax evasion and resigned.</p>
+    <p>For the first time, the 25th Amendment, ratified in 1967, was used to fill an empty vice presidency. The President nominates, and both houses of Congress confirm. Nixon chose Gerald Ford, the Republican leader of the House, who had represented Grand Rapids since 1949. Ford was a former University of Michigan football star, known in Congress as honest and easy to work with. The Senate confirmed him 92 to 3 and the House 387 to 35. He took the oath on December 6, 1973.</p>
+    <p>Ford's old seat in Congress was now empty. The Fifth District around Grand Rapids had sent Republicans to Washington for generations. On February 18, 1974, in a special election, voters chose a Democrat, Richard Vander Veen, who made Watergate the center of his campaign. Reporters across the country read it as a warning to the President's party.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/nixon-ford-1973.webp" width="1100" height="700" alt="Richard and Pat Nixon stand beside Betty Ford in a green dress and Gerald Ford in the White House." loading="lazy"><figcaption>The Nixons with Betty and Gerald Ford at the White House on the night Nixon nominated Ford for Vice President, October 12, 1973.<small>Gerald and Betty Ford Historical Photographs, National Archives 186966</small></figcaption></figure>
+    <div class="fact"><div><b>92–3</b><span>Senate vote for Ford</span></div><div><b>387–35</b><span>House vote for Ford</span></div><div><b>25th</b><span>Amendment, first use</span></div></div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-ford-1">Ford became Vice President without winning a national election. Why did the 25th Amendment give Congress, not the President alone, the final say? Was that a good check during Watergate?</label><textarea id="q-ford-1" rows="5" data-q="Ford became Vice President without winning a national election. Why did the 25th Amendment give Congress, not the President alone, the final say? Was that a good check during Watergate?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="court" data-who="Special prosecutor Leon Jaworski, President Nixon's lawyers, Chief Justice Warren Burger and the Supreme Court." data-what="The Supreme Court case that decided whether the President had to hand over the tapes." data-when="April to July 24, 1974" data-where="The Supreme Court of the United States, Washington, D.C.">
+ <div class="wrap">
+  <div class="caption"><span class="no">06</span><span>The Supreme Court</span><span>July 24, 1974</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>United States v. Nixon</h2>
+    <p>In March 1974 a grand jury indicted seven of Nixon's former aides, including Haldeman, Ehrlichman and former Attorney General John Mitchell. In secret, it named the President himself as an unindicted co-conspirator. Jaworski subpoenaed 64 more tapes for the trial.</p>
+    <p>On April 29, 1974, Nixon went on television with stacks of binders and released 1,200 pages of edited transcripts instead of the tapes. Readers found them full of crude talk, with words replaced by "expletive deleted," and many people who had defended Nixon were shocked by how he spoke in private. The transcripts did not satisfy the prosecutor or the House.</p>
+    <p>The case went straight to the Supreme Court. Nixon's lawyers argued that executive privilege was absolute: a President alone decides what his conversations reveal. On July 24, 1974, the Court ruled against him 8 to 0. Three of the justices had been appointed by Nixon. Justice William Rehnquist, who had worked in Nixon's Justice Department, did not take part.</p>
+    <blockquote class="big">"Neither the doctrine of separation of powers, nor the need for confidentiality of high-level communications, without more, can sustain an absolute, unqualified Presidential privilege of immunity from judicial process under all circumstances."<cite>Chief Justice Warren Burger, United States v. Nixon, July 24, 1974</cite></blockquote>
+    <p>The Court did recognize that executive privilege exists and that a President's conversations deserve protection. But it held that a general claim of privilege could not override the need for evidence in a criminal trial.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/sketch-senator.webp" width="1024" height="820" alt="A rapid ink caricature of a heavy jowled senator pointing a finger." loading="lazy"><figcaption>A senator makes his point, sketched at the Senate Watergate hearings, 1973.<small>Joseph Papin, Library of Congress</small></figcaption></figure>
+    <div class="fact"><div><b>8–0</b><span>the Court</span></div><div><b>3</b><span>justices Nixon appointed in the majority</span></div></div>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Who checked the President?</p>
+   <p class="how">The Constitution never mentions a special prosecutor or a newspaper. For each action, choose who did the checking. Then read the answer.</p>
+   <div class="sorter" id="sorter"></div>
+   <p class="tally" id="tally" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-court-1">Explain the ruling in United States v. Nixon in your own words. Why does it matter that the decision was unanimous and that Nixon's own appointees joined it?</label><textarea id="q-court-1" rows="5" data-q="Explain the ruling in United States v. Nixon in your own words. Why does it matter that the decision was unanimous and that Nixon's own appointees joined it?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="impeach" data-who="The 38 members of the House Judiciary Committee, including Barbara Jordan of Texas, John Conyers of Detroit and the committee's senior Republican, Edward Hutchinson of Michigan." data-what="The committee debate and votes on articles of impeachment against President Nixon." data-when="July 24 to July 30, 1974" data-where="Room 2141 of the Rayburn House Office Building, Washington, D.C., on national television.">
+ <div class="wrap">
+  <div class="caption"><span class="no">07</span><span>House Judiciary Committee</span><span>July 1974</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/jordan-transcript.webp" width="1015" height="1300" alt="A typed transcript page with numbered lines and handwritten corrections, beginning with the chairman recognizing Ms. Jordan of Texas." loading="lazy"><figcaption>Barbara Jordan's own corrections to the transcript of her statement, July 25, 1974.<small>Committee Papers of the House Judiciary Committee, National Archives 4411374</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>Articles of impeachment</h2>
+    <p>Under the Constitution, the House of Representatives can impeach, or formally charge, a President for "Treason, Bribery, or other high Crimes and Misdemeanors." The Senate then holds a trial, and two thirds of senators must vote to convict and remove him. The first step belonged to the House Judiciary Committee: 21 Democrats and 17 Republicans.</p>
+    <p>The committee debated on live television. On the evening of July 25, Barbara Jordan, a first term Democrat from Houston and the first Black woman elected to Congress from the South, spoke for fifteen minutes. She began with the Preamble's first words, "We, the people," and said that in 1787 she had not been included in them.</p>
+    <blockquote class="big">"My faith in the Constitution is whole; it is complete; it is total. And I am not going to sit here and be an idle spectator to the diminution, the subversion, the destruction, of the Constitution."<cite>Barbara Jordan, House Judiciary Committee, July 25, 1974</cite></blockquote>
+    <p>Two Michigan members sat on the committee. John Conyers of Detroit, a Democrat, voted for every article and argued for another one charging Nixon with the secret bombing of Cambodia. Edward Hutchinson, a Republican from southwest Michigan and the committee's senior Republican, voted against every article.</p>
+    <p>Between July 27 and 30, the committee approved three articles: obstruction of justice, abuse of power, and contempt of Congress for defying its subpoenas. Six or seven Republicans joined the Democrats on the first two.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The committee votes</p>
+   <p class="how">Each circle is one member. Filled means yes. Red outlines are Republicans. The two Michigan members wear a gold ring: Conyers sits with the Democrats, Hutchinson with the Republicans.</p>
+   <div class="legend" aria-hidden="true"><span><i style="background:var(--graphite)"></i>Democrat, yes</span><span><i style="background:var(--string);border-color:var(--string)"></i>Republican, yes</span><span><i style="background:var(--sheet)"></i>Democrat, no</span><span><i style="background:var(--sheet);border-color:var(--string)"></i>Republican, no</span></div>
+   <div class="board" id="board"></div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-impeach-1">Why do you think it mattered that some Republicans voted for impeachment? Compare the votes of Michigan's two members and explain what each might have said to voters back home.</label><textarea id="q-impeach-1" rows="6" data-q="Why do you think it mattered that some Republicans voted for impeachment? Compare the votes of Michigan's two members and explain what each might have said to voters back home."></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="resign" data-who="President Nixon and his family, Senators Barry Goldwater and Hugh Scott, Representative John Rhodes, Vice President Ford and the White House staff." data-what="The release of the smoking gun tape and the first resignation of an American President." data-when="August 5 to August 9, 1974" data-where="The White House, its South Lawn, and the East Room.">
+ <div class="wrap">
+  <div class="caption"><span class="no">08</span><span>The White House</span><span>August 1974</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>"I have never been a quitter"</h2>
+    <p>The Supreme Court's ruling forced Nixon to release the tape of June 23, 1972. On August 5 Americans read Haldeman's plan to have the CIA tell the FBI to "stay the hell out of this," and Nixon's "All right, fine." It proved that the President had joined the cover-up six days after the break-in, and that he had kept that from his own lawyers, his party and the country for two years. Reporters called it the smoking gun.</p>
+    <p>Every Republican on the Judiciary Committee who had voted against impeachment now said he would vote for it. On August 7 three Republican leaders, Senators Barry Goldwater and Hugh Scott and House leader John Rhodes, went to the White House and told Nixon he had almost no support left in the Senate.</p>
+    <p>On the night of August 8, 1974, Nixon spoke to the nation from the Oval Office.</p>
+    <blockquote>"I have never been a quitter. To leave office before my term is completed is abhorrent to every instinct in my body. But as President, I must put the interest of America first."<cite>Richard Nixon, address to the nation, August 8, 1974</cite></blockquote>
+    <p>The next morning he said goodbye to his staff in the East Room, walked across the South Lawn with Gerald and Betty Ford, and flew away in a helicopter. His letter of resignation, one sentence long, reached the Secretary of State at 11:35 a.m.: "I hereby resign the Office of President of the United States." At noon Gerald Ford of Grand Rapids took the oath.</p>
+    <blockquote class="big">"My fellow Americans, our long national nightmare is over. Our Constitution works; our great Republic is a government of laws and not of men. Here the people rule."<cite>Gerald R. Ford, remarks on taking the oath of office, August 9, 1974</cite></blockquote>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/goldwater-1974.webp" width="600" height="421" alt="Senator Barry Goldwater, in glasses, stands among reporters and microphones outside the White House with other congressional leaders." loading="lazy"><figcaption>Goldwater, Scott and Rhodes speak to reporters after meeting Nixon, August 7, 1974.<small>Nixon White House Photographs, National Archives 194590</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/helicopter-view-1974.webp" width="871" height="1300" alt="The view from inside the door of the presidential helicopter, looking down its steps at the Nixons and Fords on the lawn with the White House behind them." loading="lazy"><figcaption>From inside the helicopter: the Nixons say goodbye to the Fords, August 9, 1974.<small>Nixon White House Photographs, National Archives 66394384</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/ford-oath-1974.webp" width="1100" height="736" alt="Gerald Ford raises his right hand at a lectern with the presidential seal as Chief Justice Warren Burger administers the oath and Betty Ford holds a Bible." loading="lazy"><figcaption>Chief Justice Burger swears in Ford as the 38th President, East Room, August 9, 1974.<small>Gerald R. Ford White House Photographs, National Archives A0004-10</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-resign-1">Ford said, "Our Constitution works." Name three different parts of the system, from this lesson, that had to work for Nixon to leave office. Which one do you think mattered most?</label><textarea id="q-resign-1" rows="6" data-q="Ford said, &quot;Our Constitution works.&quot; Name three different parts of the system, from this lesson, that had to work for Nixon to leave office. Which one do you think mattered most?"></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="pardon" data-who="President Gerald Ford, former President Nixon, Ford's press secretary Jerald terHorst, and the House Judiciary subcommittee on criminal justice." data-what="Ford's pardon of Nixon and the public reaction to it." data-when="September 8 to October 17, 1974" data-where="The Oval Office and the Capitol in Washington.">
+ <div class="wrap">
+  <div class="caption"><span class="no">09</span><span>The Oval Office</span><span>September 8, 1974</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/ford-pardon-1974.webp" width="1100" height="739" alt="President Ford reads a statement at his desk in the Oval Office with a microphone in front of him." loading="lazy"><figcaption>Ford announces the pardon on a Sunday morning, September 8, 1974.<small>Gerald R. Ford White House Photographs, National Archives A0627-09</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/ford-testifies-1974.webp" width="1100" height="710" alt="A crowded hearing room seen from the back, with the President seated at the witness table facing members of Congress on a raised dais." loading="lazy"><figcaption>Ford testifies about the pardon before a House subcommittee, October 17, 1974.<small>Gerald R. Ford White House Photographs, National Archives A1470-10A</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The pardon</h2>
+    <p>Nixon could still be charged with crimes as a private citizen. A trial might last years. One month into his presidency, on Sunday morning, September 8, 1974, Ford announced that he was granting Nixon</p>
+    <blockquote>"a full, free, and absolute pardon ... for all offenses against the United States which he, Richard Nixon, has committed or may have committed or taken part in during the period from January 20, 1969 through August 9, 1974."<cite>Proclamation 4311, September 8, 1974</cite></blockquote>
+    <p>Ford said that a trial would keep the country's wounds open for years, and that the Nixon family's tragedy "could go on and on and on, or someone must write the end to it." Many Americans were furious. His own press secretary, Jerald terHorst, resigned in protest. People suspected a deal: the vice presidency, and then the presidency, in exchange for a pardon.</p>
+    <p>On October 17, 1974, Ford became the first sitting President since Abraham Lincoln to testify before a committee of Congress. Asked about a deal, he answered: "There was no deal, period, under no circumstances."</p>
+    <p>Many historians believe the pardon cost Ford the 1976 election, which he lost narrowly to Jimmy Carter. In 2001 the John F. Kennedy Library gave Ford its Profile in Courage Award for the pardon. Senator Ted Kennedy, who had criticized it in 1974, said he had come to think Ford was right.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Your verdict, then the country's</p>
+   <div class="verdict">
+    <div>
+     <p class="how">You are an American in September 1974. Should Ford pardon Nixon?</p>
+     <div class="keys" role="group" aria-label="Your verdict" id="pv">
+      <button type="button" class="key" data-v="yes" aria-pressed="false">Pardon him and end it</button>
+      <button type="button" class="key" data-v="no" aria-pressed="false">Let the courts decide</button>
+     </div>
+     <p class="readout" id="pvout" aria-live="polite">Choose first. Then see what Gallup found.</p>
+    </div>
+    <div class="poll" hidden id="poll">
+     <svg viewBox="0 0 360 220" role="img" aria-label="Ford's approval rating in Gallup polls: 71 percent in August 1974, 66 percent in early September, 50 percent after the pardon later in September, and 37 percent in January 1975" id="pollsvg"></svg>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-pardon-1">Was the pardon a mistake or an act of courage? Make your case, and answer the strongest argument on the other side. Use the idea of "a government of laws and not of men."</label><textarea id="q-pardon-1" rows="6" data-q="Was the pardon a mistake or an act of courage? Make your case, and answer the strongest argument on the other side. Use the idea of &quot;a government of laws and not of men.&quot;"></textarea><small>About 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="after" data-who="Congress, the voters of 1974, President Ford, and Richard Nixon in his 1977 interviews with David Frost." data-what="The laws Congress passed after Watergate, the election of 1974, and the argument over presidential power that did not end." data-when="1974 to 1978, and after" data-where="The Capitol, polling places across the country, and Nixon's home in California.">
+ <div class="wrap">
+  <div class="caption"><span class="no">10</span><span>The Capitol</span><span>1974 to 1978</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>After Watergate</h2>
+    <p>More than forty people were convicted of Watergate crimes, including the former Attorney General, John Mitchell, and Haldeman and Ehrlichman, who all went to prison. In the November 1974 elections Democrats gained 49 seats in the House. Many of the new members, nicknamed the Watergate babies, came to Washington promising to clean up government.</p>
+    <p>Congress passed a wave of laws aimed at the abuses it had uncovered:</p>
+    <ul>
+     <li>Campaign finance amendments of 1974 set limits on contributions and created the Federal Election Commission.</li>
+     <li>Amendments to the Freedom of Information Act, passed over Ford's veto in 1974, made it easier for citizens and reporters to get government records.</li>
+     <li>The Privacy Act of 1974 limited what the government could collect and share about individuals.</li>
+     <li>The Presidential Recordings and Materials Preservation Act of 1974 kept Nixon's tapes and papers in government hands. The Presidential Records Act of 1978 made every President's records public property.</li>
+     <li>The Ethics in Government Act of 1978 required officials to disclose their finances and created independent counsels to investigate high officials.</li>
+    </ul>
+    <p>The argument about presidential power did not end. In a 1977 television interview, David Frost asked Nixon whether a President could do something illegal for the good of the country. Nixon answered:</p>
+    <blockquote>"Well, when the President does it, that means that it is not illegal."<cite>Richard Nixon, interview with David Frost, broadcast May 19, 1977</cite></blockquote>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/government-of-laws/assets/gate-crowd-1974.webp" width="600" height="412" alt="A crowd of people presses against the iron fence of the White House gate." loading="lazy"><figcaption>Crowds at the White House gate on the day of the resignation, August 9, 1974.<small>Nixon White House Photographs, National Archives 194595</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/cei-receiver.webp" width="1100" height="448" alt="A black radio receiver with dials and a small green screen, with an evidence sticker reading Government Exhibit 105." loading="lazy"><figcaption>A radio receiver entered as Government Exhibit 105 in the burglars' trial.<small>United States v. Liddy, National Archives 245243882</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Brief for the court</h4>
+   <div class="q"><label for="q-after-1">Pick one law passed after Watergate. Explain which abuse from this lesson it was meant to prevent, and whether you think a law can stop a future President who believes "when the President does it, that means that it is not illegal."</label><textarea id="q-after-1" rows="6" data-q="Pick one law passed after Watergate. Explain which abuse from this lesson it was meant to prevent, and whether you think a law can stop a future President who believes &quot;when the President does it, that means that it is not illegal.&quot;"></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="terms" data-who="Everyone in this case." data-what="Key terms, each tied to something you already read." data-when="1972 to 1978" data-where="Washington, D.C., and Grand Rapids.">
+ <div class="wrap">
+  <div class="caption"><span class="no">Index</span><span>Terms of the case</span></div>
+  <div class="terms">
+   <div class="term"><b>Obstruction of justice</b>Interfering with an investigation or trial. <i>The June 23, 1972 plan to use the CIA against the FBI. Part 02.</i></div>
+   <div class="term"><b>Executive privilege</b>A President's claim to keep his conversations and advice confidential. <i>Limited, not ended, by the Court in 1974. Parts 04 and 06.</i></div>
+   <div class="term"><b>Special prosecutor</b>An independent lawyer appointed to investigate officials of the government that appointed him. <i>Cox, then Jaworski. Part 04.</i></div>
+   <div class="term"><b>Subpoena</b>A legal order to appear or to hand over evidence. <i>The tapes. Parts 04 and 06.</i></div>
+   <div class="term"><b>25th Amendment</b>Lets the President fill an empty vice presidency with the approval of both houses of Congress. <i>First used for Gerald Ford. Part 05.</i></div>
+   <div class="term"><b>Separation of powers</b>The division of power among Congress, the President and the courts, each able to check the others. <i>United States v. Nixon. Part 06.</i></div>
+   <div class="term"><b>Impeachment</b>A formal charge by the House against a federal official, followed by a Senate trial. <i>Three articles approved by the committee. Part 07.</i></div>
+   <div class="term"><b>Pardon</b>A President's power to forgive a federal crime. <i>Proclamation 4311. Part 09.</i></div>
+   <div class="term"><b>Rule of law</b>The principle that everyone, including leaders, must follow the law. <i>"A government of laws and not of men." Part 08.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="close" data-who="You." data-what="Your judgment on whether the system worked." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="caption"><span class="no">Ruling</span><span>Your judgment</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Did the system work?</h2>
+   <p>Ford said the Constitution worked. Others point out how close it came to failing: the cover-up worked for months, the taping system was found almost by accident, and the man who led the cover-up was never tried. Trust in the federal government, already falling during Vietnam, fell further. About one American in three in 1974 said they trusted the government in Washington to do what is right most of the time.</p>
+  </div>
+  <div class="qbox"><h4>Final ruling</h4>
+   <div class="q"><label for="q-close-1">Did the constitutional system work during Watergate? Take a side. Use at least three checks from this lesson, such as the courts, Congress, the press, a single witness or the voters of Michigan's Fifth District, and explain what might have happened if one of them had failed.</label><textarea id="q-close-1" rows="7" data-q="Did the constitutional system work during Watergate? Take a side. Use at least three checks from this lesson, such as the courts, Congress, the press, a single witness or the voters of Michigan's Fifth District, and explain what might have happened if one of them had failed."></textarea><small>About 150 to 200 words.</small></div>
+  </div>
+  <div style="margin-top:24px"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Washington Post, June 18, 1972, and later reporting by Bob Woodward and Carl Bernstein. Federal Bureau of Investigation, Watergate files.</li>
+   <li>Richard Nixon and H. R. Haldeman, Oval Office conversation 741-2, June 23, 1972, transcript as released August 5, 1974, Nixon Presidential Library and Miller Center.</li>
+   <li>Richard Nixon, news conference of August 29, 1972; address of April 29, 1974; remarks of November 17, 1973; address of August 8, 1974, American Presidency Project.</li>
+   <li>Senate Select Committee on Presidential Campaign Activities, hearings and final report, 1973 to 1974. Senate Resolution 60, February 7, 1973.</li>
+   <li>Report of the court appointed panel on the June 20, 1972 tape, January 1974, as summarized by the National Archives and Nixon Library.</li>
+   <li>United States v. Nixon, 418 U.S. 683 (1974).</li>
+   <li>House Committee on the Judiciary, Impeachment of Richard M. Nixon, President of the United States, Report 93-1305, 1974. Barbara Jordan, statement of July 25, 1974, and her corrected transcript, National Archives.</li>
+   <li>Senate and House roll calls on the nomination of Gerald R. Ford, November 27 and December 6, 1973. Records of the February 18, 1974 special election in Michigan's Fifth District.</li>
+   <li>Gerald R. Ford, remarks of August 9, 1974; Proclamation 4311 and remarks of September 8, 1974; testimony of October 17, 1974, Gerald R. Ford Presidential Library.</li>
+   <li>Gallup Vault, Pardon Took a Decade to Forgive, for Ford's approval and the September 1974 poll on a pardon.</li>
+   <li>David Frost, interview with Richard Nixon, May 19, 1977. American National Election Studies, trust in government, 1974.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>National Archives: Watergate trial exhibits from United States v. Liddy (Records of District Courts of the United States), Nixon White House Photographs, Gerald R. Ford White House Photographs, Gerald and Betty Ford Historical Photographs, and Committee Papers of the House Judiciary Committee.</li>
+   <li>Library of Congress: courtroom drawings by Joseph Papin (Courtroom Illustration Drawing Collection), and Warren K. Leffler for U.S. News &amp; World Report. No known restrictions on publication.</li>
+  </ul>
+  <p>Michigan standard 8.2.4, Domestic conflicts and tensions: Watergate and the constitutional crisis. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('[aria-pressed]',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ---------------------------------------------------------------- the sketch artist
+   Each .pad holds a .sheet of ordinary HTML. Where the browser supports HTML in canvas, the sheet
+   is moved inside a <canvas> and drawn through a WebGL shader that works like a courtroom artist:
+   wobbly graphite edges and cross hatching are laid down first, top to bottom, then ink floods in
+   until the real page is sharp. Calling redraw() starts the drawing again. Everywhere else the
+   sheet shows as it is, with a short CSS fade. */
+function hicSupported(){
+  try{var cp=HTMLCanvasElement.prototype,G=(window.WebGL2RenderingContext||{}).prototype||{};
+    return ('requestPaint' in cp||'onpaint' in cp)&&('texElementSubImage2D' in G||'texElementImage2D' in G)}catch(e){return false}
+}
+var forceFlat=/[#&]flat\b/.test(location.hash);
+var HIC=!forceFlat&&hicSupported();
+
+function makePad(pad){
+  var stage=$('.stage',pad),sheet=$('.sheet',pad),api={live:false,redraw:function(){sheet.style.animation='none';void sheet.offsetWidth;sheet.style.animation=''},changed:function(){}};
+  pad.classList.add('flat');
+  if(HIC&&startLive(pad,stage,sheet,api)){api.live=true;pad.classList.remove('flat')}
+  return api;
+}
+
+function startLive(pad,stage,sheet,api){
+  var canvas=document.createElement('canvas');canvas.className='sk';
+  canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  var gl=canvas.getContext('webgl2',{alpha:false,antialias:false,premultipliedAlpha:false});
+  if(!gl)return false;
+  var next=sheet.nextSibling;
+  /* the stage keeps the sheet's height: a ghost copy holds the space while the real sheet sits in the canvas */
+  var ghost=sheet.cloneNode(true);ghost.removeAttribute('id');ghost.setAttribute('aria-hidden','true');ghost.style.visibility='hidden';$$('[id]',ghost).forEach(function(n){n.removeAttribute('id')});ghost.removeAttribute('aria-live');
+  sheet.setAttribute('drawable','');stage.insertBefore(ghost,sheet);stage.insertBefore(canvas,ghost);canvas.appendChild(sheet);pad.classList.add('live');
+  var VS='#version 300 es\nout vec2 vUv;\nvoid main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;uniform sampler2D uT;uniform float uTime,uInk,uReady,uSeed;uniform vec2 uRes,uTex;out vec4 o;\n'+
+    'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}\n'+
+    'float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}\n'+
+    'float L(vec2 uv){return dot(texture(uT,uv).rgb,vec3(0.299,0.587,0.114));}\n'+
+    'void main(){\n'+
+    ' vec2 px=vUv*uRes;\n'+
+    ' float boil=floor(uTime*8.0);\n'+
+    ' vec2 wob=(vec2(n2(px*0.045+boil+uSeed),n2(px*0.045-boil+7.0+uSeed))-0.5)*(1.0-uInk)*3.0/uRes;\n'+
+    ' vec2 uv=vUv+wob; vec2 e=1.0/uTex;\n'+
+    ' float tl=L(uv+vec2(-e.x,-e.y)),t=L(uv+vec2(0,-e.y)),tr=L(uv+vec2(e.x,-e.y)),l=L(uv+vec2(-e.x,0)),r=L(uv+vec2(e.x,0)),bl=L(uv+vec2(-e.x,e.y)),b=L(uv+vec2(0,e.y)),br=L(uv+vec2(e.x,e.y));\n'+
+    ' float gx=-tl-2.0*l-bl+tr+2.0*r+br, gy=-tl-2.0*t-tr+bl+2.0*b+br;\n'+
+    ' float edge=smoothstep(0.12,0.55,length(vec2(gx,gy)));\n'+
+    ' float lum=L(uv), dark=1.0-lum;\n'+
+    ' float h1=step(0.5,fract((px.x+px.y)*0.16)), h2=step(0.5,fract((px.x-px.y)*0.16));\n'+
+    ' float hatch=max(step(0.35,dark)*h1,step(0.62,dark)*h2)*0.55;\n'+
+    ' float grain=n2(px*0.9)*0.06+n2(px*0.05)*0.05;\n'+
+    ' vec3 paper=vec3(0.984,0.976,0.953)-grain*0.5;\n'+
+    ' vec3 lead=vec3(0.22,0.215,0.205);\n'+
+    ' float sk=clamp(edge*(0.75+0.25*n2(px*0.3+boil))+hatch,0.0,1.0);\n'+
+    ' float front=vUv.y*0.75+n2(px*0.02+uSeed)*0.25;\n'+
+    ' float drawn=smoothstep(front-0.06,front,uInk*1.45);\n'+
+    ' float inked=smoothstep(front+0.35,front+0.45,uInk*1.45);\n'+
+    ' vec3 pencil=mix(paper,lead,sk*drawn);\n'+
+    ' vec3 clean=texture(uT,vUv).rgb;\n'+
+    ' vec3 col=mix(pencil,clean*(1.0-grain*0.3),inked);\n'+
+    ' float tip=exp(-pow((uInk*1.45-front)*28.0,2.0))*step(uInk,0.999);\n'+
+    ' col=mix(col,lead,tip*0.25*edge);\n'+
+    ' col=mix(paper,col,uReady);\n'+
+    ' o=vec4(col,1.0);\n'+
+    '}';
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}
+  catch(e){console.warn('[government of laws] sketch shader',e);undo();return false}
+  var U={};['uT','uTime','uInk','uReady','uSeed','uRes','uTex'].forEach(function(k){U[k]=gl.getUniformLocation(P,k)});
+  var vao=gl.createVertexArray();
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var A={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=[0,0],ready=false,dirty=true;
+  var ink=reduce?1:0,inking=!reduce,seen=false,seed=Math.random()*50,visible=false,raf=0,t0=performance.now(),last=0;
+  function layout(){
+    var r=ghost.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);dpr=Math.min(1.75,window.devicePixelRatio||1);
+    canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
+    sheet.style.width=W+'px';sheet.style.height=H+'px';dirty=true;kick();
+  }
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size=[w,h]}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      var tw=Math.round(W*dpr),th=Math.round(H*dpr);
+      if(A.sub){
+        var done=false;
+        if(A.cfg!==false){alloc(tw,th);try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet,{width:tw,height:th});done=true;if(A.cfg===null){A.cfg=gl.getError()===gl.NO_ERROR;done=A.cfg}}catch(e){if(e instanceof TypeError)A.cfg=false;else throw e}}
+        if(!done){var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:tw,height:th};alloc(Math.max(1,Math.round(s.width)),Math.max(1,Math.round(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+      }else{
+        if(A.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet)}catch(e){if(e instanceof TypeError)A.sig=6;else throw e}}
+        if(A.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);
+        size=[tw,th];
+      }
+      ready=true;dirty=false;
+    }catch(e){A.err=String(e)}
+  }
+  function draw(now){
+    var dt=Math.min(.05,(now-(last||now))/1000);last=now;
+    if(inking&&seen)ink=Math.min(1,ink+dt/1.9);
+    if(ink>=1)inking=false;
+    if(dirty)upload();
+    gl.viewport(0,0,canvas.width,canvas.height);
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform1f(U.uTime,(now-t0)/1000);gl.uniform1f(U.uInk,ink);gl.uniform1f(U.uReady,ready?1:0);gl.uniform1f(U.uSeed,seed);
+    gl.uniform2f(U.uRes,canvas.width,canvas.height);gl.uniform2f(U.uTex,Math.max(1,size[0]),Math.max(1,size[1]));
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  canvas.addEventListener('paint',function(ev){A.paints++;if(!ev||!ev.changedElements||ev.changedElements.length||!ready)dirty=true;draw(performance.now())});
+  function loop(){raf=0;if(!canvas.isConnected)return;try{canvas.requestPaint()}catch(e){}if(visible&&inking)raf=requestAnimationFrame(loop)}
+  function kick(){if(!raf)raf=requestAnimationFrame(loop)}
+  api.redraw=function(){
+    /* keep the ghost the same height as the new words */
+    ghost.innerHTML=sheet.innerHTML;$$('[id]',ghost).forEach(function(n){n.removeAttribute('id')});
+    layout();dirty=true;if(!reduce){ink=0;inking=true;seed=Math.random()*50}kick();
+  };
+  new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)seen=true;kick()},{threshold:.3}).observe(stage);
+  addEventListener('resize',layout);
+  if('ResizeObserver' in window){var lastH=0;new ResizeObserver(function(){var h=ghost.getBoundingClientRect().height;if(Math.abs(h-lastH)>.5){lastH=h;layout()}}).observe(ghost)}
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);
+  layout();
+  setTimeout(function(){if(!A.paints||!ready){console.warn('[government of laws] HTML in canvas did not paint',A.err);undo();api.live=false;pad.classList.add('flat');api.redraw=function(){sheet.style.animation='none';void sheet.offsetWidth;sheet.style.animation=''}}},3500);
+  return true;
+  function undo(){
+    sheet.style.width='';sheet.style.height='';sheet.removeAttribute('drawable');
+    if(ghost.parentNode)ghost.parentNode.replaceChild(sheet,ghost);else stage.appendChild(sheet);
+    if(canvas.parentNode)canvas.parentNode.removeChild(canvas);
+    pad.classList.remove('live');
+  }
+}
+
+var heroPad=makePad($('#heroPad'));
+
+/* witness table */
+var WIT=[
+ {k:'Baker',room:'Senate Caucus Room · June 1973',who:'Senator Howard Baker',sub:'Republican of Tennessee, vice chairman',said:'"What did the President know, and when did he know it?"',note:'A Republican asking the key question about a Republican President.',date:'Asked of John Dean'},
+ {k:'Dean',room:'Senate Caucus Room · June 25, 1973',who:'John Dean',sub:'Former counsel to the President',said:'"I began by telling the President that there was a cancer growing on the presidency."',note:'His word against the President\'s. No one could prove it yet.',date:'Opening statement, 245 pages'},
+ {k:'Butterfield',room:'Senate Caucus Room · July 16, 1973',who:'Alexander Butterfield',sub:'Former deputy assistant to the President',said:'Asked whether there were listening devices in the Oval Office: "I was aware of listening devices, yes, sir."',note:'The tapes exist. Now there is proof, one way or the other.',date:'Questioned by committee staff'},
+ {k:'Nixon',room:'Contemporary Hotel, Orlando · November 17, 1973',who:'President Richard Nixon',sub:'Speaking to newspaper editors',said:'"People have got to know whether or not their President is a crook. Well, I\'m not a crook."',note:'Said four weeks after firing the special prosecutor.',date:'Associated Press Managing Editors'},
+ {k:'Jordan',room:'House Judiciary Committee · July 25, 1974',who:'Representative Barbara Jordan',sub:'Democrat of Texas',said:'"I am not going to sit here and be an idle spectator to the diminution, the subversion, the destruction, of the Constitution."',note:'Fifteen minutes on national television, and the vote two days later.',date:'Debate on the articles'},
+ {k:'Ford',room:'House subcommittee on criminal justice · October 17, 1974',who:'President Gerald R. Ford',sub:'Of Grand Rapids, Michigan',said:'"There was no deal, period, under no circumstances."',note:'The first sitting President to testify before Congress since Lincoln.',date:'Testimony on the pardon'}
+];
+var wpad=makePad($('#witnessPad')),wbox=$('#witnesses');
+function callW(i,first){
+  var w=WIT[i];
+  $('#wRoom').textContent=w.room;$('#wWho').innerHTML=w.who+'<small>'+w.sub+'</small>';$('#wSaid').textContent=w.said;$('#wNote').textContent=w.note;$('#wDate').textContent=w.date;
+  if(!first)wpad.redraw();
+}
+WIT.forEach(function(w,i){var b=document.createElement('button');b.type='button';b.className='key';b.setAttribute('aria-pressed',String(i===0));b.innerHTML=w.who+'<small>'+w.room+'</small>';b.addEventListener('click',function(){press(wbox,b);callW(i)});wbox.appendChild(b)});
+callW(0,true);wpad.redraw();
+if(!HIC)$('#sknote').textContent='These cards are plain HTML. In Chrome versions that support HTML in canvas, a WebGL sketch artist draws each one in pencil and cross hatching before inking it.';
+
+/* ---------------------------------------------------------------- evidence locker */
+var EX=[
+ {t:'Exhibit 57',s:'Lock picks and case',img:'/storyhub/ush9/government-of-laws/assets/lock-picks.webp',w:1100,h:844,alt:'Lock picks and their case',h4:'Lock picks',p:'Found with the burglars inside the Democratic offices. These were not thieves after money: nothing was taken. They had come to fix a broken phone tap planted in May and to photograph files.',pr:'Points to: a planned spying operation, not an ordinary burglary.'},
+ {t:'Exhibit 105',s:'Radio receiver',img:'/storyhub/ush9/government-of-laws/assets/cei-receiver.webp',w:1100,h:448,alt:'A radio receiver with an evidence sticker',h4:'A radio receiver',p:'A lookout in a room at the Howard Johnson\'s motel across the street had been listening to the bugged phone and watching for police. Receivers and transmitters were entered as evidence at the trial.',pr:'Points to: a team with money and equipment, run from outside the building.'},
+ {t:'Address books',s:'"W. House"',img:'',h4:'Two address books',p:'Two of the burglars carried address books with the name of E. Howard Hunt and a phone number marked "W. House" and "W.H." Hunt worked for the White House as a consultant.',pr:'Points to: the White House.'},
+ {t:'$100 bills',s:'Serial numbers in order',img:'',h4:'New hundred dollar bills',p:'The burglars carried crisp $100 bills numbered in sequence. The FBI traced them through a Miami bank account held by burglar Bernard Barker, which had received a $25,000 check meant for the Nixon reelection campaign.',pr:'Points to: the Committee for the Re-Election of the President, and its money.'},
+ {t:'James McCord',s:'Who was he?',img:'',h4:'The fifth man',p:'At his first court appearance, James McCord said he had recently left the CIA. Within a day reporters learned that he was the security coordinator for the President\'s reelection committee.',pr:'Points to: the President\'s own campaign.'}
+];
+var lk=$('#locker'),to=$('#tagout');
+function openEx(i){
+  var e=EX[i];
+  to.style.gridTemplateColumns=e.img?'':'minmax(0,1fr)';
+  to.innerHTML='<div><h4>'+e.h4+'</h4><p>'+e.p+'</p><p class="proves">'+e.pr+'</p></div>';
+  if(e.img){var im=document.createElement('img');im.src=e.img;im.width=e.w;im.height=e.h;im.alt=e.alt;to.insertBefore(im,to.firstChild)}
+}
+EX.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.className='tagbtn';b.setAttribute('aria-pressed','false');b.innerHTML=e.t+'<small>'+e.s+'</small>';b.addEventListener('click',function(){press(lk,b);openEx(i)});lk.appendChild(b)});
+
+/* ---------------------------------------------------------------- two records */
+var TL=[
+ {w:'June 1972',pub:'Five men arrested at the Democratic offices. The White House press secretary calls it "a third-rate burglary attempt."',sec:'June 23: Nixon approves Haldeman\'s plan to have the CIA tell the FBI to "stay the hell out of this." Money is raised to pay the burglars.',g:3},
+ {w:'August 1972',pub:'Nixon says his counsel\'s investigation found that no one in the White House staff was involved in "this very bizarre incident."',sec:'Dean had conducted no such investigation. Hush money payments to the burglars continue.',g:4},
+ {w:'November 1972',pub:'Nixon wins reelection in a landslide, 49 states. Most voters pay little attention to Watergate.',sec:'The cover-up holds. Hunt demands more money for his silence.',g:4},
+ {w:'March 1973',pub:'At sentencing, burglar James McCord writes to Judge Sirica: there was pressure to plead guilty and perjury at the trial.',sec:'March 21: Dean tells Nixon of "a cancer" on the presidency. Nixon discusses getting $1 million for the burglars.',g:5},
+ {w:'April 1973',pub:'Haldeman and Ehrlichman resign. Dean is fired. Nixon says on television that he takes responsibility but did not know of the cover-up.',sec:'Nixon\'s own taped conversations with Dean, Haldeman and Ehrlichman show that he did.',g:5},
+ {w:'July 1973',pub:'Alexander Butterfield tells the Senate committee that the President secretly recorded his conversations.',sec:'For the first time the secret record has a chance of becoming public. Nixon refuses to hand it over.',g:3},
+ {w:'April 1974',pub:'Nixon releases edited transcripts, "expletive deleted," saying they prove he is innocent.',sec:'The transcripts leave out conversations the prosecutor has asked for, including June 23, 1972.',g:2},
+ {w:'August 1974',pub:'Under orders from the Supreme Court, the June 23, 1972 tape is released. The smoking gun.',sec:'The two records finally match. Four days later the President resigns.',g:0}
+];
+function drawTL(){
+  var i=+$('#tl').value,t=TL[i];
+  $('#tlWhen').textContent=t.w;$('#tlWhen2').textContent=t.w;$('#tlPub').textContent=t.pub;$('#tlSec').textContent=t.sec;
+  $('#gapI').style.width=(t.g*20)+'%';
+  $('#gapLab').textContent=t.g?'Distance between the two records: '+['none','small','growing','wide','wide','widest'][t.g]+'.':'Distance between the two records: closed. The public finally knows what the tapes say.';
+}
+$('#tl').addEventListener('input',drawTL);drawTL();
+
+/* ---------------------------------------------------------------- the gap */
+var tpTexts=[
+ [0,38,'June 20, 1972, Executive Office Building. Nixon and Haldeman talk. Three days have passed since the arrests.'],
+ [38,68,'[ buzz ]\n\n18 and a half minutes of a steady hum where Nixon and Haldeman discussed Watergate. Haldeman\'s notes of the meeting mention it.\n\nRose Mary Woods, Nixon\'s secretary, testified that she may have erased about five minutes by mistake while reaching for a phone. A panel of experts appointed by the court found in January 1974 that the gap was made by at least five separate erasures done by hand.'],
+ [68,101,'The conversation continues on other topics. No one has ever recovered what was erased, or proved who did it.']
+];
+function drawTP(){var v=+$('#tp').value;$('#tphead').style.left=v+'%';for(var i=0;i<tpTexts.length;i++)if(v>=tpTexts[i][0]&&v<tpTexts[i][1]){$('#tpout').textContent=tpTexts[i][2];break}}
+$('#tp').addEventListener('input',drawTP);drawTP();
+
+/* ---------------------------------------------------------------- who checked the President */
+var WHO=['Congress','The courts','Press and people','The executive branch itself'];
+var ACTS=[
+ {a:'A security guard calls the police about tape on a door.',r:'Press and people',x:'Frank Wills was an ordinary citizen doing his job. Every check that followed started with him.'},
+ {a:'Two reporters follow the money from the burglars to the campaign.',r:'Press and people',x:'The First Amendment protects a free press. The Washington Post kept the story alive in 1972, when few others did.'},
+ {a:'Judge Sirica pushes the burglars to tell who sent them.',r:'The courts',x:'A federal trial judge used sentencing to get the truth, and McCord\'s letter broke the cover-up open.'},
+ {a:'A special committee holds televised hearings.',r:'Congress',x:'Congress has the power to investigate. The Senate hearings put Dean and Butterfield in front of the country.'},
+ {a:'Richardson and Ruckelshaus resign rather than fire the prosecutor.',r:'The executive branch itself',x:'Officials inside the President\'s own branch refused an order they thought was wrong.'},
+ {a:'Eight justices order the President to hand over the tapes.',r:'The courts',x:'Judicial review: the Court decides what the law requires, even of a President.'},
+ {a:'A committee votes three articles of impeachment.',r:'Congress',x:'The Constitution gives the House the sole power to impeach.'},
+ {a:'Voters in Grand Rapids elect a Democrat to Ford\'s old seat.',r:'Press and people',x:'Popular sovereignty. Elections are the check citizens hold directly.'}
+];
+var srt=$('#sorter'),right=0,done=0;
+ACTS.forEach(function(c){
+  var d=document.createElement('div');d.className='act';
+  d.innerHTML='<p>'+c.a+'</p><div class="keys" role="group" aria-label="Who checked the President">'+WHO.map(function(w){return '<button type="button" class="key" aria-pressed="false">'+w+'</button>'}).join('')+'</div><p class="read" hidden aria-live="polite"></p>';
+  var answered=false;
+  $$('.key',d).forEach(function(b){b.addEventListener('click',function(){
+    press(d,b);var ok=b.textContent===c.r;if(!answered){answered=true;done++;if(ok)right++}
+    var r=$('.read',d);r.hidden=false;r.textContent=(ok?'Yes. ':'This one was '+c.r.toLowerCase()+'. ')+c.x;
+    $('#tally').textContent=done+' of '+ACTS.length+' answered, '+right+' matched on the first try.';
+  })});
+  srt.appendChild(d);
+});
+
+/* ---------------------------------------------------------------- committee votes
+   21 Democrats, 17 Republicans. Article I: 27-11 (all 21 D, 6 R). Article II: 28-10 (21 D, 7 R).
+   Article III: 21-17 (19 D, 2 R). Michigan: Conyers (D) yes on all, Hutchinson (R) no on all. */
+var ARTS=[{t:'Article I · Obstruction of justice',d:'July 27, 1974',dy:21,ry:6},{t:'Article II · Abuse of power',d:'July 29, 1974',dy:21,ry:7},{t:'Article III · Contempt of Congress',d:'July 30, 1974',dy:19,ry:2}];
+var bd=$('#board');
+ARTS.forEach(function(a){
+  var s='';
+  for(var i=0;i<21;i++){var y=i<a.dy;s+='<i class="'+(y?'y':'n')+(i===0?' mi':'')+'" title="'+(i===0?'John Conyers, Michigan, ':'')+'Democrat, '+(y?'yes':'no')+'"></i>'}
+  for(var j=0;j<17;j++){var yr=j<a.ry,last=j===16;s+='<i class="r '+(yr?'y':'n')+(last?' mi':'')+'" title="'+(last?'Edward Hutchinson, Michigan, ':'')+'Republican, '+(yr?'yes':'no')+'"></i>'}
+  var y=a.dy+a.ry,n=38-y;
+  var el=document.createElement('div');el.className='art';
+  el.innerHTML='<h4>'+a.t+'<small>'+a.d+' · adopted '+y+' to '+n+' · '+a.dy+' Democrats and '+a.ry+' Republicans voted yes</small></h4><div class="seats" role="img" aria-label="'+y+' yes, '+n+' no. Conyers of Michigan yes, Hutchinson of Michigan no.">'+s+'</div>';
+  bd.appendChild(el);
+});
+
+/* ---------------------------------------------------------------- pardon verdict */
+var POLL=[['Aug 1974',71],['Early Sept',66],['Late Sept',50],['Jan 1975',37]];
+function drawPoll(){
+  var sv=$('#pollsvg'),NS='http://www.w3.org/2000/svg';sv.innerHTML='';
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);sv.appendChild(e);return e}
+  var x0=40,x1=340,y0=180,y1=20;
+  [0,50,100].forEach(function(v){var y=y0-(y0-y1)*v/100;el('line',{x1:x0,x2:x1,y1:y,y2:y,stroke:'#cfc8b8'});var t=el('text',{x:4,y:y+4,class:'yr'});t.textContent=v+'%'});
+  var pts=POLL.map(function(p,i){return [x0+20+i*(x1-x0-40)/3,y0-(y0-y1)*p[1]/100]});
+  el('polyline',{points:pts.map(function(p){return p.join(',')}).join(' '),fill:'none',stroke:'#20397f','stroke-width':3});
+  pts.forEach(function(p,i){el('circle',{cx:p[0],cy:p[1],r:5,fill:'#20397f'});var t=el('text',{x:p[0],y:p[1]-10,'text-anchor':'middle',class:'yr'});t.textContent=POLL[i][1]+'%';var u=el('text',{x:p[0],y:y0+18,'text-anchor':'middle',class:'yr'});u.textContent=POLL[i][0]});
+  var px=(pts[1][0]+pts[2][0])/2;el('line',{x1:px,x2:px,y1:y1,y2:y0,stroke:'#a8322a','stroke-dasharray':'4 4'});var t=el('text',{x:px+4,y:y1+12,class:'yr',fill:'#a8322a'});t.textContent='Pardon, Sept 8';
+}
+$$('#pv .key').forEach(function(b){b.addEventListener('click',function(){
+  press($('#pv'),b);
+  $('#pvout').innerHTML=(b.getAttribute('data-v')==='yes'?'<b>You chose to pardon.</b> You were in the minority. ':'<b>You chose the courts.</b> So did most Americans. ')+'In a Gallup poll taken September 6 to 9, 1974, 53 percent said Ford should not pardon Nixon if he were tried and found guilty, and 38 percent said he should. Ford\'s approval rating fell from 71 percent in his first week to 50 percent by the end of September.';
+  $('#poll').hidden=false;drawPoll();
+})});
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
