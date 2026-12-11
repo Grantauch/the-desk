@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hold the Line | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on containment from NSC-68 and the Korean War to the Berlin Wall and the Cuban Missile Crisis, 1950 to 1962, with a Michigan thread through the Nike missile ring around Detroit.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;800&family=Share+Tech+Mono&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#07110d;--ground2:#0b1914;--panel:#0f1f18;--line:#21392e;--ink:#e4eee8;--soft:#a6bbb0;--faint:#71897c;
+  --phos:#72f5a8;--phos2:#2f9e63;--grease:#f2cd4a;--alert:#ff6a55;--alert2:#a8291c;--blue:#7cb6ff;--blue2:#2c5d9a;
+  --manila:#eee2c2;--manila2:#e2d3ab;--manilaink:#231e14;
+  --mono:'Share Tech Mono','Courier New',monospace;--serif:'Literata',Georgia,serif;--head:'Saira Extra Condensed','Arial Narrow',sans-serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.1rem/1.68 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  radial-gradient(circle at 50% 0,rgba(114,245,168,.06),transparent 55%),
+  repeating-linear-gradient(0deg,rgba(114,245,168,.025) 0 1px,transparent 1px 4px)}
+main{position:relative;z-index:2}
+a{color:var(--grease)}
+:focus-visible{outline:3px solid var(--grease);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--manila);color:var(--manilaink);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.red{color:var(--alert)}.blue{color:var(--blue)}.phos{color:var(--phos)}
+
+/* hero and radar scope */
+.hero{min-height:100vh;display:grid;align-items:center;padding:8vh 0 7vh;position:relative;overflow:hidden}
+.scope{position:relative}
+.scope::before{content:"";position:absolute;left:50%;top:50%;width:min(1100px,150vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,transparent 0 24.6%,rgba(114,245,168,.14) 24.8% 25%,transparent 25.2% 49.6%,rgba(114,245,168,.14) 49.8% 50%,transparent 50.2%),
+  radial-gradient(circle,rgba(47,158,99,.16),transparent 70%)}
+.scope::after{content:"";position:absolute;left:50%;top:50%;width:min(1100px,150vw);aspect-ratio:1;transform:translate(-50%,-50%) rotate(0deg);border-radius:50%;pointer-events:none;
+  background:conic-gradient(from 0deg,rgba(114,245,168,.22),rgba(114,245,168,0) 14%,transparent);animation:sweep 6s linear infinite}
+@keyframes sweep{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.scope.fx::before,.scope.fx::after{display:none}
+canvas.hic>.scope.fx{padding:7vh calc((100% - var(--w))/2);margin:0}
+.herocopy{position:relative;padding:clamp(10px,3vw,40px) 0;text-align:center}
+.kick{font:400 .9rem/1.4 var(--mono);letter-spacing:.16em;color:var(--phos);text-transform:uppercase;margin-bottom:16px}
+h1{font:800 clamp(4rem,13vw,10.5rem)/.82 var(--head);letter-spacing:.005em;margin:0 0 18px;text-transform:uppercase;color:var(--ink)}
+h1 .sub{display:block;font:400 .15em/1.35 var(--mono);letter-spacing:.14em;color:var(--soft);margin-top:20px;text-transform:uppercase}
+.lede{font-size:clamp(1.08rem,1.6vw,1.26rem);max-width:38em;margin:0 auto}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:28px}
+.toc a{font:400 .82rem/1 var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:9px 11px;background:rgba(7,17,13,.72)}
+.toc a:hover,.toc a:focus-visible{border-color:var(--phos);color:var(--phos)}
+.toc a b{color:var(--grease);font-weight:400;margin-right:6px}
+
+/* HTML-in-canvas hosts */
+canvas.hic{display:block;width:100%}
+canvas.hic>[drawable]{width:100%}
+canvas.hic.lt .lt-frame{cursor:crosshair}
+.fxnote:empty{display:none}
+.fxnote{font:400 .74rem/1.4 var(--mono);color:var(--faint);letter-spacing:.06em;margin-top:10px}
+
+/* sections */
+section.track{padding:clamp(64px,10vh,120px) 0 clamp(40px,6vh,72px);position:relative}
+.slug{display:flex;flex-wrap:wrap;gap:4px 18px;font:400 .84rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:28px}
+.slug .no{color:var(--phos)}
+.slug .no::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--phos);box-shadow:0 0 10px var(--phos);margin-right:8px;vertical-align:1px}
+h2{font:800 clamp(2.6rem,6vw,4.6rem)/.95 var(--head);margin:0 0 22px;text-transform:uppercase;letter-spacing:.005em;overflow-wrap:break-word}
+@media (max-width:400px){h2{font-size:2.2rem}}
+h3{font:600 1.7rem/1.1 var(--head);margin:0 0 10px;letter-spacing:.02em;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:26px}
+blockquote{margin:24px 0;padding:0 0 0 20px;border-left:3px solid var(--phos2);font:400 1.18rem/1.55 var(--serif);font-style:italic}
+blockquote.r{border-left-color:var(--alert)}
+blockquote.b{border-left-color:var(--blue)}
+blockquote cite{display:block;overflow-wrap:anywhere;font:400 .8rem/1.4 var(--mono);font-style:normal;letter-spacing:.06em;color:var(--soft);margin-top:8px;text-transform:uppercase}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.split blockquote{margin:0}
+
+/* photographs */
+figure{margin:0}
+.plate{background:#040a08;border:1px solid var(--line);padding:10px;position:relative}
+.plate::after{content:"";position:absolute;inset:4px;border:1px solid rgba(114,245,168,.12);pointer-events:none}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .84rem/1.45 var(--mono);color:var(--soft);padding:10px 2px 2px}
+.plate figcaption small{display:block;color:var(--faint);font-size:.76rem;margin-top:4px}
+.plate.sm{max-width:380px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.trio{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;align-items:start}
+video{display:block;width:100%;height:auto;background:#000}
+
+/* instruments */
+.desk{background:var(--panel);border:1px solid var(--line);padding:clamp(18px,3vw,28px);margin:30px 0 0;position:relative}
+.desk .lab{font:400 .8rem/1.2 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--grease);margin:0 0 6px}
+.desk .how{font:400 .96rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:400 .9rem/1 var(--mono);letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid #3b5a4c;padding:10px 12px;cursor:pointer;border-radius:2px}
+.key:hover{border-color:var(--phos)}
+.key:disabled{opacity:.35;cursor:default;border-color:#3b5a4c}
+.key[aria-pressed=true]{background:var(--phos);color:#04140b;border-color:var(--phos)}
+.readout{font:400 1rem/1.55 var(--serif);min-height:3em}
+.readout strong{font-family:var(--mono);font-weight:400;color:var(--grease)}
+.caption{font:400 1rem/1.55 var(--serif);background:var(--ground2);border-left:3px solid var(--grease);padding:12px 14px;min-height:6em}
+.yearrow{display:flex;align-items:center;gap:14px;margin:0 0 12px}
+.yearrow input{flex:1;accent-color:var(--phos);min-height:28px}
+.yearrow output{font:800 2.2rem/1 var(--head);color:var(--phos);min-width:3.2em}
+.chk{display:inline-flex;align-items:center;gap:8px;font:400 .92rem/1.3 var(--mono);color:var(--ink);margin:0 16px 8px 0;cursor:pointer}
+.chk input{accent-color:var(--phos);width:18px;height:18px}
+
+/* budget bars */
+.budget{display:flex;align-items:flex-end;gap:clamp(10px,3vw,28px);height:230px;border-bottom:1px solid var(--line);padding:0 6px;margin:8px 0 10px}
+.budget div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.budget i{display:block;width:100%;background:linear-gradient(0deg,var(--phos2),var(--phos));box-shadow:0 0 14px rgba(114,245,168,.25)}
+.budget b{font:400 .9rem/1 var(--mono);color:var(--grease);margin-bottom:6px}
+.budget span{font:400 .86rem/1 var(--mono);color:var(--soft);margin-top:8px}
+.budgetx{display:flex;gap:clamp(10px,3vw,28px);padding:0 6px}
+.budgetx span{flex:1;text-align:center;font:400 .86rem/1.2 var(--mono);color:var(--soft)}
+
+/* korea map */
+.mapwrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.mapwrap.wide{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+.map svg{display:block;width:100%;height:auto;background:#06120e;border:1px solid var(--line)}
+.map .sea{fill:#06120e}
+.map .oth{fill:#14231c;stroke:#21392e;stroke-width:.8}
+.map .nk,.map .sk{fill:#1c3328;stroke:#3a5f4e;stroke-width:1}
+.map .p38{stroke:var(--soft);stroke-width:1.4;stroke-dasharray:3 5;fill:none}
+.map .front{stroke:var(--alert);stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(255,106,85,.7))}
+.map .front.dmz{stroke:var(--grease);filter:drop-shadow(0 0 4px rgba(242,205,74,.7))}
+.map .pin{fill:var(--grease)}
+.map .pl{font:13px var(--mono);fill:var(--ink)}
+.map .pl.s{fill:var(--soft);font-size:12px}
+.map .arw{stroke:var(--blue);stroke-width:3;fill:none;marker-end:url(#ah)}
+.map .arw.r{stroke:var(--alert);marker-end:url(#ahr)}
+.stops{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.stops .key{padding:8px 10px;font-size:.84rem}
+
+/* stockpile */
+.stock{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 12px}
+.stock h4{margin:0 0 8px;font:400 .86rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.stock .us h4{color:var(--blue)}.stock .su h4{color:var(--alert)}
+.sq{display:grid;grid-template-columns:repeat(20,1fr);gap:2px;max-width:420px}
+.sq i{display:block;aspect-ratio:1;background:#17291f;border-radius:1px}
+.us .sq i.on{background:var(--blue)}.su .sq i.on{background:var(--alert)}
+.stock .n{font:800 2.4rem/1 var(--head);margin-top:8px}
+.us .n{color:var(--blue)}.su .n{color:var(--alert)}
+
+/* short run long run */
+.runs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.case{background:var(--ground2);border:1px solid var(--line);padding:16px 18px}
+.case h4{margin:0 0 8px;font:600 1.4rem/1 var(--head);text-transform:uppercase;letter-spacing:.03em}
+.case .when{font:400 .82rem/1.3 var(--mono);color:var(--grease);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.case p{font-size:1rem;line-height:1.55;margin:0}
+
+/* light table */
+.lt-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.lighttable{position:relative;background:#e9efe9;padding:12px;border-radius:3px;box-shadow:inset 0 0 40px rgba(255,255,255,.6),0 0 30px rgba(114,245,168,.12)}
+.lt-frame{position:relative;line-height:0}
+.lt-frame img{display:block;width:100%;height:auto;filter:contrast(1.08)}
+.hot{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:2px solid var(--alert);background:rgba(255,106,85,.18);cursor:pointer;padding:0;box-shadow:0 0 0 3px rgba(0,0,0,.35)}
+.hot:hover,.hot[aria-pressed=true]{background:var(--grease);border-color:#000}
+.hot.peek,.hot.peek:hover{background:transparent;border-color:var(--alert);box-shadow:none}.hot.peek[aria-pressed=true]{border-color:var(--grease)}.hot.peek span{opacity:0}.hot.peek:focus-visible{outline-width:1px;outline-offset:1px}
+.hot{-webkit-tap-highlight-color:transparent}
+.hot span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:13px/1 var(--mono);color:#000}
+.lt-note{font:400 1rem/1.55 var(--serif);margin-top:12px;background:var(--ground2);border-left:3px solid var(--alert);padding:12px 14px;min-height:5em}
+.lt-note b{font-family:var(--mono);font-weight:400;color:var(--grease);letter-spacing:.06em;text-transform:uppercase}
+
+/* range map */
+.rmap svg{display:block;width:100%;height:auto;background:#06120e;border:1px solid var(--line)}
+.rmap .land{fill:#14231c;stroke:#2a4638;stroke-width:.7}
+.rmap .st{fill:#182b22;stroke:#2f4d3f;stroke-width:.6}
+.rmap .mi{fill:#3a5a2c;stroke:var(--grease);stroke-width:1.6}
+.rmap .cu{fill:#5a2a22;stroke:var(--alert);stroke-width:1}
+.rmap .grat{fill:none;stroke:rgba(114,245,168,.08);stroke-width:.6}
+.rmap .ring{fill:rgba(255,106,85,.07);stroke:var(--alert);stroke-width:2;stroke-dasharray:8 5;transition:opacity .4s}
+.rmap .ring.i{fill:rgba(242,205,74,.05);stroke:var(--grease)}
+.rmap .ring.off{opacity:0}
+.rmap .city{fill:var(--ink)}
+.rmap .city.in{fill:var(--alert)}
+.rmap .cl{font:12px var(--mono);fill:var(--soft)}
+.rmap .cl.in{fill:var(--ink)}
+.rmap .det{font:13px var(--mono);fill:var(--grease)}
+
+/* crisis console */
+.console{background:#020805;border:1px solid #1a3a2a;padding:clamp(16px,3vw,26px);color:#c9f7da;font:400 1rem/1.55 var(--serif)}
+.console .dl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font:400 .9rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--phos);border-bottom:1px solid #1a3a2a;padding-bottom:10px;margin-bottom:14px}
+.console .defcon{color:var(--grease)}
+.console .defcon.alarm{color:var(--alert)}
+.console h4{font:800 2rem/1 var(--head);text-transform:uppercase;margin:0 0 10px;color:#eafff1}
+.console .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.console .opt{text-align:left;font:400 .98rem/1.4 var(--serif);background:#061a10;color:#dfffea;border:1px solid #2b5e44;padding:12px 14px;cursor:pointer;border-radius:2px}
+.console .opt b{display:block;font:400 .8rem/1.2 var(--mono);color:var(--phos);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.console .opt:hover{border-color:var(--phos)}
+.console .opt[aria-pressed=true]{background:#0f3b24;border-color:var(--grease)}
+.console .res{border-left:3px solid var(--grease);padding:10px 14px;background:#061a10;margin-top:6px}
+.console .res p:last-child{margin-bottom:0}
+.console .unknown{border-left-color:var(--alert);margin-top:10px}
+.console .unknown b{font:400 .8rem/1 var(--mono);letter-spacing:.12em;color:var(--alert);text-transform:uppercase;display:block;margin-bottom:6px}
+.console .nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
+.console .nav .key{color:#dfffea}
+.console.t2{border-color:var(--alert2)}.console.t3{border-color:var(--phos2)}
+.console .sum{font:400 .9rem/1.5 var(--mono);color:var(--soft);margin:12px 0 0}
+.console .steps{font:400 .84rem/1 var(--mono);color:#6fa487;letter-spacing:.1em}
+
+/* questions */
+.qbox{background:var(--manila);color:var(--manilaink);padding:clamp(18px,3vw,30px);margin:34px 0 0;box-shadow:0 14px 34px rgba(0,0,0,.5);position:relative}
+.qbox::before{content:"FIELD REPORT";position:absolute;right:18px;top:14px;font:400 .72rem/1 var(--mono);letter-spacing:.2em;color:var(--alert2);border:1px solid var(--alert2);padding:4px 6px;transform:rotate(2deg)}
+.qbox h4{font:400 .84rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--alert2);margin:0 0 14px}
+.q label{display:block;font:600 1.05rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1px solid #b9a97f;background:#fbf6e6;color:var(--manilaink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:400 .78rem/1.3 var(--mono);color:#5f5640;margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--phos2);padding:14px 16px;font-size:1rem;line-height:1.5}
+.term b{display:block;font:800 1.5rem/1 var(--head);margin-bottom:6px;text-transform:uppercase;letter-spacing:.02em}
+.term i{display:block;font:400 .8rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:26px}
+.tl div{border-top:3px solid var(--line);padding-top:8px;font:400 .86rem/1.4 var(--mono);color:var(--soft)}
+.tl div b{display:block;color:var(--ink);font-weight:400;margin-bottom:2px}
+.tl div.hot2{border-top-color:var(--alert)}
+
+footer{padding:60px 0 120px;border-top:1px solid var(--line);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:400 .84rem/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(7,17,13,.97) 60%,rgba(7,17,13,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:400 .84rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid #3b5a4c;padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--phos);color:#04140b;border-color:var(--phos)}
+.castnow{font:400 .8rem/1.2 var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--manila);color:var(--manilaink);padding:16px 18px;font:400 1rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.castpanel b{display:block;font:400 .78rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--alert2);margin-bottom:8px}
+
+@media (max-width:860px){
+  .cols,.cols.flip,.mapwrap,.mapwrap.wide,.split,.runs,.stock{grid-template-columns:minmax(0,1fr)}
+  .trio{grid-template-columns:1fr 1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.74rem}
+  .console .opts{grid-template-columns:1fr}
+}
+@media (max-width:520px){.pair,.trio{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#nsc68">Skip to the first track</a>
+<main>
+<header class="hero" id="top" data-title="Hold the Line" data-who="American presidents, generals, spies, soldiers and families, and the Soviet, Chinese, Korean, German and Cuban people on the other side of the line." data-what="How the United States tried to contain communism after 1949, and how close that policy came to nuclear war." data-when="April 1950 to October 1962" data-where="From Washington to Korea, Berlin, Iran, Guatemala, Cuba and the missile batteries around Detroit.">
+ <div class="wrap scope" id="scope">
+  <div class="herocopy" id="heroCopy">
+   <div class="kick">U.S. History 9 · Cold War America · Michigan 8.1.2</div>
+   <h1>Hold the Line<span class="sub">Containment from Korea to the Cuban Missile Crisis · 1950 to 1962</span></h1>
+   <p class="lede">In 1947 the United States promised to contain communism. In 1950 it found out what that would cost. For twelve years American leaders tried to hold a line around the Soviet Union and its allies, in Korea, in Berlin, in secret operations around the world and finally ninety miles from Florida. This is the story of that line, tracked through the documents, photographs and decisions of the people who had to hold it.</p>
+   <nav class="toc" aria-label="Tracks in this lesson">
+    <a href="#nsc68"><b>01</b>NSC-68</a><a href="#korea"><b>02</b>Korea</a><a href="#general"><b>03</b>The general</a><a href="#arms"><b>04</b>The arms race</a><a href="#detroit"><b>05</b>Detroit</a><a href="#covert"><b>06</b>Shadows</a><a href="#ninety"><b>07</b>Ninety miles</a><a href="#wall"><b>08</b>The wall</a><a href="#photos"><b>09</b>The photographs</a><a href="#days"><b>10</b>Thirteen days</a>
+   </nav>
+  </div>
+ </div>
+</header>
+
+<section class="track" id="nsc68" data-who="Paul Nitze and the State Department's Policy Planning Staff, Secretary of State Dean Acheson, President Harry Truman, and the diplomat George Kennan." data-what="NSC-68, the secret report that turned containment into a worldwide military buildup." data-when="July 1947 to September 1950" data-where="Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 01</span><span>Washington</span><span>April 1950</span><span>Top secret</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The paper that changed the budget</h2>
+    <p>In July 1947 the diplomat George Kennan gave the new American policy its name. Writing as "X" in the magazine Foreign Affairs, he called for "a long-term, patient but firm and vigilant containment of Russian expansive tendencies." Kennan meant mostly political and economic pressure, applied where it mattered most, in places like Western Europe and Japan.</p>
+    <p>Then came 1949. In August the Soviet Union tested its first atomic bomb. In October Mao Zedong's communists took power in China. On January 31, 1950, President Truman ordered work to begin on a hydrogen bomb and asked his advisers to rethink American strategy from the beginning.</p>
+    <p>The job went to Paul Nitze, who had replaced Kennan as head of the State Department's Policy Planning Staff. His team finished on April 7, 1950. The report, numbered NSC-68 for the National Security Council, was stamped top secret and stayed that way until 1975.</p>
+    <blockquote class="r">"The Soviet Union, unlike previous aspirants to hegemony, is animated by a new fanatic faith, antithetical to our own, and seeks to impose its absolute authority over the rest of the world."<cite>NSC-68, April 1950</cite></blockquote>
+    <p>NSC-68 said the danger was everywhere at once, so the answer had to be everywhere too: "a rapid build-up of political, economic, and military strength in the free world." It did not name a price. Truman's budget planners guessed it would cost three or four times what the country was spending on defense, and in the spring of 1950 Congress had no wish to pay. On April 12 Truman asked for cost estimates, and the report went into a drawer.</p>
+    <p>It came out ten weeks later, when North Korea invaded South Korea. In September 1950 Truman approved NSC-68 as the plan for the years ahead.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/nsc68-cover.webp" width="1000" height="1332" alt="The cover page of NSC-68, A Report to the National Security Council, marked Top Secret, with a later stamp showing it was declassified on February 27, 1975." loading="lazy"><figcaption>The cover of NSC-68, dated April 14, 1950, from President Truman's own files. The "Top Secret" lines are crossed out by hand and a stamp records that it was declassified in February 1975.<small>Harry S. Truman Library, President's Secretary's Files, via the National Archives</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument 01 · What containment cost</p>
+   <p class="how">American spending on national defense, in billions of dollars, for each budget year. The war in Korea began in budget year 1950.</p>
+   <div class="budget" role="img" aria-label="National defense spending: 13.7 billion dollars in 1950, 23.6 billion in 1951, 46.1 billion in 1952, 52.8 billion in 1953.">
+    <div><b>$13.7B</b><i style="height:26%"></i></div>
+    <div><b>$23.6B</b><i style="height:45%"></i></div>
+    <div><b>$46.1B</b><i style="height:87%"></i></div>
+    <div><b>$52.8B</b><i style="height:100%"></i></div>
+   </div>
+   <div class="budgetx" aria-hidden="true"><span>1950</span><span>1951</span><span>1952</span><span>1953</span></div>
+   <p class="readout" style="margin-top:12px">Defense spending almost quadrupled in three years. Measured against the size of the whole economy, the State Department's historians count it as almost tripling, from 5 percent to 14.2 percent. Most of the new money did not go to Korea. It went to the army in Europe, the air force, the navy and the atomic stockpile, exactly what NSC-68 had asked for.</p>
+  </div>
+  <div class="qbox"><h4>Field report 01</h4>
+   <div class="q"><label for="q-nsc-1">Kennan described containment as patient pressure, mostly political and economic. NSC-68 called for a rapid military buildup everywhere. Use the instrument to explain how containment changed between 1950 and 1953, and why it took the Korean War to make NSC-68's plan happen.</label><textarea id="q-nsc-1" rows="5" data-q="Kennan described containment as patient pressure, mostly political and economic. NSC-68 called for a rapid military buildup everywhere. Use the instrument to explain how containment changed between 1950 and 1953, and why it took the Korean War to make NSC-68's plan happen."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="korea" data-who="Kim Il Sung of North Korea, Syngman Rhee of South Korea, Joseph Stalin, Mao Zedong, President Truman, General Douglas MacArthur, and soldiers from 16 United Nations countries." data-what="The Korean War, the first time containment was defended with armies, and the line that moved up and down the peninsula." data-when="June 25, 1950 to July 27, 1953" data-where="The Korean peninsula, from Pusan in the south to the Yalu River on the border with China.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 02</span><span>Korea</span><span>June 1950 to July 1953</span><span>The line moves</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The line</h2>
+    <p>In August 1945, with Japan's surrender days away, two American officers in Washington picked a line on a map to divide Korea. Soviet troops would take the Japanese surrender north of the 38th parallel and American troops would take it to the south. By 1948 the line had become a border between two governments that each claimed all of Korea: a communist state under Kim Il Sung in the north and an anticommunist one under Syngman Rhee in the south.</p>
+    <p>Kim asked Stalin many times for permission to unify Korea by force. In the spring of 1950 Stalin finally agreed, as long as Mao Zedong backed it too. Soviet documents opened in the 1990s show the plan in detail. Before dawn on June 25, 1950, about 75,000 North Korean soldiers, led by Soviet built tanks, crossed the 38th parallel. Seoul fell in three days.</p>
+    <p>Truman took the invasion to the United Nations. The Soviet delegate was boycotting the Security Council to protest that communist China had not been given China's seat, so he was not there to veto. The Council asked members to help South Korea, and sixteen countries eventually sent combat troops. Truman never asked Congress to declare war. Asked at a press conference on June 29 whether it was a "police action," he agreed.</p>
+    <blockquote class="b">"The attack upon Korea makes it plain beyond all doubt that communism has passed beyond the use of subversion to conquer independent nations and will now use armed invasion and war."<cite>President Truman, statement of June 27, 1950</cite></blockquote>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/refugees-aug-1950.webp" width="800" height="621" alt="A long line of Korean refugees walking and riding oxcarts along a road beside rice fields." loading="lazy"><figcaption>Refugees on a road leading south after the South Korean army ordered them to leave, August 12, 1950. Millions of Koreans were driven from their homes as the front moved.<small>U.S. Army, Harry S. Truman Library 67-7417, via the National Archives</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="koreaDesk">
+   <p class="lab">Instrument 02 · Move the line</p>
+   <p class="how">Choose a date. The red line shows about where the fighting front stood. The dotted line is the 38th parallel, where the war started.</p>
+   <div class="mapwrap">
+    <div class="map" id="koreaMap"></div>
+    <div>
+     <div class="stops" role="group" aria-label="Dates on the Korea map">
+      <button type="button" class="key" data-k="0">Jun 1950</button><button type="button" class="key" data-k="1">Sep 1950</button><button type="button" class="key" data-k="2">Oct 1950</button><button type="button" class="key" data-k="3">Nov 1950</button><button type="button" class="key" data-k="4">Jan 1951</button><button type="button" class="key" data-k="5">Jul 1953</button>
+     </div>
+     <div class="caption" id="koreaCap" aria-live="polite"></div>
+     <p class="fxnote">Front lines are simplified from U.S. Army campaign maps.</p>
+    </div>
+   </div>
+  </div>
+  <div class="trio" style="margin-top:30px">
+   <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/inchon-1950.webp" width="1500" height="1189" alt="A line of small landing craft crossing gray water toward a shore covered in smoke." loading="lazy"><figcaption>Landing craft loaded with Marines head for the smoking beach at Inchon, September 15, 1950.<small>U.S. Marine Corps, National Archives 127-N-A2716</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/macarthur-inchon.webp" width="800" height="639" alt="General MacArthur, seated in a leather chair on a ship's bridge, watches through binoculars with three officers beside him." loading="lazy"><figcaption>MacArthur, seated, watches the bombardment of Inchon from the flag bridge of the USS Mount McKinley, September 15, 1950.<small>Harry S. Truman Library 2007-448, via the National Archives</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/refugees-dec-1950.webp" width="784" height="561" alt="Korean refugees carrying bundles climb a bank beside a road as a loaded army truck passes." loading="lazy"><figcaption>United Nations troops pass Korean refugees as they retreat from Sunchon toward Pyongyang, December 1, 1950.<small>U.S. Army, Harry S. Truman Library 2017-108, via the National Archives</small></figcaption></figure>
+  </div>
+  <div class="qbox"><h4>Field report 02</h4>
+   <div class="q"><label for="q-korea-1">Move the line through all six dates. The war ended close to where it began. Was the Korean War a success for containment, a failure, or something in between? Use at least two dates from the map in your answer.</label><textarea id="q-korea-1" rows="5" data-q="Move the line through all six dates. The war ended close to where it began. Was the Korean War a success for containment, a failure, or something in between? Use at least two dates from the map in your answer."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="general" data-who="President Truman, General Douglas MacArthur, General Omar Bradley, Representative Joseph Martin, and the Chinese People's Volunteers." data-what="China's entry into the Korean War and the fight between a president and his general over how far a limited war should go." data-when="October 15, 1950 to May 1951" data-where="Wake Island in the Pacific, the Chosin Reservoir in North Korea, and Washington.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 03</span><span>Wake Island and Washington</span><span>October 1950 to April 1951</span><span>Limited war</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/hold-the-line/assets/wake-1950.webp" width="619" height="800" alt="President Truman in a suit and hat shakes hands with General MacArthur in an open collared uniform and cap." loading="lazy"><figcaption>Truman and MacArthur shake hands on Wake Island, October 1950. It was the first time the two men had met.<small>U.S. Navy, Harry S. Truman Library 2006-215, via the National Archives</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/chosin-1950.webp" width="1500" height="1120" alt="Marines in heavy winter coats and helmets crouch in the snow beside a road at the Chosin Reservoir." loading="lazy"><figcaption>"The road back." Marines of the 5th and 7th Regiments hear they are to withdraw from the Chosin Reservoir after three Chinese divisions attacked, late November 1950. They fought their way to the sea in temperatures far below zero.<small>U.S. Marine Corps, National Archives 127-N-A4852</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The general and the president</h2>
+    <p>After Inchon, Truman decided to do more than save South Korea. On October 7, 1950, American troops crossed the 38th parallel to unify the whole country. China had warned through India's ambassador that it would fight if they did. On October 15 Truman flew to Wake Island to meet MacArthur. He asked what the chances were that China would come in.</p>
+    <blockquote>"Very little. Had they interfered in the first or second months it would have been decisive. We are no longer fearful of their intervention."<cite>General MacArthur, Wake Island, October 15, 1950</cite></blockquote>
+    <p>MacArthur added that if the Chinese tried to get down to Pyongyang "there would be the greatest slaughter." Chinese soldiers were already crossing the Yalu River at night, about 300,000 of them by November. On November 25 they struck. The Marines at the Chosin Reservoir were surrounded and spent two weeks fighting 78 miles back to the port of Hungnam. Seoul fell again on January 4, 1951.</p>
+    <p>MacArthur wanted to bomb Chinese bases in Manchuria, blockade China's coast and bring Chinese Nationalist troops over from Taiwan. Truman and the Joint Chiefs said no. The Soviet Union had signed an alliance with China in February 1950, and a wider war in Asia could pull in the Soviets and leave Europe open. MacArthur took his case to the public. On April 5, 1951, Republican House leader Joseph Martin read the general's letter aloud in Congress.</p>
+    <div class="split">
+     <blockquote class="r">"There is no substitute for victory."<cite>MacArthur to Representative Joseph Martin, March 20, 1951</cite></blockquote>
+     <blockquote class="b">"In the simplest terms, what we are doing in Korea is this: We are trying to prevent a third world war."<cite>Truman to the nation, April 11, 1951</cite></blockquote>
+    </div>
+    <p>Truman fired MacArthur on April 11, 1951. Crowds cheered the general across the country, and he told Congress that "old soldiers never die; they just fade away." In the Senate hearings that followed, the chairman of the Joint Chiefs, General Omar Bradley, said a war with China "would involve us in the wrong war, at the wrong place, at the wrong time, and with the wrong enemy." The fighting went on for two more years along a line close to the 38th parallel while negotiators argued, mostly over whether prisoners could refuse to go home. Truman's approval rating fell to 22 percent, the lowest Gallup ever recorded for him. The armistice was signed on July 27, 1953. No peace treaty has ever been signed.</p>
+    <p>The war killed 36,574 Americans. At least 2.5 million people died in all, most of them Korean civilians, along with hundreds of thousands of Chinese soldiers.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Field report 03</h4>
+   <div class="q"><label for="q-general-1">MacArthur said there was no substitute for victory. Truman said the goal was to prevent a third world war. Explain what "limited war" meant in Korea, and decide whether Truman was right to fire MacArthur. Use one fact from this track.</label><textarea id="q-general-1" rows="5" data-q="MacArthur said there was no substitute for victory. Truman said the goal was to prevent a third world war. Explain what limited war meant in Korea, and decide whether Truman was right to fire MacArthur. Use one fact from this track."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="arms" data-who="American and Soviet weapons scientists, Secretary of State John Foster Dulles, President Eisenhower, and American schoolchildren learning to duck and cover." data-what="The race to build more and bigger nuclear weapons, and how ordinary Americans were taught to live with them." data-when="1949 to 1962" data-where="Test sites in the Pacific and the Soviet Union, Washington, and classrooms across the United States.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 04</span><span>Pacific test grounds and American classrooms</span><span>1949 to 1962</span><span>The arms race</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Twenty-five thousand</h2>
+    <p>On November 1, 1952, the United States set off the first hydrogen bomb on an island in the Pacific called Elugelab. The blast, code named Ivy Mike, was about 10 megatons, roughly 700 times the bomb that destroyed Hiroshima. The island was gone. The Soviet Union tested its own hydrogen bomb in 1953 and a much more powerful one in 1955.</p>
+    <p>President Eisenhower, a former general, worried that matching the Soviets soldier for soldier would bankrupt the country. His answer was the "New Look": fewer troops and more nuclear weapons, which cost less. His secretary of state explained it in January 1954.</p>
+    <blockquote>"...to depend primarily upon a great capacity to retaliate, instantly, by means and at places of our own choosing."<cite>Secretary of State John Foster Dulles, January 12, 1954</cite></blockquote>
+    <p>The idea, called massive retaliation, was that the Soviets would never start a war if any war might bring American bombs down on Moscow. It only worked if both sides believed it. In October 1957 the Soviets launched Sputnik, the first satellite, on a rocket that could also carry a warhead across an ocean. Americans began to talk about a "missile gap." In fact the United States was far ahead, as the instrument shows. Each side built more because it feared what the other might build.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><video controls playsinline preload="none" poster="/storyhub/ush9/hold-the-line/assets/duck-poster.webp" width="640" height="480"><source src="/storyhub/ush9/hold-the-line/media/duck-and-cover-1951.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption>The first two and a half minutes of Duck and Cover, made in 1951 for the Federal Civil Defense Administration and shown in schools across the country. Bert the Turtle teaches children what to do when they see the flash. With sound.<small>Archer Productions for the Federal Civil Defense Administration, public domain. National Archives 171.66</small></figcaption></figure>
+    <p style="font-size:1rem;color:var(--soft)">Students practiced getting under their desks with their hands over their necks. Families built fallout shelters in basements. Ducking and covering would have helped against flying glass far from a blast. It could not protect anyone close to one.</p>
+   </div>
+  </div>
+  <div class="desk" id="stockDesk">
+   <p class="lab">Instrument 03 · The stockpiles</p>
+   <p class="how">Slide through the years. Each square is 100 nuclear warheads.</p>
+   <div class="yearrow"><input type="range" id="stockYear" min="1945" max="1962" step="1" value="1950" aria-label="Year" data-desk-skip><output id="stockOut" for="stockYear">1950</output></div>
+   <div class="stock">
+    <div class="us"><h4>United States</h4><div class="sq" id="sqUS" role="img"></div><div class="n" id="nUS"></div></div>
+    <div class="su"><h4>Soviet Union</h4><div class="sq" id="sqSU" role="img"></div><div class="n" id="nSU"></div></div>
+   </div>
+   <p class="readout" id="stockNote" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Field report 04</h4>
+   <div class="q"><label for="q-arms-1">By 1962 the United States had about 25,500 nuclear warheads and the Soviet Union about 3,300. Why did both countries keep building more when either one already had enough to destroy the other's cities? Use the instrument and the film.</label><textarea id="q-arms-1" rows="5" data-q="By 1962 the United States had about 25,500 nuclear warheads and the Soviet Union about 3,300. Why did both countries keep building more when either one already had enough to destroy the other's cities? Use the instrument and the film."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="detroit" data-who="The U.S. Army soldiers who manned the Nike missile batteries around Detroit, and the people of Monroe County who lived beside them." data-what="Michigan's place on the front line of the arms race: a ring of antiaircraft missile batteries built to protect Detroit from Soviet bombers." data-when="1954 to 1974" data-where="The Newport Nike battery near Carleton in Monroe County, and the ring of batteries around Detroit.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 05</span><span>Carleton, Monroe County, Michigan</span><span>1954 to 1974</span><span>The ring around Detroit</span></div>
+  <div class="cols flip">
+   <div class="pair">
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/nike-radar-newport.webp" width="804" height="1000" alt="A concrete radar tower with a wide flat platform on top stands alone in a field of dry grass." loading="lazy"><figcaption>A radar tower at the Newport Nike battery, photographed in November 1994 before the site was torn down.<small>Historic American Engineering Record MI-80-1-2, Library of Congress</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/nike-doors-newport.webp" width="797" height="1000" alt="Long flat steel doors set into a concrete pad in an empty field, overgrown with weeds." loading="lazy"><figcaption>The surface doors of an underground missile magazine at the Newport battery's launch area, 1994. Missiles rode an elevator up through these doors to be fired.<small>Historic American Engineering Record MI-80-2-3, Library of Congress</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The ring around Detroit</h2>
+    <p>In the 1950s the Soviet threat to Michigan came by air. Soviet long range bombers could fly over the North Pole and reach the factories of the Arsenal of Democracy. Detroit made cars, tanks and jet engines, and it was one of the first American cities the Army ringed with missiles.</p>
+    <p>The missile was the Nike, a guided rocket built to climb miles into the sky and destroy a bomber before it reached the city. Each battery had two parts about a mile apart. In one, radar towers found the bomber and steered the missile. In the other, missiles waited underground until an elevator lifted them through steel doors onto a launcher. The battery names began with a D for Detroit.</p>
+    <p>One of them stood on Newport Road near Carleton, in Monroe County. It opened in 1954 in temporary buildings and was rebuilt in 1956 as a double battery with six underground magazines. In the early 1960s the Army converted it to the Nike Hercules, a bigger missile that could carry a nuclear warhead. Soldiers lived and trained there on alert, a few miles from farms and schools.</p>
+    <p>By the 1970s the threat came from intercontinental missiles that a Nike could not stop, and by 1974 the Army had closed almost all of its Nike batteries across the country. When the Corps of Engineers prepared to tear down the Newport site in 1994, it sent a photographer to record what was left. Those photographs are on this page.</p>
+    <p>In October 1962 the danger to Detroit came from a different direction. Track 09 shows how far.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="covert" data-who="Prime Minister Mohammad Mossadegh of Iran, the Shah of Iran, President Jacobo Árbenz of Guatemala, the United Fruit Company, the CIA, President Eisenhower and his secretary of state John Foster Dulles." data-what="Secret CIA operations that removed two governments the United States saw as dangers, and what followed." data-when="1951 to 1954, and the years after" data-where="Tehran in Iran, and Guatemala City in Central America.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 06</span><span>Tehran and Guatemala City</span><span>1953 and 1954</span><span>Covert action</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Containment in the shadows</h2>
+   <p>Eisenhower did not want another Korea. A cheaper way to hold the line was the Central Intelligence Agency, created in 1947, which could act in secret where the United States did not want to be seen. Its director was Allen Dulles, brother of the secretary of state.</p>
+   <p>In Iran, Prime Minister Mohammad Mossadegh had taken over the British owned oil company in 1951, saying Iran's oil should belong to Iranians. Britain wanted him gone, and American officials feared that Iran's communist party might take power in the chaos. In August 1953 the CIA and British intelligence paid for crowds, newspapers and army officers who overthrew Mossadegh and returned the Shah, Iran's king, to full power. For decades the United States would not admit its part. A CIA history released in 2013 says it plainly.</p>
+   <blockquote class="r">"The military coup that overthrew Mosadeq and his National Front cabinet was carried out under CIA direction as an act of U.S. foreign policy, conceived and approved at the highest levels of government."<cite>CIA internal history, written in the 1970s and released in 2013</cite></blockquote>
+   <p>In Guatemala, President Jacobo Árbenz, elected in 1950, took unused land from large estates and gave it to poor farmers. Much of it belonged to the American owned United Fruit Company, which had close friends in the Eisenhower administration. Árbenz paid for the land at the value the company itself had declared for taxes. He also allowed communists into his government and bought weapons from communist Czechoslovakia. In June 1954 a few hundred exiles armed and directed by the CIA invaded from Honduras while CIA pilots bombed the capital and a CIA radio station spread fear of a much bigger army. Árbenz resigned on June 27.</p>
+   <blockquote class="b">"You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly."<cite>President Eisenhower, press conference, April 7, 1954</cite></blockquote>
+  </div>
+  <div class="desk" id="runDesk">
+   <p class="lab">Instrument 04 · Short run, long run</p>
+   <p class="how">Switch between what Washington saw at the time and what happened later.</p>
+   <div class="keys" role="group" aria-label="Choose a time frame"><button type="button" class="key" data-r="short" aria-pressed="true">The short run</button><button type="button" class="key" data-r="long" aria-pressed="false">The long run</button></div>
+   <div class="runs" id="runs" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Field report 05</h4>
+   <div class="q"><label for="q-covert-1">In 1953 and 1954 the CIA helped remove the governments of Iran and Guatemala without a war. Switch between the short run and the long run. Did these operations make the United States safer? Use one fact from each country.</label><textarea id="q-covert-1" rows="5" data-q="In 1953 and 1954 the CIA helped remove the governments of Iran and Guatemala without a war. Switch between the short run and the long run. Did these operations make the United States safer? Use one fact from each country."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="ninety" data-who="Fidel Castro, the Cuban exiles of Brigade 2506, Presidents Eisenhower and Kennedy, and the CIA." data-what="The Cuban Revolution, its turn toward the Soviet Union, and the failed American invasion at the Bay of Pigs." data-when="January 1959 to December 1962" data-where="Havana, Washington, and the Bay of Pigs on Cuba's southern coast, about ninety miles from Florida at the closest point of the island.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 07</span><span>Havana and the Bay of Pigs</span><span>1959 to 1961</span><span>Ninety miles</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Ninety miles</h2>
+    <p>On January 1, 1959, Cuba's dictator Fulgencio Batista fled the country, and a 32 year old lawyer named Fidel Castro took power at the head of a rebel army. Americans owned much of Cuba's sugar, mines, utilities and hotels. In April 1959 Castro visited the United States, spoke to newspaper editors and met Vice President Nixon, who wrote that Castro was either "incredibly naive about Communism or under Communist discipline."</p>
+    <p>Within two years the break was complete. Castro took over large farms, including American owned sugar land. In 1960 he signed a trade deal with the Soviet Union, and when American owned refineries refused to process Soviet oil, he seized them. Eisenhower stopped buying Cuban sugar, Castro took over nearly every remaining American business, and in January 1961 the two countries ended diplomatic relations.</p>
+    <p>Eisenhower had already approved a CIA plan to train Cuban exiles to invade. Kennedy, sworn in that January, let it go ahead but refused to let American forces fight openly. On April 17, 1961, about 1,400 exiles of Brigade 2506 landed at the Bay of Pigs. The Cuban people did not rise up to join them. Castro's forces surrounded them in three days. More than 100 were killed and almost 1,200 surrendered.</p>
+    <blockquote class="b">"There's an old saying that victory has 100 fathers and defeat is an orphan... I'm the responsible officer of the Government."<cite>President Kennedy, press conference, April 21, 1961</cite></blockquote>
+    <p>Castro released the prisoners in December 1962 in exchange for $53 million worth of baby food and medicine. Meanwhile the CIA kept trying. Under Operation Mongoose it sabotaged Cuban factories and, a Senate committee found in 1975, plotted to kill Castro at least eight times. Castro asked the Soviet Union for protection. Khrushchev had his own reasons to say yes.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/castro-1959.webp" width="674" height="1019" alt="Fidel Castro, bearded and in a military jacket, speaks into a cluster of microphones surrounded by reporters and officials." loading="lazy"><figcaption>Fidel Castro talks to reporters on his arrival in the United States, April 15, 1959.<small>Warren K. Leffler, U.S. News &amp; World Report Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="wall" data-who="Nikita Khrushchev, President Kennedy, Walter Ulbricht of East Germany, the people of East and West Berlin, and Peter Fechter, an 18 year old shot at the wall." data-what="The building of the Berlin Wall, which stopped East Germans from escaping to the West." data-when="June 1961 to August 1962" data-where="Vienna, and the line between East and West Berlin.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 08</span><span>Vienna and Berlin</span><span>June 1961 to August 1962</span><span>The wall</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The wall</h2>
+    <p>Berlin was still the weak spot. West Berlin sat 110 miles inside communist East Germany, and anyone in the East could ride a subway into it and fly out to the West. About 2.7 million East Germans had left since 1949, many of them doctors, engineers and skilled workers the country could not spare. By the summer of 1961 they were leaving at more than 2,000 a day.</p>
+    <p>Kennedy met Khrushchev in Vienna in June 1961. Khrushchev threatened to sign a separate treaty with East Germany by the end of the year that would end Western rights in Berlin. Kennedy came home shaken. On July 25 he went on television, asked Congress for billions more for the military, called up reserve troops and told Americans to prepare fallout shelters.</p>
+    <blockquote class="b">"We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force."<cite>President Kennedy, July 25, 1961</cite></blockquote>
+    <p>Before dawn on Sunday, August 13, 1961, East German soldiers and police strung barbed wire along the whole border between East and West Berlin. Concrete walls followed within days. Kennedy did not try to tear it down. According to his aide Kenneth O'Donnell, he said: "It's not a very nice solution, but a wall is a hell of a lot better than a war."</p>
+    <p>In October 1961 an argument over the right of American officials to enter East Berlin brought American and Soviet tanks face to face at Checkpoint Charlie for about sixteen hours before both sides backed away. On August 17, 1962, East German guards shot an 18 year old named Peter Fechter as he climbed the wall, and he bled to death while crowds on both sides watched. At least 140 people were killed at the Berlin Wall before it fell in 1989.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/wall-brandenburg-1961.webp" width="1364" height="1060" alt="Armored cars, trucks and long lines of troops fill a wide avenue in front of the Brandenburg Gate." loading="lazy"><figcaption>East German troops, trucks and armored cars block the Brandenburg Gate days after the border closed, August 1961.<small>U.S. Information Agency, National Archives 306-BN-117-H-38328</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/hold-the-line/assets/wall-gap-1962.webp" width="1400" height="1050" alt="Two East German border guards stand in a gap in a wall of concrete blocks, with army trucks parked behind them." loading="lazy"><figcaption>East German border guards inspect a gap in the wall where two construction workers rammed it with a truck and escaped to the French sector, April 1962. The guards fired several shots and missed.<small>U.S. Information Agency, National Archives 306-BN-98-62-1542</small></figcaption></figure>
+   </div>
+  </div>
+  <figure class="plate" style="margin-top:26px"><img src="/storyhub/ush9/hold-the-line/assets/wall-1962.webp" width="1392" height="580" alt="A long, high wall of concrete slabs runs along a street, with workers building a second wall beside the first." loading="lazy"><figcaption>East German workers build a second, higher wall of concrete slabs five meters inside the first one in the Reinickendorf section, June 20, 1962.<small>U.S. Information Agency, National Archives 306-BN-98-7</small></figcaption></figure>
+  <div class="qbox"><h4>Field report 06</h4>
+   <div class="q"><label for="q-wall-1">Kennedy is reported to have said that a wall was better than a war. Who was the Berlin Wall built to keep in, and who did it keep out? Explain how the wall could be called both a defeat and a victory for the Soviet side.</label><textarea id="q-wall-1" rows="5" data-q="Kennedy is reported to have said that a wall was better than a war. Who was the Berlin Wall built to keep in, and who did it keep out? Explain how the wall could be called both a defeat and a victory for the Soviet side."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="photos" data-who="Major Richard Heyser, who flew the U-2, the photo interpreters of the National Photographic Interpretation Center, Navy reconnaissance pilots, and President Kennedy." data-what="The reconnaissance photographs that revealed Soviet nuclear missiles in Cuba, and how far those missiles could reach." data-when="October 14 to 25, 1962" data-where="Over western Cuba, and in a Washington office building where the film was studied.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 09</span><span>Over western Cuba</span><span>October 14 to 25, 1962</span><span>The photographs</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The photographs</h2>
+    <p>Khrushchev decided in the spring of 1962 to send nuclear missiles to Cuba in secret. They would protect Castro from another invasion, and they would let Soviet missiles reach most of the United States from close range, something the Soviet Union could not yet do from home. American missiles already sat in Turkey, on the Soviet border. Through the summer, Soviet ships carried soldiers, missiles and building crews to Cuba, the men below deck in the heat so American planes would not count them.</p>
+    <p>On October 14, 1962, Air Force Major Richard Heyser flew a U-2 spy plane over western Cuba at about 70,000 feet. The next day, interpreters at the National Photographic Interpretation Center in Washington spread his film across light tables. In a field near San Cristobal they found long trailers, launchers and tents laid out like Soviet missile sites they had studied in the Soviet Union. On the morning of October 16, Kennedy's national security adviser told him the news in his bedroom.</p>
+    <p>Navy pilots soon flew over the sites at treetop height, so low the pictures show single trucks. By October 18 the CIA and the military reported medium range missiles that could fly 1,020 nautical miles, and work on sites for intermediate range missiles that could fly 2,200.</p>
+   </div>
+   <div class="stack">
+    <blockquote class="b">"Each of these missiles, in short, is capable of striking Washington, D.C., the Panama Canal, Cape Canaveral, Mexico City, or any other city in the southeastern part of the United States..."<cite>President Kennedy to the nation, October 22, 1962</cite></blockquote>
+   </div>
+  </div>
+  <div class="desk" id="ltDesk">
+   <p class="lab">Instrument 05 · The light table</p>
+   <p class="how">Choose a photograph, then press a red marker to read what the interpreters found. The labels on the film were added by the interpreters for the president's briefings.</p>
+   <div class="lt-tabs" role="group" aria-label="Choose a reconnaissance photograph">
+    <button type="button" class="key" data-p="0" aria-pressed="true">Oct 14 · U-2, San Cristobal</button><button type="button" class="key" data-p="1" aria-pressed="false">Oct 23 · Low level, Guanajay</button><button type="button" class="key" data-p="2" aria-pressed="false">Oct 25 · Low level, San Cristobal</button>
+   </div>
+   <div class="lighttable" id="lighttable">
+    <div class="lt-frame" id="ltFrame"><img id="ltImg" src="/storyhub/ush9/hold-the-line/assets/cuba-oct14.webp" width="2200" height="1844" alt="High altitude photograph of a cleared field in a forest near San Cristobal, Cuba, labeled MRBM Field Launch Site San Cristobal No. 1, 14 October 1962, with labels pointing to erector launcher equipment, eight missile trailers, equipment, tent areas and construction." loading="lazy"><div id="ltHots"></div></div>
+   </div>
+   <div class="lt-note" id="ltNote" aria-live="polite"></div>
+   <p class="fxnote" id="ltFx"></p>
+  </div>
+  <div class="desk" id="rangeDesk">
+   <p class="lab">Instrument 06 · How far</p>
+   <p class="how">The rings show how far each kind of missile could fly from western Cuba, using the ranges American intelligence reported on October 18, 1962. Michigan is outlined in yellow.</p>
+   <div><label class="chk"><input type="checkbox" id="rgM" checked data-desk-skip> Medium range, 1,020 nautical miles</label><label class="chk"><input type="checkbox" id="rgI" data-desk-skip> Intermediate range, 2,200 nautical miles</label></div>
+   <div class="mapwrap wide">
+    <div class="rmap" id="rangeMap"></div>
+    <div class="caption" id="rangeCap" aria-live="polite"></div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Field report 07</h4>
+   <div class="q"><label for="q-photos-1">Use the photographs and the range map. What did the interpreters see that told them these were missile sites? Then explain what the intermediate range sites at Guanajay would have meant for Detroit and the rest of Michigan.</label><textarea id="q-photos-1" rows="5" data-q="Use the photographs and the range map. What did the interpreters see that told them these were missile sites? Then explain what the intermediate range sites at Guanajay would have meant for Detroit and the rest of Michigan."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="days" data-who="President Kennedy and his advisers in the Executive Committee of the National Security Council, known as the ExComm, Nikita Khrushchev, Fidel Castro, Major Rudolf Anderson, and Soviet ambassador Anatoly Dobrynin." data-what="The thirteen days of the Cuban Missile Crisis, the closest the Cold War came to nuclear war." data-when="October 16 to 28, 1962" data-where="The White House Cabinet Room, the Kremlin, the waters around Cuba, and the skies over the island.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 10</span><span>The Cabinet Room</span><span>October 16 to 28, 1962</span><span>Thirteen days</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Thirteen days</h2>
+   <p>Kennedy gathered a small group of advisers that came to be called the ExComm. For a week they met in secret, often in the White House Cabinet Room, while Kennedy kept to his public schedule so no one would guess. He secretly taped many of their meetings. Their arguments are still there to hear. Now sit in the room yourself.</p>
+  </div>
+  <div class="desk" id="daysDesk">
+   <p class="lab">Instrument 07 · The ExComm</p>
+   <p class="how">At each step, choose what you would recommend. Then read what happened and what nobody in the room knew. Watch the screen as the alert level rises.</p>
+   <div class="console" id="console"></div>
+   <p class="fxnote" id="conFx"></p>
+  </div>
+  <div class="tl" aria-label="What came after">
+   <div><b>Nov 20, 1962</b>Kennedy ends the quarantine after the missiles and bombers leave Cuba.</div>
+   <div><b>Apr 1963</b>The last American Jupiter missiles are removed from Turkey.</div>
+   <div><b>Jun 20, 1963</b>The two governments agree to a direct teletype line between Washington and Moscow, the hotline.</div>
+   <div class="hot2"><b>Aug 5, 1963</b>The Limited Test Ban Treaty ends nuclear tests in the air, in space and under water.</div>
+  </div>
+  <div class="qbox"><h4>Field report 08</h4>
+   <div class="q"><label for="q-days-1">Choose the moment in the thirteen days when you think the world came closest to nuclear war. Explain why, and what decision pulled it back. Include one thing the ExComm did not know at the time.</label><textarea id="q-days-1" rows="5" data-q="Choose the moment in the thirteen days when you think the world came closest to nuclear war. Explain why, and what decision pulled it back. Include one thing the ExComm did not know at the time."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="terms" data-who="Everyone you tracked in this lesson." data-what="Key terms, each tied to something you already saw." data-when="1947 to 1963" data-where="From Seoul to Havana.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Index</span><span>Terms</span></div>
+  <h2>Terms</h2>
+  <div class="terms">
+   <div class="term"><b>Containment</b>The American policy of stopping communism from spreading beyond where it already ruled.<i>George Kennan, 1947. Track 01</i></div>
+   <div class="term"><b>NSC-68</b>The 1950 secret report that turned containment into a worldwide military buildup.<i>Track 01</i></div>
+   <div class="term"><b>38th parallel</b>The line chosen in 1945 to divide Korea, where the war started and almost where it ended.<i>Track 02</i></div>
+   <div class="term"><b>Limited war</b>A war fought for a limited goal, without using every weapon or attacking every enemy, to keep it from growing.<i>Truman and MacArthur. Track 03</i></div>
+   <div class="term"><b>Armistice</b>An agreement to stop fighting. Korea's, signed July 27, 1953, was never followed by a peace treaty.<i>Track 03</i></div>
+   <div class="term"><b>Massive retaliation</b>Eisenhower's promise to answer aggression with a huge nuclear strike, so that no one would dare start a war.<i>Dulles, 1954. Track 04</i></div>
+   <div class="term"><b>Arms race</b>The contest to build more and stronger weapons than the other side.<i>25,540 American warheads in 1962. Track 04</i></div>
+   <div class="term"><b>Civil defense</b>Preparing ordinary people to survive an attack, from school drills to fallout shelters.<i>Duck and Cover. Track 04</i></div>
+   <div class="term"><b>Covert action</b>A secret operation designed so the government behind it can deny it.<i>Iran and Guatemala. Track 06</i></div>
+   <div class="term"><b>Domino theory</b>The belief that if one country fell to communism, its neighbors would fall next.<i>Eisenhower, 1954. Track 06</i></div>
+   <div class="term"><b>Bay of Pigs</b>The failed 1961 invasion of Cuba by CIA trained exiles.<i>Track 07</i></div>
+   <div class="term"><b>Quarantine</b>Kennedy's word for the naval blockade of Cuba, chosen because a blockade is an act of war.<i>Track 10</i></div>
+   <div class="term"><b>ExComm</b>The group of advisers who met with Kennedy through the missile crisis.<i>Track 10</i></div>
+   <div class="term"><b>DEFCON</b>Defense readiness condition. The lower the number, the closer to war. Strategic Air Command reached DEFCON 2 on October 24, 1962.<i>Track 10</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="close" data-who="You." data-what="Your judgment about whether containment worked." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">End of tracks</span><span>Your judgment</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Did the line hold?</h2>
+   <p>Between 1950 and 1962 no country in Europe moved from one side of the line to the other, South Korea survived, and the two most powerful nations in history never fought each other directly. The price was a war that killed millions of Koreans, a buildup of more than 28,000 nuclear weapons between the two sides, governments overthrown in secret, a wall through a city, and thirteen days in October when the world's survival depended on a few people guessing right. Historians still argue over whether containment succeeded because it was firm, or survived despite the risks it took.</p>
+  </div>
+  <div class="qbox"><h4>Final report</h4>
+   <div class="q"><label for="q-close-1">Was containment a success between 1950 and 1962? Take a side. Defend it with one success and one cost from at least two different tracks, and explain which mattered more.</label><textarea id="q-close-1" rows="7" data-q="Was containment a success between 1950 and 1962? Take a side. Defend it with one success and one cost from at least two different tracks, and explain which mattered more."></textarea><small>About 150 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>NSC-68, United States Objectives and Programs for National Security, April 1950, and Truman to James Lay, April 12, 1950, Harry S. Truman Library. Office of the Historian, U.S. Department of State, Milestones: NSC-68, 1950.</li>
+   <li>"X" (George F. Kennan), "The Sources of Soviet Conduct," Foreign Affairs, July 1947.</li>
+   <li>Office of Management and Budget, Historical Tables, Table 3.1, national defense outlays for budget years 1950 to 1953.</li>
+   <li>Harry S. Truman, statement of June 27, 1950, news conference of June 29, 1950, and radio address of April 11, 1951, Public Papers of the Presidents.</li>
+   <li>Substance of Statements Made at Wake Island Conference, October 15, 1950, Foreign Relations of the United States, 1950, volume VII.</li>
+   <li>Douglas MacArthur to Joseph W. Martin, March 20, 1951, and address to Congress, April 19, 1951. Testimony of General Omar Bradley, May 15, 1951, Military Situation in the Far East hearings.</li>
+   <li>Gallup, Truman's lowest job approval rating, February 1952. Encyclopaedia Britannica, Korean War, for casualty figures, citing the Department of Defense for American deaths.</li>
+   <li>John Foster Dulles, address to the Council on Foreign Relations, January 12, 1954. Dwight D. Eisenhower, news conference of April 7, 1954.</li>
+   <li>Nuclear warhead estimates by the Federation of American Scientists (Kristensen, Korda and Norris), via Our World in Data.</li>
+   <li>Historic American Engineering Record MI-80-1 and MI-80-2, Newport NIKE Missile Battery D-57/58, Carleton, Monroe County, Michigan, 1994, Library of Congress.</li>
+   <li>Central Intelligence Agency, internal history of the 1953 Iran operation, released through the National Security Archive in 2013. Office of the Historian, Foreign Relations of the United States, 1952 to 1954, Guatemala. Guatemala's Commission for Historical Clarification, Memory of Silence, 1999.</li>
+   <li>Richard Nixon, memorandum of his conversation with Fidel Castro, April 1959. John F. Kennedy Presidential Library, The Bay of Pigs. Kennedy news conference of April 21, 1961. U.S. Senate Select Committee (Church Committee), Alleged Assassination Plots Involving Foreign Leaders, 1975.</li>
+   <li>John F. Kennedy, report on the Berlin crisis, July 25, 1961. Kenneth O'Donnell and David Powers, Johnny, We Hardly Knew Ye, 1972. Berlin Wall Memorial, victims at the Berlin Wall, 1961 to 1989.</li>
+   <li>Joint Evaluation of Soviet Missile Threat in Cuba, October 18, 1962. John F. Kennedy, address of October 22, 1962. Nikita Khrushchev to Kennedy, October 26 and 27, 1962, Foreign Relations of the United States, 1961 to 1963, volumes VI and XI. National Security Archive, Cuban Missile Crisis collections.</li>
+  </ul>
+  <h3>Pictures, film and maps</h3>
+  <ul>
+   <li>National Archives: U.S. Marine Corps photographs of Inchon and the Chosin Reservoir. U.S. Information Agency photographs of Berlin. Department of Defense reconnaissance photographs of Cuba, October 14, 23 and 25, 1962. Duck and Cover, Federal Civil Defense Administration, 1951.</li>
+   <li>Harry S. Truman Library, via the National Archives: NSC-68 cover, Korean refugees, MacArthur at Inchon, Truman and MacArthur at Wake Island.</li>
+   <li>Library of Congress: Historic American Engineering Record photographs by Eric Oxendorf, 1994. Fidel Castro, April 15, 1959, by Warren K. Leffler, U.S. News &amp; World Report Collection.</li>
+   <li>Maps drawn from Natural Earth country boundaries and U.S. Census state boundaries. Korean front lines are simplified. Range rings are drawn on a map centered on western Cuba, so every distance from the missile sites is true to scale.</li>
+  </ul>
+  <p>Michigan standard 8.1.2, Cold War foreign policy and containment. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+<script>
+(function(){
+'use strict';
+var D=document,root=D.documentElement;root.classList.add('js');
+var reduce=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+function $(s,r){return (r||D).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+D.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- 02 · move the line (Korea) */
+var K={"W":520,"H":620,"others":"M520,41L500,30L482,30L482,3L462,17L458,7L429,46L408,44L414,53L407,66L407,66L400,52L395,40L425,29L433,0L520,0ZM347,535L342,534L350,516ZM400,620L393,605L381,604L383,618L381,620L365,620L365,620L356,597L360,590L392,575L398,564L419,562L430,577L430,577L448,574L454,582L446,595L463,596L467,619L465,620L400,620ZM520,604L513,619L508,620L495,620L495,620L490,615L491,594L487,586L472,591L497,572L504,555L513,550L520,559L520,604ZM520,538L498,541L487,535L479,542L474,564L456,552L432,558L418,556L422,533L438,532L461,514L510,470L520,471L520,538ZM433,0L425,29L395,40L400,52L386,29L371,23L362,56L344,60L326,83L285,86L297,112L290,123L245,114L232,99L218,108L213,125L190,153L178,155L164,168L140,180L116,201L115,207L103,217L54,227L22,246L0,266L0,206L0,206L19,175L0,157L0,0ZM0,356L9,354L34,360L30,388L22,394L3,387L0,388L0,356Z","nk":"M300,290L299,291L296,296L293,302L291,305L288,307L285,308L279,309L273,308L271,308L264,308L262,308L251,308L245,309L241,310L237,312L234,316L231,320L226,328L221,331L221,336L221,338L220,339L219,339L217,338L208,333L200,336L198,340L196,341L193,334L188,334L180,327L177,328L176,331L171,337L165,342L163,343L161,342L162,341L159,336L149,333L146,331L144,330L154,324L156,323L154,322L152,321L144,322L140,320L134,320L130,319L139,313L139,309L139,306L143,298L148,294L159,287L164,286L167,287L170,286L167,284L164,282L158,283L152,279L152,275L163,250L164,248L162,242L161,236L153,233L149,232L139,226L134,222L133,223L132,228L131,230L128,231L126,225L124,220L117,216L114,213L116,208L115,207L116,201L121,197L131,188L134,184L140,180L142,180L145,179L145,177L146,176L148,174L153,172L159,169L164,168L170,163L172,160L174,160L175,159L176,157L178,155L181,155L185,153L190,153L194,148L195,145L197,142L203,138L206,133L210,127L212,125L213,125L215,123L216,116L217,110L218,108L223,104L224,103L225,102L227,103L230,101L232,99L235,100L237,101L240,105L241,107L243,110L243,113L245,114L249,115L256,117L261,117L263,119L269,120L279,119L284,119L285,121L288,123L290,123L292,120L295,116L297,112L296,110L295,107L291,104L289,100L287,95L286,94L285,92L284,88L285,86L290,85L297,84L303,85L312,84L318,83L322,83L326,83L327,81L333,76L335,75L338,72L339,68L339,66L341,63L344,60L346,58L349,58L352,60L353,61L355,61L357,58L358,58L361,57L362,56L364,48L365,41L365,37L368,29L369,25L371,23L373,23L374,24L376,25L379,24L381,25L382,28L386,29L387,31L387,39L389,42L392,46L396,49L398,50L400,52L401,56L404,59L405,62L406,65L407,66L405,68L402,67L396,66L390,72L386,74L384,79L379,82L376,86L372,92L370,97L364,103L361,110L361,117L364,123L365,128L362,139L364,151L362,156L345,164L341,168L334,178L327,182L322,186L316,188L311,196L307,200L301,202L297,205L288,206L281,208L277,214L263,221L261,226L262,234L262,240L261,245L258,244L256,245L255,250L255,255L260,257L264,259L269,260L273,262L282,273L289,278L291,280L295,283L298,286ZM140,235L138,237L138,234L140,231L142,231Z","sk":"M220,339L221,338L221,336L221,331L226,328L231,320L234,316L237,312L241,310L245,309L251,308L262,308L264,308L271,308L273,308L279,309L285,308L288,307L291,305L293,302L296,296L299,291L300,290L312,316L322,333L332,345L345,369L349,381L349,389L351,399L349,405L350,415L349,420L347,423L347,430L348,434L348,439L349,441L350,442L353,440L356,439L355,445L352,460L349,470L344,480L339,488L333,492L328,493L320,493L313,492L307,493L304,495L302,498L304,502L304,506L301,506L296,504L290,503L287,502L285,497L282,498L277,501L270,501L267,503L267,505L268,507L271,511L270,514L266,516L263,512L261,508L259,507L256,509L255,513L257,516L259,520L255,524L255,527L252,529L245,524L246,521L249,518L249,514L248,512L238,521L232,530L229,529L227,527L226,526L219,532L218,537L215,537L214,535L214,531L213,527L206,522L203,517L205,514L210,516L215,516L214,513L213,512L216,511L218,509L216,508L213,509L210,509L209,502L206,496L204,490L207,486L209,481L212,473L214,470L218,468L219,466L217,465L213,464L213,462L216,461L218,458L224,455L225,449L224,448L221,446L221,443L223,441L222,440L218,436L216,432L216,428L216,422L216,417L216,415L214,408L213,402L211,403L209,405L201,402L199,402L198,398L201,392L207,387L211,386L213,384L217,383L222,387L227,388L229,393L231,395L231,392L235,390L236,388L235,387L231,386L227,379L227,375L225,373L227,367L223,361L221,359L221,353L219,349L217,347L217,343L217,341L219,341ZM317,510L313,513L307,509L306,506L310,502L314,498L316,498ZM286,510L286,515L282,515L280,512L278,513L277,514L276,509L275,506L279,503L281,505L285,505ZM202,534L199,535L197,533L196,532L196,530L201,525L202,523L207,524L208,527L206,531ZM215,342L215,349L212,349L210,348L210,347L208,340L210,337L214,339ZM225,535L226,538L223,538L221,535L221,533L223,533ZM274,520L273,522L271,519L273,517ZM210,414L209,418L206,415L206,407L209,409ZM199,514L198,515L196,515L194,511L193,508L191,506L194,503L199,508ZM418,357L416,359L413,357L413,355L414,353L417,352L419,354ZM206,598L204,599L202,598L201,598L199,594L198,593L200,590L206,585L223,580L226,580L232,582L234,586L233,589L231,591L223,595L218,597Z","lines":{"p38":"M126,326L168,326L214,326L260,326L311,326","pusan":"M304,496L302,479L305,462L302,443L315,432L332,432L349,436","yalu":"M140,223L172,211L205,205L237,186L251,171L292,125L357,104","jan51":"M228,385L246,382L278,370L311,376L343,367","dmz":"M222,340L235,329L244,318L262,311L285,309L299,300L312,291"},"pins":{"seoul":[236,351],"pyongyang":[179,266],"pusan":[331,488],"inchon":[220,358],"chosin":[248,180],"hungnam":[266,218],"panmunjom":[222,329],"yaluLbl":[154,174]}};
+var KS=[
+ {front:'p38',alt:'June 1950: the front is the 38th parallel, with North Korean attacks pointing south toward Seoul.',
+  arw:[[1,'M185,284Q206,318 228,340'],[1,'M262,272Q292,300 318,336']],
+  cap:'<b>June 25, 1950.</b> North Korean troops and tanks cross the 38th parallel. Seoul falls in three days. On June 27 Truman orders American planes and warships to help South Korea, and the United Nations Security Council, with the Soviet delegate staying away in protest, asks its members to help.'},
+ {front:'pusan',alt:'September 1950: the front is a small perimeter around Pusan in the southeast, with an American landing at Inchon near Seoul.',
+  arw:[[0,'M96,424Q150,392 210,362'],[0,'M296,436Q282,404 262,374']],
+  cap:'<b>September 1950.</b> By August the North Koreans had pushed the South Korean and American armies into a corner around the port of Pusan. On September 15 MacArthur landed Marines at Inchon, far behind the North Korean lines, while the troops at Pusan broke out. By the end of the month UN forces had taken back Seoul.'},
+ {front:'',alt:'October 1950: United Nations forces cross the 38th parallel and advance north past Pyongyang toward the Yalu River.',
+  arw:[[0,'M236,342Q206,306 186,276'],[0,'M180,262Q162,240 152,214'],[0,'M300,330Q286,272 270,226']],
+  cap:'<b>October 1950.</b> Truman decided to go beyond containment and unite Korea. UN forces crossed the 38th parallel, took Pyongyang on October 19 and raced north toward the Yalu River, the border with China. China had warned that it would fight if American troops crossed the parallel. On October 25 Chinese soldiers attacked for the first time.'},
+ {front:'yalu',alt:'November 1950: the UN front is far north near the Yalu River and the Chosin Reservoir, with Chinese attacks pointing south.',
+  arw:[[1,'M118,190Q150,214 166,248'],[1,'M236,138Q246,160 246,176'],[1,'M196,196Q204,222 206,246']],
+  cap:'<b>November 1950.</b> On November 24 MacArthur began an offensive he expected to end the war. The next night hundreds of thousands of Chinese soldiers struck the UN lines. At the Chosin Reservoir, Marines and soldiers fought their way out to the coast at Hungnam through mountains in temperatures far below zero.'},
+ {front:'jan51',alt:'January 1951: the front has fallen back south of Seoul.',
+  arw:[[1,'M236,330Q240,352 240,370']],
+  cap:'<b>January 1951.</b> Chinese and North Korean armies took Seoul again on January 4. The UN line held south of the city. That spring UN forces pushed back to about the 38th parallel, and the war settled into two more years of trench fighting while negotiators argued, mostly over prisoners of war.'},
+ {front:'dmz',alt:'July 1953: the armistice line runs near the 38th parallel, with the village of Panmunjom marked.',
+  arw:[],
+  cap:'<b>July 27, 1953.</b> An armistice signed at Panmunjom stopped the fighting close to where the war began. A demilitarized zone about two and a half miles wide still divides the two Koreas. No peace treaty has ever been signed.'}];
+(function(){
+ var km=$('#koreaMap');if(!km)return;
+ var P=K.pins;
+ function pin(p,t,dx,dy,cls,id){return '<g'+(id?' id="'+id+'"':'')+'><circle class="pin" cx="'+p[0]+'" cy="'+p[1]+'" r="4"/><text class="pl'+(cls?' '+cls:'')+'" x="'+(p[0]+dx)+'" y="'+(p[1]+dy)+'"'+(dx<0?' text-anchor="end"':'')+'>'+t+'</text></g>'}
+ km.innerHTML='<svg viewBox="0 0 '+K.W+' '+K.H+'" role="img" aria-label="Map of Korea"><defs>'+
+  '<marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#7cb6ff"/></marker>'+
+  '<marker id="ahr" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ff6a55"/></marker></defs>'+
+  '<rect class="sea" width="'+K.W+'" height="'+K.H+'"/><path class="oth" d="'+K.others+'"/><path class="nk" d="'+K.nk+'"/><path class="sk" d="'+K.sk+'"/>'+
+  '<text class="pl s" x="40" y="70">CHINA</text><text class="pl s" x="200" y="236">NORTH KOREA</text><text class="pl s" x="262" y="470">SOUTH KOREA</text><text class="pl s" x="470" y="604" text-anchor="end">JAPAN</text>'+
+  '<text class="pl s" x="40" y="470">Yellow Sea</text><text class="pl s" x="400" y="300">Sea of Japan</text>'+
+  '<path class="p38" d="'+K.lines.p38+'"/><text class="pl s" x="16" y="330">38th parallel</text>'+
+  '<path id="kFront" class="front" d=""/><g id="kArw"></g>'+
+  pin(P.seoul,'Seoul',8,-6)+pin(P.inchon,'Inchon',-8,10)+pin(P.pyongyang,'Pyongyang',-8,4)+pin(P.pusan,'Pusan',8,4)+
+  pin(P.chosin,'Chosin Reservoir',8,-4,'','kChosin')+pin(P.hungnam,'Hungnam',8,4)+pin(P.panmunjom,'Panmunjom',-8,-6,'','kPan')+
+  '<text class="pl s" x="'+P.yaluLbl[0]+'" y="'+P.yaluLbl[1]+'" text-anchor="end">Yalu River</text></svg>';
+ var svg=$('svg',km),front=$('#kFront'),arw=$('#kArw'),cap=$('#koreaCap'),pan=$('#kPan');
+ function show(i){
+  var s=KS[i];
+  front.setAttribute('d',s.front?K.lines[s.front]:'');front.setAttribute('class','front'+(s.front==='dmz'?' dmz':''));
+  if(s.front&&!reduce){front.setAttribute('pathLength','1');front.style.transition='none';front.style.strokeDasharray='1 1';front.style.strokeDashoffset='1';front.getBoundingClientRect();front.style.transition='stroke-dashoffset .9s ease';front.style.strokeDashoffset='0'}
+  arw.innerHTML=s.arw.map(function(a){return '<path class="arw'+(a[0]?' r':'')+'" d="'+a[1]+'"/>'}).join('');
+  pan.style.display=i===5?'':'none';
+  svg.setAttribute('aria-label','Map of Korea. '+s.alt);
+  cap.innerHTML=s.cap;
+ }
+ $$('#koreaDesk .stops .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);show(+b.getAttribute('data-k'))})});
+ press($('#koreaDesk .stops'),$('#koreaDesk .stops .key'));show(0);
+})();
+
+/* ---------------- 04 · the stockpiles */
+(function(){
+ var US=[2,9,13,50,170,299,438,841,1169,1703,2422,3692,5543,7345,12298,18638,22229,25540],
+     SU=[0,0,0,0,1,5,25,50,120,150,200,426,660,863,1048,1627,2492,3346],
+     NOTE={1945:'The United States builds the first atomic bombs and uses two of them on Japan in August.',
+      1949:'August: the Soviet Union tests its first atomic bomb, years sooner than American experts expected.',
+      1950:'War in Korea. NSC-68 calls for a buildup of every kind of American strength.',
+      1952:'November: the United States tests Ivy Mike, the first hydrogen bomb.',
+      1953:'August: the Soviet Union tests its own thermonuclear weapon.',
+      1954:'Secretary of State Dulles announces "massive retaliation."',
+      1957:'October: Sputnik. A Soviet rocket can reach orbit, so it can reach the United States.',
+      1959:'The first American intercontinental missiles, the Atlas, go on alert.',
+      1961:'October: the Soviet Union sets off the largest bomb ever exploded, about 50 megatons.',
+      1962:'October: the Cuban Missile Crisis.'},
+     MAX=Math.ceil(US[US.length-1]/100);
+ var gU=$('#sqUS'),gS=$('#sqSU'),yr=$('#stockYear');if(!gU||!yr)return;
+ function fill(g){var f=D.createDocumentFragment();for(var i=0;i<MAX;i++)f.appendChild(D.createElement('i'));g.appendChild(f);return $$('i',g)}
+ var cU=fill(gU),cS=fill(gS);
+ function show(){
+  var y=+yr.value,i=y-1945,u=US[i],s=SU[i],nu=Math.ceil(u/100),ns=Math.ceil(s/100);
+  cU.forEach(function(c,k){c.classList.toggle('on',k<nu)});cS.forEach(function(c,k){c.classList.toggle('on',k<ns)});
+  $('#stockOut').textContent=y;$('#nUS').textContent=fmt(u);$('#nSU').textContent=fmt(s);
+  gU.setAttribute('aria-label','United States, '+y+': about '+fmt(u)+' warheads');gS.setAttribute('aria-label','Soviet Union, '+y+': about '+fmt(s)+' warheads');
+  var ratio=s?' The United States has about '+(u/s>=10?fmt(u/s):(u/s).toFixed(1))+' times as many.':' The Soviet Union has none yet.';
+  $('#stockNote').innerHTML='<strong>'+y+'.</strong> '+(NOTE[y]||'Both countries keep building.')+ratio;
+ }
+ yr.addEventListener('input',show);show();
+})();
+
+/* ---------------- 06 · short run, long run */
+(function(){
+ var R={short:[
+   ['Iran','August 1953','Mossadegh is arrested and the Shah returns to rule. In 1954 a new oil deal gives American companies 40 percent of Iran\'s oil business, a share they never had before. Iran becomes a close American ally on the Soviet border, and the operation cost little and no American lives.'],
+   ['Guatemala','June 1954','Árbenz resigns on June 27 and leaves the country. Colonel Carlos Castillo Armas takes power, takes back most of the land handed out under the land reform, and bans the parties and unions that supported Árbenz. In Washington it looks like a cheap victory: no American troops, and a communist foothold removed.']],
+  long:[
+   ['Iran','1953 to 1981','The Shah ruled for 25 more years with the help of a feared secret police, SAVAK. In 1979 a revolution overthrew him. That November students seized the American embassy in Tehran and held 52 Americans hostage for 444 days. Iran\'s new leaders called the United States "the Great Satan," and the two countries have been enemies ever since.'],
+   ['Guatemala','1954 to 1999','Military governments followed, and from 1960 to 1996 a civil war between the army and leftist guerrillas killed or made disappear about 200,000 people, most of them Maya civilians. A truth commission found the army and its allies responsible for most of the killing. In 1999 President Clinton said American support for those forces "was wrong."']]};
+ var box=$('#runs');if(!box)return;
+ function show(k){box.innerHTML=R[k].map(function(c){return '<div class="case"><h4>'+c[0]+'</h4><div class="when">'+c[1]+'</div><p>'+c[2]+'</p></div>'}).join('')}
+ $$('#runDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);show(b.getAttribute('data-r'))})});
+ show('short');
+})();
+
+/* ---------------- 09 · the light table */
+var LT={
+ photos:[
+  {src:'cuba-oct14.webp',w:2200,h:1844,alt:'High altitude photograph of a cleared field in a forest near San Cristobal, Cuba, labeled MRBM Field Launch Site San Cristobal No. 1, 14 October 1962, with labels pointing to erector launcher equipment, eight missile trailers, equipment, tent areas and construction.',
+   intro:'<b>October 14, 1962 · U-2, about 13 miles up.</b> Major Richard Heyser flew a U-2 spy plane over western Cuba. On October 15 the photo interpreters in Washington found missile equipment in these frames, and on the morning of October 16 Kennedy saw them. Press a marker.',
+   hots:[[27,74,'Missile trailers','Long trailers for missiles. The interpreters measured them and matched them to Soviet medium range missiles they knew from Moscow parade photographs and from secret Soviet manuals passed to the West by a spy, Colonel Oleg Penkovsky.'],
+    [22,71,'Erector launcher','An erector lifts a missile off its trailer and stands it up on a launch stand. Finding erectors meant this site was built to fire missiles, not just to store them.'],
+    [35,54,'Erector launcher','A second set of launch equipment. Each of these sites was laid out for four launchers.'],
+    [54,62,'Equipment','Vehicles and equipment parked under the trees. Interpreters counted every vehicle and compared each day\'s photographs to see what had moved.'],
+    [76,65,'Tent areas','Tents for the Soviet missile crews. The Soviets moved more than 40,000 soldiers to Cuba in secret. The operation was named Anadyr, after a river in Siberia, and some troops were given winter gear so no one would guess where they were going.'],
+    [95,81,'Construction','Fresh clearing and roadwork. On October 14 the site was still being built. Each new set of photographs in the days that followed showed more of it finished.']]},
+  {src:'cuba-oct23.webp',w:2200,h:1857,alt:'Low level reconnaissance photograph of the Guanajay missile site in Cuba under construction, labeled with a nuclear storage bunker, launch pads, a control building, protected vehicle positions, prefabricated construction materials and concrete batch plants.',
+   intro:'<b>October 23, 1962 · low level, Guanajay.</b> Navy and Air Force jets now raced over the sites at treetop height, too fast for gunners to aim. This site was built for intermediate range missiles that could reach almost every American city. Those missiles never arrived: the ships carrying them turned back at the quarantine. Press a marker.',
+   hots:[[44,44,'Nuclear storage bunker','A concrete bunker built to hold nuclear warheads. The interpreters watched these buildings more closely than anything else.'],
+    [16,59,'Launch pad','A permanent concrete launch pad. Medium range missiles could fire from a field, but these bigger intermediate range missiles needed pads like this one.'],
+    [41,86,'Launch pad','A second launch pad. Each intermediate range site was planned with four.'],
+    [34,67,'Control building','The bunker where the crew would control a launch.'],
+    [31,80,'Protected vehicle positions','Earth walls around parking spaces protect vehicles from bombs.'],
+    [71,28,'Construction materials','Prefabricated building parts shipped from the Soviet Union.'],
+    [70,16,'Batch plants','Concrete mixing plants. Crews were pouring concrete as fast as they could.']]},
+  {src:'cuba-oct25.webp',w:2200,h:1857,alt:'Low level reconnaissance photograph of a missile site at San Cristobal, Cuba, labeled with missile shelter tents, missile transporters, a tracked prime mover, a firing table, an erector and a hardstand for the erector.',
+   intro:'<b>October 25, 1962 · low level, San Cristobal.</b> By now the missiles sat under canvas shelters, and Soviet crews worked day and night. American intelligence soon concluded that most of the medium range launchers in Cuba could fire. Press a marker.',
+   hots:[[65,60,'Missile shelter tents','Canvas shelters hide the missiles on their trailers from cameras and weather.'],
+    [35,82,'Missile transporters','The long trailers that carry the missiles.'],
+    [92,33,'Tracked prime mover','A tracked tractor that tows heavy equipment across soft ground.'],
+    [48,13,'Firing table','The stand a missile sits on when it is fired.'],
+    [12,5,'Erector','The machine that raises a missile from its trailer onto the firing table.'],
+    [36,7,'Hardstand for erector','A hard surface so the heavy erector does not sink into the ground.']]}],
+ cur:0,sel:-1,fx:null
+};
+(function(){
+ var img=$('#ltImg'),hots=$('#ltHots'),note=$('#ltNote');if(!img)return;
+ var base='/storyhub/ush9/hold-the-line/assets/';
+ function show(i){
+  var p=LT.photos[i];LT.cur=i;LT.sel=-1;
+  if(img.getAttribute('src')!==base+p.src){img.setAttribute('width',p.w);img.setAttribute('height',p.h);img.src=base+p.src;img.alt=p.alt}
+  hots.innerHTML=p.hots.map(function(h,k){return '<button type="button" class="hot" style="left:'+h[0]+'%;top:'+h[1]+'%" aria-pressed="false" data-h="'+k+'" aria-label="'+h[2]+'"><span>'+(k+1)+'</span></button>'}).join('');
+  note.innerHTML=p.intro;
+  if(LT.fx)LT.fx.reset();
+ }
+ hots.addEventListener('click',function(e){
+  var b=e.target.closest('.hot');if(!b)return;var k=+b.getAttribute('data-h'),h=LT.photos[LT.cur].hots[k];
+  LT.sel=k;$$('.hot',hots).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+  note.innerHTML='<b>'+(k+1)+' · '+h[2]+'</b> '+h[3];
+  if(LT.fx)LT.fx.aim(k,true);
+ });
+ $$('#ltDesk .lt-tabs .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);show(+b.getAttribute('data-p'))})});
+ show(0);
+})();
+
+/* ---------------- 09 · how far (range rings) */
+var RG={"W":760,"H":600,"land":"M339,0L347,3L348,13L350,22L359,21L371,26L377,31L382,37L390,40L397,45L408,46L415,47L414,57L417,68L422,81L433,91L439,87L442,76L437,58L432,52L443,46L450,38L453,30L452,22L447,13L438,5L441,0L503,0L503,0L507,5L512,0L540,0L540,0L550,11L550,19L560,23L568,28L579,28L585,31L591,39L596,39L600,43L605,55L602,61L598,66L587,73L581,84L569,88L553,89L542,91L534,93L530,102L521,108L512,125L505,136L511,133L521,117L536,105L547,103L555,107L549,116L554,127L558,135L570,139L583,135L587,121L590,129L596,132L588,141L572,151L565,157L557,167L551,167L549,157L561,146L548,148L539,151L533,145L530,130L526,127L521,130L518,127L514,137L513,146L510,151L507,153L505,154L504,157L489,158L477,159L473,162L465,170L464,171L462,176L454,176L446,177L442,178L444,181L445,184L445,185L434,191L425,193L415,199L413,199L410,197L409,196L409,195L411,191L415,184L417,178L416,168L414,158L405,152L407,150L405,149L403,149L402,147L401,145L400,146L397,145L398,144L396,143L395,140L389,136L383,132L376,128L369,123L361,126L359,126L350,122L343,123L336,119L328,117L323,116L321,113L320,107L318,107L317,111L302,109L276,105L250,100L228,96L206,90L184,84L162,77L155,75L134,67L114,59L114,59L113,59L105,42L103,35L94,25L96,14L100,8L96,0L339,0ZM609,64L608,72L606,83L610,78L615,79L614,84L621,85L624,81L632,83L633,91L637,88L640,94L645,100L646,111L642,112L637,111L635,102L633,101L627,113L622,114L626,107L618,106L610,109L595,112L593,109L597,104L592,102L597,94L599,74L601,67L606,61L609,61ZM106,62L102,62L93,52L93,48L89,41L90,37L84,32L85,25L87,23L93,29L96,32L101,36L102,41L102,48L107,55ZM549,95L552,93L562,94L571,97L571,99L568,100L557,99ZM560,126L564,131L570,131L577,130L574,135L572,136L561,133L558,130ZM530,443L531,449L531,454L528,456L531,459L531,462L524,461L519,462L513,461L508,464L502,460L502,457L512,458L521,458L524,455L519,451L519,446L512,445L514,442L521,442ZM531,462L531,459L528,456L531,454L531,449L530,443L531,441L540,440L546,443L549,442L551,446L557,445L557,449L562,449L567,453L564,458L558,456L553,456L550,456L548,458L544,459L542,457L539,459L535,467L532,465ZM451,367L455,366L462,366L462,369L451,371ZM463,364L471,368L469,377L467,375L467,369L463,365ZM459,384L462,385L466,394L467,401L464,401L461,395L457,392ZM88,259L99,261L111,263L109,265L122,274L141,287L160,291L167,292L168,288L185,291L187,295L192,300L196,306L198,312L200,319L204,323L212,328L219,320L227,321L233,326L237,335L240,342L245,349L246,357L248,363L256,367L263,370L266,371L262,380L259,388L257,403L255,409L256,415L259,421L260,430L266,439L268,446L272,452L283,456L287,461L297,458L305,457L313,456L320,454L327,450L330,444L331,434L333,431L341,428L352,426L361,427L367,426L370,429L369,434L364,441L361,447L363,449L361,454L358,463L355,460L353,460L351,460L347,467L345,465L344,466L344,468L334,467L324,467L324,473L319,473L323,477L326,480L328,482L329,483L329,487L315,486L309,495L311,497L309,500L309,503L297,490L292,486L283,482L277,483L268,486L262,487L255,483L247,480L237,474L229,472L218,465L209,459L207,455L201,454L190,449L187,443L176,435L172,427L170,421L174,420L173,417L176,414L177,410L174,405L174,400L171,394L164,381L155,370L152,362L144,356L143,353L146,346L141,342L136,336L136,327L131,325L126,318L123,311L123,308L120,298L119,288L121,284L115,278L112,277L107,273L104,277L104,283L103,292L105,297L110,307L111,310L112,311L113,315L115,316L115,323L117,327L118,332L123,339L124,350L126,356L128,362L127,368L132,369L135,375L138,381L137,383L132,386L130,386L129,378L123,371L117,364L113,360L115,351L115,345L111,340L105,333L103,335L102,331L96,327L92,319L93,318L97,320L102,316L103,311L98,301L93,297L92,289L90,280L89,270ZM666,600L666,600L664,597L670,596L673,598L672,600L666,600ZM474,600L473,594L468,588L469,582L473,583L475,580L472,573L474,571L480,571L488,563L492,562L492,558L494,548L500,543L507,542L508,540L517,540L525,534L530,531L535,526L539,526L542,529L540,533L533,535L530,541L526,545L523,549L522,557L519,564L525,564L527,569L529,572L530,576L529,581L530,583L532,584L535,588L550,586L556,587L565,596L570,594L578,594L584,592L588,594L587,600L474,600ZM474,571L472,573L475,580L473,583L469,582L468,588L464,585L462,579L464,575L462,575L459,571L454,568L449,569L447,573L442,576L440,576L438,579L444,585L441,586L439,588L434,588L432,582L430,584L427,583L424,578L420,578L417,576L412,576L412,579L410,577L411,575L412,573L411,571L413,569L411,568L411,563L415,562L419,566L419,568L423,569L424,568L428,571L433,570L438,567L445,565L448,561L455,562L454,563L461,563L466,565L469,568ZM415,562L411,563L411,568L413,569L411,571L412,573L411,575L410,577L404,575L402,572L403,570L403,568L400,565L395,563L391,561L391,558L388,556L388,559L386,562L384,559L380,558L379,555L379,552L380,548L377,547L380,545L381,543L389,546L391,545L395,546L397,548L400,549L403,547L405,553L410,557ZM403,547L400,549L397,548L395,546L391,545L389,546L381,543L380,545L376,541L371,536L368,532L364,529L358,524L360,522L361,524L362,523L366,522L367,520L369,520L369,514L371,514L373,514L376,511L379,514L380,512L382,511L386,508L386,505L387,506L389,503L390,503L392,504L394,505L397,503L399,503L403,502L405,500L408,501L407,502L407,504L408,508L405,512L404,517L404,522L404,525L405,530L403,531L402,536L403,539L400,542L401,545ZM408,501L405,500L403,502L399,503L397,503L394,505L392,504L390,503L389,503L387,506L386,505L386,508L382,511L380,512L379,514L376,511L373,514L371,514L369,514L369,520L367,520L366,522L362,523L360,519L357,518L358,514L356,512L354,511L349,513L349,511L346,509L343,507L340,506L343,503L342,501L343,499L348,496L353,491L354,492L357,490L360,490L361,491L362,490L367,492L372,491L376,490L377,489L381,490L383,490L386,490L388,489L393,491L395,491L398,493L402,496L406,498ZM340,506L343,507L346,509L349,511L349,513L354,511L356,512L358,514L357,518L356,521L349,520L345,519L341,517L335,516L332,513L332,512L336,509L338,508L338,506ZM309,503L309,500L311,497L309,495L315,486L329,487L329,483L328,482L326,480L323,477L319,473L324,473L324,467L334,467L344,468L343,477L342,489L345,489L349,492L350,490L353,491L348,496L343,499L342,501L343,503L340,506L338,506L338,508L336,509L332,512L332,513L326,511L319,510L314,508ZM344,468L344,466L345,465L347,467L351,460L353,460L353,462L355,462L355,465L353,470L354,472L353,476L353,477L352,482L350,485L348,486L345,489L342,489L343,477ZM587,600L588,594L584,592L578,594L570,594L565,596L556,587L550,586L535,588L532,584L530,583L529,581L530,576L529,572L527,569L525,564L519,564L522,557L523,549L526,545L530,541L533,535L540,533L540,535L533,537L537,542L537,548L533,555L537,564L542,563L544,554L541,551L539,542L553,536L551,531L555,527L559,535L567,535L575,540L576,544L586,543L597,541L604,546L613,546L619,542L619,539L632,537L646,535L637,540L641,545L650,544L659,549L662,558L667,557L672,559L664,567L663,571L667,575L665,578L658,580L659,586L656,589L664,597L664,597L666,600L666,600L587,600ZM672,600L673,598L670,596L664,597L656,589L659,586L658,580L665,578L667,575L663,571L664,567L672,559L680,562L687,569L688,575L693,575L699,579L704,583L703,593L697,597L697,600L672,600ZM697,600L697,597L703,593L704,583L718,583L719,581L728,579L740,580L736,591L737,599L738,600L697,600ZM738,600L737,599L736,591L740,580L744,581L753,582L760,586L760,600ZM589,451L595,452L597,454L594,457L586,458L580,459L579,454L580,452ZM468,460L476,461L481,463L483,466L476,467L472,469L466,467L460,463L461,461L466,460ZM418,408L427,409L435,409L445,413L449,417L459,415L462,418L472,424L478,429L482,429L488,431L487,434L495,434L504,438L502,441L495,443L488,444L481,443L466,445L473,438L468,436L461,435L458,432L455,425L449,426L439,423L436,421L422,419L419,417L423,414L412,414L405,420L401,420L399,423L394,424L389,423L395,419L397,415L402,413L407,410L415,409ZM648,534L654,532L657,532L657,541L648,543L646,542L649,539Z","cuba":"M418,408L427,409L435,409L445,413L449,417L459,415L462,418L472,424L478,429L482,429L488,431L487,434L495,434L504,438L502,441L495,443L488,444L481,443L466,445L473,438L468,436L461,435L458,432L455,425L449,426L439,423L436,421L422,419L419,417L423,414L412,414L405,420L401,420L399,423L394,424L389,423L395,419L397,415L402,413L407,410L415,409Z","states":"M362,274L386,275L389,299L392,305L391,320L365,319L366,327L357,326L357,309L363,275ZM111,263L113,255L121,247L119,237L121,224L128,225L131,216L175,227L160,291L140,287L109,265ZM187,181L229,190L246,193L244,205L237,239L229,237L175,227ZM391,320L392,323L418,325L425,323L427,333L434,347L439,365L439,379L430,386L428,380L412,355L413,344L404,332L398,330L390,336L382,328L366,327L365,319ZM386,275L398,275L409,275L407,278L425,297L430,308L425,323L418,325L392,323L391,320L392,305L389,299ZM371,198L377,198L395,199L394,228L384,240L365,242L370,232ZM244,205L302,212L307,223L304,247L237,239ZM514,178L511,175L507,153L513,146L514,136L519,127L530,130L533,146L541,155L516,172ZM493,184L499,183L513,180L517,192L512,196L511,194L511,194L506,191L491,192ZM301,109L317,111L327,118L333,117L343,123L359,126L351,129L338,139L330,151L330,161L341,172L341,176L298,172L301,144ZM476,220L476,220L477,218L483,214L478,208L482,200L488,207L488,208L486,210L489,218L482,225L476,221ZM422,257L476,255L469,263L476,262L477,266L468,274L471,278L461,280L458,287L452,287L441,276L431,277L428,273L409,275L398,275L398,272L417,262ZM250,100L301,109L301,144L242,135ZM229,237L237,239L304,247L304,253L304,265L302,285L295,281L277,281L251,269L255,247L228,243ZM431,196L438,192L438,195L476,193L482,200L478,208L483,214L477,218L474,219L441,221L432,221L432,211ZM239,145L242,135L301,144L298,172L296,183L290,178L280,175L234,168ZM228,243L255,247L251,269L277,281L295,281L302,285L306,286L305,292L304,304L308,314L304,330L294,333L276,343L273,342L266,354L264,371L247,362L245,350L238,340L236,330L229,321L218,320L212,328L199,318L197,305L185,290L184,288L218,294ZM239,145L234,168L229,190L187,181L170,177L173,166L182,139L183,133ZM491,192L506,191L506,199L491,204ZM299,205L334,208L337,211L336,219L347,229L344,236L351,243L354,251L351,256L351,256L350,256L348,262L345,256L304,253L304,247L307,223L302,212ZM414,236L429,221L432,211L432,221L441,221L441,227L453,221L457,225L440,235L435,246L422,250L420,246ZM337,211L341,200L347,198L345,188L369,189L371,198L370,232L365,242L354,251L351,243L344,236L347,229L336,219ZM175,227L229,237L228,243L218,294L184,288L185,290L169,287L168,292L160,291ZM304,253L345,256L348,262L342,273L334,284L332,295L305,292L306,286L302,285L304,265ZM67,132L100,144L100,144L87,178L100,201L119,237L121,247L113,255L111,263L88,259L87,249L80,238L65,228L66,220L59,191L63,182L56,167L59,157L57,151L66,138ZM476,220L476,221ZM474,219L477,218L476,220L481,233L476,234ZM463,229L463,231ZM298,172L341,176L345,188L347,198L341,200L337,211L334,208L299,205L296,183ZM354,251L365,242L384,240L394,228L414,236L420,246L404,257L366,255L351,256ZM351,256L350,256ZM473,240L473,240ZM441,221L474,219L476,234L481,233L480,238L476,239L463,232L463,231L463,229L457,225L453,221L441,227ZM332,295L334,284L342,273L362,274L363,275L357,309L357,326L346,328L345,318L326,317L334,302ZM162,77L250,100L242,135L239,145L183,133L182,139L166,135L163,118L159,116L164,108L157,95L157,88ZM504,157L507,153L511,175L514,178L513,180L499,183L499,174ZM488,208L486,210ZM438,192L445,186L443,181L461,180L467,177L466,169L477,159L489,158L493,184L491,192L491,204L505,203L495,208L488,207L482,200L476,193L438,195ZM395,199L406,199L415,203L431,196L432,211L429,221L414,236L394,228ZM94,87L100,98L127,103L142,108L144,114L132,126L132,132L124,152L100,144L100,144L100,144L67,132L69,121L76,113L91,87ZM348,262L350,256L351,256L351,256L366,255L404,257L422,257L417,262L398,272L398,275L386,275L362,274L342,273ZM149,160L173,166L170,177L187,181L175,227L131,216ZM476,239L480,238ZM473,240L473,240ZM420,246L422,250L435,246L440,235L457,225L463,229L463,231L463,232L462,236L471,240L470,246L476,255L422,257L404,257ZM155,75L142,108L127,103L100,98L94,87L90,85L98,60L110,69L109,79L113,71L114,59ZM338,139L347,137L351,142L352,142L369,150L371,157L373,160L373,166L369,181L369,189L345,188L341,176L341,172L330,161L330,151ZM234,168L280,175L290,178L296,183L299,205L302,212L244,205L246,193L229,190ZM409,275L428,273L431,277L441,276L452,287L445,297L430,308L425,297L407,278ZM579,454L596,453L594,457L580,459ZM142,108L155,75L162,77L157,88L157,95L164,108L159,116L163,118L166,135L182,139L173,166L149,160L124,152L132,132L132,126L144,114ZM100,144L100,144L124,152L149,160L131,216L128,225L121,224L119,237L100,201L87,178ZM489,158L504,157L499,174L499,183L493,184ZM305,292L332,295L334,302L326,317L345,318L346,328L346,336L333,340L323,330L318,333L304,330L308,314L304,304ZM511,194L512,196ZM506,199L506,191L511,194Z","mich":"M377,198L383,190L381,176L383,165L395,157L396,153L406,158L408,169L402,176L411,172L415,184L406,199L395,199ZM351,142L370,133L369,139L375,144L395,141L406,151L389,150L378,152L373,160L371,157L369,150L352,142Z","mrbm":"M370,600L368,600L365,599L361,598L358,597L355,596L352,595L349,594L345,593L342,592L339,590L336,589L333,588L330,586L327,585L324,584L321,582L318,580L315,579L312,577L309,575L307,573L304,572L301,570L298,568L296,566L293,564L290,562L288,560L285,557L283,555L280,553L278,551L275,548L273,546L271,543L268,541L266,538L264,536L262,533L260,531L258,528L256,525L254,523L252,520L250,517L248,514L247,511L245,508L243,506L242,503L240,500L239,497L237,494L236,491L234,487L233,484L232,481L231,478L230,475L229,472L228,469L228,469L227,465L226,462L225,459L224,456L223,452L223,449L222,446L221,442L221,439L221,436L220,433L220,429L220,426L219,423L219,419L219,416L219,412L219,409L219,406L219,402L220,399L220,396L220,392L221,389L221,386L221,382L222,379L223,376L223,373L224,369L225,366L226,363L227,360L228,356L229,353L230,350L231,347L232,344L233,341L234,337L236,334L237,331L239,328L240,325L242,322L243,319L245,316L247,314L248,311L250,308L252,305L254,302L256,300L258,297L260,294L262,292L264,289L266,287L268,284L271,282L273,279L275,277L278,274L280,272L283,270L285,268L288,265L290,263L293,261L296,259L298,257L301,255L304,253L307,251L309,250L312,248L315,246L318,245L321,243L324,241L327,240L330,239L333,237L336,236L339,234L342,233L345,232L349,231L352,230L355,229L358,228L361,227L365,226L368,225L371,225L375,224L378,223L381,223L384,222L388,222L391,222L394,221L398,221L401,221L404,221L408,221L411,221L414,221L418,221L421,221L425,221L428,221L431,222L435,222L438,222L441,223L444,223L448,224L451,225L454,225L458,226L461,227L464,228L467,229L470,230L474,231L477,232L480,233L483,235L486,236L489,237L492,239L495,240L498,241L501,243L504,245L507,246L510,248L513,250L516,252L518,253L521,255L524,257L527,259L529,261L532,263L535,265L537,268L540,270L542,272L544,274L547,277L549,279L552,282L554,284L556,287L558,289L560,292L562,294L564,297L566,300L568,302L570,305L572,308L574,311L576,314L577,317L579,319L581,322L582,325L584,328L585,331L586,334L588,338L589,341L590,344L592,347L593,350L594,353L595,356L596,360L597,363L597,366L598,369L599,373L600,376L600,379L601,383L601,386L602,389L602,392L602,396L603,399L603,402L603,406L603,409L603,413L603,416L603,419L603,423L603,426L602,429L602,433L602,436L601,439L601,443L600,446L600,449L599,452L598,456L597,459L597,462L596,465L595,469L594,472L593,475L591,478L590,481L589,484L588,488L586,491L585,494L584,497L582,500L581,503L579,506L577,509L576,511L574,514L572,517L570,520L568,523L566,525L564,528L562,531L560,533L558,536L556,538L554,541L551,543L549,546L547,548L544,551L542,553L540,555L537,557L534,560L532,562L529,564L527,566L524,568L521,570L518,572L516,574L513,575L510,577L507,579L504,580L501,582L498,584L495,585L492,587L489,588L486,589L483,591L480,592L477,593L474,594L470,595L467,596L464,597L461,598L458,599L454,600L452,600L370,600Z","irbm":"M42,600L41,598L38,592L35,585L32,579L29,572L26,565L24,558L21,552L19,545L17,538L14,531L12,524L10,517L9,510L7,503L6,496L4,489L3,482L2,475L1,468L0,462L0,363L0,363L0,359L1,352L3,345L4,338L5,331L7,324L8,317L10,310L12,303L14,296L16,289L18,282L20,275L23,268L25,262L28,255L31,248L34,242L37,235L40,229L43,222L47,216L50,210L54,203L58,197L61,191L65,185L69,179L73,173L78,167L82,161L86,156L91,150L96,144L100,139L105,134L110,128L115,123L120,118L125,113L131,108L136,103L141,98L147,94L153,89L158,85L164,80L170,76L176,72L182,68L188,64L194,60L200,56L206,53L213,49L219,46L225,42L232,39L238,36L245,33L252,30L258,28L265,25L272,23L279,20L286,18L293,16L299,14L306,12L313,10L320,8L328,7L335,6L342,4L349,3L356,2L363,1L370,0L375,0L447,0L447,0L450,0L457,1L464,2L471,3L478,4L486,5L493,7L500,8L507,10L514,11L521,13L528,15L535,17L542,20L548,22L555,24L562,27L569,30L575,32L582,35L588,38L595,41L601,45L608,48L614,52L620,55L627,59L633,63L639,67L645,71L651,75L657,79L662,83L668,88L674,92L679,97L685,102L690,107L695,111L701,116L706,122L711,127L716,132L721,137L725,143L730,148L735,154L739,160L743,165L748,171L752,177L756,183L760,189L760,190L760,600Z","site":[411,413],"graticule":"M0,157L8,141L40,79L76,19L88,0M0,497L13,432L28,366L46,301L66,237L89,174L114,111L142,49L167,0M101,600L102,585L110,519L119,454L130,390L143,325L157,261L174,198L192,135L212,72L234,10L238,0M217,600L221,534L233,406L250,278L272,151L298,25L304,0M330,600L332,541L337,414L344,287L353,160L364,33L367,0M444,600L441,416L435,161L429,0M558,600L555,538L546,410L533,283L517,156L497,29L491,0M673,600L672,591L666,526L658,462L649,397L638,333L626,269L612,206L597,142L580,80L562,17L556,0M760,417L752,377L736,312L718,248L698,185L676,122L651,60L625,0M760,112L751,94L719,33L700,0M0,514L25,519L52,524L80,529L108,534L136,538L164,542L192,545L219,548L247,550L275,553L303,554L331,556L359,556L388,557L416,557L444,557L472,556L500,555L528,554L556,552L584,550L612,547L640,544L667,541L695,537L723,532L751,528L760,526M0,390L21,395L47,402L73,408L99,413L125,418L151,423L177,427L203,431L230,434L256,437L283,439L309,441L336,442L362,443L389,444L415,444L442,444L468,443L495,442L521,440L548,438L574,436L601,433L627,430L653,426L680,422L706,417L732,412L758,406L760,406M0,262L6,265L29,272L52,280L76,287L100,293L123,299L147,304L171,309L195,313L220,317L244,320L268,323L293,326L317,328L341,329L366,330L390,331L415,331L440,331L464,330L489,329L513,327L537,325L562,322L586,319L610,316L635,312L659,307L683,302L707,297L730,291L754,284L760,283M0,129L11,134L31,143L51,151L71,159L92,167L112,173L133,180L154,186L175,191L197,196L218,200L240,204L261,207L283,210L305,213L327,215L349,216L371,217L393,218L415,218L437,218L459,217L480,216L502,214L524,212L546,209L568,206L589,203L611,199L632,194L654,189L675,184L696,178L716,171L737,164L758,157L760,156M28,0L40,7L55,17L72,26L88,34L105,42L122,49L139,56L156,63L174,69L192,74L210,79L228,84L246,88L264,92L283,95L301,98L320,100L339,102L358,103L376,104L395,105L414,105L433,105L452,104L471,103L489,101L508,99L527,97L545,94L564,90L582,87L600,82L618,78L636,72L654,67L672,61L689,54L706,47L723,39L739,31L756,23L760,20","cities":[{"n":"Washington","xy":[463,229],"nm":1012,"mi":1160},{"n":"New York","xy":[488,207],"nm":1166,"mi":1340},{"n":"Detroit","xy":[410,192],"nm":1173,"mi":1350},{"n":"Lansing","xy":[397,187],"nm":1199,"mi":1380},{"n":"Chicago","xy":[371,196],"nm":1170,"mi":1350},{"n":"Atlanta","xy":[397,289],"nm":662,"mi":760},{"n":"Dallas","xy":[279,293],"nm":949,"mi":1090},{"n":"Miami","xy":[439,379],"nm":231,"mi":270},{"n":"Cape Canaveral","xy":[434,349],"nm":358,"mi":410},{"n":"Mexico City","xy":[238,441],"nm":931,"mi":1070},{"n":"Panama Canal","xy":[447,567],"nm":844,"mi":970},{"n":"Denver","xy":[218,203],"nm":1515,"mi":1740},{"n":"Los Angeles","xy":[83,239],"nm":1973,"mi":2270},{"n":"Seattle","xy":[110,76],"nm":2401,"mi":2760},{"n":"Minneapolis","xy":[326,158],"nm":1426,"mi":1640},{"n":"Boston","xy":[512,186],"nm":1315,"mi":1510},{"n":"Oscoda","xy":[407,168],"nm":1298,"mi":1490}]};
+(function(){
+ var rm=$('#rangeMap');if(!rm)return;
+ var LBL={Washington:[8,4],'New York':[8,-2],Detroit:[-8,14,1],Chicago:[-8,-4,1],Atlanta:[-8,4,1],Dallas:[-8,4,1],Miami:[8,4],'Cape Canaveral':[8,4],'Mexico City':[-8,4,1],'Panama Canal':[8,4],Denver:[-8,4,1],'Los Angeles':[8,-6],Seattle:[8,4],Minneapolis:[-8,-4,1],Boston:[8,4]};
+ var h='<svg viewBox="0 0 '+RG.W+' '+RG.H+'" role="img" aria-label="Map of North America centered on western Cuba with missile range rings"><path class="grat" d="'+RG.graticule+'"/><path class="land" d="'+RG.land+'"/><path class="st" d="'+RG.states+'"/><path class="mi" d="'+RG.mich+'"/><path class="cu" d="'+RG.cuba+'"/>'+
+  '<path id="ringI" class="ring i" d="'+RG.irbm+'"/><path id="ringM" class="ring" d="'+RG.mrbm+'"/>';
+ RG.cities.forEach(function(c,i){var l=LBL[c.n];h+='<circle class="city" data-c="'+i+'" cx="'+c.xy[0]+'" cy="'+c.xy[1]+'" r="'+(c.n==='Detroit'?4.5:3)+'"/>';
+  if(l)h+='<text class="'+(c.n==='Detroit'?'det':'cl')+'" data-c="'+i+'" x="'+(c.xy[0]+l[0])+'" y="'+(c.xy[1]+l[1])+'"'+(l[2]?' text-anchor="end"':'')+'>'+c.n+'</text>'});
+ h+='<path d="M'+RG.site[0]+','+(RG.site[1]-7)+'l2,5 5,0 -4,3 2,5 -5,-3 -5,3 2,-5 -4,-3 5,0z" fill="#ff6a55" stroke="#000" stroke-width=".8"/><text class="cl in" x="'+(RG.site[0]+10)+'" y="'+(RG.site[1]+20)+'">Missile sites, western Cuba</text></svg>';
+ rm.innerHTML=h;
+ var m=$('#rgM'),iC=$('#rgI'),rM=$('#ringM'),rI=$('#ringI'),cap=$('#rangeCap');
+ function show(){
+  var lim=iC.checked?2200:(m.checked?1020:0);
+  rM.classList.toggle('off',!m.checked);rI.classList.toggle('off',!iC.checked);
+  $$('[data-c]',rm).forEach(function(el){var c=RG.cities[+el.getAttribute('data-c')],inn=c.nm<=lim;el.classList.toggle('in',inn)});
+  var inside=RG.cities.filter(function(c){return c.nm<=lim}).sort(function(a,b){return a.nm-b.nm});
+  var det=RG.cities.filter(function(c){return c.n==='Detroit'})[0];
+  var t=lim?'<b>In range ('+inside.length+' of '+RG.cities.length+' places on the map):</b> '+inside.map(function(c){return c.n}).join(', ')+'.':'<b>Turn on a ring</b> to see which places were in range.';
+  t+='<br><br><b>Detroit</b> is '+fmt(det.nm)+' nautical miles from the sites, about '+fmt(det.mi)+' ordinary miles: just outside the medium range ring, well inside the intermediate range ring. Washington, at '+fmt(RG.cities[0].nm)+' nautical miles, was inside both.';
+  if(iC.checked)t+=' The intermediate range missiles never reached Cuba. The ships carrying them turned back at the quarantine.';
+  cap.innerHTML=t;
+ }
+ m.addEventListener('change',show);iC.addEventListener('change',show);show();
+})();
+
+/* ---------------- 10 · thirteen days (ExComm console) */
+var CX={step:0,picks:[],tension:[.25,.6,1,0],steps:[
+ {date:'Tuesday, October 16, 1962',defcon:'DEFCON 5',title:'Missiles in Cuba',
+  sit:'At about 8:45 in the morning, the national security adviser, McGeorge Bundy, brings the president the news: U-2 photographs show Soviet medium range missiles being set up in Cuba, about 90 miles from Florida. Before noon the ExComm meets for the first time and studies the pictures.',
+  ask:'What do you recommend?',
+  opts:[['Air strike','Bomb the missile sites before they can be made ready to fire.'],['Invasion','Air strikes, then send in troops and remove Castro.'],['Blockade','Use the Navy to stop more weapons from reaching Cuba, and demand that the missiles leave.'],['Diplomacy','Quietly tell Khrushchev we know, and negotiate before doing anything else.']],
+  res:'The Joint Chiefs of Staff pushed for air strikes and an invasion. When Kennedy asked, the Air Force could not promise to destroy every missile. After six days of secret arguments he chose a naval blockade, called a "quarantine" because a blockade is an act of war. He told the country on television on October 22.',
+  unk:'There were more than 40,000 Soviet troops in Cuba. American intelligence estimated about 10,000. They also had about 100 short range nuclear weapons, meant to be used against an invasion force.'},
+ {date:'Wednesday, October 24, 1962',defcon:'DEFCON 2 · SAC',hot:1,title:'The quarantine line',
+  sit:'The quarantine starts at 10 in the morning. Soviet ships are steaming toward the line of American warships. For the first time in its history, the Strategic Air Command goes to DEFCON 2, one step from nuclear war. Bombers loaded with nuclear weapons circle in the air around the clock.',
+  ask:'A Soviet ship is approaching the line. What do you order?',
+  opts:[['Board it','Stop the ship and search it, by force if it will not stop.'],['Warning shot','Fire across its bow to show we mean it.'],['Let it pass','Let it through for now, watch it and buy time.']],
+  res:'That morning most of the Soviet ships stopped or turned around. Secretary of State Dean Rusk told a colleague, "We\'re eyeball to eyeball, and I think the other fellow just blinked." Kennedy let a tanker pass after it said it carried only oil. On October 26 sailors boarded a freighter chartered by the Soviets, found no weapons and let it go.',
+  unk:'Four Soviet submarines were near the quarantine line. Each one carried a torpedo with a nuclear warhead. The U.S. Navy did not know it.'},
+ {date:'Saturday, October 27, 1962',defcon:'DEFCON 2 · SAC',hot:2,title:'Black Saturday',
+  sit:'Friday night a long letter from Khrushchev offered to remove the missiles if the United States promised never to invade Cuba. Saturday morning Moscow radio read a second letter with a new demand: take the American Jupiter missiles out of Turkey. Then a Soviet missile shot down a U-2 over Cuba and killed its pilot, Major Rudolf Anderson Jr.',
+  ask:'What do you recommend?',
+  opts:[['Strike back','Bomb the antiaircraft site that shot down the U-2.'],['Answer the first letter','Accept the Friday offer, promise not to invade and say nothing in public about Turkey.'],['Make the trade','Agree in public to remove the missiles from Turkey.']],
+  res:'Kennedy held off on striking back, though his advisers expected an attack on Cuba within days. He answered the first letter in public. That night his brother Robert Kennedy met the Soviet ambassador, Anatoly Dobrynin, and told him privately that the Jupiters in Turkey would be gone within a few months, as long as the Soviets never revealed the promise. It stayed secret for years.',
+  unk:'The same day the Navy dropped practice depth charges to force a Soviet submarine, B-59, to come up. Out of contact with Moscow, its captain, by a crew member\'s later account, ordered the nuclear torpedo readied. Vasily Arkhipov, a senior officer on board, talked him out of it. Also that day a lost U-2 strayed over the Soviet Union, and American fighters carrying nuclear missiles took off to protect it.'},
+ {date:'Sunday, October 28, 1962',defcon:'DEFCON 2 · SAC',title:'Moscow radio',
+  sit:'At 9 in the morning, Washington time, Radio Moscow reads Khrushchev\'s answer: the Soviet Union will take its missiles apart and ship them home.',
+  ask:'',opts:[],
+  res:'In November the missiles left Cuba on the decks of Soviet ships, uncovered so American planes could count them. Castro, who had not been asked, was furious. Kennedy ended the quarantine on November 20, and the last Jupiter missiles left Turkey in April 1963. Strategic Air Command stayed at DEFCON 2 until the middle of November.',
+  unk:'The short range nuclear weapons were still in Cuba. Castro wanted to keep them. Moscow took them all home before the end of 1962.'}]};
+(function(){
+ var box=$('#console');if(!box)return;
+ function render(focus){
+  var i=CX.step,s=CX.steps[i],p=CX.picks[i],done=!s.opts.length||p!=null;
+  var h='<div class="dl"><span>ExComm · The White House</span><span>'+s.date+'</span><span class="defcon'+(s.hot?' alarm':'')+'">'+s.defcon+'</span></div>'+
+   '<h4 tabindex="-1">'+s.title+'</h4><p>'+s.sit+'</p>';
+  if(s.opts.length){h+='<p><b>'+s.ask+'</b></p><div class="opts" role="group" aria-label="Your recommendation">'+s.opts.map(function(o,k){return '<button type="button" class="opt" data-o="'+k+'" aria-pressed="'+(p===k)+'"><b>'+o[0]+'</b>'+o[1]+'</button>'}).join('')+'</div>'}
+  if(done){h+='<div class="res"><p><b>What happened.</b> '+s.res+'</p></div><div class="res unknown"><b>What nobody in the room knew</b><p>'+s.unk+'</p></div>';
+   if(i===CX.steps.length-1){var mine=CX.steps.slice(0,3).map(function(t,k){return CX.picks[k]!=null?t.opts[CX.picks[k]][0]:'no choice'});h+='<p class="sum">Your recommendations: '+mine.join(' · ')+'. Kennedy\'s choices: Blockade · Let it pass · Answer the first letter, plus a secret promise about Turkey.</p>'}}
+  h+='<div class="nav"><button type="button" class="key" data-n="-1"'+(i?'':' disabled')+'>Back</button><span class="steps">Day '+(i+1)+' of '+CX.steps.length+'</span><button type="button" class="key" data-n="1"'+(i<CX.steps.length-1?'':' disabled')+'>Next day</button></div>';
+  box.innerHTML=h;box.className='console t'+i;
+  if(CRT)CRT.set(CX.tension[i],i===3);
+  if(focus){var t=$('h4',box);t.focus({preventScroll:true});var r=box.getBoundingClientRect();if(r.top<0)box.scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'})}
+ }
+ box.addEventListener('click',function(e){
+  var o=e.target.closest('.opt');if(o){CX.picks[CX.step]=+o.getAttribute('data-o');render(false);var res=$('.res',box);if(res&&res.getBoundingClientRect().bottom>innerHeight)res.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});return}
+  var n=e.target.closest('[data-n]');if(n&&!n.disabled){CX.step=Math.max(0,Math.min(CX.steps.length-1,CX.step+(+n.getAttribute('data-n'))));render(true)}
+ });
+ CX.render=render;
+})();
+
+/* ================================================================ HTML in canvas
+   Three effects draw the page's own live HTML into a canvas with drawElementImage:
+   the radar sweep over the title, the interpreter's loupe on the light table, and
+   the signal loss on the ExComm console. Where the browser cannot do this (anything
+   before Chrome 157, Firefox, Safari, or #flat in the address), the plain page stays
+   exactly as it is. */
+var HIC=(function(){try{if(/[#&](flat|fallback)\b/.test(location.hash))return false;var p=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;return !!p&&typeof p.drawElementImage==='function'&&typeof HTMLCanvasElement.prototype.requestPaint==='function'}catch(e){return false}})();
+function hic(el,o){
+ if(!HIC||!el)return null;
+ var home=el.parentNode,c=D.createElement('canvas'),ctx=null;
+ c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');c.className='hic'+(o.cls?' '+o.cls:'');
+ try{ctx=c.getContext('2d')}catch(e){}
+ if(!ctx)return null;
+ el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);if(o.fx)el.classList.add(o.fx);
+ var S={c:c,ctx:ctx,el:el,W:0,H:0,dpr:1,t:0,dt:0,changed:true,busy:false,dead:false,visible:true,kick:kick,undo:undo,paints:0};
+ var t0=performance.now(),last=t0,armed=false,errs=0,rq=0;
+ function layout(){
+  rq=0;if(S.dead)return;
+  var w=Math.max(1,Math.round(c.getBoundingClientRect().width||home.clientWidth));
+  if(w!==S.W)el.style.width=w+'px';
+  var h=Math.max(1,el.offsetHeight),d=Math.min(o.maxDpr||2,window.devicePixelRatio||1);
+  if(w!==S.W||h!==S.H||d!==S.dpr){S.W=w;S.H=h;S.dpr=d;c.style.height=h+'px';c.width=Math.round(w*d);c.height=Math.round(h*d);S.changed=true}
+  kick();
+ }
+ function later(){if(!rq)rq=requestAnimationFrame(layout)}
+ function kick(){if(!S.dead&&S.visible)try{c.requestPaint()}catch(e){}}
+ c.addEventListener('paint',function(ev){
+  if(S.dead)return;
+  var now=performance.now();S.dt=Math.min(.1,(now-last)/1000);last=now;S.t=(now-t0)/1000;
+  if(!ev.changedElements||ev.changedElements.length)S.changed=true;
+  try{
+   ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.shadowBlur=0;ctx.clearRect(0,0,c.width,c.height);
+   ctx.setTransform(S.dpr,0,0,S.dpr,0,0);
+   o.draw(S);S.changed=false;S.paints++;errs=0;
+  }catch(e){
+   if(++errs>3){undo(e);return}
+   try{ctx.setTransform(S.dpr,0,0,S.dpr,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.drawElementImage(el,0,0,S.W,S.H)}catch(e2){}
+   S.changed=true;kick();return;
+  }
+  if(S.busy&&S.visible)kick();
+ });
+ function undo(why){
+  if(S.dead)return;S.dead=true;
+  try{console.info('[hold-the-line] plain version:',String(why&&why.message||why))}catch(e){}
+  if(o.fx)el.classList.remove(o.fx);el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(o.off)o.off(S);
+ }
+ function arm(){if(armed)return;armed=true;setTimeout(function(){if(!S.paints)undo('no paint event')},3500)}
+ if('IntersectionObserver' in window)new IntersectionObserver(function(es){S.visible=es[es.length-1].isIntersecting;if(S.visible){arm();kick()}},{rootMargin:'80px 0px'}).observe(c);else arm();
+ if('ResizeObserver' in window){var ro=new ResizeObserver(later);ro.observe(c);ro.observe(el)}
+ addEventListener('resize',later);
+ layout();
+ return S;
+}
+function off(w,h){var x=D.createElement('canvas');x.width=w;x.height=h;return x}
+
+/* ---- effect 1: radar sweep with phosphor persistence over the title */
+var HERO=null;
+(function(){
+ var st={glow:null,trail:null,w:0,h:0,a:null};
+ var BLIPS=[[.1,.06,'SEOUL · 1950'],[.86,.07,'BERLIN · 1961'],[.8,.95,'HAVANA · 1962'],[.18,.94,'GUATEMALA · 1954'],[.52,.035,'TEHRAN · 1953'],[.04,.5,''],[.96,.55,'']];
+ var TAU=Math.PI*2;
+ function scope(ctx,W,H,cx,cy,R){
+  var g=ctx.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,'rgba(47,158,99,.18)');g.addColorStop(.6,'rgba(47,158,99,.06)');g.addColorStop(1,'rgba(47,158,99,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  var step=Math.max(90,Math.min(W,H)*.27);
+  ctx.strokeStyle='rgba(114,245,168,.14)';ctx.lineWidth=1;
+  for(var k=1;k*step<R;k++){ctx.beginPath();ctx.arc(cx,cy,k*step,0,TAU);ctx.stroke()}
+  ctx.strokeStyle='rgba(114,245,168,.07)';ctx.beginPath();ctx.moveTo(cx-R,cy);ctx.lineTo(cx+R,cy);ctx.moveTo(cx,cy-R);ctx.lineTo(cx,cy+R);ctx.stroke();
+  ctx.strokeStyle='rgba(114,245,168,.22)';ctx.beginPath();
+  for(var a=0;a<360;a+=5){var r1=step*2,r2=r1+(a%30?5:11),t=a*Math.PI/180;ctx.moveTo(cx+Math.cos(t)*r1,cy+Math.sin(t)*r1);ctx.lineTo(cx+Math.cos(t)*r2,cy+Math.sin(t)*r2)}
+  ctx.stroke();
+ }
+ function fade(ctx,W,H){
+  ctx.globalCompositeOperation='destination-out';
+  var f=ctx.createLinearGradient(0,0,0,H);f.addColorStop(0,'rgba(0,0,0,1)');f.addColorStop(.14,'rgba(0,0,0,0)');f.addColorStop(.86,'rgba(0,0,0,0)');f.addColorStop(1,'rgba(0,0,0,1)');
+  ctx.fillStyle=f;ctx.fillRect(0,0,W,H);ctx.globalCompositeOperation='source-over';
+ }
+ function within(b,a,span){var d=(a-b)%TAU;if(d<0)d+=TAU;return d<=span}
+ function draw(S){
+  var ctx=S.ctx,W=S.W,H=S.H,d=S.dpr,cx=W/2,cy=H/2,R=Math.hypot(W,H)/2,cw=S.c.width,ch=S.c.height;
+  if(st.w!==cw||st.h!==ch){st.glow=off(cw,ch);st.trail=off(cw,ch);st.w=cw;st.h=ch;S.changed=true}
+  if(S.changed){
+   ctx.drawElementImage(S.el,0,0,W,H);
+   var g=st.glow.getContext('2d');g.globalCompositeOperation='source-over';g.clearRect(0,0,cw,ch);g.drawImage(S.c,0,0);g.globalCompositeOperation='multiply';g.fillStyle='#8dffc0';g.fillRect(0,0,cw,ch);g.globalCompositeOperation='destination-in';g.drawImage(S.c,0,0);g.globalCompositeOperation='source-over';
+   ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cw,ch);ctx.restore();
+  }
+  var a=reduce?-2.25:((S.t/7)%1)*TAU-Math.PI/2;
+  scope(ctx,W,H,cx,cy,R);
+  var wd=.85,cg=ctx.createConicGradient(a-wd,cx,cy);cg.addColorStop(0,'rgba(114,245,168,0)');cg.addColorStop(wd/TAU*.999,'rgba(114,245,168,.2)');cg.addColorStop(wd/TAU,'rgba(114,245,168,0)');cg.addColorStop(1,'rgba(114,245,168,0)');
+  ctx.fillStyle=cg;ctx.beginPath();ctx.moveTo(cx,cy);ctx.arc(cx,cy,R,a-wd,a);ctx.closePath();ctx.fill();
+  var ex=cx+Math.cos(a)*R,ey=cy+Math.sin(a)*R,lg=ctx.createLinearGradient(cx,cy,ex,ey);lg.addColorStop(0,'rgba(190,255,220,.95)');lg.addColorStop(1,'rgba(114,245,168,.15)');
+  ctx.strokeStyle=lg;ctx.lineWidth=1.6;ctx.shadowColor='rgba(114,245,168,.9)';ctx.shadowBlur=10;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(ex,ey);ctx.stroke();ctx.shadowBlur=0;
+  ctx.fillStyle='#b9ffd6';ctx.beginPath();ctx.arc(cx,cy,2.5,0,TAU);ctx.fill();
+  fade(ctx,W,H);
+  var labels=W>=700;
+  if(!reduce){
+   var tr=st.trail.getContext('2d');tr.setTransform(1,0,0,1,0,0);
+   tr.globalCompositeOperation='destination-out';tr.fillStyle='rgba(0,0,0,'+(1-Math.pow(.5,S.dt/1.15)).toFixed(4)+')';tr.fillRect(0,0,cw,ch);tr.globalCompositeOperation='source-over';
+   var prev=st.a==null?a-.05:st.a,span=a-prev;if(span<0)span+=TAU;if(span>.5)span=.5;st.a=a;
+   tr.setTransform(d,0,0,d,0,0);tr.save();tr.beginPath();tr.moveTo(cx,cy);tr.arc(cx,cy,R*1.05,a-span-.03,a+.01);tr.closePath();tr.clip();
+   tr.globalAlpha=.95;tr.drawImage(st.glow,0,0,W,H);tr.globalAlpha=1;tr.restore();
+   BLIPS.forEach(function(b){var x=b[0]*W,y=b[1]*H,ba=Math.atan2(y-cy,x-cx);if(!within(ba,a,span+.04))return;
+    tr.fillStyle='#b9ffd6';tr.shadowColor='#72f5a8';tr.shadowBlur=12;tr.beginPath();tr.arc(x,y,3.2,0,TAU);tr.fill();tr.shadowBlur=0;
+    if(labels&&b[2]){tr.font='12px "Share Tech Mono",monospace';var mid=Math.abs(b[0]-.5)<.1;tr.textAlign=mid?'left':(b[0]>.5?'right':'left');tr.fillText(b[2],x+(b[0]>.5&&!mid?-10:10),y+4)}});
+   tr.setTransform(1,0,0,1,0,0);
+  }
+  ctx.globalAlpha=reduce?1:.8;ctx.drawElementImage(S.el,0,0,W,H);ctx.globalAlpha=1;
+  if(!reduce){ctx.globalCompositeOperation='lighter';ctx.globalAlpha=.6;ctx.drawImage(st.trail,0,0,W,H);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'}
+  else{BLIPS.forEach(function(b){ctx.fillStyle='rgba(114,245,168,.6)';ctx.beginPath();ctx.arc(b[0]*W,b[1]*H,3,0,TAU);ctx.fill()})}
+  S.busy=!reduce;
+ }
+ HERO=hic($('#scope'),{fx:'fx',cls:'radar',maxDpr:1.5,draw:draw});
+ if(HERO)root.classList.add('hic-on');
+})();
+
+/* ---- effect 2: the interpreter's loupe on the light table */
+(function(){
+ var el=$('#lighttable');if(!el)return;
+ var st={target:null,cur:null,touch:false,ptr:false,label:''};
+ var frame=$('#ltFrame');
+ function hotXY(k){var h=LT.photos[LT.cur].hots[k];return{x:frame.offsetLeft+frame.offsetWidth*h[0]/100,y:frame.offsetTop+frame.offsetHeight*h[1]/100}}
+ function near(p,rad){var best=-1,bd=rad;LT.photos[LT.cur].hots.forEach(function(h,k){var q=hotXY(k),dd=Math.hypot(q.x-p.x,q.y-p.y);if(dd<bd){bd=dd;best=k}});return best}
+ function draw(S){
+  var ctx=S.ctx,W=S.W,H=S.H;
+  ctx.drawElementImage(S.el,0,0,W,H);
+  var tg=st.target;
+  if(!tg){st.cur=null;S.busy=false;return}
+  if(!st.cur||reduce)st.cur={x:tg.x,y:tg.y};else{var k=1-Math.pow(.0005,S.dt);st.cur.x+=(tg.x-st.cur.x)*k;st.cur.y+=(tg.y-st.cur.y)*k}
+  var p=st.cur,r=Math.round(Math.max(58,Math.min(124,W*.15))),z=W<560?2.5:3,s=r/z;
+  var lx=p.x,ly=st.touch?p.y-r-22:p.y;if(ly<r+4)ly=p.y+r+22;
+  lx=Math.max(r+6,Math.min(W-r-6,lx));ly=Math.max(r+6,Math.min(H-r-6,ly));
+  var sx=Math.max(0,Math.min(W-2*s,p.x-s)),sy=Math.max(0,Math.min(H-2*s,p.y-s));
+  ctx.save();ctx.shadowColor='rgba(0,0,0,.6)';ctx.shadowBlur=22;ctx.shadowOffsetY=6;ctx.fillStyle='#0b0d0c';ctx.beginPath();ctx.arc(lx,ly,r+4,0,7);ctx.fill();ctx.restore();
+  ctx.save();ctx.beginPath();ctx.arc(lx,ly,r,0,7);ctx.clip();
+  ctx.drawElementImage(S.el,sx,sy,2*s,2*s,lx-r,ly-r,2*r,2*r,{preserveElementGeometry:true});
+  var v=ctx.createRadialGradient(lx,ly,r*.5,lx,ly,r);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.45)');ctx.fillStyle=v;ctx.fillRect(lx-r,ly-r,2*r,2*r);
+  var hl=ctx.createLinearGradient(lx-r,ly-r,lx+r*.3,ly+r*.3);hl.addColorStop(0,'rgba(255,255,255,.2)');hl.addColorStop(.45,'rgba(255,255,255,0)');ctx.fillStyle=hl;ctx.fillRect(lx-r,ly-r,2*r,2*r);
+  ctx.strokeStyle='rgba(255,80,55,.8)';ctx.lineWidth=1;ctx.beginPath();
+  ctx.moveTo(lx-r*.62,ly);ctx.lineTo(lx-r*.14,ly);ctx.moveTo(lx+r*.14,ly);ctx.lineTo(lx+r*.62,ly);ctx.moveTo(lx,ly-r*.62);ctx.lineTo(lx,ly-r*.14);ctx.moveTo(lx,ly+r*.14);ctx.lineTo(lx,ly+r*.62);
+  for(var i=1;i<=4;i++){var q=r*.14+i*r*.12;ctx.moveTo(lx-q,ly-3);ctx.lineTo(lx-q,ly+3);ctx.moveTo(lx+q,ly-3);ctx.lineTo(lx+q,ly+3)}
+  ctx.stroke();ctx.restore();
+  ctx.lineWidth=7;ctx.strokeStyle='#1a1e1c';ctx.beginPath();ctx.arc(lx,ly,r+1,0,7);ctx.stroke();
+  ctx.lineWidth=1.4;ctx.strokeStyle='rgba(242,205,74,.9)';ctx.beginPath();ctx.arc(lx,ly,r+4.5,0,7);ctx.stroke();
+  var k2=near(p,s*1.15),txt=z+'×'+(k2>=0?'  '+(k2+1)+' · '+LT.photos[LT.cur].hots[k2][2].toUpperCase():'');
+  ctx.font='12px "Share Tech Mono",monospace';var tw=ctx.measureText(txt).width+16,tx=Math.max(4,Math.min(W-tw-4,lx-tw/2)),ty=ly+r+12;if(ty+22>H)ty=ly-r-34;
+  ctx.fillStyle='rgba(7,17,13,.88)';ctx.fillRect(tx,ty,tw,22);ctx.fillStyle='#f2cd4a';ctx.textBaseline='middle';ctx.fillText(txt,tx+8,ty+11.5);ctx.textBaseline='alphabetic';
+  S.busy=!reduce&&Math.hypot(tg.x-p.x,tg.y-p.y)>.4;
+ }
+ var S=hic(el,{cls:'lt',draw:draw});
+ if(!S)return;
+ function peek(p){var r=Math.max(58,Math.min(124,S.W*.15)),s=r/(S.W<560?2.5:3);$$('#ltHots .hot').forEach(function(b,k){var q=hotXY(k);b.classList.toggle('peek',!!p&&Math.hypot(q.x-p.x,q.y-p.y)<s*1.25)})}
+ function aimAt(x,y,touch){st.target={x:x,y:y};st.touch=!!touch;peek(st.target);S.kick()}
+ function rel(e){var r=S.c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+ function rest(){if(LT.sel>=0){var q=hotXY(LT.sel);aimAt(q.x,q.y,false)}else{st.target=null;peek(null);S.kick()}}
+ S.c.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;st.ptr=true;var q=rel(e);aimAt(q.x,q.y,false)});
+ S.c.addEventListener('pointerdown',function(e){if(e.pointerType!=='touch')return;var q=rel(e);aimAt(q.x,q.y,true)});
+ S.c.addEventListener('pointerleave',function(e){if(e.pointerType==='touch')return;st.ptr=false;rest()});
+ el.addEventListener('focusin',function(e){var b=e.target.closest&&e.target.closest('.hot');if(b&&!st.ptr){var q=hotXY(+b.getAttribute('data-h'));aimAt(q.x,q.y,false)}});
+ el.addEventListener('focusout',function(){if(!st.ptr)setTimeout(function(){if(!el.contains(D.activeElement))rest()},0)});
+ LT.fx={reset:function(){st.target=null;st.cur=null;S.changed=true;S.kick()},aim:function(k){if(st.ptr&&!st.touch)return;var q=hotXY(k);aimAt(q.x,q.y,st.touch)}};
+ $('#ltFx').textContent='Interpreter\'s loupe: move across a photograph, or tab to a marker, to look at it '+(S.W<560?'2.5':'3')+' times larger. The loupe redraws the page itself from the full size film scan, so it shows detail the screen is too small to show.';
+})();
+
+/* ---- effect 3: the ExComm console loses signal as the alert level rises */
+var CRT=null;
+(function(){
+ var el=$('#console');if(!el)return;
+ var C={lv:0,target:.25,next:0,end:0,bands:[],flash:-1,want:false,r:null,b:null,w:0,h:0,stale:true,pat:null};
+ function layers(S){
+  var cw=S.c.width,ch=S.c.height,ctx=S.ctx;
+  if(C.w!==cw||C.h!==ch){C.r=off(cw,ch);C.b=off(cw,ch);C.w=cw;C.h=ch}
+  ctx.drawElementImage(S.el,0,0,S.W,S.H);
+  [[C.r,'#ff2a1a'],[C.b,'#00ffe6']].forEach(function(L){var g=L[0].getContext('2d');g.globalCompositeOperation='source-over';g.clearRect(0,0,cw,ch);g.drawImage(S.c,0,0);g.globalCompositeOperation='multiply';g.fillStyle=L[1];g.fillRect(0,0,cw,ch);g.globalCompositeOperation='destination-in';g.drawImage(S.c,0,0);g.globalCompositeOperation='source-over'});
+  ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cw,ch);ctx.restore();C.stale=false;
+ }
+ function draw(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=S.t;
+  if(S.changed)C.stale=true;
+  if(C.want){C.flash=t;C.want=false}
+  C.lv=reduce?C.target:C.lv+(C.target-C.lv)*(1-Math.pow(.05,S.dt));
+  var lv=C.lv,burst=false;
+  if(!reduce&&lv>.08){
+   if(t>C.next){C.end=t+.07+Math.random()*.17*lv;C.next=t+(2.9-1.8*lv)+Math.random()*1.4;C.bands=[];var n=1+Math.round(Math.random()*3*lv);for(var i=0;i<n;i++)C.bands.push([Math.random()*H,5+Math.random()*24*lv,(Math.random()<.5?-1:1)*(2+Math.random()*6*lv)])}
+   burst=t<C.end;
+  }
+  var split=reduce?0:Math.min(3.6,lv*.95+(burst?lv*2.4:0));
+  if(split>.35){
+   if(C.stale||!C.r)layers(S);
+   ctx.drawImage(C.r,-split,0,W,H);ctx.globalCompositeOperation='lighter';ctx.drawImage(C.b,split*.6,0,W,H);ctx.globalCompositeOperation='source-over';
+   ctx.globalAlpha=.004;ctx.drawElementImage(S.el,0,0,W,H);ctx.globalAlpha=1;
+  }else ctx.drawElementImage(S.el,0,0,W,H);
+  if(burst)C.bands.forEach(function(b){var y=Math.max(0,Math.min(H-b[1],b[0]));ctx.drawElementImage(S.el,0,y,W,b[1],b[2],y,W,b[1],{preserveElementGeometry:true});ctx.fillStyle='rgba(114,245,168,.06)';ctx.fillRect(0,y,W,b[1])});
+  if(!C.pat){var pc=off(1,3),pg=pc.getContext('2d');pg.fillStyle='#000';pg.fillRect(0,0,1,1);C.pat=ctx.createPattern(pc,'repeat')}
+  ctx.globalAlpha=Math.min(.38,.1+(reduce?.12:.24)*lv);ctx.fillStyle=C.pat;ctx.fillRect(0,0,W,H);ctx.globalAlpha=1;
+  if(!reduce){
+   var y0=(t*70)%(H+160)-80,bg=ctx.createLinearGradient(0,y0,0,y0+80);bg.addColorStop(0,'rgba(114,245,168,0)');bg.addColorStop(.5,'rgba(114,245,168,'+(.03+.05*lv).toFixed(3)+')');bg.addColorStop(1,'rgba(114,245,168,0)');ctx.fillStyle=bg;ctx.fillRect(0,y0,W,80);
+   if(lv>.45){ctx.fillStyle='rgba(220,255,235,.35)';for(var j=0;j<Math.round(70*lv);j++)ctx.fillRect(Math.random()*W,Math.random()*H,1.4,1.4)}
+  }
+  if(lv>.3){var pulse=reduce?1:.7+.3*Math.sin(t*4.4),rv=ctx.createRadialGradient(W/2,H/2,Math.min(W,H)*.35,W/2,H/2,Math.hypot(W,H)/2);rv.addColorStop(0,'rgba(255,60,40,0)');rv.addColorStop(1,'rgba(255,60,40,'+(.26*lv*pulse).toFixed(3)+')');ctx.fillStyle=rv;ctx.fillRect(0,0,W,H)}
+  var fl=C.flash>=0?(t-C.flash)/.9:2;
+  if(!reduce&&fl<1){var fy=fl*H;ctx.fillStyle='rgba(200,255,225,'+(.22*(1-fl)).toFixed(3)+')';ctx.fillRect(0,0,W,H);var fg=ctx.createLinearGradient(0,fy-30,0,fy+4);fg.addColorStop(0,'rgba(190,255,220,0)');fg.addColorStop(1,'rgba(190,255,220,.85)');ctx.fillStyle=fg;ctx.fillRect(0,fy-30,W,34)}
+  S.busy=!reduce&&(lv>.02||Math.abs(C.target-lv)>.01||fl<1);
+ }
+ var S=hic(el,{cls:'crt',draw:draw});
+ if(!S)return;
+ CRT={set:function(v,clear){C.target=v;if(clear&&!reduce)C.want=true;S.changed=true;S.kick()}};
+ $('#conFx').textContent=reduce?'The screen shows the alert level with a red glow. Motion is reduced, so it stays still.':'The screen loses signal as the alert level rises, and clears when the crisis ends.';
+})();
+if(CX.render)CX.render(false);
+
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
