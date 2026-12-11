@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Paper Wall | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on how the United States, its allies and a handful of individuals responded to the Holocaust, from the Evian Conference in 1938 to the Nuremberg verdicts in 1946.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#0e0d0b;--ground2:#17150f;--ink:#ebe4d4;--soft:#b9b09d;--faint:#7d7566;
+  --paper:#efe6cf;--paper2:#e4d8b9;--pink:#ecd7cf;--pinkink:#3d2420;--pink2:#c9a99c;--pinkline:#b88d80;--paperink:#201d17;--carbon:#2c4373;--stamp:#a6271c;--ok:#2f5d3a;
+  --type:'Special Elite','Courier New',monospace;--serif:'Spectral',Georgia,serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.13rem/1.68 var(--serif);-webkit-font-smoothing:antialiased}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vign{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(ellipse at 50% 40%,transparent 55%,rgba(0,0,0,.55))}
+main{position:relative;z-index:2}
+a{color:#e7c98f}
+:focus-visible{outline:3px solid #e7c98f;outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+em{font-style:italic}
+strong{font-weight:700}
+.skip{position:absolute;left:-999px;top:8px;background:var(--paper);color:var(--paperink);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:8vh 0 6vh;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,70px);align-items:center}
+.kick{font:400 .95rem/1.4 var(--type);letter-spacing:.08em;color:var(--soft);text-transform:uppercase;margin-bottom:18px}
+h1{font:700 clamp(3rem,8.4vw,7rem)/.92 var(--serif);letter-spacing:-.02em;margin:0 0 22px}
+h1 span{display:block;font:400 .34em/1.2 var(--type);letter-spacing:.06em;color:var(--soft);margin-top:14px}
+.lede{font-size:clamp(1.12rem,1.6vw,1.3rem);max-width:36em;color:var(--ink)}
+.stack{position:relative;height:min(520px,62vh)}
+.sheet{position:absolute;width:min(330px,70%);padding:20px 22px 26px;background:var(--paper);color:var(--paperink);font:400 .92rem/1.45 var(--type);box-shadow:0 18px 40px rgba(0,0,0,.55);border-top:22px solid var(--paper2)}
+.sheet b{display:block;font-weight:400;font-size:.78rem;letter-spacing:.12em;color:#6c6250;margin-bottom:6px}
+.sheet:nth-child(1){left:2%;top:4%;transform:rotate(-7deg)}
+.sheet:nth-child(2){left:22%;top:16%;transform:rotate(4deg)}
+.sheet:nth-child(3){left:8%;top:34%;transform:rotate(-2deg)}
+.sheet:nth-child(4){left:28%;top:48%;transform:rotate(6deg)}
+.sheet:nth-child(5){left:12%;top:60%;transform:rotate(-4deg)}
+.toc{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:26px}
+.toc a{font:400 .85rem/1 var(--type);color:var(--ink);text-decoration:none;border:1px solid #4a4436;padding:9px 11px;background:rgba(255,255,255,.02)}
+.toc a:hover{border-color:#e7c98f}
+
+/* stamps */
+.stamp{display:inline-block;font:400 clamp(1rem,2vw,1.35rem)/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);border:3px double var(--stamp);padding:8px 14px 6px;transform:rotate(-6deg);opacity:.9;mix-blend-mode:normal}
+.stamp.blue{color:#8aa6dc;border-color:#8aa6dc}
+.stamp.green{color:#7fb48a;border-color:#7fb48a}
+.stampwrap{margin:26px 0 0;text-align:right;overflow:hidden;padding:30px 18px}
+.js .stamp.pending{opacity:0;transform:rotate(-6deg) scale(1.5);transform-origin:right center}
+.js .stamp.hit{opacity:.9;transform:rotate(-6deg) scale(1);transition:transform .22s cubic-bezier(.3,1.6,.5,1),opacity .15s}
+
+/* file sections */
+section.file{padding:clamp(64px,10vh,120px) 0 clamp(40px,7vh,80px);position:relative}
+.tab{display:inline-flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;background:var(--paper2);color:var(--paperink);font:400 .86rem/1.3 var(--type);letter-spacing:.06em;padding:10px 16px 8px;border-radius:6px 6px 0 0;text-transform:uppercase}
+.tab .no{color:var(--stamp)}
+.folder{border-top:3px solid var(--paper2);padding-top:26px}
+h2{font:700 clamp(2rem,4.6vw,3.4rem)/1.02 var(--serif);margin:0 0 20px;letter-spacing:-.01em}
+h3{font:600 1.35rem/1.2 var(--serif);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.prose{max-width:38em}
+.prose p:first-of-type::first-line{font-variant:small-caps;letter-spacing:.03em}
+
+/* plates and documents */
+figure{margin:0}
+.plate{background:var(--paper);padding:12px 12px 0;box-shadow:0 16px 36px rgba(0,0,0,.5);transform:rotate(var(--r,1deg))}
+.plate img{display:block;width:100%;height:auto;filter:sepia(.18) contrast(1.04)}
+.plate figcaption{font:400 .82rem/1.4 var(--type);color:#4b4335;padding:10px 2px 12px}
+.plate figcaption small{display:block;color:#7a6f5b;font-size:.72rem;margin-top:4px}
+.plate.sm{max-width:330px}
+.doc{background:var(--paper);color:var(--paperink);font:400 1.02rem/1.55 var(--type);padding:24px 26px 22px;box-shadow:0 14px 34px rgba(0,0,0,.5);position:relative;transform:rotate(var(--r,-.6deg));margin:22px 0}
+.doc.pink{background:var(--pink);color:var(--pinkink)}
+.doc .hd{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#6d634f;margin-bottom:10px;border-bottom:1px dashed #b5a888;padding-bottom:8px}
+.doc.pink .hd{color:#7d5a51;border-color:var(--pinkline)}
+.doc cite{display:block;font-style:normal;font-size:.8rem;color:#6d634f;margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.fact{border:1px solid #3d382d;padding:14px 14px 12px;background:rgba(255,255,255,.025)}
+.fact b{display:block;font:700 2rem/1 var(--serif);color:#f2e2bd;margin-bottom:6px}
+.fact span{font:400 .82rem/1.35 var(--type);color:var(--soft)}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:22px}
+
+/* instruments */
+.inst{background:var(--ground2);border:1px solid #3b362a;padding:clamp(16px,2.6vw,28px);margin:30px 0;position:relative}
+.inst>.lbl{position:absolute;top:-12px;left:18px;background:var(--ground);padding:0 10px;font:400 .78rem/1.4 var(--type);letter-spacing:.14em;color:#e7c98f;text-transform:uppercase}
+.inst h3{margin-top:4px}
+.inst .how{color:var(--soft);font-size:1rem;margin-bottom:16px}
+button.k,.k{font:400 .92rem/1 var(--type);letter-spacing:.04em;background:var(--paper);color:var(--paperink);border:0;padding:11px 15px 9px;cursor:pointer;box-shadow:0 3px 0 #8b7e60}
+button.k:hover{background:#fff6dc}
+button.k[aria-pressed=true]{background:var(--stamp);color:#fff;box-shadow:0 3px 0 #5e140e}
+button.k:disabled{opacity:.45;cursor:default}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.poll{display:grid;gap:18px}
+.prow label{display:block;font-size:1.02rem;margin-bottom:8px}
+.prow .ctl{display:flex;align-items:center;gap:12px}
+.prow input[type=range]{flex:1;accent-color:#e7c98f}
+.prow output{font:400 1rem/1 var(--type);min-width:3.6em;text-align:right}
+.bars{display:grid;gap:6px;margin-top:10px}
+.bar{display:grid;grid-template-columns:7.5em 1fr 3.4em;align-items:center;gap:10px;font:400 .82rem/1.2 var(--type);color:var(--soft)}
+.bar .t{height:16px;background:#2a261e;position:relative}
+.bar .f{position:absolute;inset:0 auto 0 0;background:#c9b88f;width:0;transition:width .8s ease}
+.bar.real .f{background:var(--stamp)}
+.reveal[hidden]{display:none}
+.note{font:400 .95rem/1.5 var(--type);color:#e7c98f;margin-top:14px}
+
+/* map */
+.mapbox{position:relative;background:#141b22;border:1px solid #2d3a46}
+.mapbox svg{display:block;width:100%;height:auto}
+.land{fill:#2b2a24;stroke:#4d4a3d;stroke-width:.8}
+.route{fill:none;stroke:#e7c98f;stroke-width:2.4;stroke-dasharray:6 6}
+.route.past{stroke:#a6271c;stroke-dasharray:none}
+.port circle{fill:#efe6cf}
+.port text{font:400 24px var(--type);fill:#efe6cf}
+.ship{fill:#a6271c;stroke:#fff;stroke-width:2}
+.voyagelog{margin-top:14px;min-height:7.5em}
+.voyagelog .when{font:400 .85rem/1 var(--type);letter-spacing:.1em;color:#e7c98f;text-transform:uppercase;margin-bottom:6px}
+.grid907{display:grid;grid-template-columns:repeat(auto-fill,minmax(9px,1fr));gap:2px;margin:16px 0 10px}
+.grid907 i{display:block;aspect-ratio:1;background:#3b372d;transition:background .5s}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font:400 .82rem/1.3 var(--type);color:var(--soft)}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+
+/* line */
+.linebox{display:grid;gap:16px}
+.dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(7px,1fr));gap:2px}
+.dots i{display:block;aspect-ratio:1;background:#4a4436;border-radius:50%}
+.dots i.you{background:#e7c98f;box-shadow:0 0 0 2px #e7c98f}
+.dots i.done{background:#7fb48a}
+.tl{position:relative;height:190px;margin:8px 0 6px;border-top:2px solid #4a4436}
+.tl .yr{position:absolute;top:6px;font:400 .72rem/1 var(--type);color:var(--faint);transform:translateX(-50%)}
+.tl .ev{position:absolute;top:-8px;width:2px;height:58px;background:#a6271c}
+.tl .ev span{position:absolute;top:60px;left:50%;transform:translateX(-50%);width:8.5em;background:var(--ground2);text-align:center;font:400 .7rem/1.25 var(--type);color:#e9a79f}
+.tl .wait{position:absolute;top:-6px;height:10px;background:#e7c98f}
+.tl .wait.real{background:repeating-linear-gradient(90deg,#e7c98f 0 6px,transparent 6px 10px)}
+.result{font:400 1.05rem/1.5 var(--serif);border-left:4px solid #e7c98f;padding-left:14px}
+
+/* memo */
+.memo mark{background:none;color:inherit;border-bottom:3px solid var(--pinkline);cursor:pointer;padding:0 1px}
+.memo mark button{all:unset;cursor:pointer}
+.memo mark.on{background:rgba(166,39,28,.16);border-color:var(--stamp)}
+.memonote{font:400 1rem/1.5 var(--serif);background:var(--ground2);border:1px solid #3b362a;padding:14px 16px;margin-top:-6px;min-height:4.5em}
+
+/* five miles */
+.miles svg{width:100%;height:auto;display:block;background:#18160f;border:1px solid #3b362a}
+.miles .cmp{fill:#3a3527;stroke:#7d7566;stroke-width:1.5}
+.miles .lab{font:400 17px var(--type);fill:#ebe4d4}
+.miles .sub{font:400 13.5px var(--type);fill:#b9b09d}
+.miles .rail{stroke:#7d7566;stroke-width:2;stroke-dasharray:2 4;fill:none}
+.miles .bomb{opacity:0;transition:opacity .5s}
+.miles .gas{opacity:0;transition:opacity .5s}
+.miles.showbomb .bomb{opacity:1}
+.miles.showgas .gas{opacity:1}
+
+/* scale chart */
+.scale{display:grid;gap:9px}
+.srow{display:grid;grid-template-columns:minmax(9em,15em) 1fr;gap:12px;align-items:center}
+.srow .nm{font:400 .84rem/1.3 var(--type);color:var(--soft)}
+.srow .tr{height:22px;position:relative}
+.srow .fl{position:absolute;inset:0 auto 0 0;background:#c9b88f;transition:width .7s ease;min-width:2px}
+.srow .fl.res{background:#7fb48a}
+.srow .fl.loss{background:var(--stamp)}
+.srow .vl{position:absolute;top:2px;font:400 .8rem/1 var(--type);color:var(--ink);white-space:nowrap;transition:left .7s ease}
+.srow.gone{display:none}
+
+/* video */
+.vid{background:#000;border:1px solid #3b362a}
+.vid video{display:block;width:100%;height:auto}
+.vid p{font:400 .8rem/1.4 var(--type);color:var(--soft);padding:10px 12px;margin:0;background:var(--ground2)}
+
+/* questions */
+.qbox{background:var(--paper);color:var(--paperink);padding:clamp(18px,3vw,30px);margin:34px 0 0;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.qbox h4{font:400 .8rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--stamp);margin:0 0 14px}
+.q{margin:0 0 20px}
+.q label{display:block;font:600 1.06rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1px solid #b5a888;background:#fbf6e8;color:var(--paperink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:400 .76rem/1.3 var(--type);color:#6d634f;margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.term{background:var(--paper);color:var(--paperink);padding:16px 18px;font:400 .98rem/1.5 var(--serif);transform:rotate(var(--r,0deg))}
+.term b{display:block;font:400 .82rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--stamp);margin-bottom:6px}
+.term i{display:block;font-size:.84rem;color:#6d634f;margin-top:6px;font-style:normal}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(14,13,11,.97) 60%,rgba(14,13,11,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:400 .82rem/1 var(--type);letter-spacing:.06em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid #4a4436;padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--paper);color:var(--paperink);border-color:var(--paper)}
+.castnow{font:400 .8rem/1.2 var(--type);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);left:auto;width:min(640px,calc(100% - 20px));bottom:62px;max-width:640px;background:var(--paper);color:var(--paperink);padding:16px 18px;font:400 1rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.castpanel b{display:block;font:400 .76rem/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+
+footer{padding:40px 0 140px;color:var(--faint);font:400 .78rem/1.6 var(--type)}
+footer h3{font:400 .9rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+@media (max-width:860px){
+  .hero .wrap,.cols,.cols.flip{grid-template-columns:1fr}
+  .stack{height:380px;order:2}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.74rem}
+  .srow{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#evian">Skip to the story</a>
+<div class="grain" aria-hidden="true"></div><div class="vign" aria-hidden="true"></div>
+<main>
+
+<header class="hero" id="top" data-who="American officials, members of Congress, Jewish refugees and the people who tried to rescue them." data-what="How the United States and its allies responded to the Holocaust, the murder of six million European Jews by Nazi Germany." data-when="1938 to 1948" data-where="Washington, the consulates of Europe, the Atlantic Ocean and the camps of occupied Poland.">
+ <div class="wrap">
+  <div>
+   <p class="kick">U.S. History 9 · Unit 6 · Responses to genocide</p>
+   <h1>The Paper Wall<span>America and the Holocaust, 1938 to 1948</span></h1>
+   <p class="lede">Between 1933 and 1945 Nazi Germany and its collaborators murdered six million Jews. Americans read about it in their newspapers. This is the story of what the United States government did with what it knew, told through the forms, memos and telegrams that passed across desks in Washington while people waited on the other side of the ocean.</p>
+   <nav class="toc" aria-label="Files in this lesson">
+    <a href="#evian">01 Evian</a><a href="#glass">02 Broken glass</a><a href="#children">03 The children</a><a href="#stlouis">04 The St. Louis</a><a href="#line">05 The line</a><a href="#telegram">06 The telegram</a><a href="#board">07 The Board</a><a href="#miles">08 Five miles</a><a href="#witness">09 Witness</a><a href="#word">10 A new word</a><a href="#yes">11 Those who said yes</a>
+   </nav>
+  </div>
+  <div class="stack" aria-hidden="true">
+   <div class="sheet"><b>FILE 01 · JULY 1938</b>Thirty two nations meet at Evian. One offers to take refugees.</div>
+   <div class="sheet"><b>FILE 04 · JUNE 1939</b>Passengers of the St. Louis cable the White House. No reply.</div>
+   <div class="sheet"><b>FILE 05 · JUNE 1940</b>"Postpone and postpone and postpone the granting of the visas."</div>
+   <div class="sheet"><b>FILE 06 · AUGUST 1942</b>A telegram from Geneva reports a plan to murder every Jew in Europe.</div>
+   <div class="sheet"><b>FILE 07 · JANUARY 1944</b>The War Refugee Board opens for business.</div>
+  </div>
+ </div>
+</header>
+
+<section class="file" id="evian" data-who="Myron Taylor, the American delegate, and diplomats from 32 countries." data-what="An international meeting called by President Roosevelt to discuss Jewish refugees fleeing Germany and Austria." data-when="July 6 to 15, 1938" data-where="Evian les Bains, a lakeside resort town in France.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 01</span><span>Evian les Bains, France</span><span>July 1938</span></div>
+  <div class="folder cols">
+   <div class="prose">
+    <h2>Thirty two nations, one yes</h2>
+    <p>In March 1938 Germany swallowed Austria. Within days Nazi crowds in Vienna forced Jewish families onto their knees to scrub the sidewalks while neighbors watched and laughed. About 200,000 more Jews were now under Hitler's rule, and tens of thousands of them lined up outside foreign consulates trying to leave.</p>
+    <p>President Franklin Roosevelt called an international meeting. Delegates from 32 countries gathered at the Hotel Royal in Evian, a resort town on Lake Geneva, from July 6 to 15. Roosevelt sent Myron Taylor, a retired steel executive, to lead the American side.</p>
+    <p>One delegate after another stood up to express sympathy. Then each explained why his own country could not take more refugees. Britain cited unemployment. Canada and Australia said they wanted farmers. The American delegation made clear from the start that the United States would not change its immigration quotas. The only country to make a large offer was the Dominican Republic, whose dictator Rafael Trujillo offered to take up to 100,000 refugees. Fewer than a thousand ever arrived.</p>
+    <p>Golda Meyerson, who would later become prime minister of Israel as Golda Meir, sat in the hall as an observer. She said afterward that she wanted to stand up and scream at the delegates.</p>
+   </div>
+   <div>
+    <figure class="plate sm" style="--r:1.6deg"><img src="/storyhub/ush9/the-paper-wall/assets/bermuda-1943.webp" width="425" height="359" alt="Five men in suits stand together on a lawn" loading="lazy"><figcaption>This photo comes from five years later. American and British delegates met again in Bermuda in April 1943 to discuss refugees, with the same result. You will see them in File 06.<small>U.S. government photograph, 1943. Public domain.</small></figcaption></figure>
+    <div class="doc" style="--r:-1.2deg"><span class="hd">Delegate of Australia · Evian · July 1938</span>"As we have no real racial problem, we are not desirous of importing one."<cite>T. W. White, Australian Minister for Trade and Customs</cite></div>
+   </div>
+  </div>
+  <div class="facts" aria-label="Evian by the numbers">
+   <div class="fact"><b>32</b><span>countries sent delegates</span></div>
+   <div class="fact"><b>1</b><span>country offered to take a large number of refugees</span></div>
+   <div class="fact"><b>27,370</b><span>German and Austrian immigrants the United States allowed per year, unchanged</span></div>
+  </div>
+  <div class="stampwrap"><span class="stamp pending">No action taken</span></div>
+ </div>
+</section>
+
+<section class="file" id="glass" data-who="Jewish families in Germany and Austria, Nazi Party members, and the American public." data-what="Kristallnacht, a nationwide attack on Jews, and how Americans answered pollsters afterward." data-when="November 9 and 10, 1938, and the weeks after" data-where="Every city in Germany and Austria, and homes across the United States.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 02</span><span>Germany, Austria and the United States</span><span>November 1938</span></div>
+  <div class="folder cols">
+   <div class="prose">
+    <h2>Broken glass and a poll</h2>
+    <p>On the night of November 9, 1938, Nazi Party men and Hitler Youth swept through Germany and Austria with sledgehammers and gasoline. They burned 267 synagogues and smashed the windows of about 7,500 Jewish shops. Germans later called it Kristallnacht, the night of broken glass. At least 91 Jews were killed. Police arrested about 30,000 Jewish men and shipped them to the concentration camps at Dachau, Buchenwald and Sachsenhausen.</p>
+    <p>American newspapers put it on the front page for weeks. On November 15 Roosevelt told reporters, "I myself could scarcely believe that such things could occur in a twentieth century civilization." He called the American ambassador home from Berlin. He also let between 12,000 and 15,000 Germans who were already in the United States on visitor visas stay longer. He did not ask Congress to admit anyone new.</p>
+    <p>Not every American voice condemned the attack. In Royal Oak, Michigan, a Catholic priest named Charles Coughlin preached every Sunday on the radio to millions of listeners. Eleven days after Kristallnacht he told his audience that the Nazi attacks were a defense against communism, which he blamed on Jews. Some stations refused to air him after that. Many kept him on.</p>
+   </div>
+   <div>
+    <figure class="plate" style="--r:-1.4deg"><img src="/storyhub/ush9/the-paper-wall/assets/coughlin-1935.webp" width="1024" height="793" alt="Men seated at a long hearing table, one in a priest's collar" loading="lazy"><figcaption>Father Charles Coughlin of Royal Oak, Michigan, in the white collar at center right, at a Senate hearing in Washington, 1935. His Shrine of the Little Flower church still stands on Woodward Avenue.<small>Harris and Ewing, 1935. Library of Congress. No known restrictions.</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="inst" id="pollInst">
+   <span class="lbl">Instrument · The poll file</span>
+   <h3>What did Americans think?</h3>
+   <p class="how">In the weeks after Kristallnacht the Gallup poll asked Americans three questions. Set each slider to the percentage you think answered the way shown, then open the file.</p>
+   <div class="poll">
+    <div class="prow"><label for="p1">November 1938: "Do you approve or disapprove of the Nazi treatment of Jews in Germany?" Percent who said <strong>disapprove</strong>:</label><div class="ctl"><input type="range" id="p1" min="0" max="100" value="50" data-desk-skip><output for="p1">50%</output></div></div>
+    <div class="prow"><label for="p2">November 1938: "Should we allow a larger number of Jewish exiles from Germany to come to the United States to live?" Percent who said <strong>no</strong>:</label><div class="ctl"><input type="range" id="p2" min="0" max="100" value="50" data-desk-skip><output for="p2">50%</output></div></div>
+    <div class="prow"><label for="p3">January 1939: should the government let 10,000 refugee children from Germany come and live in American homes? Percent <strong>opposed</strong>:</label><div class="ctl"><input type="range" id="p3" min="0" max="100" value="50" data-desk-skip><output for="p3">50%</output></div></div>
+   </div>
+   <div class="btnrow"><button class="k" id="pollGo" type="button">Open the poll file</button></div>
+   <div class="reveal" id="pollOut" hidden aria-live="polite">
+    <div class="bars" id="pollBars"></div>
+    <p class="note">Almost everyone condemned the Nazis. Most of the same people still did not want Jewish refugees to come here. Historians call this the gap between sympathy and action.</p>
+   </div>
+  </div>
+
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-glass-1">Ninety four percent of Americans disapproved of the Nazi treatment of Jews, and 72 percent still said no to more refugees. In your own words, why might a person feel both ways at once? Use one fact from Files 01 or 02.</label><textarea id="q-glass-1" rows="5" data-q="Ninety four percent of Americans disapproved of the Nazi treatment of Jews, and 72 percent still said no to more refugees. In your own words, why might a person feel both ways at once? Use one fact from Files 01 or 02."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="children" data-who="Senator Robert Wagner of New York, Representative Edith Nourse Rogers of Massachusetts, the actress Helen Hayes, and Eleanor Roosevelt." data-what="The Wagner Rogers Bill, a proposal to let 20,000 German refugee children into the country outside the quota." data-when="February to June 1939" data-where="The United States Capitol in Washington, D.C.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 03</span><span>United States Congress</span><span>February to June 1939</span></div>
+  <div class="folder cols flip">
+   <div>
+    <figure class="plate" style="--r:1.2deg"><img src="/storyhub/ush9/the-paper-wall/assets/hearing-1939.webp" width="1024" height="816" alt="An older man, a young woman in a hat and an older woman in a polka dot dress talk at a hearing table" loading="lazy"><figcaption>April 20, 1939. The actress Helen Hayes, center, testifies "as an American mother" for the children's bill. With her are its two sponsors, Senator Robert Wagner, left, and Representative Edith Nourse Rogers, right.<small>Harris and Ewing, 1939. Library of Congress. No known restrictions.</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>Twenty thousand children</h2>
+    <p>In February 1939 two members of Congress, a Democrat and a Republican, introduced the same bill in both houses. Senator Robert Wagner was a New York Democrat who had come to America from Germany as a boy. Representative Edith Nourse Rogers was a Massachusetts Republican who had worked with wounded soldiers in World War I. Their bill would admit 20,000 German refugee children under age 14 over two years, outside the quota. American families and religious groups had already promised to take them in at no cost to the government.</p>
+    <p>Britain had started doing the same thing months earlier. Its Kindertransport trains carried about 10,000 Jewish children out of Germany, Austria and Czechoslovakia between December 1938 and September 1939.</p>
+    <p>Eleanor Roosevelt spoke for the bill. It was the first time as first lady that she publicly backed a bill still in Congress. Her husband never said a word about it in public. Opponents organized. Patriotic groups testified that the children would take jobs and help from American children. The bill died in committee in the summer of 1939 and never came to a vote.</p>
+   </div>
+  </div>
+  <div class="cols" style="margin-top:26px;align-items:center">
+   <div class="doc pink" style="--r:.8deg"><span class="hd">Overheard in Washington · 1939</span>"20,000 charming children would all too soon grow into 20,000 ugly adults."<cite>Laura Delano Houghteling, a cousin of President Roosevelt and wife of the United States Commissioner of Immigration, describing the bill at a party, as reported at the time</cite></div>
+   <figure class="plate sm" style="--r:-1.8deg;max-width:240px;justify-self:center"><img src="/storyhub/ush9/the-paper-wall/assets/rogers-1936.webp" width="460" height="770" alt="A woman in a summer hat and print dress walks down a long marble corridor" loading="lazy"><figcaption>Edith Nourse Rogers in a corridor of the Capitol. She served in the House for 35 years, longer than any woman before her.<small>Harris and Ewing, 1936. Library of Congress. No known restrictions.</small></figcaption></figure>
+  </div>
+  <div class="stampwrap"><span class="stamp pending">Died in committee</span></div>
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-children-1">Read Laura Delano Houghteling's sentence again. What does it tell you about why the children's bill failed, even with families ready to take the children in? Use one fact from File 03.</label><textarea id="q-children-1" rows="5" data-q="Read Laura Delano Houghteling's sentence again. What does it tell you about why the children's bill failed, even with families ready to take the children in? Use one fact from File 03."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="stlouis" data-who="937 passengers, almost all of them German Jews, and their captain, Gustav Schroeder." data-what="The voyage of the German ocean liner St. Louis, which was turned away by Cuba and the United States." data-when="May 13 to June 17, 1939" data-where="Hamburg, Havana, the Florida coast and Antwerp, Belgium.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 04</span><span>The North Atlantic</span><span>May and June 1939</span></div>
+  <div class="folder">
+   <div class="prose" style="max-width:46em">
+    <h2>The voyage of the St. Louis</h2>
+    <p>On May 13, 1939, the German liner St. Louis left Hamburg with 937 passengers. Almost all were Jews. Many of the men had been released from concentration camps after Kristallnacht on the promise that they would leave Germany at once. Most had already applied for American visas and were waiting their turn. They had bought Cuban landing permits so they could wait in Havana instead of in Germany.</p>
+    <p>Their captain, Gustav Schroeder, ordered his crew to treat them as ordinary paying passengers. He allowed religious services on board and took down the portrait of Hitler in the dining room for them.</p>
+    <p>Step through the voyage on the map.</p>
+   </div>
+   <div class="inst" id="voyInst">
+    <span class="lbl">Instrument · The voyage</span>
+    <div class="mapbox"><svg viewBox="0 0 1000 560" role="img" aria-labelledby="mapT"><title id="mapT">Map of the North Atlantic showing the route of the St. Louis from Hamburg to Havana, along the Florida coast and back to Antwerp</title>
+     <path class="land" d="M104,457L104,457L104,457L104,457L103,456L103,456L104,456L104,457ZM109,455L109,455L109,455L109,455L109,455L109,455ZM111,454L110,454L111,454L111,454ZM962,73L962,74L962,75L961,75L960,75L960,76L959,77L959,78L959,79L960,79L960,81L960,81L957,82L957,84L957,86L957,87L957,88L955,89L954,86L954,86L954,85L954,84L954,82L952,82L951,82L950,82L950,82L949,80L949,78L949,77L949,76L949,76L948,75L948,75L947,74L948,73L950,73L950,73L950,73L952,71L952,71L952,70L953,70L954,71L954,72L954,73L955,74L955,74L955,73L956,72L956,72L956,71L956,70L955,70L957,68L959,67L960,67L961,67L961,68L962,68L962,68L962,70L961,70ZM944,75L945,76L945,78L946,80L946,81L946,82L946,83L944,84L942,84L941,84L938,83L938,82L938,82L937,79L937,77L938,77L941,75L942,76L942,76L943,76L944,75ZM876,292L877,293L878,292L878,293L879,293L879,294L878,294L878,295L877,296L877,297L876,298L875,298L874,297L873,297L872,297L872,296L872,295L871,295L871,296L870,296L870,296L869,295L869,295L869,295L872,292L874,291L876,290L876,290L876,291L876,291L876,291L876,292L876,292ZM283,173L279,173L276,172L273,172L271,171L266,169L266,168L265,167L265,166L264,165L259,163L258,162L259,161L260,161L261,161L265,162L269,163L271,164L273,164L275,166L280,169L280,169L282,170L283,171L284,172L283,173ZM289,216L289,216L291,215L291,215L291,216L290,216L290,216L290,217L290,217L289,218L289,218L289,219L291,218L291,218L292,218L292,218L293,218L295,216L295,215L293,216L292,215L294,214L294,213L294,212L295,212L296,211L296,211L297,211L297,212L298,212L299,212L300,213L300,213L300,213L300,214L300,215L301,215L301,216L299,216L298,217L297,218L296,219L293,220L292,220L291,220L290,220L289,220L288,220L288,221L287,220L287,220L286,219L286,219L285,216L286,214L286,213L287,212L288,211L290,206L291,205L291,204L292,203L293,202L294,202L295,202L295,202L295,202L295,203L296,205L296,205L296,207L295,209L294,211L295,211L294,212L294,213L292,214L291,214L291,214ZM141,518L143,518L144,518L144,518L145,518L146,519L147,520L150,521L151,522L151,523L150,523L149,523L148,523L147,523L147,523L146,523L146,522L146,522L145,522L145,523L144,523L143,523L143,523L143,523L142,523L142,525L141,524L140,524L140,523L138,523L137,523L136,522L136,522L135,522L134,520L134,520L132,520L132,519L132,519L132,518L133,518L134,518L135,517L135,517L136,517L140,518L141,518ZM243,518L243,518L244,518L243,517L244,517L245,518L246,518L248,518L248,520L247,520L246,521L246,521L245,522L243,522L242,522L242,522L241,522L241,522L240,522L239,522L237,522L237,522L236,522L235,522L235,522L234,522L233,522L234,521L234,520L233,519L233,519L233,518L233,518L234,518L234,517L234,517L235,517L237,517L243,517L243,517ZM264,209L265,209L265,209L265,207L267,208L268,208L268,208L268,208L269,209L270,209L272,209L274,209L275,209L277,209L279,208L280,209L280,209L281,209L279,210L278,211L276,212L276,213L276,214L276,215L276,215L276,215L276,215L274,215L273,215L273,215L273,214L272,214L271,214L273,213L272,212L272,212L271,212L271,211L272,211L272,211L271,211L271,212L270,212L269,212L270,212L270,213L269,213L266,212L266,212L265,211L264,210L265,210L265,210L265,210L264,210L262,210L262,209L262,207L261,207L260,207L259,206L259,206L259,205L260,204L261,203L261,202L263,201L263,202L263,203L262,205L263,206L264,207L264,207L264,208L263,208L264,208ZM185,278L184,279L185,279L185,279L186,278L187,278L188,277L188,277L189,278L189,277L190,277L186,279L186,279L184,280L183,280L183,281L179,282L178,282L178,282L175,283L173,283L172,283L173,282L173,282L173,282L172,282L172,283L171,283L171,282L171,282L172,281L172,280L173,280L174,279L174,280L174,279L175,279L175,279L176,279L176,279L177,279L177,279L178,279L179,279L179,278L180,278L182,278L184,278L185,278L186,276L187,276L186,277ZM100,472L102,472L104,472L105,472L105,472L106,473L106,473L107,472L110,472L111,472L111,473L112,473L113,474L114,474L115,474L116,474L117,474L117,475L118,474L118,475L119,476L121,477L121,478L122,479L123,479L124,479L126,479L127,479L128,479L128,480L128,479L133,482L135,483L136,484L138,485L139,485L139,485L139,485L139,484L138,484L139,484L141,486L141,486L142,486L142,487L142,487L142,487L140,487L141,488L142,488L142,488L143,488L143,487L144,488L145,489L145,489L145,490L146,489L146,489L147,490L147,490L148,490L149,490L151,491L152,492L154,492L155,492L156,492L157,493L156,493L156,494L157,495L155,495L155,495L155,496L155,496L156,496L157,496L159,496L160,496L162,496L163,496L165,497L165,498L167,499L168,499L169,500L169,499L169,500L170,500L170,500L170,501L169,502L169,502L167,502L165,502L163,503L162,503L162,503L161,504L161,503L161,503L161,503L160,503L160,503L159,504L157,504L156,503L155,503L152,503L151,503L148,503L146,503L145,503L144,504L142,504L140,504L137,504L139,502L142,500L142,499L143,499L143,498L143,498L142,497L142,497L142,496L141,496L140,496L138,496L136,496L135,496L134,495L132,494L131,493L131,493L130,492L130,490L129,489L129,488L128,487L127,487L124,487L123,487L122,487L117,486L115,485L114,484L114,484L113,483L112,482L112,482L112,482L108,483L107,482L107,482L106,482L106,481L106,480L105,481L105,482L105,482L104,482L103,481L100,481L100,481L98,480L97,479L98,479L100,478L101,478L101,478L101,477L100,477L100,477L100,476L99,476L91,476L91,477L90,477L89,478L88,479L88,479L87,480L86,480L86,481L85,481L84,481L84,481L83,481L83,481L81,481L80,482L80,482L80,483L80,484L79,484L78,484L76,485L75,485L75,485L75,484L75,484L74,484L74,484L73,485L72,485L72,485L72,484L75,483L75,483L76,483L76,483L77,482L76,481L77,479L77,478L79,477L79,477L87,474L87,473L92,473L93,473L95,472L97,471ZM935,279L935,280L937,283L937,284L936,285L936,285L935,287L935,288L936,289L936,290L936,291L935,298L935,299L934,300L934,300L933,300L932,299L931,299L931,299L930,299L930,299L929,301L929,302L928,303L927,303L927,303L926,303L926,302L925,301L925,300L924,299L924,298L924,296L924,296L924,295L924,294L924,293L924,293L925,293L925,293L925,293L925,292L925,291L924,291L924,290L924,289L924,289L924,288L924,286L924,286L924,285L923,284L923,283L922,283L922,282L922,281L922,279L922,279L922,279L923,280L923,280L924,280L925,280L927,279L928,279L929,277L930,276L931,276L931,275L931,275L932,275L932,276L933,276L934,277L934,277L935,278L935,278L935,278L935,278L934,279L935,279ZM934,256L933,258L934,258L934,259L934,259L934,264L934,264L933,266L933,267L933,269L933,270L932,270L932,272L931,273L929,272L928,272L928,271L928,271L928,270L928,270L928,269L927,269L927,269L927,268L927,267L927,267L926,267L926,267L926,266L926,266L927,265L927,265L926,264L925,264L925,263L926,263L926,262L926,261L926,261L925,261L925,261L926,260L927,259L928,258L929,258L930,258L930,257L931,257L931,257L932,257L932,257L932,257L932,256L932,256L932,254L933,253L933,253L933,254L933,254L934,255ZM989,311L989,312L988,313L986,316L986,317L986,317L986,318L985,319L985,320L985,321L985,321L985,321L986,322L986,322L986,323L986,323L987,324L987,324L987,325L986,326L985,326L985,327L985,327L985,328L985,329L984,328L983,328L982,328L981,328L980,328L980,327L978,325L977,324L976,324L975,324L974,324L973,323L971,322L969,321L968,320L968,320L967,319L966,319L965,318L965,318L964,318L963,318L963,318L961,317L961,316L961,316L961,314L962,313L962,312L963,312L963,312L963,311L964,313L965,313L965,313L966,312L966,312L967,311L968,311L969,311L969,312L970,312L970,312L972,313L973,314L973,314L974,313L975,313L978,313L979,313L980,313L981,312L982,312L982,312L983,311L984,311L985,312L986,311L986,311L987,311L987,311L989,310L989,310L990,310ZM190,505L191,506L191,505L192,505L192,505L193,504L193,504L194,504L195,504L196,504L196,504L198,504L199,503L200,504L201,504L201,505L202,505L203,505L204,505L205,506L206,506L207,506L208,506L208,506L209,507L209,508L209,509L210,509L214,509L215,510L214,510L214,510L212,510L211,510L211,511L211,511L212,511L213,512L214,512L215,512L217,512L218,512L220,513L222,515L223,516L223,516L223,517L222,518L222,518L221,519L220,519L220,520L220,520L219,520L219,519L219,519L217,518L216,518L214,518L213,518L212,518L211,518L210,518L209,518L208,518L207,519L206,519L206,520L203,520L203,519L202,519L201,519L199,519L198,519L198,520L198,520L198,521L198,521L196,523L195,525L195,525L195,525L194,525L193,524L193,524L193,524L193,523L192,522L192,522L192,522L191,521L190,520L189,520L189,520L185,520L184,520L184,520L184,520L183,520L181,521L179,520L178,520L177,520L176,520L174,520L174,520L173,521L173,521L172,522L171,521L170,520L169,519L167,519L167,518L167,518L168,516L169,516L169,516L170,516L171,516L172,516L174,517L175,517L181,518L182,518L183,518L183,517L183,517L184,517L186,517L186,516L186,516L186,515L185,515L184,513L182,512L183,511L182,510L183,509L183,508L182,507L180,506L177,506L177,506L176,505L177,505L177,504L178,504L179,504L181,503L184,504L186,504L187,505ZM819,27L819,28L819,28L818,29L818,30L816,31L813,35L811,36L810,37L810,38L811,38L812,39L812,39L810,41L809,43L811,43L812,42L814,41L816,40L817,40L819,41L819,41L820,41L821,41L827,41L828,41L829,41L830,42L831,44L831,44L830,45L829,47L829,48L828,49L828,50L828,51L826,55L825,57L824,59L823,60L823,61L822,61L819,62L819,62L818,63L817,63L818,63L819,63L821,62L823,64L823,65L822,66L820,66L818,68L817,68L816,69L815,68L813,68L812,67L813,68L814,69L819,70L820,70L821,69L823,69L827,71L829,72L830,74L831,75L832,76L832,77L833,81L834,85L835,89L836,90L837,91L840,92L841,93L842,95L844,97L845,98L846,99L846,100L845,101L846,102L846,103L847,105L848,107L848,107L847,106L847,106L846,106L845,106L845,105L843,105L842,105L841,105L843,106L844,106L848,109L850,111L850,114L850,115L849,116L848,117L847,118L850,119L850,119L851,119L851,118L852,117L852,117L853,117L855,117L856,117L857,117L859,117L860,118L862,120L863,121L863,123L863,124L863,126L862,127L862,129L862,129L861,130L860,131L859,132L859,132L858,132L858,132L859,133L859,134L858,134L857,134L856,134L854,135L855,136L856,136L855,138L854,138L853,138L852,138L852,139L851,139L852,139L853,139L853,140L853,140L855,141L856,141L859,140L860,140L860,141L860,141L860,143L860,144L857,145L856,146L856,147L854,147L853,148L852,148L851,149L850,149L849,149L845,149L843,149L840,149L839,149L838,149L837,148L835,148L834,147L835,149L833,150L832,150L832,150L830,150L829,150L829,151L829,151L829,152L828,152L826,151L825,151L825,152L824,151L823,151L822,150L821,150L820,150L816,151L815,152L815,154L814,156L813,157L812,157L811,156L810,155L809,155L809,155L809,155L808,155L807,155L806,155L804,156L803,157L801,158L801,158L800,160L799,160L798,159L797,159L796,159L796,160L795,159L795,158L796,157L798,157L800,155L801,154L801,153L802,153L802,153L803,152L805,149L805,149L806,147L806,146L808,146L809,143L809,143L812,143L814,143L816,143L817,143L818,143L819,142L821,140L822,139L823,138L823,137L825,135L824,136L823,137L822,137L820,138L819,139L817,140L817,140L815,140L813,138L812,137L811,137L811,137L809,138L808,138L809,137L810,136L808,136L808,136L807,135L806,135L805,135L804,136L802,137L800,136L800,135L800,134L800,133L799,133L800,132L801,131L802,131L805,129L807,128L809,127L809,126L810,125L810,124L811,123L810,123L810,122L810,121L810,121L810,120L809,119L809,118L810,118L808,118L807,118L806,118L805,119L804,119L804,119L805,118L806,117L807,116L807,115L808,115L808,114L810,113L812,112L813,112L814,112L815,112L816,111L817,111L819,112L818,110L819,110L820,112L821,112L822,112L822,111L821,111L820,111L820,110L819,108L819,107L820,106L820,105L820,105L819,104L819,103L819,102L821,101L821,100L821,99L821,98L820,98L819,98L819,99L818,99L817,97L816,96L814,94L814,92L815,89L817,87L819,86L819,86L816,86L815,86L814,87L813,87L813,87L812,88L811,88L811,89L810,89L809,89L809,88L809,88L808,88L808,88L807,89L806,89L805,89L803,88L803,88L802,89L802,90L801,89L800,87L800,86L800,85L800,85L801,85L802,83L803,79L804,78L804,77L804,76L804,76L802,74L802,73L803,71L803,70L803,70L805,70L804,70L803,68L803,68L803,66L803,67L803,67L802,69L802,69L801,69L800,70L800,70L800,70L799,71L799,71L799,70L799,69L799,68L800,67L801,65L801,66L799,68L798,69L798,69L798,69L798,70L798,72L798,73L796,79L796,80L796,80L795,80L795,80L794,79L794,79L795,78L795,75L795,74L796,74L797,72L797,72L796,72L796,72L796,72L796,68L796,67L797,65L797,63L797,62L798,61L798,60L799,59L799,58L800,57L799,57L796,60L795,60L794,60L793,60L793,59L793,58L792,58L791,57L791,57L792,56L793,56L795,55L794,54L794,54L795,53L796,51L796,49L796,48L795,47L794,46L794,45L794,45L794,44L795,44L796,43L795,43L795,42L795,42L795,41L795,39L795,39L796,38L798,38L798,37L799,37L800,38L800,37L798,35L798,34L798,33L798,32L798,32L798,31L799,31L801,31L801,31L801,30L801,29L801,29L801,28L801,27L801,26L801,26L802,25L802,25L803,26L804,26L804,27L804,27L806,26L806,26L807,27L809,26L812,25L814,25L816,25L817,24L819,24L819,25L819,25ZM781,84L782,84L783,84L784,82L784,82L785,82L786,82L788,81L789,81L790,82L791,82L792,83L792,85L793,86L795,88L795,89L794,90L793,90L793,91L794,90L795,90L796,90L797,91L797,92L797,93L797,94L797,94L796,93L796,92L795,92L795,93L795,95L796,95L796,95L796,97L795,97L794,97L794,98L793,98L793,99L792,100L791,100L790,99L791,100L791,101L790,101L789,101L789,101L789,102L789,103L790,103L790,105L790,106L791,107L791,109L791,109L791,110L791,111L791,112L792,114L792,115L792,117L792,118L791,119L791,120L790,121L790,123L789,125L789,126L788,126L789,128L788,128L787,128L786,128L785,128L784,129L784,129L784,129L783,128L783,129L782,129L781,129L779,129L778,130L778,130L778,131L777,131L777,132L775,132L775,132L774,133L773,134L773,134L772,133L772,133L771,133L770,133L771,133L771,133L771,134L771,135L770,135L770,136L769,136L767,137L767,137L762,139L762,139L761,138L761,138L760,138L758,139L757,139L758,137L760,136L760,136L760,136L757,136L756,137L755,137L755,136L756,135L757,135L758,134L758,134L759,133L755,135L754,134L754,134L753,134L752,133L754,132L754,131L755,131L756,130L757,129L756,129L753,129L752,129L752,129L752,128L754,127L755,127L755,127L756,127L756,128L758,128L757,127L757,126L757,125L757,125L758,124L759,123L760,123L762,123L764,122L767,121L766,121L765,120L764,121L763,122L761,122L761,122L760,121L759,122L759,122L758,123L756,123L758,122L760,120L761,119L761,118L761,117L761,117L762,115L763,114L764,114L764,114L765,114L765,114L766,113L765,113L764,112L761,113L760,113L760,112L760,112L759,111L759,111L758,111L758,111L757,111L757,111L758,110L757,110L756,110L755,110L755,109L755,109L755,108L755,108L755,108L756,108L757,107L758,107L757,107L757,106L757,106L757,105L758,104L760,104L759,103L760,103L758,103L757,103L757,102L757,101L757,100L757,99L756,100L756,99L756,98L755,98L755,98L755,97L756,97L756,97L757,97L758,96L760,96L762,96L764,98L764,97L765,96L765,96L767,97L769,97L769,97L769,96L768,95L769,95L770,94L770,94L771,93L772,93L772,92L773,91L770,91L767,90L767,89L768,89L769,89L769,88L770,88L771,87L770,86L770,85L771,84L771,83L771,83L773,83L774,82L774,82L776,82L776,82L776,81L777,81L777,81L778,82L778,82L778,83L778,84L777,84L778,85L777,86L778,85L779,84L779,84L779,83L778,82L778,81L779,81L780,80L780,79L780,79L781,80L782,80L783,81L783,81L783,82L782,83L781,84ZM695,565L695,565L695,565L695,565ZM706,565L706,565L706,565L705,565L703,565L696,565L696,565L696,564L696,563L695,562L694,562L694,561L694,560L695,560L695,560L695,560L694,560L694,560L694,559L693,558L692,556L691,555L690,554L689,553L689,553L688,553L688,554L687,553L688,553L690,551L693,548L696,544L696,543L696,538L697,537L697,535L698,532L699,530L700,526L701,523L700,520L700,517L700,515L699,512L698,511L697,510L696,509L697,509L698,508L698,507L697,508L698,505L699,503L699,501L699,500L698,499L697,496L697,496L696,496L696,496L696,497L695,496L694,495L693,492L692,492L692,492L692,493L691,495L691,494L692,489L692,484L694,482L695,480L696,480L698,477L698,475L699,474L699,473L699,472L700,471L701,469L701,468L703,466L703,465L703,465L702,465L702,466L701,467L701,466L702,465L703,464L705,463L708,458L710,458L711,456L711,455L712,451L712,449L713,448L714,445L714,444L715,441L715,441L716,440L718,439L720,438L722,437L723,436L724,434L725,431L726,428L727,426L728,425L729,423L730,423L733,422L738,421L742,419L743,419L744,417L746,415L750,413L751,412L754,408L756,405L757,404L758,402L759,401L759,398L759,397L758,395L757,395L757,394L757,393L757,390L757,387L759,384L762,379L762,378L763,375L763,374L766,370L769,368L769,367L771,365L778,363L782,360L784,359L785,357L789,350L793,340L793,339L795,338L796,338L797,338L798,337L799,337L798,338L798,339L799,341L800,342L803,344L805,345L808,346L811,345L812,345L813,344L814,345L816,345L818,345L819,344L820,343L820,343L820,344L820,344L821,346L821,346L822,346L823,346L825,346L827,346L829,347L830,346L832,345L833,344L835,343L836,342L837,341L839,340L843,338L844,338L845,338L847,338L848,337L848,336L850,334L852,333L854,332L856,331L859,330L865,330L868,329L871,330L873,328L874,327L879,327L882,326L891,326L892,327L893,327L895,329L895,329L897,329L899,327L902,326L904,326L905,324L906,324L907,325L910,326L912,326L913,325L913,324L915,324L917,325L918,326L919,327L921,326L925,326L928,325L930,323L931,323L936,321L936,321L937,321L937,322L936,323L937,323L937,323L937,323L937,322L938,322L939,322L940,323L940,325L941,326L941,327L942,328L943,327L944,326L945,326L947,324L948,324L948,325L949,326L948,327L947,328L946,331L944,332L943,333L943,333L943,334L943,336L944,338L945,339L946,339L948,340L948,341L948,342L948,344L949,345L947,347L946,349L945,351L943,353L940,355L939,356L939,356L939,357L939,358L940,360L941,362L943,362L945,362L945,363L945,364L946,364L947,364L947,363L948,363L949,366L950,366L950,366L950,367L949,367L950,367L951,367L951,367L952,368L954,368L955,369L959,371L961,371L964,372L967,371L968,370L971,371L972,372L973,372L976,373L977,373L979,374L980,375L986,376L986,377L987,379L987,381L988,382L989,384L990,385L991,387L992,387L994,388L997,389L1000,389L1005,390L1005,565ZM1005,254L1005,254L1003,253L1003,253L1004,253L1005,253L1005,254ZM1005,252L1004,251L1001,248L999,248L997,247L996,247L994,247L994,247L993,247L993,246L993,246L993,245L992,244L990,243L989,242L986,239L985,237L986,237L986,237L987,237L987,237L988,237L988,237L987,236L984,233L983,232L983,230L983,228L983,227L981,225L980,224L978,224L978,224L977,224L977,226L976,228L975,229L975,230L974,230L974,230L973,228L972,227L971,226L971,225L971,222L971,221L972,221L972,220L973,220L972,218L971,218L970,219L968,218L967,218L967,219L966,220L965,220L964,221L962,221L961,222L961,222L962,221L961,221L960,222L959,222L959,223L959,225L959,225L960,227L961,228L961,229L961,230L960,231L960,230L959,230L959,232L959,235L960,238L961,239L963,241L965,242L969,245L970,246L971,246L972,248L973,251L974,255L975,257L977,259L980,263L983,265L986,267L988,267L993,266L994,267L995,267L995,268L995,269L993,269L992,270L992,272L993,273L998,275L1003,277L1005,278L1005,278L1005,285L1005,285L1005,285L1005,285L1004,284L1004,284L1003,284L1002,284L1001,286L999,288L998,292L998,293L999,294L1001,295L1002,296L1003,297L1003,300L1004,302L1003,303L1002,302L1000,303L999,304L998,305L998,308L998,309L996,311L995,312L994,313L994,314L991,314L990,313L990,311L990,310L992,310L992,308L992,306L993,306L993,305L994,305L995,305L995,302L994,301L994,300L993,298L992,294L991,291L990,290L989,289L988,289L987,289L984,287L983,287L983,286L984,285L984,284L983,283L983,282L982,282L981,282L980,282L979,282L978,283L978,283L979,281L979,281L978,280L976,280L976,280L976,280L975,280L975,279L974,276L972,275L972,275L971,275L969,275L968,274L967,275L967,275L966,275L966,274L964,273L962,272L959,268L957,266L955,265L953,262L952,261L950,261L950,261L949,261L949,261L948,261L949,260L949,260L949,259L947,257L946,256L945,255L945,255L945,254L944,254L944,254L943,254L943,253L943,252L943,251L942,249L941,247L941,243L940,241L939,240L936,239L932,237L931,237L929,236L927,235L925,236L923,239L921,242L920,242L918,243L916,244L913,245L913,245L910,248L908,249L908,249L908,250L907,251L906,251L905,252L903,252L902,252L900,252L899,251L896,250L896,249L895,249L894,249L893,249L893,248L893,248L893,248L892,248L892,248L891,248L891,248L891,248L891,249L890,249L889,248L887,248L887,248L886,247L885,247L885,246L884,246L884,246L883,246L882,247L882,248L877,251L876,252L875,254L875,255L875,258L876,260L876,260L877,261L877,261L877,262L876,263L876,263L876,264L876,264L877,264L877,265L877,266L876,267L875,269L868,272L867,274L866,274L861,276L858,277L856,277L855,279L854,280L854,280L855,281L855,282L854,282L853,283L853,282L853,283L850,286L848,289L847,290L846,291L844,296L844,297L845,301L846,302L847,303L848,304L849,305L848,305L847,307L844,308L842,310L842,311L841,312L841,314L840,315L840,315L840,316L840,317L840,318L840,318L840,318L838,318L835,319L832,321L831,322L829,326L828,328L827,328L826,327L825,327L823,327L823,328L822,328L821,328L818,328L817,328L816,328L814,328L812,328L807,328L807,328L806,329L804,331L802,331L800,332L799,332L798,334L798,335L798,335L798,335L797,335L797,335L796,336L796,336L794,335L793,334L792,334L791,333L790,331L790,330L790,330L790,330L789,329L788,328L789,327L790,326L790,326L789,326L789,327L788,325L784,323L784,322L784,322L784,322L783,323L782,323L779,323L779,323L775,325L775,325L773,324L770,324L769,324L767,324L766,324L765,325L765,325L766,323L767,320L767,318L767,317L766,315L766,314L767,311L767,310L766,308L768,309L767,308L767,307L766,308L766,307L764,308L763,308L763,308L763,307L763,306L763,305L764,305L765,305L765,304L765,303L765,302L767,301L766,301L765,302L764,304L764,305L763,305L762,305L761,305L761,305L760,304L761,304L761,302L761,300L762,299L762,298L761,298L762,297L763,297L763,295L765,292L766,289L766,288L766,288L766,287L767,283L767,282L768,281L768,279L768,278L768,277L768,276L767,274L767,271L767,270L767,269L766,269L766,269L766,268L767,266L766,267L766,266L766,264L767,263L768,262L767,262L767,262L767,262L767,261L767,261L767,260L767,260L767,259L767,258L767,258L765,259L765,258L765,258L765,256L766,256L764,256L764,255L763,254L763,254L763,253L763,251L764,251L765,250L766,249L768,249L769,249L770,249L771,248L772,248L772,247L771,247L772,246L773,245L774,245L775,244L777,244L778,244L779,244L779,245L781,246L783,246L784,246L787,246L788,246L790,246L792,246L794,245L795,246L799,246L800,247L806,248L808,248L810,248L812,247L813,247L814,247L815,247L816,248L819,249L820,248L821,248L823,248L826,249L827,249L829,249L830,248L831,248L832,248L833,246L835,240L836,234L836,232L837,232L837,231L836,231L836,232L836,232L836,226L837,223L837,221L838,222L840,223L840,224L841,227L841,227L842,228L842,227L841,227L840,223L840,222L839,221L836,219L836,219L836,218L837,218L838,218L838,218L837,217L837,216L837,212L837,212L837,211L836,211L835,211L834,210L831,208L830,206L828,204L828,203L828,203L829,201L828,200L827,200L827,199L827,199L828,198L829,198L830,198L830,199L831,199L829,197L826,198L825,198L824,197L824,197L824,196L825,195L824,195L824,195L823,195L822,195L822,194L822,194L822,193L821,193L820,194L819,193L818,192L818,192L817,192L817,192L816,192L816,192L815,191L811,190L810,190L808,191L808,191L807,190L807,189L804,188L805,187L806,187L807,186L808,186L807,185L806,185L806,185L805,184L806,184L806,184L807,184L808,184L808,183L807,183L807,183L806,183L805,183L804,183L804,182L804,182L804,181L806,180L810,178L812,179L813,178L815,178L815,177L818,177L820,177L822,180L822,181L825,179L828,179L829,180L829,179L830,179L830,179L830,179L834,179L834,179L834,179L833,177L833,172L832,170L831,167L830,166L830,165L830,165L831,165L833,165L835,164L836,165L836,166L836,167L836,168L837,169L838,169L840,169L842,169L846,170L847,170L848,169L851,168L851,168L850,168L848,167L848,167L848,166L849,164L853,162L855,162L858,160L860,159L861,157L861,157L862,157L861,156L861,150L862,149L862,148L863,147L865,146L869,145L870,145L874,142L877,141L878,140L878,140L880,140L881,141L883,141L884,140L885,141L886,140L885,140L884,139L882,140L881,139L880,139L879,139L879,138L879,137L879,137L881,137L883,138L885,139L885,139L886,139L886,139L885,138L884,138L884,137L885,137L885,137L885,136L883,134L883,133L884,132L884,131L885,131L886,130L887,128L888,127L889,125L890,119L890,118L891,117L891,117L892,118L893,117L896,115L897,113L898,112L901,111L902,110L905,110L907,110L909,109L910,111L911,111L912,112L913,112L912,111L911,111L912,109L912,108L913,106L914,106L917,106L920,106L922,108L921,109L922,110L922,109L923,108L923,107L923,107L924,108L925,108L925,110L925,108L925,106L925,104L925,103L926,103L928,103L931,103L932,104L935,107L935,108L936,108L935,107L932,103L931,103L930,102L929,102L929,101L928,101L928,97L928,96L927,96L927,96L926,96L926,95L926,95L928,94L929,94L929,92L928,92L927,90L926,88L926,85L926,84L925,83L926,83L926,80L926,78L923,77L921,76L922,71L922,69L921,67L921,64L922,59L922,59L923,59L924,60L925,60L926,61L926,61L927,60L927,59L928,57L929,56L930,56L931,57L931,57L931,56L932,52L930,52L929,52L928,54L927,57L926,57L924,58L923,57L923,57L923,56L923,55L924,53L926,51L928,51L929,50L930,50L932,50L933,50L934,49L937,44L938,43L941,42L943,40L944,40L943,42L943,42L942,43L943,45L943,46L943,48L942,50L941,52L941,52L941,55L941,56L941,59L942,60L943,60L946,60L946,61L947,62L947,63L946,64L945,65L944,66L943,66L942,64L942,65L941,66L940,69L940,71L940,71L939,71L939,71L938,72L938,72L939,73L938,73L937,74L937,75L936,75L935,76L935,77L935,79L935,80L935,81L935,82L934,83L933,85L934,85L935,85L936,85L936,86L936,86L936,88L937,89L938,89L939,90L939,92L938,93L937,93L940,93L940,94L940,94L942,94L945,96L947,95L948,95L948,97L948,98L946,100L946,101L947,101L948,101L951,102L952,101L954,99L955,99L958,98L958,97L959,96L960,95L962,94L964,94L965,94L966,94L967,96L970,99L972,98L973,101L974,103L974,104L975,104L977,105L979,106L980,106L980,106L980,105L980,105L980,104L978,103L976,103L975,103L974,103L974,102L974,101L974,100L973,100L973,99L973,99L975,100L977,102L977,102L978,102L981,101L987,99L992,97L994,97L995,96L995,96L996,95L997,94L998,92L1001,92L1002,91L1005,89L1005,89L1005,252ZM1005,22L1003,23L1002,24L999,24L996,24L995,24L996,25L997,25L998,25L999,25L1000,25L1002,27L1001,28L999,28L1000,30L1000,32L1000,33L1000,37L999,37L998,39L999,40L999,42L999,43L999,44L999,45L998,48L998,49L998,50L998,51L997,54L997,56L996,57L995,59L995,61L993,65L992,66L992,67L991,66L990,66L989,66L987,67L985,66L982,66L981,67L982,68L981,69L980,68L979,69L979,69L977,71L977,72L977,73L977,75L978,77L977,79L976,79L973,78L969,80L965,79L965,77L965,77L965,75L966,74L966,73L965,72L964,71L962,67L961,65L961,64L961,64L963,65L964,65L964,65L963,63L963,63L963,62L964,62L964,62L965,61L965,59L964,58L963,58L962,55L961,54L958,49L957,45L956,45L956,44L956,42L956,41L954,40L954,40L954,36L953,35L952,33L951,30L951,29L950,29L950,28L950,27L950,24L949,20L949,19L949,18L949,17L949,17L950,16L951,17L951,17L951,16L949,15L948,15L948,15L947,15L946,15L945,13L944,11L944,10L944,7L944,6L944,4L943,6L944,7L943,8L942,9L942,10L942,10L943,11L942,13L941,17L940,17L940,18L939,17L938,19L937,19L937,18L935,16L934,16L935,17L936,18L935,19L935,19L934,19L932,21L933,21L932,22L931,23L931,23L931,24L929,26L925,30L923,32L922,33L920,33L919,34L915,35L913,35L911,35L910,34L910,34L910,33L910,33L910,33L909,33L909,33L909,34L909,34L907,34L907,33L907,32L908,32L908,31L908,31L908,31L906,31L905,31L902,29L902,28L899,26L898,25L897,23L898,21L898,18L898,18L901,19L903,20L903,20L904,19L905,18L905,18L903,19L902,18L901,17L901,16L901,16L902,15L901,14L901,13L902,11L904,10L905,9L906,8L906,8L904,8L903,9L902,11L900,12L899,12L899,12L898,13L897,14L896,15L894,15L894,14L894,10L895,8L896,6L896,6L897,5L898,5L898,6L900,6L901,5L902,5L904,3L904,3L902,3L902,3L900,4L900,4L899,2L900,2L902,-1L903,-2L903,-2L903,-3L903,-4L904,-5L907,-5L907,-5L907,-4L907,-3L907,-5L1005,-5ZM903,-5L902,-4L901,-3L901,-1L900,0L899,0L898,2L897,3L896,4L895,5L895,6L894,6L894,7L894,6L894,5L894,3L894,2L895,0L894,-1L895,-2L895,-2L896,-1L897,-1L899,-2L899,-3L898,-3L897,-3L895,-4L895,-5L903,-5ZM255,519L254,519L253,518L254,518L254,518ZM978,336L977,336L977,336L977,336L977,335L978,336L978,336ZM974,281L974,282L974,281L974,281L974,281L975,281L975,281ZM957,328L957,328L956,327L956,327L956,327L957,327L957,328ZM905,108L904,109L903,109L903,109L905,108ZM901,109L899,109L899,109L899,109L899,109L901,109L901,109ZM894,112L892,113L892,112L893,112ZM896,110L895,110L894,110L897,110L898,109L898,110ZM182,515L182,515L180,514L178,513L178,513L179,513L180,513L181,514ZM618,325L618,326L618,326L617,326L617,325L617,325L618,325L618,325ZM999,253L1001,254L1002,254L1003,254L1004,254L1004,254L1003,254L1002,254L1001,255L1000,254L1000,254L999,254ZM1004,252L1003,252L999,252L998,252L997,251L997,251L998,250L999,251L1000,251L1003,252ZM1000,250L999,250L998,250L997,249L997,249L997,248L999,249L1001,249L1001,249L1001,250ZM824,167L824,168L823,168L823,168L824,167L824,167ZM829,171L829,172L828,172L828,172L827,172L827,172L827,171L828,171ZM301,242L300,242L299,242L298,242L298,241L300,242L300,241L302,241ZM35,405L35,405L35,405L35,405L35,404ZM38,399L38,400L37,399L37,399L37,399L38,399ZM43,399L42,399L41,399L40,399L41,399L42,399ZM272,522L271,522L271,522L271,521L271,521L271,521L271,521L272,521ZM250,521L249,521L248,521L248,521L249,520L250,520L251,521L251,521ZM276,530L275,531L275,530L275,530L276,530L276,530ZM259,518L259,518L259,518L258,517L259,517L260,517ZM257,519L256,519L256,519L255,519L256,518ZM257,518L256,518L256,518L257,518L257,518L258,518ZM256,524L256,524L257,524L256,525L254,525L254,524ZM141,453L140,453L139,453L139,453L139,453L140,452L141,452L141,453L141,453ZM107,456L106,456L106,456L106,456L108,456L107,456ZM148,351L148,351L147,351L147,351L147,351L147,351ZM58,537L56,538L56,538L57,538L58,537L59,537L59,537ZM175,222L174,222L173,222L172,222L172,222L173,221L174,221L176,219L176,219L175,221L175,222ZM174,220L173,221L173,220L174,219L175,219ZM290,222L290,222L290,222L289,221L289,221L290,220L291,221L290,221ZM282,198L282,198L282,198L283,198L282,199L281,199L281,199L281,196L282,195L284,194L285,193L286,193L286,193L286,194L285,194L284,195L283,196L282,196L282,197ZM258,190L258,191L257,192L256,192L256,191L256,191L256,190L257,190L257,190ZM258,189L257,189L258,188L258,188L258,188L258,188ZM198,203L198,203L198,203L199,202L200,202L200,202L199,203ZM242,237L241,237L241,237L242,236L242,236ZM220,238L220,238L220,238L220,238L220,238L220,237L220,238ZM237,232L236,233L237,231L237,230L237,231L237,232ZM224,237L224,237L223,237L223,237L223,238L222,237L222,237L222,236L223,235L223,235L224,235L224,236ZM698,506L697,506L697,506L697,505L697,505L697,504L698,504ZM690,371L691,372L692,371L694,372L695,372L694,373L693,373L692,373L690,373L690,372L690,372ZM698,419L697,421L696,422L696,422L695,423L694,421L693,420L693,419L693,419L694,419L696,418L696,418L698,417L700,417L700,417ZM722,413L721,414L720,414L721,412L721,412L722,411L723,411L724,410L724,410L724,410L724,411L724,412L723,413ZM717,421L716,422L715,422L715,422L716,421L717,420L718,418L719,416L719,415L720,415L720,415L720,415L721,415L721,417L720,418L720,420ZM706,421L706,422L707,423L707,424L706,425L705,425L704,425L704,425L703,424L703,423L703,422L704,421L706,421L706,421L706,421ZM617,532L616,532L616,532L616,531L616,531L616,531L618,530L618,530L619,531L619,531ZM620,533L619,534L619,534L618,533L618,533L619,532L619,532L620,533ZM690,422L690,422L689,422L689,421L689,421L689,420L690,421L691,421L691,421L691,422ZM684,425L683,426L682,426L681,425L681,425L682,425L683,424ZM638,539L639,539L639,539L639,539L640,539L640,540L640,541L639,541L638,541L637,541L638,540ZM625,552L624,552L624,552L623,552L623,551L623,551L624,550L625,550L625,551ZM684,417L684,418L684,417L683,415L683,414L685,414L685,414L685,415L685,415L685,416L685,417ZM627,535L627,535L628,536L627,536L626,535L625,536L625,536L624,535L624,535L624,535L625,535ZM638,535L638,535L637,535L637,534L637,533L638,533L638,533L638,534ZM635,549L635,549L635,549L635,548L635,548L635,547L636,548L636,548L636,549ZM633,550L632,551L631,551L631,551L630,550L630,549L630,548L630,548L630,547L631,548L631,548L632,549L632,549ZM950,350L949,351L949,350L950,350L950,350ZM947,362L947,362L946,362L946,362L946,362L945,362L945,361L945,360L945,360L947,360L948,361L948,361L948,361L947,361ZM807,98L805,100L804,100L804,100L803,100L804,99L804,97L805,97L806,95L807,95L807,95L807,95L807,97L807,97ZM787,59L786,60L786,59L787,58L788,58L788,58L787,59ZM800,78L799,78L799,78L798,77L798,75L798,74L798,74L798,74L799,74L800,74L800,74L800,76L801,77ZM794,63L791,64L789,64L789,64L790,63L791,63L791,61L789,60L789,60L789,59L790,59L791,58L791,58L791,58L792,59L793,60L794,60L794,61ZM791,70L791,72L792,74L792,74L791,75L790,75L789,75L789,75L790,74L790,73L790,73L790,73L789,73L788,74L788,74L788,74L788,73L788,72L788,72L788,71L789,71L789,71L789,71L790,71ZM793,72L792,72L792,72L792,72L792,72L792,71L792,70L793,69L793,69L792,69L793,68L794,67L794,67L795,67L794,69ZM837,-5L837,-4L837,-3L836,-2L836,-2L836,0L836,1L835,2L835,2L835,2L835,-1L835,-2L835,-3L835,-3L834,-3L834,-3L833,-4L833,-4L833,-4L832,-4L832,-4L832,-5L832,-5L837,-5ZM818,22L818,22L817,22L816,21L816,20L816,20L816,19L817,20L818,21L818,21L818,21L818,22ZM809,111L809,112L810,112L810,112L809,113L808,114L807,114L807,114L806,114L805,112L805,110L806,110L808,110ZM824,14L823,14L823,13L824,13L825,13L825,13ZM820,23L820,23L820,22L819,21L820,21L821,21L820,22ZM819,17L819,18L820,18L821,18L821,18L822,19L822,20L821,20L821,20L820,19L818,19L818,19L818,19L818,19L818,18L817,18L817,19L817,19L817,18L816,18L817,17L817,16L817,15L818,16L819,16L819,17L819,17ZM822,15L821,15L821,15L821,14L820,13L820,13L819,12L819,12L820,12L821,13L821,14L822,14L822,14ZM790,29L789,32L789,32L788,33L787,34L788,34L789,34L789,35L788,35L787,36L786,37L785,38L784,38L784,39L784,40L783,40L783,40L782,39L784,38L784,37L784,37L784,37L783,36L783,35L783,35L783,35L783,35L783,34L782,34L782,34L782,33L782,32L783,32L783,32L783,32L784,32L784,32L785,32L786,32L786,32L785,31L785,30L785,30L787,29L790,27L790,27L790,27L790,28ZM790,53L789,53L789,53L789,53L788,52L789,52L790,52L790,52L790,53ZM791,44L791,45L791,46L791,47L791,47L791,47L792,48L793,48L795,48L795,48L795,49L795,49L794,50L793,51L793,52L792,52L792,52L792,49L791,49L790,49L789,49L789,48L788,47L786,46L785,46L785,45L785,45L786,44L786,44L787,44L787,44L787,44L787,43L787,43L789,42L789,41L789,41L790,41L791,43ZM781,41L782,42L781,43L780,43L778,42L778,42L779,42L779,41L779,41L780,42L780,41L781,41ZM781,51L780,51L780,51L780,50L779,49L779,49L779,47L779,46L780,46L781,46L781,50ZM756,102L756,103L755,102L755,102L753,101L754,101L754,101L756,101L756,101ZM779,53L779,53L778,53L778,53L778,52L779,52L779,52L779,53ZM998,64L998,65L997,65L997,64L997,61L997,60L999,55L1000,54L1001,51L1001,50L1002,48L1002,47L1003,47L1003,47L1003,47L1003,48L1003,49L1003,49L1001,53L1001,55L1000,56ZM985,85L985,85L983,85L981,84L981,81L982,80L985,83L985,84ZM972,95L973,96L972,96L971,96L970,96L970,97L969,97L968,96L967,95L967,95L967,93L967,92L968,92L968,91L969,90L970,90L970,91L970,91L972,92L972,92L972,93L971,93L971,94L971,94ZM962,86L961,86L960,86L958,87L958,87L958,86L958,86L959,85L959,85L959,84L959,85L960,85L961,85L961,85ZM963,76L962,76L962,76L961,75L962,75L962,74L962,74L963,75ZM951,87L952,88L954,88L954,88L954,89L955,90L954,91L953,91L952,91L948,89L948,87L948,86L950,86ZM943,88L942,88L942,87L940,86L940,86L941,86L942,87L942,87L943,87ZM939,87L938,87L938,87L937,87L936,84L936,84L937,84L938,85L939,87ZM945,89L945,89L944,88L944,88L945,87L945,86L946,84L947,83L947,83L947,84L945,88ZM944,73L944,73L943,73L943,72L943,71L943,70L943,69L944,70L944,71L944,72ZM950,94L949,94L948,94L948,94L948,93L948,93L950,93L950,94ZM948,48L948,49L946,48L947,47L948,47L949,47L948,48ZM923,89L923,89L923,87L924,84L924,84L924,85L924,85L924,86L924,87L926,87L926,87L923,88ZM836,216L836,217L835,216L835,215L834,214L834,214L835,215ZM837,150L837,151L836,151L836,152L836,152L835,152L833,151L833,151L833,150L834,150L835,149L837,150ZM892,115L891,116L890,116L890,116L890,115L892,113ZM942,255L942,256L942,256L942,256L942,257L941,256L940,257L940,257L939,256L940,256L941,256L941,255L942,256ZM925,301L924,302L923,301L923,301L923,300L924,301ZM923,277L922,278L922,278L922,278L923,277L923,276L923,277L923,277ZM886,292L886,292L883,291L882,290L882,290L882,289L882,289L884,289L886,290L886,291L887,291ZM862,306L861,306L861,306L860,306L860,305L860,305L860,304L861,305L862,305ZM860,303L860,303L859,303L858,303L859,302L859,302L859,301L859,301L861,300L862,301L862,301L861,303ZM563,297L562,298L562,297L561,297L562,296L562,296L563,296ZM600,306L600,306L598,306L597,305L597,305L597,304L598,304L599,304L600,305L600,306ZM593,307L593,307L590,306L590,306L589,305L592,306ZM585,307L585,307L584,306L585,306L585,306L586,307L586,307ZM590,308L591,309L590,309L589,309L588,309L587,309L586,308L586,307L587,307L588,307ZM613,315L613,315L616,315L617,315L617,316L616,317L615,317L612,316L611,315L611,315L611,315L612,314ZM980,338L980,338L979,338L978,338L978,337L979,337L980,338ZM986,240L986,240L985,240L985,239L985,239ZM982,228L981,229L981,228L981,228L980,227L979,227L979,227L980,226L980,225L981,226L981,227L982,227ZM983,231L983,232L982,231L981,231L981,231L981,230L981,230L982,230L982,230ZM986,236L986,237L985,236L984,236L984,235L983,235L983,234L982,232L982,232L982,232L983,233L983,233L984,234L985,235L986,236L986,236ZM986,242L986,242L986,242L985,242L985,242L983,239L983,239L984,239ZM987,241L988,242L987,242L987,241L987,241ZM979,232L979,233L979,232L978,231L978,229L978,229L978,228L978,228L978,226L978,226L978,226L978,227L979,228L979,228L979,230L979,231L979,232ZM883,135L884,136L884,136L884,136L883,137L882,136L881,136L881,136L881,135L882,135ZM195,272L195,272L195,272L195,271L195,271L195,271ZM170,294L169,296L169,295L170,293ZM169,284L169,284L169,283L170,282L171,282L171,283L170,283L170,283ZM256,377L255,378L255,378L255,377L256,377L256,376L256,376ZM203,273L201,274L200,274L201,273L202,272L202,272L203,273ZM196,272L196,272L195,272L196,272L196,271L196,270L196,270L196,270ZM208,275L207,275L206,274L207,274L207,274L207,273L207,273L208,274ZM155,345L153,346L153,346L154,346ZM156,338L156,338L156,337L156,337L156,338ZM159,315L159,315L160,313L161,311L161,310L161,311L160,313ZM157,345L156,345L156,345L157,344L158,342L158,341L157,339L157,339L158,339L158,341L158,343L157,344ZM148,352L148,352L149,350L151,348L151,348L150,350ZM72,405L71,406L70,406L70,406L71,406L72,405L72,405L73,405ZM103,391L103,394L103,393L103,392L103,392ZM32,401L32,401L32,401L31,401L31,401L32,401L32,401L33,400L32,400ZM9,407L8,407L7,406L7,406L7,405L8,405L9,406L9,406L9,406L9,407ZM36,404L36,404L36,402L35,401L36,402L36,402ZM138,461L138,461L137,462L138,462L138,461L139,462L139,463L139,464L139,464L139,464L139,465L139,466L137,466L137,465L136,464L136,463L135,462L135,461L135,461L136,461L136,461L137,461L137,460ZM138,484L137,484L137,483L137,483L136,483L136,483L135,482L136,482L137,482L138,483L138,483ZM134,480L134,480L134,480L133,480L133,479L132,479L132,479L133,479L133,479L134,479L134,480ZM129,478L130,478L131,478L131,478L131,478L132,479L132,479L131,479L131,479L130,479L129,478L129,478L128,478ZM142,444L142,444L141,443L140,443L141,442L142,442L142,440L142,439L142,439L142,438L142,437L141,437L139,434L137,434L135,434L136,434L137,434L138,434L139,434L140,435L140,435L141,436L141,436L141,436L141,437L142,437L143,438L143,440L142,441L142,444ZM171,476L171,476L170,477L169,476L169,476L168,476L168,475L168,475L169,475L170,476ZM167,463L167,464L166,464L166,462L167,462L167,462ZM180,491L180,492L179,493L177,493L174,494L174,493L174,493L174,492L174,492L174,492L175,492L176,491L176,491L178,491L178,491L179,491L180,490L180,490ZM169,481L169,481L169,481L170,480L171,479L171,479L171,479L172,478L172,478L172,477L171,477L171,476L172,476L173,476L172,476L173,478L171,480L170,480ZM147,448L149,449L150,450L151,451L152,452L152,452L152,454L151,456L151,457L151,456L151,456L150,455L150,455L151,455L151,454L152,453L151,452L150,451L150,450L148,450L147,449L147,449L146,449L146,448L146,448L146,448ZM156,469L156,469L155,469L153,467L153,467L153,467L153,467L155,468L155,468ZM164,474L163,475L162,473L161,472L160,472L160,471L161,471L161,471L161,470L160,468L159,468L159,467L159,467L160,468L160,469L161,470L161,472L163,472L163,473ZM159,461L159,462L159,462L158,462L157,462L158,462L158,461L158,461L158,460L157,458L156,458L156,457L155,457L155,456L156,456L156,456L157,459L157,459ZM136,482L135,482L135,481L134,481L135,481L135,480L135,480L135,481L136,481L136,481L136,482ZM98,438L97,439L97,439L96,438L96,438L97,438L97,438ZM137,456L137,457L137,458L137,459L136,459L136,460L135,460L134,460L134,460L133,459L133,458L133,459L132,458L131,458L131,457L132,457L132,457L132,457L132,456L132,456L132,456L133,454L133,453L133,451L133,451L134,452L135,452L135,453L135,454L136,455ZM102,457L101,457L102,457L102,456L102,457L102,457ZM115,430L115,431L114,429L113,426L112,424L113,425L113,426ZM93,487L92,488L90,489L89,489L88,488L88,488L87,487L87,487L88,487L89,488L89,487L89,487L88,485L88,485L89,484L91,484L92,484L92,485L92,485L93,487ZM97,437L97,438L97,437L97,436L97,436ZM122,477L122,477L121,476L120,475L120,475L120,475L122,476ZM130,436L131,436L132,436L132,436L134,436L135,436L135,436L135,436L133,437L130,437L129,438L128,438L127,438L126,436L126,436L127,437L128,437L129,436L129,436L129,436L129,435ZM113,452L111,454L111,453L112,452L112,452L113,451L113,451L113,450L114,450L114,450ZM44,523L43,523L44,522L44,522L44,520L45,521L45,521ZM45,528L44,529L44,528L44,527L45,527L45,527L45,526L45,527L45,527ZM10,515L9,516L8,515L11,515L11,515L11,515L10,515ZM104,509L104,509L105,509L105,509L106,509L106,509L105,509L105,510L104,510L104,510L103,509L104,509ZM53,500L53,500L52,499L53,498L53,497L54,497L55,497L55,497L54,498ZM275,529L275,529L274,529L274,529L273,528L273,528L273,528L273,528L274,528L274,528L275,529L275,529ZM291,562L290,563L289,562L289,561L289,561L290,560L290,559L291,559L291,560ZM292,555L291,556L291,556L291,556L289,556L289,555L289,555L290,554L289,554L289,554L288,552L288,552L288,552L289,552L290,552L290,553L291,553L291,553L291,554L291,554L291,554ZM279,534L279,535L279,534L279,534L279,533L279,533ZM272,520L270,520L270,520L271,519L272,519ZM283,526L283,526L282,526L282,525L282,525L282,525L282,525L283,525L283,525ZM288,542L287,542L287,542L287,542L287,541L288,541L288,541L288,542ZM283,531L283,532L282,531L282,531L282,531L282,530L283,530L283,531L284,531L284,531L284,531ZM287,548L287,548L286,547L286,546L286,545L286,545L287,545L287,546L288,547ZM287,539L286,539L285,539L285,538L285,538L285,537L285,537L286,536L286,537L286,537L287,538L288,539ZM285,541L284,541L283,541L283,540L283,538L283,538L283,538L284,538L284,538L285,539L285,539L285,541ZM180,479L181,479L181,479L182,479L183,480L183,480L182,480L181,480L181,479L179,479L179,479L179,479ZM193,485L193,486L192,485L191,485L191,485L191,485L193,485L193,485ZM181,488L180,488L180,488L180,487ZM191,485L190,485L190,484L190,484L190,484L189,484L189,484L190,484L190,484ZM186,485L187,485L188,485L188,485L188,485L188,485L187,486L186,485L186,485ZM925,90L925,90L924,90L924,90L924,89L924,89L925,89L925,89ZM909,107L908,107L908,107L909,107L909,107ZM-5,22L-5,22L-4,23L-4,23L-3,26L-3,27L-2,32L-1,34L0,38L0,39L2,45L3,46L3,47L3,48L2,49L2,51L1,52L1,53L0,53L-1,54L0,54L0,54L1,53L2,52L3,52L4,52L4,52L3,53L4,53L5,52L7,51L15,48L17,48L20,49L22,50L24,52L27,53L31,54L32,54L35,55L36,56L37,57L39,59L41,60L43,61L44,63L47,68L48,69L50,69L53,70L58,73L60,74L62,74L63,75L65,76L66,76L66,78L67,78L68,79L69,80L69,80L67,84L67,84L69,82L70,81L70,81L71,81L73,81L75,81L77,81L78,80L79,81L80,80L80,80L81,80L83,81L84,81L87,82L89,81L89,82L90,83L91,83L92,83L93,83L95,84L95,85L96,87L96,88L95,93L94,95L94,97L95,98L96,100L96,100L97,103L97,104L97,105L96,107L96,108L97,111L97,112L96,113L96,114L95,115L95,116L96,117L96,117L97,118L98,119L99,121L101,123L102,125L102,126L102,126L101,127L100,127L100,128L100,128L101,128L102,128L103,128L104,129L105,130L106,131L108,132L110,134L110,135L111,136L112,138L112,140L112,140L112,141L110,142L109,144L109,144L110,143L112,141L113,141L114,141L115,142L117,142L118,143L120,146L121,148L122,149L122,148L121,147L120,145L119,144L119,144L119,143L119,142L119,141L120,140L120,139L121,139L121,138L121,138L122,137L123,137L123,138L123,138L124,138L125,139L125,139L125,140L126,140L126,142L126,143L126,142L127,140L127,140L128,139L128,138L128,138L126,135L126,135L126,134L127,134L127,133L127,132L128,131L129,129L130,128L130,127L131,127L130,127L130,127L130,125L130,124L129,123L128,122L128,121L128,120L128,119L128,118L128,118L127,117L126,116L126,113L126,110L125,108L125,106L125,105L125,105L125,104L125,103L126,103L126,103L125,103L125,102L125,102L126,101L125,101L125,100L123,99L124,99L124,98L124,98L124,98L123,98L122,97L122,96L121,95L121,93L120,91L120,91L119,91L119,91L119,90L119,90L126,87L127,87L130,85L132,84L133,83L136,81L137,81L137,80L141,76L142,74L143,73L144,71L146,69L147,67L147,66L148,63L148,61L148,57L148,54L148,49L147,48L147,46L146,42L146,41L145,40L142,35L139,32L139,31L138,30L136,29L135,29L131,25L130,25L130,24L130,24L130,22L130,21L130,20L131,20L132,17L133,15L134,14L135,14L136,13L137,11L137,11L136,10L136,9L137,8L137,8L137,6L137,6L138,6L140,8L141,8L140,7L139,6L139,5L141,4L141,3L140,2L140,1L141,0L141,-1L139,-1L138,-2L139,-2L140,-2L140,-3L139,-5L211,-5L211,-5L211,-4L211,-4L211,-3L211,-2L211,-1L210,-1L208,0L203,0L202,0L202,0L203,1L205,1L210,1L210,1L211,2L211,3L212,5L212,6L211,7L211,8L211,9L210,11L211,12L213,12L214,13L214,13L213,15L213,15L213,16L213,17L213,17L213,18L212,19L212,20L211,21L211,21L211,21L210,19L210,19L209,19L209,19L209,20L209,20L209,21L208,21L206,22L206,22L207,22L209,23L210,23L211,23L213,21L214,20L215,20L216,20L217,20L220,20L220,20L221,20L222,21L222,22L223,23L223,25L224,26L224,26L224,27L224,29L223,32L223,33L222,34L221,35L218,35L217,36L217,37L217,37L219,36L221,35L222,35L223,34L223,32L224,28L225,27L226,27L226,27L227,30L227,30L227,31L225,33L226,33L227,31L228,30L228,29L228,28L228,29L229,31L229,33L229,34L229,35L229,36L229,34L229,33L230,32L230,32L232,30L234,29L235,28L236,27L238,27L239,26L239,24L240,23L240,23L241,22L242,22L242,22L243,23L243,24L244,25L244,26L244,28L244,28L245,26L245,26L245,25L245,24L244,23L244,22L244,21L245,21L246,21L246,20L245,20L245,19L246,18L246,18L247,19L247,18L247,18L247,17L248,18L249,17L250,17L250,17L249,16L248,16L248,16L247,15L247,14L247,14L247,14L248,14L248,14L248,12L249,12L250,12L250,12L249,10L249,10L250,9L251,10L253,11L253,11L253,11L252,10L251,9L250,9L250,8L249,7L249,6L249,6L249,4L250,4L250,3L251,3L251,3L253,5L253,4L252,4L252,3L252,2L252,2L252,0L253,-1L254,-5L254,-5L258,-5L258,-5L258,-5L259,-4L259,-3L258,-2L256,-1L256,0L256,0L257,-1L259,-1L260,-1L261,1L261,3L260,5L261,4L262,3L263,4L263,5L263,6L264,8L265,9L264,10L263,11L263,11L265,12L265,12L265,13L265,13L266,12L267,12L268,15L267,16L266,17L265,17L263,17L263,17L263,17L264,18L266,17L268,17L269,17L269,17L270,17L269,17L269,18L269,18L270,19L270,20L269,20L270,21L271,20L272,21L272,22L273,24L271,26L270,26L268,28L268,29L267,30L267,30L269,28L270,27L270,27L271,28L270,28L271,28L273,27L274,27L275,27L275,27L275,30L273,32L271,33L270,34L269,35L270,35L272,34L273,33L275,33L276,33L278,36L279,36L280,36L281,37L282,38L282,38L281,39L281,39L281,41L281,42L280,43L279,43L278,44L278,44L277,44L276,44L277,45L277,45L278,45L279,45L280,45L282,45L282,46L282,46L282,47L281,48L281,48L281,49L282,49L283,49L283,49L284,49L287,52L287,54L286,55L287,56L287,58L285,58L280,58L277,56L277,56L278,55L277,55L277,56L276,56L277,57L280,58L281,59L282,59L282,60L283,60L283,61L282,61L281,62L281,62L284,63L285,63L286,63L285,64L283,64L283,65L285,66L286,65L287,65L287,68L287,68L286,69L286,69L287,69L288,70L289,70L289,71L289,71L290,71L291,70L291,70L292,70L292,71L293,72L294,72L294,73L295,72L295,72L296,73L296,74L295,75L296,75L296,76L297,77L297,78L296,79L295,81L295,82L294,83L293,84L294,84L296,82L297,81L300,81L300,80L301,80L302,81L302,82L303,82L303,82L304,82L304,83L301,86L301,87L301,88L301,87L304,84L305,84L305,83L306,82L307,82L308,83L309,84L309,86L310,88L313,89L314,89L315,88L316,87L317,87L318,87L318,89L319,90L320,90L321,91L322,91L323,92L323,92L322,93L321,94L320,95L318,95L316,95L316,96L315,96L314,97L313,97L312,99L312,100L311,100L310,100L309,100L308,101L308,101L308,101L306,102L304,103L302,104L301,103L301,103L300,104L299,105L299,105L298,106L298,107L298,107L298,107L297,107L295,106L296,107L298,108L298,109L298,109L296,110L296,111L297,111L297,111L296,112L296,112L296,112L298,112L299,110L300,109L301,109L303,108L304,107L305,106L307,105L309,103L311,101L314,100L317,99L318,99L318,99L317,99L316,99L314,99L314,98L314,98L314,98L316,97L321,98L323,98L325,102L325,103L325,104L325,105L324,105L322,107L322,107L322,107L323,107L323,108L323,109L324,108L326,106L328,105L329,105L331,105L331,105L332,105L332,107L333,107L335,107L336,109L336,110L337,111L337,111L337,112L337,112L337,113L337,114L337,116L337,118L337,119L337,120L337,121L337,122L337,122L334,123L333,123L333,123L334,123L335,123L337,124L338,124L338,125L338,125L338,126L337,126L336,125L336,126L337,127L338,127L338,128L339,128L338,129L335,132L333,134L331,136L327,139L326,139L326,139L324,139L322,139L319,140L319,140L317,141L317,141L315,142L313,141L313,142L312,142L312,142L311,143L308,148L307,149L305,151L303,153L301,154L300,156L298,157L295,157L294,157L292,157L290,157L288,158L287,157L283,159L282,157L282,157L279,157L278,156L276,156L274,156L273,156L272,156L270,156L269,157L266,157L265,156L264,156L262,156L261,156L258,156L255,156L252,156L251,156L246,157L245,156L243,157L242,157L241,157L241,157L240,157L239,158L239,158L238,159L236,160L233,166L233,168L232,169L231,170L230,170L225,171L223,172L224,172L223,173L222,173L221,174L220,174L220,175L218,177L215,180L213,183L212,185L211,185L210,186L209,185L208,184L207,184L204,183L198,182L199,182L200,183L202,183L203,183L206,185L208,185L209,186L210,187L209,189L209,190L208,192L205,195L204,196L201,200L199,202L198,203L196,204L193,206L192,206L191,206L189,207L188,208L187,208L183,211L182,211L181,212L180,213L179,214L179,215L178,216L176,218L174,219L173,219L172,221L171,221L168,221L169,222L171,222L171,223L170,224L168,225L165,228L166,227L169,225L171,225L173,223L175,222L176,222L176,220L176,220L177,218L178,217L179,215L180,214L183,213L185,210L186,210L187,209L188,208L188,208L190,207L192,206L195,205L196,205L197,204L199,204L203,201L204,200L206,198L207,197L208,195L210,193L212,191L213,189L214,187L217,184L219,183L219,183L221,182L222,181L224,180L227,178L230,176L234,175L239,173L243,171L245,171L249,171L250,171L255,172L257,173L260,175L261,176L261,177L259,177L258,177L259,177L260,179L260,181L259,182L257,183L256,184L256,185L255,185L254,186L253,187L251,188L250,188L249,188L246,187L245,186L244,186L244,187L242,187L241,187L240,186L238,188L239,188L240,187L241,187L242,188L246,189L246,190L247,192L248,193L249,192L250,191L251,191L253,190L253,191L255,191L256,192L256,193L255,194L254,197L253,199L251,200L251,201L252,201L253,200L254,200L255,201L255,202L254,203L254,204L255,206L256,206L256,208L257,209L257,210L257,211L258,212L261,212L261,212L263,213L264,213L264,213L262,215L264,215L265,217L266,217L267,217L268,217L269,218L269,218L270,218L271,218L272,218L274,218L274,219L274,220L275,219L276,220L277,220L277,219L279,218L281,217L282,217L282,218L282,219L283,219L284,220L285,219L286,220L287,220L287,222L287,222L287,223L286,223L289,223L289,224L290,224L289,225L289,225L288,225L287,225L286,226L285,226L285,226L284,226L283,227L283,227L281,228L278,229L276,230L274,231L271,232L271,232L270,232L269,233L268,232L268,233L267,232L266,232L267,233L267,234L266,234L266,235L265,235L264,234L264,234L263,233L263,233L262,233L262,234L262,235L261,233L260,234L259,235L260,235L260,236L259,237L259,237L258,238L257,239L256,240L255,242L255,242L253,244L252,244L251,244L250,245L250,246L250,246L249,246L249,247L249,247L248,246L247,247L247,246L246,244L245,243L244,243L244,244L244,244L243,243L243,240L243,239L243,236L245,233L245,233L243,235L243,235L243,234L244,234L245,233L246,233L247,232L248,232L249,231L249,231L248,231L247,232L247,231L247,231L254,226L256,226L258,225L259,224L258,224L260,224L259,224L259,225L259,226L259,226L260,226L261,228L261,226L262,225L265,224L267,224L268,223L266,223L263,223L262,223L259,223L257,223L256,223L256,224L255,223L255,223L254,223L255,222L257,220L259,218L259,218L260,217L259,217L258,217L258,217L257,216L257,216L257,217L255,220L254,220L253,221L251,222L248,224L245,225L245,225L243,224L244,223L244,223L244,223L243,223L243,224L243,225L243,225L242,225L241,226L240,227L240,226L238,227L236,227L236,227L236,226L235,226L234,226L234,226L234,226L234,227L234,228L234,229L234,229L235,230L235,230L235,230L233,232L232,232L231,232L230,233L230,233L229,234L229,234L228,233L227,233L227,235L226,235L226,235L226,236L225,236L225,235L225,234L225,234L224,234L224,234L223,234L223,235L223,235L222,235L222,234L222,235L221,236L221,237L221,237L221,237L220,237L219,236L219,236L219,236L220,235L219,235L219,235L219,235L219,234L219,233L219,234L218,235L217,235L217,236L216,239L216,240L216,240L215,241L214,241L213,241L212,242L212,242L212,241L212,241L211,242L211,242L211,241L211,241L210,241L210,243L210,243L210,242L210,242L210,242L210,243L209,244L209,243L209,243L208,243L208,243L208,243L208,243L207,243L206,244L205,245L206,245L206,245L204,247L203,249L202,252L201,252L201,252L201,254L200,256L200,256L201,257L201,257L201,258L202,257L202,257L202,258L202,258L202,258L201,259L200,259L200,260L199,260L198,262L199,262L200,262L201,263L202,265L202,265L202,266L203,266L203,268L204,269L205,269L207,269L208,268L208,267L207,266L207,265L206,265L206,265L206,265L206,265L206,264L206,265L207,265L208,266L208,268L208,269L208,270L208,270L207,270L204,270L203,271L202,271L202,271L202,271L202,269L201,269L199,271L198,271L197,272L197,272L197,270L197,269L197,269L196,270L196,269L196,269L195,268L195,268L195,269L195,270L195,272L194,273L192,274L190,274L189,274L187,274L186,274L185,275L182,275L181,274L180,275L179,276L175,278L174,278L173,279L173,280L172,280L172,281L171,281L172,280L172,279L172,277L172,276L172,275L171,275L172,276L172,278L172,279L171,281L171,281L170,282L170,282L169,282L169,283L169,284L169,284L171,285L171,285L171,285L172,286L171,287L171,288L171,289L171,291L170,292L170,292L171,290L170,290L170,291L170,293L169,295L168,295L167,295L168,296L167,296L167,297L167,298L166,298L166,298L166,298L166,299L165,299L164,302L163,302L162,302L163,301L163,300L162,300L162,299L161,299L160,298L159,298L157,296L157,296L157,295L158,293L158,292L159,292L161,291L161,291L161,290L160,291L159,292L158,292L158,293L157,293L157,294L157,295L157,295L157,296L157,297L158,298L158,301L159,302L160,304L161,304L161,305L161,306L160,307L161,306L161,307L162,308L162,308L162,309L161,309L161,309L161,308L161,309L161,309L161,310L161,310L160,311L159,312L159,313L157,318L157,319L156,319L156,319L155,320L155,320L154,322L154,323L153,323L153,322L153,320L154,318L155,316L156,316L156,314L155,314L154,314L154,313L155,312L154,312L154,312L154,311L154,311L154,310L154,310L154,309L154,309L154,310L153,310L153,310L153,310L153,310L152,310L152,310L151,309L151,308L150,308L151,306L151,306L152,306L153,306L153,306L152,306L151,305L151,305L150,304L150,305L150,305L150,304L151,304L151,304L151,303L151,302L150,303L150,302L150,302L151,302L151,302L152,301L152,300L151,301L151,300L152,298L152,297L153,297L154,297L154,297L153,297L153,296L154,296L154,296L153,296L153,295L153,295L152,295L152,296L152,296L152,297L152,297L151,297L151,297L151,297L151,298L150,298L150,297L150,297L150,297L150,298L149,298L149,299L149,299L148,299L148,299L148,300L149,300L149,301L149,301L148,301L148,301L148,302L148,302L148,303L148,304L148,304L148,305L148,307L149,308L149,309L149,309L149,309L148,309L148,308L147,307L147,307L147,306L147,307L147,308L149,310L150,311L150,312L150,312L149,312L149,311L148,311L146,310L145,309L145,310L145,310L144,309L144,309L144,308L143,308L142,309L142,309L142,308L142,307L143,306L143,305L144,304L144,303L143,304L143,305L142,306L141,306L141,307L141,309L141,309L142,309L143,309L143,309L145,311L147,312L148,312L149,313L150,314L151,315L151,315L150,316L150,317L150,317L149,317L148,317L146,314L145,314L144,312L143,312L143,312L145,313L145,314L146,316L147,316L148,317L149,318L150,318L150,319L150,319L151,320L151,321L149,321L149,321L149,322L149,322L148,321L146,319L146,319L146,320L147,321L148,322L149,323L150,323L150,324L150,324L150,325L149,325L149,325L148,324L147,323L147,322L147,322L144,321L142,321L142,321L142,322L144,322L145,322L146,323L147,323L147,324L148,325L148,326L149,326L151,325L152,326L153,326L153,327L153,328L154,329L155,334L157,338L157,338L157,338L155,335L155,333L154,330L154,329L153,329L153,329L153,330L153,330L153,331L153,331L154,332L154,333L155,335L154,334L153,334L152,334L152,333L152,334L152,335L151,334L150,334L151,335L150,335L149,335L149,336L149,336L148,336L147,335L146,335L146,334L146,335L146,336L146,337L147,337L148,337L150,337L151,337L151,336L152,337L152,338L152,339L152,340L153,340L153,339L153,337L154,337L155,337L155,337L155,338L155,339L155,340L153,342L152,343L151,344L150,343L149,343L149,343L148,343L148,343L148,342L148,342L147,342L147,342L146,343L145,342L143,342L144,342L147,344L148,344L148,345L148,345L147,346L147,346L147,347L146,348L145,347L143,346L144,347L145,348L146,348L149,348L150,348L149,349L148,350L147,350L146,350L146,351L146,351L145,351L143,351L143,351L142,352L141,352L141,352L140,351L140,351L140,352L140,352L140,353L139,354L138,355L137,355L137,355L136,357L136,358L135,359L135,359L135,358L135,357L135,359L135,360L131,360L129,360L127,362L126,362L124,365L124,367L123,366L123,366L123,365L123,366L123,368L123,368L122,369L121,369L120,370L120,371L119,371L118,372L117,372L117,373L117,373L116,374L115,374L115,374L114,374L114,375L113,375L112,375L111,375L111,375L112,375L112,376L112,377L112,377L111,377L111,377L111,377L111,376L110,376L110,377L110,377L109,376L109,376L109,377L110,378L110,378L110,378L109,379L109,379L109,379L108,380L108,380L108,381L107,382L107,382L106,382L106,382L107,382L107,383L106,383L106,383L105,384L106,384L106,384L106,385L105,385L105,385L105,385L105,385L106,385L105,386L105,386L105,387L104,387L104,388L104,388L105,388L104,389L103,389L103,389L103,390L103,390L103,391L103,392L103,392L103,393L103,394L103,395L104,399L104,400L105,404L106,407L108,412L111,417L112,418L111,418L111,419L111,420L111,421L112,422L112,424L112,423L111,421L111,419L111,417L111,417L110,418L110,419L110,419L110,418L110,417L110,417L110,416L109,416L109,416L109,415L109,415L109,415L109,416L109,417L110,419L110,420L110,421L114,431L115,432L116,433L116,435L116,437L115,442L115,445L115,445L115,444L115,444L114,446L114,447L113,449L113,450L112,451L111,451L110,452L109,451L107,452L106,452L106,451L106,451L106,450L106,450L108,451L108,451L107,450L107,450L106,450L105,447L104,446L104,445L102,444L101,443L100,442L99,439L99,438L99,438L99,437L100,436L99,436L99,437L98,437L98,438L98,437L97,436L98,434L98,433L97,433L96,434L97,434L96,435L96,434L95,434L95,434L94,432L92,429L92,428L92,428L92,428L92,427L93,426L94,425L94,424L94,424L94,424L94,424L93,424L93,423L92,423L92,423L92,424L93,424L93,425L92,425L92,426L92,425L91,426L91,425L91,425L90,424L91,420L92,418L92,415L92,414L92,413L91,412L86,407L83,402L79,401L77,401L77,401L76,402L77,402L76,403L76,403L75,403L73,404L72,404L71,404L70,405L69,405L68,405L67,405L67,404L67,403L67,404L68,404L68,404L68,404L67,403L66,402L65,400L65,400L65,400L65,400L65,399L65,399L65,399L64,399L64,400L64,400L64,400L63,399L60,398L57,397L59,397L60,397L60,397L60,397L59,396L58,397L58,396L57,397L56,397L55,397L53,398L51,398L51,398L51,398L53,397L53,396L53,396L52,396L52,396L51,396L51,396L51,397L50,398L50,398L48,399L48,398L48,398L48,398L48,398L47,399L43,399L43,399L44,399L45,399L45,398L45,397L44,397L44,397L44,396L44,395L43,394L43,395L43,396L42,397L42,398L41,398L40,398L37,398L36,397L35,397L35,397L34,398L32,398L32,398L31,398L30,399L29,400L25,399L25,398L24,398L23,398L22,399L21,400L22,401L23,401L25,401L26,400L27,400L27,400L27,400L28,400L28,400L28,401L27,401L27,402L27,402L28,403L29,403L29,402L30,401L31,401L30,402L31,402L31,403L31,403L31,404L30,404L29,404L29,405L29,405L29,405L28,405L28,405L28,405L28,406L28,407L29,407L30,408L32,409L33,409L33,410L34,410L34,410L34,411L33,411L33,412L33,412L32,412L32,411L31,412L31,412L31,411L31,411L30,410L29,410L29,409L29,409L28,409L28,409L27,409L27,408L27,408L26,407L24,407L24,407L24,407L24,407L25,408L25,409L24,409L24,410L24,410L24,411L23,411L23,411L22,410L22,409L20,409L20,409L19,411L18,411L16,410L13,409L13,409L14,409L15,409L15,409L14,407L14,407L14,406L13,406L13,407L11,406L11,406L10,404L8,404L8,403L7,404L6,404L6,405L6,405L6,406L6,406L4,406L1,406L0,406L-2,405L-4,404L-5,404L-5,404L-5,22ZM-5,518L-4,518L-3,518L-1,517L0,517L0,516L0,516L2,516L3,515L5,515L6,515L7,515L8,516L8,516L7,517L8,517L9,517L10,518L11,518L12,517L13,516L13,515L13,515L13,515L13,514L13,514L13,513L12,514L12,514L12,514L12,513L15,512L15,511L16,511L18,509L19,505L19,505L20,504L21,503L21,502L21,500L21,499L21,497L21,496L21,495L22,493L23,492L26,490L27,490L35,489L37,489L38,488L39,487L41,487L42,487L42,487L42,487L42,487L43,487L45,488L46,488L48,488L50,489L50,488L51,488L51,488L51,488L51,488L50,488L50,488L49,488L49,487L50,487L50,487L51,487L52,487L53,488L54,489L54,491L54,491L55,491L54,493L54,494L53,495L52,497L50,498L49,500L48,502L48,503L49,504L48,504L48,504L48,504L47,505L46,506L46,507L47,507L47,507L48,507L48,507L49,507L48,508L48,508L48,508L47,508L47,509L46,509L46,510L47,510L47,509L48,509L48,510L47,512L47,514L46,516L45,518L45,519L45,519L44,519L44,518L43,517L43,517L43,515L43,514L43,514L42,515L42,515L42,516L41,517L41,517L40,519L41,519L41,519L42,519L43,520L42,521L41,523L41,524L41,526L41,527L41,528L41,529L41,530L41,532L40,535L40,536L39,537L38,538L37,539L35,541L35,542L35,542L36,542L36,542L37,543L38,543L38,543L38,542L38,542L38,542L41,544L42,544L43,543L43,543L44,542L44,542L46,542L47,542L48,543L48,543L49,543L50,543L53,543L55,543L57,543L58,543L60,542L61,542L62,542L62,541L62,541L64,541L66,542L69,542L70,541L71,541L74,542L75,543L75,543L76,543L76,543L75,543L75,542L77,543L82,546L82,547L80,546L79,546L79,546L79,546L79,547L79,547L80,547L81,547L81,547L82,548L82,548L82,548L83,548L84,548L84,548L84,548L84,548L83,547L83,547L86,548L86,550L87,550L88,551L87,551L87,551L86,552L86,552L86,552L86,551L85,552L85,552L86,553L86,553L86,553L87,557L87,557L86,559L86,559L85,560L84,562L84,565L32,565L32,565L32,565L29,565L27,564L25,563L24,562L21,561L20,561L15,561L12,560L10,559L8,558L5,555L4,555L2,552L-1,549L-2,548L-3,548L-4,546L-5,545L-5,518ZM110,120L109,120L107,120L106,120L104,118L100,117L98,116L98,115L99,114L99,114L100,113L104,113L106,113L108,116L109,117L110,119L110,119ZM334,205L334,205L333,205L334,204L334,204L334,204L334,204L334,205ZM122,132L122,132L121,132L120,132L120,131L122,130L123,130L123,130L123,131L123,131L122,132ZM127,67L127,67L126,67L126,66L127,65L127,64L127,63L127,63L128,62L128,62L129,62L129,64L129,65L128,66L128,66ZM126,65L125,66L125,68L124,71L123,71L123,70L124,67L124,66L124,66L124,66L124,66L122,70L121,71L121,71L121,71L120,71L119,72L121,68L121,67L121,67L120,67L118,70L117,71L117,71L116,70L116,70L118,67L120,65L121,64L121,62L121,61L121,60L121,60L121,60L122,61L122,62L121,64L121,65L120,66L121,66L121,66L122,64L122,63L123,61L123,59L123,59L123,60L124,60L124,60L124,60L125,61L125,62L126,62L126,62L126,63L126,63L126,64L126,64ZM118,56L117,57L117,56L117,55L117,55L118,55L118,55L118,56ZM119,44L119,44L118,44L118,45L118,45L118,44L118,44L118,43L118,43L119,42L119,42L119,42L119,43ZM117,66L116,66L116,66L116,64L116,64L118,63L118,63L118,63L119,63L119,62L120,61L120,61L120,63L119,64ZM114,7L113,7L113,7L114,6L114,6L114,5L115,5L115,6L114,6ZM117,112L117,112L116,112L116,112L116,111L116,111L116,111L117,111ZM116,4L115,4L115,3L116,3L116,2L117,2L117,3L117,3ZM121,58L120,58L120,58L120,57L120,56L120,56L120,56L120,56L121,56L121,57L121,57L121,58L121,58ZM225,-5L224,-4L224,-4L223,-4L223,-5L223,-5L225,-5ZM341,138L340,140L339,140L339,140L338,141L336,141L335,141L335,142L335,143L336,143L336,143L337,143L337,143L337,143L337,144L338,144L338,145L337,145L337,147L336,148L335,149L335,149L334,150L334,151L334,152L332,154L331,155L331,155L331,156L331,157L329,159L329,160L329,161L329,162L329,162L328,163L328,163L328,164L328,164L328,164L328,165L328,166L329,165L330,163L331,162L332,162L332,161L333,160L333,159L334,159L334,159L334,159L334,160L334,161L334,161L335,161L336,160L337,160L338,161L339,161L340,160L340,161L340,161L339,162L338,163L335,164L334,166L334,166L335,165L336,165L336,165L337,165L337,165L337,166L335,168L335,168L337,167L339,168L340,168L341,167L341,168L341,168L341,169L342,169L342,169L342,169L342,167L342,167L343,167L343,168L343,169L343,170L342,171L342,172L342,173L342,173L342,173L342,173L342,172L342,172L343,172L343,171L344,170L345,170L345,170L345,171L345,171L346,170L346,170L347,169L347,169L348,168L349,167L349,167L350,167L349,168L350,169L350,170L350,170L350,169L351,169L351,168L351,168L354,168L355,168L356,169L357,170L358,171L358,172L358,172L357,173L356,174L356,174L355,175L355,175L355,176L352,177L353,177L354,177L355,177L355,177L355,178L354,178L354,178L354,178L355,179L356,179L357,179L357,179L356,180L356,181L355,181L353,182L353,183L353,183L354,182L355,182L356,182L356,181L357,181L358,182L359,180L360,180L360,180L361,180L362,179L362,179L363,179L363,179L363,180L363,181L362,182L362,183L361,183L361,183L360,183L360,183L359,184L358,185L357,185L358,186L358,187L358,187L357,187L357,187L356,188L355,188L356,188L357,188L357,188L357,189L357,189L355,191L355,191L355,192L356,192L356,193L357,193L357,193L358,192L360,188L362,187L364,186L364,186L364,187L364,187L363,188L363,188L362,191L362,192L361,193L361,195L362,195L362,196L362,195L364,194L364,193L365,192L365,191L365,191L366,192L366,192L366,193L366,194L366,195L366,196L364,200L364,201L364,201L364,202L363,204L363,205L362,206L362,206L361,206L361,206L361,206L360,205L360,205L360,205L358,207L358,207L358,206L357,206L358,203L358,202L357,202L358,200L358,200L358,200L357,200L357,200L356,201L355,202L354,204L353,204L353,204L353,204L352,203L352,203L352,202L353,200L354,198L355,196L355,196L355,195L355,195L354,193L354,191L353,191L352,190L352,190L352,191L350,194L350,195L350,196L349,196L349,197L349,196L350,194L350,194L349,195L348,196L347,196L347,196L346,196L344,199L344,200L343,201L342,202L342,203L341,203L340,203L340,203L339,203L338,203L337,203L337,203L336,203L336,202L336,202L336,201L337,201L338,200L339,200L340,199L341,199L341,198L343,196L345,195L346,194L347,193L347,193L346,193L345,193L344,193L344,193L343,193L341,193L341,193L341,194L341,195L341,195L340,195L339,195L338,195L337,195L337,194L335,195L334,195L335,195L337,194L337,191L337,191L336,191L335,191L335,191L334,191L334,191L334,193L333,193L333,193L331,193L329,194L329,194L327,194L322,193L320,193L318,193L318,193L315,193L314,193L314,192L314,192L313,192L313,193L312,193L309,194L307,194L306,194L306,193L305,192L305,190L305,190L305,189L306,188L309,186L311,184L312,182L313,182L314,181L314,181L313,181L312,181L311,181L309,181L307,181L307,180L308,179L310,178L310,178L309,179L309,179L309,180L310,180L311,180L311,180L311,178L312,176L313,174L314,173L314,173L314,173L316,173L317,175L317,175L317,175L317,174L317,174L316,173L317,172L317,171L318,171L316,171L316,171L315,170L315,169L316,168L316,167L317,167L318,167L319,168L319,167L319,167L318,166L318,165L318,165L320,160L321,157L322,154L323,153L323,152L323,152L324,152L325,151L324,151L324,151L324,150L324,150L324,150L325,149L326,148L326,147L326,146L326,146L326,146L327,145L328,144L328,144L329,142L329,141L330,141L331,140L334,139L335,138L336,138L337,139L338,139L339,138L338,138L339,137L340,137L340,137L341,138ZM340,150L340,150L339,150L339,150L339,150L339,149L340,149L340,149L340,149L340,150ZM349,166L347,167L347,167L347,167L346,167L346,166L346,166L346,166L347,166L347,166L347,166L347,166L348,166L349,165L349,166ZM341,133L341,133L341,133L341,132L342,131L342,131L342,132ZM353,164L354,165L354,165L352,166L351,166L351,166L351,165L351,164L352,164L352,165L353,164ZM333,204L332,204L332,204L332,204L333,203L333,203L332,201L332,200L332,200L333,201L333,201L333,202L333,203L333,204ZM352,196L351,196L351,196L351,196L352,195L352,194L352,194L352,194L352,193L353,193L353,194ZM290,68L290,69L289,69L288,68L288,68L288,68L288,67L289,67L290,67L290,67L290,68ZM283,43L284,44L284,45L283,45L281,44L281,43L281,43L281,43L281,43L282,43L282,43ZM215,17L215,19L214,18L214,19L214,19L214,17L214,17L214,16L214,15L215,15L215,16L215,17L215,17ZM894,-5L894,-3L893,-4L892,-4L892,-5L894,-5ZM453,-5L453,-5L453,-1L452,0L451,1L449,1L448,1L446,0L446,0L448,2L448,3L448,3L447,3L446,3L444,3L444,2L445,1L444,2L443,2L442,2L442,2L441,1L441,0L442,-1L443,-3L444,-4L443,-5L453,-5ZM443,-5L442,-4L441,-2L440,-1L440,0L438,-1L433,-4L433,-5L443,-5ZM63,537L62,537L62,537L62,536L63,536L63,536L63,536ZM183,502L184,503L184,503L183,503L182,502L181,502L181,502L181,502L181,502L182,502L182,502ZM55,491L55,491L55,491L55,491L55,490L55,490L55,490ZM100,458L100,458L100,458L100,457L101,457L101,458Z"/>
+     <path id="r1" class="route" d=""/><path id="r2" class="route" d=""/><path id="r3" class="route" d=""/><path id="r4" class="route" d=""/>
+     <g id="ports"></g>
+     <circle id="ship" class="ship" r="12" cx="0" cy="0"/>
+    </svg></div>
+    <div class="btnrow" role="group" aria-label="Voyage steps" id="voySteps"></div>
+    <div class="voyagelog" aria-live="polite" id="voyLog"><p class="when">Start</p><p>Choose the first date to sail.</p></div>
+    <div id="fate" hidden>
+     <h3>Where the 907 went</h3>
+     <p class="how">Each square is one passenger who sailed back to Europe. Britain, Belgium, the Netherlands and France agreed to split them up. Within a year Germany invaded three of those four countries.</p>
+     <div class="grid907" id="grid907" role="img" aria-label="907 squares: 288 who went to Britain, 87 who left the continent before the German invasion, 278 who survived the war under occupation, 254 who were murdered in the Holocaust"></div>
+     <div class="legend"><span style="--c:#7fb48a">288 went to Britain, which Germany never occupied</span><span style="--c:#c9b88f">87 left the continent before May 1940</span><span style="--c:#8aa6dc">278 survived under German occupation</span><span style="--c:#a6271c">254 were murdered in the Holocaust</span></div>
+    </div>
+   </div>
+   <div class="cols" style="margin-top:20px">
+    <div class="doc" style="--r:-.8deg"><span class="hd">State Department reply to the passengers · June 1939</span>The passengers must "await their turns on the waiting list and qualify for and obtain immigration visas before they may be admissible into the United States."<cite>Telegram quoted by the United States Holocaust Memorial Museum</cite></div>
+    <div class="prose"><p>The passengers sent a cable to President Roosevelt asking for refuge. He never answered it. A Coast Guard cutter followed the ship along the Florida coast. In 1993 Israel named Captain Schroeder one of the Righteous Among the Nations, an honor for non Jews who risked themselves to save Jews.</p></div>
+   </div>
+  </div>
+  <div class="stampwrap"><span class="stamp pending">Entry refused</span></div>
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-stlouis-1">Look at the 907 squares. Write two headlines about the St. Louis, one a newspaper might have printed on June 18, 1939, and one a historian might write today. Then explain in a few sentences why the two headlines are so different.</label><textarea id="q-stlouis-1" rows="5" data-q="Look at the 907 squares. Write two headlines about the St. Louis, one a newspaper might have printed on June 18, 1939, and one a historian might write today. Then explain in a few sentences why the two headlines are so different."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="line" data-who="Hundreds of thousands of visa applicants, and Breckinridge Long of the State Department." data-what="How the quota system and the State Department's rules kept refugees waiting for visas that never came." data-when="1938 to 1941" data-where="American consulates in Germany and Austria, and the State Department in Washington.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 05</span><span>American consulates, Germany and Austria</span><span>1938 to 1941</span></div>
+  <div class="folder cols">
+   <div class="prose">
+    <h2>Wait your turn</h2>
+    <p>The Immigration Act of 1924 set a quota for every country. After Austria was absorbed, people born in Germany or Austria shared 27,370 visas a year. The United States had no separate rule for refugees. A Jewish doctor fleeing Vienna stood in the same line as anyone else born there.</p>
+    <p>Getting to the front of the line was only the start. Applicants had to collect identity papers, a police certificate swearing they had no criminal record, a medical clearance, an exit permit from the Nazi government and a paid ship ticket. They needed an American sponsor who would swear in writing to support them, with tax records to prove it. Many of these papers expired. If one ran out while you waited on another, you started over.</p>
+   </div>
+   <div class="inst" id="lineInst" style="margin-top:0">
+    <span class="lbl">Instrument · The line</span>
+    <h3>Where are you in line?</h3>
+    <p class="how">Pick the month you registered at the consulate. Each dot is 1,000 people waiting ahead of you. The quota let 27,370 through a year.</p>
+    <div class="btnrow" role="group" aria-label="Registration month">
+     <button class="k" type="button" data-ahead="139163" data-start="1938.5" aria-pressed="false">June 1938</button>
+     <button class="k" type="button" data-ahead="220000" data-start="1938.7" aria-pressed="false">September 1938</button>
+     <button class="k" type="button" data-ahead="309782" data-start="1939.45" aria-pressed="false">June 1939</button>
+    </div>
+    <div class="linebox">
+     <div class="dots" id="dots" aria-hidden="true"></div>
+     <div class="tl" id="tl" aria-hidden="true"></div>
+     <p class="result" id="lineOut" aria-live="polite">Choose a month.</p>
+    </div>
+   </div>
+  </div>
+
+  <div class="cols flip" style="margin-top:30px">
+   <figure class="plate sm" style="--r:-1.6deg"><img src="/storyhub/ush9/the-paper-wall/assets/long-1918.webp" width="715" height="1024" alt="Portrait of a man in a high collar and striped tie" loading="lazy"><figcaption>Breckinridge Long during World War I, when he first served in the State Department. By 1940 he was the assistant secretary of state in charge of visas.<small>Harris and Ewing, about 1918. Library of Congress. Public domain.</small></figcaption></figure>
+   <div class="prose">
+    <h3>The man in charge of the line</h3>
+    <p>In January 1940 Roosevelt put Breckinridge Long, an old friend and donor, in charge of the State Department division that handled visas. Long believed that German spies would sneak in disguised as refugees. He also wrote openly in his diary about his dislike of Jewish groups pushing for rescue.</p>
+    <p>On June 26, 1940, as France fell to Germany, Long sent a memo to two other State Department officials. He never changed a law. He did not need to. Tap the marked phrases to see what each one meant at the consulates.</p>
+   </div>
+  </div>
+  <div class="inst" id="memoInst">
+   <span class="lbl">Instrument · Read the memo closely</span>
+   <div class="doc pink memo" style="--r:0deg;margin-top:6px"><span class="hd">Memorandum · Breckinridge Long to Adolf Berle and James Dunn · June 26, 1940</span>"We can delay and effectively stop for a temporary period of indefinite length the number of immigrants into the United States. We could do this by simply advising our consuls to <mark data-n="0"><button type="button" aria-controls="memoNote">put every obstacle in the way</button></mark> and to <mark data-n="1"><button type="button" aria-controls="memoNote">require additional evidence</button></mark> and to resort to various administrative devices which would <mark data-n="2"><button type="button" aria-controls="memoNote">postpone and postpone and postpone</button></mark> the granting of the visas."<cite>Record Group 59, National Archives</cite></div>
+   <div class="memonote" id="memoNote" aria-live="polite">Tap a marked phrase.</div>
+  </div>
+  <div class="facts">
+   <div class="fact"><b>1,241</b><span>visas the State Department gave Germans in 1933, out of 25,957 allowed</span></div>
+   <div class="fact"><b>309,782</b><span>people on the German quota waiting list in June 1939</span></div>
+   <div class="fact"><b>1939</b><span>the first year the German quota was completely filled</span></div>
+  </div>
+  <div class="stampwrap"><span class="stamp pending">Postponed</span></div>
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-line-1">Breckinridge Long never changed an immigration law, yet he still kept refugees out. Explain how he did it. Quote one phrase from his memo and connect it to what happened in the line.</label><textarea id="q-line-1" rows="5" data-q="Breckinridge Long never changed an immigration law, yet he still kept refugees out. Explain how he did it. Quote one phrase from his memo and connect it to what happened in the line."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="telegram" data-who="Gerhart Riegner in Geneva, Rabbi Stephen Wise in New York, the Polish courier Jan Karski, and Justice Felix Frankfurter." data-what="The first reports to reach America of a Nazi plan to murder all the Jews of Europe, and how officials handled them." data-when="August 1942 to April 1943" data-where="Geneva, New York, Washington and Bermuda.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 06</span><span>Geneva, New York and Washington</span><span>1942 to 1943</span></div>
+  <div class="folder cols">
+   <div class="prose">
+    <h2>What the telegram said</h2>
+    <p>On August 8, 1942, Gerhart Riegner, a young lawyer who ran the World Jewish Congress office in neutral Switzerland, walked into the American consulate in Geneva. A German industrialist with ties to Nazi leaders had told him that Hitler's headquarters was planning to gather all the Jews of Europe in the east and kill them, three and a half to four million people, in one blow. He asked the Americans to send the news to Rabbi Stephen Wise in New York.</p>
+    <p>State Department officials decided the report was a "wild rumor" and did not deliver it. Wise got it anyway on August 28 through a member of the British Parliament. When he went to Washington, Undersecretary of State Sumner Welles asked him to keep it quiet until it could be confirmed.</p>
+    <p>On November 24 Welles called Wise back. The reports were true, Welles told him. Wise held a press conference that evening and said two million Jews had already been murdered. On December 17, 1942, the United States, Britain, the Soviet Union and nine other Allied governments jointly condemned Germany's "bestial policy of cold blooded extermination." They promised to punish the killers after the war. They did not announce any plan to rescue the living.</p>
+   </div>
+   <div>
+    <figure class="plate sm" style="--r:1.4deg"><img src="/storyhub/ush9/the-paper-wall/assets/wise.webp" width="822" height="1024" alt="Portrait of a man with dark hair and folded arms" loading="lazy"><figcaption>Rabbi Stephen Wise of New York, the most prominent Jewish leader in America and a friend of Roosevelt's.<small>Harris and Ewing. Library of Congress. No known restrictions.</small></figcaption></figure>
+    <div class="doc" style="--r:-1deg"><span class="hd">Telegram · Riegner to Wise, through the American legation in Bern · August 1942</span>"Received alarming report that in Fuehrer's headquarters plan discussed and under consideration all Jews in countries occupied or controlled Germany numbering 3½ to 4 million should after deportation and concentration in East be exterminated at one blow."</div>
+   </div>
+  </div>
+  <div class="cols flip" style="margin-top:22px">
+   <div class="doc pink" style="--r:1deg"><span class="hd">Washington · July 1943</span>"I did not say this young man is lying. I said I am unable to believe him. There is a difference."<cite>Supreme Court Justice Felix Frankfurter, himself Jewish, after hearing Jan Karski's eyewitness account</cite></div>
+   <div class="prose">
+    <h3>The eyewitness</h3>
+    <p>Jan Karski was a courier for the Polish underground. In 1942 he was smuggled into the Warsaw Ghetto and into a camp where Jews were held before being killed, so he could report what he saw. In July 1943 he described it to Roosevelt in the Oval Office for over an hour. Roosevelt listened, asked about conditions in Poland and promised nothing specific.</p>
+    <p>That April, American and British officials had met in Bermuda to discuss refugees. They kept the meeting away from reporters and agreed on almost nothing that would move a single refugee.</p>
+   </div>
+  </div>
+  <div class="stampwrap"><span class="stamp pending">Hold for confirmation</span></div>
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-telegram-1">Felix Frankfurter said he was not calling Karski a liar, only that he was "unable to believe him." Is there a real difference? What did that kind of disbelief cost the people Karski was trying to save?</label><textarea id="q-telegram-1" rows="5" data-q="Felix Frankfurter said he was not calling Karski a liar, only that he was 'unable to believe him.' Is there a real difference? What did that kind of disbelief cost the people Karski was trying to save?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="board" data-who="Treasury Secretary Henry Morgenthau Jr., his lawyers Josiah DuBois and John Pehle, Raoul Wallenberg, and 982 refugees at Fort Ontario." data-what="The creation of the War Refugee Board, the first American agency built to rescue victims of the Nazis." data-when="January 1944 to the end of the war" data-where="The Treasury Department in Washington, Budapest in Hungary, and Oswego, New York.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 07</span><span>Treasury Department, Washington</span><span>January 1944</span></div>
+  <div class="folder cols">
+   <div class="prose">
+    <h2>Acquiescence</h2>
+    <p>The breakthrough came from the Treasury Department. In 1943 Treasury lawyers working on a plan to send money to rescue Jews in Romania and France discovered that State Department officials had blocked the plan for months. Worse, officials had told the American legation in Switzerland to stop sending reports about the killings.</p>
+    <p>A lawyer named Josiah DuBois wrote it all up over a Christmas weekend. His title was blunt: <em>Report to the Secretary on the Acquiescence of This Government in the Murder of the Jews</em>. To acquiesce is to go along with something without objecting.</p>
+    <p>Treasury Secretary Henry Morgenthau Jr., the only Jewish member of the cabinet and a neighbor of Roosevelt's in New York, took a shorter version to the White House on January 16, 1944. Congress was already moving on its own rescue resolution, and an election year was coming. Six days later Roosevelt signed Executive Order 9417 creating the War Refugee Board.</p>
+   </div>
+   <div>
+    <figure class="plate sm" style="--r:-1.2deg"><img src="/storyhub/ush9/the-paper-wall/assets/morgenthau-1944.webp" width="887" height="1141" alt="Portrait of a balding man in glasses and a pinstripe suit" loading="lazy"><figcaption>Henry Morgenthau Jr., Secretary of the Treasury, 1944.<small>Nationaal Archief, the Netherlands. CC BY SA 3.0 NL.</small></figcaption></figure>
+    <div class="doc" style="--r:1deg"><span class="hd">Treasury report · January 13, 1944 · first sentence</span>"One of the greatest crimes in history, the slaughter of the Jews of Europe, is continuing unabated."<cite>Josiah DuBois, for Secretary Morgenthau</cite></div>
+   </div>
+  </div>
+  <div class="cols flip" style="margin-top:26px">
+   <figure class="plate sm" style="--r:1.5deg"><img src="/storyhub/ush9/the-paper-wall/assets/wallenberg.webp" width="552" height="736" alt="Portrait of a young man with a high forehead in a dark suit" loading="lazy"><figcaption>Raoul Wallenberg, the Swedish diplomat the War Refugee Board helped send to Budapest in July 1944.<small>Public domain.</small></figcaption></figure>
+   <div class="prose">
+    <h3>Budapest, 1944</h3>
+    <p>The Board was small, with a staff of about thirty in Washington, and most of its money came from private Jewish charities. It moved fast anyway. Its agents in neutral countries smuggled food and forged papers into Nazi Europe and paid people to hide Jews.</p>
+    <p>The biggest test was Hungary. Germany occupied it in March 1944. Between May 15 and July 9 Hungarian police and German SS loaded about 437,000 Jews onto trains, almost all of them bound for Auschwitz. With money and backing from the Board, Sweden sent a 31 year old businessman named Raoul Wallenberg to Budapest as a diplomat. He handed out thousands of Swedish protective passports and rented buildings he declared Swedish territory. Wallenberg and the diplomats working alongside him are credited with protecting tens of thousands of people. He was arrested by the Soviet army in January 1945 and never seen in freedom again.</p>
+    <p>In August 1944 the Board brought 982 refugees from camps in Italy to an old army fort in Oswego, New York. It was the only refugee shelter the United States opened during the war. The refugees had to sign a promise to leave when the war ended. Most were allowed to stay.</p>
+   </div>
+  </div>
+  <div class="stampwrap"><span class="stamp green pending">Approved · late</span></div>
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-board-1">The War Refugee Board was created in January 1944, more than two years after the killing began. What did it do that the State Department had not? Was it too little, too late, or did it still matter? Back up your answer with a fact from File 07.</label><textarea id="q-board-1" rows="5" data-q="The War Refugee Board was created in January 1944, more than two years after the killing began. What did it do that the State Department had not? Was it too little, too late, or did it still matter? Back up your answer with a fact from File 07."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="miles" data-who="Rudolf Vrba and Alfred Wetzler, who escaped from Auschwitz, and Assistant Secretary of War John McCloy." data-what="The debate over whether American bombers should attack Auschwitz or the railroads leading to it." data-when="April to November 1944" data-where="Auschwitz in occupied Poland, and the War Department in Washington.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 08</span><span>Auschwitz, occupied Poland</span><span>Summer 1944</span></div>
+  <div class="folder cols" style="grid-template-columns:1fr">
+   <div class="prose">
+    <h2>Five miles</h2>
+    <p>On April 7, 1944, two young Slovak Jewish prisoners named Rudolf Vrba and Alfred Wetzler hid in a woodpile at Auschwitz for three days and then walked out to Slovakia. Their detailed report described the gas chambers, drew maps of the camp and warned that the Hungarian Jews were next. It reached the War Refugee Board in Switzerland in June, while the Hungarian trains were rolling.</p>
+    <p>Jewish leaders asked the War Department to bomb the rail lines into Auschwitz, or the gas chambers themselves. On August 14 Assistant Secretary of War John McCloy said no.</p>
+    <div class="doc" style="--r:-.6deg"><span class="hd">John McCloy to the World Jewish Congress · August 14, 1944</span>"Such an operation could be executed only by the diversion of considerable air support essential to the success of our forces now engaged in decisive operations elsewhere and would in any case be of such doubtful efficacy that it would not warrant the use of our resources."</div>
+    <p>Six days later American bombers flew over Auschwitz anyway. Their target was something else.</p>
+   </div>
+   <div class="inst miles" id="milesInst" style="margin-top:8px;max-width:900px">
+    <span class="lbl">Instrument · The camp complex</span>
+    <svg viewBox="0 0 660 420" role="img" aria-labelledby="milesT milesD"><title id="milesT">Schematic diagram of the Auschwitz camp complex</title><desc id="milesD">Birkenau and its gas chambers sit at the west end. The main camp is in the middle. The IG Farben synthetic rubber and fuel plant at Monowitz is about five miles east of the gas chambers.</desc>
+     <rect x="0" y="0" width="660" height="420" fill="#18160f"/>
+     <path class="rail" d="M10 300 C 120 300 150 230 230 220 S 420 230 590 250"/>
+     <path class="rail" d="M60 300 L 60 175"/>
+     <text class="sub" x="14" y="322">rail line from Hungary</text>
+     <path d="M300 405 C 320 330 340 300 360 260 S 380 160 410 10" fill="none" stroke="#2c4373" stroke-width="6" opacity=".7"/>
+     <text class="sub" x="380" y="40">Sola River</text>
+     <rect class="cmp" x="40" y="100" width="150" height="110"/>
+     <text class="lab" x="48" y="94">Auschwitz II, Birkenau</text>
+     <rect class="cmp" x="250" y="240" width="62" height="54"/>
+     <text class="lab" x="214" y="318">Auschwitz I, main camp</text>
+     <rect class="cmp" x="430" y="120" width="140" height="80"/>
+     <text class="lab" x="430" y="90">Monowitz</text><text class="sub" x="430" y="110">IG Farben factory</text>
+     <g class="gas">
+      <rect x="44" y="104" width="34" height="26" fill="#a6271c"/>
+      <rect x="44" y="176" width="34" height="26" fill="#a6271c"/>
+      <text class="sub" x="84" y="122" fill="#e9a79f" style="fill:#e9a79f">gas chambers</text>
+      <text class="sub" x="84" y="194" style="fill:#e9a79f">gas chambers</text>
+      <path d="M60 300 L 60 210" stroke="#a6271c" stroke-width="4"/>
+      <text class="sub" x="68" y="262" style="fill:#e9a79f">new spur, May 1944</text>
+     </g>
+     <g class="bomb">
+      <path d="M560 20 L 500 140" stroke="#e7c98f" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M520 20 L 480 140" stroke="#e7c98f" stroke-width="2" stroke-dasharray="6 5"/>
+      <circle cx="490" cy="158" r="22" fill="none" stroke="#e7c98f" stroke-width="3"/>
+      <text class="sub" x="470" y="276" style="fill:#e7c98f">August 20, 1944</text>
+      <text class="sub" x="470" y="294" style="fill:#e7c98f">127 B 17 bombers</text>
+     </g>
+     <line x1="78" y1="360" x2="490" y2="360" stroke="#ebe4d4" stroke-width="2"/>
+     <line x1="78" y1="352" x2="78" y2="368" stroke="#ebe4d4" stroke-width="2"/><line x1="490" y1="352" x2="490" y2="368" stroke="#ebe4d4" stroke-width="2"/>
+     <text class="lab" x="232" y="384">about five miles</text>
+    </svg>
+    <div class="btnrow"><button class="k" type="button" id="btnBomb" aria-pressed="false">Show the August 20 raid</button><button class="k" type="button" id="btnGas" aria-pressed="false">Show what was five miles west</button></div>
+    <p class="how" style="margin:0">A schematic diagram, not a map to scale. Positions follow the camp layout in the 1944 Allied reconnaissance photographs.</p>
+   </div>
+  </div>
+  <div class="prose" style="max-width:46em;margin-top:22px">
+   <p>On August 20, 1944, 127 American B 17 bombers hit the IG Farben plant at Monowitz, where prisoners were forced to build a factory for synthetic fuel and rubber. The gas chambers at Birkenau were less than five miles to the west. Reconnaissance planes photographed the whole complex that summer, prisoners lined up for the gas chambers included. Nobody studying the photos in 1944 was looking for them. CIA analysts found those details in 1978.</p>
+   <p>Historians still argue about whether bombing would have saved lives. Bombs could have killed many prisoners, and the Germans repaired rail lines quickly. Others point out that the planes were already overhead and that even a failed attempt would have shown the world the United States cared.</p>
+  </div>
+  <div class="stampwrap"><span class="stamp pending">Request denied</span></div>
+  <div class="qbox"><h4>File note</h4>
+   <div class="q"><label for="q-miles-1">Should the United States have bombed Auschwitz or the railroads leading to it? Give one strong reason on each side, using McCloy's letter and the August 20 raid. Then make your decision and explain it.</label><textarea id="q-miles-1" rows="6" data-q="Should the United States have bombed Auschwitz or the railroads leading to it? Give one strong reason on each side, using McCloy's letter and the August 20 raid. Then make your decision and explain it."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="witness" data-who="General Dwight Eisenhower, Generals Omar Bradley and George Patton, and the survivors of the camps." data-what="American soldiers reach the Nazi camps, and their commander makes sure the world sees." data-when="April 1945" data-where="Ohrdruf, a subcamp of Buchenwald in Germany.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 09</span><span>Ohrdruf, Germany</span><span>April 1945</span></div>
+  <div class="folder prose" style="max-width:46em">
+   <h2>"The things I saw beggar description"</h2>
+   <p>On April 4, 1945, soldiers of the American Fourth Armored Division reached Ohrdruf, a work camp near the town of Gotha. It was the first Nazi camp American troops liberated. The guards had fled. They left behind hundreds of bodies of prisoners shot as the camp was emptied.</p>
+   <p>On April 12 General Dwight Eisenhower, the supreme Allied commander in Europe, toured Ohrdruf with Generals Omar Bradley and George Patton. Patton got sick behind a building. Eisenhower walked every part of the camp. Then he ordered American soldiers who were not on the front lines to go and see it. He asked Congress and American newspaper editors to fly over and see the camps for themselves, and they did.</p>
+  </div>
+  <div class="doc" style="--r:-.8deg;max-width:46em"><span class="hd">Eisenhower to General George Marshall · April 15, 1945</span>"The things I saw beggar description. . . . I made the visit deliberately, in order to be in a position to give first hand evidence of these things if ever, in the future, there develops a tendency to charge these allegations merely to 'propaganda.'"</div>
+  <div class="prose" style="max-width:46em"><p>To beggar description means to be too terrible for words. Eisenhower worried that someday people would claim the camps never existed. He was right that some would try. The film and photographs his soldiers made, and the testimony of survivors, are a large part of why those claims fail.</p></div>
+ </div>
+</section>
+
+<section class="file" id="word" data-who="Raphael Lemkin, a Polish Jewish lawyer, and the judges and defendants at Nuremberg." data-what="The trial of Nazi leaders for crimes against humanity, and the invention of the word genocide." data-when="1944 to 1948" data-where="Nuremberg, Germany, and the United Nations in Paris.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 10</span><span>Nuremberg, Germany</span><span>1945 to 1948</span></div>
+  <div class="folder cols">
+   <div class="prose">
+    <h2>A new word</h2>
+    <p>In 1944 a Polish Jewish lawyer named Raphael Lemkin, who had escaped to the United States, published a book with a word he had invented. He joined the Greek <em>genos</em>, meaning a people or a tribe, with the Latin <em>cide</em>, meaning killing. Genocide meant a plan to destroy a whole group of people because of who they were. Lemkin later learned that 49 of his relatives had been murdered in the Holocaust.</p>
+    <p>From November 1945 to October 1946 the United States, Britain, France and the Soviet Union put 22 Nazi leaders on trial at Nuremberg, Germany. The chief American prosecutor, Supreme Court Justice Robert Jackson, built the case on the Nazis' own records rather than on survivors alone, so no one could call it revenge. Twelve defendants were sentenced to death. Three were found not guilty.</p>
+    <p>On December 9, 1948, the United Nations adopted the Genocide Convention, a treaty making genocide a crime under international law. The United States Senate did not ratify it until 1986. Senator William Proxmire of Wisconsin had given a speech on the Senate floor urging ratification every day the Senate met for nineteen years, 3,211 speeches in all.</p>
+   </div>
+   <div>
+    <figure class="plate" style="--r:1deg"><img src="/storyhub/ush9/the-paper-wall/assets/nuremberg-sketch.webp" width="1024" height="707" alt="Pencil drawing of defendants seated in two rows behind a wooden box, with helmeted guards behind them" loading="lazy"><figcaption>The defendants' box at Nuremberg, drawn from the courtroom by the artist Diana Denny.<small>Diana Denny, about 1946. Library of Congress. No known restrictions.</small></figcaption></figure>
+    <div class="doc" style="--r:-.8deg"><span class="hd">Opening statement · Nuremberg · November 21, 1945</span>"The wrongs which we seek to condemn and punish have been so calculated, so malignant, and so devastating, that civilization cannot tolerate their being ignored, because it cannot survive their being repeated."<cite>Justice Robert H. Jackson</cite></div>
+   </div>
+  </div>
+  <div class="vid" style="max-width:720px;margin:26px auto 0">
+   <video controls playsinline preload="none" poster="/storyhub/ush9/the-paper-wall/assets/nuremberg-still.webp" width="540" height="360"><source src="/storyhub/ush9/the-paper-wall/media/nuremberg-1946.mp4" type="video/mp4">Your browser cannot play this video.</video>
+   <p>American newsreel, September 30, 1946, as the Nuremberg trial ended. About three minutes, with sound. Includes courtroom scenes of an evidence film shown to the defendants. Public domain.</p>
+  </div>
+  <div class="stampwrap"><span class="stamp blue pending">Guilty</span></div>
+ </div>
+</section>
+
+<section class="file" id="yes" data-who="Chiune Sugihara of Japan, Varian Fry of the United States, Raoul Wallenberg of Sweden and Gustav Schroeder of Germany." data-what="Individuals who chose to rescue people when their governments would not, or told them not to." data-when="1939 to 1945" data-where="Lithuania, France, Hungary and the deck of the St. Louis.">
+ <div class="wrap">
+  <div class="tab"><span class="no">File 11</span><span>Kaunas, Marseille, Budapest</span><span>1939 to 1945</span></div>
+  <div class="folder cols flip">
+   <div>
+    <figure class="plate sm" style="--r:-1.4deg"><img src="/storyhub/ush9/the-paper-wall/assets/sugihara.webp" width="531" height="701" alt="Portrait of a Japanese man in a suit seated with a book" loading="lazy"><figcaption>Chiune Sugihara, Japanese consul in Kaunas, Lithuania.<small>Public domain.</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The ones who said yes</h2>
+    <p>In the summer of 1940 crowds of Jewish refugees from Poland surrounded the Japanese consulate in Kaunas, Lithuania. The consul, Chiune Sugihara, cabled Tokyo three times asking permission to give them transit visas. Tokyo said no three times. For about six weeks in July and August he wrote visas by hand anyway, as many as 300 a day, and kept signing them through the window of his train as it pulled out of the station. His visas let roughly 6,000 people cross the Soviet Union to Japan.</p>
+    <p>That same summer an American magazine editor named Varian Fry arrived in Marseille, in southern France, with a list of 200 artists and writers to get out. He stayed thirteen months and helped about 2,000 people escape over the mountains into Spain, the painter Marc Chagall among them. The State Department, unhappy with his methods, refused to renew his passport and pressured him to come home. He was the first American named one of the Righteous Among the Nations.</p>
+    <p>None of these people had the power of a government behind them. Each of them decided what one person could do.</p>
+   </div>
+  </div>
+
+  <div class="inst" id="scaleInst">
+   <span class="lbl">Instrument · Put the numbers side by side</span>
+   <h3>Rescue against the scale of the crime</h3>
+   <p class="how">These bars are drawn to scale. Some of the rescues are so small you can barely see them. Use the button to zoom in on the smallest numbers.</p>
+   <div class="scale" id="scale"></div>
+   <div class="btnrow"><button class="k" type="button" id="scaleBtn" aria-pressed="false">Zoom in on the rescues</button></div>
+   <p class="note" id="scaleNote" aria-live="polite">Six million Jews were murdered in the Holocaust. That bar would be almost fourteen times longer than the longest one shown here.</p>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="terms" data-who="Everyone you met in this file." data-what="Key terms, each one tied to something you already saw." data-when="1924 to 1948" data-where="From the consulates to the courtroom.">
+ <div class="wrap">
+  <div class="tab"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="folder">
+   <div class="terms">
+    <div class="term" style="--r:-.6deg"><b>Quota</b>A yearly limit on how many people born in a country can immigrate. <i>27,370 a year for Germany and Austria. Files 01 and 05.</i></div>
+    <div class="term" style="--r:.5deg"><b>Refugee</b>A person forced to flee their country by persecution or war. In 1939 the United States had no law treating refugees differently from any other immigrant. <i>Files 04 and 05.</i></div>
+    <div class="term" style="--r:-.3deg"><b>Affidavit of support</b>A sworn promise by an American to pay for an immigrant so they would not need public help. <i>File 05.</i></div>
+    <div class="term" style="--r:.7deg"><b>Acquiescence</b>Going along with something without objecting. <i>The Treasury report, File 07.</i></div>
+    <div class="term" style="--r:-.5deg"><b>War Refugee Board</b>The agency Roosevelt created in January 1944 to rescue victims of the Nazis. <i>File 07.</i></div>
+    <div class="term" style="--r:.4deg"><b>Genocide</b>Acts meant to destroy a national, ethnic, racial or religious group. Raphael Lemkin made up the word in 1944. <i>File 10.</i></div>
+    <div class="term" style="--r:-.4deg"><b>Righteous Among the Nations</b>The title Israel gives to non Jews who risked themselves to save Jews during the Holocaust. <i>Gustav Schroeder, Varian Fry, Chiune Sugihara. Files 04 and 11.</i></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="file" id="close" data-who="You." data-what="Your final judgment on how the United States responded to the Holocaust." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="tab"><span class="no">Close the file</span><span>Your judgment</span></div>
+  <div class="folder prose" style="max-width:46em">
+   <h2>Closing the file</h2>
+   <p>The United States did not build the camps, and American soldiers died defeating the government that did. The United States also kept its quotas closed through the worst of the killing, turned back a ship full of people with visa applications on file, let a children's bill die without a vote, and waited until 1944 to create an agency whose only job was rescue. By the time Allied armies reached the camps, six million Jews had been murdered.</p>
+  </div>
+  <div class="qbox"><h4>Final note</h4>
+   <div class="q"><label for="q-close-1">Choose the one response from this lesson that matters most to you. It can be a government's choice, like the War Refugee Board or the State Department's line, or one person's choice, like Sugihara's or Breckinridge Long's. Explain what that response tells you about what a country, or a person, owes to people in danger.</label><textarea id="q-close-1" rows="7" data-q="Choose the one response from this lesson that matters most to you. It can be a government's choice, like the War Refugee Board or the State Department's line, or one person's choice, like Sugihara's or Breckinridge Long's. Explain what that response tells you about what a country, or a person, owes to people in danger."></textarea><small>About 150 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>United States Holocaust Memorial Museum, Americans and the Holocaust exhibition, and Holocaust Encyclopedia entries on the Evian Conference, the Wagner Rogers Bill, the voyage of the St. Louis, immigration to the United States 1933 to 1941, the Riegner telegram and the War Refugee Board.</li>
+   <li>Gallup, "American Public Opinion and the Holocaust," and Gallup's historical review of American views on refugees, for the 1938 and 1939 poll figures.</li>
+   <li>Breckinridge Long, memorandum of June 26, 1940, State Department records, National Archives.</li>
+   <li>Josiah E. DuBois Jr., Report to the Secretary on the Acquiescence of This Government in the Murder of the Jews, January 13, 1944, Morgenthau Diaries, Franklin D. Roosevelt Presidential Library.</li>
+   <li>John J. McCloy to A. Leon Kubowitzki, August 14, 1944, and Dwight D. Eisenhower to George C. Marshall, April 15, 1945.</li>
+   <li>Dino A. Brugioni and Robert G. Poirier, The Holocaust Revisited: A Retrospective Analysis of the Auschwitz Birkenau Extermination Complex, Central Intelligence Agency, 1979.</li>
+   <li>Robert H. Jackson, opening statement before the International Military Tribunal, November 21, 1945.</li>
+   <li>David S. Wyman, Paper Walls: America and the Refugee Crisis, 1938 to 1941, and The Abandonment of the Jews: America and the Holocaust, 1941 to 1945.</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>Harris and Ewing Collection, Library of Congress: Charles Coughlin at a Senate hearing, 1935. Helen Hayes with Robert Wagner and Edith Nourse Rogers, April 20, 1939. Portraits of Stephen Wise and Breckinridge Long.</li>
+   <li>Diana Denny, Nuremberg trial drawing, Library of Congress.</li>
+   <li>Bermuda Conference delegates, 1943, U.S. government photograph, public domain. Henry Morgenthau Jr., 1944, Nationaal Archief, CC BY SA 3.0 NL. Raoul Wallenberg and Chiune Sugihara portraits, public domain. All via Wikimedia Commons.</li>
+   <li>Newsreel, End of the Nuremberg Trial, September 30, 1946, Internet Archive, public domain.</li>
+  </ul>
+  <p>Michigan standard 7.2.4, Responses to Genocide. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+
+/* stamps thunk in */
+var stamps=$$('.stamp.pending');
+if('IntersectionObserver' in window && !reduce){
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var st=e.target.querySelector('.stamp');if(st)st.classList.add('hit');so.unobserve(e.target)}})},{threshold:.6});
+  stamps.forEach(function(s){so.observe(s.parentNode)});
+} else stamps.forEach(function(s){s.classList.add('hit')});
+
+/* cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null;
+var panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){ if(!openK){panel.hidden=true;return} panel.hidden=false; $('#castK').textContent=label(openK); $('#castV').textContent=cur.getAttribute('data-'+openK)||''; }
+function setCur(s){ cur=s; var t=s.querySelector('h2,h1'); castNow.textContent=t?t.textContent:''; showCast(); }
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){
+  var k=b.getAttribute('data-k'); openK=(openK===k)?null:k;
+  $$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))}); showCast();
+})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){
+  var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){co.observe(s)});
+}
+setCur(cur);
+
+/* poll */
+['p1','p2','p3'].forEach(function(id){var i=$('#'+id),o=i.nextElementSibling;i.addEventListener('input',function(){o.textContent=i.value+'%'})});
+var REAL=[94,72,67],QS=['Disapproved of Nazi treatment of Jews','Said no to more Jewish exiles','Opposed 10,000 refugee children'];
+$('#pollGo').addEventListener('click',function(){
+  var box=$('#pollBars');box.innerHTML='';
+  REAL.forEach(function(r,n){
+    var g=+$('#p'+(n+1)).value;
+    var h=document.createElement('div');h.innerHTML='<p style="margin:12px 0 4px;font-size:1rem">'+QS[n]+'</p>';
+    box.appendChild(h);
+    [['Your guess',g,''],['Gallup',r,' real']].forEach(function(x){
+      var d=document.createElement('div');d.className='bar'+x[2];
+      d.innerHTML='<span>'+x[0]+'</span><span class="t"><span class="f"></span></span><span>'+x[1]+'%</span>';
+      box.appendChild(d);
+      var f=d.querySelector('.f');requestAnimationFrame(function(){requestAnimationFrame(function(){f.style.width=x[1]+'%'})});
+    });
+  });
+  $('#pollOut').hidden=false;
+});
+
+/* voyage map */
+var P={"Hamburg": [938.3, 107.8], "Havana": [94.9, 471.9], "Miami": [114.7, 445.5], "Antwerp": [887.2, 142.7], "Southampton": [834.3, 147.4], "Rotterdam": [888, 132.4], "Boulogne": [861.8, 149.8], "NewYork": [171.2, 281.5]};
+var portsG=$('#ports');
+[['Hamburg',P.Hamburg,-112,-16],['Havana',P.Havana,-10,38],['Miami',P.Miami,14,-10],['Antwerp',P.Antwerp,-118,30]].forEach(function(p){
+  var g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','port');
+  g.innerHTML='<circle cx="'+p[1][0]+'" cy="'+p[1][1]+'" r="7"/><text x="'+(p[1][0]+p[2])+'" y="'+(p[1][1]+p[3])+'">'+p[0]+'</text>';portsG.appendChild(g);
+});
+function q(a,c,b){return 'M'+a[0]+' '+a[1]+' Q'+c[0]+' '+c[1]+' '+b[0]+' '+b[1]}
+var SEG=[
+  [P.Hamburg,[620,250],P.Havana],
+  [P.Havana,[150,500],[P.Miami[0]+28,P.Miami[1]-40]],
+  [[P.Miami[0]+28,P.Miami[1]-40],[200,250],[360,330]],
+  [[360,330],[620,120],P.Antwerp]
+];
+SEG.forEach(function(s,n){$('#r'+(n+1)).setAttribute('d',q(s[0],s[1],s[2]))});
+var STEPS=[
+  {d:'May 13, 1939',at:P.Hamburg,seg:0,t:'The St. Louis leaves Hamburg with 937 passengers. Each holds a Cuban landing permit. On May 5, eight days earlier, Cuba\'s president had quietly cancelled those permits.'},
+  {d:'May 27, 1939',at:P.Havana,seg:1,t:'The ship anchors in Havana harbor. Relatives row out in small boats and shout up to the decks. Cuba lets 28 people land. One passenger, in despair, tries to take his own life. He is rescued and taken to a Havana hospital.'},
+  {d:'June 2 to 4, 1939',at:[P.Miami[0]+28,P.Miami[1]-40],seg:2,t:'Cuba orders the ship out. Captain Schroeder sails slowly north, so close to Florida that passengers can see the lights of Miami. They cable President Roosevelt. A Coast Guard cutter shadows the ship.'},
+  {d:'June 6, 1939',at:[360,330],seg:3,t:'With no answer from Washington and none from Cuba, the St. Louis turns back toward Europe. Captain Schroeder makes plans to run the ship aground off England rather than return the passengers to Germany.'},
+  {d:'June 17, 1939',at:P.Antwerp,seg:4,t:'Jewish aid groups in America promise to pay for the passengers\' care. Britain, Belgium, the Netherlands and France agree to take them. The ship docks at Antwerp in Belgium. Eleven weeks later, Germany invades Poland.'}
+];
+var ship=$('#ship');ship.setAttribute('cx',P.Hamburg[0]);ship.setAttribute('cy',P.Hamburg[1]);
+var stepsBox=$('#voySteps');
+STEPS.forEach(function(s,n){
+  var b=document.createElement('button');b.className='k';b.type='button';b.textContent=s.d;b.setAttribute('aria-pressed','false');b.disabled=n>0;
+  b.addEventListener('click',function(){goStep(n)});stepsBox.appendChild(b);
+});
+function moveShip(to){
+  if(reduce){ship.setAttribute('cx',to[0]);ship.setAttribute('cy',to[1]);return}
+  var fx=+ship.getAttribute('cx'),fy=+ship.getAttribute('cy'),t0=null;
+  function f(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/900),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+    ship.setAttribute('cx',fx+(to[0]-fx)*e);ship.setAttribute('cy',fy+(to[1]-fy)*e);if(k<1)requestAnimationFrame(f)}
+  requestAnimationFrame(f);
+}
+function goStep(n){
+  var s=STEPS[n],btns=$$('button',stepsBox);
+  btns.forEach(function(b,i){b.setAttribute('aria-pressed',String(i===n));if(i<=n+1)b.disabled=false});
+  for(var i=1;i<=4;i++)$('#r'+i).setAttribute('class','route'+(i<=n?' past':''));
+  moveShip(s.at);
+  $('#voyLog').innerHTML='<p class="when">'+s.d+'</p><p>'+s.t+'</p>';
+  if(n===STEPS.length-1)showFate();
+}
+var fateShown=false;
+function showFate(){
+  if(fateShown)return;fateShown=true;$('#fate').hidden=false;
+  var g=$('#grid907'),cats=[[288,'#7fb48a'],[87,'#c9b88f'],[278,'#8aa6dc'],[254,'#a6271c']],cells=[];
+  for(var i=0;i<907;i++){var c=document.createElement('i');g.appendChild(c);cells.push(c)}
+  var colors=[];cats.forEach(function(c){for(var j=0;j<c[0];j++)colors.push(c[1])});
+  if(reduce){cells.forEach(function(c,i){c.style.background=colors[i]});return}
+  var k=0;(function tick(){for(var j=0;j<24&&k<907;j++,k++)cells[k].style.background=colors[k];if(k<907)setTimeout(tick,30)})();
+}
+
+/* the line */
+var dots=$('#dots'),tl=$('#tl'),lineOut=$('#lineOut');
+var Y0=1938,Y1=1952;
+function pct(y){return ((y-Y0)/(Y1-Y0)*100).toFixed(2)+'%'}
+for(var y=Y0;y<=Y1;y+=2){var s=document.createElement('span');s.className='yr';s.style.left=pct(y);s.textContent=y;tl.appendChild(s)}
+[[1939.67,'Sept. 1939 war begins'],[1941.5,'July 1941 consulates close'],[1941.8,'Oct. 1941 Jews barred from leaving'],[1945.35,'May 1945 war ends']].forEach(function(e,n){
+  var d=document.createElement('div');d.className='ev';d.style.left=pct(e[0]);d.style.height=(38+n*30)+'px';d.innerHTML='<span style="top:'+(40+n*30)+'px">'+e[1]+'</span>';tl.appendChild(d);
+});
+var wait=document.createElement('div');wait.className='wait';wait.style.left=pct(1938.5);wait.style.width='0';tl.appendChild(wait);
+function monthName(y){var m=['January','February','March','April','May','June','July','August','September','October','November','December'];var f=y-Math.floor(y);return m[Math.min(11,Math.floor(f*12))]+' '+Math.floor(y)}
+$$('#lineInst [data-ahead]').forEach(function(b){b.addEventListener('click',function(){
+  $$('#lineInst [data-ahead]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+  var ahead=+b.getAttribute('data-ahead'),start=+b.getAttribute('data-start'),yrs=ahead/27370,end=start+yrs;
+  var n=Math.round(ahead/1000);dots.innerHTML='';
+  for(var i=0;i<=n;i++){var d=document.createElement('i');if(i===n)d.className='you';dots.appendChild(d)}
+  var through=Math.round(27.37*Math.max(0,1941.5-start));
+  $$('i',dots).forEach(function(d,i){if(i<through&&i<n)d.classList.add('done')});
+  wait.style.left=pct(start);wait.style.width=((end-start)/(Y1-Y0)*100).toFixed(2)+'%';
+  lineOut.innerHTML='About <strong>'+ahead.toLocaleString()+'</strong> people were ahead of you. At 27,370 a year, your number would come up around <strong>'+monthName(end)+'</strong>, about '+yrs.toFixed(1)+' years after you registered. The green dots are the people the quota could have let through before the consulates in Germany closed in July 1941. Your dot is gold. That wait also assumes the State Department used every visa every year. After June 1940 it did not.';
+})});
+
+/* memo */
+var NOTES=[
+ 'Consuls were told to reject applicants who might be dangerous or might need public help. Long\'s office pushed them to read those rules as harshly as possible. Visas issued under the German quota fell from nearly the full 27,370 in 1940 to under half that in 1941.',
+ 'In June 1941 the State Department ruled that anyone with close relatives still in Nazi territory could be refused, on the theory that the Nazis could force them to spy. That covered almost every Jewish applicant. Every visa now also needed approval from a review committee in Washington.',
+ 'Each new requirement added weeks or months. Exit permits, transit visas and ship tickets expired while applicants waited, and every expired paper sent them back to the start. In October 1941 Germany banned Jewish emigration altogether. For most people still in line, the wait ended there.'
+];
+var memoNote=$('#memoNote');
+$$('.memo mark').forEach(function(m){m.querySelector('button').addEventListener('click',function(){
+  $$('.memo mark').forEach(function(x){x.classList.toggle('on',x===m)});memoNote.textContent=NOTES[+m.getAttribute('data-n')];
+})});
+
+/* five miles */
+var mi=$('#milesInst');
+[['#btnBomb','showbomb'],['#btnGas','showgas']].forEach(function(p){var b=$(p[0]);b.addEventListener('click',function(){var on=!mi.classList.contains(p[1]);mi.classList.toggle(p[1],on);b.setAttribute('aria-pressed',String(on))})});
+
+/* scale chart */
+var DATA=[
+ ['Hungarian Jews deported, May 15 to July 9, 1944',437000,'loss'],
+ ['People on the German quota waiting list, June 1939',309782,''],
+ ['German and Austrian quota, one year',27370,''],
+ ['Children in the Wagner Rogers Bill, never passed',20000,''],
+ ['People who crossed Asia on Sugihara\'s visas, roughly',6000,'res'],
+ ['Refugees sheltered at Fort Ontario, 1944',982,'res'],
+ ['Passengers on the St. Louis',937,'']
+];
+var scaleBox=$('#scale'),zoom=false;
+DATA.forEach(function(d){var r=document.createElement('div');r.className='srow';r.innerHTML='<span class="nm">'+d[0]+'</span><span class="tr"><span class="fl '+d[2]+'"></span><span class="vl">'+d[1].toLocaleString()+'</span></span>';scaleBox.appendChild(r)});
+function drawScale(){
+  var rows=$$('.srow',scaleBox),max=zoom?27370:437000;
+  rows.forEach(function(r,i){var v=DATA[i][1];r.classList.toggle('gone',zoom&&v>max);var w=Math.min(100,v/max*100);
+    r.querySelector('.fl').style.width=w+'%';var vl=r.querySelector('.vl');if(w>70){vl.style.left='auto';vl.style.right=(100-w)+'%';vl.style.paddingRight='8px';vl.style.color='#1b1913'}else{vl.style.right='auto';vl.style.left='calc('+w+'% + 8px)';vl.style.paddingRight='0';vl.style.color=''}});
+  $('#scaleNote').textContent=zoom?'Zoomed in, the longest bar is now one year of the German quota. Fort Ontario and the St. Louis are each smaller than four percent of it.':'Six million Jews were murdered in the Holocaust. That bar would be almost fourteen times longer than the longest one shown here.';
+}
+$('#scaleBtn').addEventListener('click',function(){zoom=!zoom;this.setAttribute('aria-pressed',String(zoom));this.textContent=zoom?'Show everything to scale':'Zoom in on the rescues';drawScale()});
+drawScale();
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

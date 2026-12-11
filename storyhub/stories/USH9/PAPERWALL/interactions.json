@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-PAPERWALL",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "glass",
+      "type": "predict-then-reveal",
+      "teaches": "The gap between Americans condemning Nazi persecution and refusing to admit its victims",
+      "studentAction": "Sets three sliders to guess the 1938 and 1939 Gallup results, then opens the file",
+      "feedback": "Paired bars compare each guess with the real figure, and a note names the gap",
+      "staticFallback": "The real figures appear in the question text after reveal, and the bars carry numeric labels",
+      "identityFit": "Typewriter keys and case file paper native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "stlouis",
+      "type": "stepped-route-map",
+      "teaches": "Where the St. Louis went, who refused it, and what happened to its passengers",
+      "studentAction": "Steps the ship through five dates on a map of the Atlantic",
+      "feedback": "The route turns red behind the ship, a log explains each stop, and 907 squares fill in by each passenger's fate",
+      "staticFallback": "Each step's text carries the story, the legend states every count, and reduced motion moves the ship and fills the grid instantly",
+      "identityFit": "Typewriter keys and case file paper native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "line",
+      "type": "queue-calculator",
+      "teaches": "How a fixed quota turned into waits of five to eleven years against a war timeline",
+      "studentAction": "Chooses the month they registered at the consulate",
+      "feedback": "A dot line shows people ahead, a bar shows the wait against dated events, and a sentence gives the year their number would come up",
+      "staticFallback": "The result sentence states every number",
+      "identityFit": "Typewriter keys and case file paper native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "line",
+      "type": "source-annotation",
+      "teaches": "How Breckinridge Long used procedure instead of law to stop immigration",
+      "studentAction": "Taps three marked phrases in the June 1940 memo",
+      "feedback": "A note explains what each phrase meant at the consulates",
+      "staticFallback": "All three phrases and notes are readable as text in order",
+      "identityFit": "Typewriter keys and case file paper native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "miles",
+      "type": "toggle-layers-diagram",
+      "teaches": "The August 20, 1944 raid hit a target less than five miles from the gas chambers",
+      "studentAction": "Toggles the raid and the gas chambers onto a schematic of the camp complex",
+      "feedback": "Bomber paths and the target ring appear in the east, the gas chambers and new rail spur in the west, joined by a five mile scale",
+      "staticFallback": "The diagram has a text description and the prose states the distance and the raid",
+      "identityFit": "Typewriter keys and case file paper native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "yes",
+      "type": "scale-zoom-chart",
+      "teaches": "Rescue numbers were tiny against the scale of deportation and the waiting list",
+      "studentAction": "Toggles between a full to scale chart and a zoom on the smaller numbers",
+      "feedback": "Bars rescale and the note explains the comparison, including the six million",
+      "staticFallback": "Every bar carries its number as a label",
+      "identityFit": "Typewriter keys and case file paper native to this hub",
+      "status": "implemented"
+    }
+  ]
+}

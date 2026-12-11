@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 92,
+  "catalogueCount": 93,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -459,6 +459,11 @@
     },
     {
       "hub": "hh-the-ship-nobody-missed.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-the-paper-wall.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
