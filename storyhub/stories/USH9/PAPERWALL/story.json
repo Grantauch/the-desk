@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-PAPERWALL",
+  "course": "USH9",
+  "lessonCode": "PAPERWALL",
+  "title": "the paper wall",
+  "audience": "students",
+  "narrativeQuestion": "The United States government knew what was happening to the Jews of Europe. What did it do with what it knew, who decided, and who acted when governments would not?",
+  "standards": [
+    "MI USHG 7.2.4 Responses to Genocide"
+  ],
+  "chapters": [
+    {
+      "id": "evian",
+      "title": "Thirty two nations, one yes",
+      "claim": "At Evian in July 1938 almost every country, the United States included, refused to open its doors.",
+      "namedPeople": [
+        {
+          "name": "Myron Taylor",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Golda Meyerson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "glass",
+      "title": "Broken glass and a poll",
+      "claim": "After Kristallnacht 94 percent of Americans condemned the Nazis while 72 percent opposed admitting more Jewish refugees.",
+      "namedPeople": [
+        {
+          "name": "Franklin Roosevelt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Charles Coughlin",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "children",
+      "title": "Twenty thousand children",
+      "claim": "The Wagner Rogers Bill to admit 20,000 refugee children died in committee without a vote.",
+      "namedPeople": [
+        {
+          "name": "Robert Wagner",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Edith Nourse Rogers",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Helen Hayes",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Laura Delano Houghteling",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03",
+        "A04"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "stlouis",
+      "title": "The voyage of the St. Louis",
+      "claim": "Cuba and the United States turned away 937 refugees, and 254 of those returned to Europe were later murdered.",
+      "namedPeople": [
+        {
+          "name": "Gustav Schroeder",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "line",
+      "title": "Wait your turn",
+      "claim": "Quotas and State Department obstruction under Breckinridge Long left hundreds of thousands waiting for visas.",
+      "namedPeople": [
+        {
+          "name": "Breckinridge Long",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05"
+      ],
+      "interactionIds": [
+        "I03",
+        "I04"
+      ]
+    },
+    {
+      "id": "telegram",
+      "title": "What the telegram said",
+      "claim": "Officials held back the Riegner telegram, and leaders disbelieved eyewitness Jan Karski.",
+      "namedPeople": [
+        {
+          "name": "Gerhart Riegner",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Stephen Wise",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Jan Karski",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Felix Frankfurter",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "board",
+      "title": "Acquiescence",
+      "claim": "A Treasury report forced the creation of the War Refugee Board in January 1944, which helped rescue tens of thousands.",
+      "namedPeople": [
+        {
+          "name": "Henry Morgenthau Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Josiah DuBois",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Raoul Wallenberg",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "miles",
+      "title": "Five miles",
+      "claim": "The War Department refused to bomb Auschwitz while bombing a factory less than five miles away.",
+      "namedPeople": [
+        {
+          "name": "John McCloy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Rudolf Vrba",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Alfred Wetzler",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "witness",
+      "title": "The things I saw beggar description",
+      "claim": "Eisenhower made sure the camps were documented so no one could dismiss them as propaganda.",
+      "namedPeople": [
+        {
+          "name": "Dwight Eisenhower",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "word",
+      "title": "A new word",
+      "claim": "Lemkin's word genocide and the Nuremberg trial created a legal answer to mass murder.",
+      "namedPeople": [
+        {
+          "name": "Raphael Lemkin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Robert Jackson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "William Proxmire",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09",
+        "A10"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "yes",
+      "title": "The ones who said yes",
+      "claim": "Individuals like Sugihara and Varian Fry rescued thousands when their governments would not.",
+      "namedPeople": [
+        {
+          "name": "Chiune Sugihara",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Varian Fry",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "Poll figures are Gallup's published November 1938 and January 1939 results.",
+    "St. Louis fates follow the United States Holocaust Memorial Museum: 288 to Britain, 532 trapped in occupied Europe, 278 of them survived and 254 were murdered. The 87 who left the continent before May 1940 is the difference.",
+    "The waiting list instrument assumes every quota slot used every year, which the page states the State Department did not do after June 1940.",
+    "The Auschwitz complex is a labeled schematic, stated on the page.",
+    "Named people without a portrait are shown as text because a cleared likeness was not available for this build. Wikimedia blocked image downloads during production; Eisenhower at Ohrdruf, Karski, Lemkin and Fry are candidates for a later image pass."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-PAPERWALL",
+  "title": "the paper wall",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a consulate case file read years later: typed, stamped, controlled, and furious underneath"
+    ],
+    "paletteIntent": "near black ground for the hour itself, onionskin cream for official paper, carbon copy pink for the memos officials did not want read, stamp red for refusals, and a single green stamp for the War Refugee Board",
+    "typographyIntent": "a typewriter face for every document, tab and label, set against a book serif for the narrative so students always know which words came from the record",
+    "textureLanguage": [
+      "film grain and vignette over the dark ground",
+      "paper cards with folder tabs and dashed docket rules",
+      "rubber stamps with double borders"
+    ],
+    "shapeLanguage": "file folders with tabs, papers set at slight angles as if dropped on a desk, photographs mounted as plates in a case file",
+    "motionGrammar": [
+      "stoppage: a stamp thunks down at the end of each file",
+      "geography: the St. Louis crosses the Atlantic and back",
+      "accumulation: 907 squares fill in by fate",
+      "compression: a line of waiting dots against a quota that moves 27 a year"
+    ],
+    "interactionSignature": [
+      "predict the poll",
+      "sail the St. Louis",
+      "find your place in line",
+      "read the memo closely",
+      "see five miles",
+      "put the numbers side by side"
+    ],
+    "densityRhythm": "Eleven files, each a short reading block with one document and one picture, an instrument in most files, a file note question after each major decision, then an index of terms and a closing judgment.",
+    "archivalBehavior": "Every quotation is attributed to its writer and date. Photographs carry collection credits on the plate. The Auschwitz complex is drawn as a labeled schematic, not passed off as a photograph.",
+    "endingLanguage": "The student closes the file with a judgment about what a country, or a person, owes to people in danger."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The cream mounts and gray tones of the Harris and Ewing glass negatives, the pencil gray of the Diana Denny drawing, and the red of period rubber stamps",
+    "edgeTreatment": "Folder tabs on every file, dashed docket rules inside documents, cream photo mounts with typed captions",
+    "controlLanguage": "Square typewriter keys in cream that turn stamp red when chosen",
+    "spacingLanguage": "Each section is a numbered file with a tab naming its place and date",
+    "transitionLanguage": "Natural scrolling, with stamps landing as each file closes and state changes driven by the instruments"
+  }
+}
