@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-FINEPRINT",
+  "course": "US History 9",
+  "lessonCode": "FINEPRINT",
+  "title": "the fine print",
+  "audience": "Ninth grade U.S. History students in Michigan",
+  "narrativeQuestion": "How did laws that never named race or land theft take votes, equality, land and children, and how did people fight back?",
+  "standards": [
+    "MI USHG 6.1.4 Growth and Change: Jim Crow, Black responses, and federal Indian policy"
+  ],
+  "chapters": [
+    {
+      "id": "hero",
+      "title": "Read the fine print",
+      "claim": "Louisiana's 1898 voting rules never mention race, yet every clause was built to stop Black men from voting.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "D01"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "plessy",
+      "title": "Equal but separate",
+      "claim": "Plessy v. Ferguson made separate but equal national law in 1896, over Harlan's dissent that 'equal' was a thin disguise.",
+      "namedPeople": [
+        {
+          "name": "Homer Plessy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Henry Billings Brown",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "John Marshall Harlan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "detroit",
+      "title": "No separation in public places",
+      "claim": "Six years before Plessy, the Michigan Supreme Court ruled in Ferguson v. Gies that a Detroit restaurant could not separate customers by color.",
+      "namedPeople": [
+        {
+          "name": "William W. Ferguson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Edward Gies",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "D. Augustus Straker",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Allen B. Morse",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "ballot",
+      "title": "Read and write",
+      "claim": "Poll taxes, a registrar-judged literacy test, a property door and a grandfather clause cut Black registration in Louisiana from 130,344 in 1897 to 5,320 in 1900.",
+      "namedPeople": [
+        {
+          "name": "Ernest B. Kruttschnitt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George H. White",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "D01"
+      ],
+      "interactionIds": [
+        "I03",
+        "I04"
+      ]
+    },
+    {
+      "id": "wells",
+      "title": "Southern horrors",
+      "claim": "Ida B. Wells answered the Memphis lynching of 1892 with investigation, using white newspapers' own reports as evidence.",
+      "namedPeople": [
+        {
+          "name": "Ida B. Wells",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Thomas Moss",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "answers",
+      "title": "Two answers",
+      "claim": "Booker T. Washington and W. E. B. Du Bois offered competing strategies, accommodation and economic progress first or full rights now.",
+      "namedPeople": [
+        {
+          "name": "Booker T. Washington",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "W. E. B. Du Bois",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03",
+        "A04"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "allot",
+      "title": "No selfishness",
+      "claim": "The Dawes Act gave families plots and sold the surplus, and Native land fell from about 138 million acres in 1887 to about 48 million in 1934.",
+      "namedPeople": [
+        {
+          "name": "Henry L. Dawes",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Henry M. Teller",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Walter L. Fisher",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Robert G. Valentine",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06",
+        "D02"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "isabella",
+      "title": "Before Dawes, Isabella",
+      "claim": "Michigan's Isabella Reservation was allotted under the 1855 and 1864 treaties, and most of its land and pine passed to buyers and lumbermen.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A07",
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "schools",
+      "title": "Kill the Indian",
+      "claim": "Boarding schools modeled on Carlisle tried to erase Native languages and identities, and the federal government has documented at least 973 deaths.",
+      "namedPeople": [
+        {
+          "name": "Richard Henry Pratt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Zitkala-Ša",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Deb Haaland",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "mtpleasant",
+      "title": "Mount Pleasant",
+      "claim": "Michigan's own federal boarding school ran from 1893 to 1934, and the Saginaw Chippewa Indian Tribe counts 227 students who died there.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A13",
+        "A14"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "fight",
+      "title": "Reading the fine print back",
+      "claim": "The NAACP and the Society of American Indians used courts, writing and lobbying, winning Guinn v. United States in 1915 and citizenship in 1924.",
+      "namedPeople": [
+        {
+          "name": "Zitkala-Ša",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "The Louisiana constitution is shortened into plain sentences; only words in quotation marks are verbatim. A verbatim transcription could not be fetched from the archive host, so quotes are limited to phrases verified in secondary transcriptions.",
+    "Louisiana registration figures come from 64 Parishes (Louisiana Endowment for the Humanities). The 1922 figure was reported for Black voters only.",
+    "The six applicants at the registrar's desk are invented composites and are labeled as invented on the page.",
+    "The allotment instrument uses an invented 120 square mile reservation and an invented family of five; the 1887 and 1934 national totals and the 1911 poster table are real.",
+    "Kruttschnitt's closing quote is cut at the point where the two secondary sources agree; the full sentence continues with 'and isn't that what we came here for?' in Perman's account.",
+    "Zitkala-Ša's school is not named; her account is quoted from the Atlantic Monthly, February 1900. Her photograph was left out because the Library of Congress item had unclear rights.",
+    "The Mount Pleasant graduates list is a public National Archives record with names over 115 years old. The page does not single out any student.",
+    "Isabella figures (about 98,000 acres, about 33,000 chosen by about 2,000 people, Brown and Leaton over 33,000 acres by 1881) follow the Clarke Historical Library, Central Michigan University."
+  ]
+}
