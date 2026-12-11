@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SELFEVIDENT",
+  "title": "self-evident",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a reading room after dark: founding documents read by one candle, by people the words were not written for"
+    ],
+    "paletteIntent": "near black walnut ground, vellum for every document, iron gall brown ink, wax seal red for what was cut or denied, candle gold for light and controls, a muted green only for right answers",
+    "typographyIntent": "an eighteenth century book face for documents and headings, a modern book serif for narrative, a typewriter mono for dockets and labels",
+    "textureLanguage": [
+      "laid paper grain on vellum",
+      "a faint wood grain on the ground",
+      "wax seals on every note box",
+      "gold corner brackets on plates"
+    ],
+    "shapeLanguage": "tall vellum leaves, docket strips above every section, round seals and round ballot dots",
+    "motionGrammar": [
+      "candlelight: a warm pool of light follows the reader across each document and drifts on its own",
+      "ink: each document's text rises onto the page the first time it is seen",
+      "fire: on the ledger, steps away burn real holes with glowing edges and steps toward gild the page"
+    ],
+    "interactionSignature": [
+      "carry the candle",
+      "restore the cut",
+      "find the word that isn't there",
+      "count back",
+      "call the roll",
+      "burn or gild the promise"
+    ],
+    "densityRhythm": "Ten numbered documents, each a reading block with a primary source on vellum, most with an instrument and a note, then the ledger, terms and a final judgment.",
+    "archivalBehavior": "Every document names its author, place and date. Every picture names its Library of Congress number. Remembered quotations say who remembered them.",
+    "endingLanguage": "The student judges ten moments toward or away, sees the burned and gilded page, and argues which way the country moved and who moved it."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The browns of iron gall ink on rag paper and the gold and red of nineteenth century prints",
+    "edgeTreatment": "Docket rules above and below each section heading, gold corner brackets on plates, a red wax seal on each note",
+    "controlLanguage": "Square typewriter keys that turn to vellum when chosen",
+    "spacingLanguage": "Each section is a numbered document with a docket line naming its date and place",
+    "transitionLanguage": "Natural scrolling; light and ink move inside the documents, nothing moves the page"
+  }
+}

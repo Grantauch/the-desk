@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SAY",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "ladies",
+      "type": "prediction-check",
+      "teaches": "Whether John Adams's 1776 prediction about new voters came true, and when",
+      "studentAction": "Guesses the year each of three groups won the vote nationally",
+      "feedback": "Each claim turns green or red and explains the amendment or change; a summary appears after three guesses",
+      "staticFallback": "All explanations are plain text revealed per claim",
+      "identityFit": "Wood type keys and broadsides native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "states",
+      "type": "ratification-pillars",
+      "teaches": "The order and margins of the state conventions that ratified the Constitution",
+      "studentAction": "Presses Ratify to raise thirteen pillars in order, or Reset",
+      "feedback": "Each pillar rises to its yes share, close votes are pink, and a readout gives the date, tally and significance",
+      "staticFallback": "With reduced motion all pillars rise at once and the readout lists the close states",
+      "identityFit": "Wood type keys and broadsides native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "common",
+      "type": "wider-narrower-toggle",
+      "teaches": "That the vote widened for white men while it narrowed for Black men between 1807 and 1855",
+      "studentAction": "Switches between turnout bars and a list of states that took the vote from Black men",
+      "feedback": "Bars fill to each year's turnout or the list appears, with a readout",
+      "staticFallback": "Both views are plain HTML",
+      "identityFit": "Wood type keys and broadsides native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "minority",
+      "type": "popular-electoral-toggle",
+      "teaches": "How Lincoln won a majority of electoral votes with 39.8 percent of the popular vote",
+      "studentAction": "Switches between popular and electoral counts for the four candidates",
+      "feedback": "Bars redraw and a readout explains the result",
+      "staticFallback": "Both views are plain HTML",
+      "identityFit": "Wood type keys and broadsides native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "pollbook",
+      "type": "poll-book-by-year",
+      "teaches": "Who could vote in seven years from 1776 to 1880 and which rule decided it",
+      "studentAction": "Chooses a year for ten representative Americans",
+      "feedback": "Each card shows Votes, No vote or At risk with its rule; with HTML-in-canvas, cards that lose the vote break apart and fall and cards that win it are struck on with ink",
+      "staticFallback": "Where HTML-in-canvas is missing, changed cards drop in with a short CSS animation; with reduced motion they change in place",
+      "identityFit": "Wood type keys and broadsides native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "ladies",
+      "type": "press-set-broadsides",
+      "teaches": "Close reading of primary sources as printed public claims",
+      "studentAction": "Scrolls each broadside into view",
+      "feedback": "HTML-in-canvas sets the real text as blocks of wood type dropped into the forme, then the platen strikes",
+      "staticFallback": "Where HTML-in-canvas is missing, or with #flat, each broadside is plain HTML with an ink shadow; with reduced motion it appears already set",
+      "identityFit": "Wood type keys and broadsides native to this hub",
+      "status": "implemented"
+    }
+  ]
+}

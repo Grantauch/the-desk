@@ -112,11 +112,13 @@ Student and teacher pages include a content version in their script and styleshe
 
 ## Teacher controls
 
-Open https://game.grant-desk.com/teacher and enter the teacher key from `C:\Checklings\storage\teacher-key.txt` on the PC (made on first start, never in the repo; delete the file and restart to get a new one). The page lists every trainer here now and where they are, pauses and resumes the whole town (nobody can walk, talk or challenge while paused), sends a short message that pops up on every screen, and removes a trainer, which disconnects them. A saved trainer keeps their name and their Checklings and can reload as the same trainer. Every call is logged.
+Open https://game.grant-desk.com/teacher and enter the teacher key from `teacher-key.txt` in `/srv/checkaverse/data` on grant-server (made on first start, never in the repo; delete the file and restart to get a new one). The page lists every trainer here now and where they are, pauses and resumes the whole town (nobody can walk, talk or challenge while paused), sends a short message that pops up on every screen, and removes a trainer, which disconnects them. A saved trainer keeps their name and their Checklings and can reload as the same trainer. Every call is logged.
 
 ## Where it runs
 
-The live copy is on Grant's PC in `C:\Checklings\checkaverse`, reached at https://game.grant-desk.com through a Cloudflare Tunnel. No router ports are open. It moved from the D drive to C on Oct 30, 2026, after the D drive (the 8 TB WD hard drive) started failing with disk errors and dropped off; the tunnel credentials stay in `C:\Users\Grant\.cloudflared`.
+Since Nov 19 2026 the live copy runs on grant-server in `/srv/checkaverse`, with its database and keys in `/srv/checkaverse/data`, served through Caddy at https://game.grant-desk.com and https://checkaverse.grant-desk.com on port 4100. GPT owns it; read `/srv/README.md` and `/srv/LOG.md` on the server before changing it. The PC setup below is history: its four scheduled tasks are disabled and the old `C:\Checklings` folder was moved to `C:\Archive\2026-12-11\Checklings` on Grant's PC on Dec 11 2026.
+
+Until Nov 19 2026 the live copy was on Grant's PC in `C:\Checklings\checkaverse`, reached at https://game.grant-desk.com through a Cloudflare Tunnel. No router ports are open. It moved from the D drive to C on Oct 30, 2026, after the D drive (the 8 TB WD hard drive) started failing with disk errors and dropped off; the tunnel credentials stay in `C:\Users\Grant\.cloudflared`.
 
 | Folder | What is in it |
 | --- | --- |
@@ -162,4 +164,4 @@ Health check: http://127.0.0.1:8787/health locally, https://game.grant-desk.com/
 
 ## Updating the live copy
 
-Change code here, run `npm test`, then copy the changed files into `C:\Checklings\checkaverse` and run `restart-server.ps1` there. It stops only the Checkaverse node process, and the loop starts it again with the new code within five seconds. Players see a restart notice and reconnect on their own. Never stop node processes by name alone, since other programs on the PC run files called server.mjs too.
+The live copy is on grant-server now, so these PC steps no longer apply; follow `/srv/README.md` on the server. Old PC steps: change code here, run `npm test`, then copy the changed files into `C:\Checklings\checkaverse` and run `restart-server.ps1` there. It stops only the Checkaverse node process, and the loop starts it again with the new code within five seconds. Players see a restart notice and reconnect on their own. Never stop node processes by name alone, since other programs on the PC run files called server.mjs too.

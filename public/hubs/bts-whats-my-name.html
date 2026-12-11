@@ -51,6 +51,14 @@ body{
 }
 .wrap{max-width:860px;margin:0 auto;padding-inline:20px;padding-block:34px 72px}
 
+/* Draft classifications, shown directly in the reading. */
+.draft-change{margin:1rem 0;padding:.8rem;background:var(--paper2);border-block:2px solid var(--rule)}
+.draft-change figcaption{font:bold .78rem/1.4 Oswald,Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;margin:0 0 .55rem;color:var(--ink)}
+.draft-change dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;margin:0}
+.draft-change dl div{padding:.55rem;background:var(--card);border:1px solid var(--rule)}
+.draft-change dl div:last-child{border-top:3px solid var(--red-dk)}
+.draft-change dt{font:700 clamp(1.15rem,4vw,1.65rem)/1.15 Oswald,Arial,sans-serif}
+.draft-change dd{margin:.25rem 0 0;font-size:.86rem;line-height:1.35;color:var(--ink)}
 /* ---------- POSTER HEAD ---------- */
 .poster{
   background:var(--ink);
@@ -491,6 +499,13 @@ button.done{background:#2e6b34}
     <header><div class="letter">B</div><div class="htxt"><b>The Draft</b><span>February 17, 1966</span></div></header>
     <div class="body">
       <p>On February 17, 1966, Ali learned his draft status had changed to 1A, which meant he was eligible to be called into the Army. He had failed the qualifying test twice in 1964 and been classified 1Y, or not qualified. The Army lowered the passing score in 1965 and roughly 100,000 men who had previously failed became eligible.</p>
+      <figure class="draft-change">
+        <figcaption>Ali’s draft status</figcaption>
+        <dl>
+          <div><dt>1Y</dt><dd>1964 · Not qualified</dd></div>
+          <div><dt>1A</dt><dd>Feb. 1966 · Eligible to be called up</dd></div>
+        </dl>
+      </figure>
       <p>Reporters came to his house in Miami that afternoon and asked him about it over and over. Late in the day he said:</p>
       <blockquote>
         <p>I ain't got no quarrel with them Viet Cong.</p>

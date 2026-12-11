@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SAY",
+  "course": "USH9",
+  "lessonCode": "SAY",
+  "title": "who gets a say",
+  "audience": "students",
+  "narrativeQuestion": "In 1776 Americans said government rests on the consent of the governed. Between the Revolution and the end of Reconstruction, whose consent counted, and who moved the line?",
+  "standards": [
+    "MI USHG F1.2 How the American Revolution, the Constitution and the Civil War with Reconstruction changed American political society"
+  ],
+  "chapters": [
+    {
+      "id": "ladies",
+      "title": "Remember the ladies",
+      "claim": "Common Sense asked Americans to govern themselves, Abigail Adams asked for women's rights, and John Adams warned that changing voting rules would have no end.",
+      "namedPeople": [
+        {
+          "name": "Thomas Paine",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Abigail Adams",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Adams",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "James Sullivan",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I01",
+        "I06"
+      ]
+    },
+    {
+      "id": "jersey",
+      "title": "New Jersey's open door",
+      "claim": "New Jersey let property-owning women and free Black men vote from 1776 until an 1807 law limited voting to free white male citizens.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "states",
+      "title": "We the people, or we the states?",
+      "claim": "The Constitution let voters directly elect only the House, left suffrage to the states, and was ratified by elected conventions, some by narrow margins.",
+      "namedPeople": [
+        {
+          "name": "James Madison",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Patrick Henry",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02"
+      ],
+      "interactionIds": [
+        "I02",
+        "I06"
+      ]
+    },
+    {
+      "id": "common",
+      "title": "The common man",
+      "claim": "States dropped property rules for white men and turnout rose, while New Jersey, Connecticut, New York and Pennsylvania narrowed or ended Black men's voting.",
+      "namedPeople": [
+        {
+          "name": "Andrew Jackson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "michigan",
+      "title": "Michigan draws the line",
+      "claim": "Michigan's 1835 constitution let white male noncitizen residents vote and excluded Black men; the 1850 constitution added immigrant declarants and Native men outside tribes and voters rejected Black suffrage.",
+      "namedPeople": [
+        {
+          "name": "Stevens T. Mason",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "minority",
+      "title": "Losing an election",
+      "claim": "Lincoln won with 39.8 percent of the popular vote, the Deep South seceded rather than accept the result, and Stephens said the Confederacy rested on inequality.",
+      "namedPeople": [
+        {
+          "name": "Abraham Lincoln",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Alexander Stephens",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "interactionIds": [
+        "I04",
+        "I06"
+      ]
+    },
+    {
+      "id": "brothers",
+      "title": "Come and join us, brothers",
+      "claim": "About 179,000 Black soldiers and 19,000 sailors served the Union, and Douglass argued their service earned citizenship; Michigan's own Black regiment could not vote in Michigan.",
+      "namedPeople": [
+        {
+          "name": "Frederick Douglass",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Robert Smalls",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "enlarged",
+      "title": "The people, enlarged",
+      "claim": "The Reconstruction Acts brought Black men into Southern politics; about 2,000 held office and sixteen served in Congress.",
+      "namedPeople": [
+        {
+          "name": "Hiram Revels",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Robert Smalls",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "closes",
+      "title": "The door closes",
+      "claim": "Violence and the Compromise of 1877 ended federal protection of Black voting in the South without repealing the amendments.",
+      "namedPeople": [
+        {
+          "name": "Rutherford B. Hayes",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Samuel Tilden",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Robert Smalls",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "pollbook",
+      "title": "The poll book",
+      "claim": "Ten representative Americans gain and lose the vote across seven years from 1776 to 1880, each with the rule that decided it.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Who moved the line?",
+      "claim": "Students argue which of the three turning points changed political society most and who shaped it.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "John Adams's warning is quoted from his letter to James Sullivan of May 26, 1776, lightly trimmed. Abigail Adams's letter is quoted with her capitalization.",
+    "Colonial property rules varied, so the share of white men who could vote is given as a range, following Keyssar.",
+    "Patrick Henry's words are from Elliot's Debates for June 4, 1788, with an ellipsis where a sentence was cut.",
+    "Ratification votes are the convention tallies recorded by the National Archives and the Documentary History of the Ratification of the Constitution.",
+    "Presidential turnout percentages for 1824 to 1840 are standard estimates of eligible voters, not exact counts.",
+    "Michigan's 1835 and 1850 suffrage clauses are quoted or paraphrased from the constitutions. The 1850 Black suffrage question failed 12,840 to 32,026.",
+    "Stevens T. Mason's portrait is a Detroit Publishing Company photograph of a painted portrait, not a photograph of Mason.",
+    "The poll book cards are representative types, not real individuals, and the page says so. Each card gives the rule that decided its vote.",
+    "Black officeholder totals follow Foner's Freedom's Lawmakers; the number of Black members of Congress during Reconstruction follows House and Senate history offices.",
+    "Robert Smalls's 1895 words are from his speech to the South Carolina constitutional convention as commonly quoted from the convention journal."
+  ]
+}

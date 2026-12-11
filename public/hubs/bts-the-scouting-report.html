@@ -116,6 +116,11 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
 .pair2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
 .clip{margin:0;background:#fff;border:2px solid var(--ink);padding:.4rem;transform:rotate(-1.2deg)}
 .clip:nth-child(2){transform:rotate(1.4deg)}
+/* Keep the insignia lettering and the officer portrait visible in the story. */
+.army-clippings{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.55rem,2.5vw,1.15rem);align-items:start}
+.army-clippings .clip{transform:none;padding:clamp(.35rem,1.1vw,.65rem);box-shadow:0 4px 0 rgba(25,23,20,.14)}
+.army-clippings .clip img{height:clamp(8rem,32vw,15rem);object-fit:contain;object-position:center;background:var(--news2)}
+.army-clippings .clip figcaption{font-size:.79rem;line-height:1.5;letter-spacing:.025em;overflow-wrap:anywhere}
 .clip img{display:block;width:100%;height:14rem;object-fit:cover;object-position:top}
 .clip figcaption{margin-top:.3rem;text-transform:none;font-size:.7rem}
 .clip.right{float:right;width:13rem;margin:0 0 1rem 1.4rem;transform:rotate(1.5deg)}
@@ -196,7 +201,7 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
     <span class="mono kick">Camp Hood, Texas, July 6, 1944</span>
     <h2>The bus at Camp Hood.</h2>
     <p>Robinson was drafted in 1942. The Army stalled Black applicants for officer school until heavyweight champion Joe Louis, stationed with him at Fort Riley, Kansas, used his fame to push. Robinson was commissioned a second lieutenant in January 1943 and assigned to the 761st Tank Battalion.</p>
-    <div class="pair2">
+    <div class="pair2 army-clippings">
       <figure class="clip"><img src="/storyhub/bts/the-scouting-report/assets/insignia.webp" alt="Shoulder insignia of the 761st Tank Battalion, a black panther over the motto Come Out Fighting" loading="lazy"><figcaption class="mono">The 761st Tank Battalion. Motto: Come Out Fighting.</figcaption></figure>
       <figure class="clip"><img src="/storyhub/bts/the-scouting-report/assets/army.webp" alt="Jackie Robinson in his Army officer's uniform" loading="lazy"><figcaption class="mono">Lieutenant Robinson. Colorized.</figcaption></figure>
     </div>

@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whose Job Is It? | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub comparing the New Deal, the Great Society and the Reagan administration: three presidents, three answers to one question about what the federal government owes its people.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2eedf;--paper2:#e8e2cc;--paper3:#ddd5b8;--ink:#1d2a24;--soft:#4f5d55;--faint:#7d877f;
+  --green:#1e5240;--green2:#2f6e55;--green3:#cfe0d4;--red:#9c2b23;--red2:#c0463b;--gold:#9a7424;--rule:#b9c7b7;
+  --fdr:#2b5d8a;--lbj:#8a5a1f;--rr:#9c2b23;
+  --head:'Cinzel',Georgia,serif;--serif:'Crimson Pro',Georgia,serif;--mono:'DM Mono','Courier New',monospace;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.2rem/1.62 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  repeating-linear-gradient(0deg,rgba(30,82,64,.075) 0 1px,transparent 1px 32px),
+  linear-gradient(90deg,transparent 0 64px,rgba(156,43,35,.18) 64px 65px,transparent 65px 68px,rgba(156,43,35,.18) 68px 69px,transparent 69px)}
+main{position:relative;z-index:2}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--green);color:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.fdr{color:var(--fdr)}.lbj{color:var(--lbj)}.rr{color:var(--rr)}
+
+/* hero */
+.hero{padding:7vh 0 5vh;position:relative}
+.kick{font:500 .8rem/1.4 var(--mono);letter-spacing:.14em;color:var(--soft);text-transform:uppercase;margin-bottom:14px}
+h1{font:800 clamp(2.6rem,6.4vw,5.2rem)/.95 var(--head);letter-spacing:.01em;margin:0 0 18px;color:var(--green)}
+h1 .q{color:var(--red)}
+h1 small{display:block;font:400 clamp(.85rem,1.6vw,1.05rem)/1.35 var(--mono);letter-spacing:.06em;color:var(--soft);margin-top:16px;text-transform:none}
+.lede{max-width:42em;font-size:1.28rem}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin:22px 0 0;font:400 .78rem/1.4 var(--mono)}
+.toc a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--rule)}
+.toc a:hover{color:var(--green);border-color:var(--green)}
+
+/* the three notes */
+.notes-host{margin-top:34px;position:relative}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:6px}
+.note{position:relative;background:#f6f1df;border:1px solid #8ea694;padding:14px;color:var(--ink);
+  box-shadow:inset 0 0 0 5px #f6f1df,inset 0 0 0 6px #8ea694,0 10px 24px rgba(29,42,36,.16)}
+.note::before{content:"";position:absolute;inset:10px;border:1px dashed rgba(30,82,64,.35);pointer-events:none}
+.note .top{display:flex;justify-content:space-between;font:500 .72rem/1 var(--mono);letter-spacing:.14em;color:var(--green);text-transform:uppercase;margin:6px 4px 10px}
+.note .portrait{position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid #8ea694;background:#ddd}
+.note .portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.15) sepia(.25)}
+.note .seal{position:absolute;right:8px;bottom:8px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,var(--red) 0 55%,transparent 56%),repeating-conic-gradient(var(--red) 0 6deg,transparent 6deg 12deg);display:grid;place-items:center;font:800 .78rem/1 var(--head);color:#f6f1df}
+.note blockquote{margin:12px 4px 4px;font:600 1.12rem/1.32 var(--serif);color:var(--ink)}
+.note cite{display:block;font:400 .74rem/1.35 var(--mono);color:var(--soft);font-style:normal;margin:8px 4px 4px}
+.note .who{font:800 1.04rem/1.1 var(--head);color:var(--green);margin:10px 4px 0}
+.hic{display:block;touch-action:pan-y;cursor:crosshair}
+.hicnote{font:400 .76rem/1.4 var(--mono);color:var(--faint);margin-top:10px}
+.hicnote b{color:var(--green);font-weight:500}
+
+/* entries */
+.entry{padding:9vh 0 2vh;position:relative}
+.folio{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;border-top:2px solid var(--green);border-bottom:1px solid var(--green);padding:7px 0 6px;margin-bottom:28px;font:500 .78rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
+.folio .no{background:var(--green);color:var(--paper);padding:3px 8px}
+.folio .amt{margin-left:auto;color:var(--red)}
+h2{font:800 clamp(2rem,4.6vw,3.3rem)/1.04 var(--head);margin:0 0 18px;color:var(--green)}
+h3{font:800 1.3rem/1.2 var(--head);margin:1.4em 0 .6em;color:var(--green)}
+.cols{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(22px,4vw,54px);align-items:start}
+.cols.flip{grid-template-columns:.92fr 1.08fr}
+.prose{max-width:40em}
+blockquote.w{margin:18px 0;padding:14px 18px 14px 22px;border-left:4px solid var(--green);background:rgba(207,224,212,.45);font:italic 400 1.22rem/1.5 var(--serif)}
+blockquote.w.r{border-color:var(--red);background:rgba(192,70,59,.08)}
+blockquote.w.b{border-color:var(--lbj);background:rgba(138,90,31,.08)}
+blockquote.w cite{display:block;font:400 .78rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+.stack{display:flex;flex-direction:column;gap:18px}
+figure.plate{margin:0;background:#fffdf5;padding:10px 10px 12px;border:1px solid var(--rule);box-shadow:0 10px 24px rgba(29,42,36,.12)}
+figure.plate img,figure.plate video{width:100%;height:auto;display:block;background:#222}
+figure.plate figcaption{font:400 .95rem/1.4 var(--serif);color:var(--soft);margin-top:8px}
+figure.plate small{display:block;font:400 .7rem/1.35 var(--mono);color:var(--faint);margin-top:4px}
+.michigan{border:2px solid var(--green);background:#fffdf5;padding:16px 18px;margin:20px 0;position:relative}
+.michigan::before{content:"Michigan";position:absolute;top:-11px;left:14px;background:var(--green);color:var(--paper);font:500 .7rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:5px 8px}
+
+/* instruments */
+.desk{background:#fffdf5;border:1px solid var(--rule);border-top:4px solid var(--green);padding:clamp(16px,2.6vw,26px);margin:26px 0 0;box-shadow:0 12px 28px rgba(29,42,36,.1)}
+.lab{font:500 .74rem/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.how{font-size:1.02rem;color:var(--soft);margin:0 0 14px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.key{font:500 .8rem/1 var(--mono);letter-spacing:.04em;background:var(--paper);color:var(--green);border:1px solid var(--green);padding:10px 12px;cursor:pointer;border-radius:2px}
+.key[aria-pressed=true]{background:var(--green);color:var(--paper)}
+.key:disabled{opacity:.45;cursor:default}
+.readout{font:400 1.06rem/1.5 var(--serif);background:var(--paper);border-left:4px solid var(--gold);padding:12px 14px;margin-top:14px;min-height:3.2em}
+.readout b{color:var(--green)}
+svg text{font-family:var(--mono)}
+.chart{width:100%;height:auto;display:block;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font:400 .76rem/1.3 var(--mono);color:var(--soft);margin-top:8px}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}
+input[type=range]{width:100%;accent-color:var(--green)}
+
+/* quote sorter */
+.sorter{display:flex;flex-direction:column;gap:10px}
+.qs{display:grid;grid-template-columns:1fr auto;gap:10px 14px;align-items:center;padding:12px 14px;background:var(--paper);border:1px solid var(--rule)}
+.qs p{margin:0;font:italic 400 1.08rem/1.45 var(--serif)}
+.qs .pick{display:flex;gap:6px}
+.qs .why{grid-column:1/-1;font:400 .95rem/1.45 var(--serif);color:var(--soft);display:none}
+.qs.done .why{display:block}
+.qs.done.ok{border-color:var(--green2);background:#eef5ef}
+.qs.done.no{border-color:var(--red2);background:#faeeec}
+.tally{font:500 .86rem/1.4 var(--mono);color:var(--green);margin-top:10px}
+
+/* programs ledger */
+.ledger{width:100%;border-collapse:collapse;font-size:1rem}
+.ledger th{font:500 .7rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-align:left;border-bottom:2px solid var(--green);padding:6px 6px}
+.ledger td{border-bottom:1px solid var(--rule);padding:9px 6px;vertical-align:top}
+.ledger td.p b{display:block;font:600 1.06rem/1.2 var(--serif)}
+.ledger td.p span{font:400 .74rem/1.3 var(--mono);color:var(--faint)}
+.ledger .stamps{display:flex;gap:5px;flex-wrap:wrap}
+.ledger .stamp{font:500 .7rem/1 var(--mono);padding:8px 8px;border:1px solid var(--soft);background:transparent;color:var(--soft);cursor:pointer;border-radius:2px}
+.ledger .stamp[aria-pressed=true].ok{background:var(--green);color:#fff;border-color:var(--green)}
+.ledger .stamp[aria-pressed=true].no{background:var(--red);color:#fff;border-color:var(--red)}
+.ledger td.fate{font:400 .95rem/1.4 var(--serif);color:var(--soft);min-width:12em}
+.ledger td.fate em{font-style:normal;font:500 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;margin-right:6px;color:#fff}
+.ledger td.fate em.kept{background:var(--green2)}.ledger td.fate em.cut{background:var(--red)}.ledger td.fate em.grew{background:var(--gold)}
+
+/* misery bars */
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:grid;grid-template-columns:4.5em 1fr 4.2em;gap:10px;align-items:center;font:400 .82rem/1 var(--mono)}
+.bar .t{height:20px;background:var(--paper2);position:relative;display:flex}
+.bar .t i{display:block;height:100%}
+.bar .t i.inf{background:var(--red2)}.bar .t i.un{background:var(--green2)}
+.bar.on{font-weight:500;color:var(--green)}
+.bar.on .t{outline:2px solid var(--ink)}
+
+/* questions */
+.qbox{background:#fffdf5;border:1px solid var(--green);padding:clamp(18px,3vw,28px);margin:34px 0 0;position:relative;box-shadow:0 12px 28px rgba(29,42,36,.1)}
+.qbox::before{content:"";position:absolute;inset:6px;border:1px solid var(--rule);pointer-events:none}
+.qbox h4{font:500 .76rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 14px;position:relative}
+.q{position:relative}
+.q label{display:block;font:600 1.12rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1.06rem/1.55 var(--serif);padding:12px;border:1px solid var(--rule);background:repeating-linear-gradient(0deg,#fffdf5 0 27px,#dfe7dc 27px 28px);color:var(--ink);resize:vertical;min-height:8em;line-height:28px}
+.q small{display:block;font:400 .74rem/1.3 var(--mono);color:var(--faint);margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:#fffdf5;border:1px solid var(--rule);border-left:4px solid var(--green);padding:14px 16px;font-size:1.04rem;line-height:1.5}
+.term b{display:block;font:800 1.08rem/1.2 var(--head);color:var(--green);margin-bottom:6px}
+.term i{display:block;font:400 .74rem/1.4 var(--mono);font-style:normal;color:var(--faint);margin-top:8px}
+
+footer{padding:60px 0 120px;border-top:2px solid var(--green);margin-top:40px;font-size:1rem;color:var(--soft)}
+footer h3{font:500 .78rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(242,238,223,.98) 60%,rgba(242,238,223,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:500 .78rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:#fffdf5;color:var(--green);border:1px solid var(--green);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--green);color:var(--paper)}
+.castnow{font:400 .78rem/1.2 var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:#fffdf5;color:var(--ink);border:2px solid var(--green);padding:16px 18px;font:400 1.06rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(29,42,36,.25)}
+.castpanel b{display:block;font:500 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+
+@media (max-width:860px){
+  .cols,.cols.flip{grid-template-columns:1fr}
+  .notes{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .qs{grid-template-columns:1fr}
+  .ledger thead{display:none}
+  .ledger tr{display:block;border-bottom:2px solid var(--rule);padding:8px 0}
+  .ledger td{display:block;border:0;padding:4px 0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#action">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="Whose Job Is It?" data-who="Franklin Roosevelt, Lyndon Johnson and Ronald Reagan, and the Americans who voted for each of them." data-what="Three presidents with three different answers to one question: what does the federal government owe the people it governs?" data-when="1933 to 1988" data-where="Washington, D.C., and the towns, farms and factories of the country, Michigan included.">
+ <div class="wrap">
+  <p class="kick">U.S. History 9 · Unit 10 · New Deal, Great Society and Reagan compared</p>
+  <h1>Whose Job<br>Is It<span class="q">?</span><small>Three presidents and the size of the federal government, 1933 to 1988</small></h1>
+  <p class="lede">In 1933 a president promised that Washington would put people back to work. In 1964 a president promised to end poverty. In 1981 a president told the country that government itself was the problem. All three won in landslides. This ledger follows what each one built, cut or kept, and asks a question Americans still argue about every election: whose job is it?</p>
+  <nav class="toc" aria-label="Ledger entries in this lesson">
+   <a href="#action">01 Action now</a><a href="#security">02 Security</a><a href="#poverty">03 War on poverty</a><a href="#choosing">04 A time for choosing</a><a href="#misery">05 Misery</a><a href="#problem">06 The problem</a><a href="#cuts">07 The knife</a><a href="#macomb">08 Macomb County</a><a href="#kept">09 What stayed</a><a href="#compare">10 The ledger</a>
+  </nav>
+  <div class="notes-host" id="notesHost">
+   <div class="notes" id="notes">
+    <article class="note" data-i="0">
+     <div class="top"><span>Series of 1933</span><span>No. 32</span></div>
+     <div class="portrait"><img src="/storyhub/ush9/whose-job/assets/fdr-hoover-1933.webp" width="701" height="891" alt="Franklin Roosevelt and Herbert Hoover ride in an open car to the Capitol, March 4, 1933."><span class="seal">FDR</span></div>
+     <p class="who fdr">Franklin D. Roosevelt</p>
+     <blockquote>"This Nation asks for action, and action now."</blockquote>
+     <cite>First inaugural address, March 4, 1933</cite>
+    </article>
+    <article class="note" data-i="1">
+     <div class="top"><span>Series of 1964</span><span>No. 36</span></div>
+     <div class="portrait"><img src="/storyhub/ush9/whose-job/assets/medicare-1965.webp" width="800" height="549" alt="Lyndon Johnson signs the Medicare bill at a table as Harry Truman and a crowd look on, July 30, 1965."><span class="seal">LBJ</span></div>
+     <p class="who lbj">Lyndon B. Johnson</p>
+     <blockquote>"This administration today, here and now, declares unconditional war on poverty in America."</blockquote>
+     <cite>State of the Union, January 8, 1964</cite>
+    </article>
+    <article class="note" data-i="2">
+     <div class="top"><span>Series of 1981</span><span>No. 40</span></div>
+     <div class="portrait"><img src="/storyhub/ush9/whose-job/assets/reagan-1981-still.webp" width="448" height="336" alt="Ronald Reagan speaking at his inauguration, January 20, 1981."><span class="seal">RR</span></div>
+     <p class="who rr">Ronald Reagan</p>
+     <blockquote>"Government is not the solution to our problem; government is the problem."</blockquote>
+     <cite>First inaugural address, January 20, 1981</cite>
+    </article>
+   </div>
+  </div>
+  <p class="hicnote" id="hicNote">Three promises, three presidents. <b>Move across a note</b>, or tap it, to pull the photograph off the engraving plate.</p>
+ </div>
+</header>
+
+<section class="entry" id="action" data-who="President Franklin Roosevelt, outgoing President Herbert Hoover, Congress, and the young men of the Civilian Conservation Corps, including the camps of northern Michigan." data-what="The first Hundred Days of the New Deal, when the federal government took on jobs, banks and relief." data-when="March to June 1933" data-where="Washington, D.C., and CCC camps such as Camp Ogemaw near West Branch, Michigan.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 01</span><span>Washington, D.C.</span><span>March 1933</span><span class="amt">Unemployment 25%</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Action, and action now</h2>
+    <p>On the morning of March 4, 1933, Herbert Hoover and Franklin Roosevelt rode to the Capitol in the same open car and barely spoke. About one worker in four had no job. Thousands of banks had failed, and that week most of the states had shut their banks to stop the panic. Hoover believed relief belonged to towns, churches and charities, and that federal handouts would weaken the country. Roosevelt told the crowd he would ask Congress for</p>
+    <blockquote class="w">"broad Executive power to wage a war against the emergency, as great as the power that would be given to me if we were in fact invaded by a foreign foe."<cite>Franklin Roosevelt, first inaugural address, March 4, 1933</cite></blockquote>
+    <p>In the next hundred days Congress passed fifteen major laws. The federal government insured bank deposits (the FDIC), paid farmers to grow less, built dams in the Tennessee Valley, and sent money to the states for relief. The Civilian Conservation Corps hired young men from families on relief, paid them $30 a month, and required them to send $25 of it home.</p>
+    <div class="michigan">
+     <p style="margin:0">Michigan's cutover forests, logged bare by 1900, were among the CCC's biggest jobs. Young men in camps like Camp Ogemaw near West Branch planted pine seedlings by the million, fought fires and built roads into what became the state forests. Many of the red pines standing in northern Michigan today were planted by them.</p>
+    </div>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/fdr-hoover-1933.webp" width="701" height="891" alt="Herbert Hoover, unsmiling, and Franklin Roosevelt sit side by side in the back of an open car under a lap robe." loading="lazy"><figcaption>Hoover and Roosevelt on the way to the Capitol, March 4, 1933.<small>Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-19179</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/ccc-ogemaw.webp" width="1003" height="266" alt="A long panoramic group portrait of the young men of a CCC company lined up in front of their barracks." loading="lazy"><figcaption>Company 1662 of the Civilian Conservation Corps at Camp Ogemaw, West Branch, Michigan, 1930s.<small>Spencer and Wyckoff photograph, Library of Congress, LC-DIG-ppmsca-55814</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Ledger note 1</h4>
+   <div class="q"><label for="q-action-1">Hoover thought relief belonged to towns, churches and charities. Roosevelt asked for power "as great as" in a war. Name two things the federal government did for the first time in 1933, and explain why so many Americans accepted it.</label><textarea id="q-action-1" rows="6" data-q="Hoover thought relief belonged to towns, churches and charities. Roosevelt asked for power as great as in a war. Name two things the federal government did for the first time in 1933, and explain why so many Americans accepted it."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="security" data-who="President Roosevelt, Secretary of Labor Frances Perkins, older Americans with no pensions, and John Today, a retired miner on relief in 1937." data-what="The Social Security Act, which created old age insurance and unemployment insurance, and the idea of a federal safety net." data-when="1935 to 1940" data-where="The White House, and the homes of older Americans across the country.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 02</span><span>The White House</span><span>August 14, 1935</span><span class="amt">Old age poverty about 1 in 3</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/john-today-1937.webp" width="840" height="843" alt="An older man in a work shirt and hat kneels in a clearing and points across the yard." loading="lazy"><figcaption>"John Today, an old miner now receiving six dollars and sixty-five cents a month on relief." Photographed for the Farm Security Administration, May 1937.<small>Russell Lee, Library of Congress, LC-DIG-fsa-8b38580</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/ss-poster.webp" width="476" height="600" alt="A poster of a smiling old man in glasses with the words More Security for the American Family." loading="lazy"><figcaption>A Social Security Board poster telling older workers about the new insurance.<small>Franklin D. Roosevelt Library, National Archives NAID 195880</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>A floor under old age</h2>
+    <p>Before 1935 most Americans who grew too old to work had three choices: savings, their children, or the county poor farm. The Depression wiped out the first and strained the second. Older Americans were the poorest age group in the country. Six dollars and sixty-five cents a month, what John Today received in relief in 1937, was about 22 cents a day.</p>
+    <p>The Social Security Act, signed August 14, 1935, created two insurance systems. Workers and employers would pay a payroll tax, and at 65 a worker would draw a monthly check for life. Workers who lost a job would draw unemployment insurance for a while. The act also gave the states money for poor children and the blind. Roosevelt was careful about what it could do.</p>
+    <blockquote class="w">"We can never insure one hundred percent of the population against one hundred percent of the hazards and vicissitudes of life, but we have tried to frame a law which will give some measure of protection to the average citizen and to his family against the loss of a job and against poverty-ridden old age."<cite>Franklin Roosevelt, signing the Social Security Act, August 14, 1935</cite></blockquote>
+    <p>The first monthly check went to Ida May Fuller, a retired legal secretary in Vermont, in January 1940. It was for $22.54. She had paid about $25 in Social Security taxes. She lived to 100 and collected almost $23,000.</p>
+    <p>The New Deal did not reach everyone. Farm workers and household servants were left out of Social Security at first, which excluded about two thirds of Black workers. Those jobs were added in the 1950s.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="poverty" data-who="President Lyndon Johnson, the graduating class of the University of Michigan, Congress, former President Harry Truman, and the first Head Start children." data-what="The War on Poverty and the Great Society: Medicare, Medicaid, Head Start, food stamps, federal aid to schools, the Job Corps and the Voting Rights Act." data-when="1964 and 1965" data-where="Ann Arbor, Michigan, Washington, D.C., and Independence, Missouri.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 03</span><span>Ann Arbor, Michigan</span><span>May 22, 1964</span><span class="amt">Poverty 19% of all Americans</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The Great Society</h2>
+    <p>Lyndon Johnson grew up poor in the Texas hill country and came to Washington as a young New Dealer. Six weeks after John Kennedy was killed, Johnson stood before Congress and declared "unconditional war on poverty." About one American in five was poor. Among Americans over 65 it was close to one in three.</p>
+    <div class="michigan">
+     <p>Johnson named his program at the University of Michigan. On May 22, 1964, he spoke to the graduating class and a crowd of about 80,000 in Michigan Stadium.</p>
+     <blockquote class="w b" style="margin-bottom:0">"In your time we have the opportunity to move not only toward the rich society and the powerful society, but upward to the Great Society. The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time."<cite>Lyndon Johnson, commencement address, University of Michigan, Ann Arbor, May 22, 1964</cite></blockquote>
+    </div>
+    <p>Johnson won the 1964 election by the biggest share of the popular vote in modern history, 61 percent, and Democrats won more than two thirds of both houses of Congress. In two years they passed the Economic Opportunity Act (the Job Corps, VISTA and community action programs), food stamps, federal aid to poor school districts, Head Start for preschoolers, Medicare health insurance for everyone over 65, Medicaid for the poor, and the Civil Rights and Voting Rights Acts.</p>
+    <p>Johnson signed Medicare on July 30, 1965 in Independence, Missouri, so that Harry Truman, who had asked Congress for national health insurance in 1945, could watch. Johnson handed him the first Medicare card.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/medicare-1965.webp" width="800" height="549" alt="President Johnson seated at a desk signs the bill while Harry Truman and Bess Truman, Lady Bird Johnson and Vice President Humphrey stand behind him." loading="lazy"><figcaption>Johnson signs Medicare at the Truman Library, July 30, 1965. Harry Truman is seated beside him.<small>Harry S. Truman Library, National Archives NAID 338944717</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/head-start-1965.webp" width="963" height="650" alt="A young teacher leads a group of small children in a classroom lesson, pointing up as they watch." loading="lazy"><figcaption>"Operation Head Start" at Webb School in Washington, D.C., in its first summer, July 14, 1965.<small>Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-49950</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="povDesk">
+   <p class="lab">Instrument · Who was poor</p>
+   <p class="how">The official poverty rate from 1959 to 1989. Pick a group, then move the year to see where each president sat.</p>
+   <div class="keys" role="group" aria-label="Choose a group">
+    <button type="button" class="key" data-g="all" aria-pressed="true">All Americans</button>
+    <button type="button" class="key" data-g="old" aria-pressed="false">Americans 65 and over</button>
+    <button type="button" class="key" data-g="both" aria-pressed="false">Both</button>
+   </div>
+   <svg class="chart" id="povChart" viewBox="0 0 720 300" role="img" aria-label="Line chart of the poverty rate from 1959 to 1989"></svg>
+   <label class="how" for="povYear" style="display:block;margin:10px 0 2px">Year: <b id="povYearOut">1959</b></label>
+   <input type="range" id="povYear" min="0" max="6" step="1" value="0" data-desk-skip>
+   <p class="readout" id="povRead" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Ledger note 2</h4>
+   <div class="q"><label for="q-pov-1">Use the instrument. What happened to poverty among Americans 65 and over between 1959 and 1989, and how much of the change do you think came from Social Security and Medicare? Explain using the numbers.</label><textarea id="q-pov-1" rows="6" data-q="Use the instrument. What happened to poverty among Americans 65 and over between 1959 and 1989, and how much of the change do you think came from Social Security and Medicare? Explain using the numbers."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="choosing" data-who="Ronald Reagan, then an actor and spokesman for Barry Goldwater, and Lyndon Johnson." data-what="Two answers given in the same year to the question of how big the federal government should be." data-when="May and October 1964" data-where="Ann Arbor, Michigan, and a national television broadcast from Los Angeles.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 04</span><span>Los Angeles, national television</span><span>October 27, 1964</span><span class="amt">Two answers, one year</span></div>
+  <div class="prose" style="max-width:46em">
+    <h2>A time for choosing</h2>
+    <p>Five months after Ann Arbor, a former movie actor named Ronald Reagan gave a half hour television speech for the Republican candidate, Barry Goldwater. Reagan had been a Democrat who voted four times for Roosevelt. He had changed his mind. Goldwater lost in a landslide, but the speech made Reagan a political star.</p>
+    <blockquote class="w r">"This is the issue of this election: whether we believe in our capacity for self-government or whether we abandon the American revolution and confess that a little intellectual elite in a far-distant capitol can plan our lives for us better than we can plan them for ourselves."<cite>Ronald Reagan, "A Time for Choosing," October 27, 1964</cite></blockquote>
+    <p>Johnson thought the government should use its money and power to give every American a fair start. Reagan thought every new federal program took a little more freedom and a little more of people's pay. Both men said they were defending liberty.</p>
+  <div class="desk">
+    <p class="lab">Instrument · Whose words?</p>
+    <p class="how">Eight sentences from three presidents. Decide who said each one. The sentence gives itself away if you read for what it thinks government is for.</p>
+    <div class="sorter" id="sorter"></div>
+    <p class="tally" id="tally" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Ledger note 3</h4>
+   <div class="q"><label for="q-choose-1">Johnson in Ann Arbor and Reagan on television spoke in the same year. Put each man's idea of what the federal government is for into one sentence of your own. Then name one thing in this lesson each of them would point to as proof.</label><textarea id="q-choose-1" rows="6" data-q="Johnson in Ann Arbor and Reagan on television spoke in the same year. Put each man's idea of what the federal government is for into one sentence of your own. Then name one thing in this lesson each of them would point to as proof."></textarea><small>About 120 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="misery" data-who="American drivers, workers and families, President Jimmy Carter and candidate Ronald Reagan." data-what="Stagflation: high inflation and high unemployment at the same time, which the New Deal tools did not seem able to fix." data-when="1973 to 1980" data-where="Gas stations, factories and kitchen tables across the country.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 05</span><span>Everywhere</span><span>1979 to 1980</span><span class="amt">Inflation 13.5%</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/gas-lines-1979.webp" width="1013" height="692" alt="Cars line up at the pumps of a gas station while an attendant fills a tank." loading="lazy"><figcaption>Gas lines in Washington, D.C., June 15, 1979, after the revolution in Iran cut oil supplies.<small>Warren K. Leffler, U.S. News and World Report, Library of Congress, LC-DIG-ppmsca-03432</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The misery index</h2>
+    <p>The New Deal idea had a simple rule for bad times. When people lost jobs, the government spent more to get money moving. In the 1970s that rule stopped working. Oil prices quadrupled in 1973 and doubled again in 1979. Prices rose and jobs disappeared at the same time, something economists called stagflation. Spending more pushed prices up further.</p>
+    <p>Economists added the inflation rate to the unemployment rate and called the total the misery index. In 1980 it passed 20. Mortgage rates were near 14 percent. In their one debate, a week before the election, Reagan turned to the camera.</p>
+    <blockquote class="w r">"Are you better off than you were four years ago? Is it easier for you to go and buy things in the stores than it was four years ago?"<cite>Ronald Reagan, presidential debate with Jimmy Carter, Cleveland, October 28, 1980</cite></blockquote>
+    <p>Reagan won 44 states.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The misery index</p>
+   <p class="how">Each bar adds the yearly inflation rate (red) to the unemployment rate (green). Pick a year to read it.</p>
+   <div class="bars" id="bars"></div>
+   <p class="readout" id="miseryRead" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Ledger note 4</h4>
+   <div class="q"><label for="q-misery-1">Use the misery index. Why were voters in 1980 ready to listen to a candidate who said government was the problem, not the solution? Use at least one number from the instrument.</label><textarea id="q-misery-1" rows="6" data-q="Use the misery index. Why were voters in 1980 ready to listen to a candidate who said government was the problem, not the solution? Use at least one number from the instrument."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="problem" data-who="President Ronald Reagan, Congress, and the striking members of the Professional Air Traffic Controllers Organization." data-what="Reagan's first year: the biggest income tax cut in American history, budget cuts, and the firing of the striking air traffic controllers." data-when="January to August 1981" data-where="The Capitol, Rancho del Cielo in California, and the White House Rose Garden.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 06</span><span>The United States Capitol</span><span>January 20, 1981</span><span class="amt">Top tax rate 70%</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>"Government is the problem"</h2>
+    <p>Reagan was the first president sworn in on the west front of the Capitol, facing the country instead of the Supreme Court. Watch the first minutes of his inaugural address and listen for the sentence that gave his presidency its name.</p>
+    <blockquote class="w r">"In this present crisis, government is not the solution to our problem; government is the problem. From time to time we've been tempted to believe that society has become too complex to be managed by self-rule, that government by an elite group is superior to government for, by, and of the people."<cite>Ronald Reagan, first inaugural address, January 20, 1981</cite></blockquote>
+    <p>Reagan's economic plan rested on an idea called supply side economics. Lower taxes, especially at the top, would leave people and businesses more money to invest. New businesses would mean more jobs, and the growing economy would bring in enough tax money to make up for the lower rates. During the 1980 primaries his rival George Bush, who became his vice president, called it "voodoo economic policy."</p>
+    <p>In August 1981 Reagan signed the Economic Recovery Tax Act at his ranch in California. It cut income tax rates by about 23 percent over three years, and the top rate fell from 70 percent to 50. The Tax Reform Act of 1986 cut it to 28 percent and took about six million low income Americans off the tax rolls entirely.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><video controls playsinline preload="none" poster="/storyhub/ush9/whose-job/assets/reagan-1981-still.webp" width="448" height="336"><source src="/storyhub/ush9/whose-job/media/reagan-1981.mp4" type="video/mp4">Your browser cannot play this film.</video><figcaption>The opening of Reagan's inaugural address, about five minutes. The "government is the problem" line comes a few minutes in.<small>White House Television Office, Ronald Reagan Library, National Archives NAID 6981871</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/tax-signing-1981.webp" width="1100" height="723" alt="Reagan in jeans and a denim jacket sits in a leather chair on a patio at his ranch and waves, with the tax bill on a table beside him." loading="lazy"><figcaption>Reagan signs the Economic Recovery Tax Act at Rancho del Cielo, August 13, 1981.<small>White House Photographic Office, Ronald Reagan Library, National Archives NAID 75854793</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="spendDesk">
+   <p class="lab">Instrument · Size of the government, price of the top bracket</p>
+   <p class="how">Green is all federal spending as a share of the whole economy (GDP). Red is the income tax rate on the highest earners. Pick a president to light up his years.</p>
+   <div class="keys" role="group" aria-label="Choose a president">
+    <button type="button" class="key" data-e="fdr" aria-pressed="false">Roosevelt 1933 to 1945</button>
+    <button type="button" class="key" data-e="lbj" aria-pressed="false">Johnson 1963 to 1969</button>
+    <button type="button" class="key" data-e="rr" aria-pressed="true">Reagan 1981 to 1989</button>
+   </div>
+   <svg class="chart" id="spendChart" viewBox="0 0 720 320" role="img" aria-label="Line chart of federal spending as a share of GDP and the top income tax rate, 1930 to 1990"></svg>
+   <div class="legend"><span><i style="background:var(--green)"></i>Federal spending, % of GDP</span><span><i style="background:var(--red)"></i>Top income tax rate, %</span></div>
+   <p class="readout" id="spendRead" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Ledger note 5</h4>
+   <div class="q"><label for="q-problem-1">Use the instrument. Reagan cut the top tax rate from 70 percent to 28 percent. What happened to federal spending as a share of the economy while he was president? What does that tell you about the difference between what a president says and what he can change?</label><textarea id="q-problem-1" rows="6" data-q="Use the instrument. Reagan cut the top tax rate from 70 percent to 28 percent. What happened to federal spending as a share of the economy while he was president? What does that tell you about the difference between what a president says and what he can change?"></textarea><small>About 120 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="cuts" data-who="President Reagan, Attorney General William French Smith, Transportation Secretary Drew Lewis, and about 13,000 striking air traffic controllers." data-what="The firing of more than 11,000 federal air traffic controllers who broke the law against strikes by federal workers, and the budget cuts of 1981." data-when="August 3 to 5, 1981" data-where="The White House Rose Garden and airport towers across the country.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 07</span><span>The Rose Garden</span><span>August 3, 1981</span><span class="amt">11,345 fired</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/patco-1981.webp" width="1100" height="735" alt="Reagan stands at a lectern with the presidential seal in the Rose Garden, speaking to reporters." loading="lazy"><figcaption>Reagan announces his deadline to the striking controllers in the Rose Garden, August 3, 1981.<small>White House Photographic Office, Ronald Reagan Library, National Archives NAID 75854653</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The knife and the controllers</h2>
+    <p>On August 3, 1981, about 13,000 air traffic controllers walked off the job, asking for higher pay and a shorter week. Federal law forbade strikes by federal workers, and every controller had signed an oath not to strike. Reagan, the only president who had ever led a labor union, gave them 48 hours.</p>
+    <blockquote class="w r">"They are in violation of the law, and if they do not report for work within 48 hours, they have forfeited their jobs and will be terminated."<cite>Ronald Reagan, Rose Garden statement, August 3, 1981</cite></blockquote>
+    <p>On August 5 he fired the 11,345 who stayed out and banned them from federal jobs. Supervisors and military controllers kept the planes flying. Business leaders read the firing as a signal, and private employers grew more willing to replace strikers too. Strikes across the country fell sharply in the 1980s.</p>
+    <p>The same summer Congress passed Reagan's budget. It ended the CETA public jobs program, cut food stamps, school lunches and housing aid, and tightened who could get welfare. Spending on the military rose by about 40 percent in Reagan's first term.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The program ledger</p>
+   <p class="how">Stamp each program with the era that created it. When you stamp it, the ledger shows what the Reagan years did with it.</p>
+   <table class="ledger" id="ledger"><thead><tr><th>Program</th><th>Created by</th><th>In the Reagan years</th></tr></thead><tbody></tbody></table>
+   <p class="tally" id="ledgerTally" aria-live="polite"></p>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="macomb" data-who="Autoworkers and their families in Macomb County, north of Detroit, and the pollster Stanley Greenberg." data-what="The Reagan Democrats: union families who had voted for Roosevelt, Kennedy and Johnson and then voted for Reagan." data-when="1960 to 1985" data-where="Warren, Sterling Heights and the other suburbs of Macomb County, Michigan.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 08</span><span>Macomb County, Michigan</span><span>1982 to 1985</span><span class="amt">Michigan jobless 17%</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>The Reagan Democrats</h2>
+   <p>The first two years of Reagan's presidency were brutal in Michigan. To break inflation the Federal Reserve pushed interest rates near 20 percent, and nobody could afford a car loan. In March 1982, 17 percent of Michigan's workers were out of work, about 725,000 people. Inflation fell from 13.5 percent in 1980 to 3.2 percent in 1983, and then the economy took off.</p>
+   <div class="michigan">
+    <p>Macomb County, just north of Detroit, was filled with autoworkers who had moved out of the city, and it was as Democratic as any suburb in America. It gave John Kennedy 63 percent of its vote in 1960. In 1984 it gave Ronald Reagan 66 percent. The Michigan Democratic Party hired a pollster, Stanley Greenberg, to find out why. He sat down with groups of Macomb voters in 1985. They told him the Democrats had stopped speaking for people like them, that their taxes paid for programs they did not use, and that Reagan stood for work, the military and the country. Some of what they said about the city and about Black Detroiters was openly racist, and Greenberg reported that too.</p>
+    <p style="margin:0">Greenberg called them the "Reagan Democrats." The name stuck. Macomb County has swung back and forth ever since, and candidates of both parties still come there to test their message.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Ledger note 6</h4>
+   <div class="q"><label for="q-macomb-1">Many Macomb County families had union jobs, pensions and Social Security thanks to the New Deal. Why might some of them have voted for a president who promised to make government smaller? Give two reasons from this lesson.</label><textarea id="q-macomb-1" rows="6" data-q="Many Macomb County families had union jobs, pensions and Social Security thanks to the New Deal. Why might some of them have voted for a president who promised to make government smaller? Give two reasons from this lesson."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="kept" data-who="President Reagan, House Speaker Tip O'Neill, Senate leaders Howard Baker and Robert Dole, and Alan Greenspan, who chaired the commission that rescued Social Security." data-what="The 1983 Social Security rescue, and what the Reagan years did not cut." data-when="April 20, 1983" data-where="The South Lawn of the White House.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 09</span><span>The South Lawn</span><span>April 20, 1983</span><span class="amt">Debt about $909 billion to $2.9 trillion</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>What stayed</h2>
+    <p>By 1982 Social Security was months from running short of money to pay full checks. Reagan had once called it a program that should be voluntary. Now he named a commission of Republicans and Democrats, chaired by an economist named Alan Greenspan, and it found a deal neither party liked. Payroll taxes went up sooner, some benefits were taxed, and the retirement age would rise slowly from 65 to 67. Reagan signed it with the Democratic Speaker of the House, Tip O'Neill, standing behind him.</p>
+    <blockquote class="w r">"This bill demonstrates for all time our nation's ironclad commitment to Social Security."<cite>Ronald Reagan, signing the Social Security Amendments of 1983, April 20, 1983</cite></blockquote>
+    <p>Reagan cut the growth of many programs that helped poor Americans, but the biggest pieces of the New Deal and the Great Society survived him: Social Security, Medicare, Medicaid, unemployment insurance and federal aid to schools. Head Start grew. Because taxes fell while military spending and the old programs grew, the government borrowed the difference. The national debt went from about $909 billion in 1980 to about $2.9 trillion in 1989.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/social-security-1983.webp" width="1100" height="727" alt="Reagan sits at a small table signing papers outdoors, with a crowd of congressional leaders in overcoats standing behind him." loading="lazy"><figcaption>Reagan signs the Social Security Amendments of 1983. Tip O'Neill stands behind him in a light coat, beside Robert Dole and Howard Baker.<small>White House Photographic Office, Ronald Reagan Library, National Archives NAID 75852749</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/inaugural-1981.webp" width="1100" height="713" alt="A wide view of the crowd and stands on the west front of the Capitol during the 1981 inauguration." loading="lazy"><figcaption>The first inauguration held on the west front of the Capitol, January 20, 1981.<small>White House Photographic Office, Ronald Reagan Library, National Archives NAID 75856655</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Ledger note 7</h4>
+   <div class="q"><label for="q-kept-1">Reagan said government was the problem, but he signed a bill to save Social Security and never tried to end Medicare. What does that tell you about how much the New Deal and the Great Society had changed what Americans expected from Washington?</label><textarea id="q-kept-1" rows="6" data-q="Reagan said government was the problem, but he signed a bill to save Social Security and never tried to end Medicare. What does that tell you about how much the New Deal and the Great Society had changed what Americans expected from Washington?"></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="compare" data-who="Roosevelt, Johnson and Reagan, side by side." data-what="A comparison of the three eras on the questions of jobs, old age, poverty, taxes and the size of government." data-when="1933 to 1989" data-where="The federal budget.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Entry 10</span><span>The federal ledger</span><span>1933 to 1989</span></div>
+  <h2>Three answers, side by side</h2>
+  <div class="desk" style="margin-top:0">
+   <p class="lab">Instrument · Compare the three</p>
+   <p class="how">Pick a question. Each president's answer appears in his own words and in what he did.</p>
+   <div class="keys" role="group" aria-label="Choose a question" id="cmpKeys">
+    <button type="button" class="key" data-k="jobs" aria-pressed="true">Who fixes unemployment?</button>
+    <button type="button" class="key" data-k="old" aria-pressed="false">Who pays for old age?</button>
+    <button type="button" class="key" data-k="poor" aria-pressed="false">What about the poor?</button>
+    <button type="button" class="key" data-k="tax" aria-pressed="false">Who pays taxes?</button>
+    <button type="button" class="key" data-k="worked" aria-pressed="false">Did it work?</button>
+   </div>
+   <div class="cmp" id="cmp" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px"></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="terms" data-who="Everyone you met in this ledger." data-what="Key terms, each tied to an entry you already read." data-when="1933 to 1989" data-where="Washington, D.C., and Michigan.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="terms">
+   <div class="term"><b>New Deal</b>Roosevelt's programs of relief, recovery and reform in the 1930s. <i>FDIC, CCC, Social Security. Entries 01 and 02.</i></div>
+   <div class="term"><b>Safety net</b>Government programs that catch people who fall into poverty through old age, job loss or illness. <i>Entry 02.</i></div>
+   <div class="term"><b>Entitlement</b>A program that pays anyone who qualifies, so its cost grows with the number of people who qualify. <i>Social Security, Medicare, Medicaid.</i></div>
+   <div class="term"><b>Great Society</b>Johnson's programs of 1964 to 1966 against poverty and racial injustice. <i>Named in Ann Arbor. Entry 03.</i></div>
+   <div class="term"><b>Stagflation</b>High inflation and high unemployment at the same time. <i>The 1970s. Entry 05.</i></div>
+   <div class="term"><b>Supply side economics</b>The idea that lower taxes, especially on investment, grow the economy enough to help everyone. <i>Reaganomics. Entry 06.</i></div>
+   <div class="term"><b>Deregulation</b>Removing government rules on business. <i>Airlines, trucking, banks, 1978 to 1988.</i></div>
+   <div class="term"><b>Deficit and debt</b>A deficit is one year's shortfall. The debt is all the borrowing added together. <i>About $2.9 trillion by 1989. Entry 09.</i></div>
+   <div class="term"><b>Reagan Democrats</b>Working class Democrats, many of them union members, who voted for Reagan. <i>Named for Macomb County. Entry 08.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="entry" id="close" data-who="You." data-what="Your judgment about what the federal government owes its people." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="folio"><span class="no">Balance</span><span>Your judgment</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Whose job is it?</h2>
+   <p>Roosevelt believed that people thrown out of work by forces they could not control had a claim on their government. Johnson believed the richest country in history could end poverty if it decided to. Reagan believed that a government big enough to do all that took too much of what people earned and decided too much of how they lived. Each one won two elections. Each one left the country different from how he found it.</p>
+  </div>
+  <div class="qbox"><h4>Final ledger note</h4>
+   <div class="q"><label for="q-close-1">Choose one problem from this lesson: unemployment, old age, poverty or taxes. Whose answer to that problem do you find most convincing, Roosevelt's, Johnson's or Reagan's? Defend it with two facts from this lesson, then explain what one of the other two presidents would say back to you.</label><textarea id="q-close-1" rows="8" data-q="Choose one problem from this lesson: unemployment, old age, poverty or taxes. Whose answer to that problem do you find most convincing, Roosevelt's, Johnson's or Reagan's? Defend it with two facts from this lesson, then explain what one of the other two presidents would say back to you."></textarea><small>About 150 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;border:0;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Franklin D. Roosevelt, first inaugural address, March 4, 1933, and statement on signing the Social Security Act, August 14, 1935, The American Presidency Project.</li>
+   <li>Lyndon B. Johnson, annual message to Congress on the State of the Union, January 8, 1964, and remarks at the University of Michigan, May 22, 1964, The American Presidency Project and LBJ Presidential Library.</li>
+   <li>Ronald Reagan, "A Time for Choosing," October 27, 1964; inaugural address, January 20, 1981; remarks on the air traffic controllers strike, August 3, 1981; remarks on signing the Social Security Amendments of 1983, April 20, 1983, Ronald Reagan Presidential Library.</li>
+   <li>Carter and Reagan presidential debate, Cleveland, October 28, 1980, Commission on Presidential Debates.</li>
+   <li>U.S. Census Bureau, Historical Poverty Tables, Table 3, poverty status of people by age, 1959 to 1989, via FRED, Federal Reserve Bank of St. Louis.</li>
+   <li>Office of Management and Budget, Historical Tables, federal net outlays as percent of GDP, via FRED. Internal Revenue Service, historical top marginal income tax rates. Bureau of Labor Statistics, consumer price index and unemployment rate, annual averages.</li>
+   <li>Social Security Administration Historian's Office, on Ida May Fuller and the 1935 coverage exclusions, and on the 1983 amendments.</li>
+   <li>United Press International, "Michigan's unemployment rate hit a record 17 percent in March," April 2, 1982.</li>
+   <li>Stanley B. Greenberg, Report on Democratic Defection, prepared for the Michigan House Democratic Campaign Committee, 1985, and Middle Class Dreams, 1995. Macomb County election returns, 1960 and 1984.</li>
+   <li>Joseph A. McCartin, Collision Course: Ronald Reagan, the Air Traffic Controllers, and the Strike That Changed America, 2011.</li>
+   <li>Michigan Department of Natural Resources, on the Civilian Conservation Corps in Michigan's state forests.</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>Library of Congress, Prints and Photographs Division: Hoover and Roosevelt, 1933; CCC Camp Ogemaw; John Today, by Russell Lee for the Farm Security Administration; Head Start at Webb School; gas lines, by Warren K. Leffler.</li>
+   <li>National Archives: Social Security Board poster (Franklin D. Roosevelt Library); Medicare signing (Harry S. Truman Library); 1981 inauguration, tax signing, Rose Garden statement and Social Security signing (Ronald Reagan Library, White House Photographic Office).</li>
+   <li>Inaugural address film, January 20, 1981, White House Television Office, Ronald Reagan Library. Public domain.</li>
+  </ul>
+  <p>Michigan standard 8.2.3, comparing the domestic policies of the New Deal, the Great Society and the Reagan administration. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+var NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- I02 poverty chart */
+var POV={years:[1959,1966,1970,1973,1979,1983,1989],all:[22.4,14.7,12.6,11.1,11.7,15.2,12.8],old:[35.2,28.5,24.6,16.3,15.2,13.8,11.4],
+  who:['Eisenhower is president. Social Security exists, but Medicare does not.','Johnson is president. Medicare and Medicaid have just begun.','Nixon is president. Social Security checks rise 15 percent this year and 20 percent in 1972.','Nixon is president. Since 1975 checks rise automatically with prices.','Carter is president. Inflation is eating paychecks.','Reagan is president. The recession of 1982 has just ended.','Reagan has just left office.']};
+var povG='all',povI=0;
+function drawPov(){
+  var s=$('#povChart');s.innerHTML='';
+  var L=50,R=700,T=16,B=260,x=function(i){return L+(POV.years[i]-1959)/(1989-1959)*(R-L)},y=function(v){return B-v/40*(B-T)};
+  [0,10,20,30,40].forEach(function(v){el('line',{x1:L,x2:R,y1:y(v),y2:y(v),stroke:'#cdd6c9','stroke-width':1},s);el('text',{x:L-8,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#4f5d55'},s,v+'%')});
+  [[1964,1969,'#8a5a1f','Johnson'],[1981,1989,'#9c2b23','Reagan']].forEach(function(b){var x1=L+(b[0]-1959)/30*(R-L),x2=L+(b[1]-1959)/30*(R-L);el('rect',{x:x1,y:T,width:x2-x1,height:B-T,fill:b[2],opacity:.08},s);el('text',{x:x1+4,y:T+12,'font-size':11,fill:b[2]},s,b[3])});
+  POV.years.forEach(function(yr,i){el('text',{x:x(i),y:B+18,'text-anchor':'middle','font-size':11,fill:'#4f5d55'},s,yr)});
+  var sets=povG==='both'?['all','old']:[povG];
+  sets.forEach(function(k){
+    var col=k==='old'?'#9a7424':'#1e5240',d=POV[k].map(function(v,i){return(i?'L':'M')+x(i)+' '+y(v)}).join(' ');
+    el('path',{d:d,fill:'none',stroke:col,'stroke-width':3},s);
+    POV[k].forEach(function(v,i){el('circle',{cx:x(i),cy:y(v),r:i===povI?6:3.5,fill:i===povI?col:'#fffdf5',stroke:col,'stroke-width':2},s);if(i===povI)el('text',{x:x(i)+9,y:y(v)-8,'font-size':13,fill:col,'font-weight':600},s,v+'%')});
+  });
+  el('line',{x1:x(povI),x2:x(povI),y1:T,y2:B,stroke:'#1d2a24','stroke-dasharray':'3 4'},s);
+  $('#povYearOut').textContent=POV.years[povI];
+  var a=POV.all[povI],o=POV.old[povI];
+  $('#povRead').innerHTML='<b>'+POV.years[povI]+'.</b> '+a+' percent of all Americans and '+o+' percent of Americans 65 and over were poor. '+POV.who[povI]+(povI===6?' Since 1959 poverty among older Americans fell by about two thirds, from 35.2 to 11.4 percent.':'');
+}
+$$('#povDesk .key').forEach(function(b){b.addEventListener('click',function(){press($('#povDesk'),b);povG=b.getAttribute('data-g');drawPov()})});
+$('#povYear').addEventListener('input',function(){povI=+this.value;drawPov()});
+drawPov();
+
+/* ---------------- I03 whose words */
+var QUOTES=[
+ ['The test of our progress is not whether we add more to the abundance of those who have much; it is whether we provide enough for those who have too little.','fdr','Second inaugural address, January 20, 1937. Roosevelt measures the country by how its poorest people live.'],
+ ['My friends, some years ago, the Federal Government declared war on poverty, and poverty won.','rr','State of the Union, January 25, 1988. Reagan is answering Johnson\'s 1964 declaration directly.'],
+ ['Our aim is not only to relieve the symptom of poverty, but to cure it and, above all, to prevent it.','lbj','State of the Union, January 8, 1964. Johnson wants more than relief checks. He wants poverty gone.'],
+ ['The nine most terrifying words in the English language are: I\'m from the Government, and I\'m here to help.','rr','News conference, August 12, 1986. Reagan jokes that government help is something to fear.'],
+ ['Necessitous men are not free men.','fdr','State of the Union, January 11, 1944. Roosevelt argues that a person in desperate need cannot be truly free, so economic security is part of liberty.'],
+ ['No longer will older Americans be denied the healing miracle of modern medicine.','lbj','Signing Medicare, July 30, 1965.'],
+ ['Government\'s view of the economy could be summed up in a few short phrases: If it moves, tax it. If it keeps moving, regulate it. And if it stops moving, subsidize it.','rr','White House Conference on Small Business, August 15, 1986. Every step in the joke is a government action Reagan wants fewer of.'],
+ ['The Great Society is a place where every child can find knowledge to enrich his mind and to enlarge his talents.','lbj','University of Michigan, Ann Arbor, May 22, 1964. Johnson ties the Great Society to schools, which led to federal aid to education and Head Start.']];
+var NAMES={fdr:'Roosevelt',lbj:'Johnson',rr:'Reagan'},score=0,answered=0;
+QUOTES.forEach(function(q,i){
+  var row=document.createElement('div');row.className='qs';
+  row.innerHTML='<p>"'+q[0]+'"</p><div class="pick" role="group" aria-label="Who said it?">'+['fdr','lbj','rr'].map(function(k){return'<button type="button" class="key" data-k="'+k+'" aria-pressed="false">'+NAMES[k]+'</button>'}).join('')+'</div><p class="why" aria-live="polite"></p>';
+  $$('button',row).forEach(function(b){b.addEventListener('click',function(){
+    if(row.classList.contains('done'))return;
+    var k=b.getAttribute('data-k'),ok=k===q[1];
+    press(row,b);row.classList.add('done',ok?'ok':'no');answered++;if(ok)score++;
+    $('.why',row).textContent=(ok?'Yes. ':'No. This is '+NAMES[q[1]]+'. ')+q[2];
+    $$('button',row).forEach(function(x){x.disabled=true});
+    $('#tally').textContent=answered+' of '+QUOTES.length+' read. '+score+' right.'+(answered===QUOTES.length?' Notice that every one of them says he is defending freedom.':'');
+  })});
+  $('#sorter').appendChild(row);
+});
+
+/* ---------------- I04 misery index */
+var MIS=[[1965,1.6,4.5,'Johnson\'s first full year. Prices and jobs are both steady.'],[1968,4.2,3.6,'Vietnam War spending and the Great Society together push prices up.'],[1974,11.0,5.6,'The Arab oil embargo quadruples oil prices. Nixon resigns.'],[1975,9.1,8.5,'The worst recession since the 1930s, with inflation still high. Stagflation.'],[1979,11.3,5.8,'The revolution in Iran doubles oil prices again. Gas lines return.'],[1980,13.5,7.1,'The year Reagan asked if you were better off. The index is above 20.'],[1982,6.2,9.7,'The Federal Reserve\'s high interest rates break inflation, and unemployment hits the highest level since 1941.'],[1984,4.3,7.5,'Recovery. Reagan runs for reelection on "Morning in America" and wins 49 states.'],[1988,4.1,5.5,'Reagan\'s last full year. The index is about half of what it was in 1980.']];
+var misI=5;
+function drawMis(){
+  var box=$('#bars');box.innerHTML='';
+  MIS.forEach(function(m,i){
+    var b=document.createElement('button');b.type='button';b.className='bar'+(i===misI?' on':'');b.style.cssText='background:none;border:0;padding:2px 0;cursor:pointer;text-align:left;color:inherit;font:inherit';
+    b.setAttribute('aria-pressed',String(i===misI));
+    b.innerHTML='<span>'+m[0]+'</span><span class="t"><i class="inf" style="width:'+(m[1]/25*100)+'%"></i><i class="un" style="width:'+(m[2]/25*100)+'%"></i></span><span>'+(m[1]+m[2]).toFixed(1)+'</span>';
+    b.setAttribute('aria-label',m[0]+': misery index '+(m[1]+m[2]).toFixed(1));
+    b.addEventListener('click',function(){misI=i;drawMis()});
+    box.appendChild(b);
+  });
+  var m=MIS[misI];
+  $('#miseryRead').innerHTML='<b>'+m[0]+':</b> inflation '+m[1]+'% plus unemployment '+m[2]+'% gives a misery index of <b>'+(m[1]+m[2]).toFixed(1)+'</b>. '+m[3];
+}
+drawMis();
+
+/* ---------------- I05 spending and top tax rate */
+var OUT=[[1930,3.6],[1933,8.0],[1936,9.7],[1940,9.2],[1942,21.2],[1943,38.7],[1944,40.7],[1945,40.7],[1946,24.3],[1948,10.8],[1950,14.2],[1955,16.1],[1960,17.0],[1964,17.3],[1965,15.9],[1966,16.5],[1967,18.3],[1968,18.9],[1969,18.0],[1970,18.2],[1975,19.7],[1980,20.7],[1981,21.1],[1982,22.3],[1983,22.2],[1985,21.8],[1986,21.6],[1987,20.7],[1988,20.3],[1989,20.3],[1990,21.0]];
+var TOP=[[1930,25],[1932,63],[1936,79],[1941,81],[1944,94],[1946,91],[1964,77],[1965,70],[1982,50],[1987,38.5],[1988,28],[1990,28]];
+var ERA={fdr:[1933,1945,'#2b5d8a','<b>Roosevelt, 1933 to 1945.</b> Federal spending rose from about 4 percent of the economy in 1930 to about 10 percent before the war, then to 41 percent at the height of World War II. The top tax rate climbed from 25 percent to 94 percent.'],
+ lbj:[1963,1969,'#8a5a1f','<b>Johnson, 1963 to 1969.</b> The Revenue Act of 1964 cut the top rate from 91 to 70 percent while spending rose from about 16 to 19 percent of the economy, pushed up by the Great Society and the Vietnam War together.'],
+ rr:[1981,1989,'#9c2b23','<b>Reagan, 1981 to 1989.</b> The top tax rate fell from 70 percent to 28. Federal spending did not shrink. It peaked above 22 percent of the economy in 1982 and 1983 and was still about 20 percent when he left, higher than in any year of the Johnson presidency.']};
+var era='rr';
+function step(arr,yr){var v=arr[0][1];for(var i=0;i<arr.length;i++){if(arr[i][0]<=yr)v=arr[i][1]}return v}
+function drawSpend(){
+  var s=$('#spendChart');s.innerHTML='';
+  var L=50,R=700,T=14,B=280,x=function(yr){return L+(yr-1930)/60*(R-L)},y=function(v){return B-v/100*(B-T)};
+  var e=ERA[era];el('rect',{x:x(e[0]),y:T,width:x(e[1])-x(e[0]),height:B-T,fill:e[2],opacity:.12},s);
+  [0,20,40,60,80,100].forEach(function(v){el('line',{x1:L,x2:R,y1:y(v),y2:y(v),stroke:'#cdd6c9'},s);el('text',{x:L-8,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#4f5d55'},s,v+'%')});
+  for(var yr=1930;yr<=1990;yr+=10)el('text',{x:x(yr),y:B+18,'text-anchor':'middle','font-size':11,fill:'#4f5d55'},s,yr);
+  var d='';for(yr=1930;yr<=1990;yr++){d+=(yr===1930?'M':'L')+x(yr)+' '+y(step(TOP,yr))+' '}
+  el('path',{d:d,fill:'none',stroke:'#9c2b23','stroke-width':2.5},s);
+  el('path',{d:OUT.map(function(p,i){return(i?'L':'M')+x(p[0])+' '+y(p[1])}).join(' '),fill:'none',stroke:'#1e5240','stroke-width':3},s);
+  el('text',{x:x(1944)+6,y:y(40.7)-4,'font-size':11,fill:'#1e5240'},s,'World War II');
+  $('#spendRead').innerHTML=e[3];
+}
+$$('#spendDesk .key').forEach(function(b){b.addEventListener('click',function(){press($('#spendDesk'),b);era=b.getAttribute('data-e');drawSpend()})});
+drawSpend();
+
+/* ---------------- I06 program ledger */
+var PROG=[
+ ['Federal deposit insurance (FDIC)','Banking Act of 1933','nd','kept','Kept. In the savings and loan crisis of the late 1980s, deposit insurance repaid savers when hundreds of thrifts failed.'],
+ ['Social Security','Social Security Act, 1935','nd','kept','Kept and rescued by the 1983 amendments, with higher payroll taxes and a later retirement age.'],
+ ['Federal minimum wage','Fair Labor Standards Act, 1938','nd','kept','Kept, but frozen at $3.35 an hour from 1981 until 1990, so it bought less every year.'],
+ ['Public housing','Housing Act of 1937','nd','cut','Cut. Money for new subsidized housing fell by more than half in the 1980s.'],
+ ['Food stamps','Food Stamp Act, 1964','gs','cut','Cut in 1981 and 1982, when Congress tightened who could qualify.'],
+ ['Medicare','Social Security Amendments, 1965','gs','kept','Kept and still growing. In 1983 it began paying hospitals a set price for each kind of illness.'],
+ ['Head Start','Economic Opportunity Act programs, 1965','gs','grew','Grew. Its budget rose through the 1980s with support from both parties.'],
+ ['Legal aid for the poor','Office of Economic Opportunity, 1965','gs','cut','Cut. Reagan tried to abolish the Legal Services Corporation, and Congress cut its budget by about a quarter instead.'],
+ ['Emergency room care for anyone','Emergency Medical Treatment and Labor Act, 1986','rr','grew','Created. Reagan signed a law requiring hospitals that take Medicare to treat anyone in an emergency, whether or not they can pay.']];
+var ERAS={nd:'New Deal',gs:'Great Society',rr:'Reagan years'},stamped=0,right=0;
+PROG.forEach(function(p){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td class="p"><b>'+p[0]+'</b><span>'+p[1].replace(/, \d{4}$/,'')+'</span></td><td><div class="stamps" role="group" aria-label="Created by">'+['nd','gs','rr'].map(function(k){return'<button type="button" class="stamp" data-k="'+k+'" aria-pressed="false">'+ERAS[k]+'</button>'}).join('')+'</div></td><td class="fate" aria-live="polite">Stamp it first.</td>';
+  $$('.stamp',tr).forEach(function(b){b.addEventListener('click',function(){
+    if(tr.getAttribute('data-done'))return;tr.setAttribute('data-done','1');
+    var ok=b.getAttribute('data-k')===p[2];stamped++;if(ok)right++;
+    b.setAttribute('aria-pressed','true');b.classList.add(ok?'ok':'no');
+    if(!ok){var c=$('.stamp[data-k='+p[2]+']',tr);c.setAttribute('aria-pressed','true');c.classList.add('ok')}
+    $$('.stamp',tr).forEach(function(x){x.disabled=true});
+    $('td.fate',tr).innerHTML='<em class="'+p[3]+'">'+p[3]+'</em>'+(ok?'':'Created by the '+ERAS[p[2]]+', '+p[1].match(/\d{4}$/)[0]+'. ')+p[4];
+    $('#ledgerTally').textContent=stamped+' of '+PROG.length+' stamped, '+right+' right.'+(stamped===PROG.length?' Count the ones marked kept: the biggest programs outlived the president who said government was the problem.':'');
+  })});
+  $('#ledger tbody').appendChild(tr);
+});
+
+/* ---------------- I07 compare */
+var CMP={
+ jobs:[['fdr','"Our greatest primary task is to put people to work."','The government hires people directly: the CCC, the WPA and public works. Unemployment insurance from 1935.'],['lbj','"Our aim is not only to relieve the symptom of poverty, but to cure it."','Train people for jobs: the Job Corps, job training and aid to schools, plus a tax cut in 1964 to speed up the economy.'],['rr','"Government is not the solution to our problem."','Cut taxes and rules so businesses hire. Ended the CETA public jobs program. Let the Federal Reserve break inflation even at the cost of a deep recession.']],
+ old:[['fdr','"Against poverty-ridden old age."','Social Security, paid for by a tax on workers and employers.'],['lbj','"The healing miracle of modern medicine."','Medicare for everyone over 65, paid for the same way.'],['rr','"Our nation\'s ironclad commitment to Social Security."','Kept both. Rescued Social Security in 1983 with higher payroll taxes and a later retirement age.']],
+ poor:[['fdr','"Whether we provide enough for those who have too little."','Relief money to the states, aid to poor children, public housing.'],['lbj','"Unconditional war on poverty."','Food stamps, Medicaid, Head Start, community action, legal aid. Poverty fell from 19 percent in 1964 to 11 percent in 1973.'],['rr','"Poverty won."','Cut food stamps, housing and welfare, arguing that aid trapped families. Kept Medicaid and Head Start. Poverty was 12.8 percent in 1989.']],
+ tax:[['fdr','"Taxes shall be levied according to ability to pay."','Raised taxes on the rich and on big estates. Top rate reached 94 percent during the war.'],['lbj','Tax cut of 1964.','Cut the top rate from 91 to 70 percent, then added a surtax in 1968 to pay for Vietnam.'],['rr','"If it moves, tax it."','Cut the top rate from 70 to 28 percent and lowered everyone\'s rates. Raised some taxes later, including payroll taxes in 1983.']],
+ worked:[['fdr','A partial recovery.','Unemployment fell from 25 percent to about 14 percent by 1937, rose again in 1938, and ended only with World War II. Social Security and deposit insurance lasted.'],['lbj','Poverty cut nearly in half.','From 19 percent in 1964 to 11 percent in 1973, with the biggest drop among the old. But spending on Vietnam and the programs together helped start inflation.'],['rr','Inflation beaten, debt tripled.','Inflation fell from 13.5 to about 4 percent and the economy grew strongly after 1983. The national debt went from about $909 billion to about $2.9 trillion.']]};
+var COL={fdr:'var(--fdr)',lbj:'var(--lbj)',rr:'var(--rr)'};
+function drawCmp(k){$('#cmp').innerHTML=CMP[k].map(function(c){return'<div style="background:var(--paper);border:1px solid var(--rule);border-top:4px solid '+COL[c[0]]+';padding:12px 14px"><b style="font:800 1rem/1.2 var(--head);color:'+COL[c[0]]+'">'+NAMES[c[0]]+'</b><p style="font-style:italic;margin:8px 0">'+c[1]+'</p><p style="margin:0;font-size:1.02rem">'+c[2]+'</p></div>'}).join('')}
+$$('#cmpKeys .key').forEach(function(b){b.addEventListener('click',function(){press($('#cmpKeys'),b);drawCmp(b.getAttribute('data-k'))})});
+drawCmp('jobs');
+
+/* ---------------- HTML in canvas: the engraving plate */
+/* ---------------------------------------------------------------- HTML-in-canvas core
+   Puts one real HTML element inside a <canvas>, draws it into a WebGL texture every time
+   the browser repaints it, and runs this hub's own fragment shader over it.
+   Returns null (and leaves the page untouched) where the browser cannot do it.
+   opts: el, fs (fragment shader body using uT, uRes, uTime, uPtr), label, uniforms(gl,u), busy(), onPtr(x,y,on) */
+function HIC(opts){
+  try{
+    var cp=HTMLCanvasElement.prototype,GP=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+    if(/[#&](flat|fallback)\b/.test(location.hash))return null;
+    if(!GP||!('requestPaint' in cp||'onpaint' in cp)||!('texElementSubImage2D' in GP||'texElementImage2D' in GP))return null;
+  }catch(e){return null}
+  var el=opts.el,home=el.parentNode,next=el.nextSibling;
+  var c=document.createElement('canvas');
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');
+  c.className='hic';c.setAttribute('aria-label',opts.label||'');
+  var gl=c.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false,preserveDrawingBuffer:false});
+  if(!gl)return null;
+  var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;out vec4 o;uniform sampler2D uT;uniform vec2 uRes;uniform float uTime;uniform vec3 uPtr;\n'+opts.fs;
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}catch(e){console.warn('[hic]',e);return null}
+  var U={};['uT','uRes','uTime','uPtr'].forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  (opts.names||[]).forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  var vao=gl.createVertexArray();
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var api={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=[0,0],ready=false,dirty=true,t0=performance.now(),ptr=[0,0,0],visible=true,dead=false;
+  function layout(){
+    var w=Math.max(1,(home.clientWidth||c.parentNode.clientWidth));
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight);
+    W=w;H=h;dpr=Math.min(2,window.devicePixelRatio||1);
+    c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);
+    dirty=true;geom();kick();
+  }
+  function geom(){try{if(typeof c.updateElementGeometry==='function')c.updateElementGeometry(el,{canvasTransform:new DOMMatrix()})}catch(e){}}
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size=[w,h]}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      if(api.sub){
+        var done=false;
+        if(api.cfg!==false){var tw=Math.round(W*dpr),th=Math.round(H*dpr);alloc(tw,th);
+          try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el,{width:tw,height:th});done=true;if(api.cfg===null){api.cfg=gl.getError()===gl.NO_ERROR;done=api.cfg}}
+          catch(e){if(e instanceof TypeError)api.cfg=false;else throw e}}
+        if(!done){var s=c.getElementImageDefaultSize(el);alloc(Math.max(1,Math.round(s.width)),Math.max(1,Math.round(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el)}
+      }else{
+        if(api.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,el)}catch(e){if(e instanceof TypeError)api.sig=6;else throw e}}
+        if(api.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,el);
+        size=[-1,-1];
+      }
+      ready=true;dirty=false;
+    }catch(e){api.err=String(e)}
+  }
+  function draw(){
+    if(dirty)upload();
+    gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    if(!ready)return;
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uTime,(performance.now()-t0)/1000);gl.uniform3f(U.uPtr,ptr[0],ptr[1],ptr[2]);
+    if(opts.uniforms)opts.uniforms(gl,U,W,H);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  function kick(){if(!dead&&visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(ev){
+    api.paints++;
+    if(!ev.changedElements||ev.changedElements.length||!ready)dirty=true;
+    geom();draw();
+    if(opts.busy&&opts.busy())kick();
+  });
+  function pos(e){var r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+  c.addEventListener('pointermove',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],1);kick()});
+  c.addEventListener('pointerdown',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],2);kick()});
+  c.addEventListener('pointerleave',function(){ptr[2]=0;if(opts.onPtr)opts.onPtr(ptr[0],ptr[1],0);kick()});
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!api.paints||!ready)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)arm();kick()}).observe(c);else arm();
+  if('ResizeObserver' in window)new ResizeObserver(function(){if(Math.abs(el.offsetHeight-H)>1||Math.abs(home.clientWidth-W)>1)layout()}).observe(home);
+  addEventListener('resize',layout);
+  function undo(why){
+    if(dead)return;dead=true;console.info('[hic] plain version:',why,api.err||'');
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(opts.onFallback)opts.onFallback();
+  }
+  layout();
+  return{kick:kick,dirty:function(){dirty=true;kick()},api:api,canvas:c,undo:undo,live:function(){return!dead}};
+}
+
+var notes=$('#notes'),cards=$$('.note',notes),rev=[0,0,0],goal=[0,0,0],last=performance.now(),hot=-1,stick=[false,false,false];
+function rects(sel){var b=notes.getBoundingClientRect();return cards.map(function(c){var r=(sel?c.querySelector(sel):c).getBoundingClientRect();return[r.left-b.left,r.top-b.top,r.width,r.height]})}
+var R=rects();
+var FS=[
+'uniform vec4 uN[3];uniform float uRev[3];',
+'float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}',
+'void main(){',
+' vec2 px=vUv*uRes; vec4 t=texture(uT,vUv);',
+' if(t.a<0.003){o=vec4(0.0);return;}',
+' vec3 col=t.rgb/max(t.a,1e-4);',
+' float rv=0.0; vec4 r=vec4(-1.0);',
+' for(int i=0;i<3;i++){vec4 q=uN[i]; if(px.x>=q.x&&px.y>=q.y&&px.x<=q.x+q.z&&px.y<=q.y+q.w){rv=uRev[i];r=q;}}',
+' float L=lum(col);',
+' float w=sin(px.x*0.040+sin(px.y*0.028)*2.2)*3.4+sin(px.y*0.063+px.x*0.011)*1.7;',
+' vec3 paper=vec3(0.965,0.947,0.878), inkc=vec3(0.10,0.30,0.23);',
+' vec3 c=col;',
+' if(r.z>0.0){',
+'  float Lp=clamp((L-0.03)/0.72,0.0,1.0); float dark=pow(1.0-Lp,1.7)*0.9;',
+'  float f1=0.5+0.5*sin((px.y+w)*1.55);',
+'  float f2=0.5+0.5*sin(((px.x-px.y)*0.7071+w*0.5)*1.55);',
+'  float ink=smoothstep(f1-0.12,f1+0.12,dark);',
+'  ink=max(ink,smoothstep(f2-0.12,f2+0.12,(dark-0.5)*1.6));',
+'  float chroma=max(max(col.r,col.g),col.b)-min(min(col.r,col.g),col.b);',
+'  vec3 ic=mix(inkc,col*0.8,clamp(chroma*2.5-0.3,0.0,1.0));',
+'  vec3 plate=mix(paper,ic,ink);',
+'  float s=(px.x-r.x)/r.z+0.05*sin(px.y*0.11); float cut=rv*1.3-0.15;',
+'  float m=1.0-smoothstep(cut-0.06,cut,s);',
+'  float edge=(rv>0.002&&rv<0.998)?smoothstep(0.03,0.0,abs(s-cut)):0.0;',
+'  c=mix(plate,col,m); c=mix(c,vec3(0.78,0.58,0.16),edge);',
+' } else if(L>0.86){',
+'  float g=0.5+0.5*sin(length(px-uRes*vec2(0.5,0.55))*0.55+w*1.4);',
+'  c=mix(col,inkc,smoothstep(0.93,1.0,g)*0.10);',
+' }',
+' float d=distance(px,uPtr.xy); float lens=uPtr.z>0.5?smoothstep(70.0,50.0,d):0.0; float ring=uPtr.z>0.5?smoothstep(2.5,0.0,abs(d-60.0)):0.0;',
+' c=mix(c,col,lens); c=mix(c,vec3(0.78,0.58,0.16),ring*0.8);',
+' o=vec4(c*t.a,t.a);',
+'}'].join('\n');
+function tick(){var now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;for(var i=0;i<3;i++){if(reduce)rev[i]=goal[i];else rev[i]+=(goal[i]-rev[i])*(1-Math.exp(-dt*3.2));if(Math.abs(goal[i]-rev[i])<.002)rev[i]=goal[i]}}
+function which(x,y){for(var i=0;i<3;i++){var r=R[i];if(x>=r[0]&&y>=r[1]&&x<=r[0]+r[2]&&y<=r[1]+r[3])return i}return -1}
+var plate=HIC({el:notes,fs:FS,names:['uN','uRev'],label:'Three notes engraved like paper money: Roosevelt in 1933, Johnson in 1964 and Reagan in 1981',
+  uniforms:function(gl,U){tick();R=rects();var a=[];rects('.portrait').forEach(function(r){a.push(r[0],r[1],r[2],r[3])});gl.uniform4fv(U.uN,a);gl.uniform1fv(U.uRev,rev)},
+  busy:function(){for(var i=0;i<3;i++)if(Math.abs(goal[i]-rev[i])>.002)return true;return false},
+  onPtr:function(x,y,on){var i=on?which(x,y):-1;
+    if(on===2&&i>=0){stick[i]=!stick[i]}
+    for(var k=0;k<3;k++)goal[k]=(k===i||stick[k])?1:0},
+  onFallback:function(){$('#hicNote').innerHTML='Three promises, three presidents.'}
+});
+if(!plate)$('#hicNote').innerHTML='Three promises, three presidents.';
+else{
+  /* a first pass of the burin so students see what the plate does */
+  setTimeout(function(){goal=[1,1,1];plate.kick();setTimeout(function(){if(hot<0){goal=stick.map(function(s){return s?1:0});plate.kick()}},2600)},900);
+}
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

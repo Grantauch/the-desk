@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WHOSEJOB",
+  "title": "whose job is it?",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a Treasury ledger opened on the desk: three presidents audited side by side in their own words and their own numbers"
+    ],
+    "paletteIntent": "warm ledger cream with ruled green lines and a red margin, treasury green ink for structure, seal red for Reagan and warnings, a blue for Roosevelt and a bronze for Johnson",
+    "typographyIntent": "an engraved capital face like the lettering on currency for headings, a book serif for the story, and a typewriter mono for folio lines, figures and labels",
+    "textureLanguage": [
+      "ruled ledger paper with a double red margin line",
+      "banknote frames with inset rules and dashed borders",
+      "intaglio line engraving applied live to photographs"
+    ],
+    "shapeLanguage": "folio bars and ledger tables, three banknote cards as the central object, rubber stamps for decisions",
+    "motionGrammar": [
+      "a burin line wipes engraving off each note",
+      "charts redraw in place when a key is pressed"
+    ],
+    "interactionSignature": [
+      "pull a photograph off the engraving plate",
+      "scrub the poverty line",
+      "sort who said it",
+      "read the misery index",
+      "stamp the program ledger",
+      "compare three answers"
+    ],
+    "densityRhythm": "Ten ledger entries, each a reading block with a primary quotation and most with an instrument or a ledger note, then an index of terms and a closing judgment.",
+    "archivalBehavior": "Every quotation carries speaker, place and date. Photographs credit their collection and catalog number. Figures name their series.",
+    "endingLanguage": "The student picks one problem and defends one president's answer, then answers back in another president's voice."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The green of Treasury engraving, the cream of ledger stock, and the red of a Treasury seal",
+    "edgeTreatment": "Double ruled frames, folio bars above each entry, framed plates",
+    "controlLanguage": "Square green keys that fill with ink when chosen, and stamp buttons that turn green or red",
+    "spacingLanguage": "Each section is a numbered ledger entry with place, date and one figure in the folio line",
+    "transitionLanguage": "Natural scrolling, with the engraving wipe on the notes and instant redraws in the instruments"
+  }
+}
