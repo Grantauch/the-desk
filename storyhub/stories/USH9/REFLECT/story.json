@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-REFLECT",
+  "course": "USH9",
+  "lessonCode": "REFLECT",
+  "title": "the reflecting pool",
+  "audience": "students",
+  "narrativeQuestion": "At the Lincoln Memorial on August 28, 1963, Martin Luther King Jr. asked America to keep promises it had already written down. How do the ideals of the March on Washington compare with the Declaration of Independence, the Seneca Falls Declaration of Sentiments and the Gettysburg Address, and what did each generation add?",
+  "standards": [
+    "MI USHG 8.3.2 Ideals of the Civil Rights Movement"
+  ],
+  "chapters": [
+    {
+      "id": "steps",
+      "title": "The steps",
+      "claim": "The Lincoln Memorial opened in 1922 with a censored Black speaker and a roped off Black section, and by 1963 its steps had become the place to hold the nation to Lincoln's unfinished work.",
+      "namedPeople": [
+        {
+          "name": "Robert Russa Moton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "William Howard Taft",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Marian Anderson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Eleanor Roosevelt",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "decl",
+      "title": "1776",
+      "claim": "The Declaration of Independence promised natural equality, unalienable rights and government by consent while slavery was legal in every colony and most people could not vote.",
+      "namedPeople": [
+        {
+          "name": "Thomas Jefferson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Dunlap",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Abigail Adams",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Adams",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "seneca",
+      "title": "1848",
+      "claim": "The Declaration of Sentiments borrowed the form of 1776 to claim the same rights for women, and its demand for the vote passed only with Frederick Douglass's help.",
+      "namedPeople": [
+        {
+          "name": "Elizabeth Cady Stanton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Lucretia Mott",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Frederick Douglass",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Sojourner Truth",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "Frances Gage",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Martha Wright",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Mary Ann M'Clintock",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Jane Hunt",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "gettysburg",
+      "title": "1863",
+      "claim": "Lincoln dated the nation from 1776, called equality a proposition being tested, and gave the living the unfinished work of a new birth of freedom.",
+      "namedPeople": [
+        {
+          "name": "Abraham Lincoln",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A16"
+        },
+        {
+          "name": "Edward Everett",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09",
+        "A10"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "march",
+      "title": "Jobs and freedom",
+      "claim": "The March on Washington tied freedom to jobs and wages in ten demands, some met within five years and two never met.",
+      "namedPeople": [
+        {
+          "name": "A. Philip Randolph",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Bayard Rustin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Walter Reuther",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Roy Wilkins",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Whitney Young",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "John Lewis",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Rosa Parks",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Daisy Bates",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "speech",
+      "title": "The speech",
+      "claim": "King built his speech from the Declaration, Lincoln, the Bible and songs his listeners knew, and turned the founding promise into a debt the nation still owed.",
+      "namedPeople": [
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Mahalia Jackson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A15",
+        "A16"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "echo",
+      "title": "The echo wall",
+      "claim": "Equality, rights, consent, a list of wrongs and a call to act run through all four documents, and each generation widened who they covered.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "vote",
+      "title": "Who counted",
+      "claim": "Consent of the governed meant little while most of the governed could not vote, and in 1963 the gap that remained was in the South.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Your inscription",
+      "claim": "The student compares King's ideals with each of the three older documents and names what his speech asked for that none of them did.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Martin Luther King Jr.'s speech is under copyright held by his estate. The lesson paraphrases it and quotes only a few short phrases. Wording from 1776, 1848 and 1863 is exact and public domain.",
+    "The Declaration of Sentiments is quoted from the 1848 Rochester printing at the North Star office, Library of Congress.",
+    "The ten demands are shortened from the National Archives copy of Final Plans for the March on Washington for Jobs and Freedom. Their status by year is the lesson's judgment from the laws listed in the sources, and partial matches are labeled Partly.",
+    "The minimum wage was $1.15 on August 28, 1963, rose to $1.25 in September 1963, $1.60 in 1968 and $2.00 in May 1974.",
+    "The who could vote table generalizes state rules. Exceptions it names: New Jersey women with property to 1807, free Black voters in North Carolina to 1835, five New England states and New York in 1848, Georgia, Kentucky, Alaska and Hawaii for voters under 21 in 1963.",
+    "The Moton account of the 1922 dedication follows the Smithsonian and National Park Service: Taft's commission asked him to cut his speech, Black guests were seated apart, and some left.",
+    "Mahalia Jackson's call to King to tell them about the dream is how witnesses remembered it, and the page says so.",
+    "Sojourner Truth's 1851 Akron speech is described through both the 1851 Anti-Slavery Bugle report and Frances Gage's 1863 version, and the page tells the difference."
+  ]
+}
