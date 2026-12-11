@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-they-couldnt-stop.html",
-      "bytes": 56765,
-      "sha256": "d3727404555136254902157550d3660658af659977e35fc4bfc4faefeda9ab2a"
+      "bytes": 57018,
+      "sha256": "1e4dc4ea96f0ae35d1b6a6d9dd682f32fae9e4e26eeaa0201765fe6cdc55fa7f"
     },
     {
       "path": "/storyhub/hh/they-couldnt-stop/assets/dancing-mania-1642.webp",
@@ -38,6 +38,6 @@
       "height": 814
     }
   ],
-  "totalBytes": 481949,
+  "totalBytes": 482202,
   "sealedAt": "2026-12-11"
 }
