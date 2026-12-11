@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-DOUBLE",
+  "course": "USH9",
+  "lessonCode": "DOUBLE",
+  "title": "double security",
+  "audience": "students",
+  "narrativeQuestion": "The Constitution split power between the states and the nation without saying exactly where the line ran. Between 1791 and 1877, how did a changing American political society move that line, and who moved it?",
+  "standards": [
+    "MI USHG F1.3 How the changing character of American political society from 1791 to 1877 changed the responsibilities of governments under federalism"
+  ],
+  "chapters": [
+    {
+      "id": "few",
+      "title": "Few and defined",
+      "claim": "The Tenth Amendment reserved undelegated powers to the states, and in 1791 the states held most of the jobs that touched daily life.",
+      "namedPeople": [
+        {
+          "name": "James Madison",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01",
+        "I05"
+      ]
+    },
+    {
+      "id": "resist",
+      "title": "A state says no",
+      "claim": "The Sedition Act prosecuted critics such as Matthew Lyon, and the Kentucky and Virginia Resolutions claimed states could judge federal laws.",
+      "namedPeople": [
+        {
+          "name": "Matthew Lyon",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Roger Griswold",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Thomas Jefferson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Adams",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "tax",
+      "title": "The power to destroy",
+      "claim": "McCulloch v. Maryland upheld implied powers and barred states from taxing a lawful federal bank.",
+      "namedPeople": [
+        {
+          "name": "John Marshall",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "James McCulloch",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "build",
+      "title": "Who builds the roads?",
+      "claim": "New York built the Erie Canal, Jackson vetoed a local federal road, Michigan's 1837 state railroads failed, its 1850 constitution banned state internal improvements except with land grants, and a federal land grant paid for the 1855 Soo lock.",
+      "namedPeople": [
+        {
+          "name": "Andrew Jackson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03",
+        "A04"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "nullify",
+      "title": "Our Union",
+      "claim": "Jackson defeated South Carolina's nullification of the tariff but let Georgia defy Worcester v. Georgia, and the Cherokee were forced west in 1838.",
+      "namedPeople": [
+        {
+          "name": "Andrew Jackson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "John C. Calhoun",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "John Ross",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "John Marshall",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "interactionIds": [
+        "I02",
+        "I05"
+      ]
+    },
+    {
+      "id": "north",
+      "title": "States' rights, reversed",
+      "claim": "After the Crosswhite rescue in Marshall, Michigan, slaveholders won a national Fugitive Slave Act, and free states including Michigan answered with personal liberty laws.",
+      "namedPeople": [
+        {
+          "name": "Adam Crosswhite",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Sarah Crosswhite",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Francis Giltner",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Francis Troutman",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dred Scott",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "Harriet Scott",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "Roger Taney",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "war",
+      "title": "The war builds a government",
+      "claim": "The Civil War Congress created an income tax, national money, homesteads, railroad aid, land-grant colleges and a draft; Michigan's 1855 Agricultural College became an early land-grant college.",
+      "namedPeople": [
+        {
+          "name": "Justin Morrill",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Kinsley Bingham",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Abraham Lincoln",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10",
+        "A11"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "shall",
+      "title": "No state shall",
+      "claim": "The Freedmen's Bureau and the Fourteenth Amendment made the national government responsible for protecting people against their states, until the Court and the 1877 withdrawal pulled that back.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "tug",
+      "title": "The tug",
+      "claim": "Eight responsibilities across seven years show the line between state and nation moving toward the nation by 1868 and partly back by 1877.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Who holds the line?",
+      "claim": "Students argue how a changing political society changed the responsibilities of governments under federalism.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Federalist 45 and 51 are quoted with ellipses where sentences were cut.",
+    "Matthew Lyon's Sedition Act sentence is given as four months and a $1,000 fine, the standard account.",
+    "Jackson's 1830 toast is given as 'Our Union: it must be preserved,' the wording in most modern accounts; contemporary versions vary slightly.",
+    "Cherokee removal figures are given as about 16,000 removed and thousands dead because death estimates vary widely.",
+    "Michigan's internal improvement figures ($5 million loan, about $4 million spent by 1845, sale in 1846) follow standard Michigan histories. The number of wildcat banks is given as dozens.",
+    "The Soo lock land grant (750,000 acres, 1852), the June 1855 opening and the 1881 transfer follow the Michigan State University geography project and Corps of Engineers histories.",
+    "Crosswhite details (January 26, 1847, more than a hundred townspeople, the $1,925 judgment in 1848) follow the House Divided Project and Michigan accounts; reported damages vary.",
+    "Federal spending is given as about $63 million in 1860 and almost $1.3 billion in 1865, net outlays from the Historical Statistics of the United States.",
+    "The tug instrument's state, shared and national labels are simplified historians' judgments for teaching, and each label carries its reason on the page.",
+    "The Soo locks and Michigan Agricultural College photographs date from 1900 to 1910 and the captions say so."
+  ]
+}

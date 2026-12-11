@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-FINEPRINT",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "hero",
+      "type": "html-in-canvas magnifier",
+      "teaches": "That each neutral sounding voting rule had a racial purpose, and how the clauses worked together.",
+      "studentAction": "Move a brass magnifying glass over a page of tiny statute text, or choose a clause.",
+      "feedback": "Inside the glass the same page appears magnified with red marks and margin notes explaining what the clause did; a readout explains the chosen clause.",
+      "staticFallback": "Without HTML-in-canvas, or with #fallback, the annotated statute is shown as readable HTML with the notes printed under each clause; the clause buttons still update the readout.",
+      "identityFit": "The loupe is the page's one curved shape and literalizes reading the fine print.",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "detroit",
+      "type": "comparison panel",
+      "teaches": "That a Michigan court and the U.S. Supreme Court answered the same question in opposite ways.",
+      "studentAction": "Read the two court cards side by side.",
+      "feedback": "Matching case, ruling and reasoning rows make the contrast plain.",
+      "staticFallback": "Static HTML; stacks on narrow screens.",
+      "identityFit": "Two docket cards in teal for Michigan and red for the national ruling.",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "ballot",
+      "type": "tally ledger",
+      "teaches": "The scale and speed of disfranchisement in Louisiana from 1897 to 1922, and that white registration recovered while Black registration did not.",
+      "studentAction": "Choose a year.",
+      "feedback": "Hand tally marks redraw, one mark per 1,000 voters, with an exact count and a sentence explaining the change.",
+      "staticFallback": "The same tally is plain HTML; no motion is used.",
+      "identityFit": "A clerk's tally book in iron gall ink and plat teal.",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "ballot",
+      "type": "case walk-through",
+      "teaches": "How the poll tax, literacy test, property rule and grandfather clause sorted real kinds of men, and who each door was built for.",
+      "studentAction": "Choose one of six invented applicants.",
+      "feedback": "Each clause stamps Passes, Blocked, Depends or Not needed with a reason, and a verdict explains the outcome.",
+      "staticFallback": "Plain HTML buttons and text; works without motion.",
+      "identityFit": "Registrar's stamps in typewriter capitals.",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "answers",
+      "type": "source sorter",
+      "teaches": "The difference between Washington's accommodation and Du Bois's demand for immediate rights, through their own words.",
+      "studentAction": "Decide whether each of six real quotations came from Washington or Du Bois.",
+      "feedback": "Each slip explains the right answer and its context; a first-try score appears at the end.",
+      "staticFallback": "Plain HTML buttons and text.",
+      "identityFit": "Paper slips on the desk, sorted by hand.",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "allot",
+      "type": "html-in-canvas plat",
+      "teaches": "How surplus land made allotment a land loss even when every family got its plot, and the national loss from 138 to 48 million acres.",
+      "studentAction": "Set the number of families with a slider, or choose the 1887 or 1934 national view.",
+      "feedback": "Allotted squares tint teal while surplus squares of the Dawes Act text loosen and fall, uncovering the 1911 Indian Land for Sale table underneath; a readout gives acres and percent.",
+      "staticFallback": "Without HTML-in-canvas the Act shows as a static plat and a 12 by 10 grid of squares updates with the same readout; reduced motion clears squares without falling.",
+      "identityFit": "The survey grid and teal come from the Isabella plats; the poster beneath is the government's own sale notice.",
+      "status": "implemented"
+    }
+  ]
+}

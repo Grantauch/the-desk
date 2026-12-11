@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Gets a Say | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on how the Revolution, the Constitution and the Civil War changed who belonged to America's political society, from Abigail Adams and Patrick Henry to Michigan's 1835 constitution, Black soldiers and the Reconstruction Congress.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2ead6;--paper2:#e8dcbf;--card:#fbf6e8;--ink:#1b1a17;--ink2:#3d3a33;--soft:#6b6455;--rule:#c9b991;
+  --red:#c63a1f;--red2:#8f2410;--navy:#1f2f52;--navy2:#33477a;--gold:#b8892e;--green:#3d6b45;
+  --slab:'Alfa Slab One',Georgia,serif;--body:'Libre Caslon Text',Georgia,serif;--cond:'Oswald','Arial Narrow',sans-serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.06rem/1.72 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  radial-gradient(ellipse at 10% 0,rgba(255,255,255,.5),transparent 50%),
+  repeating-linear-gradient(0deg,rgba(90,70,30,.035) 0 1px,transparent 1px 3px),
+  radial-gradient(ellipse at 90% 100%,rgba(150,110,40,.12),transparent 60%)}
+main{position:relative;z-index:2}
+a{color:var(--red2)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* wood type broadsides: what the press sets on the page */
+.bill{container-type:inline-size;position:relative;background:var(--card);color:var(--ink);border:3px double var(--ink);padding:clamp(18px,3vw,34px);text-align:center;box-shadow:6px 6px 0 rgba(27,26,23,.85)}
+.bill .top{display:block;font:600 .8rem/1.2 var(--cond);letter-spacing:.22em;text-transform:uppercase;color:var(--red2);margin-bottom:10px}
+.bill .big{display:block;font:400 clamp(1.9rem,14cqi,4.6rem)/.95 var(--slab);letter-spacing:.01em;text-transform:uppercase}
+.bill .big.red{color:var(--red)}
+.bill .mid{display:block;font:400 clamp(1.1rem,2.2vw,1.5rem)/1.25 var(--slab);margin:12px 0;color:var(--navy)}
+.bill .q{display:block;font:italic 400 clamp(1.05rem,1.6vw,1.25rem)/1.5 var(--body);margin:10px auto 0;max-width:34em}
+.bill .by{display:block;font:600 .74rem/1.3 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-top:12px}
+.bill hr{border:0;border-top:2px solid var(--ink);margin:12px auto;width:40%}
+.bill.left{text-align:left}
+canvas.press{display:block;width:100%;touch-action:pan-y}
+canvas.press > .bill{box-shadow:none}
+.pressbox{filter:drop-shadow(6px 6px 0 rgba(27,26,23,.85))}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:7vh 0 6vh}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,60px);align-items:center}
+.kick{font:600 .8rem/1.4 var(--cond);letter-spacing:.2em;color:var(--soft);text-transform:uppercase;margin-bottom:16px}
+h1{font:400 clamp(3rem,8vw,6.4rem)/.92 var(--slab);margin:0 0 20px;text-transform:uppercase}
+h1 span{color:var(--red)}
+.lede{font-size:clamp(1.08rem,1.5vw,1.22rem);max-width:34em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.toc a{font:600 .78rem/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);text-decoration:none;border:2px solid var(--ink);padding:9px 11px;background:var(--card)}
+.toc a:hover{background:var(--ink);color:var(--paper)}
+
+/* sections */
+section.sheet{padding:clamp(60px,9vh,110px) 0 clamp(40px,6vh,70px);position:relative;border-top:6px double var(--ink)}
+.slug{display:flex;flex-wrap:wrap;gap:4px 18px;font:600 .8rem/1.3 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:22px}
+.slug .no{background:var(--red);color:var(--card);padding:2px 8px}
+h2{font:400 clamp(2.2rem,5.4vw,4rem)/1 var(--slab);margin:0 0 22px;text-transform:uppercase;letter-spacing:.01em}
+h3{font:400 1.45rem/1.15 var(--slab);margin:0 0 10px;color:var(--navy)}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,54px);align-items:start}
+.prose{max-width:40em}
+.pull{font:italic 400 1.2rem/1.55 var(--body);border-left:6px solid var(--red);padding:4px 0 4px 18px;margin:22px 0}
+.pull small{display:block;font:600 .74rem/1.4 var(--cond);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+figure.plate{margin:0 0 20px;background:var(--card);padding:10px;border:2px solid var(--ink)}
+figure.plate img{display:block;width:100%;height:auto;filter:grayscale(.25) sepia(.12)}
+figure.plate figcaption{font:400 .82rem/1.45 var(--body);color:var(--ink2);padding:10px 2px 0}
+figure.plate figcaption b{font-family:var(--cond);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.84rem}
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* instruments */
+.inst{background:var(--card);border:3px solid var(--ink);padding:clamp(16px,2.6vw,28px);margin:30px 0 0;position:relative}
+.inst::before{content:"";position:absolute;inset:6px;border:1px solid var(--rule);pointer-events:none}
+.inst h4{margin:0 0 4px;font:400 1.1rem/1.2 var(--slab);color:var(--red2);text-transform:uppercase;letter-spacing:.02em}
+.inst .how{font:400 .95rem/1.5 var(--body);color:var(--ink2);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;position:relative}
+.key{font:600 .86rem/1 var(--cond);letter-spacing:.1em;text-transform:uppercase;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:10px 13px;cursor:pointer}
+.key:hover{background:var(--paper2)}
+.key[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.readout{font:400 1rem/1.55 var(--body);background:var(--paper);border-left:6px solid var(--navy);padding:12px 16px;margin-top:14px;min-height:3em;position:relative}
+.readout b{color:var(--red2)}
+
+/* Adams's prediction */
+.claims{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.claim{border:2px solid var(--ink);padding:12px;background:var(--paper)}
+.claim p{font:italic 400 1.02rem/1.4 var(--body);margin:0 0 10px}
+.claim .keys{margin:0;gap:6px}
+.claim .key{font-size:.74rem;padding:7px 9px}
+.claim .ans{display:none;font:400 .9rem/1.45 var(--body);border-top:1px dashed var(--rule);margin-top:10px;padding-top:8px}
+.claim.done .ans{display:block}
+.claim.right{box-shadow:inset 0 -6px 0 var(--green)}.claim.wrong{box-shadow:inset 0 -6px 0 var(--red)}
+
+/* pillars */
+.pillars{display:flex;align-items:flex-end;gap:6px;height:230px;border-bottom:4px solid var(--ink);padding:0 4px}
+.pillar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.pillar .shaft{width:100%;background:repeating-linear-gradient(90deg,var(--paper2) 0 3px,var(--card) 3px 8px);border:2px solid var(--ink);border-bottom:0;height:0;transition:height .6s cubic-bezier(.2,1.4,.4,1);position:relative}
+.pillar .shaft::before{content:"";position:absolute;left:-5px;right:-5px;top:-8px;height:8px;background:var(--ink)}
+.pillar.close .shaft{background:repeating-linear-gradient(90deg,#f0c9b9 0 3px,#f8e3d9 3px 8px)}
+.pillar b{font:600 .72rem/1 var(--cond);letter-spacing:.06em;margin-top:6px;writing-mode:vertical-rl;transform:rotate(180deg);height:58px}
+.pillar small{font:400 .66rem/1 var(--cond);color:var(--soft)}
+.pillar.off .shaft{height:0!important}
+.pnames{display:flex;gap:6px;padding:0 4px}
+.pnames span{flex:1;text-align:center;font:600 .7rem/1.1 var(--cond);letter-spacing:.04em}
+
+/* charts */
+.bars{display:flex;flex-direction:column;gap:10px}
+.brow{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;font:600 .86rem/1.2 var(--cond);letter-spacing:.04em}
+.btrack{height:26px;background:var(--paper2);border:2px solid var(--ink);position:relative}
+.bfill{height:100%;background:var(--navy);transition:width .9s ease;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;color:var(--card);font:600 .8rem/1 var(--cond)}
+.bfill.red{background:var(--red)}.bfill.gold{background:var(--gold)}.bfill.gray{background:#7c7668}
+.lost{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.lost li{border:2px solid var(--red2);padding:8px 10px;font:400 .9rem/1.4 var(--body);background:#f7e6dc}
+.lost li b{display:block;font:400 1.1rem/1.1 var(--slab);color:var(--red2)}
+
+/* the poll book */
+.roll{position:relative;background:var(--card);border:3px solid var(--ink);padding:16px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.roll .yr{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double var(--ink);padding-bottom:8px;margin-bottom:2px}
+.roll .yr b{font:400 clamp(1.6rem,3.4vw,2.4rem)/1 var(--slab);color:var(--red)}
+.roll .yr span{font:600 .78rem/1.2 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);text-align:right}
+.voter{border:2px solid var(--ink);padding:10px 10px 12px;background:var(--paper);position:relative;min-height:150px;display:flex;flex-direction:column}
+.voter h5{margin:0 0 4px;font:600 .9rem/1.15 var(--cond);letter-spacing:.04em;text-transform:uppercase}
+.voter p{margin:0;font:400 .82rem/1.35 var(--body);color:var(--ink2);flex:1}
+.voter .stamp{display:inline-block;margin-top:8px;align-self:flex-start;font:400 .95rem/1 var(--slab);padding:5px 8px 4px;border:3px solid currentColor;transform:rotate(-4deg);text-transform:uppercase}
+.voter.v .stamp{color:var(--green)}
+.voter.n{background:#e4dccb}
+.voter.n h5,.voter.n p{color:#7c7668}
+.voter.n .stamp{color:var(--red)}
+.voter.r .stamp{color:var(--gold)}
+.voter .why{display:block;margin-top:6px;font:400 .74rem/1.3 var(--body);color:var(--soft)}
+.js .voter.flip{animation:flip .6s ease}
+@keyframes flip{0%{transform:translateY(-6px) rotate(-1deg);opacity:.4}100%{transform:none;opacity:1}}
+canvas.press .voter.flip{animation:none}
+.tallyline{font:600 .9rem/1.4 var(--cond);letter-spacing:.06em;margin-top:12px}
+
+/* questions */
+.qbox{background:var(--card);border:3px solid var(--ink);padding:clamp(18px,3vw,30px);margin:34px 0 0;box-shadow:6px 6px 0 var(--navy)}
+.qbox h4{font:400 1rem/1 var(--slab);text-transform:uppercase;color:var(--navy);margin:0 0 14px;letter-spacing:.04em}
+.qbox .q label{display:block;font:700 1rem/1.45 var(--body);margin-bottom:8px}
+.qbox .q textarea{width:100%;font:400 1rem/1.55 var(--body);padding:12px;border:2px solid var(--ink);background:#fffdf6;color:var(--ink);resize:vertical;min-height:7.5em}
+.qbox .q small{display:block;font:600 .72rem/1.3 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--card);border:2px solid var(--ink);border-top:8px solid var(--red);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:400 1.15rem/1.1 var(--slab);margin-bottom:6px;text-transform:uppercase}
+.term i{display:block;font:600 .74rem/1.4 var(--cond);letter-spacing:.06em;font-style:normal;color:var(--soft);margin-top:8px;text-transform:uppercase}
+
+footer{padding:60px 0 120px;border-top:6px double var(--ink);margin-top:40px;font-size:.9rem;color:var(--ink2)}
+footer h3{font:600 .82rem/1.3 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(242,234,214,.97) 60%,rgba(242,234,214,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:600 .8rem/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;background:var(--card);color:var(--ink);border:2px solid var(--ink);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--ink);color:var(--paper)}
+.castnow{font:600 .78rem/1.2 var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--card);color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--body);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.castpanel b{display:block;font:600 .8rem/1 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--red2);margin-bottom:8px}
+
+@media (max-width:900px){
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .plates,.claims{grid-template-columns:1fr}
+  .roll{grid-template-columns:repeat(2,1fr)}
+  .brow{grid-template-columns:96px 1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .pillars{height:180px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#ladies">Skip to the first sheet</a>
+<main>
+
+<header class="hero" id="top" data-who="Everyone who wanted a voice in American government between 1776 and 1877, and everyone who tried to keep them out." data-what="How three revolutions changed who belonged to the political people." data-when="1776 to 1877" data-where="From Philadelphia and Braintree to Detroit, Charleston and the Capitol" data-title="Who gets a say?">
+ <div class="wrap">
+  <div>
+   <div class="kick">U.S. History 9 · Foundations · Michigan F1.2</div>
+   <h1>Who gets <span>a say?</span></h1>
+   <p class="lede">In 1776 Americans said government needed the consent of the governed. Then they had to decide whose consent counted. Three times in a hundred years, in a revolution, a new Constitution and a civil war, the country redrew the line around its political people. Each time, some people stepped inside the line and others were pushed back out.</p>
+   <p class="lede">Watch the line move. Then decide who moved it.</p>
+   <nav class="toc" aria-label="Sheets in this lesson">
+    <a href="#ladies">1776</a><a href="#jersey">1807</a><a href="#states">1787</a><a href="#common">1828</a><a href="#michigan">Michigan</a><a href="#minority">1860</a><a href="#brothers">1863</a><a href="#enlarged">1867</a><a href="#closes">1877</a><a href="#pollbook">Poll book</a>
+   </nav>
+  </div>
+  <div>
+   <div class="bill" id="heroBill" data-press="set">
+    <span class="top">Notice to the inhabitants of America</span>
+    <span class="big">Consent</span>
+    <span class="big red">of the</span>
+    <span class="big">Governed</span>
+    <hr>
+    <span class="mid">Whose consent? Asked in 1776. Answered in 1787. Fought over from 1861 to 1877.</span>
+    <span class="by">Set in type by the people who were left out</span>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="sheet" id="ladies" data-who="Thomas Paine, Abigail Adams, John Adams, and the Massachusetts lawyer James Sullivan." data-what="The first argument over who should vote in an independent America." data-when="January to May 1776" data-where="Philadelphia and Braintree, Massachusetts" data-title="Remember the ladies">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 01</span><span>1776</span><span>The Revolution</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Remember the ladies</h2>
+    <p>In January 1776 Thomas Paine, an English immigrant who had been in America barely a year, published Common Sense. It told colonists that kings were a bad idea, not just a bad king, and that Americans could govern themselves. It sold tens of thousands of copies in a few months. If the people were to rule, the obvious next question was which people.</p>
+    <p>Under colonial law, a man usually had to own land or property worth a set amount to vote. Depending on the colony, somewhere between less than half and about four fifths of white men qualified. Women, enslaved people, servants and most free Black men did not.</p>
+    <p>On March 31, 1776, Abigail Adams wrote to her husband John, who was in Congress in Philadelphia.</p>
+    <div class="bill left" data-press="set">
+     <span class="top">Abigail Adams to John Adams · Braintree · March 31, 1776</span>
+     <span class="q" style="margin:0">In the new Code of Laws which I suppose it will be necessary for you to make I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands. Remember all Men would be tyrants if they could.</span>
+    </div>
+    <p style="margin-top:22px">John answered on April 14: "As to your extraordinary Code of Laws, I cannot but laugh." A month later he wrote more seriously to a Massachusetts lawyer, James Sullivan, who wanted to lower the property requirement. Adams warned that any change would start something that would never stop.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/common-sense-1776.webp" width="355" height="640" alt="The title page of Common Sense, addressed to the inhabitants of America, printed in Philadelphia in 1776." loading="lazy"><figcaption><b>Common Sense</b>, Philadelphia, 1776. Library of Congress, cph 3a13073.</figcaption></figure>
+    <blockquote class="pull">There will be no end of it. New claims will arise. Women will demand a vote. Lads from twelve to twenty-one will think their rights not enough attended to, and every man who has not a farthing will demand an equal voice with any other in all acts of state.<small>John Adams to James Sullivan, May 26, 1776</small></blockquote>
+   </div>
+  </div>
+  <div class="inst" id="adamsInst">
+   <h4>Instrument 01 · Was Adams right?</h4>
+   <p class="how">Adams predicted three groups would demand the vote. Guess when each one finally won it across the whole country.</p>
+   <div class="claims" id="claims"></div>
+   <div class="readout" id="adamsRead" aria-live="polite">Make three guesses.</div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 01</h4>
+   <div class="q"><label for="q-ladies-1">John Adams feared that if the rules for voting changed at all, "there will be no end of it." Why would a leader of a revolution for self-government be afraid of more people voting? Was he right? Use the instrument.</label><textarea id="q-ladies-1" rows="5" data-q="John Adams feared that if the rules for voting changed at all, &quot;there will be no end of it.&quot; Why would a leader of a revolution for self-government be afraid of more people voting? Was he right? Use the instrument."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="jersey" data-who="Women and free Black men who owned property in New Jersey, and the legislature that took their vote away." data-what="The one state where women voted after the Revolution, and how it ended." data-when="1776 to 1807" data-where="New Jersey" data-title="New Jersey's open door">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 02</span><span>1776 to 1807</span><span>New Jersey</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>New Jersey's open door</h2>
+    <p>New Jersey's 1776 constitution gave the vote to "all inhabitants of this colony, of full age, who are worth fifty pounds." It did not say men, and it did not say white. A 1790 election law even used the words "he or she." For thirty years, unmarried women and widows who owned property, and free Black men who met the same test, voted in New Jersey. A married woman could not, because under the law her property belonged to her husband.</p>
+    <p>In 1807, after a county election full of fraud, the legislature changed the rule. From then on only a "free, white, male citizen" could vote. With one law, New Jersey removed two groups from its political people at once.</p>
+   </div>
+   <div>
+    <div class="bill" data-press="set">
+     <span class="top">New Jersey · 1776 → 1807</span>
+     <span class="mid">"All inhabitants ... worth fifty pounds"</span>
+     <hr>
+     <span class="big red" style="font-size:clamp(1.6rem,3.6vw,2.6rem)">became</span>
+     <hr>
+     <span class="mid">"Free, white, male citizen"</span>
+     <span class="by">State constitution of 1776 · Election law of 1807</span>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 02</h4>
+   <div class="q"><label for="q-jersey-1">New Jersey women and free Black men voted for thirty years and then lost the vote in 1807. What does New Jersey show about whether the circle of voters always grows over time?</label><textarea id="q-jersey-1" rows="5" data-q="New Jersey women and free Black men voted for thirty years and then lost the vote in 1807. What does New Jersey show about whether the circle of voters always grows over time?"></textarea><small>About 100 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="states" data-who="James Madison, who designed much of the Constitution, Patrick Henry, who fought it, and the delegates to thirteen state ratifying conventions." data-what="The fight over ratifying the Constitution, and how much power it gave ordinary voters." data-when="September 1787 to May 1790" data-where="Philadelphia, Richmond, Poughkeepsie, Boston and the other state conventions" data-title="We the people, or we the states?">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 03</span><span>1787 to 1790</span><span>The Constitution</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>We the people, or we the states?</h2>
+    <p>The Constitution written in Philadelphia in 1787 let ordinary voters elect exactly one part of the national government directly: the House of Representatives. State legislatures chose senators. Electors chose the president. Judges were appointed. And the Constitution let each state decide who could vote at all.</p>
+    <p>James Madison defended that design. In Federalist No. 10 he argued that a large republic, with representatives standing between the people and power, would protect minorities from a passing majority.</p>
+    <blockquote class="pull">Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens.<small>James Madison, Federalist No. 10, November 22, 1787</small></blockquote>
+    <p>Opponents, called Anti-Federalists, feared the new government would be too far from the people and too strong for the states. At Virginia's convention Patrick Henry went after the Constitution's first three words.</p>
+    <div class="bill left" data-press="set">
+     <span class="top">Patrick Henry · Virginia ratifying convention · June 4, 1788</span>
+     <span class="q" style="margin:0">What right had they to say, We, the people? ... Who authorized them to speak the language of, We, the people, instead of, We, the states?</span>
+    </div>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/federal-pillars-1788.webp" width="640" height="414" alt="A newspaper woodcut of five standing columns labeled Delaware, Pennsylvania, New Jersey, Georgia and Connecticut, and a sixth, labeled Massachusetts, being raised by a hand reaching from a cloud." loading="lazy"><figcaption><b>The federal pillars</b>, Massachusetts Centinel, January 16, 1788. While Massachusetts was still debating, the Boston paper drew a hand raising its pillar beside the five states that had ratified. Library of Congress, cph 3a45780.</figcaption></figure>
+    <p>The Constitution was not adopted by Congress or by the state legislatures. It was ratified by conventions elected for that purpose, so the people, or at least the voters, gave their consent directly. Several states agreed only after being promised a bill of rights.</p>
+   </div>
+  </div>
+  <div class="inst" id="pillarInst">
+   <h4>Instrument 02 · Raise the pillars</h4>
+   <p class="how">Nine states had to ratify. Press Ratify to raise each state's pillar in order. A pillar's height is the share of its convention that voted yes. Pink pillars were close.</p>
+   <div class="keys"><button type="button" class="key" id="ratify" aria-pressed="false">Ratify</button><button type="button" class="key" id="unratify">Reset</button></div>
+   <div class="pillars" id="pillars" role="img" aria-label="Thirteen state ratification votes shown as pillars"></div>
+   <div class="pnames" id="pnames" aria-hidden="true"></div>
+   <div class="readout" id="pillarRead" aria-live="polite">Delaware went first, on December 7, 1787.</div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 03</h4>
+   <div class="q"><label for="q-states-1">Patrick Henry asked who gave the convention the right to say "We, the people." Madison said a large republic with representatives would protect everyone's rights. Who had the stronger argument in 1788 about how much say ordinary people should have? Use one fact from the pillars.</label><textarea id="q-states-1" rows="5" data-q="Patrick Henry asked who gave the convention the right to say &quot;We, the people.&quot; Madison said a large republic with representatives would protect everyone's rights. Who had the stronger argument in 1788 about how much say ordinary people should have? Use one fact from the pillars."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="common" data-who="White men without property, Andrew Jackson and his supporters, and free Black men in New York, Connecticut and Pennsylvania." data-what="The vote opens to almost all white men while it closes to Black men in state after state." data-when="1807 to 1855" data-where="State constitutional conventions from New York to Pennsylvania, and the White House" data-title="The common man">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 04</span><span>1807 to 1855</span><span>Between the revolutions</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>The common man</h2>
+    <p>Between 1810 and 1850, state after state dropped the rule that a voter had to own property. New western states never had one. By the 1850s almost every white man over 21 could vote. Parties held parades and barbecues, newspapers took sides, and turnout in presidential elections tripled in sixteen years.</p>
+    <p>In 1829 Andrew Jackson, a war hero from Tennessee with no famous family, was inaugurated as the champion of ordinary voters. Thousands of them followed him to the White House reception and nearly wrecked it.</p>
+    <p>The same conventions that opened the vote to poor white men often closed it to Black men. New York's 1821 constitution dropped the property rule for white men and raised it to $250 for Black men, more than almost any of them owned. By 1855 Black men could vote on the same terms as white men in only five states, all in New England.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/levee-1841.webp" width="963" height="550" alt="A colored print of a huge disorderly crowd of men, women, children, horses and carriages pouring toward the White House." loading="lazy"><figcaption><b>President's levee, or all creation going to the White House</b>, Robert Cruikshank's picture of Jackson's 1829 inauguration, printed 1841. Library of Congress, LC-DIG-ppmsca-50970.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="turnInst">
+   <h4>Instrument 03 · Wider and narrower</h4>
+   <p class="how">Switch between the two stories of these years.</p>
+   <div class="keys" role="group" aria-label="Which story">
+    <button type="button" class="key" data-t="wider" aria-pressed="true">Wider: turnout</button>
+    <button type="button" class="key" data-t="narrower" aria-pressed="false">Narrower: who lost the vote</button>
+   </div>
+   <div id="turnBody"></div>
+   <div class="readout" id="turnRead" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 04</h4>
+   <div class="q"><label for="q-common-1">Between 1807 and 1838 the vote widened for white men and narrowed for Black men, often in the same convention. Why might the two changes have happened together? Use one example from this sheet.</label><textarea id="q-common-1" rows="5" data-q="Between 1807 and 1838 the vote widened for white men and narrowed for Black men, often in the same convention. Why might the two changes have happened together? Use one example from this sheet."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="michigan" data-who="Stevens T. Mason, Michigan's first governor, elected at 23, the delegates to Michigan's constitutional conventions of 1835 and 1850, and the immigrants, Native people and Black residents of Michigan." data-what="Michigan decides who belongs to its political people, twice." data-when="May 1835 and 1850" data-where="Detroit and Lansing, Michigan" data-title="Michigan draws the line">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 05</span><span>1835 and 1850</span><span>Detroit and Lansing</span></div>
+  <div class="two">
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/mason-1830s.webp" width="704" height="921" alt="A painted portrait of a young man with dark curly hair in a black coat and high white collar." loading="lazy"><figcaption><b>Stevens T. Mason</b>, Michigan's first governor, elected in 1835 at 23. Detroit Publishing Company photograph of his portrait. Library of Congress, det 4a31291.</figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>Michigan draws the line</h2>
+    <p>In May 1835 delegates met in Detroit to write a constitution so Michigan could become a state. Its acting governor, Stevens T. Mason, was 23 and would become the youngest governor in American history. The convention had to answer the same question the founders had: who votes?</p>
+    <p>Its answer was unusual. Michigan gave the vote to every white male citizen over 21 who had lived in the state six months, and also to every white male inhabitant who lived there when the constitution was signed, whether or not he was a citizen. Michigan wanted settlers, and immigrants could help build the state and vote in it. Some members of Congress objected that noncitizens would choose Michigan's first officials. Black men, citizens or not, could not vote at all.</p>
+    <div class="bill left" data-press="set">
+     <span class="top">Constitution of Michigan · 1835 · Article II</span>
+     <span class="q" style="margin:0">In all elections, every white male citizen above the age of twenty-one years, having resided in the state six months next preceding any election, shall be entitled to vote ... and every white male inhabitant of the age aforesaid, who may be a resident of the state at the time of the signing of this constitution, shall have the right of voting as aforesaid.</span>
+    </div>
+    <p style="margin-top:22px">Michigan's second constitution, in 1850, went further in two directions. Immigrants who had declared they intended to become citizens could vote. So could a "civilized male inhabitant of Indian descent," born in the United States and not a member of any tribe, which meant a Native man had to leave his nation to join Michigan's. The same day, voters rejected equal suffrage for Black men by more than two to one.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 05</h4>
+   <div class="q"><label for="q-mi-1">In 1850 an Irish immigrant who was not yet a citizen could vote in Michigan, and a Black man born in Detroit could not. What does that tell you about what Michigan's lawmakers thought made someone part of the political people? Then explain the condition Michigan put on Native men.</label><textarea id="q-mi-1" rows="5" data-q="In 1850 an Irish immigrant who was not yet a citizen could vote in Michigan, and a Black man born in Detroit could not. What does that tell you about what Michigan's lawmakers thought made someone part of the political people? Then explain the condition Michigan put on Native men."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="minority" data-who="Abraham Lincoln, the voters of 1860, the South Carolina secession convention, and Alexander Stephens, vice president of the Confederacy." data-what="The election of 1860 and the Southern decision to leave rather than accept the result." data-when="November 6, 1860, to March 21, 1861" data-where="The whole country, Charleston, Washington and Savannah" data-title="Losing an election">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 06</span><span>1860 to 1861</span><span>The Civil War begins</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Losing an election</h2>
+    <p>In November 1860 Abraham Lincoln won the presidency with less than 40 percent of the popular vote, because four candidates split it. He was not even on the ballot in ten Southern states. He won because he carried nearly every free state, and the free states had most of the electoral votes.</p>
+    <p>Lincoln had promised not to touch slavery where it already existed, only to stop it spreading west. On December 20, South Carolina voted to leave the Union. Six more states followed before Lincoln took office. A political society only works if the side that loses an election accepts the result. In his inaugural address on March 4, 1861, Lincoln said so.</p>
+    <blockquote class="pull">Plainly the central idea of secession is the essence of anarchy. A majority held in restraint by constitutional checks and limitations, and always changing easily with deliberate changes of popular opinions and sentiments, is the only true sovereign of a free people.<small>Abraham Lincoln, First Inaugural Address, March 4, 1861</small></blockquote>
+    <p>Two weeks later, the Confederacy's new vice president, Alexander Stephens, explained what his side's government stood for.</p>
+    <div class="bill left" data-press="set">
+     <span class="top">Alexander Stephens · Savannah, Georgia · March 21, 1861</span>
+     <span class="q" style="margin:0">Our new government is founded upon exactly the opposite idea; its foundations are laid, its corner-stone rests, upon the great truth that the negro is not equal to the white man; that slavery, subordination to the superior race, is his natural and normal condition.</span>
+     <span class="by">The opposite idea: the Declaration's "all men are created equal"</span>
+    </div>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/lincoln-1860.webp" width="734" height="963" alt="Abraham Lincoln, beardless, standing with one hand on a stack of books." loading="lazy"><figcaption><b>Lincoln</b>, photographed by Mathew Brady on February 27, 1860, the day of his Cooper Union speech in New York. Library of Congress, cph 3a09102.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/secession-1860.webp" width="405" height="294" alt="An engraving of a crowd in a city street cheering speakers on the balcony of a hotel." loading="lazy"><figcaption><b>A secession meeting</b> in front of the Mills House, Charleston, November 1860. Library of Congress, cph 3b09845.</figcaption></figure>
+    <figure class="plate" style="max-width:280px"><img src="/storyhub/ush9/who-gets-a-say/assets/stephens-1859.webp" width="567" height="656" alt="A thin young looking man with dark hair and a large bow tie." loading="lazy"><figcaption><b>Alexander Stephens</b>, 1859, then a congressman from Georgia. Library of Congress, LC-DIG-ppmsca-26706.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="e1860Inst">
+   <h4>Instrument 04 · The election of 1860</h4>
+   <p class="how">Switch between the popular vote and the electoral vote.</p>
+   <div class="keys" role="group" aria-label="Which count">
+    <button type="button" class="key" data-e="pop" aria-pressed="true">Popular vote</button>
+    <button type="button" class="key" data-e="ec" aria-pressed="false">Electoral vote</button>
+   </div>
+   <div class="bars" id="e1860"></div>
+   <div class="readout" id="e1860Read" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 06</h4>
+   <div class="q"><label for="q-minority-1">Lincoln said the losing side of an election has to accept the result or free government falls apart. Stephens said the Confederacy was founded on inequality. Explain how secession was a fight over who counted as part of the American political people.</label><textarea id="q-minority-1" rows="5" data-q="Lincoln said the losing side of an election has to accept the result or free government falls apart. Stephens said the Confederacy was founded on inequality. Explain how secession was a fight over who counted as part of the American political people."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="brothers" data-who="About 179,000 Black soldiers in the Union Army and 19,000 in the Navy, Frederick Douglass, Robert Smalls, and the men of the 1st Michigan Colored Infantry." data-what="Black men fight for the Union and claim citizenship by it." data-when="1862 to 1865" data-where="Charleston Harbor, Detroit, Philadelphia and the battlefields of the South" data-title="Come and join us, brothers">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 07</span><span>1862 to 1865</span><span>The Civil War</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Come and join us, brothers</h2>
+    <p>Before dawn on May 13, 1862, Robert Smalls, an enslaved pilot in Charleston, South Carolina, steered a Confederate steamer called the Planter out of the harbor, carrying his wife and children and other enslaved crewmen and their families, and handed it to the Union Navy. He became a celebrity in the North, and later a congressman.</p>
+    <p>After the Emancipation Proclamation in January 1863, the Union began recruiting Black soldiers in large numbers. About 179,000 served in the Army, nearly one in ten Union soldiers, and about 19,000 in the Navy. Frederick Douglass recruited them, and explained what he thought the uniform would mean.</p>
+    <div class="bill left" data-press="set">
+     <span class="top">Frederick Douglass · Philadelphia · July 1863</span>
+     <span class="q" style="margin:0">Once let the black man get upon his person the brass letter, U.S., let him get an eagle on his button, and a musket on his shoulder and bullets in his pocket, there is no power on earth that can deny that he has earned the right to citizenship.</span>
+    </div>
+    <p style="margin-top:22px"><b>Michigan:</b> In 1863 Black men from Detroit, from Michigan towns and from Canada began gathering at Camp Ward in Detroit to form the 1st Michigan Colored Infantry. It became the 102nd U.S. Colored Troops and fought in South Carolina and Florida. Its men could fight for Michigan. Under Michigan's constitution, they could not vote in it.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/come-join-us.webp" width="963" height="772" alt="A recruiting print of a row of Black soldiers in uniform standing at attention beside an officer and a tent under an American flag, titled Come and join us brothers." loading="lazy"><figcaption><b>Come and join us brothers</b>, a recruiting print of the Supervisory Committee for Recruiting Colored Regiments, Philadelphia, about 1863. Library of Congress, cph 3a05783.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/smalls-1862.webp" width="943" height="609" alt="A Harper's Weekly page with an engraved portrait of Robert Smalls beside a picture of the steamer Planter." loading="lazy"><figcaption><b>Robert Smalls and the Planter</b>, Harper's Weekly, June 14, 1862. Library of Congress, cph 3c17998.</figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 07</h4>
+   <div class="q"><label for="q-brothers-1">Douglass argued that a man who fought for the nation had earned citizenship. Do you agree that service should decide who belongs to the political people? Use the 1st Michigan Colored Infantry in your answer.</label><textarea id="q-brothers-1" rows="5" data-q="Douglass argued that a man who fought for the nation had earned citizenship. Do you agree that service should decide who belongs to the political people? Use the 1st Michigan Colored Infantry in your answer."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="enlarged" data-who="Congress, the freedmen who registered to vote in 1867, Senator Hiram Revels of Mississippi and Representative Robert Smalls of South Carolina, among about 2,000 Black officeholders." data-what="Reconstruction brings Black men into Southern politics as voters, delegates, legislators and members of Congress." data-when="1867 to 1877" data-where="The former Confederate states and the Capitol" data-title="The people, enlarged">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 08</span><span>1867 to 1877</span><span>Reconstruction</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>The people, enlarged</h2>
+    <p>The Reconstruction Acts of March 1867 told the former Confederate states they could not return to Congress until they wrote new constitutions with Black men voting. Army officers registered voters across the South. In five states, Black voters were a majority. In state conventions, Black and white delegates sat side by side and wrote the first constitutions in Southern history to create public schools for all children.</p>
+    <p>About 2,000 Black men held office during Reconstruction, from sheriff and justice of the peace to state legislator and lieutenant governor. Sixteen served in Congress. On February 25, 1870, Hiram Revels of Mississippi took his seat in the Senate, the first Black senator, in the seat Jefferson Davis had left to lead the Confederacy. Robert Smalls, the pilot of the Planter, served five terms in the House.</p>
+    <p>No change in American political society before or since was as sudden. Men who had been property in 1860 were writing laws in 1870.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/electioneering-1868.webp" width="601" height="445" alt="An engraving of a Black speaker addressing a crowd of Black men, women and children seated on benches under an open shed." loading="lazy"><figcaption><b>Electioneering at the South</b>, Harper's Weekly, July 25, 1868. Library of Congress, cph 3a29913.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/who-gets-a-say/assets/revels-1870.webp" width="869" height="1024" alt="Hiram Revels, a bearded man in a dark suit, seated beside a small draped table." loading="lazy"><figcaption><b>Hiram Revels</b> of Mississippi, about 1870. Brady-Handy Collection, Library of Congress, LC-DIG-cwpbh-00554.</figcaption></figure>
+   </div>
+  </div>
+  <figure class="plate" style="margin-top:10px"><img src="/storyhub/ush9/who-gets-a-say/assets/congress-1872.webp" width="963" height="680" alt="A group portrait of seven Black men in formal suits, the first Black senator and representatives." loading="lazy"><figcaption><b>The first colored senator and representatives in the 41st and 42nd Congress</b>, Currier and Ives, 1872. The seven men are Hiram Revels, Benjamin Turner, Robert DeLarge, Josiah Walls, Jefferson Long, Joseph Rainey and Robert Elliott. Library of Congress, LC-DIG-ppmsca-17564.</figcaption></figure>
+  <div class="qbox"><h4>Note on Sheet 08</h4>
+   <div class="q"><label for="q-enlarged-1">Reconstruction changed who governed the South faster than any change before it. Describe two changes from this sheet, and explain why the people who had run Southern politics before the war might have seen them as a revolution.</label><textarea id="q-enlarged-1" rows="5" data-q="Reconstruction changed who governed the South faster than any change before it. Describe two changes from this sheet, and explain why the people who had run Southern politics before the war might have seen them as a revolution."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="closes" data-who="The Ku Klux Klan and the White Leagues, Mississippi's Democrats in 1875, and the presidential candidates of 1876, Rutherford B. Hayes and Samuel Tilden." data-what="Violence and a political bargain end Reconstruction and shrink the South's political people again." data-when="1868 to 1877" data-where="The former Confederate states and Washington" data-title="The door closes">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sheet 09</span><span>1868 to 1877</span><span>The end of Reconstruction</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>The door closes</h2>
+   <p>The new political society was attacked from its first day. The Ku Klux Klan and later the White Leagues and Red Shirts beat and killed Black voters and the white Republicans who allied with them. Congress passed the Enforcement Acts of 1870 and 1871, and federal troops broke the first Klan. In 1875 Mississippi's Democrats won back the state by openly driving Black voters from the polls, and the national government did not stop them.</p>
+   <p>The 1876 presidential election between Rutherford B. Hayes and Samuel Tilden ended with disputed returns from three Southern states. In early 1877 the parties settled it. Hayes became president, and federal troops stopped protecting the last Republican state governments in the South. Without that protection, they fell within weeks.</p>
+   <p>Black men in the South did not lose the right to vote in 1877. The amendments still stood. What they lost was the national government's willingness to defend it. Over the next quarter century, Southern states used poll taxes, literacy tests and terror to push most of them back out of the political people. It took until the 1960s to bring them back in.</p>
+  </div>
+  <div class="bill" data-press="set" style="max-width:720px;margin:26px auto 0">
+   <span class="top">Robert Smalls · South Carolina constitutional convention · 1895</span>
+   <span class="q">My race needs no special defense, for the past history of them in this country proves them to be the equal of any people anywhere. All they need is an equal chance in the battle of life.</span>
+   <span class="by">Spoken as the convention wrote Black voters out of South Carolina</span>
+  </div>
+  <div class="qbox"><h4>Note on Sheet 09</h4>
+   <div class="q"><label for="q-closes-1">Black men in the South kept the legal right to vote after 1877 but lost the national government's protection of it. Which mattered more, the law or the protection? Explain with evidence from Sheets 08 and 09.</label><textarea id="q-closes-1" rows="5" data-q="Black men in the South kept the legal right to vote after 1877 but lost the national government's protection of it. Which mattered more, the law or the protection? Explain with evidence from Sheets 08 and 09."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="pollbook" data-who="Ten Americans, each a type of person who lived in these years." data-what="Who could vote, year by year, from 1776 to 1880." data-when="1776 to 1880" data-where="New Jersey, Massachusetts, Pennsylvania, South Carolina, Ohio and Michigan" data-title="The poll book">
+ <div class="wrap">
+  <div class="slug"><span class="no">The poll book</span><span>1776 to 1880</span><span>Ten Americans</span></div>
+  <h2>The poll book</h2>
+  <p class="prose">Ten typical Americans. They are types, not real people, but every rule on their cards is real. Choose a year and watch who is on the rolls. When someone loses the vote, their card breaks apart. When someone wins it, the press comes down. The note under each card gives the rule that decided it.</p>
+  <div class="inst" id="rollInst" style="margin-top:20px">
+   <h4>Instrument 05 · The rolls</h4>
+   <div class="keys" role="group" aria-label="Choose a year" id="rollKeys"></div>
+   <div class="roll" id="roll" aria-live="polite"></div>
+   <p class="tallyline" id="rollTally"></p>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="terms" data-who="Everyone on these sheets." data-what="Key terms, each tied to something you already read." data-when="1776 to 1877" data-where="From Braintree to the Capitol" data-title="Terms">
+ <div class="wrap">
+  <div class="slug"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="terms">
+   <div class="term"><b>Suffrage</b>The right to vote. <i>Every sheet.</i></div>
+   <div class="term"><b>Property qualification</b>A rule that a man had to own land or property worth a set amount to vote. <i>Colonial law, Sheets 01 and 04.</i></div>
+   <div class="term"><b>Republic</b>A government in which voters choose representatives to make decisions for them. <i>Paine, Madison. Sheets 01 and 03.</i></div>
+   <div class="term"><b>Ratification</b>Formal approval. The Constitution needed nine of thirteen state conventions. <i>Sheet 03.</i></div>
+   <div class="term"><b>Federalists and Anti-Federalists</b>Supporters and opponents of the Constitution in 1787 and 1788. <i>Madison and Henry. Sheet 03.</i></div>
+   <div class="term"><b>Jacksonian democracy</b>The spread of voting and party politics to ordinary white men in the 1820s and 1830s. <i>Sheet 04.</i></div>
+   <div class="term"><b>Secession</b>A state's attempt to leave the Union. <i>South Carolina, December 20, 1860. Sheet 06.</i></div>
+   <div class="term"><b>U.S. Colored Troops</b>Black regiments of the Union Army, including the 102nd, formed in Detroit. <i>Sheet 07.</i></div>
+   <div class="term"><b>Reconstruction Acts</b>The 1867 laws that required former Confederate states to let Black men vote. <i>Sheet 08.</i></div>
+   <div class="term"><b>Compromise of 1877</b>The settlement of the 1876 election that ended federal protection of Southern Republican governments. <i>Sheet 09.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="close" data-who="You." data-what="Your argument about how three revolutions changed America's political society." data-when="Now" data-where="Your desk." data-title="Your argument">
+ <div class="wrap">
+  <div class="slug"><span class="no">Last sheet</span><span>Your argument</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Who moved the line?</h2>
+   <p>The Revolution announced that government rested on the consent of the governed. The Constitution built a republic and left the question of who could vote to the states, which widened it for white men and narrowed it for almost everyone else. The Civil War and Reconstruction, for about ten years, drew the line wider than it had ever been. Every change on these sheets had a person behind it: Abigail Adams writing a letter, Patrick Henry on a convention floor, the delegates in Detroit, Robert Smalls at the wheel of the Planter.</p>
+  </div>
+  <div class="qbox"><h4>Final note</h4>
+   <div class="q"><label for="q-close-1">Of the three turning points, the American Revolution, the writing of the Constitution, and the Civil War with Reconstruction, which changed who belonged to America's political society the most? Make an argument. Use evidence from at least three sheets, name at least two people who shaped the change, and explain one way the change was limited.</label><textarea id="q-close-1" rows="7" data-q="Of the three turning points, the American Revolution, the writing of the Constitution, and the Civil War with Reconstruction, which changed who belonged to America's political society the most? Make an argument. Use evidence from at least three sheets, name at least two people who shaped the change, and explain one way the change was limited."></textarea><small>About 200 words</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;border:0;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Thomas Paine, Common Sense (Philadelphia, 1776). Abigail Adams to John Adams, March 31, 1776, and John Adams to Abigail Adams, April 14, 1776, Adams Family Papers, Massachusetts Historical Society. John Adams to James Sullivan, May 26, 1776, Founders Online.</li>
+   <li>New Jersey Constitution of 1776 and the election law of 1807. Alexander Keyssar, The Right to Vote (2000), for colonial property qualifications and state suffrage changes, 1807 to 1855.</li>
+   <li>James Madison, Federalist No. 10. Patrick Henry, Virginia ratifying convention, June 4, 1788, in Elliot's Debates. State convention votes from the National Archives and the Documentary History of the Ratification of the Constitution.</li>
+   <li>Presidential turnout estimates, 1824 to 1840, from the U.S. Elections Project and Keyssar. New York Constitution of 1821. Connecticut Constitution of 1818. Pennsylvania Constitution of 1838.</li>
+   <li>Constitution of Michigan, 1835, Article II, and Constitution of 1850, Article VII, Michigan Legislature historical documents. Michigan Manual for the 1850 suffrage vote.</li>
+   <li>1860 election returns, National Archives and the Office of the Clerk. Lincoln, First Inaugural Address. Alexander Stephens, Cornerstone Speech, Savannah Republican, March 1861.</li>
+   <li>Frederick Douglass, speech at a recruiting meeting, Philadelphia, July 1863. National Archives on Black soldiers in the Civil War. Michigan in the War (1882) and the Michigan History Center on the 1st Michigan Colored Infantry.</li>
+   <li>Eric Foner, Reconstruction (1988) and Freedom's Lawmakers (1993), for Black officeholders. U.S. House History, Art and Archives, for Black members of Congress, Hiram Revels and Robert Smalls.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress Prints and Photographs Division, all with no known restrictions on publication: Common Sense (cph 3a13073), the federal pillars (cph 3a45780), the President's levee (ppmsca-50970), Stevens T. Mason (det 4a31291), Lincoln at Cooper Union (cph 3a09102), the Charleston secession meeting (cph 3b09845), Alexander Stephens (ppmsca-26706), Come and join us brothers (cph 3a05783), Robert Smalls and the Planter (cph 3c17998), Electioneering at the South (cph 3a29913), Hiram Revels (cwpbh-00554) and the first Black senator and representatives (ppmsca-17564).</li>
+  </ul>
+  <p>Michigan standard F1.2, how the Revolution, the Constitution and the Civil War changed American political society. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ------------------------------------------------ cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ================================================================
+   HTML-in-canvas: the press.
+   Every broadside ([data-press]) is real HTML. Where the browser
+   supports HTML-in-canvas, it moves inside a <canvas> and the canvas
+   sets it like wood type: the first time it scrolls into view, the
+   sheet arrives as blocks of type that drop into the forme column by
+   column, then the platen comes down with a thump of ink. The poll
+   book uses the same press: a card that loses the vote breaks into
+   pieces that fall off the page, and a card that wins it is struck
+   onto the sheet with a splash of ink. The text stays real text.
+   Elsewhere, or with #flat in the address, the page is plain HTML.
+   ================================================================ */
+var HIC=(function(){
+  if(/[#&]flat\b/.test(location.hash))return null;
+  try{
+    var cp=HTMLCanvasElement.prototype,c2=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;
+    if(!c2)return null;
+    var draw='drawElementImage' in c2?'drawElementImage':('drawElement' in c2?'drawElement':null);
+    var paint='requestPaint' in cp||'onpaint' in cp;
+    var c=document.createElement('canvas');c.setAttribute('content','drawable');
+    var markup=c.content==='drawable'||('layoutSubtree' in cp);
+    return draw&&paint&&markup?{draw:draw}:null;
+  }catch(e){return null}
+})();
+var presses=[];
+function rnd(i){var x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+function ease(t){return 1-Math.pow(1-t,3)}
+function Press(el,opt){
+  opt=opt||{};
+  var self=this,home=el.parentNode;
+  var cv=document.createElement('canvas');cv.className='press';
+  cv.setAttribute('content','drawable');cv.setAttribute('layoutsubtree','');
+  var ctx=cv.getContext('2d');
+  if(!ctx||typeof ctx[HIC.draw]!=='function')throw new Error('no 2d draw');
+  var box=document.createElement('div');box.className='pressbox';
+  home.insertBefore(box,el);box.appendChild(cv);cv.appendChild(el);el.setAttribute('drawable','');
+  var W=1,H=1,dpr=1,painted=0,dead=false,visible=false;
+  var set=opt.set&&!reduce?{t0:0,started:false,done:false}:{done:true};
+  var buf=document.createElement('canvas'),bctx=buf.getContext('2d');
+  self.el=el;self.cv=cv;self.frags=[];self.slams=[];self.dirty=true;
+  function size(){
+    if(dead)return;
+    W=Math.max(1,cv.clientWidth);el.style.width=W+'px';
+    H=Math.max(1,el.offsetHeight);cv.style.height=H+'px';
+    dpr=Math.min(2,window.devicePixelRatio||1);
+    var pw=Math.round(W*dpr),ph=Math.round(H*dpr);
+    if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}
+    self.dirty=true;ask();
+  }
+  function ask(){if(!dead&&cv.requestPaint)try{cv.requestPaint()}catch(e){}}
+  self.ask=ask;self.size=size;
+  if('ResizeObserver' in window){var ro=new ResizeObserver(size);ro.observe(cv);ro.observe(el)}else addEventListener('resize',size);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible){if(!set.done&&!set.started){set.started=true;set.t0=performance.now()}ask()}},{threshold:.25}).observe(cv);else visible=true;
+  function piece(sx,sy,sw,sh,x,y,rot,sc,alpha){ // draw one block of the sheet, moved
+    ctx.save();ctx.globalAlpha=alpha;ctx.translate(x+sw/2,y+sh/2);ctx.rotate(rot);ctx.scale(sc,sc);
+    ctx.beginPath();ctx.rect(-sw/2,-sh/2,sw,sh);ctx.clip();ctx[HIC.draw](el,-sx-sw/2,-sy-sh/2);ctx.restore();
+  }
+  self.snapshot=function(){buf.width=cv.width;buf.height=cv.height;bctx.clearRect(0,0,buf.width,buf.height);bctx.drawImage(cv,0,0)};
+  // break a rectangle of the sheet (as it looked before) into falling pieces
+  self.shatter=function(r){
+    if(reduce)return;
+    var cols=5,rows=4,tw=r.w/cols,th=r.h/rows,n=0;
+    for(var i=0;i<cols;i++)for(var j=0;j<rows;j++){n++;
+      self.frags.push({sx:r.x+i*tw,sy:r.y+j*th,w:tw,h:th,x:r.x+i*tw,y:r.y+j*th,vx:(i-cols/2+.5)*(.6+rnd(n+r.x)*1.2),vy:-2-rnd(n*3+r.y)*3,vr:(rnd(n*7)-.5)*.25,rot:0,life:0})}
+    ask();
+  };
+  self.slam=function(r){if(reduce)return;self.slams.push({r:r,t0:performance.now()});ask()};
+  cv.onpaint=function(){
+    if(dead)return;
+    try{
+      var t=performance.now();
+      ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+      if(!set.done){
+        // setting type: blocks drop into place, column by column
+        var e=set.started?(t-set.t0)/1000:0,bs=Math.max(36,Math.min(64,W/9)),cols=Math.ceil(W/bs),rows=Math.ceil(H/bs),all=true;
+        for(var i=0;i<cols;i++)for(var j=0;j<rows;j++){
+          var k=i*rows+j,delay=i*.05+(rows-1-j)*.035+rnd(k)*.12,p=Math.min(1,Math.max(0,(e-delay)/.42));
+          if(p<1)all=false;if(p<=0)continue;
+          var q=ease(p),drop=(1-q)*(H*.55+bs*2),rot=(1-q)*(rnd(k+9)-.5)*.5;
+          piece(i*bs,j*bs,Math.min(bs,W-i*bs),Math.min(bs,H-j*bs),i*bs,j*bs-drop,rot,1,Math.min(1,p*2));
+        }
+        if(all){set.done=true;set.hit=t}
+      }else{
+        ctx[HIC.draw](el,0,0);
+      }
+      if(set.hit&&t-set.hit<420){ // the platen comes down
+        var k2=(t-set.hit)/420,s2=1+.012*Math.sin(k2*Math.PI);
+        ctx.save();ctx.globalCompositeOperation='multiply';ctx.fillStyle='rgba(60,40,10,'+(.18*(1-k2))+')';ctx.fillRect(0,0,W,H);ctx.restore();
+        cv.style.transform='scale('+s2.toFixed(4)+')';if(k2>=.99)cv.style.transform='';
+      }
+      // a card struck onto the sheet
+      self.slams=self.slams.filter(function(s){
+        var k=(t-s.t0)/520;if(k>=1)return false;var r=s.r,q=ease(Math.min(1,k*1.6)),sc=1.35-.35*q;
+        ctx.save();ctx.fillStyle='#e8dcbf';ctx.fillRect(r.x-2,r.y-2,r.w+4,r.h+4);ctx.restore();
+        ctx.save();ctx.shadowColor='rgba(27,26,23,'+(.5*(1-q))+')';ctx.shadowBlur=24*(1-q);ctx.shadowOffsetY=12*(1-q);
+        piece(r.x,r.y,r.w,r.h,r.x,r.y,(1-q)*-.06,sc,Math.min(1,k*3));ctx.restore();
+        if(k>.3){var sp=(k-.3)/.7;ctx.save();ctx.fillStyle='rgba(61,107,69,'+(.5*(1-sp))+')';
+          for(var d=0;d<14;d++){var a=d/14*Math.PI*2+rnd(d+r.x)*.4,dist=(r.w*.5+8)*(.9+sp*.6),cx=r.x+r.w/2+Math.cos(a)*dist,cy=r.y+r.h/2+Math.sin(a)*dist*(r.h/r.w);ctx.beginPath();ctx.arc(cx,cy,2+rnd(d*5)*4*(1-sp),0,Math.PI*2);ctx.fill()}
+          ctx.restore()}
+        return true;
+      });
+      // pieces of a card that lost the vote, falling off the sheet
+      self.frags=self.frags.filter(function(f){
+        f.life++;f.vy+=.55;f.x+=f.vx;f.y+=f.vy;f.rot+=f.vr;if(f.y>H+80||f.life>120)return false;
+        ctx.save();ctx.globalAlpha=Math.max(0,1-f.life/90);ctx.translate(f.x+f.w/2,f.y+f.h/2);ctx.rotate(f.rot);
+        ctx.shadowColor='rgba(27,26,23,.35)';ctx.shadowBlur=6;ctx.shadowOffsetY=3;
+        ctx.drawImage(buf,f.sx*dpr,f.sy*dpr,f.w*dpr,f.h*dpr,-f.w/2,-f.h/2,f.w,f.h);ctx.restore();return true;
+      });
+      ctx.globalAlpha=.003;ctx[HIC.draw](el,0,0);ctx.globalAlpha=1; // keep the hit area where the sheet is drawn
+      painted++;self.dirty=false;
+    }catch(err){self.undo(err)}
+  };
+  self.busy=function(){return !set.done||self.frags.length||self.slams.length||(set.hit&&performance.now()-set.hit<500)||self.dirty};
+  self.loop=function(){if(!dead&&visible&&self.busy())ask()};
+  self.undo=function(err){
+    if(dead)return;dead=true;
+    try{if(err)console.info('[who gets a say] plain page for this sheet:',err&&err.message||err)}catch(e){}
+    el.removeAttribute('drawable');el.style.width='';home.insertBefore(el,box);box.remove();
+  };
+  size();
+  setTimeout(function(){if(!painted)self.undo('no paint event')},3500);
+}
+function pressFor(el){for(var i=0;i<presses.length;i++)if(presses[i].el===el)return presses[i];return null}
+if(HIC){
+  $$('[data-press]').forEach(function(el){try{presses.push(new Press(el,{set:el.getAttribute('data-press')==='set'}))}catch(e){}});
+  (function tick(){presses.forEach(function(p){p.loop()});requestAnimationFrame(tick)})();
+  document.documentElement.classList.add('pressed');
+}
+
+/* ------------------------------------------------ Instrument 01: was Adams right? */
+(function(){
+  var C=[{q:'"Women will demand a vote."',a:'1920',opts:['1830','1870','1920'],w:'<b>1920.</b> The Nineteenth Amendment. Some states and territories, starting with Wyoming in 1869, let women vote earlier. Nationally it took 144 years after Abigail\'s letter.'},
+         {q:'"Lads from twelve to twenty-one will think their rights not enough attended to."',a:'1971',opts:['1868','1920','1971'],w:'<b>1971.</b> The Twenty-sixth Amendment lowered the voting age to 18 during the Vietnam War, when 18 year olds could be drafted but not vote.'},
+         {q:'"Every man who has not a farthing will demand an equal voice."',a:'1850s',opts:['1790s','1850s','1920'],w:'<b>By the 1850s</b>, for white men. Almost every state had dropped its property requirement. Poll taxes kept many poor voters out in the South until the Twenty-fourth Amendment in 1964.'}];
+  var box=$('#claims'),read=$('#adamsRead'),done=0,got=0;
+  C.forEach(function(c){
+    var d=document.createElement('div');d.className='claim';
+    d.innerHTML='<p>'+c.q+'</p><div class="keys" role="group" aria-label="When did this group win the vote?">'+c.opts.map(function(o){return '<button type="button" class="key" data-o="'+o+'" aria-pressed="false">'+o+'</button>'}).join('')+'</div><div class="ans">'+c.w+'</div>';
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){if(d.classList.contains('done'))return;press(d,b);var ok=b.getAttribute('data-o')===c.a;d.classList.add('done',ok?'right':'wrong');done++;if(ok)got++;
+      read.innerHTML=done<3?('You have guessed '+done+' of 3.'):('<b>'+got+' of 3.</b> Adams was right about all three. Every group he named eventually demanded the vote and won it. He also feared it would "confound and destroy all distinctions." Decide for yourself whether it did.')})});
+    box.appendChild(d);
+  });
+})();
+
+/* ------------------------------------------------ Instrument 02: raise the pillars */
+(function(){
+  var S=[['Delaware','Dec 7, 1787',30,0],['Pennsylvania','Dec 12, 1787',46,23],['New Jersey','Dec 18, 1787',38,0],['Georgia','Jan 2, 1788',26,0],['Connecticut','Jan 9, 1788',128,40],['Massachusetts','Feb 6, 1788',187,168],['Maryland','Apr 28, 1788',63,11],['South Carolina','May 23, 1788',149,73],['New Hampshire','Jun 21, 1788',57,47],['Virginia','Jun 25, 1788',89,79],['New York','Jul 26, 1788',30,27],['North Carolina','Nov 21, 1789',194,77],['Rhode Island','May 29, 1790',34,32]];
+  var row=$('#pillars'),names=$('#pnames'),read=$('#pillarRead'),timer=null,els=[];
+  var AB={Delaware:'DE',Pennsylvania:'PA','New Jersey':'NJ',Georgia:'GA',Connecticut:'CT',Massachusetts:'MA',Maryland:'MD','South Carolina':'SC','New Hampshire':'NH',Virginia:'VA','New York':'NY','North Carolina':'NC','Rhode Island':'RI'};
+  S.forEach(function(s){var share=s[2]/(s[2]+s[3]),p=document.createElement('div');p.className='pillar off'+(share<.6?' close':'');
+    p.innerHTML='<div class="shaft" style="height:'+(share*100).toFixed(0)+'%"></div>';row.appendChild(p);els.push(p);
+    var n=document.createElement('span');n.textContent=AB[s[0]]+(s[0]==='New Hampshire'?' · 9th':'');names.appendChild(n)});
+  function say(i){var s=S[i],m=s[2]-s[3];read.innerHTML='<b>'+s[0]+'</b>, '+s[1]+': '+s[2]+' to '+s[3]+(s[3]===0?', unanimous.':(m<12?', a margin of only '+m+'.':'.'))+(i===8?' <b>The ninth state. The Constitution is adopted.</b>':'')+(i===9?' Virginia, the largest state, ratifies over Patrick Henry, 89 to 79.':'')+(i===10?' New York, by three votes, after Hamilton, Madison and Jay\'s Federalist essays.':'')+(i===12?' Rhode Island, last, by two votes, after Congress threatened to treat it as a foreign country.':'')}
+  $('#ratify').addEventListener('click',function(){clearInterval(timer);this.setAttribute('aria-pressed','true');var i=0;els.forEach(function(p){p.classList.add('off')});
+    function step(){if(i>=S.length){clearInterval(timer);return}els[i].classList.remove('off');say(i);i++}
+    if(reduce){for(var k=0;k<S.length;k++){els[k].classList.remove('off')}say(12);read.innerHTML+=' Massachusetts (187 to 168), Virginia (89 to 79), New York (30 to 27) and Rhode Island (34 to 32) were all close.'}else{step();timer=setInterval(step,900)}});
+  $('#unratify').addEventListener('click',function(){clearInterval(timer);$('#ratify').setAttribute('aria-pressed','false');els.forEach(function(p){p.classList.add('off')});read.textContent='Delaware went first, on December 7, 1787.'});
+})();
+
+/* ------------------------------------------------ Instrument 03: wider and narrower */
+(function(){
+  var box=$('#turnInst'),body=$('#turnBody'),read=$('#turnRead');
+  var T=[['1824',26.9],['1828',57.6],['1832',55.4],['1836',57.8],['1840',80.2]];
+  var L=[['1807','New Jersey','"Free, white, male citizen" only.'],['1818','Connecticut','New constitution limits the vote to white men.'],['1821','New York','Property rule dropped for white men, raised to $250 for Black men.'],['1838','Pennsylvania','New constitution adds the word "white."']];
+  function wider(){body.innerHTML='<div class="bars">'+T.map(function(t){return '<div class="brow"><span>'+t[0]+'</span><div class="btrack"><div class="bfill" style="width:0%" data-w="'+t[1]+'">'+t[1]+'%</div></div></div>'}).join('')+'</div>';
+    requestAnimationFrame(function(){requestAnimationFrame(function(){$$('.bfill',body).forEach(function(f){f.style.width=f.getAttribute('data-w')+'%'})})});
+    read.innerHTML='Turnout of eligible voters in presidential elections rose from about <b>27 percent in 1824</b> to <b>80 percent in 1840</b>. More men could vote, and parties worked hard to bring them to the polls.'}
+  function narrower(){body.innerHTML='<ul class="lost">'+L.map(function(l){return '<li><b>'+l[0]+'</b>'+l[1]+'. '+l[2]+'</li>'}).join('')+'</ul>';
+    read.innerHTML='While the circle widened for white men, it narrowed for free Black men. By 1855 only Maine, New Hampshire, Vermont, Massachusetts and Rhode Island let Black men vote on equal terms.'}
+  $$('.key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);(b.getAttribute('data-t')==='wider'?wider:narrower)()})});
+  wider();
+})();
+
+/* ------------------------------------------------ Instrument 04: 1860 */
+(function(){
+  var box=$('#e1860Inst'),bars=$('#e1860'),read=$('#e1860Read');
+  var C=[['Lincoln','Republican',1865908,180,''],['Douglas','Northern Democrat',1380202,12,'gold'],['Breckinridge','Southern Democrat',848019,72,'red'],['Bell','Constitutional Union',590901,39,'gray']];
+  function show(k){var tot=k==='pop'?C.reduce(function(a,c){return a+c[2]},0):303;
+    bars.innerHTML=C.map(function(c){var v=k==='pop'?c[2]:c[3],p=v/tot*100;return '<div class="brow"><span>'+c[0]+'</span><div class="btrack"><div class="bfill '+c[4]+'" style="width:'+p.toFixed(1)+'%">'+(k==='pop'?p.toFixed(1)+'%':v)+'</div></div></div>'}).join('');
+    read.innerHTML=k==='pop'?'Lincoln won <b>39.8 percent</b> of the popular vote, '+fmt(1865908)+' votes, almost all of them in the free states.':'Lincoln won <b>180 of 303</b> electoral votes, a clear majority, without a single electoral vote from a slave state.'}
+  $$('.key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);show(b.getAttribute('data-e'))})});
+  show('pop');
+})();
+
+/* ------------------------------------------------ Instrument 05: the poll book */
+(function(){
+  var Y=['1776','1800','1830','1855','1868','1872','1880'];
+  var P=[
+   {n:'Virginia planter',d:'White, owns 600 acres and 30 enslaved people.',s:'vvvvvvv',w:['Owns land','Owns land','Owns land','White man over 21','White man over 21','White man over 21','White man over 21']},
+   {n:'Boston shoemaker',d:'White, rents his shop, owns no land.',s:'nnvvvvv',w:['No property','Massachusetts requires property','Massachusetts drops property for taxpayers, 1821','White man over 21','White man over 21','White man over 21','White man over 21']},
+   {n:'New Jersey widow',d:'White, owns her late husband\'s farm.',s:'vvnnnnn',w:['"All inhabitants ... worth fifty pounds"','Still voting','New Jersey: "white, male" since 1807','Women cannot vote','New Jersey law. The Fourteenth Amendment puts the word male in the Constitution','Women cannot vote','Women cannot vote until 1920']},
+   {n:'Pennsylvania farmer',d:'A free Black man who pays his taxes.',s:'vvvnnvv',w:['Taxpaying freeman','Taxpaying freeman','Taxpaying freeman','Pennsylvania adds "white," 1838','Pennsylvania still says white','Fifteenth Amendment, 1870','Fifteenth Amendment']},
+   {n:'South Carolina field hand',d:'Born enslaved on a rice plantation.',s:'nnnnvvr',w:['Enslaved','Enslaved','Enslaved','Enslaved','Reconstruction Acts, 1867','Fifteenth Amendment','Legally yes. Red Shirt violence after 1876']},
+   {n:'Ohio farm boy',d:'White, 19, a Union veteran by 1868.',s:'nnnnnnn',w:['Under 21','Under 21','Under 21','Under 21','Under 21, even after fighting','Under 21','Voting age is 21 until 1971']},
+   {n:'Irish laborer, Michigan',d:'Came to Detroit in 1848. Not yet a citizen.',s:'nnnvvvv',w:['No Michigan yet','No Michigan yet','Michigan is a territory','1850 constitution: declared he will become a citizen','Declarant','Declarant','Declarant']},
+   {n:'Ojibwe man, Michigan',d:'Lives in a Michigan town, not as a tribal member.',s:'nnnvvvv',w:['No Michigan yet','No Michigan yet','Michigan is a territory','1850: "civilized" and not in a tribe','1850 rule','1850 rule','1850 rule']},
+   {n:'Detroit barber',d:'A free Black man born in Michigan.',s:'nnnnnvv',w:['No Michigan yet','No Michigan yet','Michigan is a territory','Michigan: white men only','Michigan voters reject him, April 1868','Fifteenth Amendment, and Michigan\'s 1870 vote','Fifteenth Amendment']},
+   {n:'Battle Creek teacher',d:'A white woman who owns her house.',s:'nnnnnnn',w:['No Michigan yet','No Michigan yet','Women cannot vote','Women cannot vote','Women cannot vote','Turned away at the polls, like Sojourner Truth','Women cannot vote until 1920']}
+  ];
+  var SL={v:'Votes',n:'No vote',r:'At risk'};
+  var keys=$('#rollKeys'),roll=$('#roll'),tally=$('#rollTally'),yi=-1,cards=[];
+  roll.innerHTML='<div class="yr"><b id="rollYear">1776</b><span id="rollNote">On the rolls</span></div>';
+  P.forEach(function(p){var d=document.createElement('div');d.className='voter';d.innerHTML='<h5>'+p.n+'</h5><p>'+p.d+'</p><span class="stamp"></span><span class="why"></span>';roll.appendChild(d);cards.push(d)});
+  var NOTE={'1776':'The Revolution begins','1800':'After the Constitution','1830':'Jacksonian democracy','1855':'Michigan\'s 1850 rules','1868':'Reconstruction','1872':'After the Fifteenth Amendment','1880':'After Reconstruction'};
+  var pr=null;
+  function setYear(i,first){
+    if(i===yi)return;
+    var old=cards.map(function(c){return c.className}),before=yi;
+    if(!pr&&HIC)pr=pressFor(roll);
+    if(pr&&!first){pr.snapshot()}
+    yi=i;$('#rollYear').textContent=Y[i];$('#rollNote').textContent=NOTE[Y[i]];
+    var v=0,r=0;
+    P.forEach(function(p,k){var st=p.s.charAt(i),c=cards[k];c.className='voter '+st;$('.stamp',c).textContent=SL[st];$('.why',c).textContent=p.w[i];if(st==='v')v++;if(st==='r')r++;
+      if(!first&&old[k]!==c.className){
+        var rect={x:c.offsetLeft,y:c.offsetTop,w:c.offsetWidth,h:c.offsetHeight},was=old[k].split(' ')[1];
+        if(pr){if(st==='n'&&was!=='n')pr.shatter(rect);else if(st==='v'||st==='r')pr.slam(rect)}
+        else{c.classList.add('flip')}
+      }});
+    if(pr){pr.dirty=true;pr.ask()}
+    tally.textContent=Y[i]+': '+v+' of 10 on the rolls'+(r?', '+r+' at risk':'')+'.';
+  }
+  Y.forEach(function(y,i){var b=document.createElement('button');b.type='button';b.className='key';b.textContent=y;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){press(keys,b);setYear(i)});keys.appendChild(b)});
+  press(keys,$$('.key',keys)[0]);setYear(0,true);
+  roll.setAttribute('data-press','roll');
+  if(HIC){try{presses.push(new Press(roll,{set:false}))}catch(e){}}
+  cards.forEach(function(c){c.addEventListener('animationend',function(){c.classList.remove('flip')})});
+})();
+
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
