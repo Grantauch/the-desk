@@ -2059,6 +2059,30 @@
     window.addEventListener('desk-save:reset', stop);
     window.__deskSave.readAloud = { stop: stop };
     refresh();
+
+    /* Keep the bar clear of a hub's own fixed bars in the bottom left corner, the way the save chip does on the right. */
+    function lift() {
+      var top = innerHeight;
+      var points = [[24, innerHeight - 22], [120, innerHeight - 22], [220, innerHeight - 22], [24, innerHeight - 52], [220, innerHeight - 52]];
+      points.forEach(function (p) {
+        (document.elementsFromPoint(p[0], p[1]) || []).forEach(function (el) {
+          if (el === h || el === document.body || el === document.documentElement || el.id === 'desk-save-chip' || el.id === 'desk-save-panel') return;
+          for (var n = el; n && n !== document.body; n = n.parentElement) {
+            var pos = getComputedStyle(n).position;
+            if (pos === 'fixed' || pos === 'sticky') {
+              var r = n.getBoundingClientRect();
+              if (r.height < innerHeight * 0.5 && r.top > innerHeight * 0.4) top = Math.min(top, r.top);
+              break;
+            }
+          }
+        });
+      });
+      var value = Math.round(Math.max(14, innerHeight - top + 10)) + 'px';
+      if (h.style.getPropertyValue('--ds-lift') !== value) h.style.setProperty('--ds-lift', value);
+    }
+    lift();
+    setInterval(lift, 1500);
+    addEventListener('resize', lift);
   }
 
   function buildReaderUi() {
