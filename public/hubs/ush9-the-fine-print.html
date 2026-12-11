@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Fine Print | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on Jim Crow, the Dawes Act and the boarding schools, 1887 to 1915: the laws that never named race or land theft, and the people who read the fine print and fought back.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1e9d6;--paper2:#e8dec5;--card:#f8f3e6;--rule:#cdbf9f;--ink:#1f1a17;--soft:#574c40;--faint:#6f6354;
+  --red:#9b2316;--red2:#7a1a10;--teal:#23615c;--teal2:#2f7f7a;--rose:#b3536f;--brass:#8a6420;--brass2:#c39a4a;
+  --serif:'Libre Caslon Text',Georgia,serif;--disp:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--type:'Courier Prime','Courier New',monospace;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.08rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  repeating-linear-gradient(0deg,rgba(35,97,92,.07) 0 1px,transparent 1px 34px),
+  linear-gradient(90deg,transparent 0 calc(50% - 560px),rgba(155,35,22,.10) calc(50% - 560px) calc(50% - 559px),transparent calc(50% - 559px)),
+  radial-gradient(ellipse at 50% 0,rgba(255,255,255,.5),transparent 60%)}
+main{position:relative;z-index:2}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.sc{font-variant:small-caps;letter-spacing:.04em}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:8vh 0 6vh}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.kick{font:400 .84rem/1.4 var(--type);letter-spacing:.08em;color:var(--soft);text-transform:uppercase;margin-bottom:18px}
+h1{font:400 clamp(3.4rem,9.5vw,7.6rem)/.88 var(--disp);margin:0 0 20px;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--red)}
+h1 .sub{display:block;font:400 .2em/1.35 var(--type);letter-spacing:.06em;color:var(--soft);margin-top:20px}
+.lede{font-size:clamp(1.06rem,1.5vw,1.22rem);max-width:34em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.toc a{font:400 .8rem/1 var(--type);color:var(--ink);text-decoration:none;border:1px solid var(--rule);padding:9px 11px;background:var(--card)}
+.toc a:hover{border-color:var(--red);color:var(--red)}
+
+/* the statute and its loupe */
+.statbox{background:var(--card);border:1px solid var(--rule);box-shadow:0 18px 40px rgba(60,40,20,.18);padding:14px}
+.statbox .lab{font:700 .72rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 4px}
+.statbox .how{font:400 .9rem/1.45 var(--serif);color:var(--soft);margin:0 0 10px}
+.stage{position:relative;width:100%}
+.stage canvas.hic{display:block;width:100%;cursor:none;touch-action:pan-y}
+.statute{position:relative;box-sizing:border-box;width:100%;background:var(--card);color:var(--ink);font:400 10.5px/1.5 var(--serif);padding:14px 16px 18px;text-align:justify;hyphens:auto}
+.statute h4{font:700 9px/1.3 var(--type);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:0 0 2px}
+.statute .art{font:400 15px/1.2 var(--disp);text-align:center;margin:0 0 8px}
+.statute p{margin:0 0 7px}
+.statute .sec{font-variant:small-caps;font-weight:700}
+.statute .src{font:400 8px/1.35 var(--type);color:var(--soft);text-align:left;margin-top:10px}
+.statute.notes mark{background:rgba(155,35,22,.16);color:var(--ink);box-shadow:0 1px 0 var(--red)}
+.statute .anc{position:relative;white-space:nowrap}
+.statute .nt{position:absolute;left:0;top:calc(100% + 2px);z-index:2;width:12em;white-space:normal;font:700 6.2px/1.35 var(--type);color:#fff;background:var(--red);padding:3px 5px;text-align:left;hyphens:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.statute .nt.r{left:auto;right:0}
+.statute.plain mark{background:none;color:inherit}
+.statute.plain .nt,.statute.notes .nt{visibility:hidden}
+.statute.notes .nt.on,.stage:not(.live) .statute.notes .nt{visibility:visible}
+.stage:not(.live) .statute.plain{display:none}
+.stage:not(.live) .statute.notes{font-size:14px}
+.stage:not(.live) .statute.notes h4{font-size:11px}.stage:not(.live) .statute.notes .art{font-size:20px}.stage:not(.live) .statute.notes .src{font-size:11px}
+.stage:not(.live) .statute .anc{white-space:normal}
+.stage:not(.live) .statute.notes .nt{position:static;display:block;width:auto;font-size:12px;margin:4px 0 2px}
+.stops{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 8px}
+.readout{font:400 1rem/1.55 var(--serif);min-height:4.6em;margin:0}
+.readout b{font-family:var(--type)}
+
+/* sections */
+section.clause{padding:clamp(64px,10vh,116px) 0 clamp(36px,6vh,70px);position:relative}
+.slug{display:flex;flex-wrap:wrap;gap:4px 18px;font:400 .8rem/1.3 var(--type);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:9px 0;margin-bottom:28px}
+.slug .no{color:var(--red);font-weight:700}
+h2{font:400 clamp(2.2rem,5vw,3.7rem)/1.02 var(--disp);margin:0 0 22px}
+h3{font:700 1.3rem/1.2 var(--serif);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:26px}
+blockquote{margin:24px 0;padding:2px 0 2px 22px;border-left:3px solid var(--red);font:400 1.16rem/1.6 var(--serif);font-style:italic}
+blockquote.t{border-left-color:var(--teal)}
+blockquote cite{display:block;font:400 .76rem/1.45 var(--type);font-style:normal;letter-spacing:.04em;color:var(--soft);margin-top:8px;text-transform:uppercase}
+.note{font:400 .95rem/1.55 var(--serif);border:1px dashed var(--red);padding:12px 14px;background:rgba(155,35,22,.05)}
+
+/* plates */
+figure{margin:0}
+.plate{background:var(--card);border:1px solid var(--rule);padding:10px 10px 8px;box-shadow:0 10px 24px rgba(60,40,20,.14)}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .9rem/1.45 var(--serif);color:var(--ink);padding:10px 2px 2px}
+.plate figcaption small{display:block;font:400 .72rem/1.4 var(--type);color:var(--faint);margin-top:5px}
+.plate.sm{max-width:340px}
+.plate.wide{margin-top:30px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+/* instruments */
+.desk{background:var(--card);border:1px solid var(--rule);border-top:4px double var(--ink);padding:clamp(18px,3vw,28px);margin:30px 0 0}
+.desk .lab{font:700 .74rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.desk .how{font:400 .96rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:400 .84rem/1.2 var(--type);background:var(--paper);color:var(--ink);border:1px solid #9d8f72;padding:9px 12px;cursor:pointer;border-radius:2px;text-align:left}
+.key:hover{border-color:var(--red)}
+.key[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* two courts */
+.courts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.court{background:var(--card);border:1px solid var(--rule);padding:16px 18px}
+.court h4{margin:0 0 4px;font:700 .74rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase}
+.court.mi h4{color:var(--teal)}.court.us h4{color:var(--red)}
+.court .yr{font:400 2.1rem/1 var(--disp);margin:2px 0 8px}
+.court p{font-size:.98rem;line-height:1.55;margin:0 0 .6em}
+.court q{font-style:italic}
+
+/* registrar */
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:16px}
+.apps .key{min-height:4.2em;font-size:.8rem}
+.who{font:400 1rem/1.5 var(--serif);margin:0 0 12px;padding:10px 12px;background:var(--paper2);border-left:3px solid var(--ink)}
+.doors{display:grid;gap:8px;margin:0 0 14px}
+.door{display:grid;grid-template-columns:9.5em 5.5em minmax(0,1fr);gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px dotted var(--rule);font-size:.95rem;line-height:1.45}
+.door b{font:700 .78rem/1.3 var(--type);text-transform:uppercase;letter-spacing:.06em}
+.door .st{font:700 .78rem/1 var(--type);text-transform:uppercase;padding:5px 6px;text-align:center;border:1px solid}
+.st.yes{color:var(--teal);border-color:var(--teal)}.st.no{color:var(--red);border-color:var(--red)}.st.maybe{color:var(--brass);border-color:var(--brass)}.st.na{color:var(--faint);border-color:var(--rule)}
+.verdict{font:400 1.02rem/1.55 var(--serif);padding:12px 14px;background:var(--ink);color:var(--paper)}
+.verdict b{font-family:var(--type);color:#f0c98a}
+
+/* tally ledger */
+.tally{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px 14px;align-items:start;margin-top:8px}
+.tally .yr{font:700 .9rem/1.3 var(--type);padding-top:4px}
+.tally .row{display:flex;flex-wrap:wrap;gap:4px 7px;min-height:26px;align-items:center}
+.tg{position:relative;display:inline-flex;gap:3px;height:22px;padding:0 1px}
+.tg i{display:block;width:2px;height:22px;background:var(--ink)}
+.tg.w i{background:var(--teal)}
+.tg.five::after{content:"";position:absolute;left:-3px;right:-3px;top:50%;height:2px;background:var(--ink);transform:rotate(-28deg)}
+.tg.w.five::after{background:var(--teal)}
+.tally .cnt{font:400 .78rem/1.2 var(--type);color:var(--soft);margin-left:6px}
+.desk .tally+.readout{margin-top:14px}
+.tally .lbl{grid-column:1/-1;font:700 .72rem/1.2 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);border-top:1px solid var(--rule);padding-top:8px;margin-top:4px}
+.gone{opacity:.25;text-decoration:line-through}
+
+/* sorter */
+.slips{display:flex;flex-direction:column;gap:12px}
+.slip{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--rule);padding:12px 14px}
+.slip blockquote{margin:0;border:0;padding:0;font-size:1.02rem}
+.slip .pick{display:flex;gap:6px}
+.slip .why:empty{display:none}
+.slip .why{grid-column:1/-1;font:400 .92rem/1.5 var(--serif);color:var(--soft)}
+.slip .why b{font-family:var(--type)}
+.slip .why b.ok{color:var(--teal)}.slip .why b.no{color:var(--red)}
+.score{font:700 .9rem/1.4 var(--type);color:var(--red);margin-top:14px}
+
+/* allotment */
+.allot{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:start}
+.plat{position:relative;width:100%}
+.plat canvas.hic{display:block;width:100%}
+.deed,.sale{box-sizing:border-box;width:100%;aspect-ratio:6/5;overflow:hidden;position:relative}
+.deed{background:#f6efdc;color:var(--ink);border:1px solid var(--rule);padding:4.2% 5%;font:400 max(6.5px,1.85cqw)/1.5 var(--serif);
+  background-image:linear-gradient(rgba(35,97,92,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(35,97,92,.35) 1px,transparent 1px);background-size:calc(100%/12) calc(100%/10);background-position:-1px -1px}
+.deed .dh{font:400 max(5.5px,1.5cqw)/1.3 var(--type);letter-spacing:.16em;text-transform:uppercase;text-align:center;margin:0}
+.deed .dt{font:400 max(10px,3.15cqw)/1.15 var(--disp);text-align:center;margin:4px 0 10px}
+.deed p{margin:0 0 6px;background:rgba(246,239,220,.86);padding:0 2px}
+.deed .ds{font:400 max(5.5px,1.4cqw)/1.3 var(--type);color:var(--soft);position:absolute;left:5%;right:5%;bottom:3.5%;background:rgba(246,239,220,.9)}
+.sale{background:#ece6da;color:#111;border:1px solid #b9b0a0;padding:3.5% 4%;font:700 1.7cqw/1.2 var(--type);text-align:center;flex-direction:column;justify-content:space-between}
+.sale .h{font:900 6.2cqw/1 Impact,'Arial Narrow',sans-serif;letter-spacing:.01em;margin:0 0 .8cqw;border-bottom:2px solid #111;padding-bottom:.8cqw}
+.sale .sl{display:flex;justify-content:space-between;font:700 2.5cqw/1.15 Impact,'Arial Narrow',sans-serif;margin:.7cqw 0}
+.sale .h2{font:900 4.6cqw/1 Georgia,serif;margin:1.1cqw 0 .4cqw}
+.sale .tb{display:grid;grid-template-columns:1fr 1fr;gap:0 1.8cqw;text-align:left;font:400 2cqw/1.45 Georgia,serif;margin:1.1cqw 0;border-top:1px solid #111;border-bottom:1px solid #111;padding:.5cqw 0}
+.sale .tb span{display:flex;justify-content:space-between;gap:.6cqw}
+.sale .sm2{font:700 2.1cqw/1.25 Georgia,serif;margin:.7cqw 0}
+.sale .sig{display:flex;justify-content:space-between;font:700 2.2cqw/1.2 Georgia,serif;margin-top:1.4cqw}
+.plat{container-type:inline-size}
+.plat .sale{display:none}
+.plat.live .sale{display:flex}
+.grid120{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin:12px 0}
+.grid120 i{display:block;aspect-ratio:1;background:#d8ccb0;border:1px solid #bfb08e}
+.grid120 i.a{background:var(--teal2);border-color:var(--teal)}
+.grid120 i.s{background:transparent;border:1px dashed var(--red)}
+.plat.live+.grid120{display:none}
+.ctrl{display:grid;grid-template-columns:auto 1fr auto;gap:10px 14px;align-items:center;margin-bottom:12px}
+.ctrl label{font:400 .86rem/1.3 var(--type);color:var(--soft)}
+.ctrl input{accent-color:var(--teal)}
+.ctrl output{font:700 1rem/1 var(--type);min-width:4em;text-align:right}
+.big{font:400 1.02rem/1.55 var(--serif);min-height:6em;background:var(--paper2);border-left:3px solid var(--teal);padding:12px 14px}
+.big b{font-family:var(--type)}
+
+/* questions */
+.qbox{background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--red);padding:clamp(18px,3vw,30px);margin:34px 0 0;box-shadow:0 12px 28px rgba(60,40,20,.12)}
+.qbox h4{font:700 .78rem/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.q label{display:block;font:700 1.02rem/1.5 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.6 var(--serif);padding:12px;border:1px solid #a99a79;background:#fffdf6;color:var(--ink);resize:vertical;min-height:7.5em;
+  background-image:repeating-linear-gradient(0deg,transparent 0 calc(1.6em - 1px),rgba(35,97,92,.18) calc(1.6em - 1px) 1.6em);background-attachment:local;background-position:0 12px}
+.q small{display:block;font:400 .74rem/1.3 var(--type);color:var(--soft);margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.term{background:var(--card);border:1px solid var(--rule);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:400 1.35rem/1.1 var(--disp);margin-bottom:6px}
+.term i{display:block;font:400 .76rem/1.4 var(--type);font-style:normal;color:var(--soft);margin-top:8px}
+
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:26px}
+.tl div{border-top:3px solid var(--rule);padding-top:8px;font:400 .82rem/1.4 var(--type);color:var(--soft)}
+.tl div b{display:block;color:var(--ink);font-weight:700;margin-bottom:2px}
+.tl div.hot{border-top-color:var(--red)}.tl div.mi{border-top-color:var(--teal)}
+
+footer{padding:60px 0 120px;border-top:2px solid var(--ink);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:700 .8rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(241,233,214,.98) 62%,rgba(241,233,214,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:400 .8rem/1 var(--type);letter-spacing:.06em;text-transform:uppercase;background:var(--card);color:var(--ink);border:1px solid #9d8f72;padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.castnow{font:400 .78rem/1.2 var(--type);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--ink);color:var(--paper);padding:16px 18px;font:400 1rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.castpanel b{display:block;font:700 .74rem/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:#f0c98a;margin-bottom:8px}
+
+@media (max-width:860px){
+  .hero .wrap,.cols,.cols.flip,.allot{grid-template-columns:1fr}
+  .courts{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .slip{grid-template-columns:1fr}
+  .door{grid-template-columns:1fr auto;gap:4px 10px}
+  .door span:last-child{grid-column:1/-1}
+  .ctrl{grid-template-columns:1fr auto}
+  .ctrl input{grid-column:1/-1;order:3}
+}
+@media (max-width:520px){.pair{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#plessy">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="The Fine Print" data-who="Black Americans in the South, Native nations in the West and in Michigan, the lawmakers who wrote the rules and the people who fought them." data-what="Laws that kept Black Americans from voting and from equal treatment, and laws that took Native land and Native children, almost always without saying so out loud." data-when="1887 to 1915" data-where="Louisiana, Tennessee, Alabama, Pennsylvania, the Dakotas, and Detroit, Isabella County and Mount Pleasant in Michigan.">
+ <div class="wrap">
+  <div>
+   <p class="kick">U.S. History 9 · Unit 2 · Michigan 6.1.4</p>
+   <h1>the fine <em>print</em><span class="sub">Jim Crow, the Dawes Act and the people who read the rules, 1887 to 1915</span></h1>
+   <p class="lede">Most of the laws in this lesson never said what they were for. A voting law asked a man to read. A land law promised every Native family a farm. A school promised children an education. Each one hid its purpose in the fine print. This is the story of those laws, of what they did to people in the South, the West and Michigan, and of the people who read the fine print and fought back.</p>
+   <nav class="toc" aria-label="Clauses in this lesson">
+    <a href="#plessy">01 Separate</a><a href="#detroit">02 Detroit</a><a href="#ballot">03 The ballot</a><a href="#wells">04 Ida B. Wells</a><a href="#answers">05 Two answers</a><a href="#allot">06 Allotment</a><a href="#isabella">07 Isabella</a><a href="#schools">08 The schools</a><a href="#mtpleasant">09 Mount Pleasant</a><a href="#fight">10 Fighting back</a>
+   </nav>
+  </div>
+  <div class="statbox" id="statbox">
+   <p class="lab">Instrument · Read the fine print</p>
+   <p class="how" id="loupeHow">This is how Louisiana decided who could vote after 1898. Move the glass over the page, or choose a clause, to read what each rule really did.</p>
+   <div class="stage" id="loupeStage">
+    <div class="statute plain" id="statPlain" aria-hidden="true">
+     <h4>Constitution of the State of Louisiana · 1898</h4>
+     <p class="art">Article 197 · Article 198</p>
+     <p><span class="sec">Poll tax.</span> Every male citizen between twenty one and sixty years shall pay a tax of <mark data-stop="tax"><span class="anc">one dollar a year<span class="nt">Two years of paper receipts. Many sharecroppers were paid in store credit, not cash. Lose a receipt, lose your vote.</span></span>, and before he votes he shall show the receipts for the two years before the election</mark>. The tax shall go to the public schools.</p>
+     <p><span class="sec">Sec. 3.</span> The applicant for registration "<mark data-stop="test"><span class="anc">shall be able<span class="nt">Who grades the form? The registrar, a white official, with no written standard.</span></span> to read and write," and shall prove it by filling out his application in his own hand, before the registration officer and without help</mark>, in the English language or his mother tongue.</p>
+     <p><span class="sec">Sec. 4.</span> If he cannot read and write, he may register if he <mark data-stop="property"><span class="anc">owns property<span class="nt">A side door for landowners who could not read. Landless men could not use it.</span></span> in this State assessed at not less than three hundred dollars</mark>, and has paid the taxes on it.</p>
+     <p><span class="sec">Sec. 5.</span> No man shall be denied registration for want of reading, writing or property <mark data-stop="grand">if he was entitled to vote in any State on or before <span class="anc">January 1, 1867<span class="nt">No Black man in Louisiana could vote on this date. That was the point.</span></span>, or is the son or grandson of such a man</mark>, provided he registers <mark data-stop="clock">before <span class="anc">September 1, 1898<span class="nt">A window of about three and a half months. Then it shut.</span></span></mark>. After that day the door is closed.</p>
+     <p class="src">Shortened from Article 197, sections 3 to 5, and Article 198. Words in quotation marks are the constitution's own.</p>
+    </div>
+    <div class="statute notes" id="statNotes">
+     <h4>Constitution of the State of Louisiana · 1898</h4>
+     <p class="art">Article 197 · Article 198</p>
+     <p><span class="sec">Poll tax.</span> Every male citizen between twenty one and sixty years shall pay a tax of <mark data-stop="tax"><span class="anc">one dollar a year<span class="nt">Two years of paper receipts. Many sharecroppers were paid in store credit, not cash. Lose a receipt, lose your vote.</span></span>, and before he votes he shall show the receipts for the two years before the election</mark>. The tax shall go to the public schools.</p>
+     <p><span class="sec">Sec. 3.</span> The applicant for registration "<mark data-stop="test"><span class="anc">shall be able<span class="nt">Who grades the form? The registrar, a white official, with no written standard.</span></span> to read and write," and shall prove it by filling out his application in his own hand, before the registration officer and without help</mark>, in the English language or his mother tongue.</p>
+     <p><span class="sec">Sec. 4.</span> If he cannot read and write, he may register if he <mark data-stop="property"><span class="anc">owns property<span class="nt">A side door for landowners who could not read. Landless men could not use it.</span></span> in this State assessed at not less than three hundred dollars</mark>, and has paid the taxes on it.</p>
+     <p><span class="sec">Sec. 5.</span> No man shall be denied registration for want of reading, writing or property <mark data-stop="grand">if he was entitled to vote in any State on or before <span class="anc">January 1, 1867<span class="nt">No Black man in Louisiana could vote on this date. That was the point.</span></span>, or is the son or grandson of such a man</mark>, provided he registers <mark data-stop="clock">before <span class="anc">September 1, 1898<span class="nt">A window of about three and a half months. Then it shut.</span></span></mark>. After that day the door is closed.</p>
+     <p class="src">Shortened from Article 197, sections 3 to 5, and Article 198. Words in quotation marks are the constitution's own.</p>
+    </div>
+   </div>
+   <div class="stops keys" role="group" aria-label="Choose a clause">
+    <button type="button" class="key" data-go="tax" aria-pressed="false">The tax</button>
+    <button type="button" class="key" data-go="test" aria-pressed="false">The test</button>
+    <button type="button" class="key" data-go="property" aria-pressed="false">The property</button>
+    <button type="button" class="key" data-go="grand" aria-pressed="false">The grandfather</button>
+    <button type="button" class="key" data-go="clock" aria-pressed="false">The deadline</button>
+   </div>
+   <p class="readout" id="loupeOut" aria-live="polite">Not one word of this article mentions race. Choose a clause to see how it worked.</p>
+  </div>
+ </div>
+</header>
+
+<section class="clause" id="plessy" data-who="Homer Plessy, a New Orleans shoemaker, the Citizens' Committee that planned his arrest, and the Justices of the United States Supreme Court, including John Marshall Harlan." data-what="A test of Louisiana's law requiring separate railroad cars for white and Black passengers, and the Supreme Court decision that made 'separate but equal' the law of the land." data-when="1890 to 1896" data-where="New Orleans, Louisiana, and the Supreme Court in Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 01</span><span>New Orleans, Louisiana</span><span>1892 to 1896</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Equal but separate</h2>
+    <p>In 1890 Louisiana passed the Separate Car Act. Every railroad in the state had to provide "equal but separate accommodations for the white, and colored races." A group of Black and Creole citizens in New Orleans, the Comité des Citoyens, decided to test it in court.</p>
+    <p>On June 7, 1892, Homer Plessy, a 30 year old shoemaker, bought a first class ticket and sat down in the car for white passengers on the East Louisiana Railroad. Plessy was seven eighths white and one eighth Black, and under Louisiana law that made him Black. The committee had arranged for a detective to arrest him. That was the plan. They wanted a case.</p>
+    <p>Four years later, on May 18, 1896, the Supreme Court ruled against Plessy, 7 to 1. Justice Henry Billings Brown wrote that separating the races did not mark Black Americans as inferior. If they felt that it did, he wrote, it was</p>
+    <blockquote>"solely because the colored race chooses to put that construction upon it."<cite>Justice Henry Billings Brown, Plessy v. Ferguson, majority opinion, 1896</cite></blockquote>
+    <p>One justice disagreed. John Marshall Harlan of Kentucky had owned enslaved people before the Civil War. He wrote that everyone knew what the law was for.</p>
+    <blockquote class="t">"Our Constitution is color-blind, and neither knows nor tolerates classes among citizens.… The thin disguise of 'equal' accommodations for passengers in railroad coaches will not mislead any one, nor atone for the wrong this day done."<cite>Justice John Marshall Harlan, dissent, Plessy v. Ferguson, 1896</cite></blockquote>
+    <p>"Separate but equal" became the law of the land. Southern states and cities passed laws separating schools, streetcars, waiting rooms, hospitals, parks and cemeteries. People called them Jim Crow laws, after a mocking stage character white performers played in blackface. The separate places were almost never equal.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/the-fine-print/assets/harlan-1907.webp" width="414" height="569" alt="Justice John Marshall Harlan, an older man in judicial robes, seated before shelves of law books." loading="lazy"><figcaption>Justice John Marshall Harlan around 1907. His dissent in Plessy was ignored for 58 years. In 1954 the Court quoted the same idea when it struck down school segregation.<small>Library of Congress, Prints and Photographs Division, LC-USZ62-88501</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-plessy-1">Justice Brown said separation only looked like a badge of inferiority if Black Americans chose to see it that way. Justice Harlan called "equal" a thin disguise. Which justice read the law's purpose more honestly? Use one detail about how Jim Crow laws worked.</label><textarea id="q-plessy-1" rows="5" data-q="Justice Brown said separation only looked like a badge of inferiority if Black Americans chose to see it that way. Justice Harlan called &quot;equal&quot; a thin disguise. Which justice read the law's purpose more honestly? Use one detail about how Jim Crow laws worked."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="detroit" data-who="William W. Ferguson, a Black Detroit businessman, Edward Gies, the restaurant's owner, Ferguson's lawyer D. Augustus Straker, and the Justices of the Michigan Supreme Court." data-what="A lawsuit over a restaurant that told a Black customer to move to a separate side of the room, and the Michigan ruling that said no." data-when="August 1889 to 1890" data-where="A hotel restaurant in Detroit, and the Michigan Supreme Court in Lansing.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 02</span><span>Detroit, Michigan</span><span>1889 to 1890</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>No separation in public places</h2>
+   <p>Six years before Plessy, a Michigan court answered the same question the other way.</p>
+   <p>In August 1889, William W. Ferguson, a Black printer and businessman in Detroit, sat down to eat in the restaurant of a Detroit hotel owned by Edward Gies. He was not served. He was told that Black customers ate on the saloon side of the room, not with the white diners. He refused to move, and then he sued.</p>
+   <p>He lost in the Wayne County court. His lawyer, D. Augustus Straker, took the case to the Michigan Supreme Court. Michigan had passed a civil rights law in 1885 that promised equal treatment in restaurants, inns and theaters. In 1890 the court ruled for Ferguson without a single dissent. Justice Allen Morse wrote that</p>
+   <blockquote class="t">"there can be no separation in public places between people on account of their color alone."<cite>Justice Allen B. Morse, Ferguson v. Gies, Michigan Supreme Court, 1890</cite></blockquote>
+   <p>Ferguson went on to become a lawyer. In 1892 Detroit voters elected him to the Michigan House of Representatives, its first Black member. Michigan law did not end discrimination in the state, as later lessons will show. But on paper, Michigan and the Supreme Court had read the same question and come to opposite answers.</p>
+  </div>
+  <div class="courts" role="group" aria-label="Two courts, one question">
+   <div class="court mi"><h4>Michigan Supreme Court</h4><p class="yr">1890</p><p><b>The case:</b> a restaurant in Detroit tells a Black customer to sit on a separate side.</p><p><b>The ruling:</b> for Ferguson, unanimous.</p><p><b>The reasoning:</b> <q>there can be no separation in public places between people on account of their color alone.</q></p></div>
+   <div class="court us"><h4>United States Supreme Court</h4><p class="yr">1896</p><p><b>The case:</b> a railroad in Louisiana tells a Black passenger to sit in a separate car.</p><p><b>The ruling:</b> against Plessy, 7 to 1.</p><p><b>The reasoning:</b> separation stamps no "badge of inferiority" unless the colored race "chooses to put that construction upon it."</p></div>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-detroit-1">The Michigan court and the Supreme Court looked at almost the same situation and came to opposite answers. Why did it matter so much that Plessy was decided by the national court and not a state court? Explain what the ruling made possible in the South.</label><textarea id="q-detroit-1" rows="5" data-q="The Michigan court and the Supreme Court looked at almost the same situation and came to opposite answers. Why did it matter so much that Plessy was decided by the national court and not a state court? Explain what the ruling made possible in the South."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="ballot" data-who="Black voters in Louisiana and across the South, poor white voters, the parish registrars who decided who passed, and George H. White of North Carolina, the last Black member of Congress for 28 years." data-what="New state constitutions that took the vote from Black men using taxes, tests and dates instead of the word race." data-when="1890 to 1901" data-where="Mississippi, Louisiana, North Carolina and the rest of the former Confederacy.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 03</span><span>Baton Rouge and New Orleans</span><span>1898</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Read and write</h2>
+    <p>The Fifteenth Amendment of 1870 says no state can deny the vote "on account of race, color, or previous condition of servitude." So Southern lawmakers who wanted Black men off the voting rolls wrote laws that never mentioned race. Mississippi went first, in 1890, with a poll tax and a test that let the registrar decide whether a man could "understand" the state constitution. In 1898 the Supreme Court said Mississippi's plan was legal because it applied to everyone.</p>
+    <p>Louisiana held its own convention that same year. The clauses you read in the glass at the top of this page came out of it. In his closing address, the convention's president, Ernest Kruttschnitt, said he did not care whether the new test was "more or less ridiculous or not." What mattered, he asked, was this:</p>
+    <blockquote>"Doesn't it let the white man vote, and doesn't it stop the negro from voting…"<cite>Ernest B. Kruttschnitt, closing address, Louisiana Constitutional Convention, May 1898</cite></blockquote>
+    <p>The ledger shows what happened next. Every tally mark is 1,000 registered voters.</p>
+    <p>Poor white men lost their votes too, at first. But within two years most white men were back on the rolls. Black men never came back. In 1922 Louisiana counted 598 Black voters in the whole state.</p>
+    <p>North Carolina passed its own literacy test in 1900. George Henry White, a Black congressman from the eastern part of the state, knew he could not be reelected. On January 29, 1901, he gave his last speech in the House and called it the Black man's temporary farewell to Congress:</p>
+    <blockquote>"Phoenix-like he will rise up some day and come again."<cite>Representative George H. White of North Carolina, House of Representatives, January 29, 1901</cite></blockquote>
+    <p>No Black American sat in Congress again until 1929.</p>
+   </div>
+   <div class="desk" style="margin-top:0">
+    <p class="lab">Instrument · The ledger</p>
+    <p class="how">Registered voters in Louisiana. Each tally mark is 1,000 men. Choose a year.</p>
+    <div class="keys" role="group" aria-label="Choose a year">
+     <button type="button" class="key" data-y="1897" aria-pressed="true">1897</button>
+     <button type="button" class="key" data-y="1898" aria-pressed="false">1898</button>
+     <button type="button" class="key" data-y="1900" aria-pressed="false">1900</button>
+     <button type="button" class="key" data-y="1922" aria-pressed="false">1922</button>
+    </div>
+    <div class="tally" id="tally" aria-hidden="true"></div>
+    <p class="readout" id="tallyOut" aria-live="polite"></p>
+    <p class="how" style="font-size:.82rem;margin:0">Louisiana registration figures as reported in the state's records and gathered by 64 Parishes, the Louisiana Endowment for the Humanities. The 1922 count was reported for Black voters only.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The registrar's desk</p>
+   <p class="how">Six men walk up to a parish registrar in Louisiana in 1898. They are invented, but each one is the kind of man the convention had in mind. Choose one and follow him through each clause.</p>
+   <div class="apps keys" role="group" aria-label="Choose an applicant">
+    <button type="button" class="key" data-a="teacher" aria-pressed="true">A Black schoolteacher in New Orleans</button>
+    <button type="button" class="key" data-a="crop" aria-pressed="false">A Black sharecropper</button>
+    <button type="button" class="key" data-a="vet" aria-pressed="false">A Black Union Army veteran with a farm</button>
+    <button type="button" class="key" data-a="planter" aria-pressed="false">A white farmer who cannot read</button>
+    <button type="button" class="key" data-a="clerk" aria-pressed="false">A white clerk born in Italy</button>
+    <button type="button" class="key" data-a="poor" aria-pressed="false">A white sharecropper who cannot read</button>
+   </div>
+   <p class="who" id="appWho"></p>
+   <div class="doors" id="doors"></div>
+   <p class="verdict" id="appOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-ballot-1">Not one of Louisiana's voting rules mentions race. Explain how two of the clauses worked together to keep Black men from voting, and use a number from the ledger to show the result.</label><textarea id="q-ballot-1" rows="5" data-q="Not one of Louisiana's voting rules mentions race. Explain how two of the clauses worked together to keep Black men from voting, and use a number from the ledger to show the result."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="wells" data-who="Ida B. Wells, a journalist and newspaper owner in Memphis, and Thomas Moss, Calvin McDowell and Will Stewart, three Black grocers killed by a white mob." data-what="Lynching, the murder of people by mobs without any trial, and the investigation Wells began after her friends were killed." data-when="March 1892 to 1895" data-where="Memphis, Tennessee, then New York, Chicago and Britain.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 04</span><span>Memphis, Tennessee</span><span>1892</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/wells-1891.webp" width="739" height="963" alt="An engraved portrait of Ida B. Wells, a young woman with her hair pinned up and a lace collar." loading="lazy"><figcaption>Ida B. Wells, from an engraving printed in 1891, the year before she began her investigation.<small>Library of Congress, Rare Book and Special Collections, LC-USZ62-107756</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>Southern horrors</h2>
+    <p>Ida B. Wells was born into slavery in Mississippi in 1862. By 1892 she was a part owner and editor of a Black newspaper in Memphis called the Free Speech.</p>
+    <p>Her friend Thomas Moss ran a store called the People's Grocery with Calvin McDowell and Will Stewart. It took customers from a white grocer across the street. In March 1892 the store was attacked, the three men defended it, and they were jailed. On March 9 a mob took them out of the jail and shot them. Moss's last words were reported in the Black press:</p>
+    <blockquote>"Tell my people to go West, there is no justice for them here."<cite>Thomas Moss, March 9, 1892, as Ida B. Wells reported it</cite></blockquote>
+    <p>Thousands of Black residents left Memphis. Wells began to investigate every lynching she could. White newspapers usually claimed the victims were criminals. Wells used those same newspapers, and the facts they printed, to show that many victims had been accused of nothing, or killed for succeeding in business, or for standing up for themselves. When she wrote this in May 1892, a mob destroyed the Free Speech office. She was in New York at the time and was warned not to come home.</p>
+    <p>She kept writing. Southern Horrors came out in 1892 and The Red Record in 1895. She lectured across the North and in Britain. Researchers at the Tuskegee Institute later counted 4,743 people lynched in the United States between 1882 and 1968. At least 3,446 of them were Black.</p>
+    <blockquote class="t">"The way to right wrongs is to turn the light of truth upon them."<cite>Ida B. Wells, "Lynch Law in All Its Phases," speech in Boston, February 1893</cite></blockquote>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-wells-1">Ida B. Wells used white newspapers' own reports as her evidence. Why was that a powerful choice? What did it make harder for her critics to say?</label><textarea id="q-wells-1" rows="5" data-q="Ida B. Wells used white newspapers' own reports as her evidence. Why was that a powerful choice? What did it make harder for her critics to say?"></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="answers" data-who="Booker T. Washington, head of the Tuskegee Institute in Alabama, and W. E. B. Du Bois, a Harvard trained historian, with the Niagara Movement and the founders of the NAACP." data-what="Two answers to Jim Crow: build skills and wealth first and accept separation for now, or demand full rights now." data-when="1895 to 1909" data-where="Atlanta, Georgia; Tuskegee, Alabama; Atlanta University; Niagara Falls and New York.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 05</span><span>Atlanta and New York</span><span>1895 to 1909</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Two answers</h2>
+    <p>Booker T. Washington had been born enslaved in Virginia. In 1881 he founded the Tuskegee Institute in Alabama, a school that trained Black students as teachers, farmers and tradesmen. On September 18, 1895, he spoke to a mostly white crowd at the Cotton States Exposition in Atlanta. He told Black Southerners to stay in the South, learn trades and build wealth, and to stop pressing for social equality for now. In return he asked white Southerners for jobs and fairness. White newspapers loved the speech. Critics called it the Atlanta Compromise.</p>
+    <p>W. E. B. Du Bois grew up free in Massachusetts and in 1895 became the first Black American to earn a doctorate from Harvard. In 1903 he published The Souls of Black Folk. One chapter took Washington on directly. Du Bois said Black Americans would never be safe while they had no vote, no civil rights and no chance at higher education.</p>
+    <p>In 1905 Du Bois and other Black leaders met near Niagara Falls and started the Niagara Movement to demand full equality. In 1909 many of them joined white reformers to found the National Association for the Advancement of Colored People, the NAACP. Ida B. Wells was one of its founders. Du Bois edited its magazine, The Crisis.</p>
+    <p>Both men wanted Black Americans to rise. They disagreed about how, and about what to ask for first.</p>
+   </div>
+   <div class="stack">
+    <div class="pair">
+     <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/washington-1910.webp" width="680" height="942" alt="Booker T. Washington in a dark suit and bow tie, looking past the camera." loading="lazy"><figcaption>Booker T. Washington, about 1910.<small>Library of Congress, George Grantham Bain Collection, LC-DIG-ggbain-20374</small></figcaption></figure>
+     <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/du-bois-1904.webp" width="341" height="430" alt="W. E. B. Du Bois in profile, with a trimmed beard and a high collar." loading="lazy"><figcaption>W. E. B. Du Bois, 1904, the year after The Souls of Black Folk.<small>Library of Congress, J. E. Purdy photograph, LC-DIG-ds-17860</small></figcaption></figure>
+    </div>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Whose words?</p>
+   <p class="how">Each slip is a real line from Washington or Du Bois. Decide who said it, then read what gave it away.</p>
+   <div class="slips" id="slips"></div>
+   <p class="score" id="slipScore" aria-live="polite"></p>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-answers-1">Washington asked Black Southerners to build skills and wealth before demanding equal rights. Du Bois said they needed the vote and civil rights first. Look back at Clause 03. Which strategy do the Louisiana voting numbers support, and why?</label><textarea id="q-answers-1" rows="5" data-q="Washington asked Black Southerners to build skills and wealth before demanding equal rights. Du Bois said they needed the vote and civil rights first. Look back at Clause 03. Which strategy do the Louisiana voting numbers support, and why?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="allot" data-who="Senator Henry Dawes of Massachusetts, Senator Henry Teller of Colorado, Native nations across the West, and the white settlers who bought their land." data-what="The Dawes Act, which broke reservations into family farms and sold the rest, and the loss of most Native land that followed." data-when="1887 to 1934" data-where="Reservations across the West, especially the Dakotas, Oklahoma and the Plains.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 06</span><span>Washington, D.C.</span><span>February 8, 1887</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>No selfishness</h2>
+    <p>By the 1880s most Native nations in the West had been forced onto reservations. Many reformers in the East believed the next step was to make Native people into American farmers. The problem, as they saw it, was that reservation land belonged to a whole nation in common, not to one family. Senator Henry Dawes of Massachusetts visited the Cherokee Nation and admitted that it had no paupers and no debt, and that it had built its own capitol, schools and hospitals. Then he named what he thought was wrong with it:</p>
+    <blockquote>"There is no selfishness, which is at the bottom of civilization."<cite>Senator Henry L. Dawes, Lake Mohonk Conference of Friends of the Indian, 1885</cite></blockquote>
+    <p>The General Allotment Act of 1887, called the Dawes Act, cut reservations into private plots. Each head of a family received 160 acres. Children received 40. The government held each plot in trust for 25 years, and an allottee who took his land became a citizen. Then came the fine print. Whatever land was left over after every person had a plot was called surplus, and the government could buy it from the tribe and sell it to white settlers.</p>
+    <p>Senator Henry Teller of Colorado voted against an earlier version of the bill. He told the Senate in 1881 that he wanted his warning on the record:</p>
+    <blockquote class="t">"When thirty or forty years shall have passed and these Indians shall have parted with their title, they will curse the hand that was raised professedly in their defense to secure this kind of legislation."<cite>Senator Henry M. Teller, United States Senate, January 1881</cite></blockquote>
+    <p>He was right on the numbers. In 1887 Native nations held about 138 million acres. By 1934, when Congress ended allotment, they held about 48 million. About 90 million acres, close to two thirds, had passed out of Native hands, as surplus sales, as plots sold after the trust ended, and as plots lost to taxes and debt. By 1911 the Interior Department was advertising Indian land for sale across the country.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/the-fine-print/assets/dawes-1891.webp" width="681" height="952" alt="Senator Henry L. Dawes, an older man with a white beard, in a dark suit and bow tie." loading="lazy"><figcaption>Senator Henry L. Dawes, 1891. He believed allotment would protect Native people from losing everything.<small>Library of Congress, C. M. Bell Studio Collection, LC-DIG-bellcm-04134</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/land-for-sale-1911.webp" width="1000" height="1262" alt="A 1911 government poster headed Indian Land for Sale, with a portrait of a Native elder in the center and a table of acres and prices by state." loading="lazy"><figcaption>Indian Land for Sale, a 1911 poster from the Department of the Interior, signed by the Secretary of the Interior and the Commissioner of Indian Affairs. Its table lists the allotted land the government sold in 1910.<small>Library of Congress, Rare Book and Special Collections, Broadside portfolio 240 no. 24</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Divide the reservation</p>
+   <p class="how">This reservation is 120 square miles, 76,800 acres. Each family here is a father, a mother and three children, so the Dawes Act gives it 280 acres: 160 for the head of the family and 40 for each child. Wives received nothing until 1891. Set the number of families, then watch what becomes surplus.</p>
+   <div class="allot">
+    <div>
+     <div class="plat" id="plat">
+      <div class="deed" id="deed">
+       <p class="dh">Forty Ninth Congress of the United States · Chapter 119</p>
+       <p class="dt">An Act to provide for the allotment of lands in severalty to Indians on the various reservations</p>
+       <p><b>Sec. 1.</b> The President may cause any reservation to be surveyed and allotted, "To each head of a family, one-quarter of a section; To each single person over eighteen years of age, one-eighth of a section; To each orphan child under eighteen years of age, one-eighth of a section."</p>
+       <p><b>Sec. 5.</b> The United States shall hold each allotment in trust for twenty five years. Lands not allotted may be purchased from the tribe, and held for actual settlers.</p>
+       <p><b>Sec. 6.</b> Every Indian who receives an allotment, or who adopts "the habits of civilized life," is declared a citizen of the United States.</p>
+       <p class="ds">Approved February 8, 1887. Sections shortened. Words in quotation marks are the Act's own. Each square of this plat is one square mile, 640 acres.</p>
+      </div>
+      <div class="sale" id="sale" aria-hidden="true">
+       <p class="h">INDIAN LAND FOR SALE</p>
+       <p class="sl"><span>GET A HOME OF YOUR OWN</span><span>PERFECT TITLE</span></p>
+       <p class="sl"><span>EASY PAYMENTS</span><span>POSSESSION WITHIN THIRTY DAYS</span></p>
+       <p class="h2">FINE LANDS IN THE WEST</p>
+       <p class="sm2">In 1910 the Department of the Interior sold under sealed bids allotted Indian land as follows:</p>
+       <div class="tb"><span>Colorado <b>5,211.21 · $7.27</b></span><span>Oklahoma <b>34,664.00 · $19.14</b></span><span>Idaho <b>17,013.00 · $24.85</b></span><span>Oregon <b>1,020.00 · $15.43</b></span><span>Kansas <b>1,684.50 · $33.45</b></span><span>South Dakota <b>120,445.00 · $16.53</b></span><span>Montana <b>11,034.00 · $9.86</b></span><span>Washington <b>4,879.00 · $41.37</b></span><span>Nebraska <b>5,641.00 · $36.65</b></span><span>Wisconsin <b>1,069.00 · $17.00</b></span><span>North Dakota <b>22,610.70 · $9.93</b></span><span>Wyoming <b>865.00 · $20.64</b></span></div>
+       <p class="sm2">For the year 1911 it is estimated that 350,000 acres will be offered for sale.</p>
+       <p class="sig"><span>WALTER L. FISHER</span><span>ROBERT G. VALENTINE</span></p>
+      </div>
+     </div>
+     <div class="grid120" id="grid120" aria-hidden="true"></div>
+    </div>
+    <div>
+     <div class="ctrl"><label for="fam">Families</label><input type="range" id="fam" min="0" max="270" step="10" value="120" data-desk-skip><output id="famOut" for="fam">120</output></div>
+     <div class="keys" role="group" aria-label="Or see the whole country">
+      <button type="button" class="key" data-n="1887" aria-pressed="false">All Native land, 1887</button>
+      <button type="button" class="key" data-n="1934" aria-pressed="false">All Native land, 1934</button>
+     </div>
+     <p class="big" id="allotOut" aria-live="polite"></p>
+     <p class="how" style="font-size:.82rem;margin:0">The family and the reservation are invented to show the rule. The 1887 and 1934 totals are the government's figures, about 138 million and 48 million acres. The table under the plat is copied from the 1911 poster: acres sold in 1910 and the average price per acre. That year the government sold about 226,000 acres, more than half of them in South Dakota.</p>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-allot-1">Use the instrument. Even when every family on the reservation received its plot, much of the land was left over. Explain how the word "surplus" turned a law that gave land to Native families into a law that took land from Native nations.</label><textarea id="q-allot-1" rows="5" data-q="Use the instrument. Even when every family on the reservation received its plot, much of the land was left over. Explain how the word &quot;surplus&quot; turned a law that gave land to Native families into a law that took land from Native nations."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="isabella" data-who="The Saginaw, Swan Creek and Black River bands of Ojibwe, today the Saginaw Chippewa Indian Tribe, and the land buyers and lumber companies of central Michigan." data-what="A Michigan reservation that was divided into family plots thirty years before the Dawes Act, and what happened to the land." data-when="1855 to the 1890s" data-where="Isabella County, Michigan, around Mount Pleasant.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 07</span><span>Isabella County, Michigan</span><span>1855 to the 1890s</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/isabella-plat.webp" width="1100" height="1338" alt="A printed survey plat of one township in Isabella County, a grid of 36 numbered square sections. A diagonal strip of squares along a railroad line is colored pink and teal, and a handwritten key reads Indian Reservation and Selected by Indians." loading="lazy"><figcaption>A plat of one township in Isabella County, printed in Detroit. The hand colored key marks some squares "Indian Reservation" and others "Selected by Indians," the plots Native families had chosen. The colored squares follow the new Saginaw and Mount Pleasant Railroad across the township.<small>National Archives, Records of the Bureau of Indian Affairs, Central Map File 588, NAID 221150186</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>Before Dawes, Isabella</h2>
+    <p>Michigan tried allotment first. In the Treaty of Detroit in 1855, the Saginaw, Swan Creek and Black River bands of Ojibwe gave up their claims in the Saginaw Valley in return for a reservation in Isabella County, a little more than 98,000 acres. Instead of holding it in common, each head of a family could choose 80 acres and each single adult 40. A second treaty in 1864 opened another round of choices.</p>
+    <p>About 2,000 people chose about 33,000 acres. The other 65,000 acres were held for the bands until the 1890s, when the federal government disposed of them.</p>
+    <p>Isabella County was covered in white pine, and pine was worth a fortune. Land buyers and lumbermen found ways to get families to sign away their plots and their timber. One firm, Brown and Leaton, owned more than 33,000 acres of reservation land by 1881, about as much as all the Native families had chosen. In 1953 a federal commission that reviewed the history found that</p>
+    <blockquote class="t">"The evidence shows that whites, in devious ways, obtained timber from Indian lands."<cite>Indian Claims Commission, 1953, as quoted by the Clarke Historical Library, Central Michigan University</cite></blockquote>
+    <p>When Congress passed the Dawes Act in 1887, it had a Michigan example in front of it of what allotment did to a reservation. Federal clerks tracked that land section by section on printed plats like the ones on this page. The Saginaw Chippewa Indian Tribe still has its government at Mount Pleasant, on land in the old reservation.</p>
+    <figure class="plate sm" style="margin-top:16px"><img src="/storyhub/ush9/the-fine-print/assets/isabella-plat-2.webp" width="1100" height="1337" alt="A second township plat from Isabella County with a diagonal line of shaded squares following the railroad." loading="lazy"><figcaption>The township to the north, on the same railroad.<small>National Archives, Central Map File 587, NAID 221150184</small></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="schools" data-who="Richard Henry Pratt, founder of the Carlisle Indian Industrial School, the Native children sent to boarding schools across the country, and Zitkala-Ša, a Yankton Dakota girl who wrote about it as an adult." data-what="Boarding schools that took Native children far from home to erase their languages, religions and ways of life." data-when="1879 to 1934, and later" data-where="Carlisle, Pennsylvania, Pine Ridge in South Dakota, a mission school in Indiana, and hundreds of schools in 37 states.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 08</span><span>Carlisle, Pennsylvania</span><span>1879 to 1918</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Kill the Indian</h2>
+    <p>Land was half of the plan. Children were the other half. In 1879 an Army officer named Richard Henry Pratt opened the Carlisle Indian Industrial School in old Army barracks in Pennsylvania, more than 1,000 miles from the Plains nations whose children he recruited. Students had their hair cut and their clothes taken away. They were given English names and punished for speaking their own languages. They spent half of each day in class and half in shops, kitchens and fields. Pratt explained his idea in a speech in 1892:</p>
+    <blockquote>"A great general has said that the only good Indian is a dead one.… In a sense, I agree with the sentiment, but only in this: that all the Indian there is in the race should be dead. Kill the Indian in him, and save the man."<cite>Richard Henry Pratt, "The Advantages of Mingling Indians with Whites," 1892</cite></blockquote>
+    <p>Pratt thought of himself as a friend of Native people. He believed the alternative was extermination. Hundreds of schools copied Carlisle. Some were far from home, others on the reservations themselves.</p>
+    <p>Zitkala-Ša, a Yankton Dakota girl, left home with missionaries when she was eight and was taken by train to a school in Indiana. As an adult she wrote about her first morning there, when she tried to hide from the women who came to cut her hair. Among her people, she explained, short hair was worn by mourners and cowards.</p>
+    <blockquote class="t">"I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit."<cite>Zitkala-Ša, "The School Days of an Indian Girl," Atlantic Monthly, February 1900</cite></blockquote>
+    <p>In 2022 and 2024 the Department of the Interior, led by Secretary Deb Haaland, the first Native American cabinet secretary, published an investigation of the federal boarding schools. It found 417 federal schools in 37 states and territories between 1819 and 1969, and it documented at least 973 children who died in them. It said the true number is higher.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/pine-ridge-school-1891.webp" width="983" height="790" alt="A large brick boarding school building on open prairie, with Lakota tipis and wagons camped in the foreground." loading="lazy"><figcaption>The government boarding school at Pine Ridge, South Dakota, in 1891, with Lakota lodges in front of it. Weeks before, on December 29, 1890, soldiers of the 7th Cavalry had killed about 250 to 300 Lakota men, women and children at Wounded Knee Creek, not far from the agency.<small>John C. H. Grabill, Library of Congress, LC-DIG-ppmsc-02511</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/the-fine-print/assets/pratt-1901.webp" width="640" height="480" alt="Richard Henry Pratt in uniform on a dark horse under trees beside a pond." loading="lazy"><figcaption>Richard Henry Pratt at Carlisle, 1901.<small>Frances Benjamin Johnston, Library of Congress, LC-USZ62-26798</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/carlisle-classroom-1901.webp" width="640" height="500" alt="Young Native students in uniforms stand in rows in a Carlisle classroom while one girl writes on the blackboard." loading="lazy"><figcaption>A classroom at Carlisle, 1901.<small>Frances Benjamin Johnston, Library of Congress, LC-USZ62-26782</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/carlisle-shop-1904.webp" width="1003" height="785" alt="Carlisle students in work aprons in a shop lined with shelves of tin pails and pans." loading="lazy"><figcaption>Students at work in one of Carlisle's shops, 1904. Half of every school day went to labor.<small>Waldon Fawcett, Library of Congress, LC-USZ62-112855</small></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="mtpleasant" data-who="Anishinaabe children from across Michigan, their families, and the federal employees who ran the school. Today the Saginaw Chippewa Indian Tribe leads the work of remembering them." data-what="Michigan's federal Indian boarding school." data-when="1893 to 1934" data-where="Mount Pleasant, Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 09</span><span>Mount Pleasant, Michigan</span><span>1893 to 1934</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Mount Pleasant</h2>
+   <p>Michigan had its own Carlisle. The Mount Pleasant Indian Industrial Boarding School opened on land in the old Isabella Reservation in 1893 and ran until June 6, 1934. It took Ojibwe, Odawa and Potawatomi children from across the Lower and Upper Peninsulas. The rules were Carlisle's rules: uniforms, English only, half a day in class and half a day at work on the school farm, in the laundry and in the shops.</p>
+   <p>The panorama below was made to show the school at its best, in 1910. The typed list beside it is a page from the school's own records at the National Archives. It tracks students who graduated between 1905 and 1908 and where they ended up: Petoskey, Sault Ste. Marie, Bay Mills, St. Ignace, Charlevoix, Ontonagon, Detroit. One went to work for the Indian Service. One is a night watchman at an Indian school. Several are marked "dead" only a few years after they left.</p>
+   <p>The Ziibiwing Center of the Saginaw Chippewa Indian Tribe counts 227 students who died while attending the school. The tribe holds remembrances for the children who did not come home.</p>
+  </div>
+  <figure class="plate wide"><img src="/storyhub/ush9/the-fine-print/assets/mount-pleasant-1910.webp" width="1955" height="395" alt="A wide panoramic photograph of a school campus: brick buildings, a bandstand and a flagpole on a broad lawn, with groups of girls in white dresses on the grass and a pond at right." loading="lazy"><figcaption>Mount Pleasant Indian Industrial School, 1910.<small>Library of Congress, Panoramic Photographs, LC-USZ62-123519</small></figcaption></figure>
+  <div class="cols" style="margin-top:30px">
+   <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/mount-pleasant-graduates.webp" width="1000" height="1148" alt="A typed list titled Graduates from the Mount Pleasant Indian School, with names, Michigan towns, jobs and some entries marked dead, for the classes of 1905 through 1908." loading="lazy"><figcaption>Graduates from the Mount Pleasant Indian School, classes of 1905 to 1908, from the school's records. The list continues through 1914.<small>National Archives at Chicago, Records of the Bureau of Indian Affairs, NAID 236677414</small></figcaption></figure>
+   <div class="prose">
+    <p class="note">Read the list closely. It was kept by the school, not the families, so it records what the school wanted to know: an address, a job, a married name, a death. What does a record like this leave out?</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note in the margin</h4>
+   <div class="q"><label for="q-schools-1">Richard Henry Pratt said his goal was to "kill the Indian" and "save the man." Using Zitkala-Ša's words or the Mount Pleasant records, explain what the boarding schools took from Native children and families, and why the government thought taking it was a good idea.</label><textarea id="q-schools-1" rows="6" data-q="Richard Henry Pratt said his goal was to &quot;kill the Indian&quot; and &quot;save the man.&quot; Using Zitkala-Ša's words or the Mount Pleasant records, explain what the boarding schools took from Native children and families, and why the government thought taking it was a good idea."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="fight" data-who="The NAACP and its lawyers, the Society of American Indians, Zitkala-Ša, and the Black and Native Americans who kept organizing for decades." data-what="How people used courts, newspapers, organizations and votes to start pulling the fine print apart." data-when="1909 to 1934" data-where="Washington, D.C., New York, and across the country.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Clause 10</span><span>Washington and New York</span><span>1909 to 1934</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Reading the fine print back</h2>
+   <p>The people these laws targeted learned to use the same tools: courts, newspapers and organizations.</p>
+   <p>The NAACP's first important win came in 1915. In Guinn v. United States the Supreme Court struck down Oklahoma's grandfather clause, which worked like Louisiana's. The NAACP had filed a brief in the case. The decision did not bring many Black voters back, because the poll taxes and the tests stayed. It did show that the fine print could be read in court.</p>
+   <p>In 1911 Native professionals, many of them boarding school graduates, founded the Society of American Indians, the first national organization run by Native people. Zitkala-Ša became one of its leaders. She edited its magazine, investigated how Oklahoma swindlers stole the land of Native allottees, and lobbied Congress for Native citizenship and voting rights. In 1924 Congress made all Native people born in the United States citizens. Some states still kept them from voting until 1948 and later.</p>
+   <p>Some of the fine print lasted a long time. Congress ended allotment in 1934. The Supreme Court rejected "separate but equal" in 1954. The Voting Rights Act finally ended literacy tests in 1965. Each of those stories comes later in this course.</p>
+  </div>
+  <div class="tl">
+   <div><b>1885</b>Michigan civil rights law</div>
+   <div class="mi"><b>1855 to 1890s</b>Isabella Reservation divided and sold</div>
+   <div class="hot"><b>1887</b>Dawes Act</div>
+   <div class="mi"><b>1890</b>Ferguson v. Gies, Detroit</div>
+   <div class="hot"><b>1890</b>Mississippi's new constitution</div>
+   <div><b>1892</b>Ida B. Wells begins her investigation</div>
+   <div class="mi"><b>1893</b>Mount Pleasant school opens</div>
+   <div><b>1895</b>Washington's Atlanta speech</div>
+   <div class="hot"><b>1896</b>Plessy v. Ferguson</div>
+   <div class="hot"><b>1898</b>Louisiana constitution</div>
+   <div><b>1903</b>The Souls of Black Folk</div>
+   <div><b>1909</b>NAACP founded</div>
+   <div><b>1911</b>Society of American Indians</div>
+   <div><b>1915</b>Grandfather clauses struck down</div>
+   <div class="mi"><b>1934</b>Allotment ends. Mount Pleasant school closes.</div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="terms" data-who="Everyone you met in this lesson." data-what="Key terms, each one tied to something you already saw." data-when="1855 to 1934" data-where="From New Orleans to Mount Pleasant.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="terms">
+   <div class="term"><b>Jim Crow</b>Laws and customs that separated Black and white Southerners and kept Black Southerners from equal rights. <i>Clauses 01 and 03.</i></div>
+   <div class="term"><b>Segregation</b>Separating people by race by law or by custom. <i>The East Louisiana Railroad, 1892. Clause 01.</i></div>
+   <div class="term"><b>Separate but equal</b>The rule of Plessy v. Ferguson that separate facilities were legal if they were equal. They almost never were. <i>Clause 01.</i></div>
+   <div class="term"><b>Disfranchisement</b>Taking away the right to vote. <i>130,344 Black voters in Louisiana in 1897, 5,320 in 1900. Clause 03.</i></div>
+   <div class="term"><b>Poll tax</b>A tax a man had to pay before he could vote. <i>$1 a year, two years of receipts. Clause 03.</i></div>
+   <div class="term"><b>Literacy test</b>A reading and writing test for voters, judged by the registrar. <i>Clause 03.</i></div>
+   <div class="term"><b>Grandfather clause</b>An exemption for men whose fathers or grandfathers could vote before Black men could. <i>January 1, 1867. Struck down in 1915.</i></div>
+   <div class="term"><b>Lynching</b>The killing of a person by a mob without a trial. <i>Memphis, 1892. Clause 04.</i></div>
+   <div class="term"><b>NAACP</b>The National Association for the Advancement of Colored People, founded in 1909. <i>Clauses 05 and 10.</i></div>
+   <div class="term"><b>Allotment</b>Dividing land held in common into private plots. <i>160 acres to a family head. Clauses 06 and 07.</i></div>
+   <div class="term"><b>Surplus land</b>Reservation land left after allotment, sold to settlers. <i>About 90 million acres lost, 1887 to 1934. Clause 06.</i></div>
+   <div class="term"><b>Assimilation</b>Forcing a group to give up its own culture and take on another. <i>Carlisle and Mount Pleasant. Clauses 08 and 09.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="clause" id="close" data-who="You." data-what="Your judgment about laws that hide their purpose." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">The last word</span><span>Your judgment</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>What did the fine print hide?</h2>
+   <p>Every law in this lesson was written to sound fair. A poll tax applied to everyone. A reading test applied to everyone. Every Native family got a farm. Every Native child got a school. And in case after case, people at the time could see exactly who the law would hurt. Some of the men who wrote these laws said so out loud. Others believed they were helping, and the harm came anyway.</p>
+  </div>
+  <div class="qbox"><h4>Final note</h4>
+   <div class="q"><label for="q-close-1">Choose one law or policy from this lesson that sounded fair on paper. Explain what it said, what it actually did, and who saw through it at the time. Then explain one way people fought back against it.</label><textarea id="q-close-1" rows="7" data-q="Choose one law or policy from this lesson that sounded fair on paper. Explain what it said, what it actually did, and who saw through it at the time. Then explain one way people fought back against it."></textarea><small>About 150 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;border:0;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Plessy v. Ferguson, 163 U.S. 537 (1896), majority opinion of Justice Henry Billings Brown and dissent of Justice John Marshall Harlan. Louisiana Separate Car Act, Act 111 of 1890.</li>
+   <li>Ferguson v. Gies, 82 Mich. 358 (1890). Michigan Supreme Court Learning Center, Justitia, on Ferguson, Gies and D. Augustus Straker.</li>
+   <li>Constitution of the State of Louisiana, 1898, Articles 197 and 198, as printed in Walter L. Fleming, Documentary History of Reconstruction, volume 2 (1906). 64 Parishes, Louisiana Endowment for the Humanities, "Louisiana Constitution of 1898," for registration figures. Williams v. Mississippi, 170 U.S. 213 (1898).</li>
+   <li>George H. White, remarks in the House of Representatives, January 29, 1901, Congressional Record. North Carolina Department of Natural and Cultural Resources.</li>
+   <li>Ida B. Wells, Southern Horrors: Lynch Law in All Its Phases (1892), The Red Record (1895), and "Lynch Law in All Its Phases," address at Tremont Temple, Boston, February 13, 1893. Tuskegee Institute lynching records, 1882 to 1968.</li>
+   <li>Booker T. Washington, address at the Cotton States and International Exposition, Atlanta, September 18, 1895. W. E. B. Du Bois, The Souls of Black Folk (1903). Niagara Movement, "Address to the Country," 1906.</li>
+   <li>General Allotment Act, 24 Stat. 388, February 8, 1887. Henry L. Dawes, Proceedings of the Lake Mohonk Conference, 1885. Henry M. Teller, Congressional Record, January 20, 1881. National Archives and the Indian Land Tenure Foundation for the 1887 and 1934 acreage.</li>
+   <li>Clarke Historical Library, Central Michigan University, "Isabella Reservation: Land Distribution and Ownership," including the Indian Claims Commission finding of 1953. Treaties with the Chippewa of Saginaw, Swan Creek and Black River, 1855 and 1864.</li>
+   <li>Richard Henry Pratt, "The Advantages of Mingling Indians with Whites," Proceedings of the National Conference of Charities and Correction, 1892. Zitkala-Ša, "The School Days of an Indian Girl," Atlantic Monthly, February 1900.</li>
+   <li>U.S. Department of the Interior, Federal Indian Boarding School Initiative Investigative Report, volumes I (2022) and II (2024).</li>
+   <li>Michigan Public, "Saginaw Chippewa tribe honors children who died after U.S. forced them into boarding school," June 4, 2021, for the Ziibiwing Center count. National Archives at Chicago, Mount Pleasant Indian School records.</li>
+   <li>Guinn v. United States, 238 U.S. 347 (1915). Indian Citizenship Act of 1924.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress, Prints and Photographs Division: John Marshall Harlan; Ida B. Wells; Booker T. Washington (Bain Collection); W. E. B. Du Bois (J. E. Purdy); Henry L. Dawes (C. M. Bell Studio); Pine Ridge school (John C. H. Grabill); Carlisle Indian School (Frances Benjamin Johnston and Waldon Fawcett); Mount Pleasant Indian Industrial School panorama. All no known restrictions on publication.</li>
+   <li>Library of Congress, Rare Book and Special Collections: Indian Land for Sale, 1911.</li>
+   <li>National Archives, Records of the Bureau of Indian Affairs: Isabella County plats, Central Map File 587 and 588; Graduates from Mt. Pleasant Indian School.</li>
+  </ul>
+  <p>Michigan standard 6.1.4, Growth and Change. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ---------------- HTML-in-Canvas, when this browser has it */
+var HIC=(function(){
+  var ok=false;
+  try{ok=typeof CanvasRenderingContext2D!=='undefined'&&typeof CanvasRenderingContext2D.prototype.drawElementImage==='function'&&('requestPaint' in HTMLCanvasElement.prototype)}catch(e){}
+  if(/fallback/.test(location.hash))ok=false;
+  return ok;
+})();
+/* Puts the given elements inside a canvas that draws them. Returns null and changes nothing if the API is missing or fails. */
+function liveCanvas(stage,kids,o){
+  if(!HIC)return null;
+  var cv=document.createElement('canvas'),ctx;
+  try{cv.setAttribute('content','drawable');cv.setAttribute('layoutsubtree','');ctx=cv.getContext('2d')}catch(e){return null}
+  if(!ctx)return null;
+  cv.className='hic';
+  if(o.label)cv.setAttribute('aria-label',o.label);
+  var home=[];kids.forEach(function(k){home.push([k.parentNode,k.nextSibling]);k.setAttribute('drawable','');cv.appendChild(k)});
+  stage.insertBefore(cv,stage.firstChild);stage.classList.add('live');
+  var W=0,H=0,dpr=1,painted=false,dead=false,looping=false,visible=true,api={cv:cv,ctx:ctx};
+  function size(){
+    W=stage.clientWidth;if(!W)return;
+    kids.forEach(function(k){k.style.width=W+'px'});
+    H=o.height(W);dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.style.width=W+'px';cv.style.height=H+'px';
+    cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+    api.kick();
+  }
+  function undo(why){
+    if(dead)return;dead=true;
+    try{console.warn('HTML-in-Canvas fell back',why||'')}catch(e){}
+    kids.forEach(function(k,i){k.removeAttribute('drawable');k.style.width='';var h=home[i];h[0].insertBefore(k,h[1]&&h[1].parentNode===h[0]?h[1]:null)});
+    if(cv.parentNode)cv.parentNode.removeChild(cv);stage.classList.remove('live');
+    if(o.fail)o.fail();
+  }
+  cv.addEventListener('paint',function(){
+    if(dead||!W)return;
+    try{
+      ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      looping=!!o.draw(ctx,W,H);painted=true;
+    }catch(e){undo(e);return}
+    if(looping&&visible)cv.requestPaint();
+  });
+  api.kick=function(){if(!dead&&visible)try{cv.requestPaint()}catch(e){undo(e)}};
+  api.size=size;api.dead=function(){return dead};
+  if('ResizeObserver' in window)new ResizeObserver(function(){size()}).observe(stage);else window.addEventListener('resize',size);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)api.kick()}).observe(stage);
+  size();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
+  setTimeout(function(){if(!painted)undo('no paint event')},3500);
+  return api;
+}
+
+/* ---------------- the loupe over the Louisiana constitution */
+(function(){
+  var stage=$('#loupeStage'),plain=$('#statPlain'),notes=$('#statNotes'),out=$('#loupeOut'),box=$('#statbox');
+  var TXT={
+    tax:'<b>The tax.</b> One dollar a year sounds small. But a man had to show paper receipts for the two years before the election, and many sharecroppers were paid in store credit instead of cash. Lose a receipt and you lost your vote.',
+    test:'<b>The test.</b> The registrar decided whether a man\'s handwritten form was correct, with no written standard. A Black teacher could be turned away for a "mistake." A white neighbor could be passed.',
+    property:'<b>The property door.</b> $300 in taxed property let a man who could not read register anyway. Few sharecroppers or laborers, Black or white, owned that much.',
+    grand:'<b>The grandfather clause.</b> January 1, 1867 was before any Black man in Louisiana could vote. So the exemption from the test reached white men, their sons and their grandsons, and almost no one else.',
+    clock:'<b>The deadline.</b> The grandfather door was open for about three and a half months. About 111 Black men registered through it statewide. After September 1, 1898, anyone who had not registered faced the test or the property rule.'
+  };
+  var stops=$$('mark[data-stop]',notes),lens={x:0,y:0,tx:0,ty:0,r:96,z:2.35},tour=0,touring=!reduce,live=null,cur='tax',held=false,shown='';
+  // only the note nearest the glass shows, so notes never pile on top of each other
+  function showNote(id){if(id===shown)return;shown=id;$$('.nt',notes).forEach(function(n){n.classList.toggle('on',n.parentNode.parentNode.getAttribute('data-stop')===id)})}
+  function nearest(x,y){var best='',bd=1e9;stops.forEach(function(m){var p=stopPos(m.getAttribute('data-stop'));if(!p)return;var d=Math.hypot(p.x-x,p.y-y);if(d<bd){bd=d;best=m.getAttribute('data-stop')}});return best}
+  function stopPos(id){
+    // measured on the plain copy, which the canvas always draws at its own spot; its notes take up the same room, unseen
+    var a=plain.querySelector('mark[data-stop="'+id+'"] .anc');if(!a)return null;
+    var n=a.querySelector('.nt'),o=plain.getBoundingClientRect(),ar=a.getBoundingClientRect(),nr=n.getBoundingClientRect();
+    return {x:nr.left-o.left+nr.width/2,y:(ar.top-o.top+nr.bottom-o.top)/2};
+  }
+  // a note that would run off the right edge hangs from the end of its words instead
+  function placeNotes(W){
+    [plain,notes].forEach(function(st){$$('.anc',st).forEach(function(a){var n=a.querySelector('.nt');n.classList.remove('r');if(a.offsetLeft+n.offsetWidth>W-8)n.classList.add('r')})});
+  }
+  function choose(id,fromUser){
+    $$('[data-go]',box).forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-go')===id))});
+    out.innerHTML=TXT[id]||'';
+    cur=id;if(fromUser){touring=false;held=false}
+    if(live){showNote(id);var p=stopPos(id);if(p){lens.tx=p.x;lens.ty=p.y;if(reduce){lens.x=p.x;lens.y=p.y}live.kick()}}
+  }
+  $$('[data-go]',box).forEach(function(b){b.addEventListener('click',function(){choose(b.getAttribute('data-go'),true)})});
+  live=liveCanvas(stage,[plain,notes],{
+    label:'Article 197 of the Louisiana Constitution of 1898 under a magnifying glass',
+    height:function(W){
+      lens.r=Math.max(80,Math.min(110,W*0.2));lens.z=W<480?1.9:2.35;placeNotes(W);
+      // the text may have rewrapped: put the glass back on its clause unless the reader is holding it
+      requestAnimationFrame(function(){if(held)return;var p=stopPos(cur);if(p){lens.x=lens.tx=p.x;lens.y=lens.ty=p.y;showNote(cur);if(live)live.kick()}});
+      return plain.offsetHeight},
+    draw:function(c,W,H){
+      var ph=plain.offsetHeight,nh=notes.offsetHeight;
+      c.drawElementImage(plain,0,0,W,ph);
+      // paper vignette
+      var g=c.createRadialGradient(W/2,H/2,Math.min(W,H)*.3,W/2,H/2,Math.max(W,H)*.75);g.addColorStop(0,'rgba(120,90,40,0)');g.addColorStop(1,'rgba(120,90,40,.16)');c.fillStyle=g;c.fillRect(0,0,W,H);
+      // lens motion
+      var k=reduce?1:0.16;lens.x+=(lens.tx-lens.x)*k;lens.y+=(lens.ty-lens.y)*k;
+      var moving=Math.abs(lens.tx-lens.x)>.3||Math.abs(lens.ty-lens.y)>.3;
+      // the glass stays whole inside the page; near an edge it looks sideways at its focus
+      var R=lens.r,Z=lens.z,fx=lens.x,fy=lens.y,x=Math.max(R*.9,Math.min(W-R*.9,fx)),y=Math.max(R*.9,Math.min(H-R*.9,fy));
+      // shadow
+      c.save();c.fillStyle='rgba(40,25,10,.28)';c.shadowColor='rgba(40,25,10,.35)';c.shadowBlur=24;c.shadowOffsetX=10;c.shadowOffsetY=14;c.beginPath();c.arc(x,y,R+6,0,Math.PI*2);c.fill();c.restore();
+      // handle
+      c.save();c.translate(x,y);c.rotate(Math.PI*0.25);c.fillStyle='#3b2a14';c.fillRect(R+4,-9,R*0.95,18);c.fillStyle='#6b4a22';c.fillRect(R+4,-9,R*0.95,6);c.restore();
+      // the magnified annotated page
+      c.save();c.beginPath();c.arc(x,y,R,0,Math.PI*2);c.clip();
+      c.fillStyle='#f8f3e6';c.fillRect(x-R,y-R,R*2,R*2);
+      c.translate(x,y);c.scale(Z,Z);c.translate(-fx,-fy);
+      c.drawElementImage(notes,0,0,W,nh);
+      c.restore();
+      // glass
+      c.save();c.beginPath();c.arc(x,y,R,0,Math.PI*2);c.clip();
+      var gl=c.createRadialGradient(x-R*.35,y-R*.4,R*.05,x,y,R);gl.addColorStop(0,'rgba(255,255,255,.32)');gl.addColorStop(.35,'rgba(255,255,255,.04)');gl.addColorStop(.85,'rgba(120,90,40,.05)');gl.addColorStop(1,'rgba(60,40,15,.35)');
+      c.fillStyle=gl;c.fillRect(x-R,y-R,R*2,R*2);c.restore();
+      // brass rim
+      var rim=c.createLinearGradient(x-R,y-R,x+R,y+R);rim.addColorStop(0,'#e3c47a');rim.addColorStop(.5,'#8a6420');rim.addColorStop(1,'#c39a4a');
+      c.lineWidth=9;c.strokeStyle=rim;c.beginPath();c.arc(x,y,R+3,0,Math.PI*2);c.stroke();
+      c.lineWidth=1.2;c.strokeStyle='rgba(255,240,200,.8)';c.beginPath();c.arc(x,y,R-1,Math.PI*1.05,Math.PI*1.6);c.stroke();
+      return moving;
+    },
+    fail:function(){box.classList.add('fallback');$('#loupeHow').textContent='This is how Louisiana decided who could vote after 1898. The red notes explain what each rule really did. Choose a clause to read more.'}
+  });
+  if(live){
+    var cv=live.cv,seen=false;
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){seen=es[0].isIntersecting}).observe(stage);
+    // a slow tour of the clauses until the reader takes the glass
+    setInterval(function(){if(!touring||!seen||document.hidden||live.dead())return;var id=stops[tour%stops.length].getAttribute('data-stop');tour++;choose(id,false)},3600);
+    function at(e){var r=cv.getBoundingClientRect();lens.tx=e.clientX-r.left;lens.ty=e.clientY-r.top;touring=false;held=true;showNote(nearest(lens.tx,lens.ty));live.kick()}
+    cv.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'||e.buttons)at(e)});
+    cv.addEventListener('pointerdown',at);
+    var p0=stopPos('tax');if(p0){lens.x=lens.tx=p0.x;lens.y=lens.ty=p0.y}showNote('tax');
+    out.innerHTML='Not one word of this article mentions race. Move the glass, or choose a clause.';
+  }else{box.classList.add('fallback');$('#loupeHow').textContent='This is how Louisiana decided who could vote after 1898. The red notes explain what each rule really did. Choose a clause to read more.'}
+})();
+
+/* ---------------- the ledger */
+(function(){
+  var D={1897:{b:130344,w:164088},1898:{b:12902,w:74133},1900:{b:5320,w:125437},1922:{b:598,w:null}};
+  var NOTE={1897:'Before the convention. Black men were <b>44 percent</b> of Louisiana\'s registered voters.',1898:'After the new rules. Black registration fell by <b>90 percent</b> in one year. White registration fell too, by more than half.',1900:'Two years later most white men were back on the rolls. Black registration kept falling.',1922:'Louisiana counted <b>598</b> Black voters in the whole state.'};
+  var box=$('#tally'),out=$('#tallyOut'),group=box.previousElementSibling;
+  function marks(n,cls){var t=Math.round(n/1000),h='',i,j,g,s;if(n>0&&t===0)t=1;for(i=0;i<t;i+=5){g=Math.min(5,t-i);s='';for(j=0;j<Math.min(g,4);j++)s+='<i></i>';h+='<span class="tg'+(cls?' '+cls:'')+(g===5?' five':'')+'">'+s+'</span>'}return h}
+  function show(y){
+    var d=D[y],h='';
+    h+='<p class="lbl">Black voters</p><span class="yr">'+y+'</span><div class="row">'+marks(d.b,'')+'<span class="cnt">'+fmt(d.b)+'</span></div>';
+    h+='<p class="lbl">White voters</p><span class="yr">'+y+'</span><div class="row">'+(d.w==null?'<span class="cnt">not reported in this count</span>':marks(d.w,'w')+'<span class="cnt">'+fmt(d.w)+'</span>')+'</div>';
+    box.innerHTML=h;
+    out.innerHTML='<b>'+y+'.</b> '+fmt(d.b)+' Black voters'+(d.w==null?'':' and '+fmt(d.w)+' white voters')+'. '+NOTE[y];
+  }
+  $$('.key',group).forEach(function(b){b.addEventListener('click',function(){press(group,b);show(b.getAttribute('data-y'))})});
+  show('1897');
+})();
+
+/* ---------------- the registrar's desk */
+(function(){
+  var C=['Poll tax','Read and write','$300 property','Grandfather, by Sept. 1'];
+  var A={
+   teacher:{who:'He teaches school in New Orleans, reads and writes well, rents his house and has kept his poll tax receipts.',d:[['yes','He has both receipts.'],['maybe','He can read and write, but the registrar judges his form. Any "error" he chooses to find is enough.'],['no','He rents. He owns no property.'],['no','His father was enslaved before the war and could not vote on January 1, 1867. He cannot use this door.']],v:'<b>Up to the registrar.</b> On paper he qualifies. In practice, registrars across Louisiana rejected educated Black men for tiny "errors." By 1900 only 5,320 Black men were on the rolls in the whole state.'},
+   crop:{who:'He farms another man\'s land for a share of the crop, is paid in credit at the landlord\'s store, cannot read and owns nothing.',d:[['no','He has no cash and no receipts.'],['no','He cannot read the form.'],['no','He owns nothing.'],['no','No one in his family could vote in 1867.']],v:'<b>Shut out.</b> Every door is closed. This was the largest group of Black men in Louisiana.'},
+   vet:{who:'He fought for the Union in a Black regiment, cannot read, and owns a small farm assessed at $400. He pays his taxes.',d:[['yes','He has his receipts.'],['no','He cannot read the form.'],['yes','His farm is assessed above $300.'],['no','He could not vote in Louisiana on January 1, 1867, even after fighting for the Union.']],v:'<b>Maybe, on paper.</b> The property door is open to him. He still has to face a registrar who wants him off the rolls, and an election day where Black voters were often threatened.'},
+   planter:{who:'He owns a small farm, cannot read, and his father voted in Louisiana before the Civil War.',d:[['yes','He pays the tax.'],['na','He cannot read, but he does not need to.'],['na','He does not need to show property.'],['yes','His father could vote before 1867. He registers in August 1898.']],v:'<b>Registered for life.</b> The grandfather clause was written for him. He never has to take the test.'},
+   clerk:{who:'He was born in Italy, came to New Orleans as a young man and became a citizen in 1896. He reads and writes Italian.',d:[['yes','He pays the tax.'],['yes','The test may be taken in his mother tongue.'],['na','He does not need to show property.'],['yes','The clause also covered men naturalized before 1898.']],v:'<b>Registered.</b> The convention wrote an exception for immigrants naturalized before January 1, 1898. They did not write one for Black citizens born in Louisiana.'},
+   poor:{who:'He is white, farms on shares, cannot read and owns nothing. His father voted before the war, but he does not hear about the September deadline in time.',d:[['maybe','If he has the cash and the receipts.'],['no','He cannot read the form.'],['no','He owns nothing.'],['no','He qualified, but he missed September 1, 1898. The window has closed.']],v:'<b>Shut out.</b> Poor white men lost votes too. White registration fell by more than half in 1898. Some delegates thought that was no loss.'}
+  };
+  var group=$('.apps'),doors=$('#doors'),who=$('#appWho'),out=$('#appOut');
+  var LBL={yes:'Passes',no:'Blocked',maybe:'Depends',na:'Not needed'};
+  function show(k){var a=A[k];who.textContent=a.who;doors.innerHTML=a.d.map(function(d,i){return '<div class="door"><b>'+C[i]+'</b><span class="st '+d[0]+'">'+LBL[d[0]]+'</span><span>'+d[1]+'</span></div>'}).join('');out.innerHTML=a.v}
+  $$('.key',group).forEach(function(b){b.addEventListener('click',function(){press(group,b);show(b.getAttribute('data-a'))})});
+  show('teacher');
+})();
+
+/* ---------------- whose words */
+(function(){
+  var S=[
+   ['"Cast down your bucket where you are."','w','Washington\'s central image in Atlanta in 1895: stay in the South and make the best of what is there.'],
+   ['"The problem of the twentieth century is the problem of the color-line."','d','The opening of The Souls of Black Folk, 1903. Du Bois named race as the issue of the new century.'],
+   ['"In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress."','w','Atlanta, 1895. Washington accepted separation in social life, which is why white listeners cheered.'],
+   ['"Mr. Washington represents in Negro thought the old attitude of adjustment and submission."','d','Du Bois in 1903, criticizing Washington by name.'],
+   ['"The wisest among my race understand that the agitation of questions of social equality is the extremest folly."','w','Atlanta, 1895. Agitation is exactly what Du Bois called for.'],
+   ['"We want full manhood suffrage, and we want it now, henceforth and forever."','d','The Niagara Movement\'s Address to the Country, 1906, written by Du Bois. Suffrage means the vote.']
+  ];
+  var box=$('#slips'),score=$('#slipScore'),done=0,right=0;
+  S.forEach(function(s,i){
+    var d=document.createElement('div');d.className='slip';
+    d.innerHTML='<blockquote>'+s[0]+'</blockquote><div class="pick" role="group" aria-label="Who said it"><button type="button" class="key" data-p="w" aria-pressed="false">Washington</button><button type="button" class="key" data-p="d" aria-pressed="false">Du Bois</button></div><p class="why" aria-live="polite"></p>';
+    box.appendChild(d);
+    var answered=false;
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){
+      press(d,b);var ok=b.getAttribute('data-p')===s[1];
+      $('.why',d).innerHTML='<b class="'+(ok?'ok':'no')+'">'+(ok?'Right. ':'Not quite. ')+(s[1]==='w'?'Washington.':'Du Bois.')+'</b> '+s[2];
+      if(!answered){answered=true;done++;if(ok)right++}
+      if(done===S.length)score.textContent='You matched '+right+' of '+S.length+' on your first try.';
+    })});
+  });
+})();
+
+/* ---------------- divide the reservation, with the plat in a canvas */
+(function(){
+  var COLS=12,ROWS=10,N=COLS*ROWS,ACRES=76800;
+  var plat=$('#plat'),deed=$('#deed'),sale=$('#sale'),grid=$('#grid120'),fam=$('#fam'),famOut=$('#famOut'),out=$('#allotOut'),natKeys=$$('[data-n]');
+  var tiles=[],i;
+  // a fixed shuffle so allotted plots cluster along a river line, like the Isabella plats
+  for(i=0;i<N;i++){var c=i%COLS,r=Math.floor(i/COLS),river=Math.abs((c-1.2)-(r*1.05));tiles.push({i:i,c:c,r:r,rank:river+((i*7919)%13)/13*2.2,p:0,t:0,rot:((i*37)%11-5)/5,d:((i*53)%17)/17,a:false})}
+  var order=tiles.slice().sort(function(a,b){return a.rank-b.rank});
+  for(i=0;i<N;i++){var e=document.createElement('i');grid.appendChild(e)}
+  var cells=$$('i',grid),mode='fam',t0=0;
+  function apply(keep,allotted){
+    order.forEach(function(t,k){var stay=k<keep;t.a=allotted&&stay;var nt=stay?0:1;if(nt!==t.t){t.t=nt;t.start=performance.now()+t.d*420}});
+    tiles.forEach(function(t,k){cells[k].className=t.t?'s':(t.a?'a':'')});
+    if(live)live.kick();
+  }
+  function fromFamilies(){
+    mode='fam';natKeys.forEach(function(b){b.setAttribute('aria-pressed','false')});
+    var f=+fam.value,ac=f*280,sec=Math.min(N,Math.ceil(ac/640)),sur=Math.max(0,ACRES-ac);
+    famOut.textContent=f;
+    apply(sec,true);
+    if(f===0){out.innerHTML='No families allotted yet. Move the slider.';return}
+    out.innerHTML='<b>'+f+'</b> families × 280 acres = <b>'+fmt(Math.min(ac,ACRES))+'</b> acres allotted. '+(sur>0?'<b>'+fmt(sur)+'</b> acres, <b>'+Math.round(sur/ACRES*100)+' percent</b> of the reservation, is surplus. The government can buy it from the tribe and sell it to settlers.':'Every acre is allotted. There is no surplus to sell, but after 25 years each plot can be sold or lost for taxes.');
+  }
+  fam.addEventListener('input',fromFamilies);
+  natKeys.forEach(function(b){b.addEventListener('click',function(){
+    mode='nat';natKeys.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+    if(b.getAttribute('data-n')==='1887'){apply(N,false);out.innerHTML='<b>1887.</b> Native nations hold about <b>138 million</b> acres. Each square now stands for a share of all of it.'}
+    else{apply(Math.round(N*48/138),false);out.innerHTML='<b>1934.</b> About <b>48 million</b> acres are left. About <b>90 million</b>, close to two thirds, are gone: surplus sold, allotments sold after the trust ended, plots lost to taxes and debt.'}
+  })});
+  function ease(p){return p<0?0:p>1?1:p*p*(3-2*p)}
+  var live=liveCanvas(plat,[deed,sale],{
+    label:'A survey plat of the Dawes Act. Squares fall away as land becomes surplus, uncovering a 1911 poster advertising Indian land for sale.',
+    height:function(W){return deed.offsetHeight},
+    draw:function(c,W,H){
+      var now=performance.now(),tw=W/COLS,th=H/ROWS,anim=false;
+      c.drawElementImage(sale,0,0,W,H);
+      c.fillStyle='rgba(155,35,22,.08)';c.fillRect(0,0,W,H);
+      var still=[],moving=[];
+      tiles.forEach(function(t){
+        var raw=t.start?(now-t.start)/700:1;
+        if(t.t===1)t.p=reduce?1:Math.min(1,Math.max(t.p,ease(raw)));else t.p=reduce?0:Math.max(0,t.p-0.08);
+        if(t.p>0&&t.p<1)anim=true;if(t.t===1&&t.p<1)anim=true;
+        if(t.p<=0)still.push(t);else if(t.p<1)moving.push(t);
+      });
+      // every square still in Native hands: one clip, one draw
+      c.save();c.beginPath();still.forEach(function(t){c.rect(t.c*tw,t.r*th,tw,th)});c.clip();
+      c.drawElementImage(deed,0,0,W,H);
+      c.fillStyle='rgba(47,127,122,.30)';still.forEach(function(t){if(t.a)c.fillRect(t.c*tw,t.r*th,tw,th)});
+      c.restore();
+      // squares on their way out
+      moving.forEach(function(t){
+        var x=t.c*tw,y=t.r*th,p=t.p;
+        c.save();
+        c.globalAlpha=1-p*p;
+        c.translate(x+tw/2,y+th/2+p*p*H*.35);c.rotate(t.rot*p*0.6);c.scale(1-p*.25,1-p*.25);
+        c.beginPath();c.rect(-tw/2,-th/2,tw,th);c.clip();
+        c.translate(-(x+tw/2),-(y+th/2));
+        c.drawElementImage(deed,0,0,W,H);
+        if(t.a){c.fillStyle='rgba(47,127,122,.30)';c.fillRect(x,y,tw,th)}
+        c.restore();
+      });
+      // survey lines over what remains
+      c.strokeStyle='rgba(35,97,92,.55)';c.lineWidth=1;
+      tiles.forEach(function(t){if(t.p<0.05){c.strokeRect(t.c*tw+.5,t.r*th+.5,tw-1,th-1)}});
+      return anim;
+    },
+    fail:function(){}
+  });
+  if(live){plat.classList.add('live');sale.removeAttribute('aria-hidden')}
+  fromFamilies();
+  // the first time the plat comes into view, let the surplus fall where the reader can see it
+  if(live&&!reduce&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();var now=performance.now();tiles.forEach(function(t){if(t.t===1){t.p=0;t.start=now+250+t.d*700}});live.kick()},{threshold:.45});io.observe(plat)}
+})();
+
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
