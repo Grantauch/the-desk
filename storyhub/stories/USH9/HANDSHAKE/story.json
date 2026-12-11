@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HANDSHAKE",
+  "course": "USH9",
+  "lessonCode": "HANDSHAKE",
+  "title": "after the handshake",
+  "audience": "students",
+  "narrativeQuestion": "American and Soviet soldiers shook hands on the Elbe in April 1945. How did the two allies become enemies within four years, and how did each side explain the split to itself?",
+  "standards": [
+    "MI USHG 8.1.1 Origins of the Cold War"
+  ],
+  "chapters": [
+    {
+      "id": "handshake",
+      "title": "The handshake on the Elbe",
+      "claim": "The alliance met at Torgau in April 1945, while the Yalta promise of free elections was already broken in Poland.",
+      "namedPeople": [
+        {
+          "name": "William Robertson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Franklin Roosevelt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Winston Churchill",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Joseph Stalin",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Clement Attlee",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "cost",
+      "title": "What the war cost",
+      "claim": "The Soviet Union lost about 1 in 7 of its people and the United States about 1 in 300, which shaped what each wanted in Europe.",
+      "namedPeople": [
+        {
+          "name": "Joseph Stalin",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Milovan Djilas",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Rights on paper",
+      "claim": "Both constitutions promised rights that neither government fully honored in 1946, but only the Soviet one gave a single party permanent power.",
+      "namedPeople": [
+        {
+          "name": "Medgar Evers",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Anna Akhmatova",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Mikhail Zoshchenko",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "cables",
+      "title": "Two long telegrams",
+      "claim": "Kennan and Novikov each described the other country as expansionist and their own as defensive.",
+      "namedPeople": [
+        {
+          "name": "George Kennan",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Nikolai Novikov",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Vyacheslav Molotov",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "curtain",
+      "title": "An iron curtain",
+      "claim": "Churchill named the division in March 1946, before most of the communist takeovers it described were complete.",
+      "namedPeople": [
+        {
+          "name": "Winston Churchill",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "senator",
+      "title": "The senator from Grand Rapids",
+      "claim": "Michigan Republican Arthur Vandenberg turned from isolationist to the partner who passed the Truman Doctrine.",
+      "namedPeople": [
+        {
+          "name": "Arthur Vandenberg",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Gerald R. Ford Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "recovery",
+      "title": "Hunger, poverty, desperation and chaos",
+      "claim": "Stalin forced Czechoslovakia to refuse the Marshall Plan, and the 1948 Prague coup and Masaryk's death pushed Congress to pass it.",
+      "namedPeople": [
+        {
+          "name": "George Marshall",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Vyacheslav Molotov",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Jan Masaryk",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "airlift",
+      "title": "The airlift",
+      "claim": "West Berlin survived a 10 month blockade on airlifted food and coal, and Stalin lifted the blockade without a shot.",
+      "namedPeople": [
+        {
+          "name": "Lucius Clay",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Gail Halvorsen",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Brady Cole",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "V01"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "alliance",
+      "title": "An attack against them all",
+      "claim": "NATO bound the United States to its first military alliance since 1778, with large bipartisan Senate majorities.",
+      "namedPeople": [
+        {
+          "name": "Arthur Vandenberg",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A13"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "shocks",
+      "title": "Two shocks in 1949",
+      "claim": "The Soviet atomic bomb and the communist victory in China ended the American monopoly and carried the division into Asia.",
+      "namedPeople": [
+        {
+          "name": "Mao Zedong",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Death rates in the town of 1,000 are rounded estimates divided by 1939 or 1940 population, stated on the page. Soviet and German totals vary most among historians.",
+    "Novikov is quoted from the Wilson Center translation as reproduced by Teaching American History. Strips are short excerpts, with ellipses where the sentence continues.",
+    "Kennan quotations are from the Long Telegram text in Foreign Relations of the United States, checked against the National Security Archive transcription.",
+    "Masaryk's July 1947 remark exists in several translations. The page uses the Czech Foreign Ministry wording and says so.",
+    "The House vote on Greek and Turkish aid is 287 to 108 per the Voteview roll call. A State Department memo of the day gives 287 to 107.",
+    "Airlift totals differ slightly among sources. The page rounds to about 278,000 flights and 2.3 million tons, and uses 12,941 tons in 1,398 flights for Easter 1949.",
+    "The calculator uses 3 tons for a C-47 and 10 tons for a C-54 and assumes every plane flies full.",
+    "The map joins present day borders into their 1945 shapes, and the inner German border is drawn by hand. Both are stated in the page sources.",
+    "Kennan, Novikov, Marshall, Clay and Mao are shown as text because no cleared likeness was gathered in this build. Wikimedia blocked downloads from the build workspace."
+  ]
+}

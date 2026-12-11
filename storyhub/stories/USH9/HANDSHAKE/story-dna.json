@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HANDSHAKE",
+  "title": "after the handshake",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a diplomatic cable desk at night: datelines, teletype tape and secrets read years later by people who know how it ended"
+    ],
+    "paletteIntent": "dark slate ground like a map table, teletype cream for the words people sent each other, a signal red for Soviet power and a steel blue for the West, with amber used only for markers and controls",
+    "typographyIntent": "a condensed headline face like a wire service bulletin, a monospace for every cable, dateline and label, and a book serif for the narrative",
+    "textureLanguage": [
+      "a faint coordinate grid across the ground",
+      "perforated teletype tape with a feed hole edge",
+      "photographs set in dark frames with amber corner ticks like a briefing board"
+    ],
+    "shapeLanguage": "long horizontal tapes and slugs, a map of Europe as the central object, square ballots for votes",
+    "motionGrammar": [
+      "transmission: hero tapes print across from left to right",
+      "spread: the map recolors country by country as the years advance",
+      "cadence: the airlift readout counts seconds between landings"
+    ],
+    "interactionSignature": [
+      "count the dead in a town of 1,000",
+      "set promise against practice",
+      "guess whose telegram",
+      "move the year on the map",
+      "try to feed Berlin"
+    ],
+    "densityRhythm": "Ten cables, each a reading block with a primary quotation, most with an instrument and a cable note, then an index of terms and a closing judgment.",
+    "archivalBehavior": "Every quotation carries its writer, place and date. Photographs credit their collection and catalog number. The map says it uses joined present day borders.",
+    "endingLanguage": "The student names the moment that made the Cold War hardest to avoid and tells it from the other side as well."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The silver gray of Signal Corps prints, the cream of teletype paper, and the red and blue of postwar map conventions",
+    "edgeTreatment": "Thin rules above and below every dateline slug, framed plates with corner ticks, perforated tape edges",
+    "controlLanguage": "Square monospace keys that turn teletype cream when chosen, and amber range sliders",
+    "spacingLanguage": "Each section is a numbered cable with a dateline slug naming its place and date",
+    "transitionLanguage": "Natural scrolling, with the hero tapes printing once and every other change driven by the instruments"
+  }
+}
