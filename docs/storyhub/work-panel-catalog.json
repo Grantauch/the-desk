@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 99,
+  "catalogueCount": 100,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -494,6 +494,11 @@
     },
     {
       "hub": "ush9-the-fine-print.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-double-security.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
