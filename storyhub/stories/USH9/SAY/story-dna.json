@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SAY",
+  "title": "who gets a say",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "an election broadside shop: every claim about who may vote is set in big wood type, pulled on a hand press, and posted on the wall"
+    ],
+    "paletteIntent": "cream newsprint ground, black press ink, broadside vermilion for what was denied or contested, navy for subheads and representative government, a muted green only for people on the rolls",
+    "typographyIntent": "a heavy slab wood-type face for headlines and broadsides, an eighteenth century Caslon for reading text, a condensed gothic for slugs, labels and keys",
+    "textureLanguage": [
+      "a faint ruled newsprint grain",
+      "double rules between sheets",
+      "ink drop shadows that sit off the paper like a pulled print",
+      "rubber stamps on the poll book"
+    ],
+    "shapeLanguage": "rectangular broadsides with double borders, numbered red slugs, square keys like type sorts, pillars and stamped cards",
+    "motionGrammar": [
+      "set: each broadside arrives as blocks of type dropped into the forme column by column, then the platen comes down",
+      "break: on the poll book, a card that loses the vote breaks into pieces that fall off the sheet",
+      "strike: a card that wins the vote is struck onto the sheet with a splash of ink"
+    ],
+    "interactionSignature": [
+      "test Adams's prediction",
+      "raise the pillars",
+      "switch wider and narrower",
+      "count the popular and electoral vote",
+      "turn the year on the poll book"
+    ],
+    "densityRhythm": "Nine numbered sheets, each a reading block with a primary source broadside, several with an instrument and a note, then the poll book, terms and a final argument.",
+    "archivalBehavior": "Every broadside names its speaker, place and date. Every picture names its Library of Congress number. Representative poll book cards are labeled as types, not real people.",
+    "endingLanguage": "The student turns the poll book from 1776 to 1880, watches people break off and get struck onto the rolls, and argues which turning point moved the line most and who moved it."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The black and red of nineteenth century election broadsides and the cream of rag newsprint in the Library of Congress prints",
+    "edgeTreatment": "Double rules between sheets, double borders on broadsides, a hard offset ink shadow on every pulled sheet",
+    "controlLanguage": "Square keys bordered like type sorts that ink black when chosen",
+    "spacingLanguage": "Each section is a numbered sheet with a red slug naming its years and its turning point",
+    "transitionLanguage": "Natural scrolling; type is set and cards break or are struck inside the sheets, nothing moves the page"
+  }
+}
