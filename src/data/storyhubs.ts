@@ -80,6 +80,25 @@ export const storyHubs: StoryHub[] = [
   },
 
   {
+    slug: 'ush9-who-gets-a-say',
+    href: '/hubs/ush9-who-gets-a-say.html',
+    title: 'who gets a say',
+    course: 'us history 9',
+    unit: 'foundations',
+    period: '1776–1877',
+    status: 'interactive lesson · michigan F1.2',
+    question: 'Government rests on the consent of the governed. Between the Revolution and the end of Reconstruction, whose consent counted, and who moved the line?',
+    blurb: 'Watch broadsides set in wood type as the country redraws its political people three times, from Abigail Adams and Patrick Henry to Michigan\'s 1835 constitution, Black soldiers, Robert Smalls and the first Black members of Congress, then turn a poll book from 1776 to 1880.',
+    cover: '/storyhub/ush9/who-gets-a-say/assets/congress-1872.webp',
+    coverAlt: 'Currier and Ives group portrait of the first Black senator and representatives in Congress, 1872',
+    topics: ['political society', 'suffrage', 'consent of the governed', 'abigail adams', 'john adams', 'new jersey 1807', 'ratification', 'patrick henry', 'james madison', 'jacksonian democracy', 'michigan constitution 1835', 'stevens t. mason', 'election of 1860', 'secession', 'us colored troops', 'robert smalls', 'reconstruction acts', 'hiram revels', 'compromise of 1877'],
+    inside: [
+      'Nine sheets with 12 Library of Congress pictures, each broadside set in wood type as it scrolls into view.',
+      'A test of John Adams\'s 1776 prediction, thirteen ratification pillars, wider and narrower voting from 1807 to 1855, the 1860 popular and electoral vote, and a poll book of ten Americans from 1776 to 1880 where lost votes break apart and won votes are struck on.',
+      'Ten written responses with GrantDesk Turn In.',
+    ],
+  },
+  {
     slug: 'ush9-the-paper-wall',
     href: '/hubs/ush9-the-paper-wall.html',
     title: 'the paper wall',
