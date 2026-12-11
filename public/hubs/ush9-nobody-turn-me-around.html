@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nobody Turn Me Around | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the civil rights movement, from the Double V campaign of World War II through Brown v. Board, Montgomery, Little Rock, the sit-ins, Birmingham, the Civil Rights Act of 1964, Freedom Summer, Selma and the Voting Rights Act of 1965.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700&family=Special+Elite&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#efe8d6;--paper2:#e5dbc3;--paper3:#f7f2e5;--ink:#1c1a1e;--soft:#55504a;--faint:#857e72;--line:#c9bb9a;
+  --rust:#a8341c;--rust2:#7d2412;--green:#2c5a43;--green2:#3f7a5c;--mustard:#d39d17;
+  --head:'Archivo Black','Arial Black',sans-serif;--ui:'Archivo','Arial Narrow',sans-serif;--type:'Special Elite','Courier New',monospace;--serif:'Literata',Georgia,serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.1rem/1.68 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background:
+  radial-gradient(ellipse at 20% 0,rgba(255,255,255,.55),transparent 55%),
+  repeating-linear-gradient(0deg,rgba(80,60,20,.025) 0 1px,transparent 1px 4px)}
+main{position:relative;z-index:2}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:7vh 0 6vh;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr minmax(0,500px);gap:clamp(24px,5vw,64px);align-items:center}
+.kick{font:500 .82rem/1.4 var(--ui);letter-spacing:.16em;color:var(--soft);text-transform:uppercase;margin-bottom:18px}
+h1{font:400 clamp(3rem,8.4vw,6.9rem)/.88 var(--head);letter-spacing:-.02em;margin:0 0 22px;text-transform:uppercase}
+h1 .rust{color:var(--rust)}
+h1 span.sub{display:block;font:400 clamp(.95rem,.19em,1.4rem)/1.35 var(--type);letter-spacing:.02em;color:var(--soft);margin-top:20px;text-transform:none}
+.lede{font-size:clamp(1.08rem,1.5vw,1.24rem);max-width:35em}
+.tracks{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:0 22px;margin:26px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.tracks li{border-bottom:1px solid var(--line)}
+.tracks a{display:flex;gap:10px;align-items:baseline;padding:8px 0;color:var(--ink);text-decoration:none;font:500 .92rem/1.25 var(--ui)}
+.tracks a b{font:400 .78rem/1 var(--type);color:var(--rust);min-width:1.8em}
+.tracks a:hover{color:var(--rust)}
+
+/* the mimeograph stage (HTML in canvas, with a plain fallback) */
+.stage{position:relative}
+.stage canvas.mimeo{display:block;width:100%;box-shadow:0 2px 0 rgba(0,0,0,.05),0 22px 40px -18px rgba(40,30,10,.45)}
+.sheet{position:relative;background:var(--paper3);color:var(--ink);font:400 1rem/1.5 var(--type);padding:clamp(20px,3.4vw,34px);box-shadow:0 2px 0 rgba(0,0,0,.05),0 22px 40px -18px rgba(40,30,10,.45)}
+.sheet.flat{background:
+  repeating-linear-gradient(0deg,rgba(28,26,30,.035) 0 2px,transparent 2px 23px),var(--paper3);text-shadow:0 0 .6px rgba(28,26,30,.7)}
+.stage.live .sheet{background:rgba(255,255,255,.012);box-shadow:none;text-shadow:none}
+.leaflet .head{font:400 1.05rem/1.3 var(--type);letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:12px}
+.leaflet p{font:400 1.02rem/1.5 var(--type);margin:0 0 .7em}
+.leaflet p.big{font:400 1.55rem/1.2 var(--type);text-transform:uppercase;margin:14px 0}
+.leaflet .src{font:400 .74rem/1.4 var(--type);color:var(--soft);border-top:1px dashed var(--ink);padding-top:8px;margin:14px 0 0}
+.hicnote{font:500 .74rem/1.4 var(--ui);letter-spacing:.06em;color:var(--faint);margin-top:10px;text-transform:uppercase}
+
+/* sections */
+section.track{padding:clamp(64px,10vh,118px) 0 clamp(40px,6vh,70px);position:relative}
+section.track:nth-of-type(even){background:linear-gradient(180deg,rgba(229,219,195,.55),rgba(229,219,195,.15))}
+.slug{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:6px 22px;border-top:3px solid var(--ink);padding-top:12px;margin-bottom:30px}
+.slug .no{font:400 clamp(3rem,7vw,5.2rem)/.8 var(--head);color:var(--rust);letter-spacing:-.03em}
+.slug .song{font:400 1rem/1.3 var(--type);color:var(--ink)}
+.slug .song small{display:block;font:500 .72rem/1.2 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:4px}
+.slug .when{font:500 .8rem/1.2 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-align:right}
+h2{font:400 clamp(2.1rem,4.8vw,3.6rem)/1 var(--head);margin:0 0 22px;letter-spacing:-.015em;text-transform:uppercase}
+h3{font:700 1.3rem/1.2 var(--ui);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.one{grid-template-columns:1fr}
+.cols.test{grid-template-columns:1fr}
+.teststage{max-width:820px;width:100%;margin:8px auto 0}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:24px}
+blockquote{margin:24px 0;padding:4px 0 4px 20px;border-left:5px solid var(--ink);font:400 1.22rem/1.5 var(--serif);font-style:italic}
+blockquote.r{border-left-color:var(--rust)}
+blockquote cite{display:block;font:500 .74rem/1.4 var(--ui);font-style:normal;letter-spacing:.1em;color:var(--soft);margin-top:8px;text-transform:uppercase}
+figure{margin:0}
+.plate{background:#fff;padding:10px 10px 4px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 16px 30px -16px rgba(40,30,10,.5);transform:rotate(var(--r,0deg))}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .86rem/1.45 var(--serif);color:var(--ink);padding:10px 2px 8px}
+.plate figcaption small{display:block;font:500 .7rem/1.4 var(--ui);letter-spacing:.06em;color:var(--faint);margin-top:4px;text-transform:uppercase}
+.plate.sm{max-width:380px}
+.doc{background:transparent;box-shadow:none;padding:0}
+.doc img{box-shadow:0 1px 0 rgba(0,0,0,.08),0 16px 30px -16px rgba(40,30,10,.5)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.mi{background:var(--green);color:#f3efe2;padding:18px 20px;margin:26px 0 0}
+.mi b.k{display:block;font:500 .72rem/1.2 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:#f1cf6d;margin-bottom:6px}
+.mi a{color:#f1cf6d}
+.rules{background:var(--paper3);border:2px dashed var(--ink);padding:16px 20px;font:400 1rem/1.55 var(--type);margin:22px 0}
+.rules b{display:block;font:500 .72rem/1.2 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-bottom:6px}
+
+/* instruments */
+.desk{background:var(--paper3);border:2px solid var(--ink);padding:clamp(18px,3vw,28px);margin:30px 0 0;position:relative}
+.desk::before{content:"";position:absolute;inset:6px -8px -8px 6px;border:2px solid var(--ink);z-index:-1;background:var(--paper2)}
+.desk .lab{font:500 .74rem/1.2 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:700 .84rem/1 var(--ui);letter-spacing:.04em;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:10px 13px;cursor:pointer;border-radius:0;box-shadow:3px 3px 0 var(--ink)}
+.key:hover{background:#fff}
+.key:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.key[aria-pressed=true]{background:var(--green);color:#fff}
+.key:disabled{opacity:.45;cursor:default;box-shadow:none}
+.readout{font:400 1.02rem/1.55 var(--serif);min-height:3em}
+.readout strong{font-family:var(--ui);font-weight:700}
+/* school grid */
+.grid1000{display:grid;grid-template-columns:repeat(40,1fr);gap:3px;max-width:560px;margin:4px 0 16px}
+.grid1000 i{display:block;aspect-ratio:1;background:#cfc4aa;transition:background .3s}
+.grid1000 i.on{background:var(--green)}
+/* bus */
+.buswrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:start}
+.bus svg{display:block;width:100%;height:auto}
+.bus .seat{transition:fill .35s}
+.busline{transition:transform .6s cubic-bezier(.5,0,.2,1)}
+.stopbar{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.stopbar span{font:500 .72rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--line);color:var(--faint)}
+.stopbar span.on{border-color:var(--ink);color:var(--ink);background:#fff}
+.caption{font:400 1rem/1.55 var(--serif);background:#fff;border-left:5px solid var(--mustard);padding:12px 14px;min-height:8.5em}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 .78rem/1.3 var(--ui);color:var(--soft);margin:10px 0}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:14px;height:14px;display:inline-block;flex:none;border:1px solid var(--ink)}
+/* votes */
+.vgroups{display:grid;gap:14px}
+.vg h4{margin:0 0 6px;font:700 .86rem/1.3 var(--ui)}
+.vg h4 small{font-weight:500;color:var(--soft)}
+.vdots{display:flex;flex-wrap:wrap;gap:3px}
+.vdots i{width:9px;height:9px;background:var(--green)}
+.vdots i.n{background:var(--rust)}
+.chamber{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.chamber > div > h3{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase}
+/* registration bars */
+.regrow{display:grid;grid-template-columns:9.5em 1fr 3.6em;gap:10px;align-items:center;margin:0 0 7px;font:500 .86rem/1.2 var(--ui)}
+.regrow .bar{height:18px;background:#d9cfb6;position:relative}
+.regrow .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--green);transition:width .6s cubic-bezier(.4,0,.2,1)}
+.regrow .bar u{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed var(--ink);text-decoration:none}
+.regrow.hot{color:var(--rust)}
+.regrow.hot .bar i{background:var(--rust)}
+.regrow output{text-align:right;font-weight:700}
+
+/* the registrar's test sheet */
+.form h3{font:400 1.1rem/1.3 var(--type);text-transform:uppercase;letter-spacing:.05em;margin:0}
+.form .formhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:14px}
+.form .formhead small{font:400 .74rem/1.4 var(--type)}
+.form .part{border-top:1px dashed var(--ink);padding-top:12px;margin-top:16px}
+.form .part > b{display:block;font:400 .95rem/1.3 var(--type);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.form .sec{font:400 .86rem/1.5 var(--type);margin:0 0 12px;text-align:justify}
+.form .mumble{font:400 1.6rem/1.2 var(--type);min-height:1.4em;text-align:center;padding:8px 0;border:1px solid var(--ink);margin:0 0 10px;background:transparent}
+.form textarea,.form input[type=text]{width:100%;font:400 1rem/1.5 var(--type);color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--ink);padding:4px 2px;outline:none;resize:vertical}
+.form textarea{border:1.5px solid var(--ink);min-height:6.5em;padding:8px}
+.form textarea:focus,.form input[type=text]:focus{border-color:var(--rust);box-shadow:0 2px 0 var(--rust)}
+.form ol{margin:0;padding-left:1.4em}
+.form li{margin:0 0 12px;font:400 .95rem/1.45 var(--type)}
+.form .opts{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:4px}
+.form label.o{display:flex;align-items:center;gap:6px;cursor:pointer}
+.form input[type=radio]{accent-color:var(--rust);width:17px;height:17px}
+.form .fbtn{font:400 .95rem/1 var(--type);text-transform:uppercase;letter-spacing:.06em;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:10px 14px;cursor:pointer}
+.form .fbtn:hover{background:rgba(0,0,0,.04)}
+.form .fbtn:focus-visible{outline:3px solid var(--rust)}
+.form .fbtn:disabled{opacity:.4;cursor:default}
+.form .result{margin-top:16px;border:2px solid var(--ink);padding:64px 14px 14px;position:relative}
+.form .stamp{position:absolute;right:14px;top:14px;transform:rotate(-8deg);font:400 1.7rem/1 var(--head);color:#b3261a;border:4px solid #b3261a;padding:6px 12px;letter-spacing:.06em;background:transparent}
+.form .tick{color:#2f6b3a}.form .miss{color:#b3261a}
+.form .redo{font:400 .8rem/1 var(--type);background:transparent;border:0;text-decoration:underline;cursor:pointer;color:var(--ink);padding:0;margin-top:10px}
+
+/* questions */
+.qbox{background:#fff;border:2px solid var(--ink);padding:clamp(18px,3vw,28px);margin:34px 0 0;box-shadow:6px 6px 0 var(--ink)}
+.qbox h4{font:500 .74rem/1 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin:0 0 14px}
+.q label{display:block;font:600 1.04rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1.5px solid var(--ink);background:var(--paper3);color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:500 .72rem/1.3 var(--ui);color:var(--soft);margin-top:6px;letter-spacing:.04em}
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--paper3);border:2px solid var(--ink);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:400 1.15rem/1.15 var(--head);text-transform:uppercase;margin-bottom:6px}
+.term i{display:block;font:500 .74rem/1.4 var(--ui);font-style:normal;color:var(--soft);margin-top:8px;letter-spacing:.04em}
+footer{padding:60px 0 120px;border-top:3px solid var(--ink);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:500 .78rem/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(239,232,214,.98) 62%,rgba(239,232,214,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .78rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;background:var(--paper3);color:var(--ink);border:2px solid var(--ink);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--ink);color:var(--paper)}
+.castnow{font:400 .8rem/1.2 var(--type);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:#fff;color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.castpanel b{display:block;font:500 .72rem/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-bottom:8px}
+@media (max-width:860px){
+  .hero .wrap,.cols,.buswrap,.chamber{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .slug{grid-template-columns:auto 1fr}.slug .when{grid-column:1/-1;text-align:left}
+  .regrow{grid-template-columns:7.5em 1fr 3.4em}
+}
+@media (max-width:520px){.pair{grid-template-columns:1fr}.grid1000{gap:2px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#doublev">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="Nobody Turn Me Around" data-who="Black Americans across the South and the nation, the students, ministers, maids, lawyers and soldiers who built the movement, and the presidents, judges, governors and members of Congress who answered it." data-what="The civil rights movement: how African Americans used the courts, boycotts, sit-ins, marches and voter drives to end legal segregation and win back the vote." data-when="1941 to 1965" data-where="Mostly the South: Montgomery, Little Rock, Greensboro, Birmingham, Mississippi and Selma. Also Washington, D.C., and Detroit.">
+ <div class="wrap">
+  <div>
+   <p class="kick">U.S. History 9 · Unit 8 · Civil Rights and the Soundtrack of a Movement</p>
+   <h1>Nobody <span class="rust">turn me</span> around<span class="sub">The civil rights movement, 1941 to 1965</span></h1>
+   <p class="lede">In the summer of 1964, voter registration workers in Mississippi sang an old spiritual with new words: "Ain't gonna let nobody turn me around." By then the movement had already won in the Supreme Court and on the buses of Montgomery. It had not yet won the right to vote. This is the story of how ordinary people got there, told in ten tracks, from the war against Hitler to the bridge at Selma.</p>
+   <ol class="tracks" aria-label="Tracks in this lesson">
+    <li><a href="#doublev"><b>01</b>Double V</a></li><li><a href="#court"><b>02</b>The Court speaks</a></li><li><a href="#montgomery"><b>03</b>Montgomery</a></li><li><a href="#littlerock"><b>04</b>Little Rock</a></li><li><a href="#sitin"><b>05</b>Sit down</a></li><li><a href="#birmingham"><b>06</b>Birmingham to Washington</a></li><li><a href="#bill"><b>07</b>The bill</a></li><li><a href="#test"><b>08</b>The test</a></li><li><a href="#selma"><b>09</b>Selma</a></li><li><a href="#ballot"><b>10</b>The ballot</a></li>
+   </ol>
+  </div>
+  <div>
+   <div class="stage" id="leafStage">
+    <article class="sheet leaflet flat" id="leaflet" aria-label="The Montgomery boycott leaflet, December 2, 1955">
+     <div class="head">Friday, December 2, 1955 · Montgomery</div>
+     <p>"Another Negro woman has been arrested and thrown in jail because she refused to get up out of her seat on the bus for a white person to sit down. ...</p>
+     <p>Three-fourths of the riders are Negroes, yet we are arrested, or have to stand over empty seats. If we do not do something to stop these arrests, they will continue. The next time it may be you, or your daughter, or mother. ...</p>
+     <p class="big">Don't ride the buses to work, to town, to school, or anywhere on Monday."</p>
+     <p class="src">Written by Jo Ann Robinson of the Women's Political Council the night Rosa Parks was arrested, and run off on a mimeograph machine at Alabama State College before dawn.</p>
+    </article>
+   </div>
+   <p class="hicnote" id="leafNote">The leaflet prints on a mimeograph drum in browsers with HTML in canvas.</p>
+  </div>
+ </div>
+</header>
+
+<section class="track" id="doublev" data-who="James G. Thompson, a cafeteria worker at an aircraft plant in Wichita, Kansas. A. Philip Randolph, the union leader. The Tuskegee Airmen. Isaac Woodard, a Black Army veteran. Presidents Franklin Roosevelt and Harry Truman." data-what="The Double V campaign for victory over fascism abroad and racism at home, and the first federal orders against discrimination in defense jobs and the armed forces." data-when="1941 to 1948" data-where="Wichita, Pittsburgh, Washington, D.C., the air bases of Italy, and Batesburg, South Carolina.">
+ <div class="wrap">
+  <div class="slug"><span class="no">01</span><span class="song"><small>Track one</small>"Oh, Freedom" · spiritual, sung since the Civil War</span><span class="when">1941 to 1948</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Double V</h2>
+    <p>In January 1942, a month after Pearl Harbor, a 26 year old cafeteria worker at the Cessna aircraft plant in Wichita, Kansas, wrote a letter to the <i>Pittsburgh Courier</i>, the most widely read Black newspaper in the country. James G. Thompson was ready to fight. He wanted to know what he would be fighting for.</p>
+    <blockquote>"Should I sacrifice my life to live half American?"<cite>James G. Thompson, letter to the Pittsburgh Courier, January 31, 1942</cite></blockquote>
+    <p>Thompson proposed a "double V": victory over the enemy overseas and victory over racism at home. The <i>Courier</i> turned it into a campaign with a logo, pins and photographs of readers flashing the sign. More than a million Black Americans served in the armed forces, in segregated units, often under white officers. The Army Air Forces trained Black pilots only at Tuskegee, Alabama. Their 332nd Fighter Group flew escort missions over Europe from Italy.</p>
+    <p>The fight at home started before Pearl Harbor. In 1941 A. Philip Randolph, the head of the Brotherhood of Sleeping Car Porters, threatened to bring 100,000 Black workers to march on Washington unless the defense plants opened their jobs. Six days before the march, President Roosevelt signed Executive Order 8802, which banned discrimination in defense industries. Randolph called off the march. He did not forget the idea.</p>
+    <p>After the war, Black veterans came home to the same laws they had left. In February 1946 a police chief in Batesburg, South Carolina, beat Sergeant Isaac Woodard, still in uniform, so badly that he was blinded for life. President Truman was horrified when he heard. In July 1948 he ordered the armed forces desegregated. The Army dissolved its last all-Black unit in 1954.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--r:.6deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/tuskegee-1945.webp" width="1100" height="1144" alt="Rows of Black pilots in flight jackets and caps sit at long tables listening to a briefing." loading="lazy"><figcaption>Pilots of the 332nd Fighter Group, the Tuskegee Airmen, at a briefing in Ramitelli, Italy, March 1945.<small>Toni Frissell, Library of Congress, LC-DIG-ppmsca-13260</small></figcaption></figure>
+    <figure class="plate sm doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/eo9981-1948.webp" width="900" height="1439" alt="A typed executive order with the heading Establishing the President's Committee on Equality of Treatment and Opportunity in the Armed Services." loading="lazy"><figcaption>Executive Order 9981, July 26, 1948: "equality of treatment and opportunity for all persons in the armed services without regard to race, color, religion or national origin."<small>National Archives, General Records of the U.S. Government</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 1</h4>
+   <div class="q"><label for="q-doublev-1">James Thompson asked whether he should "sacrifice my life to live half American." How did the Second World War change what Black soldiers and workers expected from their own country? Use one fact from this track.</label><textarea id="q-doublev-1" name="q-doublev-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="court" data-who="Thurgood Marshall and the lawyers of the NAACP Legal Defense Fund, the Brown family of Topeka and the other plaintiffs, Chief Justice Earl Warren, 101 Southern members of Congress, and the Black students of Front Royal, Virginia." data-what="Brown v. Board of Education, the ruling that ended legal school segregation, and the campaign of massive resistance against it." data-when="1952 to 1965" data-where="The Supreme Court in Washington, Topeka, Kansas, and school districts across the South." >
+ <div class="wrap">
+  <div class="slug"><span class="no">02</span><span class="song"><small>Track two</small>"Ain't Gonna Let Nobody Turn Me Around" · spiritual, new words in the movement</span><span class="when">1952 to 1965</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The Court speaks</h2>
+    <p>For twenty years the lawyers of the NAACP, led by Thurgood Marshall, had attacked segregation one courtroom at a time. In 1952 the Supreme Court heard five school cases together. The first plaintiff named was Oliver Brown, a welder and assistant pastor in Topeka, Kansas, whose daughter Linda had to cross a railroad yard to catch a bus to a Black school, though a white school stood seven blocks from home.</p>
+    <p>The Truman administration filed a brief on the side of the Black families. Its reason was the Cold War.</p>
+    <blockquote>"Racial discrimination furnishes grist for the Communist propaganda mills, and it raises doubts even among friendly nations as to the intensity of our devotion to the democratic faith."<cite>Brief for the United States as friend of the court, Brown v. Board of Education, December 1952</cite></blockquote>
+    <p>On May 17, 1954, Chief Justice Earl Warren read a unanimous decision.</p>
+    <blockquote class="r">"We conclude that in the field of public education the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal."<cite>Brown v. Board of Education of Topeka, May 17, 1954</cite></blockquote>
+    <p>The Court did not say when. A year later, in a second decision, it told district courts to end segregation "with all deliberate speed." Southern leaders heard "deliberate." In March 1956, 19 senators and 82 representatives signed the Southern Manifesto, calling Brown "a clear abuse of judicial power" and promising to resist it by "lawful means." Virginia's leaders called their plan massive resistance. In 1958 the state closed schools rather than admit Black students. When Warren County High School in Front Royal reopened under a court order in February 1959, 22 Black students walked in. White families kept their children home. Prince Edward County, Virginia, shut its public schools entirely from 1959 to 1964.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--r:-.7deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/front-royal-1959.webp" width="1200" height="792" alt="A crowd of reporters, parents and onlookers in winter coats gathers on a street beside parked cars." loading="lazy"><figcaption>Reporters and onlookers outside Warren County High School in Front Royal, Virginia, on February 19, 1959, the second day it was open to Black students.<small>Thomas J. O'Halloran, U.S. News &amp; World Report, Library of Congress, LC-DIG-ppmsca-71126</small></figcaption></figure>
+    <figure class="plate sm doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/brown-judgment-1955.webp" width="774" height="1273" alt="A typed Supreme Court judgment in Brown v. Board of Education, signed for Chief Justice Warren, May 31, 1955." loading="lazy"><figcaption>The Court's judgment of May 31, 1955, sending the cases back to the lower courts to act "with all deliberate speed."<small>National Archives, Records of the Supreme Court</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="schoolDesk">
+   <p class="lab">Instrument · 1,000 students</p>
+   <p class="how">Each square is one of every 1,000 Black students in the eleven states of the old Confederacy. Green squares attended school with any white students at all. Choose a school year.</p>
+   <div class="keys" role="group" aria-label="School year">
+    <button type="button" class="key" data-y="1954" aria-pressed="true">1954 to 55</button>
+    <button type="button" class="key" data-y="1964" aria-pressed="false">1964 to 65</button>
+    <button type="button" class="key" data-y="1965" aria-pressed="false">1965 to 66</button>
+   </div>
+   <div class="grid1000" id="grid1000" role="img"></div>
+   <p class="readout" id="schoolOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 2</h4>
+   <div class="q"><label for="q-court-1">Brown said separate schools were "inherently unequal." Ten years later almost every Black student in the South still went to an all-Black school. Why did the ruling change so little at first, and what finally started to move the numbers? Use the instrument.</label><textarea id="q-court-1" name="q-court-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="montgomery" data-who="Rosa Parks, a 42 year old seamstress and secretary of the Montgomery NAACP. James F. Blake, the bus driver. Jo Ann Robinson and the Women's Political Council. E. D. Nixon. Martin Luther King Jr., a 26 year old minister. About 40,000 Black riders who walked." data-what="Rosa Parks's arrest and the bus boycott that followed, which lasted 381 days and ended segregated seating on Montgomery's buses." data-when="December 1, 1955, to December 21, 1956" data-where="Montgomery, Alabama. Later Detroit, Michigan, and the Henry Ford Museum in Dearborn.">
+ <div class="wrap">
+  <div class="slug"><span class="no">03</span><span class="song"><small>Track three</small>"Keep Your Eyes on the Prize" · old gospel song, new words in the movement</span><span class="when">1955 to 1956</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Montgomery</h2>
+    <p>On Thursday, December 1, 1955, Rosa Parks finished her shift as a seamstress at the Montgomery Fair department store and boarded the Cleveland Avenue bus. She was 42 years old and the secretary of the local NAACP. She took a seat in the first row behind the section saved for white riders.</p>
+    <p>The city's rule was simple on paper and slippery on the bus. White riders sat from the front. Black riders paid at the front, got off, and boarded again at the back door, then filled the bus from the rear. Where one section ended and the other began was up to the driver. Nine months earlier a 15 year old named Claudette Colvin had been arrested on a Montgomery bus for refusing to give up her seat.</p>
+    <p>Use the bus below to follow what happened at the third stop.</p>
+    <div class="desk" id="busDesk" style="margin-top:6px">
+     <p class="lab">Instrument · The moving line</p>
+     <p class="how">A simplified bus with 36 seats. Press Next stop to see who boards and where the driver puts the line.</p>
+     <div class="stopbar" id="stopbar" aria-hidden="true"><span>Court Square</span><span>Next stop</span><span>Empire Theatre</span><span>Police</span></div>
+     <div class="buswrap">
+      <div class="bus" id="bus"></div>
+      <div>
+       <div class="caption" id="busCap" aria-live="polite"></div>
+       <div class="keys" style="margin-top:12px"><button type="button" class="key" id="busNext">Next stop</button><button type="button" class="key" id="busReset">Start over</button></div>
+       <div class="legend"><span><i style="background:#f7f2e5"></i>Empty seat</span><span><i style="background:#8d8a83"></i>White rider</span><span><i style="background:#2c5a43"></i>Black rider</span><span><i style="background:#a8341c"></i>Rosa Parks</span></div>
+      </div>
+     </div>
+    </div>
+    <p style="margin-top:28px">When Parks refused, Blake called the police. Officers F. B. Day and D. W. Mixon arrested her. Their report is below. On Monday, December 5, she was found guilty and fined $10 plus $4 in court costs. That night thousands packed the Holt Street Baptist Church and voted to keep walking. They chose a new minister in town, Martin Luther King Jr., to lead the Montgomery Improvement Association.</p>
+    <p>Black riders had been about three of every four passengers. For 381 days most of them walked or rode in a carpool system of more than 300 cars. King's house was bombed in January 1956. In February a grand jury indicted 89 boycott leaders under an old state law against boycotts. The case that ended it was not Parks's. Four other Black women, Aurelia Browder, Susie McDonald, Claudette Colvin and Mary Louise Smith, sued the city. On November 13, 1956, the Supreme Court agreed that bus segregation was unconstitutional. On December 21 the boycotters rode again, sitting where they chose.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/parks-report-1955.webp" width="783" height="991" alt="A Montgomery police department report form filled in by typewriter, dated 12-1-55." loading="lazy"><figcaption>The arrest report. "We received a call upon arrival the bus operator said he had a colored female sitting in the white section of the bus, and would not move back. We (Day &amp; Mixon) also saw her."<small>National Archives at Atlanta, Records of the U.S. District Courts, Browder v. Gayle</small></figcaption></figure>
+    <figure class="plate sm doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/parks-prints-1955.webp" width="1000" height="995" alt="A fingerprint card with ten inked fingerprints and the signature Rosa L. Parks." loading="lazy"><figcaption>Rosa Parks's fingerprint card, taken after her arrest.<small>National Archives at Atlanta, Browder v. Gayle</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="mi">
+   <b class="k">Michigan connection</b>
+   <div class="pair">
+    <div>
+     <p>Parks lost her job at the department store. She and her husband Raymond received death threats, and in 1957 they moved to Detroit, where her brother lived. From 1965 to 1988 she worked in the Detroit office of Congressman John Conyers. She died in Detroit in 2005 and became the first woman to lie in honor in the U.S. Capitol.</p>
+     <p style="margin:0">The bus is in Michigan too. Bus No. 2857 sat in an Alabama field for decades. The Henry Ford Museum in Dearborn bought it in 2001 and restored it. You can sit in her seat.</p>
+    </div>
+    <figure class="plate" style="--r:.8deg;color:var(--ink)"><img src="/storyhub/ush9/nobody-turn-me-around/assets/bus-2857.webp" width="1200" height="800" alt="A man in a suit sits by the window of an old city bus with rows of green seats." loading="lazy"><figcaption>President Barack Obama sits on Bus No. 2857 at the Henry Ford Museum in Dearborn, April 18, 2012.<small>White House Photo Office, National Archives</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 3</h4>
+   <div class="q"><label for="q-bus-1">The police report says Parks was "sitting in the white section of the bus." Use the moving line to explain how that statement was true and also misleading. Then explain why a boycott, not one arrest, changed the buses.</label><textarea id="q-bus-1" name="q-bus-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="littlerock" data-who="The Little Rock Nine: Minnijean Brown, Elizabeth Eckford, Ernest Green, Thelma Mothershed, Melba Pattillo, Gloria Ray, Terrence Roberts, Jefferson Thomas and Carlotta Walls. Daisy Bates of the Arkansas NAACP. Governor Orval Faubus. President Dwight Eisenhower and the 101st Airborne Division." data-what="The first big test of Brown in the Deep South, when a governor used soldiers to keep Black students out and a president used soldiers to bring them in." data-when="September 1957 to May 1958" data-where="Central High School, Little Rock, Arkansas.">
+ <div class="wrap">
+  <div class="slug"><span class="no">04</span><span class="song"><small>Track four</small>"We Shall Not Be Moved" · spiritual and union song</span><span class="when">1957 to 1959</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Little Rock</h2>
+    <p>The school board of Little Rock, Arkansas, chose nine Black students to enter Central High School in September 1957. On September 2, the night before school began, Governor Orval Faubus sent the Arkansas National Guard to surround the school. Elizabeth Eckford, 15, did not get the message that the nine would arrive together. She walked up alone, was turned away by soldiers, and walked back through a screaming crowd to a bus bench.</p>
+    <p>A federal judge ordered the Guard removed. On September 23 the nine got inside through a side door while a mob of more than a thousand fought police out front. By noon the police took the students home for their own safety. The next day President Eisenhower did something no president had done since Reconstruction. He sent about 1,200 soldiers of the 101st Airborne Division to a Southern city to protect Black citizens, and he put the Arkansas Guard under federal command.</p>
+    <blockquote>"Mob rule cannot be allowed to override the decisions of our courts."<cite>Dwight D. Eisenhower, radio and television address, September 24, 1957</cite></blockquote>
+    <p>Eisenhower did not speak about justice. He spoke about the law, and about the world watching.</p>
+    <blockquote>"At a time when we face grave situations abroad because of the hatred that Communism bears toward a system of government based on human rights, it would be difficult to exaggerate the harm that is being done to the prestige and influence, and indeed to the safety, of our nation and the world. Our enemies are gloating over this incident and using it everywhere to misrepresent our whole nation."<cite>The same address</cite></blockquote>
+    <p>Soldiers walked the nine to class for the rest of the year. Inside, students kicked, tripped and spat on them. Minnijean Brown was expelled in February after she answered her tormentors back. In May 1958 Ernest Green became the first Black graduate of Central High. Then Faubus closed every public high school in Little Rock for the 1958 to 1959 school year rather than integrate them.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--r:-.6deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/little-rock-1957.webp" width="1200" height="973" alt="Soldiers with rifles walk beside an Army jeep and car while a Black student in a skirt and blouse steps from the car under tall trees." loading="lazy"><figcaption>Soldiers of the 101st Airborne Division walk students of the Little Rock Nine from an Army vehicle to Central High School, September 27, 1957.<small>U.S. Army Signal Corps, National Archives 111-SC-515119</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 4</h4>
+   <div class="q"><label for="q-rock-1">Eisenhower gave two kinds of reasons for sending troops: one about the courts and one about the Cold War. Explain both. Which do you think mattered more to him, and why?</label><textarea id="q-rock-1" name="q-rock-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="sitin" data-who="Ezell Blair Jr., Franklin McCain, Joseph McNeil and David Richmond, freshmen at North Carolina A&amp;T. Diane Nash, John Lewis and the Nashville students. Ella Baker. The Freedom Riders of CORE and SNCC." data-what="The sit-ins at segregated lunch counters, the founding of the Student Nonviolent Coordinating Committee, and the Freedom Rides on interstate buses." data-when="February 1960 to the fall of 1961" data-where="Greensboro, North Carolina, Nashville, Tennessee, Raleigh, and bus stations from Washington, D.C., to Jackson, Mississippi.">
+ <div class="wrap">
+  <div class="slug"><span class="no">05</span><span class="song"><small>Track five</small>"I'm Gonna Sit at the Welcome Table" · spiritual, new words at the lunch counters</span><span class="when">1960 to 1961</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Sit down</h2>
+    <p>On February 1, 1960, four freshmen from North Carolina A&amp;T bought school supplies at the Woolworth's in downtown Greensboro, then sat down at the lunch counter and ordered coffee. The store would sell a Black customer toothpaste but not a cup of coffee at the counter. They were not served. They stayed until closing and came back the next day with more students. Within weeks students were sitting in at lunch counters in dozens of Southern cities.</p>
+    <p>In Nashville, students had trained for months in workshops on nonviolence. They practiced being shoved, burned with cigarettes and called names without striking back. They carried a list of rules.</p>
+    <div class="rules"><b>From the Nashville students' rules, 1960</b>"Don't strike back nor curse if abused."<br>"Don't leave your seat until your leader has given you permission to do so."<br>"Remember love and nonviolence."</div>
+    <p>In April 1960, Ella Baker, a veteran organizer, called the student leaders to a meeting at Shaw University in Raleigh. They formed the Student Nonviolent Coordinating Committee, called SNCC. Baker told them to lead themselves rather than wait for older ministers. The Greensboro Woolworth's served its first Black customers at the counter on July 25, 1960.</p>
+    <p>The next year the Congress of Racial Equality sent Black and white riders on buses through the South to test a Supreme Court ruling against segregated bus stations. On May 14, 1961, a mob outside Anniston, Alabama, firebombed one of the buses. Riders on the second bus were beaten in Birmingham. SNCC students from Nashville took over the rides, and more than 400 Freedom Riders followed that summer. Hundreds were jailed in Mississippi. In September the Interstate Commerce Commission banned segregation in bus terminals.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--r:.7deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/woolworth-counter.webp" width="1024" height="768" alt="A long lunch counter with chrome stools, some with pink seats and some with blue." loading="lazy"><figcaption>The Woolworth's lunch counter in Greensboro, kept as it was and now part of the International Civil Rights Center and Museum, 2017.<small>Carol M. Highsmith, Library of Congress, LC-DIG-highsm-43826</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 5</h4>
+   <div class="q"><label for="q-sitin-1">Why did the students train for months and follow rules like "Don't strike back nor curse if abused"? Explain how staying calm while being attacked could make a protest stronger.</label><textarea id="q-sitin-1" name="q-sitin-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="birmingham" data-who="Martin Luther King Jr., Fred Shuttlesworth and the children of Birmingham. Commissioner of Public Safety Eugene "Bull" Connor. President John F. Kennedy. Medgar Evers. A. Philip Randolph, Bayard Rustin and about 250,000 marchers. Addie Mae Collins, Cynthia Wesley, Carole Robertson and Denise McNair." data-what="The Birmingham campaign, Kennedy's call for a civil rights law, and the March on Washington for Jobs and Freedom." data-when="April to September 1963" data-where="Birmingham, Alabama, Jackson, Mississippi, and the National Mall in Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">06</span><span class="song"><small>Track six</small>"Which Side Are You On?" · union song, new words in the movement</span><span class="when">1963</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Birmingham to Washington</h2>
+    <p>Birmingham, Alabama, was the most segregated big city in America. Black homes and churches had been bombed so many times that people called it "Bombingham." In April 1963 King and the Reverend Fred Shuttlesworth began a campaign of marches and sit-ins there. King was jailed on Good Friday. When too few adults were willing to risk arrest, the leaders made a hard choice. On May 2 more than a thousand children and teenagers marched out of the Sixteenth Street Baptist Church. Hundreds were jailed. The next day Bull Connor's police turned fire hoses and dogs on them. Photographs of children knocked flat by water went around the world. Within a week the city's business leaders agreed to desegregate stores and hire Black clerks.</p>
+    <p>On June 11 President Kennedy went on television.</p>
+    <blockquote>"We are confronted primarily with a moral issue. It is as old as the scriptures and is as clear as the American Constitution."<cite>John F. Kennedy, report to the American people on civil rights, June 11, 1963</cite></blockquote>
+    <p>He asked Congress for a law. A few hours later, after midnight, Medgar Evers, the NAACP's leader in Mississippi and a veteran of the Normandy invasion, was shot dead in his own driveway in Jackson.</p>
+    <p>A. Philip Randolph finally held his march. On August 28, 1963, about 250,000 people gathered at the Lincoln Memorial for the March on Washington for Jobs and Freedom. It is remembered for King's speech, which is the next lesson. Eighteen days later a Klan bomb exploded at the Sixteenth Street Baptist Church in Birmingham and killed four girls getting ready for Sunday services: Addie Mae Collins, 14, Cynthia Wesley, 14, Carole Robertson, 14, and Denise McNair, 11.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--r:-.8deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/march-1963.webp" width="1200" height="800" alt="Marchers carry signs reading We demand equal rights now, We march for integrated schools now, We demand decent housing now and Employment equals freedom." loading="lazy"><figcaption>Marchers on Constitution Avenue, August 28, 1963. The signs ask for jobs, schools, housing and equal rights.<small>Warren K. Leffler, U.S. News &amp; World Report, Library of Congress, LC-DIG-ppmsca-03128</small></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="bill" data-who="Presidents Kennedy and Lyndon Johnson, Senate leaders Hubert Humphrey and Everett Dirksen, Senator Richard Russell of Georgia and the Southern bloc, and Malcolm X, who grew up in Lansing, Michigan." data-what="The Civil Rights Act of 1964, which outlawed segregation in public places and discrimination in jobs, and the record filibuster against it." data-when="June 1963 to July 2, 1964" data-where="The U.S. Capitol in Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">07</span><span class="song"><small>Track seven</small>"Woke Up This Morning with My Mind Stayed on Freedom" · gospel song, new words in the movement</span><span class="when">1963 to 1964</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The bill</h2>
+    <p>Kennedy was killed in Dallas on November 22, 1963. Five days later Lyndon Johnson, a Texan who had spent years in the Senate helping Southerners water down civil rights bills, told Congress that the best memorial to Kennedy would be to pass his. The House passed it on February 10, 1964, by 290 votes to 130.</p>
+    <p>In the Senate, Southern Democrats led by Richard Russell of Georgia began a filibuster, talking without end so that no vote could be held. It lasted 60 working days. To stop it, the bill's supporters needed two thirds of the Senate, 67 votes, for cloture. Senator Hubert Humphrey, a Democrat, worked with the Republican leader, Everett Dirksen of Illinois. On June 10, after Senator Robert Byrd of West Virginia spoke for 14 hours and 13 minutes, the Senate voted 71 to 29 to end debate. It was the first time the Senate had ever broken a filibuster against a civil rights bill.</p>
+    <p>Johnson signed the Civil Rights Act on July 2, 1964. It banned segregation in hotels, restaurants, theaters and other public places. It banned job discrimination by race, color, religion, sex or national origin. It let the government cut off federal money to segregated schools.</p>
+    <p>On March 26, while the filibuster was going on, King came to the Capitol for a press conference. Malcolm X was in the hall. The two men shook hands. It was the only time they met. Malcolm X had grown up in Lansing, Michigan, where his family's house was burned in 1929. As a minister of the Nation of Islam he had mocked nonviolence and the March on Washington. Now he had left the Nation and was telling crowds in Cleveland and Detroit that Black Americans should use the vote and, if blocked, defend themselves.</p>
+    <blockquote>"It'll be the ballot or it'll be the bullet."<cite>Malcolm X, Cleveland, April 3, 1964, and Detroit, April 12, 1964</cite></blockquote>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--r:.6deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/king-malcolm-1964.webp" width="1100" height="867" alt="Martin Luther King Jr. and Malcolm X face each other in a crowded hallway, with a police officer in the foreground." loading="lazy"><figcaption>Martin Luther King Jr. and Malcolm X at the U.S. Capitol during the Senate debate, March 26, 1964.<small>Marion S. Trikosko, U.S. News &amp; World Report, Library of Congress, LC-USZ6-1847</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="voteDesk">
+   <p class="lab">Instrument · Who voted yes</p>
+   <p class="how">Every square is one member of Congress who voted on the Civil Rights Act. Green voted yes and red voted no. "South" means the eleven states of the old Confederacy. Sort the votes two ways and see which tells you more.</p>
+   <div class="keys" role="group" aria-label="Sort the votes">
+    <button type="button" class="key" data-g="all" aria-pressed="true">All together</button>
+    <button type="button" class="key" data-g="party" aria-pressed="false">By party</button>
+    <button type="button" class="key" data-g="region" aria-pressed="false">By region</button>
+    <button type="button" class="key" data-g="both" aria-pressed="false">Party and region</button>
+   </div>
+   <div class="chamber"><div><h3>Senate, June 19, 1964</h3><div class="vgroups" id="vSen"></div></div><div><h3>House, February 10, 1964</h3><div class="vgroups" id="vHouse"></div></div></div>
+   <p class="readout" id="voteOut" aria-live="polite" style="margin-top:14px"></p>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 6</h4>
+   <div class="q"><label for="q-bill-1">Use the instrument. Did a member's party or a member's region tell you more about how they voted on the Civil Rights Act? What does that tell you about where the opposition came from?</label><textarea id="q-bill-1" name="q-bill-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="test" data-who="Black citizens trying to register in Alabama and Mississippi, county registrars, the volunteers of Freedom Summer, James Chaney, Andrew Goodman and Michael Schwerner, and Fannie Lou Hamer." data-what="The literacy tests and other tricks that kept Black Southerners from voting, and Freedom Summer, the 1964 campaign to register voters in Mississippi." data-when="1964 and early 1965" data-where="County courthouses in Alabama and Mississippi, Philadelphia, Mississippi, and Atlantic City, New Jersey.">
+ <div class="wrap">
+  <div class="slug"><span class="no">08</span><span class="song"><small>Track eight</small>"Go Tell It on the Mountain" · spiritual, sung as "let my people go"</span><span class="when">1964 to 1965</span></div>
+  <div class="cols test">
+   <div class="prose">
+    <h2>The test</h2>
+    <p>The Fifteenth Amendment had promised in 1870 that no one could be denied the vote because of race. In March 1965, 6.7 percent of Black adults in Mississippi were registered to vote. The law did not say "no Black voters." It said voters had to pass a test, and a white registrar decided who passed.</p>
+    <p>In Alabama the registrar handed the applicant a section of the state constitution. The applicant read it aloud and then wrote it out, sometimes copied and sometimes from the registrar's dictation, then answered written questions. The registrar decided whether the applicant was literate. His decision was final. Civil rights workers ran citizenship schools to coach applicants through the test and practiced with workbooks of real questions.</p>
+    <p>In the summer of 1964 SNCC and other groups brought more than 700 volunteers, most of them white college students, to Mississippi for Freedom Summer. On June 21 three of them, James Chaney, a Black Mississippian, and Andrew Goodman and Michael Schwerner, white New Yorkers, disappeared near Philadelphia, Mississippi. Their bodies were found buried in an earthen dam on August 4. They had been murdered by Klansmen, among them a deputy sheriff.</p>
+    <p>Locked out of the regular Democratic Party, Black Mississippians formed the Mississippi Freedom Democratic Party and went to the national convention in Atlantic City. Fannie Lou Hamer, a sharecropper who had been fired and then beaten in jail for trying to register, told the convention on live television what had happened to her.</p>
+    <blockquote class="r">"Is this America, the land of the free and the home of the brave?"<cite>Fannie Lou Hamer, Credentials Committee, Democratic National Convention, August 22, 1964</cite></blockquote>
+   </div>
+   <div class="teststage">
+    <div class="stage" id="testStage">
+     <form class="sheet form flat" id="testSheet" aria-label="A re-created Alabama voter literacy test" onsubmit="return false">
+      <div class="formhead"><h3>Literacy test · Board of Registrars</h3><small>Re-created for this lesson from Alabama test samples, about 1965</small></div>
+      <p style="margin:0 0 8px">You are a Black citizen of Dallas County, Alabama, at the courthouse in Selma. You may only apply on the days the board is open. The registrar opens the binder and hands you a section.</p>
+      <div class="part">
+       <b>Part A · Section 260</b>
+       <p class="sec" id="sec260">The income arising from the sixteenth section trust fund, the surplus revenue fund, until it is called for by the United States government, and the funds enumerated in sections 257 and 258 of this Constitution, together with a special annual tax of thirty cents on each one hundred dollars of taxable property in this state, which the legislature shall levy, shall be applied to the support and maintenance of the public schools, and it shall be the duty of the legislature to increase the public school fund from time to time as the necessity therefor and the condition of the treasury and the resources of the state may justify; provided, that nothing herein contained shall be so construed as to authorize the legislature to levy in any one year a greater rate of state taxation for all purposes, including schools, than sixty-five cents on each one hundred dollars' worth of taxable property; and provided further, that nothing herein contained shall prevent the legislature from first providing for the payment of the bonded indebtedness of the state and interest thereon out of all the revenue of the state.</p>
+       <p style="margin:0 0 8px">Now the registrar takes the page back and reads it to you once. Write it down as he reads.</p>
+       <div class="mumble" id="mumble" aria-live="off">&nbsp;</div>
+       <p style="margin:0 0 8px"><button type="button" class="fbtn" id="dictate">The registrar reads</button></p>
+       <label for="dict" style="display:block;margin:0 0 4px">Write Section 260 here:</label>
+       <textarea id="dict" data-desk-skip autocomplete="off" spellcheck="false"></textarea>
+      </div>
+      <div class="part">
+       <b>Parts B and C · Answer every question</b>
+       <ol id="qlist"></ol>
+       <p style="margin:6px 0 0"><button type="button" class="fbtn" id="handIn">Hand the test to the registrar</button></p>
+      </div>
+      <div class="result" id="result" hidden></div>
+     </form>
+    </div>
+    <p class="hicnote" id="testNote">The test is a live form drawn on a mimeographed sheet in browsers with HTML in canvas.</p>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 7</h4>
+   <div class="q"><label for="q-test-1">Take the test. Then compare Section 260 with Section 20, the section a white applicant might be handed. What was Alabama's literacy test really measuring? Use what happened to you.</label><textarea id="q-test-1" name="q-test-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="selma" data-who="Jimmie Lee Jackson, John Lewis, Hosea Williams, Amelia Boynton, Martin Luther King Jr., Alabama state troopers and Sheriff Jim Clark's posse, Judge Frank M. Johnson Jr., President Johnson, the Reverend James Reeb, and Viola Liuzzo of Detroit." data-what="The campaign for voting rights in Selma, Bloody Sunday on the Edmund Pettus Bridge, and the march from Selma to Montgomery." data-when="January to March 1965" data-where="Selma, Marion and Lowndes County, Alabama, along U.S. Highway 80 to Montgomery, and Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">09</span><span class="song"><small>Track nine</small>"Ain't Gonna Let Nobody Turn Me Around" · reprise, sung on Highway 80</span><span class="when">January to March 1965</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Selma</h2>
+    <p>In Dallas County, Alabama, Black citizens outnumbered white citizens, but only a few hundred of about 15,000 Black adults were registered to vote. In January 1965 King and SNCC led lines of would-be voters to the courthouse in Selma day after day. Sheriff Jim Clark arrested them by the hundreds. In nearby Marion on February 18, a state trooper shot Jimmie Lee Jackson, a 26 year old deacon, as he tried to protect his mother. He died eight days later.</p>
+    <p>To honor him, marchers set out to walk 54 miles to the state capitol in Montgomery. On Sunday, March 7, about 600 of them, led by John Lewis of SNCC and Hosea Williams, crossed the Edmund Pettus Bridge. On the other side, state troopers and the sheriff's mounted posse charged them with clubs and tear gas. Lewis's skull was fractured. That night ABC interrupted its Sunday movie to show the film. People called it Bloody Sunday.</p>
+    <p>Clergy came from all over the country. On March 9 a white minister from Boston, James Reeb, was beaten by white men on a Selma street. He died two days later. On March 15 President Johnson spoke to Congress and the nation.</p>
+    <blockquote>"It is wrong, deadly wrong, to deny any of your fellow Americans the right to vote in this country."<cite>Lyndon B. Johnson, special message to Congress, March 15, 1965</cite></blockquote>
+    <p>He ended with the words of the movement's anthem: "And we shall overcome." The marchers' lawyers went to federal court and filed a plan for the march. On March 17 Judge Frank M. Johnson Jr. ruled that they had the right to march. They left Selma on March 21 under the protection of federal troops and arrived at the capitol on March 25, about 25,000 strong.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/selma-plan-1965.webp" width="1000" height="1633" alt="A typed court filing titled Plaintiffs' Proposed Plan for March from Selma, Alabama to Montgomery, Alabama, stamped Filed March 16, 1965." loading="lazy"><figcaption>The marchers' plan, filed in federal court on March 16, 1965. On the two lane stretch of Highway 80 no more than 300 could march. "Meetings and song festivals may be held at campsites."<small>National Archives at Atlanta, Williams v. Wallace</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="mi">
+   <b class="k">Michigan connection</b>
+   <p>Viola Liuzzo, 39, a Detroit mother of five who was studying at Wayne State University, watched the news from Selma and drove more than 800 miles south to help. After the march she drove marchers home along Highway 80. On the night of March 25, on the two lane stretch in Lowndes County, four Klansmen pulled alongside her car and shot her dead. Her passenger, Leroy Moton, 19, survived by lying still. One of the Klansmen in the other car was an FBI informant. An all-white Alabama jury acquitted the shooter of murder. In December 1965 a federal jury convicted three of the men of violating her civil rights, and each was sentenced to ten years. Her name is carved on the Civil Rights Memorial in Montgomery, and she was named to the Michigan Women's Hall of Fame in 2006.</p>
+  </div>
+  <div class="qbox">
+   <h4>Liner note 8</h4>
+   <div class="q"><label for="q-selma-1">Viola Liuzzo drove from Detroit to Selma after seeing Bloody Sunday on the news. Why did television matter so much to the movement in Birmingham and Selma? Use one event from each.</label><textarea id="q-selma-1" name="q-selma-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="ballot" data-who="President Johnson, Martin Luther King Jr., Rosa Parks and other movement leaders at the signing, federal examiners, and about a million new Black voters." data-what="The Voting Rights Act of 1965, which suspended literacy tests and sent federal examiners to register voters where Black citizens had been kept out." data-when="August 6, 1965, to 1967" data-where="The President's Room in the U.S. Capitol, and county courthouses across the South.">
+ <div class="wrap">
+  <div class="slug"><span class="no">10</span><span class="song"><small>Track ten</small>"We Shall Overcome" · the anthem of the movement</span><span class="when">August 1965 to 1967</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The ballot</h2>
+    <p>On August 6, 1965, Johnson signed the Voting Rights Act in the same room of the Capitol where Abraham Lincoln had signed a law freeing enslaved people who were forced to work for the Confederacy. The act suspended literacy tests in the states and counties with the lowest turnout, nearly all of them in the South. It sent federal examiners to register voters where local registrars would not. And it required those places to get approval from the federal government before changing any voting rule, a step called preclearance.</p>
+    <p>Federal examiners arrived in Selma within days. In 2013, in Shelby County v. Holder, the Supreme Court ruled that the formula deciding which places needed preclearance was out of date. Since then those places no longer have to ask first.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm" style="--r:-.6deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/vra-signing-1965.webp" width="600" height="403" alt="President Johnson signs a document at a desk while Martin Luther King Jr. and others crowd behind him." loading="lazy"><figcaption>Johnson signs the Voting Rights Act as King and other leaders look on, August 6, 1965.<small>White House Photo Office, National Archives, A1030-8A</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="regDesk">
+   <p class="lab">Instrument · Before and after</p>
+   <p class="how">The share of Black adults registered to vote in eleven Southern states before the Voting Rights Act, in March 1965, and two years later, in September 1967. The dashed line marks half.</p>
+   <div class="keys" role="group" aria-label="Year">
+    <button type="button" class="key" data-r="1965" aria-pressed="true">March 1965</button>
+    <button type="button" class="key" data-r="1967" aria-pressed="false">September 1967</button>
+   </div>
+   <div id="regBars"></div>
+   <p class="readout" id="regOut" aria-live="polite" style="margin-top:12px"></p>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="terms" data-who="Everyone you met in these ten tracks." data-what="Key terms, each tied to something you already saw." data-when="1941 to 1965" data-where="From the air bases of Italy to the bridge at Selma.">
+ <div class="wrap">
+  <div class="slug"><span class="no">11</span><span class="song"><small>Liner notes</small>The words you need</span><span class="when">Review</span></div>
+  <h2>Terms</h2>
+  <div class="terms">
+   <div class="term"><b>Double V</b>Victory over fascism abroad and racism at home. The campaign of Black newspapers and readers in World War II.<i>Track 01 · James G. Thompson</i></div>
+   <div class="term"><b>Executive Order 9981</b>Truman's 1948 order to desegregate the armed forces.<i>Track 01</i></div>
+   <div class="term"><b>Brown v. Board of Education</b>The 1954 Supreme Court ruling that separate schools are "inherently unequal."<i>Track 02</i></div>
+   <div class="term"><b>Massive resistance</b>The campaign by Southern officials to block school integration, including closing schools.<i>Track 02 · Front Royal, Prince Edward County</i></div>
+   <div class="term"><b>Montgomery bus boycott</b>The 381 day refusal to ride segregated buses that began with Rosa Parks's arrest.<i>Track 03</i></div>
+   <div class="term"><b>Nonviolent direct action</b>Protest that breaks an unjust rule in the open and refuses to strike back, so the violence of the other side is seen.<i>Tracks 05 and 06</i></div>
+   <div class="term"><b>SNCC</b>The Student Nonviolent Coordinating Committee, founded by sit-in students in 1960.<i>Tracks 05, 08 and 09</i></div>
+   <div class="term"><b>Filibuster and cloture</b>Talking to block a vote, and the two thirds vote that ends the talking.<i>Track 07</i></div>
+   <div class="term"><b>Civil Rights Act of 1964</b>The law that banned segregation in public places and discrimination in jobs.<i>Track 07</i></div>
+   <div class="term"><b>Literacy test</b>A test a registrar could use to keep any applicant he chose from voting.<i>Track 08</i></div>
+   <div class="term"><b>Voting Rights Act of 1965</b>The law that suspended literacy tests and sent federal examiners to register voters.<i>Track 10</i></div>
+   <div class="term"><b>Preclearance</b>The rule that places with a history of discrimination needed federal approval before changing voting rules.<i>Track 10 · Shelby County v. Holder</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="close" data-who="You." data-what="Your judgment about what won the ballot." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">12</span><span class="song"><small>Last word</small>Your verse</span><span class="when">Now</span></div>
+  <h2>What turned it around?</h2>
+  <p class="prose">Three kinds of power changed the South between 1941 and 1965: the courts, the president and Congress, and ordinary people who boycotted, sat in, marched and stood in line at the courthouse.</p>
+  <div class="qbox">
+   <h4>Last word</h4>
+   <div class="q"><label for="q-close-1">Which of the three mattered most in winning the vote by 1965: the courts, the president and Congress, or ordinary people? Defend your choice with two facts from this lesson. Then explain how your choice needed one of the other two.</label><textarea id="q-close-1" name="q-close-1"></textarea><small>About 150 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;padding:0;border:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>James G. Thompson, letter to the editor, Pittsburgh Courier, January 31, 1942.</li>
+   <li>Executive Order 8802, June 25, 1941, and Executive Order 9981, July 26, 1948, National Archives.</li>
+   <li>Brief for the United States as Amicus Curiae, Brown v. Board of Education, December 1952. Brown v. Board of Education of Topeka, 347 U.S. 483 (1954), and 349 U.S. 294 (1955). Declaration of Constitutional Principles (the Southern Manifesto), Congressional Record, March 12, 1956.</li>
+   <li>Share of Black students in the eleven Southern states attending school with white students: U.S. Commission on Civil Rights, Survey of School Desegregation in the Southern and Border States, 1965 to 1966, for 1964 to 1965 (2.25 percent). Southern Education Reporting Service for 1965 to 1966 (6.01 percent). Gary Orfield and Chungmei Lee, Brown at 50 (Civil Rights Project, 2004), for 1954.</li>
+   <li>Jo Ann Robinson, leaflet of December 2, 1955, as printed in The Montgomery Bus Boycott and the Women Who Started It (1987). Montgomery Police Department arrest report and fingerprint card of Rosa Parks, December 1, 1955, Browder v. Gayle, National Archives at Atlanta.</li>
+   <li>Dwight D. Eisenhower, radio and television address on the situation in Little Rock, September 24, 1957, and Executive Order 10730.</li>
+   <li>Nashville student movement, rules for sit-in demonstrators, 1960, as reproduced by the Civil Rights Movement Archive.</li>
+   <li>John F. Kennedy, radio and television report to the American people on civil rights, June 11, 1963.</li>
+   <li>Roll calls on H.R. 7152, Civil Rights Act of 1964: House, February 10, 1964, and Senate, June 19, 1964, with cloture on June 10, U.S. Senate Historical Office and the Office of the Clerk.</li>
+   <li>Malcolm X, "The Ballot or the Bullet," April 3 and April 12, 1964.</li>
+   <li>Alabama Constitution of 1901, Sections 20 and 260. Alabama literacy test samples (B and C, number 35), about 1965, Civil Rights Movement Archive (crmvet.org), which also describes how the Alabama test was given. The test in this lesson is a re-creation.</li>
+   <li>Fannie Lou Hamer, testimony to the Credentials Committee, Democratic National Convention, August 22, 1964.</li>
+   <li>Lyndon B. Johnson, special message to Congress, "The American Promise," March 15, 1965. Williams v. Wallace, plaintiffs' proposed plan for the march, filed March 16, 1965, National Archives at Atlanta.</li>
+   <li>U.S. Commission on Civil Rights, Political Participation (1968), figures for Black and white voter registration in March 1965 and September 1967, as reported by the Economic Policy Institute.</li>
+   <li>Michigan Women's Hall of Fame, Viola Gregg Liuzzo. The Henry Ford, the Rosa Parks bus.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress: Toni Frissell's photograph of the 332nd Fighter Group. U.S. News &amp; World Report photographs by Thomas J. O'Halloran, Warren K. Leffler and Marion S. Trikosko. Carol M. Highsmith's photograph of the Greensboro lunch counter. All are listed by the Library with no known restrictions on publication.</li>
+   <li>National Archives: Executive Order 9981. The Brown judgment. The Parks arrest report and fingerprint card. U.S. Army Signal Corps photograph 111-SC-515119 of the 101st Airborne at Central High. The Selma march plan. White House photographs of the Voting Rights Act signing and of Bus No. 2857 at the Henry Ford Museum.</li>
+  </ul>
+  <p>Michigan standard 8.3.1, The civil rights movement. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------------------------------------------------------- 1,000 students */
+var SCH={1954:{n:0,t:'<strong>1954 to 1955: essentially none.</strong> The year of Brown, almost no Black student in these eleven states attended school with white students. Not one square is green.'},
+ 1964:{n:23,t:'<strong>1964 to 1965: 2.25 percent, about 23 of every 1,000.</strong> Ten years after Brown, about 98 of every 100 Black students in the South were still in all-Black schools.'},
+ 1965:{n:60,t:'<strong>1965 to 1966: about 6 percent, 60 of every 1,000.</strong> The Civil Rights Act of 1964 let Washington cut off federal money to districts that stayed segregated. In one year the number nearly tripled. It was still very low, and most of the change came after 1968.'}};
+var g=$('#grid1000');for(var i=0;i<1000;i++)g.appendChild(document.createElement('i'));
+var cells=$$('i',g);
+function showSch(y){var o=SCH[y];cells.forEach(function(c,i){c.classList.toggle('on',i<o.n)});g.setAttribute('aria-label',o.n+' green squares out of 1,000');$('#schoolOut').innerHTML=o.t}
+$$('#schoolDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);showSch(b.getAttribute('data-y'))})});
+showSch(1954);
+
+/* ---------------------------------------------------------------- the moving line (bus) */
+/* Simplified 36 seat bus: 10 seats in front (two benches of 5), then six rows of 4 seats (R1 to R6), then a back bench of 2. */
+var NS='http://www.w3.org/2000/svg';
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+var bus=el('svg',{viewBox:'0 0 260 560',role:'img','aria-labelledby':'busT'});var bt=el('title',{id:'busT'},bus);bt.textContent='Seating diagram of the bus';
+el('rect',{x:14,y:10,width:232,height:540,rx:26,fill:'#e2d6b8',stroke:'#1c1a1e','stroke-width':3},bus);
+el('rect',{x:30,y:18,width:200,height:14,rx:6,fill:'#9fb5ad',stroke:'#1c1a1e','stroke-width':1.5},bus);
+var tt=el('text',{x:130,y:52,'text-anchor':'middle','font-family':'Archivo,sans-serif','font-size':11,'font-weight':700,fill:'#1c1a1e','letter-spacing':'1.5'},bus);tt.textContent='FRONT · DRIVER';
+el('rect',{x:30,y:60,width:34,height:30,rx:4,fill:'#1c1a1e'},bus);
+var seats=[];
+function seat(x,y,w,h,id){var r=el('rect',{x:x,y:y,width:w,height:h,rx:5,'class':'seat',fill:'#f7f2e5',stroke:'#1c1a1e','stroke-width':1.6},bus);seats.push({id:id,r:r,y:y});return r}
+// front benches, sideways along the walls: 5 each side
+for(var k=0;k<5;k++){seat(24,100+k*30,30,26,'F'+k);seat(206,100+k*30,30,26,'F'+(k+5))}
+// rows R1..R6, two seats each side of the aisle
+for(var r=0;r<6;r++){var y=262+r*42;seat(26,y,40,34,'R'+(r+1)+'a');seat(70,y,40,34,'R'+(r+1)+'b');seat(150,y,40,34,'R'+(r+1)+'c');seat(194,y,40,34,'R'+(r+1)+'d')}
+seat(70,520,56,24,'B1');seat(134,520,56,24,'B2');
+var standing=el('circle',{cx:130,cy:205,r:11,fill:'#8d8a83',stroke:'#1c1a1e','stroke-width':1.6,opacity:0},bus);
+var line=el('g',{'class':'busline'},bus);
+el('line',{x1:20,y1:0,x2:240,y2:0,stroke:'#a8341c','stroke-width':4,'stroke-dasharray':'9 6'},line);
+var lt=el('text',{x:130,y:-6,'text-anchor':'middle','font-family':'Archivo,sans-serif','font-size':10,'font-weight':700,fill:'#a8341c','letter-spacing':'1',stroke:'#f7f2e5','stroke-width':4,'stroke-linejoin':'round','paint-order':'stroke'},line);lt.textContent='THE DRIVER\u2019S LINE';
+$('#bus').appendChild(bus);
+var COL={e:'#f7f2e5',w:'#8d8a83',b:'#2c5a43',p:'#a8341c'};
+function fill(map){seats.forEach(function(s){s.r.setAttribute('fill',COL[map[s.id]||'e'])})}
+function base(){var m={};['R1b'].forEach(function(k){m[k]='p'});['R1a','R1c','R1d','R2a','R2b','R2c','R2d','R3a','R3b','R3c','R3d','R4a','R4b','R4c','R4d','R5a','R5b','R5c','R5d','R6a','R6b','R6c','R6d','B1','B2'].forEach(function(k){m[k]='b'});return m}
+var STOPS=[
+ function(){var m=base();['F0','F1','F2','F5','F6','F7'].forEach(function(k){m[k]='w'});fill(m);standing.setAttribute('opacity',0);moveLine(253);
+  return '<strong>Court Square, about 6 p.m.</strong> Rosa Parks (red) boards and takes a window seat in the first row behind the front section. Three other Black riders sit in her row. The front section is not full.'},
+ function(){var m=base();['F0','F1','F2','F3','F4','F5','F6','F7','F8'].forEach(function(k){m[k]='w'});fill(m);standing.setAttribute('opacity',0);moveLine(253);
+  return '<strong>The next stop.</strong> More white riders board and fill the front. One seat is left. The back of the bus is full of Black riders, and some are standing.'},
+ function(){var m=base();['F0','F1','F2','F3','F4','F5','F6','F7','F8','F9'].forEach(function(k){m[k]='w'});fill(m);standing.setAttribute('opacity',1);moveLine(302);
+  return '<strong>The Empire Theatre, 6:06 p.m.</strong> Several white riders board. The front is full and one white man is left standing. The driver, James Blake, moves the line back behind row 1. Under the city\'s practice a Black rider could not sit in the same row as a white rider, so all four people in row 1 had to stand to give one man a seat. Three of them got up. Parks slid over to the window and stayed. Blake asked if she was going to stand up. She said, "No."'},
+ function(){var m=base();['F0','F1','F2','F3','F4','F5','F6','F7','F8','F9'].forEach(function(k){m[k]='w'});m.R1a='e';m.R1c='e';m.R1d='e';fill(m);standing.setAttribute('opacity',0);moveLine(302);
+  return '<strong>The police arrive.</strong> The other three riders from row 1 are standing at the back. Parks is still in her seat by the window. Her seat had been in the Black section when she sat down. It became the "white section" when the driver moved the line. The officers wrote down the second version.'}];
+var stop=0;
+function moveLine(y){line.style.transform='translate(0px,'+y+'px)';if(reduce)line.style.transition='none'}
+function showStop(){$('#busCap').innerHTML=STOPS[stop]();$$('#stopbar span').forEach(function(s,i){s.classList.toggle('on',i===stop)});$('#busNext').disabled=stop===STOPS.length-1}
+$('#busNext').addEventListener('click',function(){if(stop<STOPS.length-1){stop++;showStop()}});
+$('#busReset').addEventListener('click',function(){stop=0;showStop()});
+showStop();
+
+/* ---------------------------------------------------------------- votes */
+var VOTES={sen:{SD:[1,20],SR:[0,1],ND:[45,1],NR:[27,5]},house:{SD:[7,87],SR:[0,10],ND:[145,9],NR:[138,24]}};
+var GROUPS={all:[['All members',['SD','SR','ND','NR']]],
+ party:[['Democrats',['SD','ND']],['Republicans',['SR','NR']]],
+ region:[['North and West',['ND','NR']],['South',['SD','SR']]],
+ both:[['Northern Democrats',['ND']],['Northern Republicans',['NR']],['Southern Democrats',['SD']],['Southern Republicans',['SR']]]};
+var NOTE={all:'Both chambers passed the bill by big margins. That alone does not tell you where the votes against it came from.',
+ party:'Sorted by party, both parties voted mostly yes. Republicans voted yes at a higher rate than Democrats, but the split inside each party is hard to explain by party alone.',
+ region:'Sorted by region, the picture is sharp. Outside the South almost every member voted yes. Inside the South almost every member voted no.',
+ both:'With both, you can see it. Southern Democrats were the heart of the opposition. In the Senate only one of 21, Ralph Yarborough of Texas, voted yes. Northern Democrats and Northern Republicans together carried the bill.'};
+function drawVotes(mode){[['sen','#vSen'],['house','#vHouse']].forEach(function(c){var box=$(c[1]);box.innerHTML='';
+ GROUPS[mode].forEach(function(gr){var y=0,n=0;gr[1].forEach(function(k){y+=VOTES[c[0]][k][0];n+=VOTES[c[0]][k][1]});
+  var d=document.createElement('div');d.className='vg';var dots='';for(var i=0;i<y;i++)dots+='<i></i>';for(i=0;i<n;i++)dots+='<i class="n"></i>';
+  var pct=y+n?Math.round(y/(y+n)*100):0;
+  d.innerHTML='<h4>'+gr[0]+' <small>· '+y+' yes, '+n+' no · '+pct+'% yes</small></h4><div class="vdots" role="img" aria-label="'+gr[0]+': '+y+' yes and '+n+' no">'+dots+'</div>';box.appendChild(d)})});
+ $('#voteOut').textContent=NOTE[mode]}
+$$('#voteDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawVotes(b.getAttribute('data-g'))})});
+drawVotes('all');
+
+/* ---------------------------------------------------------------- registration */
+var REG=[['Mississippi',6.7,59.8],['Alabama',19.3,51.6],['Georgia',27.4,52.6],['Louisiana',31.6,58.9],['South Carolina',37.3,51.2],['Virginia',38.3,55.6],['Arkansas',40.4,62.8],['North Carolina',46.8,51.3],['Florida',51.2,63.6],['Texas',53.1,61.6],['Tennessee',69.5,71.7]];
+var rb=$('#regBars');REG.forEach(function(r){var d=document.createElement('div');d.className='regrow'+(r[0]==='Mississippi'?' hot':'');d.innerHTML='<span>'+r[0]+'</span><span class="bar"><i></i><u style="left:50%"></u></span><output></output>';rb.appendChild(d);r.el=d});
+function drawReg(y){var k=y==='1965'?1:2;REG.forEach(function(r){$('i',r.el).style.width=r[k]+'%';$('output',r.el).textContent=r[k].toFixed(1)+'%'});
+ $('#regOut').innerHTML=y==='1965'?'<strong>March 1965.</strong> In Mississippi about 7 of every 100 Black adults were registered. In Alabama about 19. In four of the eleven states, fewer than one in three.':'<strong>September 1967.</strong> Mississippi went from 6.7 to 59.8 percent in two and a half years. Every one of the eleven states now had more than half its Black adults registered. The biggest jumps came in Mississippi, Alabama, Louisiana and Georgia, states the law covered and where it sent federal examiners.'}
+$$('#regDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawReg(b.getAttribute('data-r'))})});
+drawReg('1965');
+
+/* ---------------------------------------------------------------- the literacy test */
+var QS=[
+ {p:'B',t:'Has the following part of the U.S. Constitution been changed? "Representatives shall be apportioned among the several states according to their respective numbers, counting the whole number of persons in each state, excluding Indians not taxed."',o:['Yes','No'],a:'No'},
+ {p:'B',t:'Which of the following is one of the duties of the United States Internal Revenue Service?',o:['passing legislation','collection of income taxes','giving welfare checks'],a:'collection of income taxes'},
+ {p:'B',t:'There are three main types of city government in Alabama. Name one.',a:/mayor|council|commission|manager/i,ans:'Mayor-council'},
+ {p:'B',t:'Law requires that "In God we trust" be placed on all money issued in the United States.',o:['True','False'],a:'True'},
+ {p:'C',t:'Does the population of the state affect the amount of individual or corporate income taxes which may be levied on its citizens?',o:['Yes','No'],a:'No'},
+ {p:'C',t:'Who pays members of Congress for their services, their home states or the United States?',o:['Their home states','The United States'],a:'The United States'},
+ {p:'C',t:'How many senators are elected from each state?',a:/^\s*(2|two)\s*\.?\s*$/i,ans:'Two'},
+ {p:'C',t:'If the United States is a party in a suit can the case be heard in a federal court?',o:['Yes','No'],a:'Yes'}];
+var ql=$('#qlist');
+QS.forEach(function(q,i){var li=document.createElement('li');var h='<span>'+q.t+'</span>';
+ if(q.o){h+='<div class="opts" role="radiogroup" aria-label="Question '+(i+1)+'">';q.o.forEach(function(o,j){h+='<label class="o"><input type="radio" name="lt'+i+'" value="'+o+'" data-desk-skip> '+o+'</label>'});h+='</div>'}
+ else h+='<input type="text" id="lt'+i+'" aria-label="Answer to question '+(i+1)+'" data-desk-skip autocomplete="off" spellcheck="false">';
+ li.innerHTML=h;ql.appendChild(li)});
+var SEC=$('#sec260').textContent.replace(/\s+/g,' ').trim(),WORDS=SEC.split(' ');
+var dictating=false,dictT=null;
+$('#dictate').addEventListener('click',function(){
+ if(dictating)return;dictating=true;var b=this;b.disabled=true;$('#sec260').style.visibility='hidden';var i=0,m=$('#mumble');
+ $('#dict').focus();
+ (function next(){if(i>=WORDS.length){m.textContent='(He closes the binder.)';dictating=false;MIMEO.kick('test');return}
+  m.textContent=WORDS[i++];MIMEO.kick('test');dictT=setTimeout(next,reduce?420:330)})()});
+function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
+function matched(typed){var t=norm(typed).split(' ').filter(Boolean),w=norm(SEC).split(' '),j=0,n=0;
+ for(var i=0;i<t.length&&j<w.length;i++){for(var k=j;k<Math.min(w.length,j+6);k++){if(w[k]===t[i]){n++;j=k+1;break}}}return [n,w.length]}
+$('#handIn').addEventListener('click',function(){
+ if(dictT)clearTimeout(dictT);dictating=false;
+ var right=0,list='';
+ QS.forEach(function(q,i){var v='';if(q.o){var c=$('input[name=lt'+i+']:checked');v=c?c.value:''}else v=$('#lt'+i).value;
+  var ok=q.o?v===q.a:q.a.test(v);if(ok)right++;
+  list+='<li class="'+(ok?'tick':'miss')+'">'+(ok?'Matches the workbook':'Does not match')+'. Workbook answer: '+(q.ans||q.a)+'</li>'});
+ var m=matched($('#dict').value),pct=Math.round(m[0]/m[1]*100);
+ var r=$('#result');r.hidden=false;
+ r.innerHTML='<span class="stamp" aria-hidden="true">Not accepted</span>'+
+  '<p style="margin:0 0 8px">You wrote down '+m[0]+' of the '+m[1]+' words of Section 260 ('+pct+' percent). '+right+' of your 8 written answers match the citizenship school workbook.</p>'+
+  '<ol style="font-size:.85rem">'+list+'</ol>'+
+  '<p style="margin:8px 0">The registrar does not tell you which part you failed. In Alabama he alone decided whether an applicant was literate, his decision was final, and it could not be appealed. Many applicants who did everything right were turned away. You may come back on another day the board is open.</p>'+
+  '<p style="margin:8px 0 0;border-top:1px dashed currentColor;padding-top:8px">A white applicant at the same counter might be handed Section 20 instead. All of it reads: <b>"That no person shall be imprisoned for debt."</b></p>'+
+  '<button type="button" class="redo" id="redo">Take the test again</button>';
+ $('#redo').addEventListener('click',function(){r.hidden=true;r.innerHTML='';$('#sec260').style.visibility='';$('#dictate').disabled=false;$('#mumble').innerHTML='&nbsp;';$('#dict').value='';$$('#qlist input').forEach(function(x){if(x.type==='radio')x.checked=false;else x.value=''});MIMEO.kick('test',true)});
+ MIMEO.kick('test',true);
+ r.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
+});
+
+/* ================================================================ the mimeograph: HTML in canvas */
+/* The leaflet and the test are real HTML. Where the browser can draw HTML into a canvas, each sheet is moved
+   inside a <canvas content="drawable" layoutsubtree> and drawn through a WebGL shader that turns it into a
+   mimeographed page: stencil ink that spreads into the fibers, pressure bands from the drum, gaps where the
+   stencil missed, and a roller that prints the sheet from the top. The form stays a live form: you type into
+   the copy. Everywhere else the same sheets show as plain styled HTML. Add #flat to the address to force it. */
+var MIMEO=(function(){
+ var stages={},forceFlat=/[#&]flat\b/.test(location.hash);
+ function features(){var f={markup:null,paint:false,webgl:null,c2d:null};try{var cp=HTMLCanvasElement.prototype,c=document.createElement('canvas');c.setAttribute('content','drawable');
+  if(c.content==='drawable')f.markup='drawable';else if('layoutSubtree' in cp)f.markup='layoutsubtree';f.paint='requestPaint' in cp||'onpaint' in cp;
+  var gp=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;f.webgl=gp?('texElementSubImage2D' in gp?'new':'texElementImage2D' in gp?'old':null):null;
+  var p2=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;f.c2d=p2?('drawElementImage' in p2?'drawElementImage':'drawElement' in p2?'drawElement':null):null}catch(e){}return f}
+ var feat=features();
+ var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,p.y);gl_Position=vec4(p.x*2.0-1.0,1.0-p.y*2.0,0.0,1.0);}';
+ var FS=['#version 300 es','precision highp float;',
+  'uniform sampler2D uT;uniform vec2 uRes;uniform float uSweep;uniform float uFresh;uniform float uSeed;',
+  'in vec2 vUv;out vec4 o;',
+  'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7))+uSeed)*43758.5453);}',
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}',
+  'float fbm(vec2 p){float s=0.0,a=0.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}',
+  'float inkAt(vec2 uv){vec4 c=texture(uT,uv);vec3 rgb=c.rgb/max(c.a,0.004);return c.a*(1.0-dot(rgb,vec3(0.299,0.587,0.114)));}',
+  'void main(){',
+  ' vec2 px=vUv*uRes;',
+  ' vec2 wob=(vec2(fbm(px*0.012),fbm(px*0.012+7.3))-0.5)*0.9;',
+  ' vec2 uv=(px+wob)/uRes; vec2 tx=1.0/uRes;',
+  ' vec4 c=texture(uT,uv); vec3 rgb=c.rgb/max(c.a,0.004);',
+  ' float ink=c.a*(1.0-dot(rgb,vec3(0.299,0.587,0.114)));',
+  ' float sp=(inkAt(uv+vec2(tx.x,0.0))+inkAt(uv-vec2(tx.x,0.0))+inkAt(uv+vec2(0.0,tx.y))+inkAt(uv-vec2(0.0,tx.y)))*0.25;',
+  ' float sp2=(inkAt(uv+vec2(1.6*tx.x,1.2*tx.y))+inkAt(uv-vec2(1.4*tx.x,1.5*tx.y)))*0.5;',
+  ' float fib=fbm(px*vec2(1.1,0.22));',
+  ' ink=max(ink,max(sp*0.62,sp2*0.34)*smoothstep(0.35,0.75,fib+0.25));',
+  ' float band=0.84+0.16*sin(px.y*0.043+fbm(vec2(px.y*0.018,3.1))*6.0);',
+  ' float side=0.9+0.1*fbm(vec2(px.x*0.005,px.y*0.0012+9.0));',
+  ' float voids=smoothstep(0.55,0.78,fbm(px*0.42+13.0));',
+  ' float press=band*side*(1.0-0.55*voids);',
+  ' float y=uSweep*uRes.y; float printed=smoothstep(y+5.0,y-5.0,px.y);',
+  ' vec3 paper=vec3(0.957,0.933,0.872)-fbm(px*vec2(0.9,0.2))*0.055-h(floor(px*0.8))*0.02;',
+  ' float chroma=max(max(rgb.r,rgb.g),rgb.b)-min(min(rgb.r,rgb.g),rgb.b);',
+  ' vec3 inkCol=mix(vec3(0.085,0.075,0.10),vec3(0.13,0.11,0.19),uFresh);',
+  ' float k=clamp(ink*press*1.12,0.0,1.0)*printed;',
+  ' vec3 col=mix(paper,inkCol,k);',
+  ' vec3 hue=mix(paper,rgb,clamp(c.a*press*1.1,0.0,1.0));',
+  ' col=mix(col,hue,smoothstep(0.2,0.45,chroma)*printed);',
+  ' float roll=exp(-pow((px.y-y)/9.0,2.0))*step(uSweep,1.0)*step(0.0,uSweep);',
+  ' col=mix(col,col*0.72,roll*0.7);',
+  ' float ghost=inkAt(uv+vec2(0.0,-3.0*tx.y))*0.08*printed;',
+  ' col=mix(col,inkCol,ghost*(1.0-k));',
+  ' vec2 e=min(px,uRes-px); col*=mix(0.88,1.0,smoothstep(0.0,22.0,min(e.x,e.y)));',
+  ' o=vec4(col,1.0);','}'].join('\n');
+
+ function setNote(id,txt){var n=document.getElementById(id);if(n)n.textContent=txt}
+ function make(name,stageId,sheetId,noteId,opts){
+  var stage=document.getElementById(stageId),sheet=document.getElementById(sheetId),S={name:name,stage:stage,sheet:sheet,sweep:reduce?1.01:(opts.sweep?-.02:1.01),fresh:reduce?0:1,live:false,dead:false,anim:true,last:0,painted:0};
+  stages[name]=S;
+  if(forceFlat||!(feat.markup||feat.paint)||!(feat.webgl||feat.c2d)){setNote(noteId,forceFlat?'Plain sheet (asked for in the address).':opts.flatNote);return S}
+  var canvas=document.createElement('canvas');canvas.className='mimeo';canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  canvas.setAttribute('aria-label',sheet.getAttribute('aria-label')||'');
+  var gl=null,ctx=null;
+  if(feat.webgl){try{gl=canvas.getContext('webgl2',{alpha:false,antialias:false,premultipliedAlpha:true,preserveDrawingBuffer:false})}catch(e){gl=null}}
+  if(!gl&&feat.c2d){try{ctx=canvas.getContext('2d')}catch(e){ctx=null}}
+  if(!gl&&!ctx){setNote(noteId,opts.flatNote);return S}
+  S.canvas=canvas;S.gl=gl;S.ctx=ctx;
+  stage.insertBefore(canvas,sheet);canvas.appendChild(sheet);sheet.setAttribute('drawable','');sheet.classList.remove('flat');stage.classList.add('live');S.live=true;
+  function fail(why){if(S.dead)return;S.dead=true;S.live=false;try{console.info('[nobody turn me around] plain sheet: '+why)}catch(e){}
+   sheet.removeAttribute('drawable');sheet.style.width='';sheet.classList.add('flat');stage.insertBefore(sheet,canvas);canvas.remove();stage.classList.remove('live');setNote(noteId,opts.flatNote)}
+  S.fail=fail;
+  var W=1,H=1,tex=null,prog=null,U={},texW=0,texH=0,variant=null;
+  function size(){W=Math.max(1,Math.round(stage.clientWidth));if(sheet.style.width!==W+'px')sheet.style.width=W+'px';H=Math.max(1,Math.round(sheet.offsetHeight));
+   canvas.style.height=H+'px';var d=Math.min(2,window.devicePixelRatio||1);canvas.width=Math.round(W*d);canvas.height=Math.round(H*d);
+   if(canvas.updateElementGeometry){try{canvas.updateElementGeometry(sheet,{canvasTransform:new DOMMatrix()})}catch(e){}}S.dirty=true}
+  if(gl){
+   function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+   try{prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog))}catch(e){fail('shader: '+e.message);return S}
+   ['uT','uRes','uSweep','uFresh','uSeed'].forEach(function(k){U[k]=gl.getUniformLocation(prog,k)});
+   tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+   canvas.addEventListener('webglcontextlost',function(e){e.preventDefault();fail('context lost')});
+  }
+  function upload(){gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+   var tries=variant?[variant]:(feat.webgl==='new'?['sub','old3','old6']:['old3','old6']),err=null;
+   for(var i=0;i<tries.length;i++){try{uploadWith(tries[i]);variant=tries[i];return true}catch(e){err=e}}
+   throw err||new Error('no upload')}
+  function uploadWith(v){
+   if(v==='old3'){gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet);return}
+   if(v==='old6'){gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);return}
+   var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:canvas.width,height:canvas.height};
+   /* round up: a texture even a fraction of a pixel smaller than the element rejects the upload and stays blank */
+   var w=Math.max(1,Math.ceil(s.width)),h=Math.max(1,Math.ceil(s.height));
+   if(w!==texW||h!==texH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);texW=w;texH=h}
+   gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+  var probeOK=false;
+  function probe(){var fb=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);
+   var ok=false;if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE){var px=new Uint8Array(4),tw=texW||canvas.width,th=texH||canvas.height;
+    [[.2,.2],[.5,.5],[.8,.3],[.3,.8],[.7,.7]].forEach(function(p){gl.readPixels(Math.floor(p[0]*tw),Math.floor(p[1]*th),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);if(px[3]>0)ok=true})}else ok=true;
+   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.deleteFramebuffer(fb);return ok}
+  function draw(){
+   if(gl){gl.viewport(0,0,canvas.width,canvas.height);gl.useProgram(prog);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.uniform1i(U.uT,0);gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uSweep,S.sweep);gl.uniform1f(U.uFresh,S.fresh);gl.uniform1f(U.uSeed,name==='test'?3.7:1.3);
+    gl.drawArrays(gl.TRIANGLES,0,3)}
+   else{var d=canvas.width/W;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#f4eedf';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.setTransform(d,0,0,d,0,0);
+    ctx.save();ctx.beginPath();ctx.rect(0,0,W,Math.max(0,Math.min(1,S.sweep))*H);ctx.clip();
+    try{ctx[feat.c2d](sheet,0,0)}catch(e){ctx.restore();fail('2d draw: '+e.message);return}ctx.restore();
+    if(S.sweep<1){ctx.fillStyle='rgba(28,26,30,.25)';ctx.fillRect(0,S.sweep*H-3,W,6)}}}
+  function frame(now){
+   var dt=Math.min(.05,(now-(S.last||now))/1000);S.last=now;
+   if(S.sweep<1.01){S.sweep=Math.min(1.01,S.sweep+dt*(opts.sweepSpeed||0.55))}
+   if(S.fresh>0){S.fresh=Math.max(0,S.fresh-dt*0.6)}
+   S.anim=S.sweep<1.01||S.fresh>0}
+  canvas.addEventListener('paint',function(e){
+   if(S.dead)return;
+   try{
+    if(gl&&(S.dirty||!e||!e.changedElements||e.changedElements.length)){upload();S.dirty=false;
+     if(!probeOK){if(!probe()){
+       /* an element far off screen can come back blank until it scrolls near: only count blanks while the sheet is on screen */
+       if(S.visible&&document.visibilityState==='visible'){S.blankT=S.blankT||performance.now();S.blanks=(S.blanks||0)+1;if(S.blanks>20&&performance.now()-S.blankT>3500){fail('the sheet came back blank');return}}
+       /* nudge the sheet so the browser records a fresh picture of it */
+       sheet.style.backgroundColor='rgba(255,255,255,'+(((S.nudge=(S.nudge||0)+1)%2)?0.014:0.012)+')';
+       S.dirty=true;setTimeout(function(){if(!S.dead&&S.visible)canvas.requestPaint()},150);return}probeOK=true;sheet.style.backgroundColor=''}}
+    frame(performance.now());draw();S.painted++;
+   }catch(err){fail('upload: '+(err&&err.message));return}
+   if(S.anim&&S.visible)canvas.requestPaint()});
+  S.visible=true;
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){S.visible=es[0].isIntersecting;if(S.visible&&!S.dead){S.last=0;canvas.requestPaint()}}).observe(stage)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(function(){if(S.dead)return;size();canvas.requestPaint()});ro.observe(sheet);ro.observe(stage)}
+  ['input','change','focusin','focusout','click','keyup'].forEach(function(t){sheet.addEventListener(t,function(){if(!S.dead){S.dirty=true;canvas.requestPaint()}})});
+  size();
+  try{canvas.requestPaint()}catch(e){fail('no requestPaint');return S}
+  setNote(noteId,opts.liveNote);
+  setTimeout(function wd(){if(S.dead||S.painted)return;if(document.visibilityState!=='visible'||!S.visible){setTimeout(wd,1500);return}fail('no paint arrived')},4000);
+  return S}
+ function kick(name,fresh){var S=stages[name];if(!S||!S.live||S.dead)return;if(fresh&&!reduce){S.fresh=1;S.anim=true}S.dirty=true;S.last=0;S.canvas.requestPaint()}
+ /* the test sheet is far down the page: build it only when it comes near the screen */
+ function lazy(name,stageId,sheetId,noteId,opts){var st=document.getElementById(stageId);
+  if(!('IntersectionObserver' in window)){return make(name,stageId,sheetId,noteId,opts)}
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();make(name,stageId,sheetId,noteId,opts)}},{rootMargin:'400px 0px'});io.observe(st)}
+ return {make:make,lazy:lazy,kick:kick,stages:stages,features:feat};
+})();
+MIMEO.make('leaf','leafStage','leaflet','leafNote',{sweep:true,sweepSpeed:.42,liveNote:'The leaflet is real text, printed by a WebGL mimeograph drum through HTML in canvas.',flatNote:'In Chrome or Edge 157 and newer the leaflet prints on a mimeograph drum.'});
+MIMEO.lazy('test','testStage','testSheet','testNote',{sweep:true,sweepSpeed:.8,liveNote:'This is a live form drawn onto a mimeographed sheet with HTML in canvas. Type right on the copy.',flatNote:'In Chrome or Edge 157 and newer the form is drawn onto a mimeographed sheet.'});
+window.__storyhub={mimeo:MIMEO};
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

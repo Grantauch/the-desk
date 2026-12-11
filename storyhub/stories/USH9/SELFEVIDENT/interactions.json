@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SELFEVIDENT",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "declaration",
+      "type": "draft-comparison",
+      "teaches": "What Congress cut from Jefferson's draft and what it kept beside it",
+      "studentAction": "Switches between Jefferson's draft and the approved text",
+      "feedback": "The struck passage appears or disappears and a note explains the cut and the language about Native Americans",
+      "staticFallback": "Both versions are described in the note text; the draft shows by default",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "people",
+      "type": "clause-classification",
+      "teaches": "That the Constitution protected slavery in three clauses without naming it",
+      "studentAction": "Judges six clauses as protecting slavery or not",
+      "feedback": "Each clause turns green or red and explains itself; a score and summary appear",
+      "staticFallback": "Every explanation is plain text revealed per clause",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "gettysburg",
+      "type": "count-back-and-echo",
+      "teaches": "That Lincoln dated the nation to the Declaration and echoed its words",
+      "studentAction": "Chooses a founding year and taps phrases in the address",
+      "feedback": "A note confirms 1776 and explains each echoed phrase while it is highlighted",
+      "staticFallback": "All notes are text; phrases are keyboard buttons",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "thirteenth",
+      "type": "roll-call-dots",
+      "teaches": "How narrowly the Thirteenth Amendment passed and what the exception clause allowed",
+      "studentAction": "Calls the roll and reveals the exception",
+      "feedback": "183 dots fill with the vote against the two thirds line, and a note explains the margin and the Black Codes",
+      "staticFallback": "Under reduced motion the dots fill at once and the totals are in the text",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "citizens",
+      "type": "jurisdiction-diagram",
+      "teaches": "Which governments the Bill of Rights and the Fourteenth Amendment restrained",
+      "studentAction": "Chooses 1791, 1833 or 1868",
+      "feedback": "Three boxes turn green or red and a note explains the change",
+      "staticFallback": "The note states the answer in words",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "ballot",
+      "type": "referendum-bars",
+      "teaches": "How Michigan voters treated Black suffrage in 1850, 1868 and 1870",
+      "studentAction": "Chooses one vote or all three",
+      "feedback": "Bars show yes and no totals and a note explains each vote",
+      "staticFallback": "Totals are printed inside the bars and in the source list",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "ledger",
+      "type": "toward-or-away-ledger",
+      "teaches": "Whether the country moved toward or away from its ideals across ten moments",
+      "studentAction": "Marks each moment toward or away, then compares with the record",
+      "feedback": "The Declaration sentence burns for each step away and gilds for each step toward; a tally and the record appear",
+      "staticFallback": "On the plain page burns and gilding are CSS marks over the same paper and the tally is text",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "declaration",
+      "type": "candlelight-reading",
+      "teaches": "Close reading of the founding words as physical documents",
+      "studentAction": "Carries a candle over each document with pointer or finger",
+      "feedback": "HTML-in-canvas lights the real text with a moving flame, shimmer and rising ink",
+      "staticFallback": "Where HTML-in-canvas is missing, each document is plain HTML on paper with a fixed warm vignette",
+      "identityFit": "Vellum documents and brass keys native to this hub",
+      "status": "implemented"
+    }
+  ]
+}
