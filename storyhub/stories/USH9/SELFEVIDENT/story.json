@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SELFEVIDENT",
+  "course": "USH9",
+  "lessonCode": "SELFEVIDENT",
+  "title": "self-evident",
+  "audience": "students",
+  "narrativeQuestion": "The Declaration said all men are created equal. Between 1776 and 1877, who made the country live up to those words, and did it move toward its ideals or away from them?",
+  "standards": [
+    "MI USHG F1.1 Core ideals in the founding and Reconstruction documents"
+  ],
+  "chapters": [
+    {
+      "id": "declaration",
+      "title": "The sentence",
+      "claim": "The Declaration promised equality and consent of the governed while Congress cut Jefferson's attack on the slave trade.",
+      "namedPeople": [
+        {
+          "name": "Thomas Jefferson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "King George III",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02"
+      ],
+      "interactionIds": [
+        "I01",
+        "I08"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "We the People",
+      "claim": "The Constitution protected slavery in three clauses without using the word, and the Bill of Rights limited only the national government.",
+      "namedPeople": [
+        {
+          "name": "James Madison",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "freeman",
+      "title": "One minute's freedom",
+      "claim": "Elizabeth Freeman used the Massachusetts constitution of 1780 to win her freedom in 1781.",
+      "namedPeople": [
+        {
+          "name": "Elizabeth Freeman",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Theodore Sedgwick",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Ashley",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Catharine Sedgwick",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "fourth",
+      "title": "Whose Fourth of July?",
+      "claim": "Douglass called the Fourth of July a sham for the enslaved and the Constitution a liberty document.",
+      "namedPeople": [
+        {
+          "name": "Frederick Douglass",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "truth",
+      "title": "Sojourner, of Battle Creek",
+      "claim": "Sojourner Truth of Battle Creek fought for abolition and women's rights and was turned away from the polls in 1872.",
+      "namedPeople": [
+        {
+          "name": "Sojourner Truth",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Abraham Lincoln",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "gettysburg",
+      "title": "A new birth of freedom",
+      "claim": "Lincoln dated the nation to 1776 and made the Declaration's proposition the purpose of the war.",
+      "namedPeople": [
+        {
+          "name": "Abraham Lincoln",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Edward Everett",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "thirteenth",
+      "title": "Neither slavery",
+      "claim": "The Thirteenth Amendment passed the House with two votes to spare and ended slavery except as punishment for crime.",
+      "namedPeople": [
+        {
+          "name": "Abraham Lincoln",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "citizens",
+      "title": "All persons born",
+      "claim": "The Fourteenth Amendment overturned Dred Scott and for the first time protected people from their own states, while adding the word male.",
+      "namedPeople": [
+        {
+          "name": "Roger Taney",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Thaddeus Stevens",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Charles Sumner",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "ballot",
+      "title": "The right to vote",
+      "claim": "The Fifteenth Amendment barred racial limits on voting; Michigan voters rejected Black suffrage in 1850 and 1868 and approved it in 1870.",
+      "namedPeople": [
+        {
+          "name": "Elizabeth Cady Stanton",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Susan B. Anthony",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Frederick Douglass",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "colfax",
+      "title": "Worse than slavery",
+      "claim": "Colfax and United States v. Cruikshank left the amendments on paper as federal enforcement ended in 1877.",
+      "namedPeople": [
+        {
+          "name": "Morrison Waite",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Rutherford B. Hayes",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Frederick Douglass",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11",
+        "A12",
+        "A13"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "ledger",
+      "title": "The ledger",
+      "claim": "Students judge ten moments as steps toward or away from the founding ideals and compare with the historical record.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I07"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "Jefferson's draft passage is quoted from his rough draft with spelling modernized and the closing sentences omitted. The autobiography quotation is from 1821.",
+    "The enslaved share of the colonies in 1776 is an estimate, about 500,000 of 2.5 million.",
+    "Elizabeth Freeman's words come from Catharine Sedgwick's 1853 recollection, not from Freeman's own writing, and the page says so.",
+    "Sojourner Truth's Akron words are quoted from Marius Robinson's 1851 report, not the later Gage version, and the page explains why.",
+    "The House vote of January 31, 1865, is 119 to 56 with 8 not voting, per the House Journal. Sixteen Democrats voted yes.",
+    "Colfax deaths are given as at least 62 and perhaps more than 150 because counts differ widely.",
+    "Michigan vote totals are from the Michigan Manual's record of statewide ballot questions. The 1868 vote was on the whole proposed constitution, which included impartial suffrage.",
+    "The ledger's record column gives a common historians' reading and says where a step was mixed."
+  ]
+}
