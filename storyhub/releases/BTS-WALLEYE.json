@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-bytesize-weights-in-the-fish.html",
-      "bytes": 31724,
-      "sha256": "7450cc289cce8cf4376ad5fa57807907faed705523baed1594e2f48c1830bd56"
+      "bytes": 31888,
+      "sha256": "1b9a7731ecf1c3b64bb845b9b00222a8021921e03a0837e471b6996c3e47c538"
     },
     {
       "path": "/storyhub/bts/weights-in-the-fish/assets/walleye.webp",
@@ -30,6 +30,6 @@
       "height": 746
     }
   ],
-  "totalBytes": 240858,
+  "totalBytes": 241022,
   "sealedAt": "2026-12-11"
 }

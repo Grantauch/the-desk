@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-bytesize-the-girlfriend.html",
-      "bytes": 28197,
-      "sha256": "66f5f20e09e67ee2c717e70adb5e9d259257f51e31dcdbce01fd1d8401f7bf84"
+      "bytes": 28917,
+      "sha256": "e98764abf248767ee2e6da6790a4505a3cd799147ea6ff8aef5fc4fc96abc5a2"
     },
     {
       "path": "/storyhub/bts/the-girlfriend/assets/teo-2010.webp",
@@ -30,6 +30,6 @@
       "height": 1050
     }
   ],
-  "totalBytes": 393171,
+  "totalBytes": 393891,
   "sealedAt": "2026-12-11"
 }
