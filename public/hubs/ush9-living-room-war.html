@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Living Room War | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the Vietnam War at home, from the Gulf of Tonkin in 1964 to the fall of Saigon in 1975: the teach-in at Ann Arbor, the credibility gap, the draft lottery, Tet on the evening news, Tinker, Kent State, the 26th Amendment and the War Powers Resolution.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#17110d;--ground2:#1f1712;--panel:#271d16;--line:#3e3026;--ink:#f2e9da;--soft:#c5b6a0;--faint:#8f7f6a;
+  --walnut:#4a3122;--walnut2:#2c1d14;--glow:#c9e6ee;--glow2:#79b9c9;--orange:#e46a2f;--orange2:#a8471b;--olive:#9a9752;--red:#cf4a3c;--mustard:#dcab3c;
+  --card:#efe6d2;--cardink:#22190f;
+  --mono:'Space Mono','Courier New',monospace;--serif:'Literata',Georgia,serif;--head:'Jost','Futura','Century Gothic',sans-serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.1rem/1.68 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  radial-gradient(ellipse 70% 50% at 80% 8%,rgba(121,185,201,.10),transparent 70%),
+  radial-gradient(ellipse 60% 40% at 10% 90%,rgba(220,171,60,.06),transparent 70%),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 2px,transparent 2px 4px)}
+main{position:relative;z-index:2}
+a{color:var(--mustard)}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);color:var(--cardink);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:8vh 0 6vh;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.kick{font:400 .82rem/1.4 var(--mono);letter-spacing:.12em;color:var(--soft);text-transform:uppercase;margin-bottom:18px}
+h1{font:800 clamp(3rem,8.6vw,6.8rem)/.92 var(--head);letter-spacing:-.02em;margin:0 0 22px;text-transform:uppercase}
+h1 .lo{display:block;color:var(--glow);text-shadow:0 0 26px rgba(121,185,201,.45)}
+h1 span.sub{display:block;font:400 max(.16em,.82rem)/1.35 var(--mono);letter-spacing:.06em;color:var(--soft);margin-top:18px;text-transform:none;text-shadow:none}
+.lede{font-size:1.18rem;max-width:34em}
+.toc{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:26px}
+.toc a{font:400 .74rem/1 var(--mono);color:var(--soft);text-decoration:none;border:1px solid var(--line);padding:8px 10px;border-radius:999px}
+.toc a:hover{color:var(--ink);border-color:var(--glow2)}
+
+/* the television set */
+.tv{--r:22px;position:relative;background:linear-gradient(160deg,#5a3c29,#3b281b 45%,#2a1c13);border-radius:28px;padding:22px 22px 54px;box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.08),inset 0 -6px 18px rgba(0,0,0,.5)}
+.tv::before{content:"";position:absolute;inset:0;border-radius:28px;pointer-events:none;background:repeating-linear-gradient(93deg,rgba(255,255,255,.025) 0 3px,rgba(0,0,0,.035) 3px 9px,transparent 9px 15px)}
+.tv .bezel{position:relative;background:#0b0d0e;border-radius:var(--r);padding:14px;box-shadow:inset 0 0 0 2px #15191b,inset 0 8px 20px rgba(0,0,0,.8)}
+.tv .screen{position:relative;aspect-ratio:4/3;border-radius:18px/22px;overflow:hidden;background:#0a1012;box-shadow:0 0 34px rgba(121,185,201,.18)}
+.tv .grille{position:absolute;left:30px;right:30px;bottom:16px;height:22px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.tv .grille i{flex:1;height:100%;border-radius:4px;background:repeating-linear-gradient(90deg,#1c130d 0 3px,#4a3324 3px 6px);opacity:.85}
+.tv .knobs{display:flex;gap:10px}
+.tv .knob{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c9b79c,#6d5a45 60%,#3b2e22);box-shadow:0 2px 4px rgba(0,0,0,.6)}
+.tv .brand{position:absolute;right:34px;top:5px;font:700 .58rem/1 var(--mono);letter-spacing:.3em;color:#b9a487;opacity:.75}
+.tv canvas.crt{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tv .snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;mix-blend-mode:screen;image-rendering:pixelated}
+.tv .snow.on{opacity:.85}
+
+/* the picture: real HTML on the screen */
+.feed{position:absolute;inset:0;padding:7% 8%;color:#eef7f8;background:radial-gradient(ellipse at 50% 40%,#2a3a3f,#0f1719 75%);display:flex;flex-direction:column;justify-content:center;font-family:var(--head);overflow:hidden}
+.tv:not(.live) .feed{filter:grayscale(.6) contrast(1.08);text-shadow:0 0 6px rgba(201,230,238,.55)}
+.tv:not(.live) .screen::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.65))}
+.tv:not(.live) .screen .feed{transform-origin:50% 50%;transform:scale(1,.004);opacity:.2;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.tv:not(.live).on .screen .feed{transform:none;opacity:1}
+.feed .bug{position:absolute;left:7%;top:6%;font:700 .7em/1 var(--mono);letter-spacing:.14em;color:#bfe0e8;opacity:.85}
+.feed .bug b{display:inline-block;background:#d9ecf0;color:#0e1416;padding:3px 6px;margin-right:6px}
+.feed .slate{font:700 .8em/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#a8cfd9;margin-bottom:.7em}
+.feed .head{font:800 1.9em/1.02 var(--head);text-transform:uppercase;letter-spacing:-.01em;margin:0 0 .5em}
+.feed blockquote{margin:0;font:500 1.12em/1.32 var(--head)}
+.feed .who{font:400 .8em/1.35 var(--mono);color:#a8cfd9;margin-top:.9em;letter-spacing:.04em}
+.feed .chyron{position:absolute;left:0;right:0;bottom:7%;background:rgba(228,106,47,.92);color:#fff6ec;font:700 .72em/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:.6em 8%}
+.feed .ch[hidden]{display:none}
+.hero .tv{font-size:clamp(13px,1.6vw,18px);transform:rotate(-1.2deg)}
+.hero .tv .feed .head{font-size:2.1em}
+
+/* sections */
+.seg{position:relative;padding:clamp(60px,10vh,110px) 0}
+.seg+.seg{border-top:1px solid var(--line)}
+.slug{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font:400 .76rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-bottom:26px;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.slug .no{color:var(--ground);background:var(--orange);padding:3px 8px;letter-spacing:.14em}
+h2{font:800 clamp(2rem,4.6vw,3.4rem)/1 var(--head);letter-spacing:-.015em;margin:0 0 22px;text-transform:uppercase}
+h3{font:700 1.3rem/1.2 var(--head);margin:28px 0 10px;text-transform:uppercase;letter-spacing:.01em}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.stack{display:grid;gap:22px}
+blockquote{margin:1.3em 0;padding:4px 0 4px 20px;border-left:3px solid var(--orange);font:400 1.14rem/1.55 var(--serif);font-style:italic}
+blockquote cite{display:block;font:400 .76rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+blockquote.big{font:600 clamp(1.3rem,2.6vw,1.75rem)/1.35 var(--serif);font-style:italic;border-left-color:var(--glow2)}
+.plate{margin:0;background:#efe6d2;padding:10px 10px 0;box-shadow:0 16px 30px rgba(0,0,0,.45);transform:rotate(var(--t,0deg))}
+.plate img{display:block;width:100%;height:auto;filter:contrast(1.04) sepia(.08)}
+.plate figcaption{font:400 .79rem/1.45 var(--mono);color:#3b2f24;padding:10px 4px 12px}
+.plate figcaption small{display:block;color:#6e5f4d;font-size:.7rem;margin-top:4px}
+.plate.sm{max-width:380px}
+.fact{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0}
+.fact div{border:1px solid var(--line);background:var(--panel);padding:10px 14px;min-width:130px}
+.fact b{display:block;font:800 1.8rem/1 var(--head);color:var(--glow)}
+.fact span{font:400 .72rem/1.3 var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+
+/* instruments */
+.desk{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,2.6vw,26px);margin-top:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+.lab{font:700 .72rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin:0 0 10px}
+.how{font:400 .9rem/1.5 var(--mono);color:var(--soft);margin:0 0 14px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.key{font:700 .78rem/1 var(--mono);letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid #5a4636;border-radius:999px;padding:10px 14px;cursor:pointer}
+.key:hover{border-color:var(--glow2)}
+.key[aria-pressed=true]{background:var(--glow);color:#0f1719;border-color:var(--glow)}
+.readout{font:400 .95rem/1.55 var(--mono);color:var(--ink);background:#1a130e;border-left:3px solid var(--glow2);padding:12px 14px;margin:12px 0 0;min-height:3.2em}
+.readout b{color:var(--glow)}
+input[type=range]{width:100%;accent-color:var(--orange)}
+select{font:700 .9rem/1 var(--mono);background:#1a130e;color:var(--ink);border:1px solid #5a4636;border-radius:6px;padding:9px 10px}
+
+/* buildup chart */
+.chart svg{display:block;width:100%;height:auto}
+.chart .yr{font:400 11px var(--mono);fill:#a99883}
+.chart .ax{stroke:#4a3a2d}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 .78rem/1.3 var(--mono);color:var(--soft);margin:8px 0 6px}
+.legend i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px}
+
+/* public / private cards */
+.pp{display:grid;gap:14px}
+.ppcard{border:1px solid var(--line);border-radius:8px;background:#1d1510;padding:16px 18px}
+.ppcard h4{font:700 .74rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mustard);margin:0 0 8px}
+.ppcard .pub{font:600 1.04rem/1.5 var(--serif);margin:0 0 12px}
+.ppcard .pub small{display:block;font:400 .74rem/1.3 var(--mono);color:var(--soft);margin-top:4px}
+.ppcard .guess{display:flex;flex-wrap:wrap;gap:8px}
+.ppcard .priv{margin-top:12px;padding:12px 14px;background:var(--card);color:var(--cardink);border-radius:4px;font:400 1rem/1.5 var(--serif);position:relative}
+.ppcard .priv::before{content:"PRIVATE";position:absolute;right:10px;top:-10px;font:700 .62rem/1 var(--mono);letter-spacing:.2em;background:var(--red);color:#fff;padding:4px 7px;transform:rotate(3deg)}
+.ppcard .priv small{display:block;font:400 .72rem/1.3 var(--mono);color:#5d4e3d;margin-top:6px}
+.ppcard .verdict{font:400 .82rem/1.4 var(--mono);color:var(--glow);margin-top:8px}
+
+/* lottery */
+.lot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.bd{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.capsule{display:inline-grid;place-items:center;min-width:110px;height:56px;border-radius:28px;background:linear-gradient(180deg,#f6ecd6,#d9c9a6);color:#2a1d10;font:800 2rem/1 var(--head);box-shadow:inset 0 -4px 0 rgba(0,0,0,.15),0 6px 14px rgba(0,0,0,.4);padding:0 18px}
+.cal{display:grid;grid-template-columns:34px repeat(31,1fr);gap:2px;font:400 9px var(--mono);color:var(--faint)}
+.cal i{display:block;aspect-ratio:1;border-radius:2px}
+.cal i.x{background:transparent}
+.cal i.me{outline:2px solid #fff;outline-offset:1px}
+.cal span{align-self:center}
+.cal .avg{grid-column:span 31;height:9px;border-radius:2px;background:#3a2c22;position:relative}
+.cal .avg u{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:var(--mustard);text-decoration:none}
+.scale{display:flex;align-items:center;gap:8px;font:400 .72rem/1 var(--mono);color:var(--soft);margin-top:10px}
+.scale i{flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,#e46a2f,#9a5a3a 40%,#3b4f55 70%,#79b9c9)}
+
+/* evening news */
+.news{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:center}
+.news .tv{font-size:clamp(11px,1.35vw,15.5px)}
+.dial{display:grid;gap:10px}
+.dial .key{border-radius:8px;text-align:left;padding:12px 14px;line-height:1.35}
+.dial .key small{display:block;font-weight:400;color:inherit;opacity:.8;margin-top:4px}
+.tvnote{font:400 .74rem/1.45 var(--mono);color:var(--faint);margin-top:12px}
+
+/* voices */
+.voices{display:grid;gap:14px}
+.voice{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#1d1510}
+.voice q{display:block;font:600 1.05rem/1.5 var(--serif);font-style:italic;quotes:"\201C" "\201D"}
+.voice .src{font:400 .74rem/1.4 var(--mono);color:var(--soft);margin:6px 0 10px}
+.voice .vals{display:flex;flex-wrap:wrap;gap:6px}
+.voice .vals .key{padding:7px 10px;font-size:.72rem}
+.voice .read{font:400 .84rem/1.5 var(--mono);color:var(--glow);margin-top:10px}
+
+/* votes */
+.vrow{margin:12px 0}
+.vrow h4{font:700 .86rem/1.3 var(--mono);margin:0 0 6px;color:var(--ink)}
+.vrow h4 small{color:var(--soft);font-weight:400}
+.vdots{display:flex;flex-wrap:wrap;gap:2px}
+.vdots i{width:7px;height:7px;border-radius:50%;background:var(--glow)}
+.vdots i.n{background:var(--red)}
+.vdots i.a{background:#4b3c30}
+
+/* questions */
+.qbox{background:var(--card);color:var(--cardink);padding:clamp(18px,3vw,30px);margin:34px 0 0;border-radius:4px;box-shadow:0 14px 34px rgba(0,0,0,.45);position:relative}
+.qbox::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--orange);border-radius:4px 0 0 4px}
+.qbox h4{font:700 .76rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--orange2);margin:0 0 14px}
+.q label{display:block;font:600 1.04rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1px solid #bcae8f;background:#fbf6ea;color:var(--cardink);resize:vertical;min-height:7.5em;border-radius:3px}
+.q small{display:block;font:400 .74rem/1.3 var(--mono);color:#6a5b49;margin-top:6px}
+.q+.q{margin-top:20px}
+
+/* terms, footer */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--glow2);padding:14px 16px;font-size:1rem;line-height:1.5}
+.term b{display:block;font:700 1.2rem/1.1 var(--head);margin-bottom:6px;text-transform:uppercase}
+.term i{display:block;font:400 .76rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+video{display:block;width:100%;height:auto;background:#000;border-radius:6px}
+.film{margin:26px 0 0}
+.film figcaption{font:400 .8rem/1.5 var(--mono);color:var(--soft);margin-top:10px}
+footer{padding:60px 0 120px;border-top:1px solid var(--line);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:700 .8rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(23,17,13,.97) 60%,rgba(23,17,13,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .76rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid #5a4636;border-radius:999px;padding:9px 13px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--glow);color:#0f1719;border-color:var(--glow)}
+.castnow{font:400 .76rem/1.2 var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--card);color:var(--cardink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.castpanel b{display:block;font:700 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange2);margin-bottom:8px}
+
+@media (max-width:900px){
+  .hero .wrap,.cols,.cols.flip,.lot,.news{grid-template-columns:1fr}
+  .hero .tv{transform:none;max-width:560px}
+  .castnow{display:none}
+}
+@media (max-width:560px){
+  .cal{grid-template-columns:26px repeat(31,1fr);gap:1px}
+  .tv{padding:14px 14px 44px;border-radius:20px}
+  .tv .bezel{padding:9px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#tonkin">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="The Living Room War" data-who="Presidents Johnson, Nixon and Ford, the soldiers who fought, the students and families who argued about the war at home, and the reporters who brought it into American living rooms." data-what="How the Vietnam War divided Americans at home, and how the arguments over it changed what Americans believed about their government." data-when="August 1964 to April 1975, and the memorial of 1982" data-where="Washington, D.C., Ann Arbor, college campuses, living rooms across the United States, and South Vietnam.">
+ <div class="wrap">
+  <div>
+   <p class="kick">U.S. History 9 · Unit 9 · Vietnam and the home front</p>
+   <h1>The Living <span class="lo">Room War</span><span class="sub">Vietnam on the home front, 1964 to 1975</span></h1>
+   <p class="lede">By 1966 more than nine in ten American homes had a television set. For the first time a war came home every night at suppertime, in black and white and then in color. This is the story of how Americans argued about that war, in Congress, on campus, at the draft board and around the set, and of what the argument did to their trust in the people who ran it.</p>
+   <nav class="toc" aria-label="Segments in this lesson">
+    <a href="#tonkin">01 Tonkin</a><a href="#teachin">02 Ann Arbor</a><a href="#buildup">03 Buildup</a><a href="#gap">04 Credibility gap</a><a href="#draft">05 Who goes</a><a href="#tet">06 Tet</a><a href="#voices">07 Hawks and doves</a><a href="#campus">08 Campus</a><a href="#power">09 Power back</a><a href="#finished">10 Finished</a>
+   </nav>
+  </div>
+  <div class="tv" id="heroTv" data-auto="1">
+   <span class="brand" aria-hidden="true">DESKVISION</span>
+   <div class="bezel"><div class="screen">
+    <div class="feed" aria-hidden="true">
+     <div class="bug"><b>CH 9</b>EVENING NEWS</div>
+     <div class="ch"><p class="slate">August 4, 1964 · Washington</p><p class="head">Johnson orders air strikes after Gulf of Tonkin report</p><div class="chyron">Bulletin · Washington</div></div>
+     <div class="ch" hidden><p class="slate">March 24, 1965 · Ann Arbor, Michigan</p><p class="head">3,000 at all night teach-in on Vietnam</p><div class="chyron">Live · University of Michigan</div></div>
+     <div class="ch" hidden><p class="slate">January 31, 1968 · Saigon</p><p class="head">Viet Cong commandos inside U.S. Embassy grounds</p><div class="chyron">Tet offensive · Day one</div></div>
+     <div class="ch" hidden><p class="slate">May 4, 1970 · Kent, Ohio</p><p class="head">Guardsmen fire on students, four dead</p><div class="chyron">Kent State University</div></div>
+     <div class="ch" hidden><p class="slate">April 30, 1975 · Saigon</p><p class="head">Last Americans lifted from embassy roof</p><div class="chyron">The war ends</div></div>
+    </div>
+   </div></div>
+   <div class="grille" aria-hidden="true"><i></i><span class="knobs"><span class="knob"></span><span class="knob"></span></span><i></i></div>
+  </div>
+ </div>
+</header>
+
+<section class="seg" id="tonkin" data-who="President Lyndon Johnson, the crews of the destroyers Maddox and Turner Joy, Senators Wayne Morse of Oregon and Ernest Gruening of Alaska, and the rest of Congress." data-what="Two reported attacks on American ships off North Vietnam and the resolution that let the President use force without a declaration of war." data-when="August 2 to August 10, 1964" data-where="The Gulf of Tonkin off North Vietnam, and the Capitol and White House in Washington.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 01</span><span>Washington</span><span>August 1964</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>No wider war</h2>
+    <p>Vietnam had been split in two in 1954. Communists led by Ho Chi Minh ruled the North. An American backed government ruled the South and was losing a guerrilla war to communist fighters, the Viet Cong, supplied from the North. By the summer of 1964 about 23,000 American military advisers were in South Vietnam. Few Americans could find it on a map.</p>
+    <p>On August 2, 1964, North Vietnamese torpedo boats attacked the destroyer USS Maddox in the Gulf of Tonkin. On the stormy night of August 4 the Maddox and the Turner Joy reported a second attack. Within hours their commander cabled that the reports were doubtful, and historians now agree the second attack never happened. That night President Johnson went on television, announced air strikes on North Vietnam and told the country, "we still seek no wider war."</p>
+    <p>Three days later Congress passed the Gulf of Tonkin Resolution. It let the President</p>
+    <blockquote>"take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression."<cite>Gulf of Tonkin Resolution, passed August 7, 1964</cite></blockquote>
+    <p>The House voted 416 to 0. The Senate voted 88 to 2. One of the two, Wayne Morse of Oregon, warned his colleagues:</p>
+    <blockquote>"I believe this resolution to be a historic mistake."<cite>Senator Wayne Morse, Senate debate, August 1964</cite></blockquote>
+    <p>The Constitution gives Congress the power to declare war. Congress never declared war on North Vietnam. For the next nine years, presidents pointed to these few lines as all the permission they needed.</p>
+    <p>In private, Johnson was less sure than he sounded. In May 1964 he had told his old friend Senator Richard Russell on a recorded phone call, "I don't think it's worth fighting for and I don't think we can get out."</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--t:.8deg"><img src="/storyhub/ush9/living-room-war/assets/tonkin-signing-1964.webp" width="1100" height="1111" alt="President Johnson sits at a desk between two flags and signs a document with a pen." loading="lazy"><figcaption>Johnson signs the Gulf of Tonkin Resolution at the White House, August 10, 1964.<small>Johnson White House Photographs, LBJ Library, National Archives 192484</small></figcaption></figure>
+    <div class="fact"><div><b>416–0</b><span>House vote</span></div><div><b>88–2</b><span>Senate vote</span></div><div><b>0</b><span>declarations of war</span></div></div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-tonkin-1">Congress voted 504 to 2 for a resolution based partly on an attack that never happened. What power did Congress hand to the President that week, and why do you think so few members voted no?</label><textarea id="q-tonkin-1" rows="5" data-q="Congress voted 504 to 2 for a resolution based partly on an attack that never happened. What power did Congress hand to the President that week, and why do you think so few members voted no?"></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="teachin" data-who="About 3,000 students and faculty at the University of Michigan, professors Arnold Kaufman, Marshall Sahlins and William Gamson, Governor George Romney, and the Marines who landed at Da Nang." data-what="The first teach-in against the Vietnam War, and the first American combat troops sent to Vietnam." data-when="June 1962 to August 1965" data-where="Angell Hall at the University of Michigan in Ann Arbor, the governor's office in Lansing, and the beach at Da Nang, South Vietnam.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 02</span><span>Ann Arbor, Michigan</span><span>March 1965</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate" style="--t:-.7deg"><img src="/storyhub/ush9/living-room-war/assets/danang-landing-1965.webp" width="1100" height="616" alt="Marines carrying packs and rifles wade ashore from a landing craft onto a sandy beach." loading="lazy"><figcaption>Marines come ashore near Da Nang, March 8, 1965, the first American ground combat units sent to Vietnam. Sixteen days later Ann Arbor held its teach-in.<small>U.S. Navy photograph, Marine Corps collection, National Archives 127-GVB-57-A183673</small></figcaption></figure>
+    <figure class="plate sm" style="--t:.9deg"><img src="/storyhub/ush9/living-room-war/assets/romney-1967.webp" width="1024" height="699" alt="Governor George Romney speaks into a cluster of microphones with reporters crowded around him." loading="lazy"><figcaption>Michigan Governor George Romney meets the press, 1967.<small>Marion S. Trikosko or Warren K. Leffler, U.S. News &amp; World Report Collection, Library of Congress</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>All night in Angell Hall</h2>
+    <p>Michigan students had already helped start a movement. In June 1962 a group led by Tom Hayden, a former editor of the Michigan Daily, met at a union camp near Port Huron and wrote the Port Huron Statement. It began, "We are people of this generation, bred in at least modest comfort, housed now in universities, looking uncomfortably to the world we inherit."</p>
+    <p>In February 1965 Johnson began a steady bombing campaign against North Vietnam. On March 8 two battalions of Marines waded ashore at Da Nang. They were the first American combat troops sent to fight.</p>
+    <p>At the University of Michigan a group of professors planned a one day strike against the war. Lawmakers and university leaders objected, and the faculty changed the plan. Anthropologist Marshall Sahlins suggested that instead of walking out, they stay in and teach all night.</p>
+    <p>At 8 p.m. on March 24, 1965, about 3,000 people crowded into Angell Hall for a night of lectures, debates and seminars about Vietnam. Twice bomb threats emptied the halls. People waited outside in the cold, held a midnight rally and went back in. The last session ended at 8 the next morning. Within weeks, teach-ins spread to campuses across the country.</p>
+    <p>Governor George Romney did not approve. In August 1965 he wrote to one of the organizers, Professor Arnold Kaufman, that the teach-in movement was</p>
+    <blockquote>"inviting anarchy."<cite>Governor George Romney to Arnold Kaufman, August 1965</cite></blockquote>
+    <p>Romney was a Republican who wanted to be President. Remember his name. In two years he would change his mind about the war in front of a Detroit television camera.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-teachin-1">Governor Romney said the teach-ins were "inviting anarchy." The professors said they were teaching. Which core democratic value could each side point to? Who do you think had the stronger case in 1965?</label><textarea id="q-teachin-1" rows="5" data-q="Governor Romney said the teach-ins were &quot;inviting anarchy.&quot; The professors said they were teaching. Which core democratic value could each side point to? Who do you think had the stronger case in 1965?"></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="buildup" data-who="President Johnson, the U.S. Army film unit that made Why Vietnam?, General William Westmoreland, and the soldiers sent to Vietnam." data-what="The rapid increase in American troops and deaths, the government's case for the war, and how American opinion changed." data-when="July 1965 to 1973" data-where="The White House, American high schools and draft boards, and South Vietnam.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 03</span><span>The White House</span><span>July 1965</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Why Vietnam?</h2>
+    <p>On July 28, 1965, Johnson announced that American forces in Vietnam would grow from 75,000 to 125,000 men, and that monthly draft calls would rise from 17,000 to 35,000. He asked the question that would hang over the next eight years:</p>
+    <blockquote>"Why must young Americans, born into a land exultant with hope and with golden promise, toil and suffer and sometimes die in such a remote and distant place?"<cite>Lyndon Johnson, press conference, July 28, 1965</cite></blockquote>
+    <p>His answer was containment. If South Vietnam fell, Johnson and his advisers believed, its neighbors would fall to communism one after another like a row of dominoes, and America's promises to its other allies would mean nothing. The Army turned that answer into a film called <i>Why Vietnam?</i> and showed it to soldiers, schools and clubs. Watch its first minutes and notice what it compares Vietnam to.</p>
+    <figure class="film">
+     <video controls playsinline preload="none" poster="/storyhub/ush9/living-room-war/assets/why-vietnam-still.webp" width="540" height="406">
+      <source src="/storyhub/ush9/living-room-war/media/why-vietnam-1965.mp4" type="video/mp4">
+     </video>
+     <figcaption>The first 2 minutes 40 seconds of <i>Why Vietnam?</i>, U.S. Army, 1965. It opens with Johnson's press conference, then cuts to Munich in 1938, where Britain gave in to Hitler's demands. Public domain, National Archives 111-TV-674.</figcaption>
+    </figure>
+    <p>The war kept growing. General William Westmoreland, the American commander, fought a war of attrition. The goal was to kill enemy soldiers faster than North Vietnam could replace them, and the measure of success became the body count. By the end of 1967 nearly half a million Americans were in Vietnam.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--t:-.6deg"><img src="/storyhub/ush9/living-room-war/assets/lbj-camranh-1966.webp" width="1100" height="766" alt="President Johnson, in a tan jacket, pins a medal on a young paratrooper in a helmet while other soldiers stand in line." loading="lazy"><figcaption>Johnson decorates a soldier of the 82nd Airborne at Cam Ranh Bay, South Vietnam, October 26, 1966.<small>Johnson White House Photographs, LBJ Library, National Archives 192512</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk chart">
+   <p class="lab">Instrument · The war in three numbers</p>
+   <p class="how">Drag through the years. Bars are Americans in Vietnam at the end of each year. Red dots are Americans killed that year. The blue line is the share of Americans who told Gallup that sending troops had been a mistake.</p>
+   <div class="legend" aria-hidden="true"><span><i style="background:#6b5a48"></i>Troops in Vietnam</span><span><i style="background:var(--red);border-radius:50%"></i>Deaths that year</span><span><i style="background:var(--glow2)"></i>"A mistake" (Gallup)</span></div>
+   <svg id="bchart" viewBox="0 0 720 300" role="img" aria-label="Chart of American troops in Vietnam, deaths per year and the share of Americans who called the war a mistake, 1964 to 1973"></svg>
+   <input type="range" id="byr" min="1964" max="1973" step="1" value="1964" aria-label="Year" data-desk-skip>
+   <p class="readout" id="bout" aria-live="polite"></p>
+   <p class="how" style="font-size:.76rem;margin:10px 0 0">Troops: end of year, rounded, from Edwin Moise's compilation of Defense Department figures. Deaths: National Archives Combat Area Casualty File by year of death. Gallup: August 1965, March 1966, October 1967, August 1968, the 1969 to 1970 average, 1971 and January 1973. No reading is shown for 1972.</p>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-buildup-1">Use the instrument. In which year did a majority of Americans first call the war a mistake? Name two numbers from that year or the year before that help explain the change. Then explain what the film's comparison to Munich was meant to make viewers feel.</label><textarea id="q-buildup-1" rows="6" data-q="Use the instrument. In which year did a majority of Americans first call the war a mistake? Name two numbers from that year or the year before that help explain the change. Then explain what the film's comparison to Munich was meant to make viewers feel."></textarea><small>About 120 to 160 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="gap" data-who="President Johnson, Secretary of Defense Robert McNamara, Assistant Secretary John McNaughton, General Westmoreland, Governor George Romney and Daniel Ellsberg." data-what="The difference between what officials told the public about the war and what they wrote and said in private, which reporters called the credibility gap." data-when="1964 to 1971" data-where="The White House, the Pentagon, a Detroit television studio and the pages of the New York Times.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 04</span><span>The Pentagon and Detroit</span><span>1965 to 1967</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate" style="--t:.6deg"><img src="/storyhub/ush9/living-room-war/assets/westmoreland-lbj-1967.webp" width="1100" height="731" alt="General Westmoreland in uniform and President Johnson lean toward each other in armchairs in the Oval Office." loading="lazy"><figcaption>Westmoreland and Johnson in the Oval Office, November 16, 1967. Westmoreland had been called home to tell Americans the war was being won.<small>Johnson White House Photographs, LBJ Library, National Archives 192557</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The credibility gap</h2>
+    <p>Reporters in Saigon noticed that the official briefings, which they nicknamed the Five O'Clock Follies, did not match what they saw in the field. By 1965 newspapers had a name for the distance between what the government said and what was true: the credibility gap.</p>
+    <p>Most Americans could not see the private side in the 1960s. We can. The papers below were secret until a Defense Department analyst named Daniel Ellsberg copied a 7,000 page study of the war and gave it to the New York Times, which began printing the Pentagon Papers on June 13, 1971.</p>
+    <p>A Michigan man became the most famous victim of the gap. Governor Romney had toured Vietnam in 1965 and come home supporting the war. On a Detroit talk show taped on August 31, 1967, and aired on September 4, he explained why he had changed his mind:</p>
+    <blockquote>"When I came back from Vietnam, I just had the greatest brainwashing that anybody can get."<cite>George Romney on The Lou Gordon Program, WKBD-TV, Detroit, September 4, 1967</cite></blockquote>
+    <p>He meant that generals and diplomats had misled him. Voters heard a candidate admit he had been fooled. His support in the polls fell by almost half, and he dropped out of the race for President on February 28, 1968.</p>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Said in public, said in private</p>
+   <p class="how">Read what each official said in public. Then guess what the same government was saying in private, and open the file.</p>
+   <div class="pp" id="pp"></div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-gap-1">Pick one public and private pair. Can a government ever have a good reason to say one thing in public and another in private during a war? What happens to a democracy when voters find out?</label><textarea id="q-gap-1" rows="6" data-q="Pick one public and private pair. Can a government ever have a good reason to say one thing in public and another in private during a war? What happens to a democracy when voters find out?"></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="draft" data-who="Young men aged 18 to 26, their local draft boards, Congressman Alexander Pirnie of New York, and the Selective Service System." data-what="Who was drafted to fight in Vietnam, who was not, and the 1969 draft lottery that decided by birthday." data-when="1964 to 1972, and the drawing of December 1, 1969" data-where="Local draft boards across the country, college campuses, and the Selective Service headquarters in Washington.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 05</span><span>Selective Service, Washington</span><span>December 1, 1969</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Who goes</h2>
+    <p>Every man had to register for the draft at 18. Local draft boards, made up of volunteers from the community, decided who went. A full time college student could get a 2-S deferment and wait out the war in class. So could many men in certain jobs, fathers, and men with a sympathetic doctor's note. The men who could not afford college, or did not know how to work the rules, were the ones most likely to be drafted.</p>
+    <p>About 2.2 million men were drafted during the war years, and millions more enlisted, many of them to choose their branch before the draft chose for them. In 1967 Martin Luther King Jr. said the war was</p>
+    <blockquote>"taking the black young men who had been crippled by our society and sending them eight thousand miles away to guarantee liberties in Southeast Asia which they had not found in southwest Georgia and East Harlem."<cite>Martin Luther King Jr., "Beyond Vietnam," Riverside Church, New York, April 4, 1967</cite></blockquote>
+    <p>To make the draft look fairer, Congress switched to a lottery. On the night of December 1, 1969, with the drawing on television and radio, officials pulled 366 blue capsules out of a glass jar, one for every possible birthday. The first capsule held September 14. Every man born on that day from 1944 to 1950 got number 1 and would be called first. In 1970 the draft reached number 195.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--t:-.8deg"><img src="/storyhub/ush9/living-room-war/assets/lottery-1969.webp" width="1024" height="690" alt="Congressman Alexander Pirnie reaches into a large glass container of capsules while officials and a television camera crew look on." loading="lazy"><figcaption>Congressman Alexander Pirnie draws the first capsule, December 1, 1969.<small>U.S. News &amp; World Report Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · The capsule with your birthday</p>
+   <div class="lot">
+    <div>
+     <p class="how">Pick a birthday. If you had been a man born on that day between 1944 and 1950, this was your number.</p>
+     <div class="bd">
+      <select id="lm" aria-label="Month" data-desk-skip></select>
+      <select id="ld" aria-label="Day" data-desk-skip></select>
+      <span class="capsule" id="lnum" aria-live="polite">–</span>
+     </div>
+     <p class="readout" id="lout" aria-live="polite"></p>
+     <div class="keys" role="group" aria-label="Calendar view" style="margin-top:16px">
+      <button type="button" class="key" id="lavg" aria-pressed="false">Show each month's average number</button>
+     </div>
+     <p class="readout" id="lavgout" hidden></p>
+    </div>
+    <div>
+     <div class="cal" id="lcal" role="img" aria-label="Calendar of all 366 birthdays colored by lottery number. Orange is a low number, called early. Blue is a high number, safe."></div>
+     <div class="scale" aria-hidden="true"><span>1 called first</span><i></i><span>366</span></div>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-draft-1">Open the month averages. Was the 1969 lottery fair? Explain what the averages show, and then decide whether a lottery made the draft fairer than the old system of deferments. Use a number.</label><textarea id="q-draft-1" rows="6" data-q="Open the month averages. Was the 1969 lottery fair? Explain what the averages show, and then decide whether a lottery made the draft fairer than the old system of deferments. Use a number."></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="tet" data-who="North Vietnamese and Viet Cong forces, American and South Vietnamese troops, the people of Hue, General Westmoreland, CBS anchor Walter Cronkite, Senator Eugene McCarthy and President Johnson." data-what="The surprise Tet offensive, the battle for Hue, and the three broadcasts that framed what Americans thought it meant." data-when="November 21, 1967 to March 31, 1968" data-where="Saigon and Hue in South Vietnam, the National Press Club and the Oval Office in Washington, and the CBS studio in New York.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 06</span><span>Saigon, Hue and New York</span><span>January to March 1968</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The evening news</h2>
+    <p>On January 30 and 31, 1968, during Tet, the Vietnamese New Year holiday, North Vietnamese and Viet Cong forces attacked more than 100 cities and towns across South Vietnam at once. In Saigon a team of 19 commandos blew a hole in the wall of the American Embassy and fought in its courtyard for six hours. In the old imperial city of Hue, American Marines and South Vietnamese troops fought house by house for almost a month to take the city back. Thousands of Hue's civilians were killed, many of them executed by the occupying forces.</p>
+    <p>On the battlefield Tet was a defeat for North Vietnam. Its forces lost tens of thousands of fighters and did not hold a single city. At home it looked like something else. Two months earlier the government had promised that the end was in sight. Now Americans watched fighting inside the embassy on the evening news.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--t:.7deg"><img src="/storyhub/ush9/living-room-war/assets/hue-citadel-1968.webp" width="1100" height="828" alt="Marines in helmets crouch behind a wall topped with barbed wire, one firing a grenade launcher." loading="lazy"><figcaption>Marines of the 5th Regiment attack a North Vietnamese strong point in the Citadel of Hue, February 1968.<small>Defense Department photo (Marine Corps), National Archives 127-GVB-118</small></figcaption></figure>
+    <figure class="plate sm" style="--t:-1deg"><img src="/storyhub/ush9/living-room-war/assets/hue-civilians-1968.webp" width="1100" height="799" alt="Families carrying bundles and suitcases walk down a damaged street past soldiers." loading="lazy"><figcaption>Families carry what they can back into Hue during the battle, February 1968.<small>Defense Department photo (Marine Corps), National Archives 127-GVB-118-A372930</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Change the channel</p>
+   <div class="news">
+    <div class="tv" id="newsTv">
+     <span class="brand" aria-hidden="true">DESKVISION</span>
+     <div class="bezel"><div class="screen">
+      <div class="feed" id="newsFeed" aria-live="polite">
+       <div class="bug"><b id="newsCh">CH 4</b>NETWORK NEWS</div>
+       <div class="ch" data-ch="0"><p class="slate">November 21, 1967 · National Press Club</p><blockquote>"We have reached an important point when the end begins to come into view."</blockquote><p class="who">General William Westmoreland, commander of American forces in Vietnam</p></div>
+       <div class="ch" data-ch="1" hidden><p class="slate">February 27, 1968 · CBS News</p><blockquote>"To say that we are mired in stalemate seems the only realistic, yet unsatisfactory, conclusion."</blockquote><p class="who">Walter Cronkite, back from Hue, in a rare personal comment on the air</p></div>
+       <div class="ch" data-ch="2" hidden><p class="slate">March 31, 1968 · The Oval Office</p><blockquote>"I shall not seek, and I will not accept, the nomination of my party for another term as your President."</blockquote><p class="who">Lyndon Johnson, at the end of a speech announcing a partial halt to the bombing</p></div>
+       <div class="chyron" id="newsChy">Before Tet</div>
+      </div>
+     </div></div>
+     <div class="grille" aria-hidden="true"><i></i><span class="knobs"><span class="knob"></span><span class="knob"></span></span><i></i></div>
+    </div>
+    <div>
+     <p class="how">Turn the dial through three broadcasts, in order. Each one aired to tens of millions of Americans.</p>
+     <div class="dial" role="group" aria-label="Choose a broadcast">
+      <button type="button" class="key" data-ch="0" aria-pressed="true">Channel 4 · Nov 21, 1967<small>The general</small></button>
+      <button type="button" class="key" data-ch="1" aria-pressed="false">Channel 2 · Feb 27, 1968<small>The anchor</small></button>
+      <button type="button" class="key" data-ch="2" aria-pressed="false">Channel 7 · Mar 31, 1968<small>The President</small></button>
+     </div>
+     <p class="readout" id="newsOut" aria-live="polite"></p>
+     <p class="tvnote" id="tvnote">The picture on this set is real text drawn through a television screen effect where the browser supports HTML in canvas. Everywhere else you see the same broadcast without the glass.</p>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-tet-1">Tet was a military defeat for North Vietnam and a turning point against the war in the United States. How can both be true? Use at least two of the three broadcasts.</label><textarea id="q-tet-1" rows="6" data-q="Tet was a military defeat for North Vietnam and a turning point against the war in the United States. How can both be true? Use at least two of the three broadcasts."></textarea><small>About 120 to 160 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="voices" data-who="Antiwar marchers, supporters of the war, Martin Luther King Jr., President Richard Nixon, Justice Abe Fortas, veteran John Kerry, President Johnson and Governor Romney." data-what="The arguments Americans made for and against the war, and the core democratic values each side appealed to." data-when="1965 to 1971" data-where="The Pentagon, the Lincoln Memorial, Riverside Church in New York, the Oval Office, the Supreme Court and the Senate.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 07</span><span>Washington</span><span>1967 to 1971</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Hawks and doves</h2>
+    <p>Americans who wanted to fight harder to win were called hawks. Americans who wanted to pull out were called doves. In March 1966 Gallup found 47 percent of Americans sided with the hawks and 26 percent with the doves. The two sides never stopped arguing.</p>
+    <p>On October 21, 1967, about 100,000 people rallied at the Lincoln Memorial, and tens of thousands marched on to the Pentagon, where soldiers and marshals were waiting for them. Supporters of the war held their own parades. In New York thousands of construction workers marched for the war in May 1970, some of them beating antiwar students in the street.</p>
+    <p>Richard Nixon won the presidency in 1968 promising to end the war with honor. He began bringing troops home, but slowly, while he bombed and negotiated. When the largest antiwar protests yet filled cities in October and November 1969, Nixon went on television and spoke to the people who were not marching:</p>
+    <blockquote>"And so tonight, to you, the great silent majority of my fellow Americans, I ask for your support."<cite>Richard Nixon, address to the nation, November 3, 1969</cite></blockquote>
+   </div>
+   <div class="stack">
+    <figure class="plate" style="--t:-.7deg"><img src="/storyhub/ush9/living-room-war/assets/pentagon-march-1967.webp" width="1024" height="701" alt="A dense crowd of protesters with raised arms and signs fills the plaza in front of the columns of the Pentagon, with a line of military police at the steps." loading="lazy"><figcaption>Protesters and military police at the Pentagon, October 21, 1967.<small>Marion S. Trikosko, U.S. News &amp; World Report Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Instrument · Voices and values</p>
+   <p class="how">Every side claimed to be defending American values. For each voice, choose the core democratic value you think the speaker is appealing to. Then compare with one reading. There is more than one good answer.</p>
+   <div class="voices" id="voicesBox"></div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-voices-1">Choose one hawk and one dove from the instrument. What value does each one put first? Explain how two Americans who both loved their country could reach opposite answers about the same war.</label><textarea id="q-voices-1" rows="6" data-q="Choose one hawk and one dove from the instrument. What value does each one put first? Explain how two Americans who both loved their country could reach opposite answers about the same war."></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="campus" data-who="Mary Beth Tinker, John Tinker and Christopher Eckhardt of Des Moines, Justice Abe Fortas, the students of Kent State and Jackson State, the Ohio National Guard and the Mississippi Highway Patrol." data-what="A Supreme Court case about students' right to protest in school, and the killing of students at two colleges after the invasion of Cambodia." data-when="December 1965 to May 1970" data-where="Des Moines, Iowa, the Supreme Court in Washington, Kent State University in Ohio, and Jackson State College in Mississippi.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 08</span><span>Des Moines, Kent and Jackson</span><span>1965 to 1970</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate" style="--t:.6deg"><img src="/storyhub/ush9/living-room-war/assets/kent-state-1970.webp" width="1100" height="828" alt="A row of National Guardsmen in helmets and gas masks, rifles in hand, face a large crowd of students on a campus lawn." loading="lazy"><figcaption>Ohio National Guard troops on the Kent State campus, May 4, 1970.<small>Exhibit in United States v. Shafer et al., Records of U.S. Attorneys, National Archives 18542766</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The schoolhouse gate</h2>
+    <p>In December 1965 three students in Des Moines, Iowa, wore black armbands to school to mourn the dead in Vietnam: Mary Beth Tinker, 13, her brother John, 15, and their friend Christopher Eckhardt, 16. The school suspended them. Their families sued. On February 24, 1969, the Supreme Court ruled for the students, 7 to 2.</p>
+    <blockquote>"It can hardly be argued that either students or teachers shed their constitutional rights to freedom of speech or expression at the schoolhouse gate."<cite>Justice Abe Fortas, Tinker v. Des Moines Independent Community School District, 1969</cite></blockquote>
+    <p>The Court added a limit that still applies in your school. Students may protest, as long as the protest does not substantially disrupt the school's work or invade the rights of others.</p>
+    <p>On April 30, 1970, Nixon announced that American troops had crossed into Cambodia to attack North Vietnamese bases there. To many students it looked like the war was growing again. At Kent State University in Ohio, protesters burned an ROTC building and the governor sent in the National Guard. On May 4, guardsmen fired 67 shots in 13 seconds into a crowd of students. Four were killed: Allison Krause, Jeffrey Miller, Sandra Scheuer and William Schroeder. Nine were wounded. Ten days later, at Jackson State College in Mississippi, police fired on a dormitory and killed Phillip Gibbs, 21, and James Earl Green, 17.</p>
+    <p>Hundreds of colleges shut down in a national student strike. A Gallup poll taken after Kent State found that more Americans blamed the students than the Guard.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-campus-1">Tinker protected a silent armband. Kent State began with a protest that burned a building. Where should the line between protected protest and unprotected action fall? Use the Tinker rule and one fact from Kent State or Jackson State.</label><textarea id="q-campus-1" rows="6" data-q="Tinker protected a silent armband. Kent State began with a protest that burned a building. Where should the line between protected protest and unprotected action fall? Use the Tinker rule and one fact from Kent State or Jackson State."></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="power" data-who="Young voters and Congress, Daniel Ellsberg and the New York Times, the Supreme Court, Vietnam veteran John Kerry, President Nixon, and the Congress that overrode his veto." data-what="Three ways Americans took power back from the presidency: the vote at 18, the right to print the Pentagon Papers, and the War Powers Resolution." data-when="March 1971 to November 1973" data-where="The Capitol, the Supreme Court, the Senate Foreign Relations Committee, and Paris.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 09</span><span>The Capitol</span><span>1971 to 1973</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Taking power back</h2>
+    <p><b>Old enough to fight, old enough to vote.</b> In most states you had to be 21 to vote, but the draft took men at 18. Students had chanted that slogan for years. In March 1971 Congress sent the 26th Amendment to the states: no citizen 18 or older could be denied the vote because of age. It was ratified faster than any amendment before it, in about three months, and certified on July 5, 1971.</p>
+    <p><b>The right to print.</b> When the New York Times began printing the Pentagon Papers in June 1971, the Nixon administration went to court to stop it. On June 30 the Supreme Court ruled 6 to 3 in New York Times Co. v. United States that the government had not proved the papers were dangerous enough to stop the presses.</p>
+    <p><b>The last man.</b> In April 1971 a 27 year old Navy veteran named John Kerry spoke for Vietnam Veterans Against the War before the Senate Foreign Relations Committee:</p>
+    <blockquote>"How do you ask a man to be the last man to die for a mistake?"<cite>John Kerry, testimony to the Senate Foreign Relations Committee, April 22, 1971</cite></blockquote>
+    <p>The Paris Peace Accords were signed on January 27, 1973. The last American combat troops left Vietnam on March 29, and 591 American prisoners of war came home. That November, Congress took back the power it had handed over at Tonkin. The War Powers Resolution says a President who sends troops into combat must report to Congress within 48 hours and bring them home within 60 days unless Congress approves. Nixon vetoed it. Congress overrode the veto on November 7, 1973.</p>
+   </div>
+   <div class="desk" style="margin-top:0">
+    <p class="lab">Instrument · Three votes</p>
+    <p class="how">Each dot is one member of Congress. Blue voted yes. Red voted no. Dark did not vote.</p>
+    <div id="votes"></div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-power-1">Go back to the Gulf of Tonkin Resolution in Segment 01. How does the War Powers Resolution answer it? Do you think the war changed the balance of power between Congress and the President for good? Explain.</label><textarea id="q-power-1" rows="6" data-q="Go back to the Gulf of Tonkin Resolution in Segment 01. How does the War Powers Resolution answer it? Do you think the war changed the balance of power between Congress and the President for good? Explain."></textarea><small>About 120 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="finished" data-who="President Gerald Ford of Grand Rapids, the Marines and helicopter crews of Operation Frequent Wind, South Vietnamese families, the children of Operation Babylift, Maya Lin, and the 2,657 Michigan service members who died." data-what="The fall of Saigon, the end of the American war, and how the country chose to remember it." data-when="April 1975 to November 1982" data-where="Saigon, the deck of the USS Hancock, Tulane University in New Orleans, San Francisco, and the National Mall in Washington.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Seg 10</span><span>Saigon and Grand Rapids</span><span>April 1975</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate" style="--t:-.6deg"><img src="/storyhub/ush9/living-room-war/assets/frequent-wind-1975.webp" width="946" height="1300" alt="A Vietnamese woman, a man holding a baby and a Marine in a helmet walk across the deck of an aircraft carrier with a helicopter behind them." loading="lazy"><figcaption>A South Vietnamese helicopter pilot and his family are led to safety on the USS Hancock during the evacuation of Saigon, April 29, 1975.<small>Defense Department photo (Marine Corps), National Archives 127-GVB-279-A801617</small></figcaption></figure>
+    <figure class="plate sm" style="--t:.8deg"><img src="/storyhub/ush9/living-room-war/assets/babylift-ford-1975.webp" width="1100" height="753" alt="President Ford, holding a baby, steps down from the door of an airliner surrounded by helpers and press." loading="lazy"><figcaption>President Ford carries a Vietnamese child off one of the Operation Babylift planes in San Francisco, April 5, 1975.<small>Gerald R. Ford White House Photographs, National Archives A3860-28A</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>A war that is finished</h2>
+    <p>Without American troops, South Vietnam held out for two years. In the spring of 1975 the North Vietnamese army swept south. The President was now Gerald Ford of Grand Rapids, who had taken office when Nixon resigned in 1974. Congress refused his request for more aid to South Vietnam. On April 23, 1975, as the North Vietnamese army closed in on Saigon, Ford told students at Tulane University in New Orleans:</p>
+    <blockquote>"Today, Americans can regain the sense of pride that existed before Vietnam. But it cannot be achieved by refighting a war that is finished as far as America is concerned."<cite>Gerald R. Ford, Tulane University, April 23, 1975</cite></blockquote>
+    <p>On April 29 and 30, Marine and Air Force helicopters flew more than 7,000 Americans and South Vietnamese out of Saigon to ships offshore, the last of them from the roof of the embassy. On April 30 North Vietnamese tanks rolled through the gates of the presidential palace. Saigon became Ho Chi Minh City. In the years that followed, hundreds of thousands of Vietnamese fled by sea, and many of them built new lives in the United States, including in Michigan.</p>
+    <p>About 58,000 Americans died in the war, 2,657 of them from Michigan. Estimates of Vietnamese dead, soldiers and civilians on both sides, run from about 2 to 3 million. In 1982 the country dedicated the Vietnam Veterans Memorial in Washington, designed by Maya Lin, a 21 year old architecture student. It is a black granite wall with every American name carved in the order the soldiers died. Visitors see their own faces reflected behind the names.</p>
+    <figure class="plate sm" style="--t:-.5deg;margin-top:20px"><img src="/storyhub/ush9/living-room-war/assets/the-wall.webp" width="975" height="1300" alt="Visitors walk along the polished black granite wall of the Vietnam Veterans Memorial, the names reflecting the trees and sky." loading="lazy"><figcaption>The Vietnam Veterans Memorial, Washington, D.C.<small>National Park Service, National Archives 406-NSB-046</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note to the newsroom</h4>
+   <div class="q"><label for="q-finished-1">Ford said the war was "finished as far as America is concerned." Was it? Name one way the war kept shaping American life after 1975, using something from this lesson.</label><textarea id="q-finished-1" rows="5" data-q="Ford said the war was &quot;finished as far as America is concerned.&quot; Was it? Name one way the war kept shaping American life after 1975, using something from this lesson."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="terms" data-who="Everyone you met in this broadcast." data-what="Key terms, each one tied to something you already saw." data-when="1962 to 1982" data-where="From Ann Arbor to Saigon.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="terms">
+   <div class="term"><b>Gulf of Tonkin Resolution</b>The 1964 law that let the President use force in Vietnam without a declaration of war. <i>416 to 0 and 88 to 2. Seg 01.</i></div>
+   <div class="term"><b>Teach-in</b>A protest that takes the form of lectures and debate. <i>First held at the University of Michigan, March 24, 1965. Seg 02.</i></div>
+   <div class="term"><b>Escalation</b>Making a war bigger, step by step. <i>23,300 troops in 1964 to about 537,000 in 1968. Seg 03.</i></div>
+   <div class="term"><b>Credibility gap</b>The distance between what the government said about the war and what was true. <i>Romney's "brainwashing." Seg 04.</i></div>
+   <div class="term"><b>Deferment</b>Permission to put off military service. <i>The 2-S student deferment. Seg 05.</i></div>
+   <div class="term"><b>Tet offensive</b>The surprise attack of January 1968 that North Vietnam lost on the battlefield and won on American television. <i>Seg 06.</i></div>
+   <div class="term"><b>Hawks and doves</b>Supporters of fighting harder, and supporters of pulling out. <i>Nixon's silent majority. Seg 07.</i></div>
+   <div class="term"><b>Tinker v. Des Moines</b>The 1969 ruling that students keep their free speech rights at school. <i>Seg 08.</i></div>
+   <div class="term"><b>26th Amendment</b>The 1971 amendment that set the voting age at 18. <i>Seg 09.</i></div>
+   <div class="term"><b>War Powers Resolution</b>The 1973 law that limits how long a President can keep troops in combat without Congress. <i>Passed over Nixon's veto. Seg 09.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="close" data-who="You." data-what="Your judgment about what the Vietnam War did to the United States at home." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Sign off</span><span>Your judgment</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>What the war cost at home</h2>
+   <p>In 1964, about three out of four Americans told pollsters they trusted the government in Washington to do what is right most of the time or just about always. By 1974, after Vietnam and the Watergate scandal, about one in three did. Historians still argue about how much of that loss Vietnam caused, and whether some of it was deserved.</p>
+  </div>
+  <div class="qbox"><h4>Final broadcast</h4>
+   <div class="q"><label for="q-close-1">Pick two Americans from this lesson who disagreed about the war. Name the core democratic value each one put first. Then decide which of them the events of 1964 to 1975 proved more right, and defend your choice with two facts.</label><textarea id="q-close-1" rows="7" data-q="Pick two Americans from this lesson who disagreed about the war. Name the core democratic value each one put first. Then decide which of them the events of 1964 to 1975 proved more right, and defend your choice with two facts."></textarea><small>About 150 to 200 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Gulf of Tonkin Resolution, Public Law 88-408, 1964. Senate debate of August 6 and 7, 1964, Congressional Record. Lyndon Johnson, radio and television report of August 4, 1964. Johnson and Richard Russell telephone conversation, May 27, 1964, Miller Center Presidential Recordings.</li>
+   <li>Michigan in the World, University of Michigan history department, Resistance and Revolution: The Anti-Vietnam War Movement at the University of Michigan, 1965 to 1972, for the teach-in and Governor Romney's letter of August 1965. Students for a Democratic Society, Port Huron Statement, 1962.</li>
+   <li>Lyndon Johnson, press conference of July 28, 1965, and address at Johns Hopkins University, April 7, 1965, American Presidency Project.</li>
+   <li>John McNaughton, Proposed Course of Action re Vietnam, March 24, 1965, and Robert McNamara to Lyndon Johnson, October 14, 1966, Foreign Relations of the United States 1964 to 1968, volumes II and IV.</li>
+   <li>Michigan Advance, On this day in 1967, Gov. George Romney says he was brainwashed on Vietnam War, for the Lou Gordon interview and the Gallup figures that followed it.</li>
+   <li>Martin Luther King Jr., Beyond Vietnam: A Time to Break Silence, April 4, 1967.</li>
+   <li>Selective Service System, The Vietnam Lotteries, for the drawing of December 1, 1969, and the highest number called in 1970. Daily lottery numbers from the 1970 draft lottery data set used in statistics teaching (Moore and McCabe, DASL), checked against the Selective Service and University of South Carolina copies.</li>
+   <li>General William Westmoreland, National Press Club, November 21, 1967. Walter Cronkite, Report from Vietnam, CBS News, February 27, 1968. Lyndon Johnson, address to the nation, March 31, 1968. Richard Nixon, address to the nation on the war in Vietnam, November 3, 1969.</li>
+   <li>Gallup, Iraq Versus Vietnam: A Comparison of Public Opinion (2005), and Gallup Vault: Hawks vs. Doves on Vietnam. Pew Research Center for the March 1966 reading.</li>
+   <li>National Archives, Statistical Information about Fatal Casualties of the Vietnam War, for deaths by year and by state. Edwin E. Moise, Selected Statistics on the Vietnam War, for troop levels.</li>
+   <li>Tinker v. Des Moines Independent Community School District, 393 U.S. 503 (1969). President's Commission on Campus Unrest, Report, 1970.</li>
+   <li>Twenty-sixth Amendment, certified July 5, 1971, National Archives and the National Constitution Center. New York Times Co. v. United States, 403 U.S. 713 (1971). War Powers Resolution, Public Law 93-148, 1973.</li>
+   <li>John Kerry, testimony to the Senate Foreign Relations Committee, April 22, 1971. Gerald R. Ford, address at Tulane University, April 23, 1975, Ford Presidential Library.</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>National Archives: Johnson White House Photographs (LBJ Library), Gerald R. Ford White House Photographs, Marine Corps photographs of Vietnam (127-GVB), Records of U.S. Attorneys (Kent State), National Park Service byways photographs.</li>
+   <li>Library of Congress, U.S. News &amp; World Report Magazine Photograph Collection: the draft lottery, Governor Romney, and the March on the Pentagon.</li>
+   <li>Why Vietnam?, U.S. Army, 1965, public domain, National Archives 111-TV-674.</li>
+  </ul>
+  <p>Michigan standard 8.2.4, Domestic conflicts and tensions: the Vietnam War. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ---------------------------------------------------------------- the television sets
+   Each .tv holds a .feed: ordinary HTML. Where the browser supports HTML in canvas, the feed
+   is moved inside a <canvas> and drawn through a WebGL picture tube: curved glass, scanlines,
+   colour fringing, a hum bar, snow when the channel changes, and the old warm up and switch
+   off as the set scrolls in and out of view. Everywhere else the same feed shows with CSS glass. */
+function hicSupported(){
+  try{var cp=HTMLCanvasElement.prototype,G=(window.WebGL2RenderingContext||{}).prototype||{};
+    return ('requestPaint' in cp||'onpaint' in cp)&&('texElementSubImage2D' in G||'texElementImage2D' in G)}catch(e){return false}
+}
+var forceFlat=/[#&]flat\b/.test(location.hash);
+var HIC=!forceFlat&&hicSupported();
+
+function makeTV(tv){
+  var screen=$('.screen',tv),feed=$('.feed',tv),api={power:0,goal:0,stat:0,live:false};
+  var snow=document.createElement('canvas');snow.className='snow';snow.width=160;snow.height=120;snow.setAttribute('aria-hidden','true');screen.appendChild(snow);
+  var sctx=snow.getContext('2d'),snowUntil=0;
+  function drawSnow(){
+    var t=performance.now();if(t>snowUntil){snow.classList.remove('on');return}
+    var img=sctx.createImageData(160,120),d=img.data;for(var i=0;i<d.length;i+=4){var v=Math.random()*255|0;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255}
+    sctx.putImageData(img,0,0);requestAnimationFrame(drawSnow);
+  }
+  api.burst=function(ms){
+    if(reduce)return;
+    if(api.live){api.stat=1;api.kick&&api.kick();return}
+    snowUntil=performance.now()+(ms||380);snow.classList.add('on');requestAnimationFrame(drawSnow);
+  };
+  api.changed=function(){if(api.live&&api.dirty)api.dirty()};
+  api.on=function(v){api.goal=v?1:0;if(!api.live){tv.classList.toggle('on',!!v)}else api.kick&&api.kick()};
+  if(HIC&&startLive(tv,screen,feed,api)){api.live=true}
+  if(reduce){api.power=api.goal=1;tv.classList.add('on')}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){api.on(e.isIntersecting);if(e.isIntersecting&&!api.live)api.burst(260)})},{threshold:.35}).observe(tv)}
+  else api.on(true);
+  return api;
+}
+
+function startLive(tv,screen,feed,api){
+  var canvas=document.createElement('canvas');canvas.className='crt';
+  canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  var gl=canvas.getContext('webgl2',{alpha:false,antialias:false,premultipliedAlpha:false,preserveDrawingBuffer:false});
+  if(!gl)return false;
+  var home=feed.parentNode,next=feed.nextSibling;
+  feed.setAttribute('drawable','');screen.insertBefore(canvas,screen.firstChild);canvas.appendChild(feed);tv.classList.add('live');
+  var VS='#version 300 es\nout vec2 vUv;\nvoid main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;uniform sampler2D uT;uniform float uTime,uPow,uStat,uReady,uMotion;uniform vec2 uRes;out vec4 o;\n'+
+    'float hash(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}\n'+
+    'void main(){\n'+
+    ' vec2 c=vUv*2.0-1.0;\n'+
+    ' float sx=max(smoothstep(0.0,0.32,uPow),0.002), sy=mix(0.006,1.0,smoothstep(0.32,1.0,uPow));\n'+
+    ' vec2 q=vec2(c.x/sx,c.y/sy);\n'+
+    ' float inside=step(abs(q.x),1.0)*step(abs(q.y),1.0);\n'+
+    ' float r2=dot(q,q); vec2 b=q*(1.0+0.075*r2); vec2 uv=b*0.5+0.5;\n'+
+    ' float edge=smoothstep(0.0,0.012,uv.x)*smoothstep(1.0,0.988,uv.x)*smoothstep(0.0,0.012,uv.y)*smoothstep(1.0,0.988,uv.y);\n'+
+    ' float row=floor(uv.y*uRes.y*0.5);\n'+
+    ' uv.x+=(uStat*0.035+uMotion*0.0012)*(hash(vec2(row,floor(uTime*30.0)))-0.5);\n'+
+    ' uv.y+=uStat*0.08*sin(uTime*9.0);\n'+
+    ' float ca=0.0018+uStat*0.008;\n'+
+    ' vec3 col=vec3(texture(uT,uv+vec2(ca,0.0)).r,texture(uT,uv).g,texture(uT,uv-vec2(ca,0.0)).b);\n'+
+    ' col=mix(vec3(0.06,0.09,0.1),col,uReady);\n'+
+    ' float l=dot(col,vec3(0.299,0.587,0.114)); col=mix(col,vec3(l)*vec3(0.84,0.97,1.05),0.6);\n'+
+    ' col=pow(col,vec3(0.92))*1.08;\n'+
+    ' col*=0.87+0.13*sin(uv.y*uRes.y*1.5708);\n'+
+    ' col*=1.0-uMotion*0.08*smoothstep(0.55,1.0,sin((uv.y-uTime*0.06)*6.2831)*0.5+0.5);\n'+
+    ' col*=1.0-uMotion*0.03*hash(vec2(floor(uTime*24.0),3.0));\n'+
+    ' float n=hash(floor(uv*uRes*0.5)+fract(uTime*7.31)*91.7);\n'+
+    ' col=mix(col,vec3(n)*vec3(0.9,0.97,1.0),clamp(uStat,0.0,1.0)*0.9);\n'+
+    ' col*=smoothstep(1.45,0.4,length(b*vec2(0.92,1.0)));\n'+
+    ' float lit=(1.0-smoothstep(0.3,0.75,uPow))*step(0.001,uPow);\n'+
+    ' col=mix(col,vec3(0.85,0.95,1.0),lit*0.85);\n'+
+    ' col+=vec3(0.02,0.035,0.04)*exp(-r2*1.5);\n'+
+    ' o=vec4(col*inside*edge,1.0);\n'+
+    '}';
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}
+  catch(e){console.warn('[living room war] tube shader',e);undo();return false}
+  var U={};['uT','uTime','uPow','uStat','uReady','uMotion','uRes'].forEach(function(k){U[k]=gl.getUniformLocation(P,k)});
+  var vao=gl.createVertexArray();
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var API={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=[0,0],ready=false,dirty=true;
+  function layout(){
+    var r=screen.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);dpr=Math.min(1.75,window.devicePixelRatio||1);
+    canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);
+    feed.style.width=W+'px';feed.style.height=H+'px';dirty=true;kick();
+  }
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size=[w,h]}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      if(API.sub){
+        var done=false,tw=Math.round(W*dpr),th=Math.round(H*dpr);
+        if(API.cfg!==false){alloc(tw,th);try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,feed,{width:tw,height:th});done=true;if(API.cfg===null){API.cfg=gl.getError()===gl.NO_ERROR;done=API.cfg}}catch(e){if(e instanceof TypeError)API.cfg=false;else throw e}}
+        if(!done){var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(feed):{width:tw,height:th};alloc(Math.max(1,Math.round(s.width)),Math.max(1,Math.round(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,feed)}
+      }else{
+        if(API.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,feed)}catch(e){if(e instanceof TypeError)API.sig=6;else throw e}}
+        if(API.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,feed);
+        size=[-1,-1];
+      }
+      ready=true;dirty=false;
+    }catch(e){API.err=String(e)}
+  }
+  var visible=false,last=0,t0=performance.now(),raf=0;
+  function draw(now){
+    var dt=Math.min(.05,(now-(last||now))/1000);last=now;
+    if(reduce){api.power=api.goal;api.stat=0}
+    else{
+      var sp=api.goal>api.power?1.5:3.2;
+      api.power+=Math.sign(api.goal-api.power)*Math.min(Math.abs(api.goal-api.power),dt*sp);
+      api.stat=Math.max(0,api.stat-dt*2.4);
+    }
+    if(dirty)upload();
+    gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform1f(U.uTime,(now-t0)/1000);gl.uniform1f(U.uPow,api.power);gl.uniform1f(U.uStat,api.stat);
+    gl.uniform1f(U.uReady,ready?1:0);gl.uniform1f(U.uMotion,reduce?0:1);gl.uniform2f(U.uRes,W,H);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  canvas.addEventListener('paint',function(ev){
+    API.paints++;
+    if(!ev||!ev.changedElements||ev.changedElements.length||!ready)dirty=true;
+    draw(performance.now());
+  });
+  function animating(){return visible&&!reduce||Math.abs(api.goal-api.power)>.001||api.stat>0}
+  function loop(){raf=0;if(!canvas.isConnected)return;try{canvas.requestPaint()}catch(e){}if(animating())raf=requestAnimationFrame(loop)}
+  function kick(){if(!raf)raf=requestAnimationFrame(loop)}
+  api.kick=kick;api.dirty=function(){dirty=true;kick()};
+  new IntersectionObserver(function(es){visible=es[0].isIntersecting;kick()}).observe(screen);
+  addEventListener('resize',layout);
+  layout();
+  setTimeout(function(){if(!API.paints||!ready){console.warn('[living room war] HTML in canvas did not paint',API.err);undo();api.live=false;tv.classList.remove('live');tv.classList.toggle('on',api.goal>0||reduce)}},3500);
+  return true;
+  function undo(){
+    feed.style.width='';feed.style.height='';feed.removeAttribute('drawable');
+    if(next&&next.parentNode===home)home.insertBefore(feed,next);else home.appendChild(feed);
+    if(canvas.parentNode)canvas.parentNode.removeChild(canvas);
+    tv.classList.remove('live');
+  }
+}
+
+/* hero set: cycles through five bulletins */
+var hero=makeTV($('#heroTv'));
+(function(){
+  var chs=$$('#heroTv .ch'),i=0;
+  if(reduce)return;
+  setInterval(function(){
+    if(document.hidden)return;
+    hero.burst(320);
+    setTimeout(function(){chs[i].hidden=true;i=(i+1)%chs.length;chs[i].hidden=false;hero.changed()},reduce?0:160);
+  },5200);
+})();
+
+/* evening news set */
+var news=makeTV($('#newsTv'));
+var NEWS=[
+ {ch:'CH 4',chy:'Before Tet',out:'<b>Nov 21, 1967.</b> Westmoreland had been brought home to reassure the country. Nine weeks later the Tet offensive began.'},
+ {ch:'CH 2',chy:'After Tet',out:'<b>Feb 27, 1968.</b> Cronkite was often called the most trusted man in America. Johnson is supposed to have said that if he had lost Cronkite he had lost the country, but there is no reliable record that he said it.'},
+ {ch:'CH 7',chy:'Breaking news',out:'<b>Mar 31, 1968.</b> Johnson had nearly lost the New Hampshire primary on March 12 to Senator Eugene McCarthy, who ran against the war. Robert Kennedy had entered the race four days later.'}
+];
+function tune(n){
+  var g=$('#tet .dial');press(g,$('#tet .dial .key[data-ch="'+n+'"]'));
+  news.burst(420);
+  setTimeout(function(){
+    $$('#newsFeed .ch').forEach(function(c){c.hidden=c.getAttribute('data-ch')!==String(n)});
+    $('#newsCh').textContent=NEWS[n].ch;$('#newsChy').textContent=NEWS[n].chy;news.changed();
+  },reduce?0:170);
+  $('#newsOut').innerHTML=NEWS[n].out;
+}
+$$('#tet .dial .key').forEach(function(b){b.addEventListener('click',function(){tune(+b.getAttribute('data-ch'))})});
+$('#newsOut').innerHTML=NEWS[0].out;
+if(!HIC)$('#tvnote').textContent='The picture on this set is real text. In Chrome versions that support HTML in canvas it is drawn through a WebGL picture tube. Your browser shows the same broadcast through CSS glass.';
+
+/* ---------------------------------------------------------------- buildup chart */
+var YRS=[1964,1965,1966,1967,1968,1969,1970,1971,1972,1973];
+var TROOPS=[23300,184000,385000,486000,537000,474000,336000,158000,24000,0];
+var DEATHS=[216,1928,6350,11363,16899,11780,6173,2414,759,68];
+var MIST=[null,24,26,47,53,55,55,60,null,60];
+var MNOTE={1965:'August 1965',1966:'March 1966',1967:'October 1967',1968:'August 1968',1969:'average of 1969 and 1970',1970:'average of 1969 and 1970',1971:'1971',1973:'January 1973'};
+var svg=$('#bchart'),NS='http://www.w3.org/2000/svg';
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+var X0=56,X1=690,Y0=262,Y1=24,bw=(X1-X0)/YRS.length;
+function xAt(i){return X0+bw*i+bw/2}
+el('line',{x1:X0,x2:X1,y1:Y0,y2:Y0,class:'ax'});
+[0,25,50,75,100].forEach(function(p){var y=Y0-(Y0-Y1)*p/100;el('line',{x1:X0,x2:X1,y1:y,y2:y,stroke:'#2f241c','stroke-dasharray':'2 4'});var t=el('text',{x:X1+4,y:y+4,class:'yr'});t.textContent=p+'%'});
+[0,200000,400000,600000].forEach(function(v){var y=Y0-(Y0-Y1)*v/600000;var t=el('text',{x:4,y:y+4,class:'yr'});t.textContent=v?(v/1000)+'k':'0'});
+var bars=[],dots=[];
+YRS.forEach(function(y,i){
+  var h=(Y0-Y1)*TROOPS[i]/600000;
+  bars.push(el('rect',{x:xAt(i)-bw*.32,y:Y0-h,width:bw*.64,height:Math.max(h,1),fill:'#6b5a48',rx:2}));
+  var r=3+Math.sqrt(DEATHS[i])/6.5;
+  dots.push(el('circle',{cx:xAt(i),cy:Y0-(Y0-Y1)*DEATHS[i]/20000,r:r,fill:'#cf4a3c',opacity:.9}));
+  var t=el('text',{x:xAt(i),y:Y0+18,class:'yr','text-anchor':'middle'});t.textContent=y;
+});
+var pts=[];MIST.forEach(function(m,i){if(m!=null)pts.push([xAt(i),Y0-(Y0-Y1)*m/100])});
+el('polyline',{points:pts.map(function(p){return p.join(',')}).join(' '),fill:'none',stroke:'#79b9c9','stroke-width':2.5});
+pts.forEach(function(p){el('circle',{cx:p[0],cy:p[1],r:3.5,fill:'#c9e6ee'})});
+var cursor=el('rect',{x:0,y:Y1-10,width:bw,height:Y0-Y1+12,fill:'rgba(201,230,238,.08)',stroke:'rgba(201,230,238,.35)'});
+var half=el('line',{x1:X0,x2:X1,y1:Y0-(Y0-Y1)*.5,y2:Y0-(Y0-Y1)*.5,stroke:'#79b9c9','stroke-dasharray':'6 4',opacity:.5});
+function drawB(){
+  var y=+$('#byr').value,i=YRS.indexOf(y);
+  cursor.setAttribute('x',X0+bw*i);
+  bars.forEach(function(b,j){b.setAttribute('fill',j<=i?(j===i?'#b79a7c':'#6b5a48'):'#3a2e25')});
+  dots.forEach(function(d,j){d.setAttribute('opacity',j<=i?.92:.18)});
+  var m=MIST[i],msg='<b>'+y+'.</b> ';
+  msg+=y===1973?'The last American combat troops left on March 29. ':fmt(TROOPS[i])+' Americans in Vietnam at year\'s end. ';
+  msg+=fmt(DEATHS[i])+' Americans killed that year. ';
+  msg+=m==null?'No Gallup reading on this question that year.':m+' percent called sending troops a mistake ('+MNOTE[y]+').';
+  if(y===1968)msg+=' The first majority.';
+  $('#bout').innerHTML=msg;
+}
+$('#byr').addEventListener('input',drawB);drawB();
+
+/* ---------------------------------------------------------------- public and private */
+var PP=[
+ {h:'Lyndon Johnson · 1964',pub:'"We still seek no wider war."',ps:'Television report to the nation, August 4, 1964',
+  a:'He was sure the war was worth winning',b:'He doubted the war was worth fighting',right:'b',
+  priv:'"I don\'t think it\'s worth fighting for and I don\'t think we can get out."',pv:'Recorded telephone call with Senator Richard Russell, May 27, 1964'},
+ {h:'Lyndon Johnson and John McNaughton · 1965',pub:'"We are there because we have a promise to keep."',ps:'Johnson at Johns Hopkins University, April 7, 1965',
+  a:'Most of the reason was protecting America\'s reputation',b:'Most of the reason was the freedom of the South Vietnamese',right:'a',
+  priv:'"70%: To avoid a humiliating US defeat (to our reputation as a guarantor). 20%: To keep SVN (and then adjacent) territory from Chinese hands. 10%: To permit the people of SVN to enjoy a better, freer way of life."',pv:'Assistant Secretary of Defense John McNaughton, memo on American aims, March 24, 1965'},
+ {h:'Robert McNamara · 1966',pub:'Back from Vietnam, the Secretary of Defense told reporters that military progress in the past year had gone better than expected.',ps:'Remarks on his return from Saigon, October 1966',
+  a:'The war could be won within a year or two',b:'There was no clear way to end the war soon',right:'b',
+  priv:'"I see no reasonable way to bring the war to an end soon." Enemy morale "has not broken."',pv:'McNamara to President Johnson, October 14, 1966'},
+ {h:'William Westmoreland · 1967',pub:'"We have reached an important point when the end begins to come into view."',ps:'National Press Club, November 21, 1967',
+  a:'The enemy was nearly finished',b:'The enemy could still strike anywhere',right:'b',
+  priv:'Nine weeks later the enemy struck more than 100 cities and towns at once. Westmoreland then asked for 206,000 more troops. When the request leaked to the New York Times in March 1968, it looked like the gap in a single headline.',pv:'Tet offensive, January 30 and 31, 1968, and the troop request of February 1968'}
+];
+var ppBox=$('#pp');
+PP.forEach(function(c,i){
+  var d=document.createElement('div');d.className='ppcard';
+  d.innerHTML='<h4>'+c.h+'</h4><p class="pub">'+c.pub+'<small>In public · '+c.ps+'</small></p><div class="guess" role="group" aria-label="Your guess"><button type="button" class="key" data-g="a" aria-pressed="false">'+c.a+'</button><button type="button" class="key" data-g="b" aria-pressed="false">'+c.b+'</button></div><div class="priv" hidden>'+c.priv+'<small>'+c.pv+'</small></div><p class="verdict" hidden aria-live="polite"></p>';
+  $$('.key',d).forEach(function(b){b.addEventListener('click',function(){
+    press(d,b);var p=$('.priv',d),v=$('.verdict',d);p.hidden=false;v.hidden=false;
+    v.textContent=b.getAttribute('data-g')===c.right?'Your guess matches the private record.':'The private record says otherwise. Read it.';
+  })});
+  ppBox.appendChild(d);
+});
+
+/* ---------------------------------------------------------------- draft lottery, December 1, 1969 */
+var LOT=[305,159,251,215,101,224,306,199,194,325,329,221,318,238,17,121,235,140,58,280,186,337,118,59,52,92,355,77,349,164,211,86,144,297,210,214,347,91,181,338,216,150,68,152,4,89,212,189,292,25,302,363,290,57,236,179,365,205,299,285,108,29,267,275,293,139,122,213,317,323,136,300,259,354,169,166,33,332,200,239,334,265,256,258,343,170,268,223,362,217,30,32,271,83,81,269,253,147,312,219,218,14,346,124,231,273,148,260,90,336,345,62,316,252,2,351,340,74,262,191,208,330,298,40,276,364,155,35,321,197,65,37,133,295,178,130,55,112,278,75,183,250,326,319,31,361,357,296,308,226,103,313,249,228,301,20,28,110,85,366,335,206,134,272,69,356,180,274,73,341,104,360,60,247,109,358,137,22,64,222,353,209,93,350,115,279,188,327,50,13,277,284,248,15,42,331,322,120,98,190,227,187,27,153,172,23,67,303,289,88,270,287,193,111,45,261,145,54,114,168,48,106,21,324,142,307,198,102,44,154,141,311,344,291,339,116,36,286,245,352,167,61,333,11,225,161,49,232,82,6,8,184,263,71,158,242,175,1,113,207,255,246,177,63,204,160,119,195,149,18,233,257,151,315,359,125,244,202,24,87,234,283,342,220,237,72,138,294,171,254,288,5,241,192,243,117,201,196,176,7,264,94,229,38,79,19,34,348,266,310,76,51,97,80,282,46,66,126,127,131,107,143,146,203,185,156,9,182,230,132,309,47,281,99,174,129,328,157,165,56,10,12,105,43,41,39,314,163,26,320,96,304,128,240,135,70,53,162,95,84,173,78,123,16,3,100];
+var MON=['January','February','March','April','May','June','July','August','September','October','November','December'],LEN=[31,29,31,30,31,30,31,31,30,31,30,31];
+var lm=$('#lm'),ld=$('#ld'),cal=$('#lcal'),cells=[],showAvg=false;
+MON.forEach(function(m,i){var o=document.createElement('option');o.value=i;o.textContent=m;lm.appendChild(o)});
+function fillDays(){var v=+ld.value||1;ld.innerHTML='';for(var d=1;d<=LEN[+lm.value];d++){var o=document.createElement('option');o.value=d;o.textContent=d;ld.appendChild(o)}ld.value=Math.min(v,LEN[+lm.value])}
+function doy(m,d){var n=0;for(var i=0;i<m;i++)n+=LEN[i];return n+d-1}
+function colorFor(n){var t=(n-1)/365;var a=[228,106,47],b=[59,79,85],c=[121,185,201];var p=t<.6?[a,b,t/.6]:[b,c,(t-.6)/.4];var x=p[2];return 'rgb('+[0,1,2].map(function(k){return Math.round(p[0][k]+(p[1][k]-p[0][k])*x)}).join(',')+')'}
+var AVG=MON.map(function(_,m){var s=0;for(var d=1;d<=LEN[m];d++)s+=LOT[doy(m,d)];return s/LEN[m]});
+function buildCal(){
+  cal.innerHTML='';cells=[];
+  MON.forEach(function(m,mi){
+    var lab=document.createElement('span');lab.textContent=m.slice(0,3);cal.appendChild(lab);
+    if(showAvg){var a=document.createElement('div');a.className='avg';a.innerHTML='<u style="width:'+(AVG[mi]/366*100).toFixed(1)+'%"></u>';cal.appendChild(a);return}
+    for(var d=1;d<=31;d++){var i=document.createElement('i');
+      if(d<=LEN[mi]){var n=LOT[doy(mi,d)];i.style.background=colorFor(n);i.title=m+' '+d+': '+n;cells[doy(mi,d)]=i}else i.className='x';
+      cal.appendChild(i)}
+  });
+}
+function drawL(){
+  var m=+lm.value,d=+ld.value,n=LOT[doy(m,d)];
+  $('#lnum').textContent=n;
+  cells.forEach(function(c){c&&c.classList.remove('me')});if(cells[doy(m,d)])cells[doy(m,d)].classList.add('me');
+  var msg='<b>'+MON[m]+' '+d+': number '+n+'.</b> ';
+  msg+=n<=195?'In 1970 the draft reached number 195. You would have been called for a physical and, if you passed and had no deferment, inducted into the Army.':'In 1970 the draft stopped at number 195. You would almost certainly not have been drafted that year.';
+  $('#lout').innerHTML=msg;
+}
+lm.addEventListener('change',function(){fillDays();drawL()});ld.addEventListener('change',drawL);
+lm.value=8;fillDays();ld.value=14;buildCal();drawL();
+$('#lavg').addEventListener('click',function(){
+  showAvg=!showAvg;this.setAttribute('aria-pressed',String(showAvg));this.textContent=showAvg?'Show every birthday':'Show each month\'s average number';
+  buildCal();drawL();var o=$('#lavgout');o.hidden=!showAvg;
+  o.innerHTML='<b>January averaged '+AVG[0].toFixed(0)+'. December averaged '+AVG[11].toFixed(0)+'.</b> Men born late in the year got lower numbers, so more of them were drafted. The capsules had been poured into the jar month by month, January first and December last, and were not mixed well, so December sat on top. For the next lottery Selective Service used two drums and mixed both.';
+});
+
+/* ---------------------------------------------------------------- voices and values */
+var VALUES=['Liberty','Equality','Justice','Common good','Popular sovereignty','Rule of law','Truth','Patriotism'];
+var VOICES=[
+ {q:'We are there because we have a promise to keep.',s:'Lyndon Johnson, Johns Hopkins University, April 7, 1965 · hawk',v:'Patriotism',r:'One reading: keeping the country\'s word to an ally, and America\'s standing in the world. Some would say common good, because the promise protected other allies too.'},
+ {q:'inviting anarchy',s:'Governor George Romney of Michigan on the teach-ins, August 1965',v:'Rule of law',r:'One reading: rule of law. Romney worried that protest against a war Congress had approved would weaken respect for law. The professors would answer with liberty.'},
+ {q:'...guarantee liberties in Southeast Asia which they had not found in southwest Georgia and East Harlem.',s:'Martin Luther King Jr., April 4, 1967 · dove',v:'Equality',r:'One reading: equality. King argued that poor and Black Americans were sent to fight for rights they did not have at home. Justice is a strong answer too.'},
+ {q:'It can hardly be argued that either students or teachers shed their constitutional rights to freedom of speech or expression at the schoolhouse gate.',s:'Justice Abe Fortas, Tinker v. Des Moines, 1969',v:'Liberty',r:'One reading: liberty, the freedom to speak even when the government and most of the town disagree.'},
+ {q:'And so tonight, to you, the great silent majority of my fellow Americans, I ask for your support.',s:'Richard Nixon, November 3, 1969 · hawk',v:'Popular sovereignty',r:'One reading: popular sovereignty. Nixon argued that the majority of voters, not the loudest protesters, should decide. Patriotism fits too.'},
+ {q:'How do you ask a man to be the last man to die for a mistake?',s:'John Kerry, Vietnam Veterans Against the War, April 22, 1971 · dove',v:'Truth',r:'One reading: truth, admitting a mistake instead of hiding it. Others hear the value of life, the first of the core democratic values.'}
+];
+var vb=$('#voicesBox');
+VOICES.forEach(function(v,i){
+  var d=document.createElement('div');d.className='voice';
+  d.innerHTML='<q>'+v.q+'</q><p class="src">'+v.s+'</p><div class="vals" role="group" aria-label="Choose a value">'+VALUES.map(function(x){return '<button type="button" class="key" aria-pressed="false">'+x+'</button>'}).join('')+'</div><p class="read" hidden aria-live="polite"></p>';
+  $$('.key',d).forEach(function(b){b.addEventListener('click',function(){press(d,b);var r=$('.read',d);r.hidden=false;r.textContent=(b.textContent===v.v?'You and this reading agree. ':'You chose '+b.textContent+'. ')+v.r})});
+  vb.appendChild(d);
+});
+
+/* ---------------------------------------------------------------- three votes */
+var VOTES=[
+ {t:'26th Amendment, Senate',d:'March 10, 1971',y:94,n:0,of:100},
+ {t:'26th Amendment, House',d:'March 23, 1971',y:401,n:19,of:435},
+ {t:'War Powers Resolution, House override',d:'November 7, 1973',y:284,n:135,of:435},
+ {t:'War Powers Resolution, Senate override',d:'November 7, 1973',y:75,n:18,of:100}
+];
+var vbx=$('#votes');VOTES.forEach(function(v){var r=document.createElement('div');r.className='vrow';var dd='';for(var i=0;i<v.of;i++)dd+='<i class="'+(i<v.y?'':i<v.y+v.n?'n':'a')+'"></i>';
+ r.innerHTML='<h4>'+v.t+' <small>· '+v.d+' · '+v.y+' yes, '+v.n+' no</small></h4><div class="vdots" role="img" aria-label="'+v.y+' yes, '+v.n+' no, '+(v.of-v.y-v.n)+' not voting or vacant">'+dd+'</div>';vbx.appendChild(r)});
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
