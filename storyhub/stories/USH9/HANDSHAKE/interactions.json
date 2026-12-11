@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HANDSHAKE",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "cost",
+      "type": "dot-grid-comparison",
+      "teaches": "How unequally the war fell on the Soviet Union and the United States, and why Stalin wanted a buffer zone",
+      "studentAction": "Chooses one of five countries",
+      "feedback": "A grid of 1,000 dots turns red for each death per 1,000 people, with a sentence giving the totals and the ratio",
+      "staticFallback": "The ratio and totals are written in the readout and in the question text, and the grid has a text label",
+      "identityFit": "Monospace keys and cable panels native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "rights",
+      "type": "promise-versus-practice",
+      "teaches": "The difference between rights on paper and rights in practice in both countries in 1946",
+      "studentAction": "Chooses one of four rights",
+      "feedback": "Four panels show each constitution's words and what each government did with that right in 1946",
+      "staticFallback": "All text is plain HTML in the panels, and the default right is shown without any action",
+      "identityFit": "Monospace keys and cable panels native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "cables",
+      "type": "attribution-sort",
+      "teaches": "That Kennan and Novikov described each other in mirror image terms, and how ideological vocabulary gives a writer away",
+      "studentAction": "Assigns six redacted excerpts to Kennan or Novikov",
+      "feedback": "Each strip reveals the writer and what gave it away, and a tally appears after all six",
+      "staticFallback": "Every strip can be answered independently and the explanation appears as text",
+      "identityFit": "Monospace keys and cable panels native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "curtain",
+      "type": "year-slider-map",
+      "teaches": "How and when communist governments took power in Eastern Europe, and whether Churchill described or predicted it",
+      "studentAction": "Moves a year slider from 1945 to 1949 and toggles Churchill's line",
+      "feedback": "Countries recolor by status, a legend names each color, and a caption lists the dated events of that year",
+      "staticFallback": "The caption carries every change in text, and recoloring happens without animation under reduced motion",
+      "identityFit": "Monospace keys and cable panels native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "airlift",
+      "type": "supply-calculator",
+      "teaches": "Why the airlift needed large aircraft landing about once a minute to carry food and winter coal",
+      "studentAction": "Sets flights per day and the share flown by C-54s, or loads a real day",
+      "feedback": "A bar fills against food and coal lines, and a sentence gives tons per day, seconds between landings and whether the city survives",
+      "staticFallback": "The readout states the result in words, and the presets explain the real figures",
+      "identityFit": "Monospace keys and cable panels native to this hub",
+      "status": "implemented"
+    }
+  ]
+}
