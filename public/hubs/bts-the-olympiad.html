@@ -24,7 +24,7 @@
     <h2 class="log-title"></h2>
     <ul class="notes"></ul>
     <form class="log-form" autocomplete="off">
-      <input class="note-input" type="text" maxlength="60" spellcheck="false" autocomplete="off">
+      <input class="note-input" type="text" maxlength="60" spellcheck="false" autocomplete="off" data-desk-skip>
       <button class="note-button" type="button"></button>
     </form>
   </section>
@@ -3797,6 +3797,7 @@ void main() { vec2 q = gl_FragCoord.xy / uRes - 0.5; fragColor = vec4(vec3(1.0, 
       <h2>Notebook</h2>
       <p>One question for every stop on the dial. Your answers save as you type. Turn them in at the bottom when all seven are done.</p>
     </header>
+    <div class="nb-resume" data-desk-resume></div>
     <ol class="nb-list">
       <li class="nb-q" data-era="print">
         <div class="nb-tag"><b>1896</b><span>Newsprint</span><span>Athens</span></div>
