@@ -1,0 +1,1 @@
+The fonts in this folder are Big Shoulders Display and Big Shoulders Text (Copyright 2019 The Chicago Design Project), Source Serif 4 (Copyright 2014 Adobe) and Courier Prime (Copyright 2015 Quote-Unquote Apps). Each is licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org

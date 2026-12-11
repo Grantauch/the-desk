@@ -6,9 +6,15 @@
 <title>Indianapolis: Four Days, Five Nights</title>
 <meta name="claude:search" content="A cinematic scrolling history lesson for US History about the 1945 sinking of the heavy cruiser USS Indianapolis, the atomic bomb cargo she carried, and the four days her crew spent in the Philippine Sea. The reader looks at the story through live water on glass that changes with the weather of each day, with Navy photographs, maps, a depth gauge and short writing questions. It resembles a documentary film told as a scrolling web page.">
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Big+Shoulders+Text:wght@500;600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+@font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:100 900;font-display:swap;src:url(indianapolis/fonts/big-shoulders-display.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Text";font-style:normal;font-weight:100 900;font-display:swap;src:url(indianapolis/fonts/big-shoulders-text.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;src:url(indianapolis/fonts/source-serif-4.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url(indianapolis/fonts/source-serif-4-italic.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-style:normal;font-weight:400;font-display:swap;src:url(indianapolis/fonts/courier-prime-400.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-style:normal;font-weight:700;font-display:swap;src:url(indianapolis/fonts/courier-prime-700.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-style:italic;font-weight:400;font-display:swap;src:url(indianapolis/fonts/courier-prime-400-italic.woff2) format("woff2")}
+</style>
 <style>
 /* VOICE: grave and documentary. Facts and the men's own words carry the weight. No flourish.
    IDEA: the reader looks at the story through wet glass, like a porthole, and the weather on the glass follows the days at sea.
@@ -81,6 +87,12 @@ body{background:var(--bg);color:var(--ink);overflow:hidden;font:18px/1.62 var(--
 .btn:hover{border-color:var(--ink)}
 .btn:active{transform:scale(.97)}
 .btn.hot{background:var(--accent);border-color:var(--accent);color:#fff}
+.wipebtn{display:inline-flex;align-items:center;gap:7px}
+.wipebtn svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:520px){.wipebtn{padding:0 11px}.wipebtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+/* the grant-desk.com save controls sit above the cast bar */
+#desk-read-aloud{--ds-lift:76px}
+#desk-save-chip{--ds-lift:76px!important}
 .btn[aria-pressed=true]{border-color:var(--sea);color:var(--sea)}
 @media (max-width:760px){.bar .chap{display:none}.clock b.date{display:none}.mark span{display:none}}
 
@@ -124,7 +136,7 @@ body{--ds-lift:76px}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;filter:grayscale(.25) contrast(1.1) brightness(.58);z-index:-2}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,9,13,.62),rgba(4,9,13,.08) 30%,rgba(4,9,13,.5) 60%,var(--ground) 97%)}
 .hero-in{padding:110px 0 70px}
-.hero h1{margin:0;font:900 clamp(70px,14.6vw,232px)/.8 var(--display);text-transform:uppercase;letter-spacing:-.005em;color:#efe9da}
+.hero h1{margin:0;font:900 clamp(44px,14.6vw,232px)/.8 var(--display);text-transform:uppercase;letter-spacing:-.005em;color:#efe9da}
 .hero h1 em{display:block;font:italic 400 clamp(26px,3.3vw,46px)/1.1 var(--serif);text-transform:none;color:var(--kapok);margin-top:16px}
 .hero .lede{max-width:40ch;margin-top:26px;font-size:clamp(19px,1.55vw,23px);line-height:1.55;color:#ebe6d8}
 .hero .lab{margin-bottom:18px;color:#cdb07a}
@@ -137,6 +149,7 @@ body{--ds-lift:76px}
   <div class="mark"><i aria-hidden="true"></i><span>Indianapolis</span></div>
   <div class="chap" id="chapName">Four days, five nights</div>
   <div class="clock" aria-live="off"><b class="date" id="clkDate">Jul 30, 1945</b><b id="clkTime">00:05</b><b class="adrift" id="clkAdrift" hidden>0 h adrift</b></div>
+  <button class="btn wipebtn" id="wipeTop" type="button" aria-label="Wipe the glass dry"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20c0-6 3-11 6-14"/><path d="M12 6l6 9"/><circle cx="17.5" cy="7" r="1.6"/><circle cx="20.5" cy="11.5" r="1.1"/></svg><span>Wipe dry</span></button>
   <button class="btn" id="chaptersBtn" type="button" aria-expanded="false" aria-controls="chapters">Chapters</button>
   <button class="btn" id="benchBtn" type="button" aria-expanded="false" aria-controls="bench">Glass</button>
   <nav class="bench" id="chapters" hidden aria-label="Chapters"><h3>Chapters</h3><ol class="toc" id="toc"></ol></nav>
@@ -181,7 +194,7 @@ body{--ds-lift:76px}
   <img class="hero-img" src="indianapolis/img/mare-island-july-1945.jpg" alt="The heavy cruiser USS Indianapolis at anchor in calm water, photographed broadside in July 1945" width="1184" height="790" fetchpriority="high">
   <div class="hero-in wrap">
     <p class="lab">The Philippine Sea · July 30, 1945</p>
-    <h1 id="title">Indianapolis<em>Four days, five nights</em></h1>
+    <h1 id="title">Indianapolis <em>Four days, five nights</em></h1>
     <p class="lede">Just after midnight on July 30, 1945, two torpedoes hit the heavy cruiser USS Indianapolis. She sank in about twelve minutes. Somewhere between 800 and 900 men went into the sea. Nobody ashore knew they were there. Four days later, 316 of them came out alive.</p>
     <p class="cue"><i aria-hidden="true"></i>Scroll down into the water</p>
   </div>
@@ -1199,7 +1212,14 @@ page.addEventListener('focusin', e => {
   impulse(b.left + b.width / 2, b.top + b.height / 2, Math.max(12, Math.min(40, b.height * 0.6)), 0.8);
 });
 $('splash').addEventListener('click', e => { const b = e.currentTarget.getBoundingClientRect(); splash(Math.min(W*.5, b.left - 160), b.top + 120); });
-$('wipe').addEventListener('click', wipe);
+$('wipe').addEventListener('click', () => wipeStroke());
+// a squeegee stroke across the pane, then every drop drains away
+function wipeStroke(){
+  wipe();
+  if (reduced) return;
+  for (let k = 0; k <= 18; k++) setTimeout(() => { const t = k / 18; impulse(W * (.06 + .88 * t), H * (.38 + .1 * Math.sin(t * Math.PI)), 34, .55); }, k * 24);
+}
+$('wipeTop').addEventListener('click', wipeStroke);
 
 // letters get wet: a drop gathers under the caret of any answer box
 const mirror = document.createElement('div');
