@@ -166,7 +166,7 @@ const placesRows = [
       35.29
     ],
     "Atoll",
-    "In June 1942, U.S. forces defeated Japan’s carrier force near Midway. Carrier aviation and advance knowledge helped shape a very different outcome from December 1941.",
+    "In June 1942, U.S. forces defeated Japan’s carrier force near Midway. American code breakers had learned Japan’s plan in advance, and U.S. carrier planes sank four Japanese carriers.",
     {
       "people": [
         "nagumo"
@@ -245,7 +245,7 @@ const placesRows = [
       39.62
     ],
     "Island",
-    "Military facilities occupied a small part of a populated island. Read this map of historical places with the accounts of civilians, sailors and Army personnel.",
+    "Military bases and airfields covered only part of an island where more than 250,000 people lived in 1941.",
     {
       "people": [
         "islanders",

@@ -29,7 +29,7 @@ const layouts = ['wide', 'split', 'wide', 'split', 'break', 'wide', 'split', 'sp
         <p class="sh-label pearl-date"><time datetime="1941-12-07">December 7, 1941</time><span>Oʻahu, Hawaiʻi</span></p>
         <h1 id="pearl-title">Pearl Harbor</h1>
         <p class="pearl-subtitle">The Morning That Changed the World</p>
-        <p class="pearl-lede">On a Sunday morning in Hawaiʻi, an attack brought the United States to the brink of war. Follow the decisions, the warnings and the people who lived through it.</p>
+        <p class="pearl-lede">On Sunday, December 7, 1941, more than 350 Japanese aircraft attacked the U.S. Pacific Fleet at Pearl Harbor and the airfields around Oʻahu. The next day the United States declared war on Japan.</p>
         <div class="pearl-opening-actions">
           <a href="#briefing" class="sh-primary">Begin the briefing <span aria-hidden="true">↓</span></a>
           <a href="#pacific-on-edge" class="sh-secondary">Enter the story <span aria-hidden="true">↘</span></a>
@@ -53,7 +53,7 @@ const layouts = ['wide', 'split', 'wide', 'split', 'break', 'wide', 'split', 'sp
         {chapter.interaction === 'strategy' && (
           <div class="pearl-strategy">
             <HistoricalMap {story} scope="strategy" regionIds={['pacific']} />
-            <EvidenceExplorer {story} id="pacific-strategy" title="Pacific strategy explorer" prompt="Trace a pressure from Asia across the Pacific. Choose a place to see what was at stake there." entries={strategy} />
+            <EvidenceExplorer {story} id="pacific-strategy" title="Pacific strategy explorer" prompt="Choose a place on the map to see why Japan or the United States cared about it in 1941." entries={strategy} />
           </div>
         )}
         {chapter.interaction === 'planning' && (
@@ -88,7 +88,7 @@ const layouts = ['wide', 'split', 'wide', 'split', 'break', 'wide', 'split', 'sp
           </section>
         )}
         {chapter.interaction === 'airfields' && (
-          <PhotoComparison {story} id="across-comparison" title="Hickam before and during the raid" intro="The 1941 aerial locates Hickam beyond Ford Island. The photograph taken at ground level looks back toward smoke from the harbor. Together they connect two sites at different moments." pair={['prewar', 'hickam']} labels={['October 30, 1941', 'December 7, 1941']} />
+          <PhotoComparison {story} id="across-comparison" title="Hickam before and during the raid" intro="The October 1941 aerial photograph shows Hickam Field just beyond Ford Island. The ground level photograph from December 7 looks from Hickam back toward the smoke rising over the harbor." pair={['prewar', 'hickam']} labels={['October 30, 1941', 'December 7, 1941']} />
         )}
         {chapter.interaction === 'response' && (
           <div class="pearl-special-links">
@@ -125,7 +125,7 @@ const layouts = ['wide', 'split', 'wide', 'split', 'break', 'wide', 'split', 'sp
         )}
         {chapter.interaction === 'after' && (
           <>
-            <PhotoComparison {story} id="then-now" title="Pearl Harbor then and now" intro="Two different aerial viewpoints. The October 1941 image looks across Ford Island and the naval base. The later image looks straight down at the memorial and the wreck it spans." pair={['prewar', 'memorial']} labels={['Harbor in 1941', 'The memorial']} />
+            <PhotoComparison {story} id="then-now" title="Pearl Harbor then and now" intro="The two aerial photographs look from different angles. The October 1941 image looks across Ford Island and the naval base. The later image looks straight down at the memorial and the wreck it spans." pair={['prewar', 'memorial']} labels={['Harbor in 1941', 'The memorial']} />
             <section class="pearl-final" aria-labelledby="final-question">
               <h3 id="final-question">What if Japan had not attacked Pearl Harbor?</h3>
               <p>Compare the documented sequence with one alternative. Identify one outcome the evidence supports and one it leaves open.</p>

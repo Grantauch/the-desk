@@ -67,10 +67,10 @@
     f6: { side: 'fr', short: '6th Army · Maunoury', title: 'French 6th Army', name: 'General Michel Maunoury', img: 'maunoury.webp', text: 'About 150,000 men, mostly reservists, gathered north of Paris. Most of them arrived by train. The taxis brought about 4,000 more.' },
     bef: { side: 'uk', short: 'BEF · French', title: 'British Expeditionary Force', name: 'Field Marshal Sir John French', img: 'john-french.webp', text: 'About 100,000 British soldiers. After two weeks of retreat they turned around and walked north into the gap on September 8 and 9.' },
     f5: { side: 'fr', short: '5th Army · Franchet d’Espèrey', title: 'French 5th Army', name: 'General Louis Franchet d’Espèrey', img: null, text: 'Took command on September 3, the day before the counterattack was ordered. British soldiers nicknamed him Desperate Frankie. His army drove Bülow’s right flank back across the Marne.' },
-    f9: { side: 'fr', short: '9th Army · Foch', title: 'French 9th Army', name: 'General Ferdinand Foch', img: 'foch.webp', text: 'Held the center in the marshes of Saint Gond. Pushed back but never broken. Four years later he would command every Allied army on the Western Front.' }
+    f9: { side: 'fr', short: '9th Army · Foch', title: 'French 9th Army', name: 'General Ferdinand Foch', img: 'foch.webp', text: 'Foch’s army held the center in the marshes of Saint Gond. It was pushed back but never broken. In 1918 Foch became supreme commander of every Allied army on the Western Front.' }
   };
   var STEPS = [
-    { date: 'Sept 1 to 2', title: 'The turn', text: 'Kluck’s 1st Army was supposed to swing west of Paris. His men were exhausted and the French 5th Army was retreating in front of him, so he turned southeast to chase it and stay close to Bülow’s 2nd Army. The turn sent him east of Paris instead of around it, with his right side passing the city.',
+    { date: 'Sept 1 to 2', title: 'Kluck turns southeast', text: 'Kluck’s 1st Army was supposed to swing west of Paris. His men were exhausted and the French 5th Army was retreating in front of him, so he turned southeast to chase it and stay close to Bülow’s 2nd Army. The turn sent him east of Paris instead of around it, with his right side passing the city.',
       pos: { g1: [3.02, 48.99, 135], g4: [2.78, 49.12, 225], g2: [3.62, 49.05, 180], g3: [4.12, 48.98, 180], f6: [2.45, 49.02, 60], bef: [2.78, 48.70, 20], f5: [3.35, 48.66, 0], f9: [3.85, 48.70, 0] } },
     { date: 'Sept 3', title: 'Seen from the air', text: 'French airman Louis Breguet flew over Kluck’s columns and saw them marching southeast. British pilots reported the same thing. In Paris, Gallieni read the reports and saw the opening: the German flank was going past the city, close enough to hit.', plane: true,
       pos: { g1: [3.14, 48.87, 150], g4: [2.80, 49.08, 225], g2: [3.62, 48.98, 180], g3: [4.12, 48.93, 180], f6: [2.45, 49.02, 60], bef: [2.80, 48.66, 20], f5: [3.38, 48.62, 0], f9: [3.86, 48.66, 0] } },
@@ -624,7 +624,7 @@
       var step = function () {
         if (scene3d) scene3d.load(loaded);
         loaded++; mPass.textContent = loaded + ' of 5';
-        if (loaded >= 5) { clearInterval(loadTimer); driveBtn.disabled = false; note.textContent = 'Full. Six hundred cabs like this one, five men each, two trips for many of them.'; }
+        if (loaded >= 5) { clearInterval(loadTimer); driveBtn.disabled = false; note.textContent = 'All five seats are full. About six hundred cabs made the trip, and some of them drove it twice.'; }
       };
       if (reduce) { while (loaded < 5) step(); } else { step(); loadTimer = setInterval(step, 380); }
     });
@@ -672,7 +672,7 @@
     btn.addEventListener('click', function () {
       revealed = true; paint();
       var n = Number(guess.value);
-      rev.innerHTML = '<p><b>About 4.</b> The red dots. The taxis carried about 4,000 soldiers out of roughly 1,080,000 French soldiers in the battle. You guessed ' + n + '. The blue dots are the rest of the 6th Army, about 135 of every 1,000, and most of them came by train.</p><p>So why does every French schoolkid learn about the taxis? Because the story felt like Paris itself driving out to save the country. Newspapers loved it, and it lifted spirits when France badly needed good news. One of the cabs is still on display in the army museum in Paris.</p>';
+      rev.innerHTML = '<p><b>About 4.</b> The red dots. The taxis carried about 4,000 soldiers out of roughly 1,080,000 French soldiers in the battle. You guessed ' + n + '. The blue dots are the rest of the 6th Army, about 135 of every 1,000, and most of them came by train.</p><p>French schoolchildren still learn about the taxis because the story gave France good news at a time when it badly needed some. Newspapers printed it across the country in September 1914. One of the cabs is still on display at the Musée de l’Armée in Paris.</p>';
       btn.textContent = 'Shown';
       btn.disabled = true;
     });
