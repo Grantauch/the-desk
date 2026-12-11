@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WALLDOWN",
+  "course": "USH9",
+  "lessonCode": "WALLDOWN",
+  "title": "the wall comes down",
+  "audience": "students",
+  "narrativeQuestion": "In 1983 the superpowers were as afraid of each other as at any time since Cuba; by the end of 1991 the Soviet Union was gone, without a war between them. Was the Cold War pushed, pulled, or did it fall, and who brought it down?",
+  "standards": [
+    "MI USHG 8.1.3 End of the Cold War: factors that contributed to the end of the Cold War, including American diplomatic initiatives, the arms race, and the internal weaknesses of the Soviet Union"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "The wall",
+      "claim": "The Cold War ended without a war between the superpowers, and many pressures cracked it.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "A wall through a city",
+      "claim": "East Germany walled in West Berlin in 1961 to stop its own people from leaving, and the wall became the Cold War made visible.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A02",
+        "A03"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "freeze",
+      "title": "The freeze",
+      "claim": "Afghanistan ended detente, and Reagan's buildup, the evil empire speech, SDI, KAL 007 and Able Archer made 1983 the most dangerous year since Cuba.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Leonid Brezhnev",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Larry McDonald",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "gorbachev",
+      "title": "A new kind of Soviet leader",
+      "claim": "Gorbachev tried to save a failing Soviet system with glasnost and perestroika, and Chernobyl made openness a necessity.",
+      "namedPeople": [
+        {
+          "name": "Mikhail Gorbachev",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "reykjavik",
+      "title": "So close at Reykjavik",
+      "claim": "Reagan and Gorbachev nearly agreed to abolish nuclear weapons and broke up over SDI, but the offers on the table came true later.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Mikhail Gorbachev",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "berlin",
+      "title": "Tear down this wall",
+      "claim": "Reagan challenged Gorbachev at the Brandenburg Gate in 1987 with a line his advisers tried to cut.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "Helmut Kohl",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "Peter Robinson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08",
+        "A09",
+        "V01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "verify",
+      "title": "Trust, but verify",
+      "claim": "The INF Treaty destroyed a whole class of missiles under inspection, and Gorbachev told the UN that freedom of choice allows no exceptions.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Mikhail Gorbachev",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10",
+        "A11"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "hamtramck",
+      "title": "A touch of Europe in America",
+      "claim": "On the day Solidarity became legal again, President Bush promised American help for Poland in Hamtramck, Michigan.",
+      "namedPeople": [
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "autumn",
+      "title": "1989, the year it fell",
+      "claim": "Six Eastern European Communist governments gave up power in 1989, five of them without mass bloodshed, and the Berlin Wall opened on November 9.",
+      "namedPeople": [
+        {
+          "name": "Gunter Schabowski",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Vaclav Havel",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Nicolae Ceausescu",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Tadeusz Mazowiecki",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A13",
+        "A14"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "malta",
+      "title": "Not dancing on the wall",
+      "claim": "Bush's restraint, the Malta summit and Kohl's push brought a reunited Germany inside NATO by October 1990.",
+      "namedPeople": [
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Mikhail Gorbachev",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Helmut Kohl",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        }
+      ],
+      "visualAnchorIds": [
+        "A15"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "last",
+      "title": "The last red flag",
+      "claim": "START I, the failed August coup and the republics' independence ended the Soviet Union on December 25, 1991.",
+      "namedPeople": [
+        {
+          "name": "Mikhail Gorbachev",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A16"
+        },
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A16"
+        },
+        {
+          "name": "Boris Yeltsin",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A16"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "dividend",
+      "title": "The peace dividend",
+      "claim": "Michigan's two B-52 bases, Wurtsmith and K.I. Sawyer, came off alert in 1991 and closed by 1995, and their towns paid a price for peace.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A17"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "why",
+      "title": "Who brought it down?",
+      "claim": "Historians weigh American pressure, Gorbachev, the Soviet economy, people power, diplomacy and nationalism differently, and students weigh them too.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I06"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "Warhead counts are Federation of American Scientists estimates as published by Our World in Data and the Bulletin of the Atomic Scientists. Years between survey points are interpolated and rounded to the nearest hundred.",
+    "INF totals (2,692; 846 American and 1,846 Soviet) are the State Department's record of missiles eliminated by June 1, 1991. The page does not give an exact date for each side's last missile.",
+    "Defense spending 'nearly doubled in dollars' compares OMB national defense outlays of about $134 billion in 1980 and $253 billion in 1985, not adjusted for inflation.",
+    "The UN quotation follows the English translation 'Freedom of choice is a universal principle and there should be no exceptions.' Other translations word it slightly differently.",
+    "The Gorbachev resignation quotation follows an English translation of the televised address; other translations begin 'We are now living in a new world.'",
+    "Gorbachev's Chernobyl judgment is quoted only in its verified clause from his April 2006 Project Syndicate essay.",
+    "Hamtramck and START photographs are single frames cropped from White House contact sheets; captions say so.",
+    "The film excerpt begins at 32:30 of the USIA recording; the page says the line comes about a minute and a half in rather than giving an exact time.",
+    "Crowd figures for 1989 that vary widely between sources are given as 'hundreds of thousands' or 'a huge crowd'; Leipzig's 70,000 on October 9 is the commonly cited figure.",
+    "The wall effect is decorative and changes no historical content. The title and tags on the wall are real HTML text."
+  ]
+}
