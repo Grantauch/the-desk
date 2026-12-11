@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-TURNAROUND",
+  "course": "USH9",
+  "lessonCode": "TURNAROUND",
+  "title": "nobody turn me around",
+  "audience": "students",
+  "narrativeQuestion": "Between 1941 and 1965 African Americans ended legal segregation and won back the vote in the South. Which mattered most: the courts, the president and Congress, or ordinary people who boycotted, sat in, marched and stood in line at the courthouse?",
+  "standards": [
+    "MI USHG 8.3.1 Civil Rights Movement"
+  ],
+  "chapters": [
+    {
+      "id": "doublev",
+      "title": "Double V",
+      "claim": "World War II raised Black Americans' expectations at home and produced the first federal orders against discrimination in defense jobs and the armed forces.",
+      "namedPeople": [
+        {
+          "name": "James G. Thompson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "A. Philip Randolph",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Isaac Woodard",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Franklin Roosevelt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "court",
+      "title": "The Court speaks",
+      "claim": "Brown v. Board ended legal school segregation on paper in 1954, but massive resistance kept almost every Black student in the South in all-Black schools until federal money was at stake.",
+      "namedPeople": [
+        {
+          "name": "Thurgood Marshall",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Oliver Brown",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Earl Warren",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03",
+        "A04"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "montgomery",
+      "title": "Montgomery",
+      "claim": "Rosa Parks's seat became the white section only when the driver moved the line, and a 381 day boycott plus a federal lawsuit, not one arrest, ended segregated buses.",
+      "namedPeople": [
+        {
+          "name": "Rosa Parks",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "James F. Blake",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Jo Ann Robinson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Claudette Colvin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Aurelia Browder",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "interactionIds": [
+        "I02",
+        "I06"
+      ]
+    },
+    {
+      "id": "littlerock",
+      "title": "Little Rock",
+      "claim": "Eisenhower sent federal troops to enforce a court order, and he justified it with the rule of law and the Cold War, not with justice for the students.",
+      "namedPeople": [
+        {
+          "name": "Orval Faubus",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Elizabeth Eckford",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dwight Eisenhower",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Minnijean Brown",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ernest Green",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "sitin",
+      "title": "Sit down",
+      "claim": "Students trained in nonviolence used sit-ins and Freedom Rides to make segregation visible, and founded SNCC to lead themselves.",
+      "namedPeople": [
+        {
+          "name": "Ezell Blair Jr.",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Franklin McCain",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joseph McNeil",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "David Richmond",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ella Baker",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "birmingham",
+      "title": "Birmingham to Washington",
+      "claim": "Televised violence against children in Birmingham pushed Kennedy to call civil rights a moral issue and ask Congress for a law.",
+      "namedPeople": [
+        {
+          "name": "Fred Shuttlesworth",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Eugene Connor",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Medgar Evers",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Addie Mae Collins",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Cynthia Wesley",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Carole Robertson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Denise McNair",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "bill",
+      "title": "The bill",
+      "claim": "The Civil Rights Act of 1964 passed over a record filibuster, and region explains the vote far better than party.",
+      "namedPeople": [
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Hubert Humphrey",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Everett Dirksen",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Richard Russell",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Malcolm X",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "test",
+      "title": "The test",
+      "claim": "Literacy tests let a registrar reject any Black applicant he chose, which is why Mississippi had 6.7 percent Black registration in 1965.",
+      "namedPeople": [
+        {
+          "name": "James Chaney",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Andrew Goodman",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Michael Schwerner",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Fannie Lou Hamer",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "selma",
+      "title": "Selma",
+      "claim": "Bloody Sunday and the deaths at Selma, carried into living rooms by television, moved Johnson to demand a voting rights law.",
+      "namedPeople": [
+        {
+          "name": "Jimmie Lee Jackson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Lewis",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Hosea Williams",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "James Reeb",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Frank M. Johnson Jr.",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Viola Liuzzo",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Leroy Moton",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "ballot",
+      "title": "The ballot",
+      "claim": "The Voting Rights Act suspended literacy tests and sent federal examiners, and Black registration in Mississippi rose from 6.7 to 59.8 percent in two and a half years.",
+      "namedPeople": [
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        }
+      ],
+      "visualAnchorIds": [
+        "A13"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "What turned it around?",
+      "claim": "Courts, national leaders and ordinary people each needed the others, and the student judges which mattered most.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "The Montgomery bus is simplified to 36 seats: 10 front seats, six rows of four and a back bench. The real bus had 36 seats in a different arrangement. The sequence of stops and the row rule follow Parks's own accounts and The Henry Ford's description.",
+    "The arrest report says Parks was in the white section. She sat in the first row behind the front ten seats, and that row became white only when the driver moved the line. The lesson presents both.",
+    "The literacy test is a re-creation built from Alabama sample test 35 (Parts B and C) and Section 260 and Section 20 of the 1901 Alabama Constitution. The workbook answers come from the civil rights workers' sample sheets. Registrars applied the test unevenly, so the page never tells a student they passed.",
+    "School figures: 1954 to 1955 essentially none (Orfield and Lee), 1964 to 1965 2.25 percent (U.S. Commission on Civil Rights), 1965 to 1966 6.01 percent (Southern Education Reporting Service; the Office of Education estimated 7.5).",
+    "Vote counts for the Civil Rights Act use the eleven former Confederate states as South, matching the Senate Historical Office breakdown: Senate final 73 to 27 and House 290 to 130.",
+    "Registration figures are the U.S. Commission on Civil Rights estimates for March 1965 and September 1967.",
+    "Song titles name traditional freedom songs and spirituals. No lyrics are reproduced. Speech quotations are short excerpts.",
+    "The Rosa Parks bus photograph shows President Obama in 2012 and is used only to show the bus in Dearborn."
+  ]
+}
