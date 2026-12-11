@@ -202,6 +202,13 @@ p{margin:0 0 1rem}
 .sources li{margin:.3rem 0}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--rule);font:600 .95rem var(--label);letter-spacing:.08em}
 .foot a{color:var(--ink2)}
+.answers .ans{background:var(--card);border:1px solid var(--rule);padding:1.1rem 1.2rem;margin-top:1.1rem}
+.answers .ans-tag{display:block;font-family:var(--label);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pencil);margin-bottom:.3rem}
+.answers label{display:block;font-family:var(--sans);font-weight:600;line-height:1.45;color:var(--ink);margin-bottom:.6rem}
+.answers .ans-hint{display:block;font-weight:400;font-size:.92rem;color:var(--ink2);margin-top:.25rem}
+.answers textarea{width:100%;box-sizing:border-box;min-height:9em;border:1px solid var(--ink2);background:#fff;color:var(--ink);padding:.7rem .8rem;font:inherit;font-family:var(--sans);font-size:1rem;line-height:1.5;resize:vertical}
+.answers textarea:focus-visible{outline:3px solid var(--pencil);outline-offset:2px}
+.answers .desk-turnin-slot{margin-top:1.6rem}
 </style>
 </head>
 <body>
@@ -405,6 +412,37 @@ p{margin:0 0 1rem}
           <li>Any slur or hateful promo, even as a quote</li>
         </ul></div>
       </div>
+
+      <section class="block answers" id="answers" aria-labelledby="h-answers">
+        <div class="block__head"><span class="num">Before you build</span><h2 id="h-answers">Your Questions</h2></div>
+        <p>Answer these after you read all three slides. About 100 words each.</p>
+      <div class="ans">
+        <span class="ans-tag">Question 1</span>
+        <label for="ex-q1">The tale of the tape puts "Billed from Munich, Germany" next to "Actually from Jewett, Texas." Why does that comparison earn full credit on Question 1?<span class="ans-hint">Explain what a viewer learns from the two hometowns side by side.</span></label>
+        <textarea id="ex-q1" name="Fritz Von Erich exemplar: question 1" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 2</span>
+        <label for="ex-q2">Slide 1 gets full credit on Question 2 with a date and a hard number. Write the date and the number you plan to use for your own heel, and say where you found them.<span class="ans-hint">If you have not picked a heel yet, say which date you would look for first.</span></label>
+        <textarea id="ex-q2" name="Fritz Von Erich exemplar: question 2" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 3</span>
+        <label for="ex-q3">The presentation's primary source is a 1953 letter Adkisson wrote to the Dallas promoter Ed McLemore. What does that letter prove that a later article about him could not?<span class="ans-hint">Quote the letter in your answer.</span></label>
+        <textarea id="ex-q3" name="Fritz Von Erich exemplar: question 3" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 4</span>
+        <label for="ex-q4">The presenter says the Nazi act was unfair to ordinary Germans. Do you agree? Explain how his 1966 switch to hero fits your answer.<span class="ans-hint">Take a clear side.</span></label>
+        <textarea id="ex-q4" name="Fritz Von Erich exemplar: question 4" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 5</span>
+        <label for="ex-q5">The script runs 392 words, about 2 minutes 37 seconds. If your own script came out at 500 words, which kind of sentences would you cut first to get inside three minutes?<span class="ans-hint">Point to one sentence in the exemplar you would keep no matter what.</span></label>
+        <textarea id="ex-q5" name="Fritz Von Erich exemplar: question 5" rows="6"></textarea>
+      </div>
+      <div data-desk-turnin class="desk-turnin-slot" aria-label="Student Turn In"></div>
+      </section>
 
       <div class="back">
         <div><span class="label">Back to the project</span><h3>Pick your heel from tonight's card</h3></div>

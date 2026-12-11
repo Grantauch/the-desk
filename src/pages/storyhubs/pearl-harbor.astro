@@ -15,7 +15,28 @@ import { visualOf } from '../../lib/storyhub/model';
 import { pearlHarbor as story } from '../../../storyhub/stories/USH9/PEARL/edition';
 import { infrastructure, planning, strategy, voices, warnings } from '../../../storyhub/stories/USH9/PEARL/investigations';
 import { speechAudio } from '../../../storyhub/stories/USH9/PEARL/speech';
+import StoryQuestions from '../../components/storyhub/StoryQuestions.astro';
 import './pearl-harbor.css';
+const questions = [
+  {
+    "q": "In July 1941 the United States froze Japanese assets, and oil exports to Japan effectively stopped. Explain why Japan's leaders came to see the Pacific Fleet at Pearl Harbor as the thing standing between them and the oil of Southeast Asia.",
+    "hint": "Use the war in China in your answer."
+  },
+  {
+    "q": "At 7:02 a.m. Privates George Elliott and Joseph Lockard saw a huge return on the Opana radar, and General Marshall's warning reached Hawaiʻi too late. Which warning came closest to changing what happened? Explain your choice.",
+    "hint": "Use at least one time from the morning."
+  },
+  {
+    "q": "The attack sank or damaged battleships, but the fuel tanks and repair shops survived and no American carriers were in the harbor. Was the attack a success for Japan? Use the Battle of Midway in June 1942 to support your answer."
+  },
+  {
+    "q": "Doris Miller fired an antiaircraft gun he had never been trained to use, at a time when the Navy kept most Black sailors in jobs cooking and serving meals. What does his story show about the Navy in 1941?"
+  },
+  {
+    "q": "2,403 Americans were killed, 68 of them civilians. On December 8 Roosevelt asked Congress to declare war and called December 7 \"a date which will live in infamy.\" What did Roosevelt do in the speech to turn the attack into a reason for war?",
+    "hint": "Quote the speech in your answer."
+  }
+];
 
 const cover = visualOf(story, 'prewar');
 const coverSource = story.sources.find((source) => source.id === cover.source)!;
@@ -136,4 +157,5 @@ const layouts = ['wide', 'split', 'wide', 'split', 'break', 'wide', 'split', 'sp
       </StoryChapter>
     ))}
   </div>
+  <StoryQuestions assignment="pearl-harbor" title="Pearl Harbor" questions={questions} />
 </StoryShell>

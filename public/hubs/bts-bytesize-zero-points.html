@@ -150,6 +150,13 @@ blockquote cite { display: block; font-style: normal; font-weight: 400; font-siz
 .sources { font-size: 0.85rem; color: var(--muted); }
 .sources a { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+.answers .ans { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; margin-top: 20px; }
+.answers .ans-tag { display: block; font-family: var(--font-mono, monospace); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.answers label { display: block; font-weight: 600; line-height: 1.45; margin-bottom: 10px; }
+.answers .ans-hint { display: block; font-weight: 400; font-size: 0.92rem; color: var(--muted); margin-top: 4px; }
+.answers textarea { width: 100%; box-sizing: border-box; min-height: 9em; border: 1px solid var(--muted); border-radius: 6px; background: transparent; color: var(--ink); padding: 10px 12px; font: inherit; font-size: 1rem; line-height: 1.5; resize: vertical; }
+.answers textarea:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.answers .desk-turnin-slot { margin-top: 28px; }
 </style>
 </head>
 <body>
@@ -301,6 +308,40 @@ blockquote cite { display: block; font-style: normal; font-weight: 400; font-siz
           <figcaption>A cypher at the R16 festival in Seoul, 2014. Photo: gbern3, CC BY-SA 3.0.</figcaption>
         </figure>
       </div>
+    </div>
+  </section>
+
+  <section class="answers" aria-labelledby="answers-h">
+    <div class="wrap">
+      <p class="kicker">Your answers</p>
+      <h2 id="answers-h">Questions</h2>
+      <p class="muted">Answer each question in your own words. About 100 to 150 words each.</p>
+      <div class="ans">
+        <span class="ans-tag">Question 1</span>
+        <label for="zp-q1">Rachael Gunn got 0 of 54 judge votes in Paris. Was the bigger problem her dancing or the qualifying system that sent her there?<span class="ans-hint">Use the Oceania qualifier and the vote count.</span></label>
+        <textarea id="zp-q1" name="Zero Points in Paris: question 1" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 2</span>
+        <label for="zp-q2">Head judge Martin Gilian said Raygun "was trying to be original." Look at the five things the judges score. Which ones do you think she did well, and which ones cost her votes?<span class="ans-hint">Name at least two of the five scoring categories.</span></label>
+        <textarea id="zp-q2" name="Zero Points in Paris: question 2" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 3</span>
+        <label for="zp-q3">The Change.org petition got more than 45,000 signatures for claims the Australian Olympic Committee called false. Why do you think so many people signed it without checking?<span class="ans-hint">Use at least one claim from Rumor or record.</span></label>
+        <textarea id="zp-q3" name="Zero Points in Paris: question 3" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 4</span>
+        <label for="zp-q4">In her August 15 statement Gunn said the attention had been "pretty devastating." At what point did making fun of her performance turn into something worse?<span class="ans-hint">Use at least one date, name or number from the story.</span></label>
+        <textarea id="zp-q4" name="Zero Points in Paris: question 4" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 5</span>
+        <label for="zp-q5">The IOC added breaking to reach younger viewers, and Los Angeles dropped it for 2028. Should breaking come back to the Olympics? Use what happened in Paris to support your answer.<span class="ans-hint">Use at least one date from the timeline.</span></label>
+        <textarea id="zp-q5" name="Zero Points in Paris: question 5" rows="6"></textarea>
+      </div>
+      <div data-desk-turnin class="desk-turnin-slot" aria-label="Student Turn In"></div>
     </div>
   </section>
 

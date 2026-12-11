@@ -135,6 +135,13 @@ blockquote cite { display: block; font-family: var(--font-body); font-style: nor
 .sources { font-size: 0.85rem; color: var(--muted); }
 .sources a { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+.answers .ans { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; margin-top: 20px; }
+.answers .ans-tag { display: block; font-family: var(--font-mono, monospace); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.answers label { display: block; font-weight: 600; line-height: 1.45; margin-bottom: 10px; }
+.answers .ans-hint { display: block; font-weight: 400; font-size: 0.92rem; color: var(--muted); margin-top: 4px; }
+.answers textarea { width: 100%; box-sizing: border-box; min-height: 9em; border: 1px solid var(--muted); border-radius: 6px; background: transparent; color: var(--ink); padding: 10px 12px; font: inherit; font-size: 1rem; line-height: 1.5; resize: vertical; }
+.answers textarea:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.answers .desk-turnin-slot { margin-top: 28px; }
 </style>
 </head>
 <body>
@@ -292,6 +299,40 @@ blockquote cite { display: block; font-family: var(--font-body); font-style: nor
           <div class="vmeta"><span>Netflix trailer, 2022 · 1:46</span><a href="https://www.youtube.com/watch?v=sTj-jHfhdzo" target="_blank" rel="noopener">Open on YouTube</a></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="answers" aria-labelledby="answers-h">
+    <div class="wrap">
+      <p class="kicker">Your answers</p>
+      <h2 id="answers-h">Questions</h2>
+      <p class="muted">Answer each question in your own words. About 100 to 150 words each.</p>
+      <div class="ans">
+        <span class="ans-tag">Question 1</span>
+        <label for="gf-q1">ESPN and The New York Times both repeated the Lennay Kekua story in October 2012. Why do you think neither of them checked a single record before they ran it?<span class="ans-hint">Name at least two outlets from the story.</span></label>
+        <textarea id="gf-q1" name="The Girlfriend Who Never Existed: question 1" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 2</span>
+        <label for="gf-q2">Deadspin ran four checks in January 2013. Pick the one you think a reporter could have run fastest in September, and explain what it would have shown.<span class="ans-hint">Use at least one date, name or number from the story.</span></label>
+        <textarea id="gf-q2" name="The Girlfriend Who Never Existed: question 2" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 3</span>
+        <label for="gf-q3">Te'o got a call on December 6 from someone who said Lennay was alive. On December 10 he still told the Los Angeles Times she had died. How should we judge what he said during those four days?<span class="ans-hint">Explain what he knew and when he knew it.</span></label>
+        <textarea id="gf-q3" name="The Girlfriend Who Never Existed: question 3" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 4</span>
+        <label for="gf-q4">Diane O'Meara never met or spoke to Te'o, yet her photos were shown on national television as Lennay. Who was hurt by the hoax, and who do you think was hurt the most?<span class="ans-hint">Use at least two people from the story.</span></label>
+        <textarea id="gf-q4" name="The Girlfriend Who Never Existed: question 4" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 5</span>
+        <label for="gf-q5">Te'o finished second in the 2012 Heisman voting with 1,706 points. How much do you think the Lennay story helped him, and should it have counted?<span class="ans-hint">Use the voting totals in your answer.</span></label>
+        <textarea id="gf-q5" name="The Girlfriend Who Never Existed: question 5" rows="6"></textarea>
+      </div>
+      <div data-desk-turnin class="desk-turnin-slot" aria-label="Student Turn In"></div>
     </div>
   </section>
 
