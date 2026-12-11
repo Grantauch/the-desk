@@ -1646,6 +1646,25 @@ await test('the writing timeline records typing, real pastes, sudden inserts and
   await cb.context.close();
 });
 
+await test('the reading map and the interest tap ride along with Turn In', async () => {
+  const s = world();
+  const cb = await chromebook(s, { hooks: { readingTickMs: 200 } });
+  const page = await cb.open('bts-the-bargain.html');
+  await typeInto(page, '#q1', 'He promised three years.');
+  await page.mouse.wheel(0, 900);
+  await page.waitForTimeout(900);
+  await panel(page).getByRole('button', { name: '4 out of 5' }).click();
+  assert.equal(await panel(page).getByRole('button', { name: '4 out of 5' }).getAttribute('aria-pressed'), 'true');
+  assert.match(await turnIn(page, s.pin(PEOPLE.ada)), /^Turned in, Ada/);
+  const data = JSON.parse(s.rows('Turn Ins')[0].Data);
+  assert.equal(data.interest, 4);
+  assert.ok(data.reading && data.reading.activeSec > 0, 'active reading time is recorded');
+  assert.ok(data.reading.parts.length >= 1 && data.reading.parts.every((p) => typeof p[0] === 'string' && p[1] >= 0));
+  assert.ok(data.reading.maxScroll > 0 && data.reading.maxScroll <= 100);
+  assert.equal(JSON.stringify(data.reading).includes(s.pin(PEOPLE.ada)), false, 'no PIN in the reading map');
+  await cb.context.close();
+});
+
 await test('a refresh keeps the timeline, an account load is marked as a load, and signing out starts a fresh one', async () => {
   const s = world();
   const first = await chromebook(s, { hooks: { timelineFlushMs: 200 } });
