@@ -84,6 +84,13 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:.35em 0 .3em;font-weig
 .live #paperHome{display:none}
 .live .stage{height:760px}
 
+.questions{margin-top:64px;max-width:46em}
+.questions h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;font-weight:600;margin:.35em 0 .9em}
+.q{margin:0 0 32px}
+.q label{display:block;font-size:18px;line-height:1.55;color:var(--ink);margin-bottom:10px}
+.q textarea{display:block;width:100%;min-height:150px;padding:12px 14px;font:17px/1.55 "Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;color:var(--ink);background:#211b15;border:1px solid #5a4c3b;border-radius:8px;resize:vertical}
+.q textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.q small{display:block;margin-top:6px;font-size:14.5px;color:var(--dim)}
 .sources{margin-top:56px;font-size:14.5px;color:var(--dim);max-width:60em}
 .sources h2{font-size:15px;font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -107,14 +114,14 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:.35em 0 .3em;font-weig
         <li data-c="0"><button class="when" type="button">30 September 1938</button>
           <div class="what">Chamberlain lands at Heston and waves this paper. That evening, outside 10 Downing Street, he tells the crowd he has brought back <q>peace with honour</q> and <q>peace for our time</q>.</div></li>
         <li data-c="0.16"><button class="when" type="button">1 to 10 October 1938</button>
-          <div class="what">German troops march into the Sudetenland. Czechoslovakia loses its border forts and much of its industry without a shot fired.</div></li>
+          <div class="what">German troops march into the Sudetenland. Czechoslovakia loses its border forts and much of its industry without fighting. Poland takes the Teschen region on 2 October.</div></li>
         <li data-c="0.58"><button class="when" type="button">15 March 1939</button>
-          <div class="what">German troops enter Prague. The next day the Czech lands become the "Protectorate of Bohemia and Moravia." This is no longer about Germans living abroad.</div></li>
+          <div class="what">German troops enter Prague. In Berlin the night before, Hitler and Hermann Göring threatened to bomb Prague until Czech President Emil Hácha, at about 4 a.m., signed a statement placing the Czech people under Hitler's protection. The next day the Czech lands become the "Protectorate of Bohemia and Moravia." Until now Hitler had claimed only lands where most people were German.</div></li>
         <li data-c="0.8"><button class="when" type="button">17 March 1939</button>
           <div class="what">In Birmingham, Chamberlain asks the questions he had not asked six months before:
             <blockquote>Is this the last attack upon a small State, or is it to be followed by others? Is this, in fact, a step in the direction of an attempt to dominate the world by force?</blockquote></div></li>
         <li data-c="1"><button class="when" type="button">1 to 3 September 1939</button>
-          <div class="what">Germany invades Poland on 1 September. On 3 September Britain declares war on Germany. Less than a year after Heston, the paper is worth nothing.</div></li>
+          <div class="what">Germany invades Poland on 1 September. On 3 September Britain declares war on Germany, and Chamberlain announces it on BBC radio at 11:15 that morning. He had landed at Heston with the paper 338 days earlier.</div></li>
       </ol>
       <div class="nav">
         <button type="button" class="ghost" id="prev">Back</button>
@@ -143,6 +150,17 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:.35em 0 .3em;font-weig
     </div>
   </div>
 
+  <section class="questions" aria-labelledby="pp-qh">
+    <div class="kicker">Written answers</div>
+    <h2 id="pp-qh">Chamberlain's paper, September 1938 to September 1939</h2>
+    <div class="q"><label for="pp-q1">Czechoslovakia was not at the table in Munich, yet the agreement handed its Sudetenland to Hitler. Why would Britain and France decide the future of another country's land without that country in the room? Use details from the page.</label><textarea id="pp-q1" rows="5" data-q="Czechoslovakia was not at the table in Munich, yet the agreement handed its Sudetenland to Hitler. Why would Britain and France decide the future of another country's land without that country in the room? Use details from the page."></textarea><small>About 100 to 150 words.</small></div>
+    <div class="q"><label for="pp-q2">Chamberlain wrote the declaration himself and asked Hitler to sign it the morning after Munich. What did he hope a signed page would do that the Munich Agreement could not?</label><textarea id="pp-q2" rows="5" data-q="Chamberlain wrote the declaration himself and asked Hitler to sign it the morning after Munich. What did he hope a signed page would do that the Munich Agreement could not?"></textarea><small>About 100 to 150 words.</small></div>
+    <div class="q"><label for="pp-q3">Chamberlain told the crowd at 10 Downing Street that he had brought back "peace for our time." Quote the sentence of the declaration that best explains his confidence, and explain why it turned out to be worth so little.</label><textarea id="pp-q3" rows="5" data-q="Chamberlain told the crowd at 10 Downing Street that he had brought back &quot;peace for our time.&quot; Quote the sentence of the declaration that best explains his confidence, and explain why it turned out to be worth so little."></textarea><small>About 100 to 150 words.</small></div>
+    <div class="q"><label for="pp-q4">On 15 March 1939 German troops entered Prague. Until then Hitler had claimed only lands where most people were German. Why did Prague change Chamberlain's view of Hitler when the Sudetenland had not? Use his 17 March speech in Birmingham as evidence.</label><textarea id="pp-q4" rows="5" data-q="On 15 March 1939 German troops entered Prague. Until then Hitler had claimed only lands where most people were German. Why did Prague change Chamberlain's view of Hitler when the Sudetenland had not? Use his 17 March speech in Birmingham as evidence."></textarea><small>About 100 to 150 words.</small></div>
+    <div class="q"><label for="pp-q5">Chamberlain's defenders later argued that the 338 days between Heston and the declaration of war gave Britain time to build more aircraft. Germany used those same months to take the Czech border forts and factories. Did the Munich deal help Britain or Germany more? Use evidence from the timeline.</label><textarea id="pp-q5" rows="5" data-q="Chamberlain's defenders later argued that the 338 days between Heston and the declaration of war gave Britain time to build more aircraft. Germany used those same months to take the Czech border forts and factories. Did the Munich deal help Britain or Germany more? Use evidence from the timeline."></textarea><small>About 100 to 150 words.</small></div>
+    <div data-desk-turnin></div>
+  </section>
+
   <section class="sources">
     <h2>Sources</h2>
     <p>Declaration text as transcribed in the <a href="https://sourcebooks.web.fordham.edu/mod/1938PEACE.asp">Internet Modern History Sourcebook (Fordham)</a>. "Peace for our time": <a href="https://blog.nationalarchives.gov.uk/the-munich-agreement">The National Archives (UK)</a>. Birmingham speech, 17 March 1939: <a href="https://avalon.law.yale.edu/wwii/blbk09.asp">British War Blue Book, Avalon Project</a>. Munich Agreement terms: <a href="https://avalon.law.yale.edu/imt/munich1.asp">Avalon Project</a>. Photograph: National Digital Archives of Poland (NAC), 3/1/0/5/268/3/1/111334, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Munich_Agreement_%28M%C3%BCnchener_Abkommen%29_1938-09-30_Neville_Chamberlaine_showing_the_Anlo-German_declaration_%28%22Peace_for_our_time%22%29._Heston_Aerodrome%2C_west_of_London%2C_England._Narodowe_Archiwum_Cyfrowe_3_1_0_5_268_3_1_111334_No_known_cop.jpg">Wikimedia Commons</a>, cropped and resized.</p>
@@ -163,8 +181,8 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:.35em 0 .3em;font-weig
   var sentences = Array.prototype.slice.call(paper.querySelectorAll('.s'));
   var notes = [
     'The opening sentence is diplomatic courtesy. Chamberlain needed something stronger.',
-    'This is the line Chamberlain held up: "never to go to war with one another again." Watch what happens to it.',
-    'Consultation instead of force. Six months later Hitler took Prague without consulting anyone.'
+    'This is the line Chamberlain held up: "never to go to war with one another again." Move through the dates to see what became of it.',
+    'The paper promised consultation. Less than six months later Hitler took Prague without consulting Britain.'
   ];
   function toggle(el) {
     var on = el.getAttribute('aria-pressed') !== 'true';

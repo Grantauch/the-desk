@@ -25,7 +25,7 @@
     },
     '2008': {
       year:'2008', tag:'WHAT WE CAN SAY',
-      title:'A rematch is a different game.',
+      title:'Spain played the U.S. twice in eight days.',
       supports:'The U.S. beat Spain 119–82 in group play, then 118–107 for gold. Spain was the reigning world champion and pushed the final to the closing minutes.',
       limits:'Neither result proves that Spain was weak. Two games can play out very differently, even with the same teams.',
       source:'https://www.fiba.basketball/en/news/usa-esp-americans-overcome-battling-spain-to-win-gold-medal-game'

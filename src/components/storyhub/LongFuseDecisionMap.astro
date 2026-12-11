@@ -6,20 +6,20 @@ interface Scene {
 }
 const map="/storyhub/ush9/long-fuse/assets/decision-geography.svg";
 const scenes:Scene[]=[
- {id:'sarajevo',date:'28 JUNE 1914',label:'A killing in Sarajevo',actor:'SARAJEVO',action:'Franz Ferdinand and Sophie were assassinated after an earlier failed bomb attack during the visit.',why:'The event created a diplomatic crisis. It did not determine how any government would respond.',cannot:'The assassination illustration is not a photograph or a record of cabinet discussions.',source:'https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg',sourceName:'Contemporary magazine illustration',routes:[],at:[[840,510]]},
+ {id:'sarajevo',date:'28 JUNE 1914',label:'A killing in Sarajevo',actor:'SARAJEVO',action:'Franz Ferdinand and Sophie were assassinated after an earlier failed bomb attack during the visit.',why:'Austria-Hungary now had grounds to move against Serbia, which it already saw as a threat.',cannot:'The assassination illustration is not a photograph or a record of cabinet discussions.',source:'https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg',sourceName:'Contemporary magazine illustration',routes:[],at:[[840,510]]},
  {id:'assurance',date:'5–6 JULY',label:'Berlin reassures Vienna',actor:'BERLIN → VIENNA',action:'German officials gave Austria-Hungary assurances of support during a confrontation with Serbia.',why:'The assurance altered how Vienna calculated the risks of a Balkan conflict.',cannot:'Political support did not specify the exact demands that Austria-Hungary would later issue.',source:'https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-800',sourceName:'July 5, 1914 Austrian ambassador’s dispatch (GHDI)',routes:[{from:[560,220],to:[735,375]}],at:[[560,220],[735,375]]},
  {id:'ultimatum',date:'23 JULY',label:'A deadline in Belgrade',actor:'VIENNA → BELGRADE',action:'Austria-Hungary issued a detailed ultimatum and demanded a reply within 48 hours.',why:'The government chose a short deadline and conditions that touched Serbian sovereignty.',cannot:'The record does not prove that no narrower demand could have been made.',source:'https://www.firstworldwar.com/source/austrianultimatum.htm',sourceName:'Text of the 23 July ultimatum',routes:[{from:[735,375],to:[900,525]}],at:[[735,375],[900,525]]},
- {id:'reply',date:'25 JULY',label:'Belgrade answers',actor:'BELGRADE → VIENNA',action:'Serbia substantially accepted demands but qualified or rejected foreign participation in its legal inquiry.',why:'The reply leaves a documented distinction between agreement on some terms and objection to others.',cannot:'It does not support the claim that Serbia refused to investigate or rejected every demand.',source:'https://www.firstworldwar.com/source/serbianreply.htm',sourceName:'Serbia’s reply to the ultimatum',routes:[{from:[900,525],to:[735,375]}],at:[[900,525],[735,375]]},
- {id:'widening',date:'28–30 JULY',label:'War and mobilization',actor:'VIENNA / BELGRADE / ST PETERSBURG',action:'Austria-Hungary declared war on Serbia July 28; Russian general mobilization followed on July 30.',why:'A regional military confrontation widened as states responded to each other’s actions.',cannot:'These decisions do not demonstrate that every government had no other option.',source:'https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology',sourceName:'Open University chronology of the July Crisis',routes:[{from:[735,375],to:[900,525]},{from:[995,135],to:[900,525]}],at:[[735,375],[900,525],[995,135]]},
- {id:'belgium',date:'4 AUGUST',label:'Belgium and Britain',actor:'BERLIN → BELGIUM / LONDON',action:'German forces invaded neutral Belgium. Britain declared war on Germany the same day.',why:'The violation of Belgian neutrality was consequential for Britain’s decision to enter.',cannot:'A diagram of political relationships is not a mapped troop route or a treaty that removes political agency.',source:'https://ww1.nam.ac.uk/timeline/germany-invades-belgium/',sourceName:'National Army Museum: Germany enters Belgium, August 4',routes:[{from:[560,220],to:[385,256]},{from:[385,256],to:[190,200]}],at:[[560,220],[385,256],[190,200]]}
+ {id:'reply',date:'25 JULY',label:'Belgrade answers',actor:'BELGRADE → VIENNA',action:'Serbia substantially accepted demands but qualified or rejected foreign participation in its legal inquiry.',why:'The text shows which terms Serbia accepted and the one it refused.',cannot:'It does not support the claim that Serbia refused to investigate or rejected every demand.',source:'https://www.firstworldwar.com/source/serbianreply.htm',sourceName:'Serbia’s reply to the ultimatum',routes:[{from:[900,525],to:[735,375]}],at:[[900,525],[735,375]]},
+ {id:'widening',date:'28–30 JULY',label:'War and mobilization',actor:'VIENNA / BELGRADE / ST PETERSBURG',action:'Austria-Hungary declared war on Serbia on July 28. Russia ordered general mobilization on July 30.',why:'A regional military confrontation widened as states responded to each other’s actions.',cannot:'These decisions do not demonstrate that every government had no other option.',source:'https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology',sourceName:'Open University chronology of the July Crisis',routes:[{from:[735,375],to:[900,525]},{from:[995,135],to:[900,525]}],at:[[735,375],[900,525],[995,135]]},
+ {id:'belgium',date:'4 AUGUST',label:'Belgium and Britain',actor:'BERLIN → BELGIUM / LONDON',action:'German forces invaded neutral Belgium. Britain declared war on Germany the same day.',why:'The violation of Belgian neutrality was consequential for Britain’s decision to enter.',cannot:'The lines on this diagram do not trace German troop routes.',source:'https://ww1.nam.ac.uk/timeline/germany-invades-belgium/',sourceName:'National Army Museum: Germany enters Belgium, August 4',routes:[{from:[560,220],to:[385,256]},{from:[385,256],to:[190,200]}],at:[[560,220],[385,256],[190,200]]}
 ];
 const id='lf-decision-map';
 ---
 <section class="lf-dmap" id={id} data-lf-dmap aria-labelledby={id+'-heading'}>
  <div class="lf-dmap-heading">
   <div class="lf-dmap-brow"><span>1914 / DECISION GEOGRAPHY</span><span>SCHEMATIC · NO HISTORIC BORDERS</span></div>
-  <h3 id={id+'-heading'}>Watch the choices widen.</h3>
-  <p>Follow six documented turning points. The illuminated connections show <strong>political decisions and consequences</strong>, not armies’ exact marching routes or automatic treaty obligations.</p>
+  <h3 id={id+'-heading'}>Six decisions, June 28 to August 4, 1914</h3>
+  <p>Pick a date to light up the capitals involved. The lines connect <strong>governments that acted on each other</strong>, and they do not trace troop movements.</p>
  </div>
  <div class="lf-dmap-frame">
   <div class="lf-dmap-visual">
@@ -43,7 +43,7 @@ const id='lf-decision-map';
    </svg>
    </div>
    <p class="lf-dmap-swipe">Swipe horizontally to explore the schematic. The dated evidence is available below.</p>
-   <div class="lf-dmap-caption"><span>THE LONG FUSE · DECISIONS, NOT DESTINY</span><span>ORIGINAL INTERPRETIVE SCHEMATIC</span></div>
+   <div class="lf-dmap-caption"><span>THE LONG FUSE · JULY CRISIS 1914</span><span>ORIGINAL INTERPRETIVE SCHEMATIC</span></div>
   </div>
   <div class="lf-dmap-ledger">
    <p class="lf-dmap-ledger-caption">CHOOSE A DATE / WATCH THE CONNECTION</p>
@@ -66,7 +66,7 @@ const id='lf-decision-map';
    </div>
   </div>
  </div>
- <p class="lf-dmap-foot">Historical interpretation: several governments made consequential decisions between June 28 and August 4. This diagram does not show formal alliance terms, precise borders, or troop movements.</p>
+ <p class="lf-dmap-foot">Between June 28 and August 4, 1914, governments in several capitals made the decisions shown here. The diagram does not show borders or troop movements.</p>
  <p data-lf-dmap-status role="status" aria-live="polite" class="sh-sr-only"></p>
 </section>
 <script>

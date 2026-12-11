@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-theodore-roosevelt.html",
-      "bytes": 49582,
-      "sha256": "9c1b292bad7a4c0528494f1504e6dec6eec23ae2db6085fb932b05e3d585c3a1"
+      "bytes": 56837,
+      "sha256": "5e6892ba8988dcea686448f671dafaf3d63c9df46bcae91fddad3c36a4ca88cf"
     },
     {
       "path": "/storyhub/ush9/theodore-roosevelt/assets/anton-ofl.txt",
@@ -106,6 +106,6 @@
       "sha256": "71fc8c459ddd97d6b03730b5284746384df029e92fc7c4c5b2e4fe81048e8540"
     }
   ],
-  "totalBytes": 15520751,
-  "sealedAt": "2026-11-30"
+  "totalBytes": 15528006,
+  "sealedAt": "2026-12-11"
 }

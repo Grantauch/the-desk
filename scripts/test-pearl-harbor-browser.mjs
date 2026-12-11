@@ -55,6 +55,8 @@ async function settledReadingLine(locator, stage) {
 
 async function isolated(options = {}, block = () => false) {
   const ctx = await browser.newContext({ ...options, serviceWorkers: 'block' });
+  // The questions at the end load desk-save.js. Keep its PIN gate open and its saving local for this test.
+  await ctx.addInitScript(() => { window.__deskSaveTest = { gate: false, endpoint: '' }; });
   const remote = [];
   await ctx.route('**/*', (route) => {
     const url = new URL(route.request().url());
@@ -100,7 +102,11 @@ async function desktop() {
     await page.locator('[data-setting="text"]').waitFor();
     assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), 'https://grant-desk.com' + route);
     assert.equal(await page.locator('[data-story-chapter]').count(), 12);
-    assert.equal(await page.locator('textarea, input[name=pin], script[src*="desk-save"]').count(), 0);
+    // Every StoryHub ends with written questions and Turn In.
+    assert.deepEqual(await page.locator('#questions textarea').evaluateAll((fields) => fields.map((field) => field.id)),
+      [1, 2, 3, 4, 5].map((n) => 'pearl-harbor-q' + n));
+    assert.equal(await page.locator('script[src*="desk-save"]').count(), 1);
+    assert.equal(await page.locator('[data-desk-turnin]').count(), 1);
     // Catalog loads the shared site shell. Only requests from the documentary matter here.
     remote.length = 0;
     await page.evaluate(() => document.fonts.ready);
