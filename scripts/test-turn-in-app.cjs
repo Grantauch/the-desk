@@ -980,6 +980,28 @@ test('malformed cursor metadata is bounded or ignored without losing answers', (
   assert.deepEqual(draft.answers, ONE);
 });
 
+test('reading maps and interest ratings are kept with saves and Turn Ins, bounded, and never required', () => {
+  const w = world(), pin = w.pin(PEOPLE.ada);
+  const login = w.post({ action: 'signin', pin, hub: 'h' });
+  const reading = { v: 1, parts: [['Top of page', 12], ['The Bayard Street room', 140]], maxScroll: 88, activeSec: 152 };
+  assert.equal(w.post({ action: 'save', token: login.token, hub: 'h', classPeriod: 'Period 1', answers: ONE, reading, interest: 4 }).ok, true);
+  const saved = JSON.parse(w.rows('Progress')[0].Data);
+  assert.deepEqual(saved.reading, reading);
+  assert.equal(saved.interest, 4);
+  const finish = { action: 'turnin', accountToken: login.token, hub: 'h', classPeriod: 'Period 1', submissionId: 'reading-1', answers: ONE,
+    reading: { v: 1, parts: [['x'.repeat(200), 1e9], [5, 2], 'bad', ['  ', 3]].concat(Array.from({ length: 80 }, (_, i) => ['Part ' + i, 1])), maxScroll: 400, activeSec: -5 },
+    interest: 9 };
+  assert.equal(w.post(finish).ok, true);
+  const data = JSON.parse(w.rows('Turn Ins')[0].Data);
+  assert.equal(data.interest, 0, 'a rating outside 1 to 5 is dropped');
+  assert.equal(data.reading.parts[0][0].length, 60);
+  assert.equal(data.reading.parts[0][1], 36000);
+  assert.ok(data.reading.parts.length <= 60);
+  assert.equal(data.reading.maxScroll, 100);
+  assert.equal(data.reading.activeSec, 0);
+  assert.equal(w.post({ ...finish, submissionId: 'reading-2', reading: 'nonsense', interest: undefined }).ok, true, 'a missing or broken map never blocks Turn In');
+});
+
 test('Turn In accepts the verified account session after refresh and refuses expired, forged or inactive sessions', () => {
   const w = world(), pin = w.pin(PEOPLE.ada);
   const login = w.post({ action: 'signin', pin, hub: 'h' });

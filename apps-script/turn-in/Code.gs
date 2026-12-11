@@ -228,6 +228,7 @@ function saveDraft_(request) {
   const classPeriod = identity ? chooseClass_(identity.classes, request.classPeriod, request.course) : '';
   const record = { hub, answers, revision: Utilities.getUuid(), savedAt: savedAt.toISOString(), autoEligible: Boolean(classPeriod),
     position: cleanPosition_(request.position, answers),
+    reading: cleanReading_(request.reading), interest: cleanInterest_(request.interest),
     classPeriod, title: String(request.title || '').slice(0, 200), page: String(request.page || '').slice(0, 300), ...writerOf_(request) };
   const book = workbook_();
   if (session.test) {
@@ -295,6 +296,7 @@ function turnIn_(request) {
   let turnedInAt = new Date();
   const record = { hub, answers, revision: Utilities.getUuid(), submissionId, savedAt: turnedInAt.toISOString(), turnedIn: true,
     position: cleanPosition_(request.position, answers),
+    reading: cleanReading_(request.reading), interest: cleanInterest_(request.interest),
     finishedAt: turnedInAt.toISOString(), classPeriod, title, page, ...writerOf_(request) };
 
   // Open the sheet before taking the lock so the lock is held only for the write itself.
@@ -1085,6 +1087,28 @@ function cleanPosition_(value, answers) {
   return { key: answer.k, start: Math.min(value.start, answer.a.length), end: Math.min(value.end, answer.a.length),
     direction: ['forward', 'backward', 'none'].includes(value.direction) ? value.direction : 'none',
     scrollTop: Number.isFinite(value.scrollTop) ? Math.max(0, Math.min(Math.round(value.scrollTop), 100000)) : 0 };
+}
+
+/*
+ * Reading map: seconds each headed part of the page was on screen in the
+ * student's tab, how far down the page they got, and total active seconds.
+ * Interest: the student's 1 to 5 answer to "How interesting was this lesson?"
+ * Both are optional and never block a save or a Turn In.
+ */
+function cleanReading_(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value) || !Array.isArray(value.parts)) return null;
+  const secs = (n) => (Number.isFinite(Number(n)) ? Math.max(0, Math.min(Math.round(Number(n)), 36000)) : 0);
+  const parts = value.parts.slice(0, 60)
+    .filter((p) => Array.isArray(p) && p.length === 2 && typeof p[0] === 'string')
+    .map((p) => [p[0].replace(/\s+/g, ' ').trim().slice(0, 60), secs(p[1])])
+    .filter((p) => p[0]);
+  const maxScroll = Number.isFinite(Number(value.maxScroll)) ? Math.max(0, Math.min(Math.round(Number(value.maxScroll)), 100)) : 0;
+  return { v: 1, parts, maxScroll, activeSec: secs(value.activeSec) };
+}
+
+function cleanInterest_(value) {
+  const n = Number(value);
+  return Number.isInteger(n) && n >= 1 && n <= 5 ? n : 0;
 }
 
 function readableAnswers_(answers) {

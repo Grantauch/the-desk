@@ -184,7 +184,7 @@
 
   var state = null;
   function blankState() {
-    return { values: {}, position: null, cloudPositionHash: 'null', updatedAt: 0, lastActive: Date.now(), token: '', firstName: '', classPeriod: '', classes: [], cloudHash: '', cloudAt: '', turnedInHash: '', turnedInAt: '', classroomUrl: '', copiedHash: '', submission: null, everSaved: false, identityKey: '', remoteAt: '', conflict: false, receipt: null, saveError: '', backupHash: '', undoValues: null };
+    return { values: {}, position: null, cloudPositionHash: 'null', updatedAt: 0, lastActive: Date.now(), token: '', firstName: '', classPeriod: '', classes: [], cloudHash: '', cloudAt: '', turnedInHash: '', turnedInAt: '', classroomUrl: '', copiedHash: '', submission: null, interest: 0, everSaved: false, identityKey: '', remoteAt: '', conflict: false, receipt: null, saveError: '', backupHash: '', undoValues: null };
   }
   function persist() { tabDurable = writeJson('sessionStorage', STORE_KEY, state); return tabDurable; }
 
@@ -513,7 +513,7 @@
     if (retryNow !== true && Date.now() < cloudRetryAt) { scheduleCloud(); return Promise.resolve(false); }
     cloudBusy = true;
     var started = generation, owner = state;
-    cloudPromise = post({ writeProtocol: 1, baseRevision: state.remoteAt, action: 'save', token: state.token, hub: hub, course: course, classPeriod: state.classPeriod, title: document.title, page: location.pathname, answers: list, position: position }).then(function (result) {
+    cloudPromise = post({ writeProtocol: 1, baseRevision: state.remoteAt, action: 'save', token: state.token, hub: hub, course: course, classPeriod: state.classPeriod, title: document.title, page: location.pathname, answers: list, position: position, reading: rdPayload(), interest: state.interest || 0 }).then(function (result) {
       cloudBusy = false;
       if (started !== generation || state !== owner) return false;
       if (result && result.code === 'conflict') {
@@ -562,6 +562,69 @@
     // Unacknowledged unload writes can race newer work. Save through the
     // acknowledged queue while visible; keep the tab/backup warning on exit.
     if (state) { persist(); saveCloud(); }
+  }
+
+  /* ------------------------------------------------------------ reading -- */
+
+  // Reading map: which part of the page was on screen, and for how long, in
+  // this tab. Parts are named by the page's own h2 and h3 headings. Time counts
+  // only while the tab is in front and the student touched the page in the last
+  // minute. It rides along with account saves and Turn In to the teacher's
+  // private sheet, so the teacher can see where a class slows down or skims.
+  var RD_KEY = 'desk-save:reading:v1:' + hub;
+  var RD_TICK_MS = testHooks && testHooks.readingTickMs || 2000;
+  var RD_IDLE_MS = 60000;
+  var RD_MAX_PARTS = 60;
+  var rd = null;
+  var rdTouched = Date.now();
+  var rdTicks = 0;
+
+  function rdBlank() { return { v: 1, parts: {}, order: [], max: 0, active: 0 }; }
+  function rdReset() { rd = rdBlank(); rdStore(); }
+  function rdStore() { try { sessionStorage.setItem(RD_KEY, JSON.stringify(rd)); } catch (e) { /* tab copy only */ } }
+  function rdLoad() {
+    var saved = readJson('sessionStorage', RD_KEY);
+    rd = saved && saved.v === 1 && saved.parts && Array.isArray(saved.order) ? saved : rdBlank();
+  }
+  function rdPart() {
+    var line = window.innerHeight * 0.4, current = '';
+    var heads = document.querySelectorAll('h2, h3');
+    for (var i = 0; i < heads.length; i++) {
+      var h = heads[i];
+      if (h.closest('[data-desk-skip]') || !h.getClientRects().length) continue;
+      var name = (h.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+      if (!name) continue;
+      if (h.getBoundingClientRect().top <= line) current = name;
+    }
+    return current || 'Top of page';
+  }
+  function rdTick() {
+    if (!rd || document.visibilityState !== 'visible' || Date.now() - rdTouched > RD_IDLE_MS) return;
+    if (typeof document.hasFocus === 'function' && !document.hasFocus()) return;
+    var name = rdPart(), secs = Math.round(RD_TICK_MS / 1000) || 1;
+    if (!Object.prototype.hasOwnProperty.call(rd.parts, name)) {
+      if (rd.order.length >= RD_MAX_PARTS) return;
+      rd.parts[name] = 0;
+      rd.order.push(name);
+    }
+    rd.parts[name] += secs;
+    rd.active += secs;
+    var doc = document.documentElement, height = Math.max(doc.scrollHeight, 1);
+    rd.max = Math.max(rd.max, Math.min(100, Math.round((window.scrollY + window.innerHeight) / height * 100)));
+    if (++rdTicks % 5 === 0) rdStore();
+  }
+  function rdPayload() {
+    if (!rd) return null;
+    return { v: 1, parts: rd.order.map(function (name) { return [name, rd.parts[name]]; }), maxScroll: rd.max, activeSec: rd.active };
+  }
+  function rdStart() {
+    rdLoad();
+    ['scroll', 'keydown', 'pointerdown', 'pointermove', 'wheel', 'touchstart'].forEach(function (type) {
+      window.addEventListener(type, function () { rdTouched = Date.now(); }, { passive: true, capture: true });
+    });
+    window.addEventListener('pagehide', rdStore);
+    window.addEventListener('desk-save:reset', rdReset);
+    setInterval(rdTick, RD_TICK_MS);
   }
 
   /* ----------------------------------------------------------- timeline -- */
@@ -957,7 +1020,9 @@
       submissionId: state.submission.id,
       answers: list,
       position: state.position,
-      timeline: tlPayload()
+      timeline: tlPayload(),
+      reading: rdPayload(),
+      interest: state.interest || 0
     }, { attempts: 3, timeoutMs: 40000 }).then(function (result) {
       if (owner !== state || started !== generation) return { ok: false, message: 'The account changed. Load My Work to check the result.' };
       if (result && result.code === 'signed_out') {
@@ -1091,6 +1156,12 @@
     '.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--ds-line)}',
     '.tools button{font-size:.9rem;padding:9px 12px}',
     '.help{margin:14px 0 0;font-size:.85rem}',
+    '.interest{margin:12px 0 0;padding:0;border:none}',
+    '.interest legend{padding:0;margin:0 0 6px;font-size:.9rem;font-weight:600}',
+    '.interest .rate{display:flex;gap:6px;flex-wrap:wrap}',
+    '.interest .rate button{min-width:44px;min-height:40px;padding:4px 10px;font-weight:700}',
+    '.interest .rate button[aria-pressed="true"]{background:var(--ds-fg);color:var(--ds-bg);border-color:var(--ds-fg)}',
+    '.interest .ends{display:flex;justify-content:space-between;max-width:260px;margin:4px 0 0;font-size:.75rem;opacity:.8}',
     '.work-strip{max-width:640px;margin:24px auto 32px;font-size:.9rem}',
     '.work-strip .sub{margin-bottom:6px}',
     '.work-strip .help{margin:6px 0;font-size:.82rem}',
@@ -1217,13 +1288,34 @@
     copyBtn.hidden = compactUi;
     if (cloudOn) { actions.appendChild(pinLabel); actions.appendChild(turnBtn); }
     actions.appendChild(copyBtn);
+    var interest = make('fieldset', { class: 'interest' });
+    interest.appendChild(make('legend', {}, 'How interesting was this lesson?'));
+    var rate = make('div', { class: 'rate' });
+    [1, 2, 3, 4, 5].forEach(function (n) {
+      var b = make('button', { type: 'button', 'aria-pressed': String(state.interest === n), 'aria-label': n + ' out of 5' }, String(n));
+      b.addEventListener('click', function () {
+        state.interest = n;
+        persist();
+        Array.prototype.forEach.call(rate.children, function (other) { other.setAttribute('aria-pressed', String(other === b)); });
+      });
+      rate.appendChild(b);
+    });
+    interest.appendChild(rate);
+    var ends = make('p', { class: 'ends' });
+    ends.appendChild(make('span', {}, 'Not at all'));
+    ends.appendChild(make('span', {}, 'Very'));
+    interest.appendChild(ends);
+    interest.hidden = !cloudOn;
+    window.addEventListener('desk-save:reset', function () {
+      Array.prototype.forEach.call(rate.children, function (b) { b.setAttribute('aria-pressed', 'false'); });
+    });
     var status = make('p', { class: 'status', id: 'ds-status', role: 'status', 'aria-live': 'polite' });
     var handoff = make('div', { class: 'handoff', hidden: '' });
     var handoffNote = make('p', { id: 'ds-classroom-note' }, (LP ? 'Your teacher can see your finished work.' : 'Your finished work is saved on the desk.') + ' If your teacher assigned this in Google Classroom, open that assignment and choose Turn In or Mark as done there.');
     var classroomLink = make('a', { href: 'https://classroom.google.com/', target: '_blank', rel: 'noopener noreferrer', referrerpolicy: 'no-referrer', 'aria-describedby': 'ds-classroom-note' }, 'Open Google Classroom');
     handoff.appendChild(handoffNote);
     handoff.appendChild(classroomLink);
-    [closeBtn, title, sub, classes, actions, status, handoff].forEach(function (n) { panel.appendChild(n); });
+    [closeBtn, title, sub, classes, interest, actions, status, handoff].forEach(function (n) { panel.appendChild(n); });
     panelHost.root.appendChild(panel);
 
     var slot = document.querySelector('[data-desk-turnin]');
@@ -2013,6 +2105,7 @@
     if (savedTl && savedTl.v === 1 && savedTl.t0 && savedTl.f && savedTl.bases) { tl = savedTl; tl.away = tl.away || []; tl.marks = tl.marks || []; tlSync('r'); }
     else tlReset();
     window.addEventListener('desk-save:reset', tlReset);
+    rdStart();
     buildUi();
     // Refreshing during the one-minute wait must restart the pending account save.
     if (state.token && pendingCloud()) scheduleCloud();
