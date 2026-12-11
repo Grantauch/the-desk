@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-TURNAROUND",
+  "title": "nobody turn me around",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a movement field office: mimeographed leaflets, typed police reports, court filings and freedom songs, told by the people who walked, sat and stood in line"
+    ],
+    "paletteIntent": "mimeograph paper cream and stencil ink black, a rust red borrowed from registrar stamps for arrests and refusals, Montgomery bus green for controls and progress, and a mustard yellow for captions",
+    "typographyIntent": "a heavy poster grotesque for headlines like a mass meeting handbill, a worn typewriter face for every leaflet, report, slug and the test form, and a book serif for the narrative",
+    "textureLanguage": [
+      "stencil ink that spreads into paper fibers with pressure bands and missed letters",
+      "dashed rule boxes like a hand cut stencil",
+      "documents shown as flat scans on the paper ground, photographs on white plates"
+    ],
+    "shapeLanguage": "numbered tracks like an album sleeve, square keys with a hard offset shadow, a top down bus plan, square dots for people and votes, long bars for registration",
+    "motionGrammar": [
+      "printing: the hero leaflet and the test sheet roll off a mimeograph drum from top to bottom",
+      "moving the line: the driver's line slides back on the bus plan",
+      "refusal: a stamp lands on the test when it is handed in"
+    ],
+    "interactionSignature": [
+      "count the students in integrated schools",
+      "ride the Cleveland Avenue bus stop by stop",
+      "sort the votes by party and by region",
+      "take the literacy test",
+      "compare registration before and after"
+    ],
+    "densityRhythm": "Ten tracks, each a reading block with a primary quotation or document, most with an instrument and a liner note question, then terms and a closing judgment.",
+    "archivalBehavior": "Every quotation names its speaker, place and date. Every picture credits its collection and catalog number. The literacy test and the bus are labeled as re-creations.",
+    "endingLanguage": "The student judges whether courts, national leaders or ordinary people mattered most in winning the vote, and shows how that power needed another."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Jo Ann Robinson's mimeographed boycott leaflets, the cream and black of the Montgomery police report and court filings, the green seats of Bus No. 2857 and the red ink of registrar stamps",
+    "edgeTreatment": "Hard black rules above every track slug, offset shadow boxes for instruments, dashed stencil borders for rules and leaflets",
+    "controlLanguage": "Square keys with a hard black offset shadow that turn bus green when chosen, and typewriter buttons on the test form",
+    "spacingLanguage": "Each section is a numbered track with a song title slug and a date, like an album of the movement",
+    "transitionLanguage": "Natural scrolling. The leaflet and test sheet print once from a mimeograph drum through HTML in canvas, and every other change is driven by the instruments."
+  }
+}
