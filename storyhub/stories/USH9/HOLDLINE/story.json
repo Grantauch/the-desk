@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HOLDLINE",
+  "course": "USH9",
+  "lessonCode": "HOLDLINE",
+  "title": "hold the line",
+  "audience": "students",
+  "narrativeQuestion": "From 1950 to 1962 the United States tried to contain communism around the world. Where did it hold the line, what did that cost, and how close did it come to nuclear war?",
+  "standards": [
+    "MI USHG 8.1.2 Cold War foreign policy and containment"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "Hold the line",
+      "claim": "From 1950 to 1962 the United States tried to hold a line around the communist world, and the line was tested in Korea, Berlin, secret operations and finally Cuba.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "nsc68",
+      "title": "The paper that changed the budget",
+      "claim": "NSC-68 turned Kennan's containment into a worldwide military buildup, and the Korean War made Congress pay for it.",
+      "namedPeople": [
+        {
+          "name": "George Kennan",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Paul Nitze",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dean Acheson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "korea",
+      "title": "The war that tested it",
+      "claim": "Korea moved from containment to an attempt to unite the country, drew China in, and ended near the 38th parallel.",
+      "namedPeople": [
+        {
+          "name": "Kim Il Sung",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Syngman Rhee",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joseph Stalin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Mao Zedong",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Douglas MacArthur",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02",
+        "A03",
+        "A04",
+        "A07"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "general",
+      "title": "The general and the president",
+      "claim": "Truman fired MacArthur to keep the war limited and to keep civilians in command of the military.",
+      "namedPeople": [
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Douglas MacArthur",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Omar Bradley",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joseph Martin",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "arms",
+      "title": "The arms race",
+      "claim": "Both countries built far more nuclear weapons than they could use, and Americans were taught to live with the danger.",
+      "namedPeople": [
+        {
+          "name": "John Foster Dulles",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dwight Eisenhower",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A18"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "detroit",
+      "title": "The ring around Detroit",
+      "claim": "The Cold War came to Michigan as Nike missile batteries ringing Detroit against Soviet bombers.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A09",
+        "A10"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "covert",
+      "title": "Shadows",
+      "claim": "Eisenhower used the CIA to remove governments in Iran and Guatemala, cheap victories with long costs.",
+      "namedPeople": [
+        {
+          "name": "Mohammad Mossadegh",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Mohammad Reza Pahlavi",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Jacobo Árbenz",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dwight Eisenhower",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "ninety",
+      "title": "Ninety miles",
+      "claim": "Castro's revolution put a Soviet ally ninety miles from Florida, and the Bay of Pigs and Operation Mongoose pushed him closer to Moscow.",
+      "namedPeople": [
+        {
+          "name": "Fidel Castro",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "wall",
+      "title": "The wall",
+      "claim": "The Berlin Wall stopped the flight of East Germans and became the symbol of a divided world.",
+      "namedPeople": [
+        {
+          "name": "Nikita Khrushchev",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Walter Ulbricht",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Peter Fechter",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "photos",
+      "title": "The photographs",
+      "claim": "Reconnaissance photographs proved the missiles were in Cuba, and the rings showed that most of the country, Detroit included, was in range.",
+      "namedPeople": [
+        {
+          "name": "Richard Heyser",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A15",
+        "A16",
+        "A17"
+      ],
+      "interactionIds": [
+        "I05",
+        "I06",
+        "I07"
+      ]
+    },
+    {
+      "id": "days",
+      "title": "Thirteen days",
+      "claim": "Kennedy chose a quarantine and a secret trade, and the crisis ended while dangers nobody in the room knew about remained.",
+      "namedPeople": [
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Robert Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "McGeorge Bundy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dean Rusk",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Nikita Khrushchev",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Rudolf Anderson Jr.",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Anatoly Dobrynin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Vasily Arkhipov",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I08",
+        "I09"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Did the line hold?",
+      "claim": "The student judges whether containment worked and what it cost.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Truman's quotation in Track 02 is from his statement of June 27, 1950. An unverified line was replaced.",
+    "A widely repeated Gallup figure for MacArthur's support after his firing could not be traced to a primary source and is not used. Truman's 22 percent approval in February 1952 is Gallup's.",
+    "Defense outlays are from OMB Historical Table 3.1. The share of national output (about 5 percent to about 14 percent) follows the Office of the Historian.",
+    "Warhead counts are from the Federation of American Scientists estimates as published by Our World in Data. Each square is 100 warheads, rounded up.",
+    "Range rings use the October 18, 1962 Joint Evaluation figures: 1,020 nautical miles for the medium range missiles and 2,200 for the intermediate range missiles, drawn on an azimuthal equidistant map centered on western Cuba so distances from the sites are true. City distances are great circle distances.",
+    "The intermediate range missiles never reached Cuba; their ships turned back at the quarantine. The hub says so wherever those rings appear.",
+    "Korean front lines are simplified from U.S. Army campaign maps and say so.",
+    "The B-59 story rests on later accounts by crew members, and the hub says so. Soviet troop and tactical weapon numbers are from the 1992 Havana conference and later Russian sources; the CIA estimate at the time is given for contrast.",
+    "Nike details in Track 05 are kept to what the HAER documentation supports; the conversion date and closing years are stated generally."
+  ]
+}

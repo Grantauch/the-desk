@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-DOUBLE",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "few",
+      "type": "job-sort",
+      "teaches": "Which government held which jobs in 1791",
+      "studentAction": "Chooses State or Nation for ten tasks",
+      "feedback": "Each card turns green or red and explains who held the job; a total appears",
+      "staticFallback": "All explanations are plain text revealed per card",
+      "identityFit": "Bank note keys, seals and coins native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "nullify",
+      "type": "who-said-it",
+      "teaches": "Matching federalism arguments to Jefferson, Marshall, Jackson and Calhoun",
+      "studentAction": "Chooses a speaker for six quotations",
+      "feedback": "Each line turns green or red and names the source and date; a summary notes Jackson on both sides",
+      "staticFallback": "All explanations are plain text revealed per line",
+      "identityFit": "Bank note keys, seals and coins native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "north",
+      "type": "switch-sides",
+      "teaches": "That the same states' rights argument was used for slavery in the 1830s and against it in the 1850s",
+      "studentAction": "Switches between the 1830s and the 1850s",
+      "feedback": "Two cards show who argued for states' rights and who wanted national power, with a readout",
+      "staticFallback": "Both views are plain HTML",
+      "identityFit": "Bank note keys, seals and coins native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "tug",
+      "type": "federalism-tug",
+      "teaches": "How eight responsibilities moved between the states and the nation from 1791 to 1877",
+      "studentAction": "Chooses one of seven years",
+      "feedback": "Coins slide between state, shared and national lanes with a reason each; with HTML-in-canvas the ledger sheet stretches toward the stronger side with seals and a cord at the seam",
+      "staticFallback": "Where HTML-in-canvas is missing, or with #flat, the coins still move and a balance beam below the sheet shows the tilt; with reduced motion the sheet settles at once",
+      "identityFit": "Bank note keys, seals and coins native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "few",
+      "type": "engraved-notes",
+      "teaches": "Close reading of primary sources as engraved public documents",
+      "studentAction": "Scrolls each note into view",
+      "feedback": "HTML-in-canvas reveals the real text through thickening guilloche plate lines and turns a rosette into the corner",
+      "staticFallback": "Where HTML-in-canvas is missing, each note is plain HTML on fine-lined paper; with reduced motion it appears finished",
+      "identityFit": "Bank note keys, seals and coins native to this hub",
+      "status": "implemented"
+    }
+  ]
+}

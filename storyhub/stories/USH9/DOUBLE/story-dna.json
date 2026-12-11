@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-DOUBLE",
+  "title": "double security",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "an engraver's bench at the bank note company: every founding claim about power is cut into a plate and printed like money, because who printed the money was itself a fight over federalism"
+    ],
+    "paletteIntent": "pale bank note paper, engraving black, greenback green for the nation, state bank brown red for the states, a little brass gold for what was shared",
+    "typographyIntent": "engraved Roman capitals for headings and seals, a nineteenth century Didone for reading text, a plain mono for serial numbers and labels",
+    "textureLanguage": [
+      "fine crossed guilloche lines on every note",
+      "double borders with an inset rule",
+      "serial numbers in red",
+      "rosettes in the corners of notes"
+    ],
+    "shapeLanguage": "rectangular notes with double borders, round seals and coins, a long ledger sheet split down the middle",
+    "motionGrammar": [
+      "engrave: each note's text appears through wavy plate lines that thicken until the note is solid, and a rosette turns into its corner",
+      "tug: the ledger sheet is pulled toward the government that holds more jobs, the losing half squeezes and creases, and a cord at the seam snaps taut"
+    ],
+    "interactionSignature": [
+      "sort the jobs of 1791",
+      "name the speaker",
+      "switch sides between the 1830s and 1850s",
+      "pull the ledger year by year"
+    ],
+    "densityRhythm": "Eight numbered notes, each a reading block with an engraved primary source, several with an instrument and a written note, then the tug, terms and a final argument.",
+    "archivalBehavior": "Every engraved note names its author and date. Every picture names its Library of Congress number and the later photographs give their dates. Simplified judgments on the tug carry their reasons.",
+    "endingLanguage": "The student pulls the ledger from 1791 to 1877, sees the line swing to the nation and partly back, and argues how a changing political society moved it."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The greens and blacks of Civil War greenbacks and the browns of state bank notes and steel engravings in the Library of Congress prints",
+    "edgeTreatment": "Double borders with an inset rule on notes, a dashed inner rule on instruments, a round seal on every written note",
+    "controlLanguage": "Small rectangular keys with a green rule that fill with green when chosen, like the face of a note",
+    "spacingLanguage": "Each section is a numbered note with a mono slug naming its years and subject",
+    "transitionLanguage": "Natural scrolling; engraving and pulling happen inside the notes and the ledger, nothing moves the page"
+  }
+}

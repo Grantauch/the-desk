@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HOLDLINE",
+  "title": "hold the line",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a Cold War radar room and photo interpretation lab: phosphor scopes, grease pencil on film, and decisions made in the dark"
+    ],
+    "paletteIntent": "a near black phosphor green ground, radar green for live signals, grease pencil yellow for markers and controls, alert red for attacks, missiles and DEFCON, a cool blue for the West, and manila for the field reports students write",
+    "typographyIntent": "an extra condensed military stencil style headline, a monospace for every readout, label and date, and a book serif for the narrative",
+    "textureLanguage": [
+      "faint scanlines across the whole ground",
+      "radar rings and bearing ticks behind the title",
+      "reconnaissance film on a backlit light table",
+      "manila field report cards with a rubber stamp"
+    ],
+    "shapeLanguage": "circles of range and sweep (the scope, the loupe, the range rings) against straight front lines and the hard edge of the wall",
+    "motionGrammar": [
+      "sweep: the title is lit by a turning radar beam and fades like phosphor",
+      "redraw: front lines draw themselves along the map",
+      "degrade: the console loses signal as the alert level rises and clears when the crisis ends"
+    ],
+    "interactionSignature": [
+      "move the front line",
+      "count the warheads",
+      "weigh the short run against the long run",
+      "read the film through a loupe",
+      "draw the range rings",
+      "advise the ExComm"
+    ],
+    "densityRhythm": "Ten numbered tracks, each with a dateline slug, a primary quotation and photographs, most with an instrument and a field report, then a list of terms and a closing judgment.",
+    "archivalBehavior": "Every quotation carries its speaker and date. Photographs credit their collection and catalog number. Maps say how they were drawn and what is simplified.",
+    "endingLanguage": "The student decides whether the line held and what holding it cost, using Korea, Berlin, the covert operations and Cuba."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The green of radar phosphor, the yellow grease pencil and red marking of the interpreters' briefing boards, and the cream of the manila folders their reports went into",
+    "edgeTreatment": "Thin phosphor rules, dark framed plates, and the backlit white border of the light table",
+    "controlLanguage": "Square monospace keys that light up phosphor green when chosen, red hotspot rings on the film, and console option cards",
+    "spacingLanguage": "Each section is a numbered track with a slug naming its place, years and classification",
+    "transitionLanguage": "Natural scrolling. The radar turns, front lines redraw, and the console signal changes with the days, and everything stays still with reduced motion"
+  }
+}
