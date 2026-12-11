@@ -5,49 +5,49 @@
   const all = (selector, root=document) => [...root.querySelectorAll(selector)];
   const data = {
     compare: {
-      1992:{type:'THE EXPECTATION',year:'1992',name:'THE DREAM TEAM',body:'Michael Jordan, Magic Johnson, Larry Bird and their teammates made NBA superstars the new face of Olympic basketball.',medal:'GOLD MEDAL',record:'8',losses:'0',note:'No losses. The aura of invincibility was born.'},
-      2004:{type:'THE REALITY CHECK',year:'2004',name:'THE ATHENS TEAM',body:'Even with Allen Iverson, Tim Duncan, and young LeBron James, the Americans could not repeat the earlier dominance.',medal:'BRONZE MEDAL',record:'5',losses:'3',note:'Losses to Puerto Rico, Lithuania, and Argentina. The gold-medal streak ends.'}
+      1992:{type:'THE EXPECTATION',year:'1992',name:'THE DREAM TEAM',body:'Michael Jordan, Magic Johnson, Larry Bird and their teammates made NBA superstars the new face of Olympic basketball.',medal:'GOLD MEDAL',record:'8',losses:'0',note:'No opponent finished within 30 points of the Dream Team.'},
+      2004:{type:'THE RESULT',year:'2004',name:'THE ATHENS TEAM',body:'Allen Iverson, Tim Duncan and a 19 year old LeBron James were on the roster, and the Americans still lost three games.',medal:'BRONZE MEDAL',record:'5',losses:'3',note:'Before Athens, U.S. teams with NBA players had won all 24 of their Olympic games.'}
     },
     players:[
-      {n:10,name:'KOBE\nBRYANT',role:'THE STANDARD SETTER',summary:'He was already a legend for scoring. In this team, one of his loudest messages came through defense.',skill:'Defensive intensity',fact:'At the 2007 FIBA Americas event, Bryant volunteered to guard Brazil’s Leandro Barbosa, the tournament’s leading scorer. Barbosa was held to four points in that game.',short:'KOBE'},
-      {n:6,name:'LEBRON\nJAMES',role:'THE CONNECTOR',summary:'A superstar who could score, rebound, defend, and create shots for everyone else.',skill:'All-around play',fact:'James was one of four players returning from the 2004 Athens team, bringing firsthand experience of what the bronze-medal finish felt like.',short:'LEBRON'},
-      {n:9,name:'DWYANE\nWADE',role:'THE SIXTH MAN',summary:'Explosive off the bench, he became the team’s leading scorer in Beijing.',skill:'Bench scoring',fact:'Wade averaged 16.0 points per game and scored a game-high 27 in the gold-medal final against Spain—even though he did not start.',short:'WADE'},
-      {n:15,name:'CARMELO\nANTHONY',role:'THE SCORING THREAT',summary:'An elite offensive talent who could attack mismatches and stretch opposing defenses.',skill:'Versatile scoring',fact:'Like James and Wade, Anthony was returning after playing on the disappointing 2004 team.',short:'MELO'},
-      {n:13,name:'CHRIS\nPAUL',role:'THE TEMPO KEEPER',summary:'A high-energy point guard who pushed the pace, pressured ballhandlers, and found teammates.',skill:'Playmaking',fact:'Paul was part of the 2006 team that lost to Greece, giving him a second chance to finish the international journey differently.',short:'PAUL'},
-      {n:5,name:'JASON\nKIDD',role:'THE VETERAN',summary:'The experienced point guard who brought composure and a previous Olympic gold medal.',skill:'Leadership',fact:'Kidd had won gold at the 2000 Sydney Olympics. He was the only 2008 roster member who already had an Olympic gold medal.',short:'KIDD'},
-      {n:11,name:'DWIGHT\nHOWARD',role:'THE PAINT ANCHOR',summary:'Youth, size, rebounding, and rim pressure made him a different kind of threat.',skill:'Interior presence',fact:'Howard was the youngest member of the 2008 roster and was a starting center for the Olympic team.',short:'HOWARD'},
-      {n:12,name:'CHRIS\nBOSH',role:'THE MOBILE BIG',summary:'A quick, versatile frontcourt option who could help match up with skilled international big men.',skill:'Frontcourt versatility',fact:'Bosh had been on the 2006 national team and joined the Beijing group with experience against international opponents.',short:'BOSH'},
-      {n:7,name:'DERON\nWILLIAMS',role:'THE OTHER FLOOR GENERAL',summary:'Another top point guard whose ability to run the offense gave the team depth.',skill:'Guard depth',fact:'Williams helped the U.S. win the 2007 FIBA Americas Championship before earning an Olympic roster spot.',short:'D-WILL'},
-      {n:8,name:'MICHAEL\nREDD',role:'THE OUTSIDE SHOT',summary:'A specialist whose shooting threatened defenses even on a roster loaded with slashers.',skill:'Three-point shooting',fact:'Redd was one of the roster’s proven perimeter shooters, a reminder that complementary skills matter as much as star names.',short:'REDD'},
-      {n:14,name:'TAYSHAUN\nPRINCE',role:'THE WING DEFENDER',summary:'Length and defense made him a useful counterweight to the roster’s offensive firepower.',skill:'Versatile defense',fact:'Prince had helped Team USA qualify through the 2007 FIBA Americas Championship.',short:'PRINCE'},
-      {n:4,name:'CARLOS\nBOOZER',role:'THE PHYSICAL PRESENCE',summary:'A strong interior player who provided rebounding and experienced frontcourt depth.',skill:'Physical depth',fact:'Boozer was another returning player from the 2004 Olympic team, bringing direct knowledge of the earlier disappointment.',short:'BOOZER'}
+      {n:10,name:'KOBE\nBRYANT',role:'THE STANDARD SETTER',summary:'He won the NBA scoring title in 2006 and 2007. On this team, his biggest contribution came on defense.',skill:'Defensive intensity',fact:'At the 2007 FIBA Americas event, Bryant volunteered to guard Brazil’s Leandro Barbosa, the tournament’s leading scorer. Barbosa was held to four points in that game.',short:'KOBE'},
+      {n:6,name:'LEBRON\nJAMES',role:'THE CONNECTOR',summary:'He could score, rebound, defend and set up teammates, and he was 23 years old in Beijing.',skill:'All-around play',fact:'James was one of four players back from the 2004 bronze medal team, along with Wade, Anthony and Boozer.',short:'LEBRON'},
+      {n:9,name:'DWYANE\nWADE',role:'THE SIXTH MAN',summary:'Explosive off the bench, he became the team’s leading scorer in Beijing.',skill:'Bench scoring',fact:'Wade averaged 16.0 points per game and scored a game-high 27 in the gold medal final against Spain, even though he did not start.',short:'WADE'},
+      {n:15,name:'CARMELO\nANTHONY',role:'THE SCORING THREAT',summary:'He could score inside and outside and took advantage of smaller defenders.',skill:'Versatile scoring',fact:'Like James and Wade, Anthony was returning after playing on the disappointing 2004 team.',short:'MELO'},
+      {n:13,name:'CHRIS\nPAUL',role:'THE TEMPO KEEPER',summary:'The point guard pushed the pace and pressured opposing ball handlers.',skill:'Playmaking',fact:'Paul was part of the 2006 team that lost to Greece, so Beijing was his second chance at a major international title.',short:'PAUL'},
+      {n:5,name:'JASON\nKIDD',role:'THE VETERAN',summary:'At 35, he was the oldest player on the team and its starting point guard.',skill:'Leadership',fact:'Kidd had won gold at the 2000 Sydney Olympics. He was the only 2008 roster member who already had an Olympic gold medal.',short:'KIDD'},
+      {n:11,name:'DWIGHT\nHOWARD',role:'THE PAINT ANCHOR',summary:'At 22, he gave the team size, rebounding and shot blocking near the rim.',skill:'Interior presence',fact:'Howard was the youngest member of the 2008 roster and was a starting center for the Olympic team.',short:'HOWARD'},
+      {n:12,name:'CHRIS\nBOSH',role:'THE MOBILE BIG',summary:'He was quick enough to guard skilled international big men away from the basket.',skill:'Frontcourt versatility',fact:'Bosh had been on the 2006 national team and joined the Beijing group with experience against international opponents.',short:'BOSH'},
+      {n:7,name:'DERON\nWILLIAMS',role:'THE OTHER FLOOR GENERAL',summary:'He gave the team a third point guard behind Kidd and Paul.',skill:'Guard depth',fact:'Williams helped the U.S. win the 2007 FIBA Americas Championship before earning an Olympic roster spot.',short:'D-WILL'},
+      {n:8,name:'MICHAEL\nREDD',role:'THE OUTSIDE SHOT',summary:'He was a shooting specialist on a roster built mostly around players who attacked the basket.',skill:'Three-point shooting',fact:'Redd was one of the roster’s proven perimeter shooters and gave Krzyzewski a player who could spread the floor.',short:'REDD'},
+      {n:14,name:'TAYSHAUN\nPRINCE',role:'THE WING DEFENDER',summary:'His long arms and defense balanced a roster full of scorers.',skill:'Versatile defense',fact:'Prince had helped Team USA qualify through the 2007 FIBA Americas Championship.',short:'PRINCE'},
+      {n:4,name:'CARLOS\nBOOZER',role:'THE PHYSICAL PRESENCE',summary:'He gave the team rebounding and strength near the basket.',skill:'Physical depth',fact:'Boozer was another returning player from the 2004 Olympic team, bringing direct knowledge of the earlier disappointment.',short:'BOOZER'}
     ],
     games:[
-      {opp:'CHINA',usa:101,them:70,stage:'GROUP PLAY · AUG 10',note:'China had Yao Ming and the energy of a home crowd. The U.S. set the pace and won its opener by 31.'},
-      {opp:'ANGOLA',usa:97,them:76,stage:'GROUP PLAY · AUG 12',note:'The Americans took care of business, but the 21-point margin was their smallest before the final.'},
-      {opp:'GREECE',usa:92,them:69,stage:'GROUP PLAY · AUG 14',note:'The opponent that had ended USA’s 2006 world-title hopes was back. This time the Americans won by 23.'},
-      {opp:'SPAIN',usa:119,them:82,stage:'GROUP PLAY · AUG 16',note:'A 37-point win against the reigning world champions. But this was not the last time these teams would meet.'},
-      {opp:'GERMANY',usa:106,them:57,stage:'GROUP PLAY · AUG 18',note:'A 49-point victory closes the group stage. Dwight Howard scores 22 points in this matchup.'},
-      {opp:'AUSTRALIA',usa:116,them:85,stage:'QUARTERFINAL · AUG 20',note:'The knockout stage begins. An impressive 31-point victory sends Team USA into the final four.'},
-      {opp:'ARGENTINA',usa:101,them:81,stage:'SEMIFINAL · AUG 22',note:'A rematch with the country that had eliminated the U.S. in 2004. This time Team USA advances by 20.'},
-      {opp:'SPAIN',usa:118,them:107,stage:'GOLD MEDAL GAME · AUG 24',note:'The same opponent from eight days earlier, a radically different game. Spain keeps it close; Team USA holds on for gold.'}
+      {opp:'CHINA',usa:101,them:70,stage:'GROUP PLAY · AUG 10',note:'China had Yao Ming and a home crowd in Beijing. The U.S. set the pace and won its opener by 31.'},
+      {opp:'ANGOLA',usa:97,them:76,stage:'GROUP PLAY · AUG 12',note:'The 21 point win over Angola was the closest U.S. game before the final.'},
+      {opp:'GREECE',usa:92,them:69,stage:'GROUP PLAY · AUG 14',note:'Greece had knocked the U.S. out of the 2006 World Championship. This time the Americans won by 23.'},
+      {opp:'SPAIN',usa:119,them:82,stage:'GROUP PLAY · AUG 16',note:'The U.S. beat the reigning world champions by 37. The two teams would meet again in the final eight days later.'},
+      {opp:'GERMANY',usa:106,them:57,stage:'GROUP PLAY · AUG 18',note:'A 49 point win over Dirk Nowitzki’s Germany closes the group stage. Dwight Howard scores 22 points.'},
+      {opp:'AUSTRALIA',usa:116,them:85,stage:'QUARTERFINAL · AUG 20',note:'In the first knockout game, a 31 point win over Australia sends Team USA to the semifinals.'},
+      {opp:'ARGENTINA',usa:101,them:81,stage:'SEMIFINAL · AUG 22',note:'Argentina had eliminated the U.S. in the 2004 semifinal. This time Team USA advances by 20.'},
+      {opp:'SPAIN',usa:118,them:107,stage:'GOLD MEDAL GAME · AUG 24',note:'Spain, beaten by 37 eight days earlier, stays close into the last three minutes before Team USA wins gold.'}
     ],
     moments:[
       {usa:0,esp:0,label:'TIPOFF / AUGUST 24',body:'The gold-medal game begins. Tap through the verified scoring checkpoints below.'},
-      {usa:38,esp:31,label:'END OF THE FIRST QUARTER',body:'It is already a shootout. USA scores 38, but Spain answers with 31. No one is running away with this.'},
+      {usa:38,esp:31,label:'END OF THE FIRST QUARTER',body:'USA leads 38 to 31 after one quarter. The two teams have scored 69 points in the first ten minutes.'},
       {usa:69,esp:61,label:'HALFTIME',body:'The Americans lead by eight at halftime. Spain has put 61 points on the board in just two quarters.'},
       {usa:91,esp:82,label:'END OF THE THIRD QUARTER',body:'The U.S. carries a nine-point lead into the fourth. Spain is still close enough to threaten.'},
-      {usa:104,esp:99,label:'LATE FOURTH / 3:10 REMAINING',body:'Spain has cut the margin to five. With the game alive, the ball is in Kobe Bryant’s hands.'},
+      {usa:104,esp:99,label:'LATE FOURTH / 3:10 REMAINING',body:'Spain has cut the lead to five with just over three minutes left. The ball goes to Kobe Bryant.'},
       {usa:108,esp:99,label:'KOBE / FOUR-POINT PLAY',body:'Bryant makes a three while fouled by Rudy Fernández, then converts the free throw. A five-point cushion becomes nine.'},
-      {usa:118,esp:107,label:'FINAL / GOLD MEDAL',body:'The U.S. wins 118–107. The margin is 11—not the 37-point rout of the group-stage meeting. Spain had made the Americans earn it.'}
+      {usa:118,esp:107,label:'FINAL / GOLD MEDAL',body:'The U.S. wins 118–107. The margin is 11 points, 26 fewer than in the group stage meeting.'}
     ],
     spain:[
-      {tag:'THE INTERIOR THREAT',title:'PAU GASOL',body:'Spain had an elite NBA big man in the paint. Gasol scored 21 points in the final, demanding attention around the basket.'},
+      {tag:'THE INTERIOR THREAT',title:'PAU GASOL',body:'Gasol was the MVP of the 2006 World Championship, even though a broken bone in his foot kept him out of that final. Against the U.S. in Beijing he scored 21 points near the basket.'},
       {tag:'THE PERIMETER THREAT',title:'RUDY FERNÁNDEZ',body:'Fernández scored 22 points in the final, including a memorable dunk over Dwight Howard. He also committed the foul on Kobe’s defining four-point play.'},
-      {tag:'THE SYSTEM',title:'THE GUARDS',body:'Juan Carlos Navarro and a 17-year-old Ricky Rubio added playmaking and confidence to a deep Spanish team. Spain had won the 2006 world championship for a reason.'}
+      {tag:'THE SYSTEM',title:'THE GUARDS',body:'Juan Carlos Navarro and a 17-year-old Ricky Rubio added playmaking and confidence to a deep Spanish team. Spain had beaten Greece 70 to 47 in the 2006 World Championship final.'}
     ],
     quiz:[
-      {q:'What is the strongest explanation for why the 2004 bronze medal mattered?',options:['The U.S. had no NBA players.','It exposed the limits of relying on reputation against improving international competition.','The Olympics had canceled the gold-medal game.','Spain won the gold medal in 2004.'],right:1,why:'The Athens team included NBA stars but lost to Puerto Rico, Lithuania and eventual champion Argentina. Argentina—not Spain—won 2004 gold.'},
+      {q:'What is the strongest explanation for why the 2004 bronze medal mattered?',options:['The U.S. had no NBA players.','It exposed the limits of relying on reputation against improving international competition.','The Olympics had canceled the gold-medal game.','Spain won the gold medal in 2004.'],right:1,why:'The Athens team included NBA stars but lost to Puerto Rico, Lithuania and eventual champion Argentina. Argentina, not Spain, won the 2004 gold medal.'},
       {q:'What changed about the USA Basketball program after Athens?',options:['The team stopped using professional players.','The U.S. skipped all other international tournaments.','Colangelo and Coach K built a longer-term program with emphasis on commitment and continuity.','They chose players by NBA scoring average alone.'],right:2,why:'The rebuild involved Jerry Colangelo, Mike Krzyzewski and a multi-year national-team approach rather than a hastily assembled roster.'},
       {q:'Why does the loss to Greece in 2006 belong in this story?',options:['It shows the rebuild still faced difficult setbacks.','Greece also beat USA in the 2008 Olympics.','It was the 2008 gold-medal final.','It caused Kobe to retire.'],right:0,why:'USA lost 101–95 to Greece in the 2006 World Championship semifinal. The program’s progress was neither instant nor inevitable.'},
       {q:'What makes the two 2008 games against Spain important evidence?',options:['The scores were exactly the same.','Spain was not allowed to play its best players in the final.','USA lost the first meeting and won the second.','A 37-point group-stage win did not guarantee an easy rematch in the final.'],right:3,why:'The Americans won 119–82 on August 16, then only 118–107 in the August 24 final. One result did not predict the other.'},
@@ -91,9 +91,9 @@
 
   // Cause-and-consequence interpretation: all are defensible, different emphasis.
   const diagnoses={
-    talent:'Strong starting point. Puerto Rico, Lithuania and Argentina were not background actors: international teams had learned to beat elite NBA talent. But this alone does not explain why USA Basketball reorganized.',
-    system:'Also persuasive. The program needed continuity, role clarity and preparation, not just famous players. But do not erase what the winning opponents actually did on the court.',
-    both:'A strong synthesis. International teams had improved, and USA Basketball needed a more coherent response. Use the three losses as evidence and the rebuild as a consequence.'
+    talent:'This answer has support. Puerto Rico, Lithuania and Argentina all had game plans and players good enough to beat NBA stars. On its own, it does not explain why USA Basketball reorganized the whole program.',
+    system:'This answer has support too. The program needed players who stayed together for years and knew their jobs. Give the winning opponents credit as well, since they outplayed the Americans on the court.',
+    both:'This answer combines both causes. International teams had improved, and USA Basketball answered with a long term plan. Use the three losses as evidence and the rebuild as the result.'
   };
   all('[data-diagnosis]').forEach(b=>b.addEventListener('click',()=>{
     all('[data-diagnosis]').forEach(btn=>btn.classList.toggle('selected',btn===b));
@@ -185,8 +185,8 @@
     all('[data-bench]').forEach(btn=>btn.classList.toggle('selected',btn===b));
     $('benchFeedback').classList.add('has-answer');
     $('benchFeedback').textContent=b.dataset.bench==='roles' ?
-      'That was the key idea. Dwyane Wade did not start in Beijing, yet he led the U.S. with 16.0 points per game and scored 27 in the final. Coming off the bench didn’t mean playing a small part.' :
-      'Tempting—but the actual team offers a counterexample. Dwyane Wade came off the bench and still led U.S. scoring for the tournament, including 27 in the final. The actual roster shows why roles matter.';
+      'Krzyzewski did the same. Dwyane Wade did not start in Beijing, yet he led the U.S. with 16.0 points per game and scored 27 in the final.' :
+      'Krzyzewski did the opposite with one of his best players. Dwyane Wade came off the bench and still led U.S. scoring for the tournament, including 27 in the final.';
   }));
 
   // Tournament result viewer and true-to-scale margin comparison.
