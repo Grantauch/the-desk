@@ -114,6 +114,11 @@ h2{font-size:clamp(2.2rem,6.5vw,3.8rem);margin-bottom:1rem}
 .poster img{display:block;width:100%}
 .poster figcaption{font-size:.68rem;text-transform:none;margin-top:.3rem}
 @media (max-width:760px){.poster{float:none;width:100%;max-width:18rem;margin:0 auto 1.4rem;display:block}}
+.ticket-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:1.2rem;align-items:start;max-width:61rem}
+.ticket-layout .ticket-exhibit{float:none;transform:none;width:100%;max-width:25rem;margin:0 auto;padding:.65rem}
+.ticket-exhibit figcaption{font-size:.83rem;line-height:1.55;letter-spacing:.025em;margin:.55rem .15rem .15rem}
+.ticket-layout .poster-reading{width:100%;padding:clamp(1.15rem,3.5vw,2rem)}
+@media(min-width:760px){.ticket-layout{grid-template-columns:minmax(0,19rem) minmax(0,1fr);gap:2rem}}
 .dealimg{float:right;width:6.5rem;margin:0 0 .6rem .8rem;border:3px solid var(--cream);transform:rotate(3deg)}
 .lbgrid{display:grid;grid-template-columns:minmax(0,1fr) 13rem;gap:1.2rem;align-items:start}
 @media (max-width:700px){.lbgrid{grid-template-columns:minmax(0,1fr)}}
@@ -162,9 +167,9 @@ h2{font-size:clamp(2.2rem,6.5vw,3.8rem);margin-bottom:1rem}
 </section>
 
 <section style="padding-top:0">
-  <div class="wrap reveal">
-    <figure class="poster"><img src="/storyhub/bts/who-lost-when-robinson-won/assets/poster.webp" alt="Red and white poster advertising a Negro American League game between the Kansas City Monarchs and the Harlem Stars at Victory Field, Indianapolis, featuring Satchel Paige" loading="lazy"><figcaption class="mono">Game poster, Victory Field, Indianapolis. Satchel Paige, billed as the greatest pitcher of all time, was the draw.</figcaption></figure>
-    <div class="plain">
+  <div class="wrap reveal ticket-layout">
+    <figure class="poster ticket-exhibit"><img src="/storyhub/bts/who-lost-when-robinson-won/assets/poster.webp" alt="Red and white poster advertising a Negro American League game between the Kansas City Monarchs and the Harlem Stars at Victory Field, Indianapolis, featuring Satchel Paige" loading="lazy"><figcaption class="mono">Game poster, Victory Field, Indianapolis. Satchel Paige, billed as the greatest pitcher of all time, was the draw.</figcaption></figure>
+    <div class="plain poster-reading">
       <h3>HOW A GOOD THING CAN STILL COST SOMEBODY</h3>
       <p>Picture the only pizza place in your neighborhood that hires people from your neighborhood. It's not fancy, but it's yours. Then a giant chain finally agrees to serve your side of town, which it should have done years ago. Everybody can now eat anywhere. That's good. But the best cooks get hired away, the customers drift to the chain, and the local place closes. Nobody who worked there gets paid for what they built.</p>
       <p>That's close to what happened to the Negro Leagues. The comparison breaks in one big way, though. The chain didn't just open a store. Major league teams took the local place's best players, often without paying the owners a cent. Saying that out loud doesn't mean integration was wrong. It means the full story has a cost column, and somebody paid it.</p>
