@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help Wanted | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the causes and course of the women's rights movement of the 1960s and 1970s: population shifts, the pill, women at work, Title VII, NOW, the Equal Rights Amendment, Title IX and STOP ERA, with Michigan's Martha Griffiths.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Libre+Franklin:wght@500;600;700&family=IBM+Plex+Sans+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4ecd9;--paper2:#ebe0c8;--news:#efe9da;--ink:#2a1f26;--soft:#5b4f55;--faint:#857a7f;--line:#d6c9ad;
+  --plum:#5a2549;--plum2:#7a3c66;--gold:#d9a33a;--goldtx:#8a5a07;--cream:#f4ecd9;
+  --poster:'Anton','Impact','Arial Narrow',sans-serif;--disp:'Fraunces',Georgia,serif;--serif:'Source Serif 4',Georgia,serif;--ui:'Libre Franklin','Helvetica Neue',sans-serif;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.1rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background:
+  radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 45%),
+  repeating-linear-gradient(0deg,rgba(90,37,73,.025) 0 1px,transparent 1px 5px)}
+main{position:relative;z-index:2}
+a{color:var(--plum)}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* hero */
+.hero{padding:8vh 0 6vh;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-12vw;top:-18vw;width:46vw;height:46vw;border-radius:50%;border:clamp(16px,3vw,40px) solid rgba(217,163,58,.28);pointer-events:none}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kick{font:600 .78rem/1.4 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:0 0 14px}
+h1{font:800 clamp(3.4rem,9vw,7.4rem)/.86 var(--disp);letter-spacing:-.02em;margin:0 0 18px;color:var(--plum)}
+h1 em{font-style:italic;font-weight:600;color:var(--goldtx)}
+.hero .lede{max-width:36em;font-size:clamp(1.06rem,1.4vw,1.2rem);margin:0 0 22px}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:0 18px;margin:26px 0 0;padding:0;list-style:none;border-top:2px solid var(--plum)}
+.sheets li{border-bottom:1px solid var(--line)}
+.sheets a{display:flex;gap:10px;align-items:baseline;padding:8px 0;color:var(--ink);text-decoration:none;font:600 .9rem/1.25 var(--ui)}
+.sheets a b{font:400 .95rem/1 var(--poster);color:var(--goldtx);min-width:1.8em}
+.sheets a:hover{color:var(--plum)}
+
+/* HTML in canvas stages, each with a plain HTML fallback */
+.stage{position:relative}
+.stage canvas.hic{display:block;width:100%}
+.poster{position:relative;padding:clamp(12px,2vw,20px)}
+.poster.flat{background:var(--cream);box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 36px -24px rgba(42,31,38,.7)}
+.stage.live .poster{background:rgba(255,255,255,.012);box-shadow:none}
+/* letterpress chase (3D relief) */
+.chase{background:#e6dbc2;border:1px solid #cdbf9f;padding:14px}
+.chase .bar .tr{background:#fff}
+.chase .tiles{max-width:none}
+.stage.relief{max-width:700px}
+/* campaign buttons (3D) */
+.pinstage{max-width:280px;margin:0 auto}
+.pinstage.two{max-width:470px}
+.pinsheet{aspect-ratio:1/1;display:grid;grid-template-columns:1fr}
+.pinsheet.two{aspect-ratio:2/1;grid-template-columns:1fr 1fr}
+.pinsheet.flat{padding:6%;gap:12%}
+.face{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-width:0;container-type:inline-size;overflow:hidden;text-transform:uppercase}
+.pinsheet.flat .face{border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.3),0 12px 18px -8px rgba(42,31,38,.6)}
+.pinsheet.flat .face.oct{border-radius:0;box-shadow:none;clip-path:polygon(29.3% 0,70.7% 0,100% 29.3%,100% 70.7%,70.7% 100%,29.3% 100%,0 70.7%,0 29.3%)}
+.face .fr{display:block;font:700 6.4cqi/1.15 var(--ui);letter-spacing:.14em;text-transform:uppercase;max-width:64%}
+.face b{display:block;font-weight:400;font-family:var(--poster)}
+.f59{background:var(--gold);color:var(--plum)}
+.f59 b{font-size:40cqi;line-height:.92;margin:2cqi 0}
+.f59 b small{font-size:.5em;vertical-align:.6em}
+.fyes{background:var(--plum);color:var(--cream)}
+.fyes b{font-size:34cqi;line-height:.9;letter-spacing:.03em}
+.fyes .y{display:block;font:400 21cqi/1 var(--poster);color:var(--gold);letter-spacing:.12em}
+.fstop{background:#b3261e;color:#fff}
+.fstop b{font-size:23cqi;line-height:.98;letter-spacing:.05em}
+/* newsprint */
+.stage.live.news canvas{cursor:zoom-in}
+/* scoreboard */
+.board{background:#16100f;color:var(--cream);padding:clamp(14px,2.4vw,22px);border:6px solid #2c2220}
+.board .b-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;font:400 clamp(1.25rem,3.6vw,2rem)/1.1 var(--poster);letter-spacing:.1em;text-transform:uppercase;color:#e9b44c;margin:0 0 14px}
+.board .bars{gap:14px}
+.board .bar{grid-template-columns:3.3em 1fr 3.3em;font:400 clamp(1.25rem,3.8vw,2.1rem)/1 var(--poster);letter-spacing:.06em;text-transform:uppercase}
+.board .bar .tr{background:#2e2523;height:34px}
+.board .bar .v{font-size:1.1em}
+.board .bar.b .fill{background:var(--cream)}
+.board .bar.g .fill{background:#e9b44c}
+.ink{background:var(--plum);color:var(--cream);padding:clamp(18px,3.2vw,36px);text-align:center}
+.p-kick{font:400 clamp(.95rem,1.6vw,1.2rem)/1.2 var(--poster);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.p-big{font:400 clamp(7rem,19vw,13rem)/.86 var(--poster);color:var(--gold);margin:0;letter-spacing:-.01em}
+.p-big small{font-size:.5em;vertical-align:.55em;margin-left:.04em}
+.p-line{font:600 clamp(1rem,1.5vw,1.16rem)/1.4 var(--serif);color:var(--cream);max-width:24em;margin:14px auto 12px}
+.p-foot{font:400 clamp(.95rem,1.6vw,1.15rem)/1.2 var(--poster);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0;border-top:3px solid var(--gold);padding-top:10px}
+.sign .p-lab{display:block;font:600 .8rem/1.2 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--cream);margin:12px 0 6px}
+.sign .p-input{display:block;width:100%;resize:none;border:3px dashed rgba(244,236,217,.55);background:transparent;color:var(--gold);font:400 clamp(2rem,5.4vw,3.6rem)/1.02 var(--poster);text-transform:uppercase;text-align:center;padding:10px 8px;overflow:hidden}
+.sign .p-input:focus{outline:none;border-color:var(--cream)}
+.sign.swap .ink{background:var(--gold);color:#3d1631}
+.sign.swap .p-kick,.sign.swap .p-foot,.sign.swap .p-input,.sign.swap .p-lab{color:#3d1631}
+.sign.swap .p-foot{border-color:#3d1631}
+.sign.swap .p-input{border-color:rgba(61,22,49,.5)}
+.hicnote{font:500 .74rem/1.45 var(--ui);letter-spacing:.04em;color:var(--soft);margin:10px 0 0;text-transform:uppercase}
+.presskeys{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+
+/* sections */
+section.sh{padding:clamp(60px,9vh,108px) 0 clamp(40px,6vh,70px);position:relative}
+section.sh:nth-of-type(even){background:rgba(235,224,200,.55)}
+.slug{display:flex;align-items:center;gap:16px;margin-bottom:24px;border-bottom:2px solid var(--plum);padding-bottom:10px}
+.slug .no{font:400 clamp(2.4rem,5vw,3.6rem)/1 var(--poster);color:var(--cream);background:var(--plum);width:1.6em;height:1.6em;border-radius:50%;display:grid;place-items:center;flex:none}
+.slug .name{font:700 .8rem/1.3 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--plum)}
+.slug .when{margin-left:auto;font:400 1.1rem/1 var(--poster);letter-spacing:.08em;color:var(--goldtx)}
+h2{font:800 clamp(2.1rem,4.6vw,3.4rem)/1.02 var(--disp);margin:0 0 22px;color:var(--ink);letter-spacing:-.01em}
+h3{font:700 1.15rem/1.25 var(--ui);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:24px}
+blockquote{margin:24px 0;padding:14px 20px;background:var(--plum);color:var(--cream);font:600 1.15rem/1.5 var(--serif)}
+blockquote cite{display:block;font:600 .72rem/1.4 var(--ui);font-style:normal;letter-spacing:.12em;color:var(--gold);margin-top:8px;text-transform:uppercase}
+figure{margin:0}
+.plate{background:#fff;padding:10px 10px 4px;border:1px solid var(--line);box-shadow:5px 5px 0 var(--plum)}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .88rem/1.45 var(--serif);padding:10px 2px 8px}
+.plate figcaption small{display:block;font:600 .68rem/1.4 var(--ui);letter-spacing:.06em;color:var(--soft);margin-top:4px;text-transform:uppercase}
+.plate.sm{max-width:380px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.mi{background:var(--plum);color:var(--cream);padding:22px 24px;margin:30px 0 0;position:relative}
+.mi b.k{display:inline-block;font:400 .95rem/1 var(--poster);letter-spacing:.14em;text-transform:uppercase;color:var(--plum);background:var(--gold);padding:6px 10px;margin-bottom:12px}
+.mi .pair{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+.mi .plate{box-shadow:5px 5px 0 var(--gold);color:var(--ink)}
+.mi a{color:var(--gold)}
+
+/* instruments */
+.desk{background:#fffaf0;border:2px solid var(--ink);padding:clamp(18px,3vw,28px);margin:30px 0 0;box-shadow:7px 7px 0 var(--gold)}
+.desk .lab{font:400 .95rem/1.2 var(--poster);letter-spacing:.14em;text-transform:uppercase;color:var(--plum);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:700 .84rem/1 var(--ui);letter-spacing:.02em;background:#fff;color:var(--ink);border:2px solid var(--ink);padding:10px 14px;cursor:pointer;border-radius:999px}
+.key:hover{background:var(--paper)}
+.key[aria-pressed=true]{background:var(--plum);color:var(--cream);border-color:var(--plum)}
+.readout{font:400 1.02rem/1.6 var(--serif);min-height:3em;margin:12px 0 0}
+.readout strong{font-family:var(--ui);font-weight:700}
+/* bars */
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:4em 1fr 4.6em;gap:10px;align-items:center;font:600 .95rem/1.2 var(--ui)}
+.bar .tr{height:30px;background:var(--paper2);position:relative}
+.bar .fill{position:absolute;left:0;top:0;bottom:0;background:var(--plum);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+/* cents */
+.cents{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cents h3{font:400 1.1rem/1.2 var(--poster);letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px}
+.dgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:260px}
+.dgrid i{aspect-ratio:1;border-radius:50%;background:var(--paper2);border:1px solid var(--line);transition:background .3s}
+.dgrid.m i{background:var(--plum);border-color:var(--plum)}
+.dgrid.w i.on{background:var(--gold);border-color:#b6831f}
+/* classifieds */
+.paper{background:var(--news);border:1px solid #cfc5ae;padding:16px 18px;font-family:var(--cond)}
+.paper .mast{display:flex;justify-content:space-between;border-bottom:3px double var(--ink);padding-bottom:6px;margin-bottom:10px;font:700 .8rem/1.2 var(--cond);letter-spacing:.08em;text-transform:uppercase}
+.adcols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.adcols.one{grid-template-columns:1fr}
+.adcol h4{font:700 1.06rem/1.1 var(--cond);letter-spacing:.04em;margin:0 0 8px;padding:6px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);text-transform:uppercase}
+.ad{font:400 .93rem/1.4 var(--cond);padding:7px 0;border-bottom:1px dotted #a99f8a}
+.ad b{font-weight:700;text-transform:uppercase}
+.ad .pay{font-weight:700;color:var(--plum)}
+.adcols.one .adcol{columns:2 300px;column-gap:18px}
+.adcols.one .ad{break-inside:avoid}
+.adcols.one .ad.was-f{background:linear-gradient(90deg,rgba(217,163,58,.22),transparent)}
+/* tile map */
+.tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;max-width:640px}
+.tile{aspect-ratio:1;display:grid;place-items:center;font:700 clamp(.6rem,1.6vw,.82rem)/1 var(--ui);background:#fff;color:var(--soft);border:1px solid var(--line);transition:background .4s,color .4s}
+.tile.r{background:var(--plum);color:var(--cream);border-color:var(--plum)}
+.tile.x{background:repeating-linear-gradient(135deg,var(--gold) 0 5px,#f3d79a 5px 10px);color:var(--ink);border-color:#b6831f}
+.tile.mich{outline:3px solid var(--gold);outline-offset:1px;position:relative;z-index:1}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font:600 .8rem/1.2 var(--ui);margin:12px 0 0;color:var(--soft)}
+.legend span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid var(--line);background:#fff}
+.legend .lr::before{background:var(--plum);border-color:var(--plum)}
+.legend .lx::before{background:repeating-linear-gradient(135deg,var(--gold) 0 3px,#f3d79a 3px 6px)}
+.count{font:400 clamp(2.4rem,6vw,3.6rem)/1 var(--poster);color:var(--plum)}
+.count small{font:600 .9rem/1.2 var(--ui);color:var(--soft);margin-left:8px}
+.meter{height:12px;background:var(--paper2);margin:8px 0 0;position:relative;max-width:640px}
+.meter i{position:absolute;left:0;top:0;bottom:0;background:var(--plum);transition:width .5s}
+.meter b{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--ink);left:76%}
+/* sorter */
+.sort{display:grid;gap:10px}
+.arg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;background:#fff;border:1px solid var(--line)}
+.arg p{margin:0;font-size:.98rem;line-height:1.45}
+.arg .btns{display:flex;gap:6px}
+.arg .key{padding:8px 10px;font-size:.78rem}
+.arg .fb{grid-column:1/-1;font-size:.88rem;color:var(--soft);display:none}
+.arg.ok{border-color:var(--plum);box-shadow:inset 5px 0 0 var(--plum)}
+.arg.bad{border-color:#b26a52;box-shadow:inset 5px 0 0 #b26a52}
+.arg.ok .fb,.arg.bad .fb{display:block}
+/* questions */
+.qbox{background:#fff;border:2px solid var(--ink);padding:clamp(18px,3vw,28px);margin:34px 0 0}
+.qbox h4{font:400 .95rem/1 var(--poster);letter-spacing:.16em;text-transform:uppercase;color:var(--plum);margin:0 0 14px}
+.q label{display:block;font:600 1.04rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:2px solid var(--ink);background:#fffaf0;color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:600 .72rem/1.3 var(--ui);color:var(--soft);margin-top:6px}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:#fffaf0;border:2px solid var(--ink);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:400 1.2rem/1.1 var(--poster);letter-spacing:.04em;text-transform:uppercase;color:var(--plum);margin-bottom:6px}
+.term i{display:block;font:600 .72rem/1.4 var(--ui);font-style:normal;color:var(--soft);margin-top:8px}
+footer{padding:60px 0 120px;border-top:2px solid var(--plum);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:700 .78rem/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(244,236,217,.98) 62%,rgba(244,236,217,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .76rem/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;background:#fff;color:var(--ink);border:2px solid var(--ink);padding:8px 12px 7px;cursor:pointer;border-radius:999px}
+.cast button[aria-expanded=true]{background:var(--plum);border-color:var(--plum);color:var(--cream)}
+.castnow{font:400 .95rem/1.2 var(--poster);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:#fff;color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--plum)}
+.castpanel b{display:block;font:400 .9rem/1 var(--poster);letter-spacing:.14em;text-transform:uppercase;color:var(--plum);margin-bottom:8px}
+@media (max-width:860px){
+  .herogrid,.cols,.mi .pair{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:7px 9px 6px;font-size:.72rem}
+  .slug{flex-wrap:wrap}.slug .when{margin-left:0;flex-basis:100%}
+  .arg{grid-template-columns:1fr}
+}
+@media (max-width:560px){.pair,.cents,.adcols{grid-template-columns:1fr}.tiles{gap:2px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#numbers">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="Help wanted" data-who="Women who went to work, organized and argued between 1960 and 1982, among them Betty Friedan, Martha Griffiths of Michigan, Shirley Chisholm and Phyllis Schlafly." data-what="The causes and course of the women's rights movement of the 1960s and 1970s: population shifts, birth control, more women at work, NOW and the Equal Rights Amendment." data-when="1960 to 1982" data-where="Across the United States: Congress, the courts, state legislatures, newspapers, schools and Michigan.">
+ <div class="wrap herogrid">
+  <div>
+   <p class="kick">U.S. History 9 · Unit 8 · Civil Rights and the Soundtrack of a Movement</p>
+   <h1>help <em>wanted</em></h1>
+   <p class="lede">In 1965 a woman looking for work in the Sunday paper turned to a column headed Help Wanted, Female. The jobs in it paid less than the jobs under Help Wanted, Male, and that was legal in most of the country. Over the next fifteen years women changed how they lived, organized, went to court and nearly rewrote the Constitution. This lesson follows how it happened and why one big goal fell short.</p>
+   <ol class="sheets" aria-label="Sheets in this lesson">
+    <li><a href="#numbers"><b>01</b>Who's working</a></li><li><a href="#pill"><b>02</b>The pill</a></li><li><a href="#pay"><b>03</b>Equal pay</a></li><li><a href="#ads"><b>04</b>One word</a></li><li><a href="#now"><b>05</b>NOW</a></li><li><a href="#era"><b>06</b>The amendment</a></li><li><a href="#nine"><b>07</b>Title IX</a></li><li><a href="#stop"><b>08</b>STOP ERA</a></li><li><a href="#close"><b>09</b>Your poster</a></li>
+   </ol>
+  </div>
+  <div>
+   <div class="stage" id="heroStage">
+    <div class="poster flat" id="heroSheet" role="group" aria-label="A screen-printed poster: 59 cents">
+     <div class="ink">
+      <p class="p-kick">Help wanted · 1970</p>
+      <p class="p-big">59<small>¢</small></p>
+      <p class="p-line">For every dollar paid to a man working full time, a woman working full time was paid about 59 cents.</p>
+      <p class="p-foot">Equal pay · Equal work · Equal rights</p>
+     </div>
+    </div>
+   </div>
+   <div class="presskeys"><button type="button" class="key" id="heroPull">Pull another print</button></div>
+   <p class="hicnote" id="heroNote">In browsers with HTML in canvas this poster is printed in two inks like a 1970s silkscreen, and no two pulls match.</p>
+  </div>
+ </div>
+</header>
+
+<section class="sh" id="numbers" data-who="American women and their families in the decades after World War II, including the writer Betty Friedan." data-what="The baby boom, the move to the suburbs, and the steady rise of women, especially mothers, working for pay." data-when="1950 to 1980" data-where="American cities, new suburbs, offices, schools, hospitals and factories.">
+ <div class="wrap">
+  <div class="slug"><span class="no">01</span><span class="name">Who's working</span><span class="when">1950 to 1980</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The numbers moved first</h2>
+    <p>After World War II many women who had worked in war plants were laid off or went home. The 1950s brought the baby boom, with more than four million births a year, and millions of young families moved from cities to new suburbs. Magazines, advertisements and television shows held up the full-time homemaker as the ideal.</p>
+    <p>The numbers told a different story. In 1950 about one in three women worked for pay. By 1980 more than half did. The fastest change came among married mothers of young children. Prices were rising, families wanted cars, houses and college for their kids, and the economy was adding office, school, hospital and store jobs that employers filled with women. More women were finishing college, and families were having fewer children.</p>
+    <p>The jobs open to women were narrow. Most worked as secretaries, typists, clerks, teachers, nurses, salesclerks and factory hands, and they were usually paid less than men. Black women and working-class women had long worked outside the home. What was new was that wives and mothers of every background were joining them.</p>
+    <p>In 1963 Betty Friedan, a writer and suburban mother, published <i>The Feminine Mystique</i>. She surveyed her college classmates and found many educated homemakers who felt empty and could not say why. She called it "the problem that has no name." The book became a best seller. Critics pointed out that it spoke mostly for white, middle-class, college-educated women, many of whom had choices other women never had.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/help-wanted/assets/friedan-1964.webp" width="800" height="1007" alt="Head-and-shoulders portrait of Betty Friedan with short dark hair and a necklace." loading="lazy"><figcaption>Betty Friedan, 1964, the year after <i>The Feminine Mystique</i>.<small>New York World-Telegram &amp; Sun staff photograph, Library of Congress, LC-USZ62-114907</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="workDesk">
+   <p class="lab">Instrument · Who's working</p>
+   <p class="how">Choose what to measure. Each bar is one year: 1950, 1960, 1970 and 1980.</p>
+   <div class="keys" role="group" aria-label="What to measure">
+    <button type="button" class="key" data-w="all" aria-pressed="true">Women working for pay</button>
+    <button type="button" class="key" data-w="moms" aria-pressed="false">Married mothers of children under 6</button>
+    <button type="button" class="key" data-w="births" aria-pressed="false">Births per woman</button>
+   </div>
+   <div class="stage relief" id="workStage" style="max-width:none">
+    <div class="chase flat" id="workSheet" role="group" aria-label="Bar chart of the measure you chose, 1950 to 1980"><div class="bars" id="workBars"></div></div>
+   </div>
+   <p class="hicnote" id="workNote">In browsers with HTML in canvas these bars are set like type in a printer's chase and stand up in 3D.</p>
+   <p class="readout" id="workOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 01</h4>
+   <div class="q"><label for="q-numbers-1">More and more women went to work even while magazines and television said a woman's place was at home. Give two reasons from this sheet that explain the change, and explain why the change among mothers of young children mattered so much.</label><textarea id="q-numbers-1" name="q-numbers-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="pill" data-who="Women and couples deciding when to have children, the scientists and backers behind the pill, and the Supreme Court." data-what="The first birth control pill, and the court cases that struck down state bans on birth control." data-when="1960 to 1972" data-where="Pharmacies and doctors' offices across the country, Connecticut, Massachusetts and the Supreme Court in Washington.">
+ <div class="wrap">
+  <div class="slug"><span class="no">02</span><span class="name">The pill</span><span class="when">1960 to 1972</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Planning a life</h2>
+    <p>In 1960 the Food and Drug Administration approved the first birth control pill. Its research had been backed for years by the birth control campaigner Margaret Sanger and paid for by Katharine McCormick, one of the first women to graduate from MIT. By 1965 about six and a half million American women were using it.</p>
+    <p>Laws had not caught up. Connecticut still banned the use of birth control, even by married couples. In <i>Griswold v. Connecticut</i> (1965) the Supreme Court struck down that law, ruling that the Constitution protects a right to privacy in marriage. In <i>Eisenstadt v. Baird</i>, decided on March 22, 1972, the Court extended the same right to unmarried people.</p>
+    <p>Not everyone welcomed the change. In 1968 Pope Paul VI reaffirmed the Catholic Church's teaching against artificial birth control, and many Americans believed the pill would weaken marriage and family.</p>
+    <p>For women, being able to decide when to have children made it easier to stay in school longer, plan a career and keep a job. The baby boom ended in 1964. By the mid 1970s the average American woman was having fewer than two children, about half as many as at the height of the boom. Switch the instrument above to births per woman to see it.</p>
+   </div>
+   <div class="stack">
+    <blockquote>"The Court held that the law violated the right of marital privacy."<cite>Summary of the ruling in Griswold v. Connecticut, 1965</cite></blockquote>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 02</h4>
+   <div class="q"><label for="q-pill-1">How could a medicine and two court cases about birth control change women's chances at school and at work? Explain the connection in your own words.</label><textarea id="q-pill-1" name="q-pill-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="pay" data-who="President John F. Kennedy, Eleanor Roosevelt, who chaired his commission until her death in November 1962, and Esther Peterson, head of the Labor Department's Women's Bureau." data-what="The President's Commission on the Status of Women, its report American Women, and the Equal Pay Act." data-when="December 1961 to October 1963" data-where="Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">03</span><span class="name">Equal pay</span><span class="when">1961 to 1963</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Equal pay for equal work</h2>
+    <p>In December 1961 President Kennedy created the President's Commission on the Status of Women. Eleanor Roosevelt chaired it until she died in November 1962, and Esther Peterson, who ran the Labor Department's Women's Bureau, did much of the work. Its 1963 report, <i>American Women</i>, documented unequal pay, almost no women in management, few child care centers, and state laws that kept women off juries or limited their property rights. It called for equal pay, paid maternity leave and child care, but it did not endorse an Equal Rights Amendment.</p>
+    <p>On June 10, 1963, Kennedy signed the Equal Pay Act. Employers could no longer pay a woman less than a man for the same job in the same workplace. The law had limits. It did not reach executives or professionals until 1972, and it did nothing about jobs that were different, like secretary and accountant, even when one was filled by women and paid less because of it. The gap barely moved. In the 1970s women wore buttons that just said <b>59¢</b>.</p>
+    <p>Every state also created its own commission on the status of women, and those commissions would soon bring hundreds of frustrated women together in one room.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/commission-1962.webp" width="600" height="510" alt="Eleanor Roosevelt in a hat and glasses stands beside Esther Peterson, both smiling." loading="lazy"><figcaption>Eleanor Roosevelt and Esther Peterson of the President's Commission on the Status of Women, about 1962.<small>Franklin D. Roosevelt Library, National Archives NAID 196595</small></figcaption></figure>
+    <div>
+     <div class="stage pinstage" id="payPinStage">
+      <div class="pinsheet flat" id="payPin" role="img" aria-label="A re-created campaign button that reads: Equal pay, 59 cents, on the dollar">
+       <div class="face f59"><span class="fr">Equal pay</span><b>59<small>¢</small></b><span class="fr">on the dollar</span></div>
+      </div>
+     </div>
+     <div class="presskeys" style="justify-content:center"><button type="button" class="key" id="payFlip">Turn the button over</button></div>
+     <p class="hicnote" id="payNote" style="text-align:center">A re-created 59¢ button. In browsers with HTML in canvas it is drawn in 3D.</p>
+    </div>
+   </div>
+  </div>
+  <div class="desk" id="payDesk">
+   <p class="lab">Instrument · Cents on the dollar</p>
+   <p class="how">Each dot is one cent. Choose a year to see what a woman working full time all year was paid, at the middle of the pay scale, for every dollar paid to a man.</p>
+   <div class="keys" role="group" aria-label="Year">
+    <button type="button" class="key" data-p="1955" aria-pressed="false">1955</button>
+    <button type="button" class="key" data-p="1963" aria-pressed="true">1963</button>
+    <button type="button" class="key" data-p="1970" aria-pressed="false">1970</button>
+    <button type="button" class="key" data-p="1973" aria-pressed="false">1973</button>
+    <button type="button" class="key" data-p="1977" aria-pressed="false">1977</button>
+   </div>
+   <div class="cents">
+    <div><h3>His dollar</h3><div class="dgrid m" id="dMen" role="img" aria-label="100 cents"></div></div>
+    <div><h3>Her pay: <span id="centsN">60</span>¢</h3><div class="dgrid w" id="dWomen" role="img" aria-label="Cents paid to women"></div></div>
+   </div>
+   <p class="readout" id="payOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 03</h4>
+   <div class="q"><label for="q-pay-1">The Equal Pay Act became law in 1963, but women's pay compared with men's was lower in 1973 than in 1963. Use the instrument and the reading to explain how both of those things can be true.</label><textarea id="q-pay-1" name="q-pay-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="ads" data-who="Representative Howard W. Smith of Virginia, Representative Martha Griffiths of Michigan, the Equal Employment Opportunity Commission, and women answering want ads." data-what="How the word sex got into Title VII of the Civil Rights Act, and the fight over Help Wanted, Male and Help Wanted, Female." data-when="February 1964 to June 1973" data-where="The House of Representatives, the EEOC, newspaper want ad pages, and the Supreme Court in the Pittsburgh Press case.">
+ <div class="wrap">
+  <div class="slug"><span class="no">04</span><span class="name">One word</span><span class="when">1964 to 1973</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>One word: sex</h2>
+    <p>Title VII of the Civil Rights Act of 1964 made it illegal for employers to discriminate "because of such individual's race, color, religion, sex, or national origin." The word sex was not in the bill at first. On February 8, 1964, Representative Howard W. Smith of Virginia, a powerful opponent of the civil rights bill, offered an amendment adding it. Historians still argue over whether he wanted to help women or to make the whole bill harder to pass. Martha Griffiths of Michigan rose to fight for it, and the amendment passed the House 168 to 133.</p>
+    <p>The new Equal Employment Opportunity Commission opened in 1965. Thousands of complaints from women arrived in its first year, but its leaders put race cases first, and one official called the sex provision a fluke. The commission even let newspapers keep separate want ad columns for men and women until 1968, and some papers kept them after that.</p>
+    <p>The <i>Pittsburgh Press</i> was one of them. The city of Pittsburgh ordered it to stop, and the paper argued that freedom of the press protected its ads. On June 21, 1973, the Supreme Court ruled 5 to 4 that it did not. A newspaper could not help employers advertise illegal discrimination.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/dundalk-1973.webp" width="900" height="1335" alt="A woman in a hooded sweatshirt climbs out of a new car she has just driven onto a long railroad auto carrier at a port, with other workers further down the line." loading="lazy"><figcaption>Women load new cars onto rail carriers at the Dundalk Marine Terminal in Baltimore, April 1973, a kind of job once listed only under Help Wanted, Male.<small>Environmental Protection Agency DOCUMERICA project, National Archives 412-DA-4362</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="adDesk">
+   <p class="lab">Instrument · The want ads</p>
+   <p class="how">A re-created want ad page with the kinds of jobs and pay printed in 1965. Read both columns, then see what changed after 1973.</p>
+   <div class="keys" role="group" aria-label="Which paper">
+    <button type="button" class="key" data-a="1965" aria-pressed="true">Sunday paper, 1965</button>
+    <button type="button" class="key" data-a="1973" aria-pressed="false">After the Pittsburgh Press case, 1973</button>
+    <button type="button" class="key" id="adSort" aria-pressed="false" hidden>Sort by pay</button>
+   </div>
+   <div class="stage news" id="adStage">
+    <div class="paper flat" id="adSheet" aria-live="polite">
+     <div class="mast"><span id="adMast">Classified · Sunday, 1965</span><span>Help wanted</span></div>
+     <div class="adcols" id="adCols"></div>
+    </div>
+   </div>
+   <p class="hicnote" id="adNote">In browsers with HTML in canvas this page is printed on newsprint, with a magnifying glass for the small type.</p>
+   <p class="readout" id="adOut" aria-live="polite"></p>
+  </div>
+  <div class="mi">
+   <b class="k">Michigan connection</b>
+   <div class="pair">
+    <div>
+     <h3 style="color:var(--gold);font-family:var(--disp);font-size:1.6rem">Martha Griffiths of Detroit</h3>
+     <p>Martha Griffiths came to Detroit as a young lawyer, served as a judge on Detroit's Recorder's Court, and in 1954 won a seat in Congress from the Detroit area. She served for twenty years and was the first woman on the House Ways and Means Committee, which writes the tax laws.</p>
+     <p>When Howard Smith offered his amendment in 1964, Griffiths had already planned to offer it herself. She told the House that without it, a white woman would have less protection from job discrimination than a Black woman. In 1966 she attacked the EEOC from the House floor for ignoring women's complaints. She will return in sheet 06 with the Equal Rights Amendment.</p>
+     <p style="margin:0">Later, in 1983, she became Michigan's first woman lieutenant governor.</p>
+    </div>
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/griffiths-1958.webp" width="800" height="1185" alt="Martha Griffiths in a dark suit stands holding papers in front of a large world map in her office." loading="lazy"><figcaption>Representative Martha Griffiths in her Washington office, May 14, 1958.<small>U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-77989</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 04</h4>
+   <div class="q"><label for="q-ads-1">Use the want ads. What did separate Male and Female columns do to women looking for work? After 1973 the columns were gone. What had changed, and what had not changed yet?</label><textarea id="q-ads-1" name="q-ads-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="now" data-who="Betty Friedan, Pauli Murray, Aileen Hernandez and the other founders of NOW, younger women's liberation groups, and Shirley Chisholm." data-what="The founding of the National Organization for Women, the women's liberation movement, and the Women's Strike for Equality." data-when="June 1966 to 1972" data-where="Washington, D.C., Atlantic City, Fifth Avenue in New York City, and campuses and living rooms across the country.">
+ <div class="wrap">
+  <div class="slug"><span class="no">05</span><span class="name">Organizing</span><span class="when">1966 to 1972</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>NOW, and a strike</h2>
+    <p>In June 1966 the state commissions on the status of women met in Washington. When the meeting refused even to vote on a resolution asking the EEOC to enforce the sex provision, a group of women met in Betty Friedan's hotel room. Friedan scribbled a name on a napkin: NOW, the National Organization for Women. Its founders included Pauli Murray, a Black lawyer and civil rights activist, and Aileen Hernandez, who had just quit the EEOC and became NOW's second president. NOW's statement of purpose called for women's "full participation in the mainstream of American society now." It lobbied Congress, sued employers, and picketed the EEOC and newspapers over the want ads.</p>
+    <p>A younger branch grew out of the civil rights and antiwar movements, where many women had been given the typing and the coffee while men made the decisions. They called it women's liberation. They met in small consciousness-raising groups to talk about their own lives, and in 1968 they protested the Miss America pageant in Atlantic City for judging women by their looks.</p>
+    <p>On August 26, 1970, fifty years after the Nineteenth Amendment, NOW called the Women's Strike for Equality. Tens of thousands of women marched down Fifth Avenue in New York, and thousands more rallied in other cities. Their three demands were equal opportunity in jobs and education, free child care centers, and the right to abortion.</p>
+    <p>The movement was not one voice. Shirley Chisholm of Brooklyn, the first Black woman elected to Congress in 1968, helped found the National Women's Political Caucus in 1971 and ran for president in 1972. Many Black, Latina and working-class women said the movement's leaders too often ignored race and class, and they built organizations of their own.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/poster-1970.webp" width="1000" height="1296" alt="A purple poster with a gold raised fist holding up the head of the Statue of Liberty above the words Women's Liberation." loading="lazy"><figcaption>A Women's Liberation poster, 1970, printed in two colors.<small>Yanker poster collection, Library of Congress, published without copyright notice</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/help-wanted/assets/barnard-1971.webp" width="900" height="1152" alt="A white poster with a single-line drawing of a woman's figure above the words Women's Liberation Conference, Barnard and Columbia campuses, March 6 and 7, 1971." loading="lazy"><figcaption>Poster for a women's liberation conference at Barnard and Columbia, March 1971.<small>Yanker poster collection, Library of Congress, LC-DIG-ds-13362</small></figcaption></figure>
+   </div>
+  </div>
+  <figure class="plate" style="margin-top:28px"><img src="/storyhub/ush9/help-wanted/assets/chisholm-1972.webp" width="1300" height="890" alt="Shirley Chisholm sits at a long table with microphones beside Representatives Parren Mitchell and Charles Rangel and others, facing reporters." loading="lazy"><figcaption>Representative Shirley Chisholm announces that she is running for president, January 25, 1972.<small>Thomas J. O'Halloran, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-55925</small></figcaption></figure>
+  <div class="desk" id="signDesk">
+   <p class="lab">Instrument · Print a sign for August 26, 1970</p>
+   <p class="how">Write a slogan you would have carried down Fifth Avenue. Choose your inks, then pull a print. This sign is for practice and is not turned in.</p>
+   <div class="stage" id="signStage" style="max-width:620px">
+    <div class="poster sign flat" id="signSheet" role="group" aria-label="Your strike sign">
+     <div class="ink">
+      <p class="p-kick">Women's Strike for Equality · August 26, 1970</p>
+      <label class="p-lab" for="signText">Your slogan</label>
+      <textarea class="p-input" id="signText" rows="3" maxlength="60" spellcheck="false" data-desk-skip>Equal pay for equal work</textarea>
+      <p class="p-foot" style="margin-top:12px">Fifty years after women won the vote</p>
+     </div>
+    </div>
+   </div>
+   <div class="presskeys" role="group" aria-label="Sign inks">
+    <button type="button" class="key" data-ink="plum" aria-pressed="true">Gold on purple</button>
+    <button type="button" class="key" data-ink="gold" aria-pressed="false">Purple on gold</button>
+    <button type="button" class="key" id="signPull">Pull a print</button>
+   </div>
+   <p class="hicnote" id="signNote">In browsers with HTML in canvas your words are printed through two screens, and every pull comes out a little different.</p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 05</h4>
+   <div class="q"><label for="q-now-1">Compare NOW with the women's liberation groups. How were their members and methods different? Then explain one criticism that Black or working-class women made of the movement.</label><textarea id="q-now-1" name="q-now-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="era" data-who="Martha Griffiths of Michigan, Emanuel Celler of New York, the members of Congress who signed her petition, and the state legislatures, including Michigan's." data-what="The Equal Rights Amendment: the discharge petition, its passage through Congress, and the race to ratify it." data-when="June 1970 to 1977" data-where="The House and Senate in Washington, and statehouses including Lansing, which ratified on May 22, 1972.">
+ <div class="wrap">
+  <div class="slug"><span class="no">06</span><span class="name">The amendment</span><span class="when">1970 to 1977</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Equality of rights under the law</h2>
+    <div class="ink" style="text-align:left;margin:0 0 22px"><p class="p-kick">Equal Rights Amendment, Section 1</p><p style="font:400 clamp(1.3rem,2.6vw,1.8rem)/1.2 var(--poster);letter-spacing:.03em;text-transform:uppercase;color:var(--cream);margin:0">Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.</p></div>
+    <p>Alice Paul, who had led the fight for the Nineteenth Amendment, first wrote an Equal Rights Amendment in 1923. Some version was introduced in Congress almost every year after that and died in committee. For decades Emanuel Celler of New York, the chairman of the House Judiciary Committee, would not even hold a hearing on it.</p>
+    <p>In 1970 Martha Griffiths went around him. On June 11 she filed a discharge petition, a rarely successful tool that forces a bill out of committee if a majority of the House, 218 members, signs it. She spent weeks collecting signatures one member at a time and reached 218 in July. On August 10, 1970, the House passed the amendment 350 to 15. The Senate loaded it with changes, such as keeping women out of the draft, and it died. Griffiths started over. The House passed it again in October 1971, and on March 22, 1972, the Senate passed it 84 to 8 and sent it to the states with seven years to ratify. Thirty-eight states, three-fourths of fifty, would have to approve it.</p>
+    <p>Hawaii ratified it that same afternoon. Michigan ratified it on May 22, 1972, the seventeenth state. By the end of 1972, 22 states had said yes.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/discharge-1970.webp" width="1100" height="1599" alt="A House of Representatives form titled Motion to Discharge a Committee, dated June 11, 1970, signed by Martha W. Griffiths to discharge the Judiciary Committee from House Joint Resolution 264, with columns of handwritten signatures." loading="lazy"><figcaption>Griffiths's discharge petition, No. 5, filed June 11, 1970. Shirley Chisholm's signature is in the second column.<small>Records of the U.S. House of Representatives, National Archives NAID 4397830</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="pair" style="margin-top:28px">
+   <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/griffiths-1970.webp" width="900" height="1287" alt="Martha Griffiths smiles and holds papers on the Capitol grounds with the dome behind her." loading="lazy"><figcaption>Martha Griffiths at the Capitol, August 12, 1970, two days after the House passed the amendment.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress, LC-U9-23069</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/era-1972.webp" width="1000" height="1472" alt="The engrossed joint resolution of the Ninety-second Congress proposing an amendment relative to equal rights for men and women, signed by the Speaker and the Senate's presiding officer." loading="lazy"><figcaption>The joint resolution Congress sent to the states, March 22, 1972.<small>National Archives NAID 7455549</small></figcaption></figure>
+  </div>
+  <div class="desk" id="mapDesk">
+   <p class="lab">Instrument · The ratification count</p>
+   <p class="how">Each square is a state, placed roughly where it sits on a map. Michigan has a gold border. Choose a year to see which states had ratified and which had voted to take their approval back.</p>
+   <div class="keys" role="group" aria-label="Year">
+    <button type="button" class="key" data-m="1972" aria-pressed="true">1972</button>
+    <button type="button" class="key" data-m="1973" aria-pressed="false">1973</button>
+    <button type="button" class="key" data-m="1974" aria-pressed="false">1974</button>
+    <button type="button" class="key" data-m="1975" aria-pressed="false">1975</button>
+    <button type="button" class="key" data-m="1977" aria-pressed="false">1977</button>
+    <button type="button" class="key" data-m="1979" aria-pressed="false">1979</button>
+    <button type="button" class="key" data-m="1982" aria-pressed="false">June 1982</button>
+   </div>
+   <p class="count"><span id="mapN">22</span><small>of 38 states needed</small></p>
+   <div class="meter" aria-hidden="true"><i id="mapBar" style="width:44%"></i><b title="38 states"></b></div>
+   <div class="stage relief" id="mapStage" style="margin-top:16px">
+    <div class="chase flat" id="mapSheet"><div class="tiles" id="tiles" role="img" aria-label="Map of states that ratified the Equal Rights Amendment"></div></div>
+   </div>
+   <div class="legend"><span class="lr">Ratified</span><span class="lx">Ratified, then voted to take it back</span><span>Not ratified</span></div>
+   <p class="hicnote" id="mapHic">In browsers with HTML in canvas each state is a block of type raised in 3D.</p>
+   <p class="readout" id="mapOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 06</h4>
+   <div class="q"><label for="q-era-1">Explain what a discharge petition is and why Martha Griffiths needed one. Why do you think the amendment passed Congress by such huge margins in 1971 and 1972 when it had been stuck for almost fifty years?</label><textarea id="q-era-1" name="q-era-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="nine" data-who="Representatives Edith Green of Oregon and Patsy Mink of Hawaii, Senator Birch Bayh of Indiana, President Richard Nixon, and students. Later, President Gerald Ford of Michigan." data-what="Title IX of the Education Amendments of 1972." data-when="June 23, 1972, and the rules that followed in 1975" data-where="Every school and college that took federal money.">
+ <div class="wrap">
+  <div class="slug"><span class="no">07</span><span class="name">Title IX</span><span class="when">1972</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Thirty-seven words</h2>
+    <blockquote>No person in the United States shall, on the basis of sex, be excluded from participation in, be denied the benefits of, or be subjected to discrimination under any education program or activity receiving Federal financial assistance.<cite>Title IX, Education Amendments of 1972</cite></blockquote>
+    <p>Three months after Congress sent the ERA to the states, it passed a law that did not need the states at all. Title IX was written by Representative Edith Green of Oregon and Representative Patsy Mink of Hawaii and carried in the Senate by Birch Bayh of Indiana. President Nixon signed it on June 23, 1972. The same law finally extended the Equal Pay Act to executives, professionals and teachers.</p>
+    <p>Before Title IX, many colleges limited how many women they admitted, especially to medical and law schools, and girls were often kept out of shop classes, honors programs and most sports. Title IX covered admissions, scholarships, classes and athletics. In 1975 President Gerald Ford of Grand Rapids approved the rules that told schools how to follow it, and schools were given until 1978 to bring their sports programs into line.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/help-wanted/assets/title-ix-1972.webp" width="1000" height="1469" alt="A printed page of the Education Amendments of 1972 in two columns, the official enrolled copy." loading="lazy"><figcaption>The Education Amendments of 1972, Public Law 92-318, which included Title IX.<small>National Archives NAID 7455551</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="sportDesk">
+   <p class="lab">Instrument · Who got to play</p>
+   <p class="how">High school athletes in the United States, the school year Title IX passed and six years later.</p>
+   <div class="keys" role="group" aria-label="School year">
+    <button type="button" class="key" data-s="1972" aria-pressed="true">1971 to 1972</button>
+    <button type="button" class="key" data-s="1978" aria-pressed="false">1977 to 1978</button>
+   </div>
+   <div class="stage" id="sportStage">
+    <div class="board flat" id="sportSheet" role="group" aria-label="Scoreboard of high school athletes">
+     <p class="b-head"><span>High school athletes</span><span id="sportSeason">1971–72</span></p>
+     <div class="bars" id="sportBars"></div>
+    </div>
+   </div>
+   <p class="hicnote" id="sportNote">In browsers with HTML in canvas this scoreboard lights up bulb by bulb.</p>
+   <p class="readout" id="sportOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 07</h4>
+   <div class="q"><label for="q-nine-1">Title IX became law while the ERA was still waiting on the states. Why might it have been easier to pass a law like Title IX than to amend the Constitution? What did Title IX change for students like you?</label><textarea id="q-nine-1" name="q-nine-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="stop" data-who="Phyllis Schlafly and STOP ERA, the delegates to the National Women's Conference, three first ladies, and President Gerald Ford and Betty Ford of Michigan." data-what="The campaign against the Equal Rights Amendment, the National Women's Conference, and the deadline that ran out." data-when="1972 to June 30, 1982" data-where="State legislatures, the White House, and Houston, Texas, in November 1977.">
+ <div class="wrap">
+  <div class="slug"><span class="no">08</span><span class="name">The other side</span><span class="when">1972 to 1982</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>STOP ERA</h2>
+    <p>In 1972 Phyllis Schlafly, a lawyer and conservative activist from Alton, Illinois, founded STOP ERA. The letters stood for Stop Taking Our Privileges. She argued that the amendment would make women eligible for the draft and combat, wipe out laws that required husbands to support their wives and families, and hand power over family life from the states to federal judges. Many women agreed, especially homemakers and members of churches, and they brought homemade bread and pies to state legislators to make their point.</p>
+    <p>Supporters answered that women already served in the military, that support laws could be written to cover both spouses, and that women should not have to win equal treatment one law at a time. But ratifications slowed to a trickle: 22 states in 1972, 8 in 1973, 3 in 1974, 1 in 1975, none in 1976 and 1 in 1977. Five states voted to take back their approval, though whether a state can do that has never been settled.</p>
+    <p>In November 1977 Congress paid for a National Women's Conference in Houston. About 2,000 delegates chosen in every state and some 20,000 observers came, along with three first ladies: Rosalynn Carter, Betty Ford and Lady Bird Johnson. Runners carried a torch there all the way from Seneca Falls. The delegates passed a national plan of action that began with the ERA. Across town Schlafly led a rally of about 15,000 people against it.</p>
+    <p>In 1978 Congress extended the deadline to June 30, 1982. Not one more state ratified. The amendment ended three states short.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/schlafly-1977.webp" width="1300" height="855" alt="Phyllis Schlafly smiles, wearing a red octagon Stop ERA badge, among women holding signs in front of the White House fence." loading="lazy"><figcaption>Phyllis Schlafly with STOP ERA demonstrators in front of the White House, February 4, 1977.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ds-00757</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/schlafly-1979.webp" width="1300" height="872" alt="Phyllis Schlafly in an evening gown stands between two men in tuxedos below a banner listing states that had not ratified and the words With God's help, the end of ERA." loading="lazy"><figcaption>Schlafly between Senators Jesse Helms and Orrin Hatch at a dinner against the ERA, March 22, 1979, the original deadline. The banner lists states that had refused to ratify.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-56572</small></figcaption></figure>
+   </div>
+  </div>
+  <figure class="plate" style="margin-top:28px"><img src="/storyhub/ush9/help-wanted/assets/houston-1977.webp" width="1200" height="541" alt="Strips of color film negatives showing Rosalynn Carter speaking at a podium marked ERA in front of a large banner reading America, and first ladies on stage." loading="lazy"><figcaption>A White House photographer's contact sheet from the National Women's Conference in Houston, November 19, 1977, with Rosalynn Carter at the podium.<small>Carter White House Photographs, National Archives NAID 176926</small></figcaption></figure>
+  <div class="mi">
+   <b class="k">Michigan connection</b>
+   <div class="pair">
+    <div>
+     <p>Gerald Ford of Grand Rapids was the only Michigan president, and his household was split from the rest of his party on this issue. On August 22, 1974, two weeks after he took office, Ford signed a proclamation for Women's Equality Day with ten congresswomen standing behind him, among them Shirley Chisholm, Barbara Jordan and Bella Abzug. He supported the ERA.</p>
+     <p style="margin:0">Betty Ford went further. As first lady she telephoned state legislators to ask for their votes, said so in public, and drew angry letters and pickets outside the White House. In 1977 she stood on the stage in Houston. Martha Griffiths, who had pushed the amendment through the House, came home and in 1982 was elected Michigan's lieutenant governor, the year the amendment ran out of time.</p>
+    </div>
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/ford-1974.webp" width="1400" height="946" alt="President Gerald Ford sits at the Cabinet Room table signing a document while ten congresswomen stand behind him." loading="lazy"><figcaption>President Ford signs the Women's Equality Day proclamation, August 22, 1974.<small>Gerald R. Ford Library, National Archives NAID 12082600</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="sortDesk">
+   <p class="lab">Instrument · Two sides of the argument</p>
+   <p class="how">Both sides wore their answer on a button. Each card below is an argument people made in the 1970s, in this lesson's words. Decide who made it.</p>
+   <div class="stage pinstage two" id="stopPinStage">
+    <div class="pinsheet two flat" id="stopPins" role="img" aria-label="Two re-created campaign buttons. One reads ERA yes. The other, a red octagon, reads Stop ERA.">
+     <div class="face fyes"><b>ERA</b><span class="y">Yes</span></div>
+     <div class="face fstop oct"><b>Stop<br>ERA</b></div>
+    </div>
+   </div>
+   <div class="presskeys" style="justify-content:center"><button type="button" class="key" id="stopFlip">Turn the buttons over</button></div>
+   <p class="hicnote" id="stopNote" style="text-align:center;margin-bottom:18px">Re-created buttons. In browsers with HTML in canvas they are drawn in 3D.</p>
+   <div class="sort" id="sort"></div>
+   <p class="readout" id="sortOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 08</h4>
+   <div class="q"><label for="q-stop-1">Why did the ERA fail after passing Congress by such wide margins? Explain at least two reasons, and use the ratification count and the arguments on both sides.</label><textarea id="q-stop-1" name="q-stop-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="terms" data-who="Everyone on these sheets." data-what="Key terms, each tied to something you already saw." data-when="1960 to 1982" data-where="From Washington to Lansing to Houston.">
+ <div class="wrap">
+  <div class="slug"><span class="no">·</span><span class="name">Terms</span><span class="when">Review</span></div>
+  <h2>Terms</h2>
+  <div class="terms">
+   <div class="term"><b>The Feminine Mystique</b>Betty Friedan's 1963 book about educated homemakers who felt something was missing.<i>Sheet 01</i></div>
+   <div class="term"><b>Griswold v. Connecticut</b>The 1965 ruling that struck down a state ban on birth control for married couples.<i>Sheet 02</i></div>
+   <div class="term"><b>Equal Pay Act</b>The 1963 law requiring equal pay for men and women doing the same job in the same workplace.<i>Sheet 03</i></div>
+   <div class="term"><b>Title VII</b>The part of the Civil Rights Act of 1964 that bans job discrimination, including because of sex.<i>Sheet 04</i></div>
+   <div class="term"><b>EEOC</b>The Equal Employment Opportunity Commission, the agency that enforces Title VII.<i>Sheet 04</i></div>
+   <div class="term"><b>NOW</b>The National Organization for Women, founded in 1966 to push the government to enforce women's rights.<i>Sheet 05</i></div>
+   <div class="term"><b>Women's liberation</b>The younger, more radical branch of the movement, built around small consciousness-raising groups and protests.<i>Sheet 05</i></div>
+   <div class="term"><b>Equal Rights Amendment</b>The proposed amendment that equality of rights shall not be denied on account of sex. It passed Congress in 1972 and fell three states short.<i>Sheet 06</i></div>
+   <div class="term"><b>Discharge petition</b>A House rule that forces a bill out of committee when a majority of members, 218, sign it.<i>Sheet 06 · Michigan</i></div>
+   <div class="term"><b>Title IX</b>The 1972 law banning sex discrimination in schools and colleges that take federal money.<i>Sheet 07</i></div>
+   <div class="term"><b>STOP ERA</b>Phyllis Schlafly's campaign against the amendment, begun in 1972.<i>Sheet 08</i></div>
+   <div class="term"><b>Ratify</b>To approve. A constitutional amendment needs ratification by three-fourths of the states, 38 of 50.<i>Sheets 06 and 08</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="close" data-who="You." data-what="Your judgment of the women's rights movement of the 1960s and 1970s." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">09</span><span class="name">Your poster</span><span class="when">Now</span></div>
+  <h2>What changed, and why</h2>
+  <p class="prose">Between 1960 and 1982 women won equal pay and job laws, Title IX, a seat on the stage at Houston and a two-thirds vote in both houses of Congress for an Equal Rights Amendment. They did not win the amendment itself, and the pay gap was still there when the deadline ran out.</p>
+  <div class="qbox">
+   <h4>Last word</h4>
+   <div class="q"><label for="q-close-1">Analyze the causes and course of the women's rights movement of the 1960s and 1970s. Explain how at least three of these helped cause it or shape it: population shifts, birth control, more women in the workforce, NOW, and the Equal Rights Amendment. Then judge what the movement won, what it did not win, and why.</label><textarea id="q-close-1" name="q-close-1"></textarea><small>About 150 to 200 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;padding:0;border:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>U.S. Bureau of Labor Statistics, women's labor force participation, 1950 to 1980, and participation of married mothers with children under 6. National Center for Health Statistics, total fertility rate.</li>
+   <li>Betty Friedan, <i>The Feminine Mystique</i> (1963). Described, with one short quotation.</li>
+   <li>Griswold v. Connecticut, 381 U.S. 479 (1965). Eisenstadt v. Baird, 405 U.S. 438 (1972).</li>
+   <li>President's Commission on the Status of Women, <i>American Women</i> (1963). Equal Pay Act of 1963.</li>
+   <li>U.S. Department of Labor, Women's Bureau, <i>The Earnings Gap Between Women and Men</i> (1979), Table 1, women's median earnings as a percent of men's for year-round full-time workers.</li>
+   <li>Civil Rights Act of 1964, Title VII. Congressional Record, February 8, 1964. Pittsburgh Press Co. v. Pittsburgh Commission on Human Relations, 413 U.S. 376 (1973).</li>
+   <li>National Organization for Women, Statement of Purpose, October 29, 1966. One short quotation.</li>
+   <li>National Archives, Center for Legislative Archives, Martha Griffiths and the Equal Rights Amendment, and the discharge petition of June 11, 1970. House Joint Resolution 208, 92nd Congress, as passed March 22, 1972. Ratification dates from the National Archives and state records.</li>
+   <li>Title IX, Education Amendments of 1972, Public Law 92-318. National Federation of State High School Associations participation survey figures for 1971 to 1972 and 1977 to 1978.</li>
+   <li>National Commission on the Observance of International Women's Year, <i>The Spirit of Houston</i> (1978). Gerald R. Ford Library, Women's Equality Day proclamation, August 22, 1974, and Betty Ford's ERA correspondence.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>National Archives: Griffiths's discharge petition, the ERA joint resolution, the Education Amendments of 1972, Eleanor Roosevelt and Esther Peterson (Roosevelt Library), President Ford and the congresswomen (Ford Library), the Houston contact sheet (Carter Library), and the DOCUMERICA photograph from Dundalk.</li>
+   <li>Library of Congress: U.S. News &amp; World Report photographs of Martha Griffiths, Shirley Chisholm and Phyllis Schlafly, listed with no known restrictions on publication. The New York World-Telegram &amp; Sun staff portrait of Betty Friedan. Two Yanker collection posters published without copyright notice.</li>
+  </ul>
+  <p>Michigan standard 8.3.3, Women's rights. The want ads are a re-creation. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn,sel){$$(sel||'.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------------------------------------------------------- who's working */
+var YRS=['1950','1960','1970','1980'];
+var WORK={all:{v:[33.9,37.7,43.3,51.5],max:60,f:function(x){return x.toFixed(1)+'%'},t:'<strong>Women working for pay.</strong> About one in three women 16 and older worked for pay in 1950. By 1980 it was more than half.'},
+ moms:{v:[11.9,18.6,30.3,45.1],max:60,f:function(x){return x.toFixed(1)+'%'},t:'<strong>Married mothers of children under 6.</strong> The biggest change of all: in 1950 about one in eight worked for pay, and by 1980 nearly half did.'},
+ births:{v:[3.1,3.6,2.5,1.8],max:4,f:function(x){return 'about '+x.toFixed(1)},t:'<strong>Births per woman.</strong> The baby boom peaked around 1957 and ended in 1964. After the pill arrived, families shrank, and by the mid 1970s the average was below two.'}};
+var wb=$('#workBars');YRS.forEach(function(y){var d=document.createElement('div');d.className='bar';d.innerHTML='<span>'+y+'</span><span class="tr"><span class="fill"></span></span><span class="v"></span>';wb.appendChild(d)});
+function drawWork(k){var o=WORK[k];$$('.bar',wb).forEach(function(b,i){$('.fill',b).style.width=(o.v[i]/o.max*100)+'%';$('.v',b).textContent=o.f(o.v[i])});$('#workOut').innerHTML=o.t}
+$$('#workDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawWork(b.getAttribute('data-w'))})});
+drawWork('all');
+
+/* ---------------------------------------------------------------- cents on the dollar */
+var PAY={1955:[63.9,'In 1955 women working full time all year were paid about 64 cents for every dollar paid to men.'],
+ 1963:[59.6,'The year the Equal Pay Act passed, the figure was about 60 cents.'],
+ 1970:[59.4,'In 1970, the year of the Women’s Strike for Equality, it was about 59 cents, the number on the buttons.'],
+ 1973:[56.6,'In 1973, ten years after the Equal Pay Act, it hit its lowest point: about 57 cents. The law required equal pay for the same job, but most women worked in different, lower paid jobs.'],
+ 1977:[58.9,'By 1977 it was back to about 59 cents. The gap would not begin to close steadily until the 1980s.']};
+var dm=$('#dMen'),dw=$('#dWomen');for(var i=0;i<100;i++){dm.appendChild(document.createElement('i'));dw.appendChild(document.createElement('i'))}
+function drawPay(y){var c=PAY[y][0],n=Math.round(c);$$('i',dw).forEach(function(d,i){d.classList.toggle('on',i<n)});$('#centsN').textContent=n;dw.setAttribute('aria-label',n+' of 100 cents');$('#payOut').innerHTML='<strong>'+y+': '+c.toFixed(1)+' cents.</strong> '+PAY[y][1]}
+$$('#payDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawPay(b.getAttribute('data-p'))})});
+drawPay('1963');
+
+/* ---------------------------------------------------------------- want ads (re-created) */
+var ADS=[
+ ['m','Accountant','Junior, college grad, auto parts supplier, Southfield. Good future.',135,'Accountant'],
+ ['m','Draftsman','Tool and die design, 2 years experience.',150,'Drafter'],
+ ['m','Management trainee','Retail chain. Ambitious young man, 21 to 30.',125,'Management trainee'],
+ ['m','Salesman','Office machines. Draw against commission, car furnished.',140,'Sales representative'],
+ ['m','Bank teller trainee','High school grad. A future in banking.',95,'Bank teller trainee'],
+ ['m','Machinist','Day shift, union scale, $3.40 an hour.',136,'Machinist'],
+ ['f','Gal Friday','Attractive, 20 to 30, type 60 words a minute, pleasant phone voice.',75,'Office assistant'],
+ ['f','Bookkeeper','Full charge, small office, experienced.',90,'Bookkeeper'],
+ ['f','Secretary','To sales manager. Shorthand a must.',85,'Secretary'],
+ ['f','Bank teller','Neat appearance. Will train.',70,'Bank teller'],
+ ['f','Typist','Insurance office, 50 words a minute.',65,'Typist'],
+ ['f','Keypunch operator','Day shift, will train.',80,'Keypunch operator']];
+var adView='1965',adSorted=false;
+function adHTML(a,after){var title=after?a[4]:a[1],txt=a[2].replace('Ambitious young man','Ambitious person').replace('Attractive, 20 to 30, t','T');return '<div class="ad'+(after&&a[0]==='f'?' was-f':'')+'"><b>'+title+'</b>. '+txt+' <span class="pay">$'+a[3]+' a week.</span></div>'}
+function avg(sex){var s=0,n=0;ADS.forEach(function(a){if(a[0]===sex){s+=a[3];n++}});return s/n}
+function drawAds(){var c=$('#adCols');
+ if(adView==='1965'){c.className='adcols';c.innerHTML='<div class="adcol"><h4>Help wanted, male</h4>'+ADS.filter(function(a){return a[0]==='m'}).map(function(a){return adHTML(a,false)}).join('')+'</div><div class="adcol"><h4>Help wanted, female</h4>'+ADS.filter(function(a){return a[0]==='f'}).map(function(a){return adHTML(a,false)}).join('')+'</div>';
+  $('#adMast').textContent='Classified · Sunday, 1965';$('#adSort').hidden=true;
+  $('#adOut').innerHTML='<strong>Average pay in these ads:</strong> $'+Math.round(avg('m'))+' a week in the male column, $'+Math.round(avg('f'))+' in the female column, about '+Math.round(avg('f')/avg('m')*100)+' cents on the dollar. Look at the two bank teller ads.';return}
+ var list=ADS.slice();if(adSorted)list.sort(function(a,b){return b[3]-a[3]});else list.sort(function(a,b){return a[4]<b[4]?-1:1});
+ c.className='adcols one';c.innerHTML='<div class="adcol"><h4>Help wanted</h4>'+list.map(function(a){return adHTML(a,true)}).join('')+'</div>';
+ $('#adMast').textContent='Classified · after June 1973';$('#adSort').hidden=false;
+ $('#adOut').innerHTML='<strong>One column, the same paychecks.</strong> The law changed how jobs were advertised, and anyone could now apply. The jobs that used to be listed for women, shaded gold, '+(adSorted?'still fill the bottom of the pay list.':'still paid less. Sort by pay to see where they land.')}
+$$('#adDesk .key[data-a]').forEach(function(b){b.addEventListener('click',function(){$$('#adDesk .key[data-a]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});adView=b.getAttribute('data-a');drawAds();HIC.stages.ads.roll()})});
+$('#adSort').addEventListener('click',function(){adSorted=!adSorted;this.setAttribute('aria-pressed',String(adSorted));drawAds();HIC.stages.ads.roll()});
+drawAds();
+
+/* ---------------------------------------------------------------- ratification map */
+var LAYOUT=[['AK',0,0],['ME',0,11],['WI',1,6],['VT',1,10],['NH',1,11],
+ ['WA',2,1],['ID',2,2],['MT',2,3],['ND',2,4],['MN',2,5],['IL',2,6],['MI',2,7],['NY',2,9],['MA',2,10],
+ ['OR',3,1],['NV',3,2],['WY',3,3],['SD',3,4],['IA',3,5],['IN',3,6],['OH',3,7],['PA',3,8],['NJ',3,9],['CT',3,10],['RI',3,11],
+ ['CA',4,1],['UT',4,2],['CO',4,3],['NE',4,4],['MO',4,5],['KY',4,6],['WV',4,7],['VA',4,8],['MD',4,9],['DE',4,10],
+ ['AZ',5,2],['NM',5,3],['KS',5,4],['AR',5,5],['TN',5,6],['NC',5,7],['SC',5,8],
+ ['OK',6,4],['LA',6,5],['MS',6,6],['AL',6,7],['GA',6,8],['HI',7,0],['TX',7,4],['FL',7,9]];
+var NAMES={AK:'Alaska',ME:'Maine',WI:'Wisconsin',VT:'Vermont',NH:'New Hampshire',WA:'Washington',ID:'Idaho',MT:'Montana',ND:'North Dakota',MN:'Minnesota',IL:'Illinois',MI:'Michigan',NY:'New York',MA:'Massachusetts',OR:'Oregon',NV:'Nevada',WY:'Wyoming',SD:'South Dakota',IA:'Iowa',IN:'Indiana',OH:'Ohio',PA:'Pennsylvania',NJ:'New Jersey',CT:'Connecticut',RI:'Rhode Island',CA:'California',UT:'Utah',CO:'Colorado',NE:'Nebraska',MO:'Missouri',KY:'Kentucky',WV:'West Virginia',VA:'Virginia',MD:'Maryland',DE:'Delaware',AZ:'Arizona',NM:'New Mexico',KS:'Kansas',AR:'Arkansas',TN:'Tennessee',NC:'North Carolina',SC:'South Carolina',OK:'Oklahoma',LA:'Louisiana',MS:'Mississippi',AL:'Alabama',GA:'Georgia',HI:'Hawaii',TX:'Texas',FL:'Florida'};
+var RAT={HI:1972,NH:1972,DE:1972,IA:1972,ID:1972,KS:1972,NE:1972,TX:1972,TN:1972,AK:1972,RI:1972,NJ:1972,CO:1972,WV:1972,WI:1972,NY:1972,MI:1972,MD:1972,MA:1972,KY:1972,PA:1972,CA:1972,
+ WY:1973,SD:1973,OR:1973,MN:1973,NM:1973,VT:1973,CT:1973,WA:1973,ME:1974,MT:1974,OH:1974,ND:1975,IN:1977};
+var RES={NE:1973,TN:1974,ID:1977,KY:1978,SD:1979};
+var MAPNOTE={1972:'By the end of 1972, 22 states had ratified, Michigan among them on May 22. At that pace the amendment would be done within a year.',
+ 1973:'Eight more in 1973, for 30. But Nebraska voted to take its approval back, the first state to try. STOP ERA was organized in every state that had not voted yes.',
+ 1974:'Three more in 1974, for 33, and Tennessee voted to rescind. The pace was slowing.',
+ 1975:'North Dakota ratified in 1975, for 34. No state ratified in 1976.',
+ 1977:'Indiana became number 35 in January 1977. It was the last. Idaho voted to rescind.',
+ 1979:'The original deadline of March 22, 1979 passed at 35. Kentucky and South Dakota had also voted to take back their approval. Congress had already extended the deadline to 1982.',
+ 1982:'June 30, 1982: still 35 states, three short of 38. Five had voted to rescind. Fifteen, most of them in the South and the West, never ratified before the deadline.'};
+var tl=$('#tiles');LAYOUT.forEach(function(s){var d=document.createElement('div');d.className='tile'+(s[0]==='MI'?' mich':'');d.style.gridRow=(s[1]+1);d.style.gridColumn=(s[2]+1);d.textContent=s[0];d.title=NAMES[s[0]];s.el=d;tl.appendChild(d)});
+function drawMap(y){y=+y;var n=0;LAYOUT.forEach(function(s){var r=RAT[s[0]],x=RES[s[0]];var rat=r&&r<=y,res=x&&x<=y;s.el.className='tile'+(s[0]==='MI'?' mich':'')+(res?' x':rat?' r':'');s.el.title=NAMES[s[0]]+(rat?' ratified '+r:'')+(res?', voted to rescind '+x:'');if(rat)n++});
+ $('#mapN').textContent=n;$('#mapBar').style.width=(n/50*100)+'%';$('#mapOut').textContent=MAPNOTE[y];tl.setAttribute('aria-label',n+' states had ratified the Equal Rights Amendment by '+(y===1982?'June 1982':'the end of '+y))}
+$$('#mapDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawMap(b.getAttribute('data-m'))})});
+drawMap(1972);
+
+/* ---------------------------------------------------------------- who got to play */
+var SPORT={1972:[3666917,294015],1978:[4367442,2083040]};
+var sb=$('#sportBars');['Boys','Girls'].forEach(function(g,i){var d=document.createElement('div');d.className='bar '+(i?'g':'b');d.innerHTML='<span>'+g+'</span><span class="tr"><span class="fill"></span></span><span class="v"></span>';sb.appendChild(d)});
+function fmt(n){return n.toLocaleString('en-US')}
+function drawSport(y){var v=SPORT[y];$('#sportSeason').textContent=y==='1972'?'1971\u201372':'1977\u201378';$$('.bar',sb).forEach(function(b,i){$('.fill',b).style.width=(v[i]/4500000*100)+'%';$('.v',b).textContent=(v[i]/1e6).toFixed(2)+'M'});
+ $('#sportOut').innerHTML=y==='1972'?'<strong>1971 to 1972:</strong> '+fmt(v[1])+' girls and '+fmt(v[0])+' boys played high school sports. That is about one girl for every twelve boys.':'<strong>1977 to 1978:</strong> '+fmt(v[1])+' girls, seven times as many as six years earlier, and '+fmt(v[0])+' boys. About one girl for every two boys.'}
+$$('#sportDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawSport(b.getAttribute('data-s'));HIC.stages.sport.scan()})});
+drawSport('1972');
+
+/* ---------------------------------------------------------------- two sides */
+var ARGS=[
+ ['Equal treatment should not depend on whether each state legislature decides to pass its own law.','s','Supporters wanted one rule for the whole country, written into the Constitution.'],
+ ['Women could be drafted and sent into combat.','o','This was one of STOP ERA’s strongest arguments. Supporters said women already volunteered to serve and should share the duties of citizens.'],
+ ['Women working full time are still paid about 59 cents for every dollar paid to men.','s','Supporters used the pay gap as proof that laws alone had not been enough.'],
+ ['Wives and widows could lose legal protections, like a husband’s duty to support his family.','o','STOP ERA argued homemakers would lose. Supporters said support laws could be rewritten to cover both spouses.'],
+ ['Laws that treated women differently have often kept them out of jobs, juries and schools.','s','Supporters pointed to state laws on juries, property and work hours.'],
+ ['The amendment would move power over family life from the states to federal judges.','o','STOP ERA warned that judges, not voters, would decide what equality meant.'],
+ ['The Constitution has never said in plain words that women and men have equal rights.','s','Supporters noted the Fourteenth Amendment says persons, and courts had not read it to protect women from most discrimination.'],
+ ['New laws like the Equal Pay Act and Title VII already protect women, so an amendment is not needed.','o','STOP ERA said the problems supporters described were already being fixed by laws.']];
+var so=$('#sort');ARGS.forEach(function(a,i){var d=document.createElement('div');d.className='arg';d.innerHTML='<p>'+a[0]+'</p><div class="btns" role="group" aria-label="Who made argument '+(i+1)+'"><button type="button" class="key" data-v="s" aria-pressed="false">ERA supporters</button><button type="button" class="key" data-v="o" aria-pressed="false">STOP ERA</button></div><span class="fb"></span>';so.appendChild(d);a.el=d;
+ $$('.key',d).forEach(function(b){b.addEventListener('click',function(){press(d,b);var ok=b.getAttribute('data-v')===a[1];d.classList.remove('ok','bad');d.classList.add(ok?'ok':'bad');$('.fb',d).textContent=ok?a[2]:'Not quite. Think about who would want to make this point, and try the other side.';tally()})})});
+function tally(){var r=0,n=0;ARGS.forEach(function(a){if(a.el.classList.contains('ok'))r++;if(a.el.classList.contains('ok')||a.el.classList.contains('bad'))n++});$('#sortOut').textContent=n?r+' of 8 sorted correctly so far.':''}
+
+/* ================================================================ HTML in canvas */
+/* Every effect on this page draws real HTML. Where the browser can draw HTML into a canvas, each element is moved inside a
+   <canvas content="drawable" layoutsubtree>, uploaded to WebGL as a texture and redrawn by its own shader: the two posters are
+   screen printed, the bar chart and the ratification map are set as raised type, the want ads are printed on newsprint under a
+   magnifying glass, the scoreboard lights bulb by bulb, and the campaign buttons are drawn as domed celluloid in 3D.
+   Text, buttons and the slogan box stay real and readable. Anywhere that fails, the element stays plain HTML.
+   Add #flat to the address to force that everywhere. */
+var HIC=(function(){
+ var stages={},forceFlat=/[#&]flat\b/.test(location.hash);
+ function features(){var f={markup:null,paint:false,webgl:null};try{var cp=HTMLCanvasElement.prototype,c=document.createElement('canvas');c.setAttribute('content','drawable');
+  if(c.content==='drawable')f.markup='drawable';else if('layoutSubtree' in cp)f.markup='layoutsubtree';f.paint='requestPaint' in cp||'onpaint' in cp;
+  var gp=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;f.webgl=gp?('texElementSubImage2D' in gp?'new':'texElementImage2D' in gp?'old':null):null}catch(e){}return f}
+ var feat=features();
+ var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=p;gl_Position=vec4(p.x*2.0-1.0,1.0-p.y*2.0,0.0,1.0);}';
+ var HEAD=['#version 300 es','precision highp float;',
+  'uniform sampler2D uT;uniform vec2 uSize;uniform float uSeed;uniform float uTime;in vec2 vUv;out vec4 o;',
+  'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7))+uSeed)*43758.5453);}',
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}',
+  'float fbm(vec2 p){float s=0.0,a=0.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}',
+  /* the uploaded element may arrive with straight or premultiplied alpha: dividing and clamping reads both the same way */
+  'vec3 unp(vec4 c){return clamp(c.rgb/max(c.a,0.004),0.0,1.0);}',
+  'vec3 tex(vec2 uv){return unp(texture(uT,uv));}'].join('\n');
+ function setNote(id,t){var n=document.getElementById(id);if(n)n.textContent=t}
+ function make(name,o){
+  var stage=document.getElementById(o.stage),sheet=document.getElementById(o.sheet),S={name:name,live:false,dead:false,painted:0,visible:true,ptr:[0.5,0.5,0]};stages[name]=S;
+  ['pull','refresh','wake','roll','scan','flip','need'].forEach(function(k){S[k]=function(){}});
+  if(forceFlat||!(feat.markup||feat.paint)||!feat.webgl){setNote(o.note,forceFlat?'Plain version (asked for in the address).':o.flatNote);return S}
+  var canvas=document.createElement('canvas');canvas.className='hic';canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  var gl=null;try{gl=canvas.getContext('webgl2',{alpha:!!o.alpha,antialias:false,premultipliedAlpha:true})}catch(e){}
+  if(!gl){setNote(o.note,o.flatNote);return S}
+  S.canvas=canvas;stage.insertBefore(canvas,sheet);canvas.appendChild(sheet);sheet.setAttribute('drawable','');sheet.classList.remove('flat');stage.classList.add('live');S.live=true;
+  var raf=0,anims=[],looping=false;
+  function fail(why){if(S.dead)return;S.dead=true;S.live=false;if(raf)cancelAnimationFrame(raf);raf=0;try{console.info('[help wanted] plain '+name+': '+why)}catch(e){}
+   sheet.removeAttribute('drawable');sheet.style.width='';sheet.classList.add('flat');stage.insertBefore(sheet,canvas);canvas.remove();stage.classList.remove('live');setNote(o.note,o.flatNote)}
+  S.fail=fail;
+  function sh(t,src){var x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var prog;try{prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,HEAD+'\n'+o.fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog))}catch(e){fail('shader: '+e.message);return S}
+  var U={};['uT','uSize','uSeed','uTime'].concat(o.uni||[]).forEach(function(k){U[k]=gl.getUniformLocation(prog,k)});
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,o.mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var fbo=gl.createFramebuffer(),texW=0,texH=0,variant=null,probeOK=false,dirty=true,W=1,H=1,dpr=1,seed=o.seed||1,T0=performance.now();
+  S.reseed=function(){seed=Math.random()*40};
+  canvas.addEventListener('webglcontextlost',function(e){e.preventDefault();fail('context lost')});
+  function size(){W=Math.max(1,Math.round(stage.clientWidth));if(sheet.style.width!==W+'px')sheet.style.width=W+'px';H=Math.max(1,Math.round(sheet.offsetHeight));dpr=Math.min(o.dprMax||1.5,window.devicePixelRatio||1);
+   canvas.style.height=H+'px';canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);S.W=W;S.H=H;S.dpr=dpr;
+   if(canvas.updateElementGeometry){try{canvas.updateElementGeometry(sheet,{canvasTransform:new DOMMatrix()})}catch(e){}}dirty=true}
+  function uploadWith(v){gl.bindTexture(gl.TEXTURE_2D,tex);
+   if(v==='old3'){gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet);return}
+   if(v==='old6'){gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);return}
+   var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:W*dpr,height:H*dpr};
+   /* round up: a texture even a fraction of a pixel smaller than the element rejects the upload */
+   var w=Math.max(1,Math.ceil(s.width)),hh=Math.max(1,Math.ceil(s.height));
+   if(w!==texW||hh!==texH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);texW=w;texH=hh}
+   gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+  function upload(){var tries=variant?[variant]:(feat.webgl==='new'?['sub','old3','old6']:['old3','old6']),err=null;
+   for(var i=0;i<tries.length;i++){try{uploadWith(tries[i]);variant=tries[i];if(o.mip)gl.generateMipmap(gl.TEXTURE_2D);return}catch(e){err=e}}throw err||new Error('no upload')}
+  function probe(){gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);var ok=false;
+   if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE){var px=new Uint8Array(4),tw=texW||W,th=texH||H;[[.5,.3],[.5,.5],[.3,.7],[.7,.5],[.5,.8]].forEach(function(p){gl.readPixels(Math.floor(p[0]*tw),Math.floor(p[1]*th),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);if(px[3]>0)ok=true})}else ok=true;
+   gl.bindFramebuffer(gl.FRAMEBUFFER,null);return ok}
+  S.draw=function(){if(!probeOK||S.dead)return;gl.viewport(0,0,canvas.width,canvas.height);gl.useProgram(prog);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+   gl.uniform2f(U.uSize,W,H);gl.uniform1f(U.uSeed,seed);gl.uniform1f(U.uTime,(performance.now()-T0)/1000);if(o.set)o.set(gl,U,S);gl.drawArrays(gl.TRIANGLES,0,3);S.painted++};
+  function frame(now){raf=0;if(S.dead)return;anims=anims.filter(function(f){return f(now)});S.draw();if(anims.length)raf=requestAnimationFrame(frame)}
+  S.anim=function(f){if(S.dead)return;anims.push(f);if(!raf)raf=requestAnimationFrame(frame)};
+  S.need=function(){if(!raf&&!S.dead&&probeOK)raf=requestAnimationFrame(frame)};
+  /* the effect's own loop runs while it is on screen and has something to move, then rests */
+  S.wake=function(){if(S.dead||looping||!o.loop||!probeOK||!S.visible)return;looping=true;S.anim(function(now){var k=o.loop(now,S);if(!k||!S.visible||S.dead){looping=false;return false}return true})};
+  var first=false;
+  canvas.addEventListener('paint',function(e){if(S.dead)return;
+   try{if(dirty||!e||!e.changedElements||e.changedElements.length){upload();
+     if(!probeOK){if(!probe()){if(S.visible){S.blankT=S.blankT||performance.now();S.blanks=(S.blanks||0)+1;if(S.blanks>20&&performance.now()-S.blankT>3500){fail('the element came back blank');return}}
+       setTimeout(function(){if(!S.dead&&S.visible)canvas.requestPaint()},150);return}probeOK=true;setNote(o.note,o.liveNote)}
+     dirty=false}
+    if(!first&&S.visible){first=true;if(o.first)o.first(S);S.wake()}
+    if(!raf)S.draw()}catch(err){fail('upload: '+(err&&err.message))}});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){S.visible=es[0].isIntersecting;if(S.visible&&!S.dead){canvas.requestPaint();S.wake()}}).observe(stage)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(function(){if(S.dead)return;size();canvas.requestPaint()});ro.observe(sheet);ro.observe(stage)}
+  ['input','focusin','focusout','keyup','click'].forEach(function(t){sheet.addEventListener(t,function(){if(!S.dead){dirty=true;canvas.requestPaint()}})});
+  S.refresh=function(){if(!S.dead){dirty=true;canvas.requestPaint()}};
+  if(o.pointer){var pe=function(e){var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;S.ptr=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height,1];S.wake()};
+   canvas.addEventListener('pointermove',pe);canvas.addEventListener('pointerdown',pe);
+   var off=function(){S.ptr[2]=0;S.wake()};canvas.addEventListener('pointerleave',off);canvas.addEventListener('pointercancel',off);
+   canvas.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')off()})}
+  if(o.init)o.init(S);
+  size();try{canvas.requestPaint()}catch(e){fail('no requestPaint');return S}
+  setTimeout(function wd(){if(S.dead||probeOK)return;if(document.visibilityState!=='visible'||!S.visible){setTimeout(wd,1500);return}fail('no paint arrived')},4500);
+  return S}
+ function lazy(name,o){var st=document.getElementById(o.stage),ph={};['pull','refresh','wake','roll','scan','flip','need'].forEach(function(k){ph[k]=function(){}});stages[name]=ph;
+  if(!('IntersectionObserver' in window))return make(name,o);
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();make(name,o)}},{rootMargin:'400px 0px'});io.observe(st)}
+ return {make:make,lazy:lazy,stages:stages,features:feat};
+})();
+function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
+function ease(a,b,k){return a+(b-a)*k}
+
+/* ---------------------------------------------------------------- screen print: gold screen first, then purple, each a little out of register */
+var FS_PRINT=['uniform float uPullG;uniform float uPullP;uniform vec2 uMis;',
+ 'const vec3 GOLD=vec3(0.851,0.639,0.227);',
+ /* x = purple ink (anything dark), y = gold ink (anything gold); cream and paper are knocked out */
+ 'vec2 inks(vec2 uv){vec4 c=texture(uT,uv);vec3 r=unp(c);float a=c.a;float g=a*(1.0-smoothstep(0.10,0.26,distance(r,GOLD)));float l=dot(r,vec3(0.299,0.587,0.114));float p=a*(1.0-g)*(1.0-smoothstep(0.42,0.80,l));return vec2(p,g);}',
+ 'vec2 spread(vec2 uv){vec2 t=0.9/uSize;return inks(uv)*0.4+(inks(uv+vec2(t.x,0.0))+inks(uv-vec2(t.x,0.0))+inks(uv+vec2(0.0,t.y))+inks(uv-vec2(0.0,t.y)))*0.15;}',
+ 'void main(){vec2 px=vUv*uSize;',
+ ' vec3 paper=vec3(0.957,0.925,0.851)-fbm(px*vec2(0.55,0.07))*0.045-h(floor(px))*0.018;',
+ ' vec2 warp=(vec2(fbm(px*0.004),fbm(px*0.004+7.3))-0.5)*2.2;',
+ ' float gi=spread(vUv).y;',
+ ' float pi=spread(vUv+(uMis+warp)/uSize).x;',
+ ' float edge=fbm(px*0.35)*0.32;',
+ ' gi=smoothstep(0.30+edge,0.62+edge,gi);pi=smoothstep(0.30+edge,0.62+edge,pi);',
+ ' float mesh=0.93+0.07*sin(px.x*1.7)*sin(px.y*1.7);',
+ ' float starveG=mix(0.80,1.0,smoothstep(0.30,0.70,fbm(px*0.008+3.1)));float starveP=mix(0.84,1.0,smoothstep(0.28,0.72,fbm(px*0.009+11.7)));',
+ ' float pin=step(0.992,h(floor(px*0.6)+17.0));',
+ ' float y=px.y/uSize.y;',
+ ' float frontG=uPullG*1.12,frontP=uPullP*1.12;',
+ ' float jg=(n(vec2(px.x*0.02,1.0))-0.5)*0.03,jp=(n(vec2(px.x*0.02,9.0))-0.5)*0.03;',
+ ' float revG=1.0-smoothstep(frontG-0.05,frontG,y+jg);float revP=1.0-smoothstep(frontP-0.05,frontP,y+jp);',
+ ' vec3 goldInk=vec3(0.90,0.66,0.20);vec3 plumInk=vec3(0.355,0.145,0.29);',
+ ' vec3 col=paper;',
+ ' col*=mix(vec3(1.0),goldInk,gi*starveG*mesh*revG*(1.0-pin*0.6));',
+ ' col*=mix(vec3(1.0),plumInk,pi*starveP*mesh*revP*(1.0-pin*0.6));',
+ ' float wetG=exp(-abs(y+jg-frontG+0.02)*70.0)*step(uPullG,0.999)*gi;float wetP=exp(-abs(y+jp-frontP+0.02)*70.0)*step(uPullP,0.999)*pi;',
+ ' col+=vec3(0.16)*(wetG+wetP);',
+ ' o=vec4(col,1.0);}'].join('\n');
+function printer(name,o){var pg=reduce?1:0,pp=reduce?1:0,mis=[2.2,-1.6],p0=-1;
+ o.fs=FS_PRINT;o.uni=['uPullG','uPullP','uMis'];
+ o.set=function(gl,U){gl.uniform1f(U.uPullG,pg);gl.uniform1f(U.uPullP,pp);gl.uniform2f(U.uMis,mis[0],mis[1])};
+ o.loop=function(now){if(p0<0)return false;if(reduce){pg=pp=1;p0=-1;return false}var e=(now-p0)/1000;pg=Math.min(1,e/0.85);pp=clamp((e-0.95)/0.85,0,1);if(pp>=1){p0=-1;return false}return true};
+ o.init=function(S){S.pull=function(fresh){if(S.dead)return;if(fresh){S.reseed();mis=[(Math.random()*2-1)*3.2,(Math.random()*2-1)*2.6]}p0=performance.now();if(!reduce)pg=pp=0;S.wake();S.need()}};
+ o.first=function(S){S.pull(false)};
+ return o}
+
+/* ---------------------------------------------------------------- campaign buttons: a domed celluloid face over a rolled tin rim, with a pin on the back */
+var FS_PIN=['uniform vec4 uRot;uniform vec2 uShape;uniform float uCount;',
+ 'mat3 rotM(float ax,float ay){float cx=cos(ax),sx=sin(ax),cy=cos(ay),sy=sin(ay);return mat3(cy,0.0,-sy,0.0,1.0,0.0,sy,0.0,cy)*mat3(1.0,0.0,0.0,0.0,cx,sx,0.0,-sx,cx);}',
+ 'float shp(vec2 q,float s){if(s<0.5)return length(q);vec2 a=abs(q);return max(max(a.x,a.y),(a.x+a.y)*0.70710678)/0.924;}',
+ 'vec4 pin(vec2 p,vec2 r,float s,float i){',
+ ' float S=0.84;vec3 V=vec3(0.0,0.0,1.0);vec3 L=normalize(vec3(-0.45,0.55,0.75));',
+ ' mat3 R=rotM(r.x,r.y);mat3 Rt=transpose(R);',
+ ' vec3 ro=Rt*vec3(p/S,5.0);vec3 rd=Rt*vec3(0.0,0.0,-1.0);',
+ ' vec2 sq=vec2(max(abs(cos(r.y)),0.12),max(abs(cos(r.x)),0.12));',
+ ' float sd=shp((p/S-vec2(0.07,-0.11))/sq,s);float sha=(1.0-smoothstep(0.74,1.14,sd))*0.34;',
+ ' vec4 res=vec4(vec3(0.16,0.09,0.13)*sha,sha);',
+ ' float hg=0.17;float Rs=(1.0+hg*hg)/(2.0*hg);vec3 c=vec3(0.0,0.0,hg-Rs);',
+ ' if(rd.z<-0.02){',
+ '  vec3 oc=ro-c;float b=dot(oc,rd);float k=dot(oc,oc)-Rs*Rs;float d=b*b-k;',
+ '  if(d>0.0){float t=-b-sqrt(d);vec3 P=ro+rd*t;float m=shp(P.xy,s);float aa=fwidth(m)+0.004;float cov=1.0-smoothstep(1.0-aa,1.0+aa*0.5,m);',
+ '   if(cov>0.001){vec3 N=normalize(P-c);float roll=smoothstep(0.9,1.0,m);vec2 dir=P.xy/max(length(P.xy),1e-4);',
+ '    N=normalize(mix(N,vec3(dir,0.35),roll*0.85));',
+ '    vec2 q=P.xy*(1.0-0.05*roll);vec2 uv=vec2((q.x*0.5+0.5+i)/uCount,0.5-q.y*0.5);',
+ '    vec3 face=tex(uv);vec3 Nw=R*N;',
+ '    float dif=0.74+0.30*max(dot(Nw,L),0.0);vec3 Hh=normalize(L+V);float nh=max(dot(Nw,Hh),0.0);',
+ '    float sp=pow(nh,80.0)*0.85+pow(nh,10.0)*0.10;',
+ '    vec3 Rf=reflect(-V,Nw);float win=smoothstep(0.30,0.36,Rf.y)*(1.0-smoothstep(0.52,0.58,Rf.y))*(1.0-smoothstep(0.15,0.5,abs(Rf.x+0.3)))*0.20;',
+ '    vec3 col=face*dif*(1.0-roll*0.45)+vec3(sp+win);',
+ '    col*=0.975+0.025*h(floor(gl_FragCoord.xy));',
+ '    res=res*(1.0-cov)+vec4(col,1.0)*cov;}}',
+ ' }else if(rd.z>0.02){',
+ '  float t=(0.0-ro.z)/rd.z;vec3 P=ro+rd*t;float m=shp(P.xy,s);float aa=fwidth(m)+0.004;float cov=1.0-smoothstep(1.0-aa,1.0+aa*0.5,m);',
+ '  if(cov>0.001){vec3 Nw=R*vec3(0.0,0.0,-1.0);float nh=max(dot(Nw,normalize(L+V)),0.0);float rr=length(P.xy);',
+ '   vec3 tin=vec3(0.72,0.70,0.66)*(0.97+0.03*sin(rr*70.0))*(0.92+0.08*fbm(P.xy*5.0+3.0));',
+ '   tin*=1.0-smoothstep(0.86,0.9,m)*0.25;',
+ '   float wire=(1.0-smoothstep(0.018,0.032,abs(P.y-0.22)))*step(abs(P.x),0.64);',
+ '   float clasp=1.0-smoothstep(0.06,0.08,length((P.xy-vec2(0.64,0.22))*vec2(1.0,1.6)));',
+ '   float hinge=1.0-smoothstep(0.05,0.07,length(P.xy-vec2(-0.64,0.22)));',
+ '   vec3 col=tin*(0.8+0.25*max(dot(Nw,L),0.0))+vec3(pow(nh,24.0)*0.45);',
+ '   col=mix(col,vec3(0.86,0.85,0.82)*(0.7+0.5*pow(nh,6.0)),max(max(wire,clasp),hinge));',
+ '   res=res*(1.0-cov)+vec4(col,1.0)*cov;}',
+ ' }',
+ ' return res;}',
+ 'void main(){vec2 u=vUv;float i=0.0;if(uCount>1.5){i=step(0.5,u.x);u.x=fract(u.x*2.0);}',
+ ' vec2 p=u*2.0-1.0;p.y=-p.y;vec2 r=i<0.5?uRot.xy:uRot.zw;float s=i<0.5?uShape.x:uShape.y;',
+ ' o=pin(p,r,s,i);}'].join('\n');
+function pins(name,o){var n=o.count,rot=[0,0,0,0],flip=[0,0],flipT=[0,0],t0=performance.now();
+ o.fs=FS_PIN;o.uni=['uRot','uShape','uCount'];o.alpha=true;o.pointer=true;
+ o.set=function(gl,U){gl.uniform4f(U.uRot,rot[0],rot[1]+flip[0],rot[2],rot[3]+flip[1]);gl.uniform2f(U.uShape,o.shapes[0],o.shapes[1]||0);gl.uniform1f(U.uCount,n)};
+ o.loop=function(now,S){var t=(now-t0)/1000,moving=false;
+  for(var i=0;i<n;i++){var tx=reduce?-0.12:Math.sin(t*0.8+i*1.7)*0.10-0.06,ty=reduce?0.18:Math.sin(t*0.55+i)*0.18;
+   if(S.ptr[2]){var cu=n>1?0.25+0.5*i:0.5;ty+=clamp((S.ptr[0]-cu)*1.5,-0.7,0.7);tx+=clamp((S.ptr[1]-0.5)*0.9,-0.5,0.5)}
+   var k=reduce?1:0.12,kf=reduce?1:0.085;
+   var d=Math.abs(tx-rot[2*i])+Math.abs(ty-rot[2*i+1])+Math.abs(flipT[i]-flip[i]);if(d>0.002)moving=true;
+   rot[2*i]=ease(rot[2*i],tx,k);rot[2*i+1]=ease(rot[2*i+1],ty,k);flip[i]=ease(flip[i],flipT[i],kf)}
+  return reduce?moving:true};
+ o.init=function(S){S.flip=function(){for(var i=0;i<n;i++)flipT[i]+=Math.PI*(i%2?-1:1);S.wake();S.need()}};
+ return o}
+
+/* ---------------------------------------------------------------- raised type: the element becomes a printer's chase seen in 3D */
+var FS_RELIEF=['uniform vec2 uTilt;uniform float uDepth;uniform vec3 uBg;uniform float uLod;',
+ /* ratified or measured (purple) stands tallest, gold hatching sits lower, white tiles and tracks are low, the chase itself is flat */
+ 'float lift(vec3 c){float pu=(c.r-c.g)+(c.b-c.g)*0.5;float l=dot(c,vec3(0.299,0.587,0.114));float pl=smoothstep(0.09,0.16,pu)*(1.0-smoothstep(0.5,0.68,l));float gd=1.0-smoothstep(0.17,0.31,distance(c,vec3(0.90,0.74,0.42)));float wh=1.0-smoothstep(0.06,0.13,distance(c,vec3(1.0)));return max(pl,max(gd*0.62,wh*0.24));}',
+ 'float hgt(vec2 uv){if(uv.x<0.0||uv.y<0.0||uv.x>1.0||uv.y>1.0)return -1.0;return lift(unp(textureLod(uT,uv,uLod)));}',
+ 'vec2 tuv(vec3 P,float A){return vec2(P.x/A+0.5,0.5-P.y);}',
+ 'void main(){float A=uSize.x/uSize.y;vec2 s=(vUv-0.5)*vec2(A,1.0);s.y=-s.y;',
+ ' float D=3.4*max(A,1.0);float fit=0.9;',
+ ' float cx=cos(-uTilt.x),sx=sin(-uTilt.x),cy=cos(uTilt.y),sy=sin(uTilt.y);',
+ ' mat3 R=mat3(cy,0.0,-sy,0.0,1.0,0.0,sy,0.0,cy)*mat3(1.0,0.0,0.0,0.0,cx,sx,0.0,-sx,cx);mat3 Rt=transpose(R);',
+ ' vec3 ro=Rt*vec3(0.0,0.0,D);vec3 rd=Rt*normalize(vec3(s/fit,-D));',
+ ' vec3 col=uBg;float zt=uDepth;',
+ ' if(rd.z<-1e-4){',
+ '  float t0=(zt-ro.z)/rd.z,t1=(0.0-ro.z)/rd.z,tp=t0,th=-1.0;',
+ '  for(int k=0;k<=40;k++){float t=mix(t0,t1,float(k)/40.0);vec3 P=ro+rd*t;float hh=hgt(tuv(P,A));if(hh>=0.0&&P.z<=hh*zt+1e-5){th=t;break;}tp=t;}',
+ '  if(th>=0.0){float a=tp,b=th;for(int k=0;k<6;k++){float m=(a+b)*0.5;vec3 P=ro+rd*m;float hh=hgt(tuv(P,A));if(hh>=0.0&&P.z<=hh*zt)b=m;else a=m;}',
+ '   vec3 P=ro+rd*b;vec2 uv=tuv(P,A);',
+ '   vec2 ex=vec2(1.2/uSize.x,0.0),ey=vec2(0.0,1.2/uSize.y);',
+ '   float hx=max(hgt(uv+ex),0.0)-max(hgt(uv-ex),0.0),hy=max(hgt(uv+ey),0.0)-max(hgt(uv-ey),0.0);',
+ '   float g=zt*uSize.y/2.4;vec3 N=normalize(vec3(-hx*g,hy*g,1.0));',
+ '   vec3 top=tex(uv);vec3 side=unp(textureLod(uT,uv,uLod))*0.70;',
+ '   float wall=smoothstep(0.25,0.7,1.0-N.z);',
+ '   vec3 L=normalize(vec3(-0.5,0.62,0.62));',
+ '   float shd=1.0;for(int k=1;k<=10;k++){vec3 Q=P+L*(zt*float(k)/10.0/L.z);if(hgt(tuv(Q,A))*zt>Q.z+zt*0.04){shd=0.7;break;}}',
+ '   float dif=0.64+0.36*max(dot(N,L),0.0);',
+ '   vec3 c=mix(top,side,wall)*dif*shd;',
+ '   c+=vec3(pow(max(dot(reflect(-L,N),vec3(0.0,0.0,1.0)),0.0),24.0)*0.07)*(1.0-wall);',
+ '   col=c*(0.985+0.015*h(floor(uv*uSize)));',
+ '  }else{vec3 P0=ro+rd*t1;vec2 u0=tuv(P0,A)-vec2(-0.012,0.035);vec2 dd=max(abs(u0-0.5)-0.5,0.0)*uSize;col*=1.0-0.18*exp(-length(dd)*0.08);}',
+ ' }',
+ ' o=vec4(col,1.0);}'].join('\n');
+function relief(name,o){var tilt=[0,0],rest=o.rest||[0.5,0],intro=-1;
+ o.fs=FS_RELIEF;o.uni=['uTilt','uDepth','uBg','uLod'];o.mip=true;o.pointer=true;o.dprMax=1.25;
+ o.set=function(gl,U,S){gl.uniform2f(U.uTilt,tilt[0],tilt[1]);gl.uniform1f(U.uDepth,(o.depthPx||14)*Math.min(1,0.4+S.W/1000)/Math.max(1,S.H));gl.uniform3f(U.uBg,o.bg[0],o.bg[1],o.bg[2]);gl.uniform1f(U.uLod,(o.lod||1.6)+Math.log2(S.dpr))};
+ o.loop=function(now,S){var nar=S.W<520?0.7:1,tx=rest[0]*nar,ty=rest[1];
+  if(S.ptr[2]&&!reduce){tx=clamp(rest[0]+(S.ptr[1]-0.5)*0.36,0.18,0.78);ty=clamp((S.ptr[0]-0.5)*0.5,-0.3,0.3)}
+  if(intro>=0){var e=clamp((now-intro)/1400,0,1);if(e>=1)intro=-1;else{e=1-Math.pow(1-e,3);tx*=e;ty*=e}}
+  var k=reduce?1:0.1,d=Math.abs(tx-tilt[0])+Math.abs(ty-tilt[1]);tilt[0]=ease(tilt[0],tx,k);tilt[1]=ease(tilt[1],ty,k);return intro>=0||d>0.0015};
+ o.first=function(S){if(reduce){tilt=[rest[0]*(S.W<520?0.7:1),rest[1]]}else intro=performance.now()};
+ return o}
+
+/* ---------------------------------------------------------------- newsprint: soft ink, show-through, a fold, a fresh press run, and a magnifying glass */
+var FS_NEWS=['uniform float uRoll;uniform vec3 uLoupe;',
+ 'const vec3 NEWS=vec3(0.937,0.914,0.855);',
+ 'vec3 rl(vec2 uv){return clamp(tex(uv)/NEWS,0.0,1.0);}',
+ 'vec3 sheet(vec2 uv){vec2 px=uv*uSize;',
+ ' vec3 paper=NEWS-fbm(px*vec2(0.9,0.12))*0.035-h(floor(px*0.8))*0.02;',
+ ' vec2 ed=min(uv,1.0-uv)*uSize;float edge=exp(-min(ed.x,ed.y)*0.05);paper*=mix(vec3(1.0),vec3(0.93,0.86,0.70),edge*0.55+fbm(px*0.01)*0.12);',
+ ' paper*=mix(vec3(1.0),vec3(0.92,0.84,0.70),smoothstep(0.78,0.95,fbm(px*0.02+4.0))*0.35);',
+ ' vec3 back=rl(vec2(1.0-uv.x,uv.y)+vec2(0.004,0.002));paper*=1.0-(1.0-dot(back,vec3(0.333)))*0.035;',
+ ' vec2 t=0.7/uSize;vec3 rel=rl(uv);vec3 rn=min(min(rl(uv+vec2(t.x,0.0)),rl(uv-vec2(t.x,0.0))),min(rl(uv+vec2(0.0,t.y)),rl(uv-vec2(0.0,t.y))));',
+ ' rel=min(rel,mix(vec3(1.0),rn,0.3));rel=1.0-(1.0-rel)*(0.82+0.18*fbm(px*0.5));',
+ ' float fr=uRoll*1.08-0.04;float shown=1.0-smoothstep(fr-0.015,fr,uv.y);',
+ ' vec3 col=paper*mix(vec3(1.0),rel,shown);',
+ ' float band=exp(-abs(uv.y-fr+0.01)*uSize.y*0.08)*step(uRoll,0.999);col=mix(col,col*0.55,band*0.5);',
+ ' float fold=uv.y-0.5;col*=1.0-0.07*exp(-abs(fold)*uSize.y*0.3);col*=1.0+0.025*step(0.0,fold)*exp(-fold*uSize.y*0.05);',
+ ' return col;}',
+ 'void main(){vec2 px=vUv*uSize;vec2 lp=uLoupe.xy*uSize;float Rl=min(96.0,uSize.x*0.24);vec2 d=px-lp;float r=length(d);float k=uLoupe.z;',
+ ' vec3 col=sheet(vUv);',
+ ' if(k>0.001){',
+ '  col*=1.0-(1.0-smoothstep(Rl-6.0,Rl+20.0,length(d-vec2(8.0,12.0))))*0.30*k;',
+ '  if(r<Rl+8.0){float q=clamp(r/Rl,0.0,1.0);float m=1.0+0.9*k*(1.0-0.35*q*q);',
+ '   vec2 base=uLoupe.xy+(vUv-uLoupe.xy)/m;vec2 ca=(vUv-uLoupe.xy)/m*0.02*q*q;',
+ '   vec3 lens=vec3(sheet(base+ca).r,sheet(base).g,sheet(base-ca).b)*1.03;',
+ '   lens+=pow(max(0.0,1.0-length(d/Rl-vec2(-0.42,-0.46))*3.2),3.0)*0.12;',
+ '   col=mix(col,lens,(1.0-smoothstep(Rl-1.5,Rl,r))*k);',
+ '   float ring=smoothstep(Rl-2.5,Rl-0.5,r)*(1.0-smoothstep(Rl+5.0,Rl+7.0,r));',
+ '   vec3 rim=vec3(0.17,0.14,0.13)+0.28*pow(max(0.0,-dot(normalize(d+1e-4),vec2(0.7071))),2.0);',
+ '   col=mix(col,rim,ring*k);}',
+ ' }',
+ ' o=vec4(col,1.0);}'].join('\n');
+function newsprint(name,o){var roll=reduce?1:0,r0=-1,lp=[0.5,0.5,0];
+ o.fs=FS_NEWS;o.uni=['uRoll','uLoupe'];o.pointer=true;
+ o.set=function(gl,U){gl.uniform1f(U.uRoll,roll);gl.uniform3f(U.uLoupe,lp[0],lp[1],lp[2])};
+ o.loop=function(now,S){var mv=false;
+  if(r0>=0){roll=clamp((now-r0)/1100,0,1);if(roll>=1)r0=-1;else mv=true}
+  if(S.ptr[2]){lp[0]=S.ptr[0];lp[1]=S.ptr[1]}
+  var kt=S.ptr[2]?1:0;lp[2]=reduce?kt:ease(lp[2],kt,0.18);if(Math.abs(lp[2]-kt)>0.002)mv=true;
+  return mv||(S.ptr[2]&&!reduce)};
+ o.init=function(S){S.roll=function(){if(reduce){roll=1;S.need();return}r0=performance.now();roll=0;S.wake();S.need()}};
+ o.first=function(S){S.roll()};
+ return o}
+
+/* ---------------------------------------------------------------- scoreboard: one bulb per cell, with glow */
+var FS_LED=['uniform float uScan;uniform float uCell;uniform float uLod;',
+ 'vec4 bulb(vec2 id){vec3 c=unp(textureLod(uT,(id+0.5)*uCell/uSize,uLod));float m=max(c.r,max(c.g,c.b));float on=smoothstep(0.20,0.46,m);return vec4(c/max(m,0.001)*(0.55+0.45*m),on);}',
+ 'void main(){vec2 px=vUv*uSize;float C=uCell;vec2 id=floor(px/C);vec2 f=px-(id+0.5)*C;float rows=uSize.y/C;',
+ ' float lit=step(id.y/rows,uScan*1.05);',
+ ' vec4 b=bulb(id);float d=length(f)/C;float core=1.0-smoothstep(0.26,0.40,d);',
+ ' vec3 on=b.rgb*1.12*(0.93+0.07*h(id));',
+ ' vec3 col=vec3(0.028,0.022,0.022)+core*mix(vec3(0.085,0.07,0.06),on,b.a*lit);',
+ ' col+=core*b.a*lit*(1.0-smoothstep(0.0,0.22,d))*0.32;',
+ ' vec3 g=vec3(0.0);for(int j=-2;j<=2;j++){for(int i=-2;i<=2;i++){vec2 cid=id+vec2(float(i),float(j));vec4 nb=bulb(cid);float rr=length(px-(cid+0.5)*C)/C;g+=nb.rgb*nb.a*step(cid.y/rows,uScan*1.05)*exp(-rr*rr*0.9);}}',
+ ' col+=g*0.085;',
+ ' col*=0.86+0.14*smoothstep(-0.5,0.1,f.y/C);',
+ ' vec2 vg=vUv-0.5;col*=1.0-dot(vg,vg)*0.45;',
+ ' o=vec4(col,1.0);}'].join('\n');
+function scoreboard(name,o){var scan=reduce?1:0,s0=-1;
+ o.fs=FS_LED;o.uni=['uScan','uCell','uLod'];o.mip=true;
+ o.set=function(gl,U,S){var c=S.W<520?2.3:3.2;gl.uniform1f(U.uScan,scan);gl.uniform1f(U.uCell,c);gl.uniform1f(U.uLod,Math.max(0,Math.log2(c*S.dpr)-0.6))};
+ o.loop=function(now){if(s0<0)return false;scan=clamp((now-s0)/800,0,1);if(scan>=1){s0=-1;return false}return true};
+ o.init=function(S){S.scan=function(){if(reduce){scan=1;S.need();return}s0=performance.now();scan=0;S.wake();S.need()}};
+ o.first=function(S){S.scan()};
+ return o}
+
+window.__storyhub={hic:HIC,press:HIC};
+HIC.make('hero',printer('hero',{stage:'heroStage',sheet:'heroSheet',note:'heroNote',seed:3.3,liveNote:'This poster is real text, screen printed in two inks with HTML in canvas. Pull another print and it comes out a little different.',flatNote:'In Chrome or Edge 157 and newer this poster is screen printed in two inks.'}));
+HIC.lazy('work',relief('work',{stage:'workStage',sheet:'workSheet',note:'workNote',bg:[1.0,0.98,0.94],depthPx:16,rest:[0.62,0],liveNote:'These bars are live HTML set as raised type in a printer’s chase with HTML in canvas. Move your pointer over them to tilt the plate.',flatNote:'In Chrome or Edge 157 and newer these bars stand up in 3D like raised type.'}));
+HIC.lazy('pay',pins('pay',{stage:'payPinStage',sheet:'payPin',note:'payNote',count:1,shapes:[0],seed:5.2,liveNote:'A re-created 59¢ button, drawn in 3D from live HTML with HTML in canvas. Move your pointer to tilt it, or turn it over.',flatNote:'A re-created 59¢ button. In Chrome or Edge 157 and newer it is drawn in 3D.'}));
+HIC.lazy('ads',newsprint('ads',{stage:'adStage',sheet:'adSheet',note:'adNote',seed:2.7,liveNote:'This page is live text printed on newsprint with HTML in canvas. Move your pointer over it, or touch and drag, to read through a magnifying glass.',flatNote:'In Chrome or Edge 157 and newer this page is printed on newsprint, with a magnifying glass.'}));
+HIC.lazy('sign',printer('sign',{stage:'signStage',sheet:'signSheet',note:'signNote',seed:8.1,liveNote:'Your slogan is live text printed through two screens with HTML in canvas. Type, then pull a print.',flatNote:'In Chrome or Edge 157 and newer your sign is screen printed in two inks.'}));
+HIC.lazy('map',relief('map',{stage:'mapStage',sheet:'mapSheet',note:'mapHic',bg:[1.0,0.98,0.94],depthPx:13,lod:2.7,rest:[0.5,0],liveNote:'Each state is a block of type raised with HTML in canvas: ratified states stand tallest, states that voted to take it back sit lower, and the rest stay low. Move your pointer to tilt the plate.',flatNote:'In Chrome or Edge 157 and newer each state is a block of type raised in 3D.'}));
+HIC.lazy('sport',scoreboard('sport',{stage:'sportStage',sheet:'sportSheet',note:'sportNote',seed:4.4,liveNote:'This scoreboard is live HTML lit bulb by bulb with HTML in canvas.',flatNote:'In Chrome or Edge 157 and newer this scoreboard lights up bulb by bulb.'}));
+HIC.lazy('stop',pins('stop',{stage:'stopPinStage',sheet:'stopPins',note:'stopNote',count:2,shapes:[0,1],seed:6.6,liveNote:'Two re-created campaign buttons, drawn in 3D from live HTML with HTML in canvas. Move your pointer to tilt them, or turn them over.',flatNote:'Re-created buttons. In Chrome or Edge 157 and newer they are drawn in 3D.'}));
+$('#heroPull').addEventListener('click',function(){HIC.stages.hero.pull(true)});
+$('#signPull').addEventListener('click',function(){HIC.stages.sign.pull(true)});
+$('#payFlip').addEventListener('click',function(){HIC.stages.pay.flip()});
+$('#stopFlip').addEventListener('click',function(){HIC.stages.stop.flip()});
+$$('#signDesk .key[data-ink]').forEach(function(b){b.addEventListener('click',function(){$$('#signDesk .key[data-ink]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});$('#signSheet').classList.toggle('swap',b.getAttribute('data-ink')==='gold');HIC.stages.sign.refresh();setTimeout(function(){HIC.stages.sign.pull(true)},60)})});
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

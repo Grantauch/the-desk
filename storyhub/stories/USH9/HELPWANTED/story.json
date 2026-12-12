@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HELPWANTED",
+  "course": "USH9",
+  "lessonCode": "HELPWANTED",
+  "title": "help wanted",
+  "audience": "students",
+  "narrativeQuestion": "In 1965 newspapers still printed separate want ads for men and women. What caused the women's rights movement of the 1960s and 1970s, how did it unfold through population shifts, birth control, work, NOW and the Equal Rights Amendment, and why did its biggest goal fall three states short?",
+  "standards": [
+    "MI USHG 8.3.3 Women's Rights"
+  ],
+  "chapters": [
+    {
+      "id": "numbers",
+      "title": "Who's working",
+      "claim": "Between 1950 and 1980 the share of women working for pay rose from about one in three to more than half, fastest among married mothers of young children, even while popular culture praised the full-time homemaker.",
+      "namedPeople": [
+        {
+          "name": "Betty Friedan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "pill",
+      "title": "The pill",
+      "claim": "The birth control pill and the Griswold and Eisenstadt rulings let women decide when to have children, which made longer schooling and steady careers easier to plan.",
+      "namedPeople": [
+        {
+          "name": "Margaret Sanger",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Katharine McCormick",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Pope Paul VI",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "pay",
+      "title": "Equal pay",
+      "claim": "Kennedy's commission documented unequal treatment and the Equal Pay Act of 1963 banned unequal pay for the same job, but the gap held because most women worked in different, lower paid jobs.",
+      "namedPeople": [
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Eleanor Roosevelt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Esther Peterson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04"
+      ],
+      "interactionIds": [
+        "I01",
+        "I03",
+        "I04"
+      ]
+    },
+    {
+      "id": "ads",
+      "title": "One word",
+      "claim": "The word sex entered Title VII through an opponent's amendment that Martha Griffiths of Michigan defended, and enforcement lagged until women pressed the EEOC and the courts ended sex-labeled want ads.",
+      "namedPeople": [
+        {
+          "name": "Howard W. Smith",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Martha Griffiths",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A11"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "now",
+      "title": "Organizing",
+      "claim": "NOW lobbied, sued and picketed for enforcement while younger women's liberation groups organized around personal experience, and Black, Latina and working-class women pushed the movement to see race and class.",
+      "namedPeople": [
+        {
+          "name": "Betty Friedan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Pauli Murray",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Aileen Hernandez",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Shirley Chisholm",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Parren Mitchell",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Charles Rangel",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A10"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "era",
+      "title": "The amendment",
+      "claim": "Martha Griffiths forced the Equal Rights Amendment out of committee with a discharge petition, Congress passed it by huge margins, and 22 states ratified within a year, Michigan among them.",
+      "namedPeople": [
+        {
+          "name": "Alice Paul",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Emanuel Celler",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Martha Griffiths",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "nine",
+      "title": "Title IX",
+      "claim": "Title IX banned sex discrimination in federally funded schools without needing the states, and girls' participation in high school sports grew about sevenfold in six years.",
+      "namedPeople": [
+        {
+          "name": "Edith Green",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Patsy Mink",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Birch Bayh",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A14"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "stop",
+      "title": "STOP ERA",
+      "claim": "Phyllis Schlafly's STOP ERA campaign turned the amendment into a fight over the draft, family support and federal power, ratifications stalled at 35, and the amendment ran out of time in 1982.",
+      "namedPeople": [
+        {
+          "name": "Phyllis Schlafly",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Jesse Helms",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Orrin Hatch",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Rosalynn Carter",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Betty Ford",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lady Bird Johnson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A14"
+        },
+        {
+          "name": "Barbara Jordan",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Bella Abzug",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "A13",
+        "A14",
+        "A15"
+      ],
+      "interactionIds": [
+        "I09",
+        "I10"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Your poster",
+      "claim": "The student analyzes the causes and course of the movement and judges what it won, what it did not win, and why.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "The want ad page is a re-creation built from the kinds of jobs, wording and weekly pay printed in 1960s classified sections, and the page says so. It is not a reproduction of any one newspaper.",
+    "Pay ratios are the median earnings of women working full time all year as a percent of men's, from the Department of Labor Women's Bureau, The Earnings Gap Between Women and Men (1979), Table 1.",
+    "Labor force figures are Bureau of Labor Statistics participation rates for women 16 and older and for married women with husband present and children under 6. Births per woman are rounded total fertility rates.",
+    "High school athlete counts are National Federation of State High School Associations survey totals for 1971 to 1972 and 1977 to 1978.",
+    "Ratification and rescission years follow the National Archives and state records: 22 states in 1972, 30 by 1973, 33 by 1974, 34 by 1975 and 35 by January 1977. Nebraska, Tennessee, Idaho, Kentucky and South Dakota voted to rescind, and whether a rescission counts has never been settled.",
+    "Betty Friedan's book and NOW's Statement of Purpose are quoted only in short phrases. The Title IX sentence and ERA Section 1 are exact federal text.",
+    "The campaign buttons are re-created in the lesson's own design. 59 cents buttons and ERA Yes buttons were both sold in the 1970s, and the red octagon STOP ERA badge appears in the 1977 photograph.",
+    "Historians disagree about whether Howard Smith added sex to Title VII to help women or to sink the bill, and the page presents both readings."
+  ]
+}

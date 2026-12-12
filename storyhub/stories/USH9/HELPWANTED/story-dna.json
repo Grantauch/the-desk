@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HELPWANTED",
+  "title": "help wanted",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a 1970s movement print shop: two-ink silkscreen posters, campaign buttons, newsprint classifieds and a gym scoreboard, with dry, plain talk about what changed and what did not"
+    ],
+    "paletteIntent": "the plum and goldenrod of the 1970 Women's Liberation poster for every print and chosen control, cream poster stock and yellowed newsprint for paper, the red of the STOP ERA octagon for the opposition, and a black scoreboard with warm bulbs for Title IX",
+    "typographyIntent": "a condensed poster grotesque for slogans, numbers and section numbers, a soft display serif for headings, a book serif for the reading, a condensed newspaper sans for the want ads and a plain sans for controls",
+    "textureLanguage": [
+      "two inks pulled through a silkscreen mesh, a little out of register, with starved and pinholed patches",
+      "domed celluloid buttons over a rolled tin rim",
+      "newsprint with show-through, a fold and soft ink",
+      "raised type locked in a printer's chase",
+      "incandescent scoreboard bulbs"
+    ],
+    "shapeLanguage": "round numbered sheet badges, square poster sheets, pill-shaped keys, circular and octagonal campaign buttons, bar tracks, and state blocks set like type",
+    "motionGrammar": [
+      "a squeegee pulls gold, then purple, down each poster",
+      "a fresh press run rolls down the want ads when the edition changes",
+      "the type plate tilts back and its blocks rise",
+      "buttons sway, catch the light and turn over to show the pin",
+      "the scoreboard relights row by row"
+    ],
+    "interactionSignature": [
+      "pull a print of a poster or your own strike sign",
+      "read the want ads through a magnifying glass",
+      "raise the ratification map year by year",
+      "turn a campaign button over",
+      "sort arguments between ERA supporters and STOP ERA"
+    ],
+    "densityRhythm": "Nine numbered sheets, each a reading block with archival pictures, most with an instrument and a sheet question, a Michigan box in sheets 04 and 08, then terms and a closing judgment.",
+    "archivalBehavior": "Every picture credits its collection and catalog number. Exact federal text is quoted in full; copyrighted books and statements are quoted only in short phrases. The want ads and buttons are labeled as re-creations.",
+    "endingLanguage": "The student writes the last word: how population shifts, the pill, work, NOW and the ERA caused and shaped the movement, and a judgment of what it won and why it fell short."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The two inks of the 1970 Yanker Women's Liberation poster, the cream stock of movement posters, the newsprint of 1960s classified pages, and the red octagon on Phyllis Schlafly's badge in the 1977 Leffler photograph",
+    "edgeTreatment": "White plates with a hard plum or gold offset shadow for photographs and documents, cream instrument desks with a gold offset, and plum Michigan boxes",
+    "controlLanguage": "Pill-shaped keys with ink borders that fill plum when chosen, and Pull a print buttons under each poster",
+    "spacingLanguage": "Each section is a numbered sheet with a round plum badge, a short name and its years, like a run of posters in a print shop",
+    "transitionLanguage": "Natural scrolling. Eight elements are live HTML redrawn through HTML in canvas: two silkscreen posters, a raised-type bar chart and ratification map, newsprint want ads with a magnifier, a bulb scoreboard and three 3D campaign buttons. Each stays plain HTML where HTML in canvas is missing."
+  }
+}
