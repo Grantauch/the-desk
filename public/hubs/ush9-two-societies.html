@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Societies | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub comparing the civil unrest in Detroit and Newark in July 1967: the sparks, the long causes in housing, jobs and policing, the week itself, what the Kerner Commission found, and what followed, with Detroit's Eight Mile wall, Flint's open housing vote and the Michigan Fair Housing Act.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@700&family=Courier+Prime:wght@400;700&family=IBM+Plex+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b111c;--night2:#101a2c;--panel:#162238;--line:#2e3f60;--text:#e8ebf1;--soft:#b3bed1;
+  --paper:#efe9da;--paper2:#e2dac6;--ink:#15171c;--inksoft:#4a4f5c;
+  --amber:#f2b441;--ember:#ff6a2b;--red:#b3261e;--steel:#9fb2d6;
+  --disp:'Big Shoulders Display','Arial Narrow','Impact',sans-serif;--sten:'Big Shoulders Stencil Display','Big Shoulders Display','Arial Narrow',sans-serif;
+  --type:'Courier Prime','Courier New',monospace;--ui:'IBM Plex Sans','Helvetica Neue',Arial,sans-serif;--serif:'Source Serif 4',Georgia,serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--night);color:var(--text);font:400 1.08rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+main{position:relative;z-index:2}
+a{color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--amber);color:var(--ink);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* HTML in canvas stages, each with a plain HTML fallback */
+.stage{position:relative}
+.stage canvas.hic{display:block;width:100%;position:relative;z-index:1}
+.hicnote{font:600 .74rem/1.45 var(--ui);letter-spacing:.04em;color:var(--soft);margin:10px 0 0;text-transform:uppercase}
+
+/* hero: the title card is a night street */
+.hero{padding:0 0 5vh;position:relative}
+.marquee{background:linear-gradient(180deg,#070b13 0%,#0d1524 46%,#2a1a1c 80%,#7a3214 100%);padding:clamp(44px,9vh,96px) clamp(16px,5vw,70px) 0;text-align:center;position:relative;overflow:hidden}
+.marquee .kick{font:700 .8rem/1.4 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin:0 0 20px}
+.marquee .over{font:700 clamp(1rem,2.2vw,1.5rem)/1.2 var(--type);color:var(--amber);margin:0 0 4px;letter-spacing:.04em}
+h1{font:900 clamp(3.4rem,13.5vw,10.5rem)/.86 var(--disp);letter-spacing:.01em;text-transform:uppercase;margin:0;color:var(--paper)}
+h1 em{font-style:normal;color:var(--amber)}
+.marquee .under{font:700 clamp(.95rem,2vw,1.4rem)/1.35 var(--type);color:var(--paper);margin:18px auto 0;max-width:34em}
+.marquee .under cite{display:block;font:600 .72rem/1.4 var(--ui);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:8px}
+/* rooftops along the bottom of the title card */
+.roofs{display:flex;align-items:flex-end;gap:0;height:clamp(60px,12vw,130px);margin:clamp(26px,5vw,56px) calc(-1*clamp(16px,5vw,70px)) 0}
+.roofs i{display:block;flex:1;background:#05080e;border-top:2px solid #0e1626}
+.herotext{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,56px);align-items:start;margin-top:clamp(36px,6vh,60px)}
+.hero .lede{font-size:clamp(1.06rem,1.4vw,1.2rem);margin:0}
+.std{font:600 .82rem/1.5 var(--ui);color:var(--soft);margin:16px 0 0}
+.docket{margin:0;padding:0;list-style:none;border-top:3px solid var(--amber)}
+.docket li{border-bottom:1px solid var(--line)}
+.docket a{display:flex;gap:12px;align-items:baseline;padding:8px 0;color:var(--text);text-decoration:none;font:600 .95rem/1.25 var(--ui)}
+.docket a b{font:800 1.15rem/1 var(--disp);color:var(--amber);min-width:1.9em}
+.docket a:hover{color:var(--amber)}
+
+/* sections */
+section.sh{padding:clamp(60px,9vh,108px) 0 clamp(40px,6vh,70px);position:relative}
+section.sh:nth-of-type(even){background:var(--night2)}
+.slug{display:flex;align-items:center;gap:16px;margin-bottom:24px;border-bottom:2px solid var(--line);padding-bottom:12px}
+.slug .no{font:900 clamp(1.6rem,3vw,2.2rem)/1 var(--disp);color:var(--ink);background:var(--amber);padding:.3em .42em .24em;flex:none}
+.slug .name{font:700 .98rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.slug .when{margin-left:auto;font:700 1rem/1 var(--type);letter-spacing:.06em;color:var(--soft)}
+h2{font:800 clamp(2.2rem,5vw,3.9rem)/.98 var(--disp);letter-spacing:.01em;text-transform:uppercase;margin:0 0 22px;color:var(--paper)}
+h3{font:700 1.12rem/1.25 var(--ui);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:26px}
+blockquote{margin:24px 0;padding:18px 22px;background:var(--paper);color:var(--ink);font:700 1.06rem/1.55 var(--type);border-left:8px solid var(--amber)}
+blockquote cite{display:block;font:600 .74rem/1.4 var(--ui);font-style:normal;letter-spacing:.12em;color:var(--inksoft);margin-top:10px;text-transform:uppercase}
+figure{margin:0}
+/* a photo clipped into the case file */
+.plate{background:var(--paper);color:var(--ink);padding:12px 12px 4px;position:relative;box-shadow:0 18px 26px -16px rgba(0,0,0,.9)}
+.plate img{display:block;width:100%;height:auto;filter:contrast(1.04)}
+.plate figcaption{font:400 .9rem/1.45 var(--serif);padding:10px 2px 8px}
+.plate figcaption small{display:block;font:600 .68rem/1.4 var(--ui);letter-spacing:.06em;color:var(--inksoft);margin-top:4px;text-transform:uppercase}
+.plate::after{content:attr(data-ex);position:absolute;top:-10px;left:14px;background:var(--amber);color:var(--ink);font:700 .7rem/1 var(--type);letter-spacing:.1em;padding:5px 8px 4px;text-transform:uppercase}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px;align-items:start}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 18px;align-items:start;margin-top:34px}
+/* the Michigan box: a paper memo */
+.mich{background:var(--paper);color:var(--ink);padding:26px 26px 22px;margin:38px 0 0;position:relative;border-top:8px solid var(--amber)}
+.mich b.k{display:inline-block;font:700 .9rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--paper);background:var(--ink);padding:8px 11px 6px;margin-bottom:12px}
+.mich .pair{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+.mich a{color:#7a3a00}
+.mich p:last-child{margin-bottom:0}
+.mich .plate{box-shadow:none;border:1px solid #c9c0a8;margin-top:8px}
+
+/* instruments */
+.desk{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--amber);padding:clamp(18px,3vw,28px);margin:38px 0 0}
+.desk .lab{font:700 1rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:700 .86rem/1.1 var(--ui);letter-spacing:.02em;background:transparent;color:var(--text);border:2px solid var(--steel);padding:10px 14px;cursor:pointer;border-radius:3px}
+.key:hover{border-color:var(--amber)}
+.key[aria-pressed=true]{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.readout{font:400 1.02rem/1.6 var(--serif);min-height:3.2em;margin:14px 0 0}
+.readout strong{font-family:var(--ui);font-weight:700;color:var(--amber)}
+
+/* 01 spark or cause */
+.sort{display:grid;gap:10px}
+.arg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;background:var(--paper);color:var(--ink);font-family:var(--type)}
+.arg p{margin:0;font-size:.98rem;line-height:1.45}
+.arg .btns{display:flex;gap:6px}
+.arg .key{padding:8px 10px;font-size:.78rem;color:var(--ink);border-color:var(--ink)}
+.arg .key[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.arg .fb{grid-column:1/-1;font:400 .92rem/1.45 var(--serif);color:#2c313c;display:none}
+.arg.ok{box-shadow:inset 7px 0 0 #1c7a4c}
+.arg.bad{box-shadow:inset 7px 0 0 var(--red)}
+.arg.ok .fb,.arg.bad .fb{display:block}
+.tally{font:700 1rem/1.3 var(--ui);margin:14px 0 0}
+
+/* 02 the wall: five slabs of concrete */
+.wall{display:grid;grid-auto-rows:1fr;gap:0}
+.wall.flat{gap:10px}
+.slab{background:#b7b2a6;color:#15171c;padding:clamp(16px,3.2vw,34px) clamp(16px,3.6vw,40px);display:flex;flex-direction:column;justify-content:center;gap:8px;border-bottom:3px solid #8f8a7f;min-height:15em}
+.slab .yr{font:700 clamp(2.6rem,8vw,5rem)/.9 var(--sten);color:#15171c;margin:0;letter-spacing:.02em}
+.slab .ttl{font:800 clamp(1.15rem,2.6vw,1.7rem)/1.05 var(--disp);text-transform:uppercase;letter-spacing:.03em;margin:0;color:#7a1c14}
+.slab p{font:700 clamp(.9rem,1.5vw,1.02rem)/1.5 var(--type);margin:0;max-width:40em}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:4px 0 2px;max-width:34em}
+.grades span{font:700 .78rem/1.2 var(--ui);padding:7px 6px;text-align:center;color:#15171c}
+.grades .ga{background:#8fc98a}.grades .gb{background:#8db5e8}.grades .gc{background:#eedc6a}.grades .gd{background:#e88a7c}
+.wallwrap{max-width:900px;margin:0 auto}
+
+/* 03 two cities on one sheet */
+.ledger{width:100%;border-collapse:collapse;background:var(--paper);color:var(--ink);font:400 .95rem/1.4 var(--type)}
+.ledger caption{caption-side:top;text-align:left;font:700 .9rem/1.3 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--amber);padding:10px 12px 8px}
+.ledger th,.ledger td{padding:10px 12px;border-bottom:1px solid #c9c0a8;text-align:left;vertical-align:top}
+.ledger thead th{font:800 1.3rem/1 var(--disp);text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--paper)}
+.ledger tbody th{font:700 .8rem/1.3 var(--ui);text-transform:uppercase;letter-spacing:.06em;color:#3a3f4c;width:22%}
+.tablewrap{overflow-x:auto;margin:34px 0 0}
+.griev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.gv{font:700 .86rem/1.3 var(--ui);text-align:left;background:transparent;color:var(--text);border:2px solid var(--steel);padding:11px 12px;cursor:pointer;border-radius:3px;min-height:3.6em;position:relative}
+.gv[aria-pressed=true]{border-color:var(--amber);box-shadow:inset 0 0 0 2px var(--amber)}
+.gv i{display:none;font:700 .68rem/1 var(--ui);font-style:normal;letter-spacing:.08em;text-transform:uppercase;margin-top:7px;padding:4px 6px 3px;color:var(--ink)}
+.griev.shown .gv i{display:inline-block}
+.griev.shown .gv.l1{background:#3a2412;border-color:var(--ember)}.griev.shown .gv.l1 i{background:var(--ember)}
+.griev.shown .gv.l2 i{background:var(--amber)}.griev.shown .gv.l3 i{background:var(--steel)}
+.do{font:700 .92rem/1 var(--ui);background:var(--amber);color:var(--ink);border:0;padding:12px 18px;cursor:pointer;border-radius:3px;margin-top:14px}
+.do[disabled]{opacity:.45;cursor:default}
+
+/* 04 the week: step keys, the two night maps, the wire */
+.stepkeys{position:sticky;top:0;z-index:6;background:linear-gradient(180deg,var(--panel) 80%,rgba(22,34,56,0));padding:10px 0 14px;margin:0 0 4px}
+.stepkeys .keys{margin:0}
+.steptitle{font:800 clamp(1.5rem,3.4vw,2.2rem)/1 var(--disp);text-transform:uppercase;letter-spacing:.03em;color:var(--paper);margin:8px 0 14px}
+.maps{display:grid;grid-template-columns:minmax(0,.64fr) minmax(0,1fr);gap:14px;background:#070b13;padding:14px}
+.maps.flat{border:1px solid var(--line)}
+.mapc{margin:0;min-width:0}
+.mapc h3{font:800 clamp(1.2rem,2.6vw,1.7rem)/1 var(--disp);text-transform:uppercase;letter-spacing:.05em;color:var(--paper);margin:0 0 2px}
+.mapc .day{font:700 .82rem/1.3 var(--type);color:var(--amber);margin:0 0 8px;min-height:1.3em}
+.mapc svg{display:block;width:100%;height:auto;background:#0b111c}
+.mapc ol{margin:8px 0 0;padding:0 0 0 1.4em;font:500 .8rem/1.45 var(--ui);color:var(--soft)}
+.maps svg .water{fill:#0a2338}.maps svg .city{fill:#1a2336;stroke:#3a4a6a;stroke-width:2}.maps svg .hole{fill:#111a2a;stroke:#3a4a6a;stroke-width:1.5}
+.maps svg .river{fill:none;stroke:#0a2338;stroke-width:26;stroke-linecap:round;stroke-linejoin:round}.maps svg .isle{fill:#1a2336}
+.maps svg .st{fill:none;stroke:#f2b441;stroke-width:2.4;opacity:.8}.maps svg .st2{fill:none;stroke:#f2b441;stroke-width:1.5;opacity:.6}
+.maps svg .fwy{fill:none;stroke:#8fa3c8;stroke-width:4;stroke-dasharray:10 6}
+.maps svg .lb{fill:#f6d58c;font:600 20px var(--ui);text-anchor:middle}.maps svg .wl{fill:#7fa3c8;font:italic 20px var(--serif);text-anchor:middle}
+.maps svg .hl{fill:#a9b6cc;font:600 16px var(--ui)}.maps svg .sec{fill:#fff;font:700 17px var(--ui);letter-spacing:2px}
+.maps svg .fire{fill:#ff4010;display:none}.maps svg .ash{fill:#6e5f5a;display:none}
+.maps svg .mk circle{fill:#efe9da;stroke:#0b111c;stroke-width:2}.maps svg .mk text{font:700 20px var(--ui);text-anchor:middle;fill:#0b111c}
+.maps svg .mk.hot circle{fill:#ffd23c}
+.maps svg .spark circle{fill:#ffd23c}.maps svg .spark .ring{fill:none;stroke:#ffd23c;stroke-width:3}
+.maps svg .scale line{stroke:#fff;stroke-width:3}.maps svg .scale text{fill:#fff;font:600 16px var(--ui);text-anchor:middle}
+.maps svg .med{fill:none;stroke:#efe9da;stroke-width:2;stroke-dasharray:5 4}
+.maps svg .s4,.maps svg .s5,.maps svg .spark{display:none}
+.maps.s1 svg .spark,.maps.s2 svg .spark{display:block}
+.maps.s2 svg .f2,.maps.s3 svg .f3,.maps.s4 svg .f4,.maps.s5 svg .f5{display:block}
+.maps.s3 svg .a3,.maps.s4 svg .a4,.maps.s5 svg .a5{display:block}
+.maps.s4 svg .s4,.maps.s5 svg .s5{display:block}
+.maps.s4 svg g.s4,.maps.s5 svg g.s5{display:inline}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 0}
+.daycard{background:var(--night);border:1px solid var(--line);padding:16px 18px}
+.daycard h4{font:800 1.3rem/1 var(--disp);text-transform:uppercase;letter-spacing:.05em;margin:0 0 2px;color:var(--amber)}
+.daycard .d{font:700 .8rem/1.3 var(--type);color:var(--soft);margin:0 0 8px}
+.daycard p{font-size:.98rem;line-height:1.55;margin:0}
+/* the wire: a strip of teletype paper */
+.wirewrap{max-width:660px;margin:26px auto 0}
+.wire{background:#eee4c4;color:#1a1a1a;padding:clamp(18px,3vw,30px) clamp(16px,3vw,34px) clamp(20px,3vw,30px);font:700 clamp(.84rem,1.5vw,.98rem)/1.55 var(--type);text-transform:uppercase}
+.wire.flat{box-shadow:0 18px 26px -16px rgba(0,0,0,.9)}
+.wire .hd{border-bottom:2px dashed #7b7257;padding-bottom:8px;margin:0 0 12px;display:flex;justify-content:space-between;gap:10px;color:#4a4636}
+.wire p{margin:0 0 .9em}
+.wire p:last-child{margin-bottom:0}
+.stage.live .wire{padding-top:60px}
+.stage.live.roller::before{content:"";position:absolute;left:calc(var(--padx,20px) - 16px);right:calc(var(--padx,20px) - 16px);top:calc(var(--pady,16px) + 11px);height:44px;border-radius:9px;background:linear-gradient(180deg,#3b4254,#11151d 60%,#06080c);box-shadow:0 8px 12px rgba(0,0,0,.6);z-index:0}
+
+/* 05 the light table */
+.table{display:grid;grid-auto-rows:1fr}
+.lt{display:grid;grid-template-rows:auto repeat(4,1fr);gap:0;padding:clamp(14px,2.6vw,26px)}
+.lt-top{background:#e9e1cb;color:#17181c}
+.lt-bot{background:#f7f4ea;color:#10233f}
+.lt h3{font:700 .9rem/1.2 var(--type);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid currentColor}
+.lt .row{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed rgba(0,0,0,.35)}
+.lt .row b{font:800 1.05rem/1.05 var(--disp);text-transform:uppercase;letter-spacing:.04em}
+.lt .row p{font:700 clamp(.84rem,1.4vw,.96rem)/1.45 var(--type);margin:0}
+.lt .row small{display:block;font:600 .68rem/1.35 var(--ui);letter-spacing:.04em;margin-top:5px;opacity:.85}
+.lt-bot .row p{font-family:var(--serif);font-weight:600;font-size:clamp(.9rem,1.45vw,1.02rem)}
+.table.flat{gap:14px;grid-auto-rows:auto}
+.rounds{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:flex-end;margin:6px 0 0}
+.rounds figure{display:flex;flex-direction:column;gap:8px;max-width:17em}
+.rounds i{display:block;background:var(--amber)}
+.rounds figcaption{font:500 .86rem/1.45 var(--ui);color:var(--soft)}
+.rounds figcaption b{color:var(--text);font-weight:700}
+/* the lights */
+.lights{background:#070b13;padding:clamp(16px,3vw,30px);display:grid;grid-template-columns:minmax(0,26fr) minmax(0,43fr);gap:clamp(16px,3vw,40px)}
+.lights.flat{border:1px solid var(--line)}
+.lights h3{font:800 clamp(1.15rem,2.4vw,1.6rem)/1 var(--disp);letter-spacing:.05em;text-transform:uppercase;color:#b9c2d3;margin:0 0 12px}
+.lights h3 span{font:700 .8rem/1.2 var(--type);color:var(--soft);letter-spacing:.02em;text-transform:none;display:block;margin-top:4px}
+.lamps{display:flex;flex-wrap:wrap;gap:clamp(9px,1.6vw,16px)}
+.lamps i{display:block;width:clamp(11px,1.7vw,16px);aspect-ratio:1;border-radius:50%;background:#ffe2a0}
+.lamps i.dim{background:#3d3a35}
+.lamps i.c1{background:#ffe2a0}.lamps i.c2{background:#6aa6ff}.lamps i.c3{background:#ffffff}.lamps i.c4{background:#ff9450}.lamps i.c5{background:#6dffa0}
+.lkey{margin:14px 0 0;padding:0;list-style:none;font:500 .86rem/1.5 var(--ui);color:var(--soft);display:grid;gap:2px}
+.lkey li::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;background:var(--c,#ffe2a0);border:1px solid #8793ab}
+
+/* 06 the report */
+.report{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,44px);font:700 clamp(.95rem,1.6vw,1.08rem)/1.7 var(--type);box-shadow:0 18px 26px -16px rgba(0,0,0,.9)}
+.report .rh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--inksoft);border-bottom:2px solid var(--ink);padding-bottom:10px;margin:0 0 16px}
+.report p.big{font:800 clamp(1.5rem,4vw,2.7rem)/1.08 var(--disp);text-transform:uppercase;letter-spacing:.01em;margin:0 0 14px}
+.report p{margin:0 0 .9em}.report p:last-child{margin:0}
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.choice{font:inherit;text-align:left;background:var(--paper);color:var(--ink);border:0;border-top:8px solid var(--steel);padding:14px 14px 12px;cursor:pointer;border-radius:0}
+.choice b{display:block;font:800 1.35rem/1 var(--disp);text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px}
+.choice span{display:block;font:700 .86rem/1.4 var(--type)}
+.choice[aria-pressed=true]{border-top-color:var(--ember);box-shadow:0 0 0 3px var(--amber)}
+
+/* 07 the skyline of census counts */
+.sky{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:0;background:#070b13}
+.sky .cell{padding:9px 6px 8px;text-align:center;color:var(--paper);background:#121b2d;border:1px solid #070b13;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:86px}
+.sky .cell.nw{background:#1d2740}
+.sky .cell b{font:800 clamp(1.15rem,3vw,1.7rem)/1 var(--disp);letter-spacing:.04em;color:var(--amber)}
+.sky .cell span{font:700 clamp(.72rem,1.6vw,.92rem)/1.15 var(--ui)}
+.sky .cell i{font:600 clamp(.58rem,1.2vw,.7rem)/1.1 var(--ui);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.sky.flat{border:1px solid var(--line);gap:1px;grid-template-columns:repeat(8,minmax(0,1fr))}
+.skywrap{max-width:980px;margin:0 auto}
+.flight{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.flight div{background:var(--night);border:1px solid var(--line);padding:12px 14px}
+.flight b{display:block;font:800 1.7rem/1 var(--disp);color:var(--amber);letter-spacing:.02em}
+.flight span{font:600 .8rem/1.3 var(--ui);color:var(--soft)}
+
+/* 08 the word */
+.words{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.word{font:inherit;background:transparent;color:var(--paper);border:2px solid var(--steel);padding:16px 10px 14px;cursor:pointer;border-radius:3px;text-align:center}
+.word b{display:block;font:900 clamp(1.4rem,3.4vw,2.3rem)/1 var(--disp);text-transform:uppercase;letter-spacing:.02em}
+.word[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.headline{background:var(--paper);color:var(--ink);padding:16px 20px;margin:16px 0 0;font:900 clamp(1.5rem,4.4vw,3rem)/1 var(--disp);text-transform:uppercase;letter-spacing:.01em}
+.headline small{display:block;font:700 .8rem/1.4 var(--type);letter-spacing:.08em;color:var(--inksoft);margin-bottom:8px}
+
+/* questions, terms, footer */
+.qbox{background:var(--paper);color:var(--ink);padding:clamp(18px,3vw,28px);margin:38px 0 0;border-left:8px solid var(--amber)}
+.qbox h4{font:700 .95rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.q label{display:block;font:600 1.04rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:2px solid var(--ink);background:#fbf8ef;color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:600 .74rem/1.3 var(--ui);color:var(--inksoft);margin-top:6px}
+.qbox :focus-visible{outline-color:var(--red)}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--amber);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:800 1.3rem/1.05 var(--disp);text-transform:uppercase;letter-spacing:.03em;color:var(--amber);margin-bottom:6px}
+.term i{display:block;font:600 .74rem/1.4 var(--ui);font-style:normal;color:var(--soft);margin-top:8px}
+footer{padding:60px 0 120px;border-top:2px solid var(--line);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:700 .8rem/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(11,17,28,.98) 62%,rgba(11,17,28,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .78rem/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;background:var(--night);color:var(--text);border:2px solid var(--steel);padding:8px 12px 7px;cursor:pointer;border-radius:3px}
+.cast button[aria-expanded=true]{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.castnow{font:700 .9rem/1.2 var(--type);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--paper);color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border-top:6px solid var(--amber);box-shadow:0 14px 30px rgba(0,0,0,.7)}
+.castpanel b{display:block;font:700 .9rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+@media (max-width:860px){
+  .herotext,.cols,.mich .pair,.days{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:7px 9px 6px;font-size:.72rem}
+  .slug{flex-wrap:wrap}.slug .when{margin-left:0;flex-basis:100%}
+  .arg{grid-template-columns:1fr}
+  .griev{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trio{grid-template-columns:1fr 1fr}
+  .maps{grid-template-columns:1fr}
+  .choices{grid-template-columns:1fr}
+  .words,.flight{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sky.flat{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .lights{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .pair,.trio,.griev{grid-template-columns:1fr}
+  .maps svg .lb,.maps svg .wl{font-size:24px}.maps svg .hl{font-size:20px}.maps svg .sec{font-size:19px;letter-spacing:1px}.maps svg .scale text{font-size:20px}
+  .maps svg.det .lb,.maps svg.det .wl{font-size:36px}.maps svg.det .minor{display:none}.maps svg.det .sec{font-size:28px;letter-spacing:0}.maps svg.det .scale text{font-size:30px}.maps svg.det .mki{transform:scale(1.7)}.maps svg .mki{transform:scale(1.15)}
+  .lt .row{grid-template-columns:1fr;gap:4px}
+  .grades{grid-template-columns:repeat(2,1fr)}
+  .stepkeys .key{padding:10px 15px;font-size:.9rem}.stepkeys .key span{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#questions">Skip to the first part</a>
+<main>
+<header class="hero">
+ <div class="stage" id="heroStage">
+  <div class="marquee flat" id="heroSheet">
+   <p class="kick">U.S. History 9 · Civil rights after 1965 · StoryHub</p>
+   <p class="over">Newark, July 12. Detroit, July 23. 1967.</p>
+   <h1>Two <em>Societies</em></h1>
+   <p class="under">“Our nation is moving toward two societies, one black, one white&mdash;separate and unequal.”<cite>Report of the National Advisory Commission on Civil Disorders, 1968</cite></p>
+   <div class="roofs" aria-hidden="true"><i style="height:38%"></i><i style="height:62%"></i><i style="height:45%"></i><i style="height:80%"></i><i style="height:52%"></i><i style="height:30%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:58%"></i><i style="height:44%"></i><i style="height:76%"></i><i style="height:34%"></i><i style="height:90%"></i><i style="height:60%"></i><i style="height:48%"></i><i style="height:72%"></i><i style="height:36%"></i><i style="height:56%"></i><i style="height:84%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:32%"></i></div>
+  </div>
+ </div>
+ <div class="wrap">
+  <p class="hicnote" id="heroNote">Title card.</p>
+  <div class="herotext">
+   <div>
+    <p class="lede">In July 1967 two American cities burned eleven days apart. In Newark, New Jersey, it began with the arrest of a cab driver. In Detroit it began with a police raid on a party for soldiers home from Vietnam. When it was over, 69 people were dead, and the president asked eleven people three questions: what happened, why did it happen, and what can be done so it does not happen again? This page asks the same three questions of both cities, side by side.</p>
+    <p class="std">Michigan standard 8.3.5: analyze the causes and consequences of the civil unrest in American cities by comparing Detroit with at least one other city.</p>
+   </div>
+   <ol class="docket">
+    <li><a href="#questions"><b>01</b>Three questions</a></li>
+    <li><a href="#wall"><b>02</b>Why: the wall</a></li>
+    <li><a href="#cities"><b>03</b>Two cities, one list</a></li>
+    <li><a href="#week"><b>04</b>What happened: five steps</a></li>
+    <li><a href="#checked"><b>05</b>First reports, checked</a></li>
+    <li><a href="#report"><b>06</b>What can be done: the report</a></li>
+    <li><a href="#after"><b>07</b>The long after</a></li>
+    <li><a href="#word"><b>08</b>The word</a></li>
+    <li><a href="#finding"><b>09</b>Your finding</a></li>
+   </ol>
+  </div>
+ </div>
+</header>
+
+<section class="sh" id="questions" data-title="Three questions" data-who="President Lyndon Johnson; Governor Otto Kerner of Illinois, chair; Mayor John Lindsay of New York, vice chair; nine other commission members" data-what="With Detroit still under curfew, the president goes on television, condemns the violence and names a commission to answer three questions about it." data-when="July 27 to 29, 1967" data-where="The White House, Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">01</span><span class="name">The assignment</span><span class="when">July 27, 1967 · 10:30 p.m.</span></div>
+  <h2>Three questions</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>On the night of Thursday, July 27, 1967, President Lyndon Johnson spoke to the country on television. Detroit was in its fifth day of fires, curfew and soldiers. Newark had been quiet for ten days. That year, disorders were counted in 128 American cities.</p>
+    <p>Johnson was blunt about the violence. The looting and arson, he said, “are not part of the civil rights protest.” Then he said something a president did not have to say.</p>
+    <blockquote>“The only genuine, long-range solution for what has happened lies in an attack&mdash;mounted at every level&mdash;upon the conditions that breed despair and violence. All of us know what those conditions are: ignorance, discrimination, slums, poverty, disease, not enough jobs.”<cite>President Johnson, address to the nation, July 27, 1967</cite></blockquote>
+    <p>The next day he signed an order creating the National Advisory Commission on Civil Disorders. It had eleven members. The chair was Otto Kerner, the governor of Illinois, so people called it the Kerner Commission. Two members were Black, Senator Edward Brooke and Roy Wilkins of the NAACP, and one was a woman. Johnson gave them three questions:</p>
+    <blockquote>“What happened? Why did it happen? What can be done to prevent it from happening again?”<cite>The president's charge to the commission</cite></blockquote>
+    <p>Those are good questions for a historian, too. Notice that the second one cannot be answered by looking at July. A <strong>spark</strong> is the event that sets something off. A <strong>cause</strong> is a condition that was already there, sometimes for decades, waiting.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" data-ex="Exhibit 1"><img src="/storyhub/ush9/two-societies/assets/lbj-tv.webp" width="1000" height="688" alt="A 1960s television set showing President Johnson at a desk, with the words Live from the White House across the bottom of the screen."><figcaption>The speech as most Americans saw it: on a television set, live from the White House, July 27, 1967.<small>Photo: U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+    <figure class="plate" data-ex="Exhibit 2"><img src="/storyhub/ush9/two-societies/assets/cabinet.webp" width="1000" height="658" alt="About a dozen people in suits gathered around a long table; President Johnson leans in to speak with a man seated at the center." loading="lazy"><figcaption>Johnson with the new commission in the Cabinet Room, July 29, 1967. Otto Kerner is seated at the center.<small>Photo: Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="desk" id="sortDesk">
+   <p class="lab">Activity · Spark or cause?</p>
+   <p class="how">Eight facts from the two cities. Decide whether each one is a spark (it set things off) or a cause (it had been building).</p>
+   <div class="sort" id="sort"></div>
+   <p class="tally" id="sortTally" aria-live="polite"></p>
+  </div>
+
+  <div class="pair" style="margin-top:38px">
+   <figure class="plate" data-ex="Exhibit 3"><img src="/storyhub/ush9/two-societies/assets/lbj-kerner.webp" width="1000" height="678" alt="President Johnson speaks at a podium with the presidential seal while two men in dark suits stand beside him." loading="lazy"><figcaption>Johnson with Governor Otto Kerner and Mayor John Lindsay of New York, the commission's chair and vice chair.<small>Photo: U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   <div class="qbox" style="margin-top:0"><h4>Write</h4><div class="q"><label for="q-ts-1">Johnson named the violence and a list of conditions in the same speech. In your own words, what is the difference between a spark and a cause? Give one example of each from Newark or Detroit.</label><textarea id="q-ts-1" name="q-ts-1"></textarea><small>About 3 to 5 sentences.</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="wall" data-title="Why: the wall" data-who="Federal appraisers and loan officers; a Detroit developer; Black families looking for housing; white neighbors and crowds; city planners" data-what="For thirty years before 1967, maps, loans, a concrete wall, mobs and bulldozers decided where Black families in Detroit were allowed to live." data-when="1930s to 1960s" data-where="Detroit: Eight Mile and Wyoming, Nevada and Fenelon, Belle Isle, Black Bottom, 12th Street">
+ <div class="wrap">
+  <div class="slug"><span class="no">02</span><span class="name">Question two: why?</span><span class="when">1939 to 1967</span></div>
+  <h2>The wall</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>Take the second question first, because its answer starts thirty years before the fires.</p>
+    <p>In the 1930s the federal government began backing home loans. For the first time, an ordinary family could buy a house with a small down payment and pay it off over decades. That is how much of the American middle class was built. But federal appraisers also graded neighborhoods for lenders, on maps with four colors: A in green for “best,” down to D in red for “hazardous.” A neighborhood where Black families lived was graded D almost automatically, whatever its houses looked like. The practice has a name now: <strong>redlining</strong>.</p>
+    <p>In 1941 a developer wanted to build houses for white buyers on open land near Eight Mile Road, next to a Black neighborhood. The Federal Housing Administration would not back the loans with Black families that close. So the developer built a concrete wall between the two, six feet high, a foot thick and about half a mile long. The loans went through.</p>
+    <p>The wall is the easiest piece to photograph, but it was only one piece. Walk along it below.</p>
+   </div>
+   <figure class="plate" data-ex="Exhibit 4"><img src="/storyhub/ush9/two-societies/assets/wall-kids.webp" width="927" height="672" alt="Black children stand in the grass against a blank concrete wall taller than they are. One girl holds a baby." loading="lazy"><figcaption>Children at the new wall, August 1941. The government photographer's caption said it was built to separate the Black section from a white housing development going up on the other side.<small>Photo: John Vachon, Farm Security Administration, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="desk">
+   <p class="lab">Walk the wall · five slabs, thirty years</p>
+   <p class="how">Each slab is one way the line was drawn. Choose a year to walk to it. On a screen that supports it, the wall stands in the dark and your pointer is the flashlight.</p>
+   <div class="keys" id="wallKeys" role="group" aria-label="Walk to a slab">
+    <button class="key" type="button" data-i="0" aria-pressed="true">1939 · the grade</button>
+    <button class="key" type="button" data-i="1" aria-pressed="false">1941 · the wall</button>
+    <button class="key" type="button" data-i="2" aria-pressed="false">1942 · the move-in</button>
+    <button class="key" type="button" data-i="3" aria-pressed="false">1943 · the riot</button>
+    <button class="key" type="button" data-i="4" aria-pressed="false">1950s · the freeway</button>
+   </div>
+   <div class="wallwrap">
+    <div class="stage" id="wallStage">
+     <div class="wall flat" id="wallSheet">
+      <div class="slab"><p class="yr">1939</p><p class="ttl">The grade</p><p>Federal appraisers map Detroit in four colors for the banks.</p><div class="grades"><span class="ga">A · best</span><span class="gb">B · still desirable</span><span class="gc">C · declining</span><span class="gd">D · hazardous</span></div><p>A block where Black families live is graded D. Loans stop there.</p></div>
+      <div class="slab"><p class="yr">1941</p><p class="ttl">The wall</p><p>A developer builds this wall near Eight Mile Road, six feet high and half a mile long, so that the new houses on the white side can get federal loan backing. It works.</p></div>
+      <div class="slab"><p class="yr">1942</p><p class="ttl">The move-in</p><p>Black war workers are assigned to the new Sojourner Truth Homes. A crowd of more than 1,000 blocks the moving trucks. Of 220 people arrested, nearly all are Black. The families move in two months later, guarded by more than 1,000 police and soldiers.</p></div>
+      <div class="slab"><p class="yr">1943</p><p class="ttl">The riot</p><p>Three days of fighting that begin on Belle Isle leave 34 people dead. 25 of them are Black, and police killed 17 of those. It takes about 6,000 federal troops to end it.</p></div>
+      <div class="slab"><p class="yr">1950s</p><p class="ttl">The freeway</p><p>Black Bottom and Paradise Valley, the heart of Black Detroit, are cleared as slums. A freeway is laid over Hastings Street. Many families move northwest, into the crowded blocks around 12th Street.</p></div>
+     </div>
+    </div>
+    <p class="hicnote" id="wallNote">Five slabs, in order.</p>
+   </div>
+  </div>
+
+  <div class="trio">
+   <figure class="plate" data-ex="Exhibit 5"><img src="/storyhub/ush9/two-societies/assets/wall-long.webp" width="917" height="682" alt="A long concrete wall runs across an open field toward trees and utility poles." loading="lazy"><figcaption>The wall crossing open land, August 1941.<small>Photo: John Vachon, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 6"><img src="/storyhub/ush9/two-societies/assets/st-sign.webp" width="921" height="702" alt="A large hand-painted sign on a snowy bank reads: We want white tenants in our white community. Two American flags fly above it." loading="lazy"><figcaption>Across from the Sojourner Truth Homes, February 1942. The homes were built with federal money for Black defense workers.<small>Photo: Arthur Siegel, Office of War Information, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 7"><img src="/storyhub/ush9/two-societies/assets/st-police.webp" width="760" height="870" alt="Police on horseback move a group of people along a wet street lined with small houses." loading="lazy"><figcaption>Mounted police move a group of Black Detroiters down the street, February 1942. The crowd that came to stop the move-in was white. Nearly all of the people arrested were Black.<small>Photo: Arthur Siegel, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 8"><img src="/storyhub/ush9/two-societies/assets/st-truck.webp" width="794" height="848" alt="A moving truck is parked at the door of a new brick apartment building while people carry things inside." loading="lazy"><figcaption>The first family moves into the Sojourner Truth Homes, 1942.<small>Photo: Arthur Siegel, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 9"><img src="/storyhub/ush9/two-societies/assets/st-troops.webp" width="852" height="867" alt="Two soldiers with rifles and bayonets stand guard beside a tree while people gather in the distance." loading="lazy"><figcaption>Home guard soldiers on duty at the homes, 1942. It took armed guards for families to carry furniture into their own apartments.<small>Photo: Arthur Siegel, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 10"><img src="/storyhub/ush9/two-societies/assets/wall-house.webp" width="931" height="652" alt="A small wooden house with a porch stands in a field, with the concrete wall running behind it." loading="lazy"><figcaption>A house on the Black side of the wall, 1941.<small>Photo: John Vachon, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="mich">
+   <b class="k">Michigan connection</b>
+   <p>The wall is still there, running behind the back yards near Eight Mile and Wyoming. In 2006 neighbors and artists covered a long stretch of it with murals. In 2021 it was added to the National Register of Historic Places. People in the neighborhood call it the Birwood Wall, the Eight Mile Wall or simply Detroit's Wailing Wall.</p>
+  </div>
+
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-2">Pick two slabs of the wall. Explain how each one helped decide where Black families in Detroit could and could not live by 1967.</label><textarea id="q-ts-2" name="q-ts-2"></textarea><small>About 4 to 6 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="cities" data-title="Two cities, one list" data-who="The people of Newark's Central Ward and Detroit's 12th Street; mayors Hugh Addonizio and Jerome Cavanagh; the two police departments" data-what="Before July, the two cities looked different from the outside. From the inside, residents listed nearly the same complaints." data-when="1960 to June 1967" data-where="Newark, New Jersey, and Detroit, Michigan">
+ <div class="wrap">
+  <div class="slug"><span class="no">03</span><span class="name">Question two, continued</span><span class="when">Before July</span></div>
+  <h2>Two cities, one list</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>From a distance, Newark and Detroit did not look alike in 1967. Newark was a worn port city of about 400,000 people that had been losing factories for years; some 1,300 manufacturers left during the 1960s. Detroit was four times larger, the home of the auto industry, with a mayor, Jerome Cavanagh, who had brought in $360 million in federal programs since 1962. Many people, in and out of Detroit, thought it would be spared.</p>
+    <p>Up close, the two had a great deal in common. In both, Black families were packed into the oldest housing while public projects took more land away. Newark planned to clear 150 acres of the Central Ward for a medical school, which would push out about 20,000 people. Detroit had already laid a freeway through Black Bottom, and the blocks around 12th Street now held more than 21,000 people per square mile.</p>
+    <p>In both, the police did not look like the neighborhoods they patrolled. And in both, people felt that complaining through the proper channels went nowhere. In Newark, a city with a Black majority, the mayor chose a white man with a high school diploma for a top school board job over Wilbur Parker, the first Black certified public accountant in New Jersey.</p>
+   </div>
+   <figure class="plate" data-ex="Exhibit 11"><img src="/storyhub/ush9/two-societies/assets/newark.webp" width="1000" height="681" alt="A city street corner in daylight. The large building on the corner has burned-out upper windows and a boarded-up ground floor; cars and people pass by." loading="lazy"><figcaption>Newark, August 22, 1967: a burned and boarded-up corner five weeks after the disorder.<small>Photo: Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Newark and Detroit before July 1967, side by side">
+   <table class="ledger">
+    <caption>Before July 1967</caption>
+    <thead><tr><th scope="col"><span class="vh">Measure</span></th><th scope="col">Newark</th><th scope="col">Detroit</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">People</th><td>About 400,000. 52% Black and 10% Spanish-speaking.</td><td>About 1.6 million. About 38% Black.</td></tr>
+     <tr><th scope="row">Police</th><td>145 of 1,322 officers were Black.</td><td>237 of 4,326 officers were Black.</td></tr>
+     <tr><th scope="row">Housing and land</th><td>150 acres of the Central Ward marked for a medical school; about 20,000 people to be moved.</td><td>Black Bottom cleared for a freeway. Around 12th Street, 21,000 people per square mile; fewer than one in five families owned their home.</td></tr>
+     <tr><th scope="row">Jobs</th><td>About 1,300 manufacturers left the city during the 1960s.</td><td>Auto plants and suppliers had been moving to the suburbs since the 1950s.</td></tr>
+     <tr><th scope="row">A voice downtown</th><td>A Black majority, but a white mayor; Wilbur Parker passed over for the school board post.</td><td>A mayor elected with Black votes and praised in Washington, but a police force that was more than 90% white.</td></tr>
+     <tr><th scope="row">The spark</th><td>The arrest and beating of cab driver John Smith, July 12.</td><td>A police raid on an after-hours club, July 23.</td></tr>
+    </tbody>
+   </table>
+  </div>
+
+  <div class="desk">
+   <p class="lab">Activity · Predict the list</p>
+   <p class="how">The commission's teams interviewed residents in the cities that had disorders and ranked their grievances in three levels of intensity. Before you see the ranking, choose the three you think came out on top.</p>
+   <div class="griev" id="griev" role="group" aria-label="Twelve grievances"></div>
+   <button class="do" type="button" id="grievGo" disabled>Show the commission's ranking</button>
+   <p class="readout" id="grievOut" aria-live="polite">Choose three.</p>
+  </div>
+
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-3">Name two ways Newark and Detroit were alike before July 1967 and one way they were different. Which likeness do you think mattered most, and why?</label><textarea id="q-ts-3" name="q-ts-3"></textarea><small>About 4 to 6 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="week" data-title="What happened: five steps" data-who="John Smith; the 82 people at 12th and Clairmount; residents of both cities; city police, State Police, the National Guard and Army paratroopers; Governors Richard Hughes and George Romney" data-what="In both cities a police action draws a crowd, looting and fires spread, soldiers arrive, most of the deaths come after that, and the counting begins." data-when="Newark: July 12 to 17, 1967. Detroit: July 23 to August 1, 1967" data-where="Newark's Central Ward; Detroit's 12th Street, west side and east side">
+ <div class="wrap">
+  <div class="slug"><span class="no">04</span><span class="name">Question one: what happened?</span><span class="when">July 12 to August 1, 1967</span></div>
+  <h2>Five steps, twice</h2>
+  <div class="prose">
+   <p>The two cities are 480 miles apart and their weeks were eleven days apart. Lay them side by side anyway, and they move through the same five steps. Step through both at once.</p>
+  </div>
+
+  <div class="desk" id="weekDesk">
+   <p class="lab">Both cities, one step at a time</p>
+   <p class="how">Choose a step. The maps, the day cards and the wire below all move together. Orange marks show roughly where looting and fires were reported; they are placed from the commission's account, not surveyed.</p>
+   <div class="stepkeys"><div class="keys" id="stepKeys" role="group" aria-label="Choose a step">
+    <button class="key" type="button" data-s="1" aria-pressed="true">1<span> · The spark</span></button>
+    <button class="key" type="button" data-s="2" aria-pressed="false">2<span> · The first day</span></button>
+    <button class="key" type="button" data-s="3" aria-pressed="false">3<span> · The troops</span></button>
+    <button class="key" type="button" data-s="4" aria-pressed="false">4<span> · The gunfire</span></button>
+    <button class="key" type="button" data-s="5" aria-pressed="false">5<span> · The count</span></button>
+   </div></div>
+   <p class="steptitle" id="stepTitle" aria-live="polite">Step 1 · The spark</p>
+   <div class="stage" id="mapStage">
+    <div class="maps flat s1" id="mapSheet">
+     <figure class="mapc">
+      <h3>Newark</h3><p class="day" id="nwkDay">Wednesday, July 12</p>
+      <svg viewBox="0 0 640 700" role="img" aria-label="Simplified map of Newark showing the Central Ward, Springfield Avenue and three numbered places."><path class="city" d="M8,317 23,302 25,303 33,296 37,298 42,291 57,298 65,287 66,284 64,284 67,273 74,268 82,240 92,231 123,234 111,262 144,271 152,248 213,245 214,243 227,248 236,235 240,236 248,215 252,217 260,197 262,198 267,184 269,184 292,127 294,129 294,128 306,91 309,91 313,88 316,90 318,84 320,85 326,77 330,79 334,71 337,74 341,76 343,72 348,74 353,59 349,58 352,52 348,49 350,46 348,45 353,38 351,37 361,24 365,15 376,8 383,15 402,17 410,24 439,42 463,54 483,60 480,70 461,93 449,114 445,131 440,143 418,175 409,202 401,257 402,270 412,307 420,325 430,335 449,341 489,336 497,328 510,306 537,293 601,289 609,291 625,304 628,319 608,418 613,449 648,527 611,584 538,702 541,694 480,654 458,631 437,631 432,627 427,616 421,610 406,605 394,607 387,615 384,615 238,627 202,602 185,540 143,501 113,494 121,481 117,477 133,452 135,450 136,452 149,436 157,424 159,417 165,411 162,409 165,405 163,404 170,382 173,377 172,374 175,368 175,363 186,327 188,328 202,284 197,282 195,286 190,285 188,289 185,287 178,295 174,292 170,298 165,294 160,302 155,301 154,305 150,304 149,307 145,306 144,309 140,308 139,312 135,310 133,315 129,314 128,317 122,314 118,320 111,323 98,333 86,328 84,333 80,331 76,340 72,338 71,341 69,340 67,345 64,344 61,351 56,350 54,355 49,354 47,359 42,356 46,350 42,349 43,346 40,345 40,342 15,333 9,325 8,317Z"/><polyline class="st" points="342,318 252,347 134,386"/><polyline class="st" points="323,306 264,288 125,266"/><polyline class="st" points="342,381 226,416 152,436"/><polyline class="st" points="388,168 372,328 323,454"/><polyline class="st" points="277,302 372,328 448,344"/><polyline class="st2" points="277,253 264,288 252,347 226,416 203,485"/><text class="lb" x="92" y="402" text-anchor="middle" transform="rotate(15 92 402)">Springfield Ave</text><text class="lb" x="185" y="247" text-anchor="middle" transform="rotate(-8 185 247)">South Orange Ave</text><text class="lb" x="185" y="466" text-anchor="middle" transform="rotate(14 185 466)">Clinton Ave</text><text class="lb" x="402" y="216" text-anchor="middle" transform="rotate(-80 402 216)">Broad St</text><text class="hl" x="406" y="546" text-anchor="middle">airport and seaport</text><text class="sec" x="245" y="180" text-anchor="middle">CENTRAL WARD</text><rect class="med" x="258" y="271" width="62" height="50" transform="rotate(-8 289 296)"/><g class="fx"><circle class="fire f2" cx="282" cy="338" r="5.6"/><circle class="fire f3" cx="282" cy="338" r="5.6"/><circle class="ash a4" cx="282" cy="338" r="3.5"/><circle class="ash a5" cx="282" cy="338" r="3.5"/><circle class="fire f2" cx="269" cy="340" r="7.5"/><circle class="fire f3" cx="269" cy="340" r="7.5"/><circle class="ash a4" cx="269" cy="340" r="4.6"/><circle class="ash a5" cx="269" cy="340" r="4.6"/><circle class="fire f2" cx="322" cy="328" r="6.4"/><circle class="fire f3" cx="322" cy="328" r="6.4"/><circle class="ash a4" cx="322" cy="328" r="4.0"/><circle class="ash a5" cx="322" cy="328" r="4.0"/><circle class="fire f2" cx="290" cy="335" r="8.5"/><circle class="fire f3" cx="290" cy="335" r="8.5"/><circle class="ash a4" cx="290" cy="335" r="5.3"/><circle class="ash a5" cx="290" cy="335" r="5.3"/><circle class="fire f2" cx="258" cy="341" r="6.9"/><circle class="fire f3" cx="258" cy="341" r="6.9"/><circle class="ash a4" cx="258" cy="341" r="4.3"/><circle class="ash a5" cx="258" cy="341" r="4.3"/><circle class="fire f2" cx="218" cy="361" r="9.1"/><circle class="fire f3" cx="218" cy="361" r="9.1"/><circle class="ash a4" cx="218" cy="361" r="5.6"/><circle class="ash a5" cx="218" cy="361" r="5.6"/><circle class="fire f2" cx="187" cy="368" r="7.5"/><circle class="fire f3" cx="187" cy="368" r="7.5"/><circle class="ash a4" cx="187" cy="368" r="4.6"/><circle class="ash a5" cx="187" cy="368" r="4.6"/><circle class="fire f2" cx="155" cy="374" r="9.6"/><circle class="fire f3" cx="155" cy="374" r="9.6"/><circle class="ash a4" cx="155" cy="374" r="6.0"/><circle class="ash a5" cx="155" cy="374" r="6.0"/><circle class="fire f3" cx="232" cy="354" r="5.6"/><circle class="fire f4" cx="232" cy="354" r="5.6"/><circle class="ash a5" cx="232" cy="354" r="3.5"/><circle class="fire f3" cx="195" cy="363" r="7.5"/><circle class="fire f4" cx="195" cy="363" r="7.5"/><circle class="ash a5" cx="195" cy="363" r="4.6"/><circle class="fire f3" cx="152" cy="382" r="6.1"/><circle class="fire f4" cx="152" cy="382" r="6.1"/><circle class="ash a5" cx="152" cy="382" r="3.8"/><circle class="fire f3" cx="318" cy="388" r="5.6"/><circle class="ash a4" cx="318" cy="388" r="3.5"/><circle class="ash a5" cx="318" cy="388" r="3.5"/><circle class="fire f3" cx="273" cy="399" r="7.5"/><circle class="ash a4" cx="273" cy="399" r="4.6"/><circle class="ash a5" cx="273" cy="399" r="4.6"/><circle class="fire f3" cx="222" cy="420" r="6.1"/><circle class="ash a4" cx="222" cy="420" r="3.8"/><circle class="ash a5" cx="222" cy="420" r="3.8"/><circle class="fire f3" cx="177" cy="429" r="7.9"/><circle class="ash a4" cx="177" cy="429" r="4.9"/><circle class="ash a5" cx="177" cy="429" r="4.9"/><circle class="fire f3" cx="241" cy="284" r="5.6"/><circle class="ash a4" cx="241" cy="284" r="3.5"/><circle class="ash a5" cx="241" cy="284" r="3.5"/><circle class="fire f3" cx="197" cy="273" r="7.5"/><circle class="ash a4" cx="197" cy="273" r="4.6"/><circle class="ash a5" cx="197" cy="273" r="4.6"/><circle class="fire f3" cx="146" cy="273" r="6.1"/><circle class="ash a4" cx="146" cy="273" r="3.8"/><circle class="ash a5" cx="146" cy="273" r="3.8"/><circle class="fire f3" cx="260" cy="310" r="5.6"/><circle class="ash a4" cx="260" cy="310" r="3.5"/><circle class="ash a5" cx="260" cy="310" r="3.5"/><circle class="fire f3" cx="252" cy="349" r="7.5"/><circle class="ash a4" cx="252" cy="349" r="4.6"/><circle class="ash a5" cx="252" cy="349" r="4.6"/><circle class="fire f3" cx="232" cy="398" r="6.1"/><circle class="ash a4" cx="232" cy="398" r="3.8"/><circle class="ash a5" cx="232" cy="398" r="3.8"/><circle class="fire f3" cx="362" cy="356" r="4.8"/><circle class="ash a4" cx="362" cy="356" r="3.0"/><circle class="ash a5" cx="362" cy="356" r="3.0"/><circle class="fire f3" cx="334" cy="425" r="6.4"/><circle class="ash a4" cx="334" cy="425" r="4.0"/><circle class="ash a5" cx="334" cy="425" r="4.0"/></g><g class="spark s1"><circle cx="274" cy="341" r="9"/><circle class="ring" cx="274" cy="341" r="24"/></g><g class="mk hot" transform="translate(274 341)"><g class="mki"><circle r="17"/><text y="7">1</text></g></g><g class="mk" transform="translate(289 296)"><g class="mki"><circle r="17"/><text y="7">2</text></g></g><g class="mk" transform="translate(365 355)"><g class="mki"><circle r="17"/><text y="7">3</text></g></g><g class="scale"><line x1="37" y1="667" x2="213" y2="667"/><text x="125" y="657">2 miles</text></g></svg>
+      <ol><li>Fourth Precinct station, across from the Hayes Homes</li><li>Land marked for the medical school</li><li>Downtown, Broad and Market</li></ol>
+     </figure>
+     <figure class="mapc">
+      <h3>Detroit</h3><p class="day" id="detDay">Sunday, July 23</p>
+      <svg class="det" viewBox="0 0 1000 735" role="img" aria-label="Simplified map of Detroit showing the main avenues, the Detroit River and five numbered places."><path class="water" d="M372,740 L415,694 L467,622 L540,534 L631,484 L734,452 L819,415 L900,371 L980,340 L1000,740 L0,740Z"/><path class="city" d="M26,72 490,57 588,57 896,47 870,94 872,94 871,96 966,148 974,153 973,163 953,219 946,234 911,252 883,260 882,262 924,346 922,347 928,360 940,380 886,396 850,421 776,447 713,451 701,454 683,459 589,500 548,533 498,603 461,591 452,593 447,600 453,624 453,627 450,629 403,616 344,711 331,695 326,680 322,678 351,630 342,618 336,603 329,593 342,586 351,585 352,575 367,570 372,572 374,580 379,583 390,577 396,565 391,538 395,535 398,528 395,520 364,462 355,465 354,432 364,430 372,422 376,406 378,381 255,385 257,434 208,435 208,459 184,460 176,447 158,456 158,436 152,436 151,411 85,416 80,364 79,290 58,290 55,193 29,194 26,72Z"/><path class="hole" d="M444,161 492,258 563,222 581,253 592,247 611,287 647,269 637,251 643,251 642,247 642,202 613,203 605,187 557,211 524,156 442,158 444,161Z"/><polyline class="river" points="435,687 485,615 558,527 638,478 736,445 824,408 905,364 962,337"/><ellipse class="isle" cx="799" cy="418" rx="52" ry="13" transform="rotate(-24 799 418)"/><polyline class="fwy" points="650,452 608,333 575,235 500,58"/><polyline class="st" points="632,450 564,323 435,59"/><polyline class="st" points="618,442 502,369 45,109"/><polyline class="st" points="641,440 859,51"/><polyline class="st" points="623,452 498,462 307,484"/><polyline class="st" points="510,541 638,459 724,422 812,367 900,303"/><polyline class="st" points="422,456 400,354 395,61"/><polyline class="st" points="603,386 699,340 824,292 950,231"/><polyline class="st" points="28,58 925,54"/><polyline class="st2" points="555,439 516,340 499,299 480,252"/><polyline class="st2" points="500,367 471,292 445,167"/><polyline class="st2" points="465,337 432,252 415,167"/><polyline class="st2" points="716,374 837,323 912,286"/><text class="lb" x="444" y="119" text-anchor="middle" transform="rotate(-63 444 119)">Woodward</text><text class="lb" x="214" y="214" text-anchor="middle" transform="rotate(-28 214 214)">Grand River</text><text class="lb" x="759" y="201" text-anchor="middle" transform="rotate(-62 759 201)">Gratiot</text><text class="lb" x="372" y="500" text-anchor="middle" transform="rotate(2 372 500)">Michigan Ave</text><text class="lb" x="171" y="36" text-anchor="middle">Eight Mile Road</text><text class="lb minor" x="379" y="173" text-anchor="middle" transform="rotate(-90 379 173)">Livernois</text><text class="lb minor" x="879" y="275" text-anchor="middle" transform="rotate(-23 879 275)">Mack</text><text class="lb t12" x="514" y="406" text-anchor="middle">12th St</text><text class="wl" x="653" y="571" text-anchor="middle" transform="rotate(-33 653 571)">Detroit River</text><text class="wl minor" x="774" y="609" text-anchor="middle">Windsor, Canada</text><text class="hl minor" x="500" y="204" text-anchor="middle">Highland Park</text><text class="hl minor" x="606" y="233" text-anchor="middle">Hamtramck</text><g class="sector s4 s5"><text class="sec" x="163" y="126" text-anchor="middle">WEST: GUARD, POLICE</text><text class="sec" x="786" y="126" text-anchor="middle">EAST: ARMY</text></g><g class="fx"><circle class="fire f2" cx="516" cy="332" r="7.2"/><circle class="fire f3" cx="516" cy="332" r="7.2"/><circle class="ash a4" cx="516" cy="332" r="4.5"/><circle class="ash a5" cx="516" cy="332" r="4.5"/><circle class="fire f2" cx="508" cy="332" r="9.6"/><circle class="fire f3" cx="508" cy="332" r="9.6"/><circle class="ash a4" cx="508" cy="332" r="6.0"/><circle class="ash a5" cx="508" cy="332" r="6.0"/><circle class="fire f2" cx="507" cy="319" r="7.8"/><circle class="fire f3" cx="507" cy="319" r="7.8"/><circle class="ash a4" cx="507" cy="319" r="4.8"/><circle class="ash a5" cx="507" cy="319" r="4.8"/><circle class="fire f2" cx="507" cy="306" r="10.2"/><circle class="fire f3" cx="507" cy="306" r="10.2"/><circle class="ash a4" cx="507" cy="306" r="6.3"/><circle class="ash a5" cx="507" cy="306" r="6.3"/><circle class="fire f2" cx="499" cy="307" r="8.4"/><circle class="fire f3" cx="499" cy="307" r="8.4"/><circle class="ash a4" cx="499" cy="307" r="5.2"/><circle class="ash a5" cx="499" cy="307" r="5.2"/><circle class="fire f2" cx="549" cy="422" r="5.6"/><circle class="fire f3" cx="549" cy="422" r="5.6"/><circle class="fire f4" cx="549" cy="422" r="5.6"/><circle class="ash a5" cx="549" cy="422" r="3.5"/><circle class="fire f2" cx="538" cy="385" r="7.5"/><circle class="fire f3" cx="538" cy="385" r="7.5"/><circle class="fire f4" cx="538" cy="385" r="7.5"/><circle class="ash a5" cx="538" cy="385" r="4.6"/><circle class="fire f2" cx="520" cy="359" r="6.1"/><circle class="fire f3" cx="520" cy="359" r="6.1"/><circle class="fire f4" cx="520" cy="359" r="6.1"/><circle class="ash a5" cx="520" cy="359" r="3.8"/><circle class="fire f2" cx="494" cy="363" r="6.4"/><circle class="fire f3" cx="494" cy="363" r="6.4"/><circle class="ash a4" cx="494" cy="363" r="4.0"/><circle class="ash a5" cx="494" cy="363" r="4.0"/><circle class="fire f2" cx="489" cy="339" r="8.5"/><circle class="fire f3" cx="489" cy="339" r="8.5"/><circle class="ash a4" cx="489" cy="339" r="5.3"/><circle class="ash a5" cx="489" cy="339" r="5.3"/><circle class="fire f2" cx="485" cy="316" r="6.9"/><circle class="fire f3" cx="485" cy="316" r="6.9"/><circle class="ash a4" cx="485" cy="316" r="4.3"/><circle class="ash a5" cx="485" cy="316" r="4.3"/><circle class="fire f2" cx="473" cy="305" r="9.1"/><circle class="fire f3" cx="473" cy="305" r="9.1"/><circle class="ash a4" cx="473" cy="305" r="5.6"/><circle class="ash a5" cx="473" cy="305" r="5.6"/><circle class="fire f3" cx="454" cy="309" r="5.6"/><circle class="ash a4" cx="454" cy="309" r="3.5"/><circle class="ash a5" cx="454" cy="309" r="3.5"/><circle class="fire f3" cx="435" cy="250" r="7.5"/><circle class="ash a4" cx="435" cy="250" r="4.6"/><circle class="ash a5" cx="435" cy="250" r="4.6"/><circle class="fire f3" cx="419" cy="199" r="6.1"/><circle class="ash a4" cx="419" cy="199" r="3.8"/><circle class="ash a5" cx="419" cy="199" r="3.8"/><circle class="fire f3" cx="466" cy="356" r="6.4"/><circle class="ash a4" cx="466" cy="356" r="4.0"/><circle class="ash a5" cx="466" cy="356" r="4.0"/><circle class="fire f3" cx="404" cy="313" r="8.5"/><circle class="ash a4" cx="404" cy="313" r="5.3"/><circle class="ash a5" cx="404" cy="313" r="5.3"/><circle class="fire f3" cx="342" cy="270" r="6.9"/><circle class="ash a4" cx="342" cy="270" r="4.3"/><circle class="ash a5" cx="342" cy="270" r="4.3"/><circle class="fire f3" cx="271" cy="243" r="9.1"/><circle class="ash a4" cx="271" cy="243" r="5.6"/><circle class="ash a5" cx="271" cy="243" r="5.6"/><circle class="fire f3" cx="209" cy="200" r="7.5"/><circle class="ash a4" cx="209" cy="200" r="4.6"/><circle class="ash a5" cx="209" cy="200" r="4.6"/><circle class="fire f3" cx="147" cy="158" r="9.6"/><circle class="ash a4" cx="147" cy="158" r="6.0"/><circle class="ash a5" cx="147" cy="158" r="6.0"/><circle class="fire f3" cx="76" cy="130" r="8.0"/><circle class="ash a4" cx="76" cy="130" r="5.0"/><circle class="ash a5" cx="76" cy="130" r="5.0"/><circle class="fire f3" cx="589" cy="424" r="5.6"/><circle class="fire f4" cx="589" cy="424" r="5.6"/><circle class="ash a5" cx="589" cy="424" r="3.5"/><circle class="fire f3" cx="533" cy="384" r="7.5"/><circle class="fire f4" cx="533" cy="384" r="7.5"/><circle class="ash a5" cx="533" cy="384" r="4.6"/><circle class="fire f3" cx="399" cy="317" r="5.6"/><circle class="ash a4" cx="399" cy="317" r="3.5"/><circle class="ash a5" cx="399" cy="317" r="3.5"/><circle class="fire f3" cx="400" cy="240" r="7.5"/><circle class="ash a4" cx="400" cy="240" r="4.6"/><circle class="ash a5" cx="400" cy="240" r="4.6"/><circle class="fire f3" cx="395" cy="174" r="6.1"/><circle class="ash a4" cx="395" cy="174" r="3.8"/><circle class="ash a5" cx="395" cy="174" r="3.8"/><circle class="fire f3" cx="396" cy="97" r="7.9"/><circle class="ash a4" cx="396" cy="97" r="4.9"/><circle class="ash a5" cx="396" cy="97" r="4.9"/><circle class="fire f3" cx="622" cy="380" r="6.4"/><circle class="ash a4" cx="622" cy="380" r="4.0"/><circle class="ash a5" cx="622" cy="380" r="4.0"/><circle class="fire f3" cx="668" cy="355" r="8.5"/><circle class="ash a4" cx="668" cy="355" r="5.3"/><circle class="ash a5" cx="668" cy="355" r="5.3"/><circle class="fire f3" cx="715" cy="330" r="6.9"/><circle class="ash a4" cx="715" cy="330" r="4.3"/><circle class="ash a5" cx="715" cy="330" r="4.3"/><circle class="fire f3" cx="755" cy="322" r="9.1"/><circle class="ash a4" cx="755" cy="322" r="5.6"/><circle class="ash a5" cx="755" cy="322" r="5.6"/><circle class="fire f3" cx="802" cy="300" r="7.5"/><circle class="ash a4" cx="802" cy="300" r="4.6"/><circle class="ash a5" cx="802" cy="300" r="4.6"/><circle class="fire f3" cx="749" cy="360" r="5.6"/><circle class="ash a4" cx="749" cy="360" r="3.5"/><circle class="ash a5" cx="749" cy="360" r="3.5"/><circle class="fire f3" cx="818" cy="328" r="7.5"/><circle class="ash a4" cx="818" cy="328" r="4.6"/><circle class="ash a5" cx="818" cy="328" r="4.6"/><circle class="fire f3" cx="878" cy="305" r="6.1"/><circle class="ash a4" cx="878" cy="305" r="3.8"/><circle class="ash a5" cx="878" cy="305" r="3.8"/><circle class="fire f3" cx="668" cy="392" r="5.6"/><circle class="ash a4" cx="668" cy="392" r="3.5"/><circle class="ash a5" cx="668" cy="392" r="3.5"/><circle class="fire f3" cx="725" cy="290" r="7.5"/><circle class="ash a4" cx="725" cy="290" r="4.6"/><circle class="ash a5" cx="725" cy="290" r="4.6"/><circle class="fire f3" cx="776" cy="200" r="6.1"/><circle class="ash a4" cx="776" cy="200" r="3.8"/><circle class="ash a5" cx="776" cy="200" r="3.8"/><circle class="fire f3" cx="833" cy="99" r="7.9"/><circle class="ash a4" cx="833" cy="99" r="4.9"/><circle class="ash a5" cx="833" cy="99" r="4.9"/><circle class="fire f4" cx="467" cy="257" r="4.8"/><circle class="ash a5" cx="467" cy="257" r="3.0"/><circle class="fire f4" cx="450" cy="201" r="6.4"/><circle class="ash a5" cx="450" cy="201" r="4.0"/><circle class="fire f4" cx="534" cy="254" r="4.8"/><circle class="ash a5" cx="534" cy="254" r="3.0"/><circle class="fire f4" cx="466" cy="128" r="6.4"/><circle class="ash a5" cx="466" cy="128" r="4.0"/></g><g class="spark s1"><circle cx="499" cy="299" r="9"/><circle class="ring" cx="499" cy="299" r="24"/></g><g class="mk" transform="translate(322 75)"><g class="mki"><circle r="17"/><text y="7">1</text></g></g><g class="mk" transform="translate(606 126)"><g class="mki"><circle r="17"/><text y="7">2</text></g></g><g class="mk" transform="translate(656 408)"><g class="mki"><circle r="17"/><text y="7">3</text></g></g><g class="mk hot" transform="translate(499 299)"><g class="mki"><circle r="17"/><text y="7">4</text></g></g><g class="mk hot s4 s5" transform="translate(556 305)"><g class="mki"><circle r="17"/><text y="7">5</text></g></g><g class="scale"><line x1="70" y1="660" x2="169" y2="660"/><text x="120" y="650">2 miles</text></g></svg>
+      <ol><li>The Eight Mile wall, 1941</li><li>Sojourner Truth Homes, 1942</li><li>Black Bottom, cleared for the freeway (dashed line)</li><li>12th Street and Clairmount</li><li>Algiers Motel</li></ol>
+     </figure>
+    </div>
+   </div>
+   <p class="hicnote" id="mapNote">Two maps.</p>
+   <p class="hicnote">Simplified maps. City limits from Census Bureau boundary files; streets and marks are approximate.</p>
+
+   <div id="stepBodies">
+    <div class="days" data-step="1">
+     <div class="daycard"><h4>Newark</h4><p class="d">Wednesday, July 12, 9:40 p.m.</p><p>Two police officers arrest a Black cab driver, John Smith. He is beaten and carried into the Fourth Precinct station, in plain view of the Hayes Homes housing project across the street. A rumor runs through the project that he has died. He has not, but a crowd gathers at the station.</p></div>
+     <div class="daycard"><h4>Detroit</h4><p class="d">Sunday, July 23, 3:45 a.m.</p><p>Police raid an unlicensed after-hours club, a “blind pig,” at 12th Street and Clairmount. It is their fifth raid of the night. They expect two dozen people and find 82, at a party for servicemen that includes two men just back from Vietnam. As the police load them into wagons, a crowd gathers on the sidewalk.</p></div>
+    </div>
+    <div class="days" data-step="2">
+     <div class="daycard"><h4>Newark</h4><p class="d">Thursday, July 13</p><p>A protest rally forms outside the precinct at 7:30 in the evening. By night, store windows are breaking along Springfield Avenue and looting spreads through the Central Ward.</p></div>
+     <div class="daycard"><h4>Detroit</h4><p class="d">Sunday, July 23</p><p>Only 193 officers are on patrol across the whole city that morning. By 3 p.m. the looting and fires reach Linwood. Winds of 20 to 25 miles an hour carry the flames from stores to houses. The National Guard is called up and a 9 p.m. curfew is declared.</p></div>
+    </div>
+    <div class="days" data-step="3">
+     <div class="daycard"><h4>Newark</h4><p class="d">Friday, July 14</p><p>After 2 a.m. the mayor asks the governor for the State Police and the National Guard. Counting city police, nearly 8,000 armed men are soon in Newark. Governor Richard Hughes calls it “open rebellion.” That evening a police detective, Frederick Toto, is shot and killed.</p></div>
+     <div class="daycard"><h4>Detroit</h4><p class="d">Monday, July 24</p><p>The disorder spreads along Grand River and Livernois and across to the east side. At 2:15 a.m. the mayor telephones Washington. Governor George Romney does not want to put the word “insurrection” in his request, and the paratroopers are not sent in until late Monday night. They reach the east side before dawn. About 17,000 police, Guardsmen and soldiers are now in the city.</p></div>
+    </div>
+    <div class="days" data-step="4">
+     <div class="daycard"><h4>Newark</h4><p class="d">Saturday and Sunday, July 15 and 16</p><p>Troopers and Guardsmen, expecting snipers, fire into buildings. Rebecca Brown is killed by gunfire into her second-floor apartment. Eloise Spellman, a mother of eleven, is among the dead. Black store owners report that men in uniform shot up shops with “Soul” painted on the windows. The State Police and the Guard fire more than 13,000 rounds.</p></div>
+     <div class="daycard"><h4>Detroit</h4><p class="d">Tuesday and Wednesday, July 25 and 26</p><p>A Guard machine gun fires into an apartment and kills Tanya Blanding, who is four years old. At the Algiers Motel, police kill three Black teenagers: Carl Cooper, 17, Aubrey Pollard, 19, and Fred Temple, 18. On the east side, General John Throckmorton orders the paratroopers to unload their weapons; in five days they fire 201 rounds. The order never reaches many Guardsmen.</p></div>
+    </div>
+    <div class="days" data-step="5">
+     <div class="daycard"><h4>Newark</h4><p class="d">Monday, July 17</p><p>The State Police and the Guard pull out. 26 people are dead, all but two of them Black. 727 are injured and about 1,500 arrested. Damage is put at about $10 million.</p></div>
+     <div class="daycard"><h4>Detroit</h4><p class="d">Thursday, July 27, to Tuesday, August 1</p><p>The mayor gathers city leaders to plan rebuilding. The paratroopers leave on Saturday and the curfew ends on Tuesday. 43 people are dead, 33 of them Black. 1,189 are injured and 7,231 arrested. 2,509 stores have been looted or burned, and 388 families have lost their homes.</p></div>
+    </div>
+   </div>
+
+   <div class="wirewrap">
+    <div class="stage roller" id="wireStage">
+     <div class="wire flat" id="wireSheet">
+      <p class="hd"><span>The wire</span><span>July 1967</span></p>
+      <div class="wiremsg" data-step="1"><p>Newark, N.J., July 12 &mdash; Police arrest cab driver John Smith 9:40 p.m. Witnesses see him carried into Fourth Precinct. Word spreads through Hayes Homes that he is dead. He is not.</p><p>Detroit, July 23 &mdash; Vice squad raids after-hours club at 12th and Clairmount 3:45 a.m. Expected two dozen. Found 82 at party for servicemen. Crowd growing as wagons load.</p></div>
+      <div class="wiremsg" data-step="2"><p>Newark, July 13 &mdash; Rally at Fourth Precinct 7:30 p.m. Windows broken on Springfield Avenue. Looting through Central Ward tonight.</p><p>Detroit, July 23 &mdash; 193 officers on duty at dawn. Fires reach Linwood by 3 p.m. Wind 20 to 25 m.p.h. Guard called. Curfew 9 p.m.</p></div>
+      <div class="wiremsg" data-step="3"><p>Newark, July 14 &mdash; Mayor asks for State Police and Guard after 2 a.m. Governor Hughes: “Open rebellion.” Detective Frederick Toto shot dead.</p><p>Detroit, July 24 &mdash; Fires on Grand River, Livernois, east side. Mayor calls Washington 2:15 a.m. Paratroopers ordered in late tonight. 17,000 men under arms.</p></div>
+      <div class="wiremsg" data-step="4"><p>Newark, July 15 &mdash; Troops fire into buildings. Rebecca Brown killed in second-floor apartment. Stores marked Soul shot up. Rounds fired pass 13,000.</p><p>Detroit, July 26 &mdash; Tanya Blanding, 4, killed by Guard machine gun. Three teenagers dead at Algiers Motel. Paratroopers ordered to unload weapons.</p></div>
+      <div class="wiremsg" data-step="5"><p>Newark, July 17 &mdash; Guard withdrawn. Dead 26. Injured 727. Arrests about 1,500. Damage $10 million.</p><p>Detroit, Aug. 1 &mdash; Curfew lifted. Dead 43. Injured 1,189. Arrests 7,231. Stores looted or burned 2,509.</p></div>
+     </div>
+    </div>
+    <p class="hicnote" id="wireNote">The wire.</p>
+    <p class="hicnote">Bulletins written for this page from the commission's account. They are not real wire copy.</p>
+   </div>
+  </div>
+
+  <div class="cols" style="margin-top:38px">
+   <div class="prose">
+    <h3>Why there are no pictures of the fires here</h3>
+    <p>The news photographs taken in Newark and Detroit during those weeks still belong to the newspapers and wire services that made them, or their rights are unclear. This page uses only pictures that are free for a classroom to publish. So the week itself is drawn, from the commission's own account, and the photograph beside this paragraph was taken three weeks after the fires were out.</p>
+    <p>Notice the order of events in both cities. The looting and burning came first. Most of the dying came later, after thousands of armed men arrived. Keep that in mind for the next part.</p>
+   </div>
+   <figure class="plate" data-ex="Exhibit 12"><img src="/storyhub/ush9/two-societies/assets/romney.webp" width="1000" height="683" alt="Governor George Romney gestures as he speaks into a bank of microphones in a crowded room of reporters." loading="lazy"><figcaption>Governor George Romney of Michigan faces reporters on August 16, 1967, two weeks after the curfew ended.<small>Photo: U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="mich">
+   <b class="k">Michigan connection</b>
+   <p>It was not only Detroit. In the same week, disturbances broke out in Pontiac, Flint, Saginaw and Grand Rapids. And inside Detroit, not every block burned. On the northeast side, residents of about 150 square blocks had formed the Positive Neighborhood Action Committee the year before and organized block clubs. During the week its members kept watch on their own streets. The commission counted two small fires there.</p>
+  </div>
+
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-4">Choose one step (for example, the spark or the gunfire) and compare it in the two cities. What happened in both places, and what was different?</label><textarea id="q-ts-4" name="q-ts-4"></textarea><small>About 4 to 6 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="checked" data-title="First reports, checked" data-who="Newsreel writers, reporters and officials in July 1967; the commission's investigators in the months after" data-what="The first story told about both cities was snipers, plots and hoodlums. The investigation that followed kept the death toll and changed almost everything else." data-when="July 1967 to February 1968" data-where="Movie theaters and front pages across the country; hearing rooms in Washington">
+ <div class="wrap">
+  <div class="slug"><span class="no">05</span><span class="name">Question one, checked</span><span class="when">July 1967 to February 1968</span></div>
+  <h2>First reports, checked</h2>
+  <div class="prose">
+   <p>While the fires were still burning, the first version of the story went out to the country: over the wire, on the evening news and in the newsreels that played before movies. That version had snipers on rooftops, a plot moving from city to city and “hoodlums” in the streets.</p>
+   <p>Then the commission sent teams into 23 cities. They interviewed residents, police, soldiers and mayors, and checked the first reports against what they could prove. Put the two versions on a light table and see what shows through.</p>
+  </div>
+
+  <div class="desk">
+   <p class="lab">The light table · first report over finding</p>
+   <p class="how">On a screen that supports it, the first reports lie on top and the room is dark. Move your pointer, or drag a finger, to shine the lamp through the paper and read what the commission found underneath. The button lights the whole table.</p>
+   <div class="keys"><button class="key" type="button" id="tableAll" aria-pressed="false">Switch on the whole table</button></div>
+   <div class="stage" id="tableStage">
+    <div class="table flat" id="tableSheet">
+     <div class="lt lt-top">
+      <h3>First reports · July 1967</h3>
+      <div class="row"><b>Snipers</b><p>“Police, State Troopers, and National Guardsmen exchange shots with roof-top and window snipers.”<small>Universal Newsreel release sheet on Newark</small></p></div>
+      <div class="row"><b>The toll</b><p>“36 are dead, over a thousand injured and damages top 200 million.”<small>Universal Newsreel release sheet on Detroit</small></p></div>
+      <div class="row"><b>A plot</b><p>Someone planned this. Organizers are carrying it from city to city.<small>The suspicion in Washington, shared by the president</small></p></div>
+      <div class="row"><b>The rioter</b><p>A “hoodlum uprising” by drifters and outsiders with nothing to lose.<small>The common picture; the phrase is from a Detroit newspaper editorial</small></p></div>
+     </div>
+     <div class="lt lt-bot">
+      <h3>What the commission found · 1968</h3>
+      <div class="row"><b>Snipers</b><p>Sniper reports were “highly exaggerated.” In New Jersey, investigators found very little evidence behind 258 reported sniper incidents. The State Police and Guard fired more than 13,000 rounds.</p></div>
+      <div class="row"><b>The toll</b><p>43 people died in Detroit, not 36. The damage was real but far smaller than first claimed: guesses of $200 to $500 million were cut to $45 million at most.</p></div>
+      <div class="row"><b>A plot</b><p>No organized plan and no conspiracy. Each disorder grew out of conditions in that city and an incident in that city, usually involving the police.</p></div>
+      <div class="row"><b>The rioter</b><p>Typically a young man who had lived in the city all his life. He had a little more schooling than neighbors who stayed home, usually had a job, though a poor one, and followed politics closely.</p></div>
+     </div>
+    </div>
+   </div>
+   <p class="hicnote" id="tableNote">Both sheets, one after the other.</p>
+  </div>
+
+  <div class="cols" style="margin-top:38px">
+   <div class="prose">
+    <h3>Who died, and how</h3>
+    <p>The commission also counted the dead, one by one. In Detroit, it concluded that police gunfire killed 20 people and very likely 21. The National Guard killed 7 and very likely 9. The Army killed one. Store owners killed two, a private guard one, and rioters two or perhaps three. Four people died in accidents.</p>
+    <p>The dead included Julius Dorsey, a 55-year-old Black private guard killed by gunfire from the forces sent to restore order, as well as a police officer, firefighters and a Guardsman. In Newark the dead included a police detective and a fire captain. Most of the 69, in both cities, were Black residents.</p>
+    <p>One comparison stayed with the commission. On Detroit's east side, Army paratroopers, about a quarter of them Black, were ordered to unload their weapons. They fired 201 rounds in five days. The Michigan Guard, 99 percent white, and the city police held the west side.</p>
+   </div>
+   <div class="desk" style="margin-top:0">
+    <p class="lab">Rounds fired, drawn to the same scale</p>
+    <div class="rounds">
+     <figure><i style="width:14px;height:14px"></i><figcaption><b>201 rounds.</b> Army paratroopers, Detroit's east side, five days.</figcaption></figure>
+     <figure><i style="width:113px;height:113px"></i><figcaption><b>More than 13,000 rounds.</b> State Police and National Guard, Newark.</figcaption></figure>
+    </div>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab">Sixty-nine lights</p>
+   <p class="how">One light for each person killed: 26 in Newark and 43 in Detroit. Choose a way to count them.</p>
+   <div class="keys" id="deadKeys" role="group" aria-label="Ways to count">
+    <button class="key" type="button" data-v="all" aria-pressed="true">Everyone</button>
+    <button class="key" type="button" data-v="who" aria-pressed="false">Black and white</button>
+    <button class="key" type="button" data-v="fire" aria-pressed="false">Whose gunfire, Detroit</button>
+   </div>
+   <div class="stage" id="deadStage">
+    <div class="lights flat" id="deadSheet">
+     <div><h3>Newark · 26<span>July 12 to 17, 1967</span></h3><div class="lamps" id="lampsN" role="img" aria-label="26 lights, one for each person killed in Newark"></div></div>
+     <div><h3>Detroit · 43<span>July 23 to August 1, 1967</span></h3><div class="lamps" id="lampsD" role="img" aria-label="43 lights, one for each person killed in Detroit"></div></div>
+    </div>
+   </div>
+   <p class="hicnote" id="deadNote">Sixty-nine lights.</p>
+   <ul class="lkey" id="deadKey" aria-live="polite"></ul>
+  </div>
+
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-5">Choose one first report that the commission later corrected. Why do you think the first version spread so easily? What difference does the corrected version make to how you answer “what happened”?</label><textarea id="q-ts-5" name="q-ts-5"></textarea><small>About 4 to 6 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="report" data-title="What can be done: the report" data-who="The Kerner Commission; President Johnson; Martin Luther King Jr.; Congress; Mayor Floyd McCree and the voters of Flint" data-what="The commission blames white society for the ghetto and lays out three choices. The president sets the report aside. Five weeks later King is killed, more than 100 cities erupt and Congress passes a fair housing law." data-when="February 29 to April 11, 1968" data-where="Washington, D.C.; Memphis; Flint and Lansing, Michigan">
+ <div class="wrap">
+  <div class="slug"><span class="no">06</span><span class="name">Question three: what can be done?</span><span class="when">February 29, 1968</span></div>
+  <h2>The report</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The commission answered in seven months. Its report ran 426 pages, came out as a paperback and sold more than two million copies. Most people remember one sentence from it.</p>
+    <div class="report">
+     <p class="rh"><span>Report of the National Advisory Commission on Civil Disorders</span><span>Summary</span></p>
+     <p class="big">Our nation is moving toward two societies, one black, one white&mdash;separate and unequal.</p>
+     <p>White institutions created it, white institutions maintain it, and white society condones it.</p>
+    </div>
+    <p style="margin-top:1em">The “it” in that second line is the ghetto. A commission of eleven moderates, picked by the president, had looked at the wall, the maps and the list of grievances, and said plainly who built them. Then it said what to do: jobs, housing and schools on a scale the country had not tried, a national law against housing discrimination, and changes in how police worked in Black neighborhoods.</p>
+    <p>President Johnson had asked the questions. He did not like the answers, and he largely set the report aside. Martin Luther King Jr. read it differently. He called it a “physician's warning of approaching death, with a prescription for life.”</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" data-ex="Exhibit 13"><img src="/storyhub/ush9/two-societies/assets/dc-ruins.webp" width="848" height="560" alt="A soldier with a rifle stands in an intersection. Behind him a row of buildings has collapsed into smoking rubble." loading="lazy"><figcaption>Washington, D.C., April 8, 1968. Four days after King was shot in Memphis, a soldier stands guard beside the ruins.<small>Photo: U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+    <figure class="plate" data-ex="Exhibit 14"><img src="/storyhub/ush9/two-societies/assets/sign68.webp" width="1000" height="678" alt="President Johnson sits at a desk signing a document while a crowd of men in suits stands close around him." loading="lazy"><figcaption>April 11, 1968: Johnson signs the Civil Rights Act of 1968. Its fair housing section made it illegal to refuse to sell or rent a home because of race, color, religion or national origin.<small>Photo: U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab">Activity · The three choices</p>
+   <p class="how">The commission said the country had three roads open. Pick one to read where the commission thought it led.</p>
+   <div class="choices" id="choices" role="group" aria-label="Three choices">
+    <button class="choice" type="button" data-c="0" aria-pressed="false"><b>Choice one</b><span>Keep the present policies.</span></button>
+    <button class="choice" type="button" data-c="1" aria-pressed="false"><b>Choice two</b><span>Enrich the ghetto, and stop trying to integrate.</span></button>
+    <button class="choice" type="button" data-c="2" aria-pressed="false"><b>Choice three</b><span>Enrich the ghetto, and open the rest of the country too.</span></button>
+   </div>
+   <p class="readout" id="choiceOut" aria-live="polite">Pick a road.</p>
+  </div>
+
+  <div class="prose" style="margin-top:38px">
+   <h3>Five weeks</h3>
+   <p>On April 4, 1968, five weeks after the report came out, King was murdered in Memphis. Grief and rage broke out in more than 100 cities, Washington among them. A fair housing bill had been stuck in Congress for two years. The Senate had finally passed it in March. On April 10 the House passed it, and on April 11 Johnson signed it. One of the commission's recommendations had become law, a week after a funeral.</p>
+  </div>
+
+  <div class="mich">
+   <b class="k">Michigan connection</b>
+   <p>Michigan did not wait for Congress. In Flint, the City Commission voted down an open housing law on August 14, 1967, three weeks after Detroit. Mayor Floyd McCree, the first Black mayor of Flint, announced he would resign rather than, as he put it, “live an equal opportunity lie.” Young people from the NAACP slept on the City Hall lawn for ten days. More than 4,000 people rallied. In October the commission reversed itself, 5 to 4.</p>
+   <p>Opponents forced a public vote. On February 20, 1968, with 40,316 ballots cast, open housing won by 30 votes after a recount. It is described as the first open housing law in the country approved by the voters themselves. Michigan's own Fair Housing Act took effect that November. In Detroit, business leaders including Henry Ford II founded New Detroit to rebuild, and Father William Cunningham and Eleanor Josaitis started Focus: HOPE.</p>
+  </div>
+
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-6">Which of the three choices did the commission recommend? What happened to its advice in 1968? Use at least one piece of evidence from Washington and one from Michigan.</label><textarea id="q-ts-6" name="q-ts-6"></textarea><small>About 4 to 6 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="after" data-title="The long after" data-who="The people who stayed and the people who left; Mayors Kenneth Gibson of Newark and Coleman Young of Detroit" data-what="Both cities kept shrinking, as they had been before 1967, only faster. Both elected their first Black mayors. Neither got the rebuilding the commission called for." data-when="1950 to 2020" data-where="Detroit and Newark, and the suburbs around them">
+ <div class="wrap">
+  <div class="slug"><span class="no">07</span><span class="name">Consequences</span><span class="when">1950 to 2020</span></div>
+  <h2>The long after</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>What did July 1967 change? Be careful here, because some of the best-known consequences had already started.</p>
+    <p>Detroit's population peaked in the 1950 census and fell by 179,000 in the decade that followed, as freeways, suburban subdivisions and new factories pulled people and jobs outward. The loans that built those subdivisions were the same loans the wall was built to win. What 1967 did was turn a steady stream into a flood. Mayor Coleman Young later counted the white residents leaving: 22,000 the year before, 67,000 in 1967, 80,000 the year after.</p>
+    <p>Some consequences were new. Both cities elected their first Black mayors, Kenneth Gibson in Newark in 1970 and Coleman Young in Detroit in 1973. Newark's old mayor was convicted of corruption the same year he lost. Power downtown changed hands. But the people and the tax money those mayors needed were already on the far side of the city limits.</p>
+   </div>
+   <figure class="plate" data-ex="Exhibit 15"><img src="/storyhub/ush9/two-societies/assets/freeway.webp" width="1000" height="667" alt="An aerial view of a large freeway interchange with looping ramps cutting through a flat city landscape." loading="lazy"><figcaption>A freeway interchange near Hamtramck, 2020. Roads like this carried people and paychecks out of the city each evening.<small>Photo: Carol M. Highsmith, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="desk">
+   <p class="lab">A skyline of census counts · 1950 to 2020</p>
+   <p class="how">Each tower is one census. Detroit stands in the back row and Newark in the front, at the same scale. The lit windows show how full each city is compared with its own best year. Choose a year; on a screen that supports it, move your pointer to walk around the block.</p>
+   <div class="keys" id="skyKeys" role="group" aria-label="Choose a census year"></div>
+   <div class="skywrap">
+    <div class="stage" id="skyStage"><div class="sky flat" id="skySheet"><div class="cell"><i>Detroit</i><b>1950</b><span>1,849,568</span></div><div class="cell"><i>Detroit</i><b>1960</b><span>1,670,144</span></div><div class="cell"><i>Detroit</i><b>1970</b><span>1,511,482</span></div><div class="cell"><i>Detroit</i><b>1980</b><span>1,203,339</span></div><div class="cell"><i>Detroit</i><b>1990</b><span>1,027,974</span></div><div class="cell"><i>Detroit</i><b>2000</b><span>951,270</span></div><div class="cell"><i>Detroit</i><b>2010</b><span>713,777</span></div><div class="cell"><i>Detroit</i><b>2020</b><span>639,111</span></div><div class="cell nw"><i>Newark</i><b>1950</b><span>438,776</span></div><div class="cell nw"><i>Newark</i><b>1960</b><span>405,220</span></div><div class="cell nw"><i>Newark</i><b>1970</b><span>381,930</span></div><div class="cell nw"><i>Newark</i><b>1980</b><span>329,248</span></div><div class="cell nw"><i>Newark</i><b>1990</b><span>275,221</span></div><div class="cell nw"><i>Newark</i><b>2000</b><span>273,546</span></div><div class="cell nw"><i>Newark</i><b>2010</b><span>277,140</span></div><div class="cell nw"><i>Newark</i><b>2020</b><span>311,549</span></div></div></div>
+    <p class="hicnote" id="skyNote">Census counts for both cities.</p>
+   </div>
+   <p class="readout" id="skyOut" aria-live="polite"></p>
+   <div class="flight" aria-label="White residents leaving Detroit each year, as counted by Mayor Coleman Young">
+    <div><b>22,000</b><span>left in 1966</span></div><div><b>67,000</b><span>left in 1967</span></div><div><b>80,000</b><span>left in 1968</span></div><div><b>46,000</b><span>left in 1969</span></div>
+   </div>
+   <p class="hicnote">White residents leaving Detroit, as Mayor Coleman Young later counted them.</p>
+  </div>
+
+  <div class="trio">
+   <figure class="plate" data-ex="Exhibit 16"><img src="/storyhub/ush9/two-societies/assets/homes.webp" width="640" height="853" alt="An abandoned two-story brick house with broken windows and a collapsing porch, bricks scattered in the tall grass." loading="lazy"><figcaption>An empty house in Detroit, 2019. A city built for 1.8 million people now houses about a third of that.<small>Photo: Carol M. Highsmith, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 17"><img src="/storyhub/ush9/two-societies/assets/aerial.webp" width="1000" height="667" alt="An aerial view across low city blocks toward the towers of downtown Detroit and the river beyond." loading="lazy"><figcaption>Detroit from the air, 2020, looking toward downtown and the river.<small>Photo: Carol M. Highsmith, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit 18"><img src="/storyhub/ush9/two-societies/assets/mural.webp" width="1000" height="604" alt="A painted brick wall with a small green seated figure beside the word Detroit in large yellow letters." loading="lazy"><figcaption>A mural at the Detroit city line, 2019. The border between a city and its suburbs can be as hard to cross as a wall.<small>Photo: Carol M. Highsmith, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-7">What were the consequences of July 1967 for Detroit and Newark? Name one change that had started before 1967 and got faster, and one that was new.</label><textarea id="q-ts-7" name="q-ts-7"></textarea><small>About 4 to 6 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="word" data-title="The word" data-who="Governors, newspaper editors, the commission, historians, and the people of the two cities" data-what="There has never been agreement on what to call July 1967. Each word carries an argument about who was responsible." data-when="1967 to today" data-where="Headlines, history books and front porches">
+ <div class="wrap">
+  <div class="slug"><span class="no">08</span><span class="name">Naming it</span><span class="when">1967 to today</span></div>
+  <h2>The word</h2>
+  <div class="prose">
+   <p>You may have noticed that this page has avoided one word in its own voice. That is because people who lived through July 1967 still do not agree on what to call it, and the choice is not neutral. Try each one on the same headline.</p>
+  </div>
+  <div class="desk">
+   <p class="lab">Activity · Four words, one week</p>
+   <div class="words" id="words" role="group" aria-label="Choose a word">
+    <button class="word" type="button" data-w="0" aria-pressed="true"><b>Riot</b></button>
+    <button class="word" type="button" data-w="1" aria-pressed="false"><b>Rebellion</b></button>
+    <button class="word" type="button" data-w="2" aria-pressed="false"><b>Uprising</b></button>
+    <button class="word" type="button" data-w="3" aria-pressed="false"><b>Civil disorder</b></button>
+   </div>
+   <p class="headline" aria-live="polite"><small>Same city, same week</small>The Detroit <span id="wordSlot">riot</span> of 1967</p>
+   <p class="readout" id="wordOut"></p>
+  </div>
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-8">Riot, rebellion, uprising or civil disorder: which word would you use for Detroit in 1967, and why? What does your word leave out?</label><textarea id="q-ts-8" name="q-ts-8"></textarea><small>About 3 to 5 sentences.</small></div></div>
+ </div>
+</section>
+
+<section class="sh" id="finding" data-title="Your finding" data-who="You, as the twelfth member of the commission" data-what="Answer the president's three questions for both cities in your own words." data-when="Today" data-where="Your desk">
+ <div class="wrap">
+  <div class="slug"><span class="no">09</span><span class="name">The twelfth member</span><span class="when">Your turn</span></div>
+  <h2>Your finding</h2>
+  <div class="prose">
+   <p>The commission had eleven members. Take the twelfth chair. You have seen the wall, the list, the five steps, the corrected reports and what came after. Now answer the president.</p>
+  </div>
+  <div class="qbox"><h4>Write</h4><div class="q"><label for="q-ts-9">Write your finding. Compare the causes of the unrest in Detroit and Newark, then compare the consequences. End with the one thing you would have done first in 1968, and why.</label><textarea id="q-ts-9" name="q-ts-9" style="min-height:12em"></textarea><small>About 8 to 10 sentences. Use at least three specific facts from this page.</small></div></div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+
+<section class="sh" id="terms" data-title="Words to know" data-who="You" data-what="Ten terms used on this page." data-when="1930s to today" data-where="Detroit, Newark and Washington">
+ <div class="wrap">
+  <div class="slug"><span class="no">+</span><span class="name">Words to know</span></div>
+  <div class="terms">
+   <div class="term"><b>Spark</b>The event that sets off a crisis. It explains when something happened, not why.<i>Example: the raid at 12th and Clairmount.</i></div>
+   <div class="term"><b>Cause</b>A condition that makes a crisis likely, often building for years before the spark.<i>Example: thirty years of housing segregation.</i></div>
+   <div class="term"><b>Redlining</b>Marking neighborhoods, especially Black ones, as too risky for home loans. Named for the red color used on federal maps in the 1930s.</div>
+   <div class="term"><b>Blind pig</b>Detroit slang for an unlicensed bar open after legal closing time.</div>
+   <div class="term"><b>Urban renewal</b>Government programs that cleared older neighborhoods for freeways, hospitals and new buildings. The people moved out were usually poor and often Black.</div>
+   <div class="term"><b>National Guard</b>Part-time soldiers under a governor's command. In 1967 most had little training for city streets.</div>
+   <div class="term"><b>Kerner Commission</b>The eleven-member National Advisory Commission on Civil Disorders, named for its chair, Governor Otto Kerner of Illinois.</div>
+   <div class="term"><b>Open housing</b>Also called fair housing: laws that forbid refusing to sell or rent a home because of a person's race.</div>
+   <div class="term"><b>White flight</b>The movement of white families out of a city to its suburbs, taking jobs and tax money with them.</div>
+   <div class="term"><b>Civil disorder</b>The commission's neutral term for the events of 1967. Others say riot, rebellion or uprising.</div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Report of the National Advisory Commission on Civil Disorders (1968): the summary and the profiles of Newark and Detroit.</li>
+   <li>President Lyndon B. Johnson, address to the nation on civil disorders, July 27, 1967, and Executive Order 11365.</li>
+   <li>University of Michigan, Policing and Social Justice HistoryLab, “Detroit Under Fire.”</li>
+   <li>Bridge Michigan and the Detroit Journalism Cooperative, “Detroit 1967” guide; Rise Up Detroit and Rise Up Newark.</li>
+   <li>Junius Williams's recollections of Newark in 1967, and NPR's reporting on Newark fifty years later.</li>
+   <li>National Archives, Universal Newsreel release sheets, volume 40, releases 58 and 61 (July 1967).</li>
+   <li>U.S. Census Bureau: city population counts, 1950 to 2020, and the city boundary files used for the maps.</li>
+   <li>Civil Rights Act of 1968, Title VIII (the Fair Housing Act); accounts of Flint's 1968 open housing referendum and Mayor Floyd McCree.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Exhibits 1, 3, 11, 12, 13, 14: U.S. News &amp; World Report Magazine Photograph Collection, Library of Congress (<a href="https://www.loc.gov/pictures/item/2024640655/">television</a>, <a href="https://www.loc.gov/pictures/item/2024640656/">Kerner and Lindsay</a>, <a href="https://www.loc.gov/pictures/item/2024640675/">Newark</a>, <a href="https://www.loc.gov/pictures/item/2024640667/">Romney</a>, <a href="https://www.loc.gov/pictures/item/2003688168/">Washington</a>, <a href="https://www.loc.gov/pictures/item/2003673965/">signing</a>).</li>
+   <li>Exhibit 2: Library of Congress (<a href="https://www.loc.gov/pictures/item/2015651655/">Cabinet Room</a>).</li>
+   <li>Exhibits 4, 5, 10: John Vachon, Farm Security Administration, 1941 (<a href="https://www.loc.gov/pictures/item/2017813184/">children</a>, <a href="https://www.loc.gov/pictures/item/2017813185/">wall</a>, <a href="https://www.loc.gov/pictures/item/2017813253/">house</a>).</li>
+   <li>Exhibits 6 to 9: Arthur Siegel, Office of War Information, 1942 (<a href="https://www.loc.gov/pictures/item/2017844754/">sign</a>, <a href="https://www.loc.gov/pictures/item/2017844742/">mounted police</a>, <a href="https://www.loc.gov/pictures/item/2017844470/">moving in</a>, <a href="https://www.loc.gov/pictures/item/2017844465/">soldiers</a>).</li>
+   <li>Exhibits 15 to 18: Carol M. Highsmith Archive, Library of Congress (<a href="https://www.loc.gov/pictures/item/2020741943/">freeway</a>, <a href="https://www.loc.gov/pictures/item/2020722855/">house</a>, <a href="https://www.loc.gov/pictures/item/2020741932/">aerial</a>, <a href="https://www.loc.gov/pictures/item/2020722924/">mural</a>).</li>
+   <li>All are marked “no known restrictions on publication” by the Library of Congress. Maps and diagrams were drawn for this page.</li>
+  </ul>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn,sel){$$(sel||'.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
+function ease(a,b,k){return a+(b-a)*k}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'Words to know');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ================================================================ HTML in canvas
+   One engine draws every effect on this page. A sheet of ordinary HTML is handed to WebGL as a texture
+   (texElementSubImage2D) and drawn either on a full rectangle or on a mesh that the vertex shader bends.
+   If any step is missing or fails, the sheet goes back into the page as plain HTML. */
+var HIC=(function(){
+ var stages={},forceFlat=/[#&]flat\b/.test(location.hash),NOOP=['refresh','wake','need'];
+ function features(){var f={markup:null,paint:false,webgl:null};try{var cp=HTMLCanvasElement.prototype,c=document.createElement('canvas');c.setAttribute('content','drawable');
+  if(c.content==='drawable')f.markup='drawable';else if('layoutSubtree' in cp)f.markup='layoutsubtree';f.paint='requestPaint' in cp||'onpaint' in cp;
+  var gp=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;f.webgl=gp?('texElementSubImage2D' in gp?'new':'texElementImage2D' in gp?'old':null):null}catch(e){}return f}
+ var feat=features();
+ var VSQ='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=p;gl_Position=vec4(p.x*2.0-1.0,1.0-p.y*2.0,0.0,1.0);}';
+ var VHEAD='#version 300 es\nprecision highp float;layout(location=0) in vec2 aUv;uniform vec2 uSize;uniform vec2 uCan;uniform vec2 uPad;uniform float uSeed;uniform float uTime;out vec2 vUv;\n';
+ var HEAD=['#version 300 es','precision highp float;',
+  'uniform sampler2D uT;uniform vec2 uSize;uniform vec2 uCan;uniform vec2 uPad;uniform float uSeed;uniform float uTime;in vec2 vUv;out vec4 o;',
+  'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7))+uSeed)*43758.5453);}',
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}',
+  'float fbm(vec2 p){float s=0.0,a=0.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}',
+  /* the uploaded element may arrive with straight or premultiplied alpha: dividing and clamping reads both the same way */
+  'vec3 unp(vec4 c){return clamp(c.rgb/max(c.a,0.004),0.0,1.0);}',
+  'vec3 tex(vec2 uv){return unp(texture(uT,uv));}'].join('\n');
+ function setNote(id,t){var n=document.getElementById(id);if(n&&t)n.textContent=t}
+ function make(name,o){
+  var stage=document.getElementById(o.stage),sheet=document.getElementById(o.sheet),S={name:name,live:false,dead:false,painted:0,visible:true,ptr:[0.5,0.5,0],W:1,H:1,CW:1,CH:1,pad:[0,0]};stages[name]=S;
+  NOOP.forEach(function(k){S[k]=function(){}});S.sptr=function(){return [0.5,0.5]};
+  if(forceFlat||!(feat.markup||feat.paint)||!feat.webgl){setNote(o.note,forceFlat?'Plain version (asked for in the address).':o.flatNote);return S}
+  var canvas=document.createElement('canvas');canvas.className='hic';canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  var gl=null;try{gl=canvas.getContext('webgl2',{alpha:!!o.alpha,antialias:!!o.mesh,premultipliedAlpha:true,depth:!!o.mesh})}catch(e){}
+  if(!gl){setNote(o.note,o.flatNote);return S}
+  S.canvas=canvas;stage.insertBefore(canvas,sheet);canvas.appendChild(sheet);sheet.setAttribute('drawable','');sheet.classList.remove('flat');stage.classList.add('live');S.live=true;
+  var raf=0,anims=[],looping=false;
+  function fail(why){if(S.dead)return;S.dead=true;S.live=false;if(raf)cancelAnimationFrame(raf);raf=0;try{console.info('[two societies] plain '+name+': '+why)}catch(e){}
+   sheet.removeAttribute('drawable');sheet.style.width='';sheet.classList.add('flat');stage.insertBefore(sheet,canvas);canvas.remove();stage.classList.remove('live');setNote(o.note,o.flatNote)}
+  S.fail=fail;
+  function sh(t,src){var x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var prog;try{prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,o.vs?VHEAD+o.vs:VSQ));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,HEAD+'\n'+o.fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog))}catch(e){fail('shader: '+e.message);return S}
+  var U={};['uT','uSize','uSeed','uTime','uCan','uPad'].concat(o.uni||[]).forEach(function(k){U[k]=gl.getUniformLocation(prog,k)});
+  var vao=null,count=0;
+  if(o.mesh){var nx=o.mesh[0],ny=o.mesh[1],uv=new Float32Array((nx+1)*(ny+1)*2),ix=new Uint16Array(nx*ny*6),k=0,q=0,x,y;
+   for(y=0;y<=ny;y++)for(x=0;x<=nx;x++){uv[k++]=x/nx;uv[k++]=y/ny}
+   for(y=0;y<ny;y++)for(x=0;x<nx;x++){var a=y*(nx+1)+x,b=a+1,c=a+nx+1,d=c+1;ix[q++]=a;ix[q++]=c;ix[q++]=b;ix[q++]=b;ix[q++]=c;ix[q++]=d}
+   vao=gl.createVertexArray();gl.bindVertexArray(vao);var vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,uv,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+   var ib=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);gl.bindVertexArray(null);count=ix.length}
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,o.mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var fbo=gl.createFramebuffer(),texW=0,texH=0,variant=null,probeOK=false,dirty=true,W=1,H=1,CW=1,CH=1,padX=0,padY=0,dpr=1,seed=o.seed||1,T0=performance.now();
+  S.now=function(){return (performance.now()-T0)/1000};
+  canvas.addEventListener('webglcontextlost',function(e){e.preventDefault();fail('context lost')});
+  function size(){CW=Math.max(1,Math.round(stage.clientWidth));var pad=o.pad?o.pad(CW):[0,0];padX=Math.round(pad[0]);padY=Math.round(pad[1]);var padB=Math.round(pad[2]==null?pad[1]:pad[2]);
+   W=Math.max(1,CW-2*padX);if(sheet.style.width!==W+'px')sheet.style.width=W+'px';H=Math.max(1,Math.round(sheet.offsetHeight));CH=o.canvasH?Math.max(1,Math.round(o.canvasH(W,H,CW))):H+padY+padB;dpr=Math.min(o.dprMax||1.5,window.devicePixelRatio||1);
+   canvas.style.height=CH+'px';canvas.width=Math.round(CW*dpr);canvas.height=Math.round(CH*dpr);S.W=W;S.H=H;S.CW=CW;S.CH=CH;S.pad=[padX,padY];S.dpr=dpr;
+   stage.style.setProperty('--padx',padX+'px');stage.style.setProperty('--pady',padY+'px');
+   /* tell the browser where the sheet sits inside the canvas so clicks, focus and typing still land on it */
+   if(canvas.updateElementGeometry){try{canvas.updateElementGeometry(sheet,{canvasTransform:new DOMMatrix().translate(padX*GEO,padY*GEO)})}catch(e){}}dirty=true}
+  var GEO=o.geoUnit==='device'?Math.min(o.dprMax||1.5,window.devicePixelRatio||1):1;
+  S.sptr=function(){return [(S.ptr[0]*CW-padX)/W,(S.ptr[1]*CH-padY)/H]};
+  function uploadWith(v){gl.bindTexture(gl.TEXTURE_2D,tex);
+   if(v==='old3'){gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet);return}
+   if(v==='old6'){gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);return}
+   var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:W*dpr,height:H*dpr};
+   /* round up: a texture even a fraction of a pixel smaller than the element rejects the upload */
+   var w=Math.max(1,Math.ceil(s.width)),hh=Math.max(1,Math.ceil(s.height));
+   if(w!==texW||hh!==texH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);texW=w;texH=hh}
+   gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+  function upload(){var tries=variant?[variant]:(feat.webgl==='new'?['sub','old3','old6']:['old3','old6']),err=null;
+   for(var i=0;i<tries.length;i++){try{uploadWith(tries[i]);variant=tries[i];if(o.mip)gl.generateMipmap(gl.TEXTURE_2D);return}catch(e){err=e}}throw err||new Error('no upload')}
+  function probe(){gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);var ok=false;
+   if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE){var px=new Uint8Array(4),tw=texW||W,th=texH||H;[[.5,.3],[.5,.5],[.3,.7],[.7,.5],[.5,.8]].forEach(function(p){gl.readPixels(Math.floor(p[0]*tw),Math.floor(p[1]*th),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);if(px[3]>0)ok=true})}else ok=true;
+   gl.bindFramebuffer(gl.FRAMEBUFFER,null);return ok}
+  function prim(){if(vao)gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_SHORT,0);else gl.drawArrays(gl.TRIANGLES,0,3)}
+  function setU(){gl.viewport(0,0,canvas.width,canvas.height);gl.useProgram(prog);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+   gl.uniform2f(U.uSize,W,H);gl.uniform2f(U.uCan,CW,CH);gl.uniform2f(U.uPad,padX,padY);gl.uniform1f(U.uSeed,seed);gl.uniform1f(U.uTime,S.now());if(o.set)o.set(gl,U,S)}
+  S.draw=function(){if(!probeOK||S.dead)return;setU();
+   if(vao){gl.bindVertexArray(vao);gl.clearColor(0,0,0,0);gl.clearDepth(1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    if(o.render)o.render(gl,U,S,prim);else{gl.enable(gl.DEPTH_TEST);prim()}gl.bindVertexArray(null)}
+   else prim();
+   S.painted++};
+  /* a bent sheet no longer sits where its layout says, so a second pass draws each pixel's place on the sheet and a click is sent to the button that is really under it */
+  var pfb=null,ptex=null,pw=0,pht=0;
+  S.pick=function(cx,cy){if(!o.pickDraw||!probeOK||S.dead)return null;var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return null;
+   var x=Math.floor((cx-r.left)/r.width*canvas.width),y=Math.floor((1-(cy-r.top)/r.height)*canvas.height);if(x<0||y<0||x>=canvas.width||y>=canvas.height)return null;
+   try{if(!pfb){pfb=gl.createFramebuffer();ptex=gl.createTexture()}gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,ptex);
+    if(pw!==canvas.width||pht!==canvas.height){pw=canvas.width;pht=canvas.height;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,pw,pht,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST)}
+    gl.bindFramebuffer(gl.FRAMEBUFFER,pfb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,ptex,0);
+    setU();gl.bindVertexArray(vao);gl.disable(gl.BLEND);gl.disable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);o.pickDraw(gl,U,S,prim);
+    var px=new Uint8Array(4);gl.readPixels(x,y,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);gl.bindVertexArray(null);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE0);
+    var a=px[0]*256+px[1],b=px[2]*256+px[3];return (a&&b)?[(a-1)/65534,(b-1)/65534]:null}catch(e){try{gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE0)}catch(e2){}return null}};
+  if(o.pickSel&&o.pickDraw){canvas.addEventListener('click',function(e){if(!e.isTrusted||e.detail===0||S.dead||!probeOK)return;
+    var uv=S.pick(e.clientX,e.clientY),sr=sheet.getBoundingClientRect(),hit=null;
+    if(uv){var x=sr.left+uv[0]*sr.width,y=sr.top+uv[1]*sr.height;$$(o.pickSel,sheet).forEach(function(b){var r=b.getBoundingClientRect();if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)hit=b})}
+    var cur=e.target&&e.target.closest?e.target.closest(o.pickSel):null;if(hit===cur)return;
+    e.stopPropagation();e.preventDefault();if(hit){try{hit.focus({preventScroll:true})}catch(er){}hit.click()}},true)}
+  function frame(now){raf=0;if(S.dead)return;anims=anims.filter(function(f){return f(now)});S.draw();if(anims.length)raf=requestAnimationFrame(frame)}
+  S.anim=function(f){if(S.dead)return;anims.push(f);if(!raf)raf=requestAnimationFrame(frame)};
+  S.need=function(){if(!raf&&!S.dead&&probeOK)raf=requestAnimationFrame(frame)};
+  /* the effect's own loop runs while it is on screen and has something to move, then rests */
+  S.wake=function(){if(S.dead||looping||!o.loop||!probeOK||!S.visible)return;looping=true;S.anim(function(now){var k=o.loop(now,S);if(!k||!S.visible||S.dead){looping=false;return false}return true})};
+  var first=false;
+  canvas.addEventListener('paint',function(e){if(S.dead)return;
+   try{if(dirty||!e||!e.changedElements||e.changedElements.length){upload();
+     if(!probeOK){if(!probe()){if(S.visible){S.blankT=S.blankT||performance.now();S.blanks=(S.blanks||0)+1;if(S.blanks>20&&performance.now()-S.blankT>3500){fail('the element came back blank');return}}
+       setTimeout(function(){if(!S.dead&&S.visible)canvas.requestPaint()},150);return}probeOK=true;setNote(o.note,o.liveNote)}
+     dirty=false}
+    if(!first&&S.visible){first=true;if(o.first)o.first(S);S.wake()}
+    if(!raf)S.draw()}catch(err){fail('upload: '+(err&&err.message))}});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){S.visible=es[0].isIntersecting;if(S.visible&&!S.dead){canvas.requestPaint();S.wake()}}).observe(stage)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(function(){if(S.dead)return;size();canvas.requestPaint()});ro.observe(sheet);ro.observe(stage)}
+  ['input','focusin','focusout','keyup','click'].forEach(function(t){sheet.addEventListener(t,function(){if(!S.dead){dirty=true;canvas.requestPaint()}})});
+  S.refresh=function(){if(!S.dead){dirty=true;canvas.requestPaint();S.wake()}};
+  if(o.pointer){var pe=function(e){var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;S.ptr=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height,1];if(o.onptr)o.onptr(S,e.type);S.wake()};
+   canvas.addEventListener('pointermove',pe);canvas.addEventListener('pointerdown',pe);
+   var off=function(){S.ptr[2]=0;S.wake()};canvas.addEventListener('pointerleave',off);canvas.addEventListener('pointercancel',off);
+   canvas.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')off()})}
+  if(o.init)o.init(S);
+  size();try{canvas.requestPaint()}catch(e){fail('no requestPaint');return S}
+  setTimeout(function wd(){if(S.dead||probeOK)return;if(document.visibilityState!=='visible'||!S.visible){setTimeout(wd,1500);return}fail('no paint arrived')},4500);
+  return S}
+ function lazy(name,o){var st=document.getElementById(o.stage),ph={sptr:function(){return [0.5,0.5]}};NOOP.forEach(function(k){ph[k]=function(){}});stages[name]=ph;
+  if(!('IntersectionObserver' in window))return make(name,o);
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();make(name,o)}},{rootMargin:'400px 0px'});io.observe(st)}
+ return {make:make,lazy:lazy,stages:stages,features:feat};
+})();
+function wake(n){var s=HIC.stages[n];if(s)s.wake()}
+function refresh(n){var s=HIC.stages[n];if(s)s.refresh()}
+function mat4mul(a,b){var o=new Float32Array(16),i,j,k;for(i=0;i<4;i++)for(j=0;j<4;j++){var s=0;for(k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];o[i*4+j]=s}return o}
+function persp(fovy,asp,nr,fr){var f=1/Math.tan(fovy/2),o=new Float32Array(16);o[0]=f/asp;o[5]=f;o[10]=(fr+nr)/(nr-fr);o[11]=-1;o[14]=2*fr*nr/(nr-fr);return o}
+function lookAt(e,c,u){var z=[e[0]-c[0],e[1]-c[1],e[2]-c[2]],l=Math.hypot(z[0],z[1],z[2]);z=[z[0]/l,z[1]/l,z[2]/l];
+ var x=[u[1]*z[2]-u[2]*z[1],u[2]*z[0]-u[0]*z[2],u[0]*z[1]-u[1]*z[0]];l=Math.hypot(x[0],x[1],x[2]);x=[x[0]/l,x[1]/l,x[2]/l];
+ var y=[z[1]*x[2]-z[2]*x[1],z[2]*x[0]-z[0]*x[2],z[0]*x[1]-z[1]*x[0]],o=new Float32Array(16);
+ o[0]=x[0];o[1]=y[0];o[2]=z[0];o[4]=x[1];o[5]=y[1];o[6]=z[1];o[8]=x[2];o[9]=y[2];o[10]=z[2];
+ o[12]=-(x[0]*e[0]+x[1]*e[1]+x[2]*e[2]);o[13]=-(y[0]*e[0]+y[1]*e[1]+y[2]*e[2]);o[14]=-(z[0]*e[0]+z[1]*e[1]+z[2]*e[2]);o[15]=1;return o}
+
+/* ---------------------------------------------------------------- title card: heat, smoke and embers rise from the rooftops */
+var FS_HERO=['uniform vec3 uPt;',
+'float lum(vec3 c){return dot(c,vec3(0.299,0.587,0.114));}',
+'void main(){vec2 p=vUv*uSize;float t=uTime;float low=smoothstep(0.30,1.0,vUv.y);',
+' vec2 q=vUv;q.x+=(n(vec2(p.x*0.020,p.y*0.034+t*1.7))-0.5)*(7.0/uSize.x)*low;q.y+=(n(vec2(p.x*0.03+9.0,p.y*0.03+t*1.3))-0.5)*(3.0/uSize.y)*low;',
+' vec3 c=tex(q);float L=lum(c);',
+' float fl=0.72+0.28*n(vec2(t*2.1,p.x*0.004));',
+' float bank=fbm(vec2(p.x*0.006+t*0.04,t*0.18));',
+' vec3 glow=vec3(1.0,0.40,0.09)*pow(low,2.4)*(0.25+0.75*bank)*fl*0.62;',
+' vec3 col=c+glow*smoothstep(0.03,0.11,L);',
+' float s=fbm(vec2(p.x*0.0042+t*0.022,p.y*0.0060+t*0.105));float s2=fbm(vec2(p.x*0.011-t*0.03,p.y*0.013+t*0.19)+5.0);',
+' float sm=smoothstep(0.42,0.80,s*0.7+s2*0.3)*smoothstep(0.02,0.55,vUv.y)*(1.0-0.75*smoothstep(0.45,0.9,L));',
+' col=mix(col,vec3(0.085,0.075,0.085)+glow*0.55,sm*0.62);',
+' for(int k=0;k<2;k++){float sc=k==0?30.0:19.0;float sp=k==0?46.0:70.0;vec2 g=vec2(p.x/sc,(p.y+t*sp)/sc)+float(k)*31.7;vec2 id=floor(g);float r=h(id);',
+'  if(r>0.955){vec2 f=fract(g)-0.5;f.x+=0.28*sin(t*(1.3+r)+id.y*1.7);float d=length(f-vec2(h(id+2.0)-0.5,h(id+5.0)-0.5)*0.5);',
+'   float tw=0.5+0.5*sin(t*(5.0+7.0*h(id+9.0))+r*40.0);col+=vec3(1.0,0.62,0.20)*smoothstep(0.13,0.0,d)*pow(low,1.3)*(0.5+0.9*tw);}}',
+' float pd=length((vUv-uPt.xy)*uSize);col*=1.0+0.42*uPt.z*exp(-pd*pd/(170.0*170.0));',
+' o=vec4(col,1.0);}'].join('\n');
+function heroFx(o){var pt=[0.5,0.4,0];
+ o.fs=FS_HERO;o.uni=['uPt'];o.pointer=true;o.dprMax=1.25;
+ o.set=function(gl,U,S){gl.uniform3f(U.uPt,pt[0],pt[1],pt[2])};
+ o.loop=function(now,S){var sp=S.sptr(),want=S.ptr[2]?1:0;pt[2]=ease(pt[2],want,0.1);if(want){pt[0]=ease(pt[0],sp[0],0.25);pt[1]=ease(pt[1],sp[1],0.25)}
+  if(reduce)return Math.abs(pt[2]-want)>0.01;return true};
+ return o}
+
+/* ---------------------------------------------------------------- the wall: five slabs of HTML stand as one concrete wall in 3D, lit by a street lamp and a flashlight */
+var VS_WALL=['uniform mat4 uMVP;uniform vec4 uW;out vec3 vP;out float vMode;',
+'void main(){vec3 P;vMode=uW.w;vUv=aUv;',
+' if(uW.w<0.5){P=vec3(uW.x+aUv.x,(1.0-aUv.y)*uW.z,0.0);vUv=vec2(aUv.x,(uW.x+aUv.y)/uW.y);}',
+' else if(uW.w<1.5){P=vec3(-4.0+aUv.x*(uW.y+8.0),0.0,aUv.y*5.0);}',
+' else if(uW.w<2.5){P=vec3(-4.0+aUv.x*(uW.y+8.0),uW.z,-aUv.y*0.2);}',
+' else{P=vec3(uW.x+aUv.x*4.0,(1.0-aUv.y)*uW.z,0.0);}',
+' vP=P;gl_Position=uMVP*vec4(P,1.0);}'].join('\n');
+var FS_WALL=['in vec3 vP;in float vMode;uniform vec4 uLamp;uniform vec3 uFl;uniform vec3 uEye;',
+'vec3 concrete(vec2 w){float a=fbm(w*6.0)*0.5+fbm(w*27.0)*0.3+n(w*150.0)*0.2;',
+' float form=smoothstep(0.012,0.0,abs(fract(w.y*6.0)-0.5)-0.486);float seam=smoothstep(0.012,0.0,abs(fract(w.x)-0.5)-0.490);',
+' float streak=smoothstep(0.5,0.95,fbm(vec2(w.x*9.0,w.y*0.8)+3.0));',
+' return vec3(0.72,0.70,0.65)*(0.78+0.36*a)*(1.0-0.20*form)*(1.0-0.5*seam)*(1.0-0.16*streak);}',
+'void main(){vec3 base;vec3 N=vec3(0.0,0.0,1.0);float H=uLamp.y;',
+' if(vMode<0.5){vec3 cc=concrete(vP.xy);vec3 c=unp(texture(uT,vUv));vec3 rel=clamp(c/vec3(0.718,0.698,0.651),0.0,1.35);',
+'  float paint=smoothstep(0.03,0.12,length(rel-vec3(1.0)));float chip=smoothstep(0.60,0.82,fbm(vP.xy*24.0+11.0))*0.38;',
+'  base=mix(cc,cc*rel,1.0-chip*paint);}',
+' else if(vMode<1.5){N=vec3(0.0,1.0,0.0);float g=fbm(vP.xz*7.0);base=mix(vec3(0.13,0.13,0.14),vec3(0.17,0.19,0.13),smoothstep(0.35,0.7,fbm(vP.xz*2.2+4.0)))*(0.6+0.8*g);}',
+' else if(vMode<2.5){N=vec3(0.0,1.0,0.0);base=concrete(vP.xz*vec2(1.0,3.0))*1.05;}',
+' else{base=concrete(vP.xy);}',
+' vec3 Lp=vec3(uLamp.x+0.5,H+0.55,0.95);vec3 dl=Lp-vP;float d2=dot(dl,dl);float lam=max(dot(N,normalize(dl)),0.0)/(1.0+d2*0.75*min(1.0,0.36/(H*H)));',
+' vec3 sodium=vec3(1.0,0.72,0.36)*lam*2.9*uLamp.z;',
+' vec2 fd=vP.xy-uFl.xy;float spot=uFl.z*exp(-dot(fd,fd)/(0.085*max(H,0.3)))*(vMode<0.5||vMode>2.5?1.0:exp(-vP.z*vP.z*4.0)*0.5);',
+' vec3 col=base*(vec3(0.085,0.11,0.19)+sodium+vec3(1.0,0.96,0.86)*spot*1.25);',
+' float fog=1.0-exp(-length(uEye-vP)*0.16);col=mix(col,vec3(0.035,0.05,0.085),clamp(fog-0.10,0.0,1.0));',
+' o=vec4(col,1.0);}'].join('\n');
+function wallFx(o){var st=o.state,n=o.count||5,cx=st.i,fl=[0.5,0.3,0],par=[0,0],ph=0.5,FOV=0.62;
+ o.vs=VS_WALL;o.fs=FS_WALL;o.uni=['uMVP','uW','uLamp','uFl','uEye'];o.mesh=[1,1];o.pointer=true;o.mip=true;o.dprMax=1.5;
+ o.canvasH=function(W,H){ph=(H/n)/W;return H/n*1.24+26};
+ function cam(S){var a=S.CW/S.CH,d=1.19/(2*Math.tan(FOV/2)*a),E=[cx+0.5-0.10+par[0]*0.14,ph*0.56+par[1]*0.06,d],T=[cx+0.5+par[0]*0.05,ph*0.47,0];return {a:a,E:E,T:T}}
+ o.render=function(gl,U,S,draw){var c=cam(S),m=mat4mul(persp(FOV,c.a,0.05,40),lookAt(c.E,c.T,[0,1,0]));
+  gl.clearColor(0.035,0.05,0.085,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.BLEND);
+  gl.uniformMatrix4fv(U.uMVP,false,m);gl.uniform4f(U.uLamp,cx,ph,1,0);gl.uniform3f(U.uFl,fl[0],fl[1],fl[2]);gl.uniform3f(U.uEye,c.E[0],c.E[1],c.E[2]);
+  gl.uniform4f(U.uW,0,n,ph,1);draw();gl.uniform4f(U.uW,0,n,ph,2);draw();gl.uniform4f(U.uW,-4,n,ph,3);draw();gl.uniform4f(U.uW,n,n,ph,3);draw();
+  for(var i=0;i<n;i++){gl.uniform4f(U.uW,i,n,ph,0);draw()}};
+ o.loop=function(now,S){var want=S.ptr[2]?1:0,moving=Math.abs(cx-st.i)>0.002;cx=reduce?st.i:ease(cx,st.i,0.085);
+  var tx=S.ptr[2]?(S.ptr[0]-0.5):0,ty=S.ptr[2]?(0.5-S.ptr[1]):0;par[0]=ease(par[0],tx,0.08);par[1]=ease(par[1],ty,0.08);fl[2]=ease(fl[2],want,0.14);
+  if(want){var c=cam(S),E=c.E,T=c.T,f=[T[0]-E[0],T[1]-E[1],T[2]-E[2]],l=Math.hypot(f[0],f[1],f[2]);f=[f[0]/l,f[1]/l,f[2]/l];
+   var r=[-f[2],0,f[0]],rl=Math.hypot(r[0],r[2]);r=[r[0]/rl,0,r[2]/rl];var u=[r[1]*f[2]-r[2]*f[1],r[2]*f[0]-r[0]*f[2],r[0]*f[1]-r[1]*f[0]];
+   var th=Math.tan(FOV/2),nx=(S.ptr[0]*2-1)*th*c.a,ny=(1-S.ptr[1]*2)*th,dir=[f[0]+r[0]*nx+u[0]*ny,f[1]+r[1]*nx+u[1]*ny,f[2]+r[2]*nx+u[2]*ny];
+   if(dir[2]<-0.001){var t=-E[2]/dir[2];fl[0]=ease(fl[0],E[0]+dir[0]*t,0.35);fl[1]=ease(fl[1],E[1]+dir[1]*t,0.35)}}
+  return moving||!!want||fl[2]>0.01||Math.abs(par[0]-tx)>0.003||Math.abs(par[1]-ty)>0.003};
+ return o}
+
+/* ---------------------------------------------------------------- night: marks of one color on a dark sheet burn, flicker and smoke (maps), or bright lamps glow (the lights) */
+var FS_NIGHT=['uniform vec4 uN;uniform vec3 uSpot;',
+'float fm(vec3 c){return clamp((c.r-c.g*1.6)*1.7,0.0,1.0);}',
+'float fl(vec2 uv,float lod){return fm(unp(textureLod(uT,uv,lod)));}',
+'float mx(vec3 c){return max(c.r,max(c.g,c.b));}',
+'void main(){vec2 p=vUv*uSize;float t=uTime*(1.0-uN.z);vec3 c=tex(vUv);vec3 col;',
+' float sd=length((vUv-uSpot.xy)*uSize);float sp=uSpot.z*smoothstep(170.0,30.0,sd);',
+' if(uN.x<0.5){float f0=fm(c),g2=fl(vUv,2.5),g4=fl(vUv,4.5),g6=fl(vUv,6.0);',
+'  float flick=(0.70+0.30*n(p*0.05+vec2(t*1.9,-t*2.7)))*(0.92+0.08*sin(t*11.0+p.x*0.3));',
+'  col=c*(0.90+0.42*sp)+vec3(0.05,0.06,0.09)*sp;',
+'  float sm=0.0;sm+=fl(vUv+vec2(5.0,14.0)/uSize,4.0)*0.9;sm+=fl(vUv+vec2(12.0,34.0)/uSize,5.0)*0.8;sm+=fl(vUv+vec2(22.0,62.0)/uSize,5.5)*0.7;sm+=fl(vUv+vec2(34.0,98.0)/uSize,6.0)*0.6;',
+'  float sn=fbm(vec2(p.x*0.013-t*0.06,p.y*0.017+t*0.24));float smoke=clamp(sm*7.0,0.0,1.0)*smoothstep(0.20,0.70,sn)*uN.y;',
+'  vec3 fire=vec3(1.0,0.48,0.11);',
+'  float halo=clamp(g2*1.3,0.0,1.0)*0.85+clamp(g4*5.0,0.0,1.0)*0.70+clamp(g6*15.0,0.0,1.0)*0.50;',
+'  col=mix(col,vec3(0.22,0.18,0.17)+fire*0.35*clamp(g6*15.0,0.0,1.0),smoke*0.62);',
+'  col=mix(col,vec3(1.0,0.78,0.34),f0*flick);col+=vec3(1.0,0.95,0.75)*pow(f0,3.0)*0.25;',
+'  col+=fire*halo*flick*uN.y;',
+'  vec2 g=vec2(p.x/15.0,(p.y+t*34.0)/15.0);vec2 id=floor(g);float r=h(id);',
+'  if(r>0.93){float near=fl(vUv+vec2(0.0,30.0)/uSize,5.0);vec2 f=fract(g)-0.5;f.x+=0.3*sin(t*2.0+id.y);col+=vec3(1.0,0.66,0.25)*smoothstep(0.16,0.0,length(f))*clamp(near*14.0,0.0,1.0)*uN.y;}}',
+' else{vec3 bg=vec3(0.027,0.043,0.075);vec3 b3=unp(textureLod(uT,vUv,3.0)),b5=unp(textureLod(uT,vUv,5.0));',
+'  float cellf=n(floor(p/18.0)+vec2(t*1.6,t*0.9));float flick=0.86+0.14*cellf;',
+'  float lamp=smoothstep(0.80,0.97,mx(c));',
+'  col=mix(c,c*flick*1.04,lamp);',
+'  col+=(max(b3-bg-0.05,vec3(0.0))*0.80+max(b5-bg-0.02,vec3(0.0))*1.4)*flick*(1.0+0.9*sp)*(1.0-0.8*lamp);',
+'  col+=vec3(0.02,0.025,0.04)*sp;}',
+' o=vec4(col,1.0);}'].join('\n');
+function nightFx(o){var st=o.state||{},spot=[0.5,0.5,0],burst=1,b0=0;
+ o.fs=FS_NIGHT;o.uni=['uN','uSpot'];o.mip=true;o.pointer=true;o.dprMax=1.25;
+ o.set=function(gl,U,S){gl.uniform4f(U.uN,o.lights?1:0,burst,reduce?1:0,0);gl.uniform3f(U.uSpot,spot[0],spot[1],spot[2])};
+ st.flare=function(){b0=performance.now()};
+ o.loop=function(now,S){var sp=S.sptr(),want=S.ptr[2]?1:0;spot[2]=ease(spot[2],want,0.12);if(want){spot[0]=ease(spot[0],sp[0],0.3);spot[1]=ease(spot[1],sp[1],0.3)}
+  if(b0){var k=(now-b0)/1300;if(k>=1){burst=1;b0=0}else burst=reduce?1:0.25+0.75*k+0.5*Math.sin(k*Math.PI)}
+  if(reduce)return !!b0||Math.abs(spot[2]-want)>0.01;return true};
+ return o}
+
+/* ---------------------------------------------------------------- the wire: a strip of paper feeds over a roller and the bulletin types itself */
+var VS_WIRE=['uniform vec4 uRoll;out float vShade;',
+'void main(){vec2 p=aUv*uSize;float R=uRoll.y;float top=R*1.5;float s=p.y+uRoll.x;float y=s;float z=0.0;float sh=0.92;',
+' if(s<top){float a=min((top-s)/R,2.7);y=top-R*sin(a);z=-R*(1.0-cos(a));sh=0.50+0.42*max(cos(a+0.5),-0.6);}',
+' vShade=sh;vUv=aUv;vec2 c=uPad+vec2(p.x,y);',
+' gl_Position=vec4(c.x/uCan.x*2.0-1.0,1.0-c.y/uCan.y*2.0,clamp(-z/400.0,-0.9,0.9),1.0);}'].join('\n');
+var FS_WIRE=['in float vShade;uniform vec4 uRoll;',
+'void main(){vec2 p=vUv*uSize;vec4 t4=texture(uT,vUv);vec3 c=unp(t4);',
+' float fib=0.93+0.10*fbm(p*vec2(0.6,0.10))+0.05*n(p*1.9);vec3 paper=vec3(0.933,0.894,0.769)*fib;',
+' float line=uRoll.z*uSize.y;float inked=smoothstep(line+1.0,line-1.0,p.y);',
+' vec3 col=mix(paper,c*fib,inked);',
+' float ex=min(p.x,uSize.x-p.x);float hole=smoothstep(3.6,2.6,length(vec2(ex-9.0,mod(p.y,20.0)-10.0)));',
+' float head=(1.0-step(0.999,uRoll.z))*exp(-pow((p.y-line)/9.0,2.0));col+=vec3(0.10,0.08,0.03)*head;',
+' col*=vShade;float a=1.0-hole;o=vec4(col*a,a);}'].join('\n');
+function wireFx(o){var st=o.state,feed=0,rev=1,t0=0,F=0;
+ o.vs=VS_WIRE;o.fs=FS_WIRE;o.uni=['uRoll'];o.alpha=true;o.mesh=[4,64];o.dprMax=1.5;
+ o.pad=function(w){return [Math.round(clamp(w*0.04,10,26)),16,10]};
+ o.set=function(gl,U,S){gl.uniform4f(U.uRoll,feed,22,rev,0)};
+ o.render=function(gl,U,S,draw){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);draw()};
+ st.print=function(S){if(reduce){feed=0;rev=1;return}t0=performance.now();F=Math.min(S&&S.H?S.H*0.55:160,240)};
+ o.loop=function(now,S){if(!t0)return false;var k=(now-t0)/1000;
+  var a=clamp(k/0.75,0,1);feed=-F*(1-Math.floor(a*8)/8);rev=clamp((k-0.35)/1.9,0,1);
+  if(k>2.3){feed=0;rev=1;t0=0;return false}return true};
+ return o}
+
+/* ---------------------------------------------------------------- the light table: the top half of the sheet is the paper you see, the bottom half shows through where the lamp is */
+var FS_TABLE=['uniform vec4 uBand;uniform float uLx;uniform float uAll;',
+'void main(){vec2 a=vec2(vUv.x,vUv.y*0.5),b=a+vec2(0.0,0.5);vec3 top=tex(a),bot=tex(b);vec2 p=vUv*uCan;',
+' float y0=uBand.x*uCan.y,y1=uBand.y*uCan.y;float band=smoothstep(y0-4.0,y0+3.0,p.y)*smoothstep(y1+4.0,y1-3.0,p.y)*uBand.z;',
+' float lit=max(uAll,band);',
+' float fib=0.93+0.11*fbm(p*vec2(0.45,0.11))+0.04*n(p*1.8);',
+' vec3 dark=top*vec3(0.60,0.63,0.76)*fib;',
+' vec3 ghost=mix(vec3(1.0),clamp(top/vec3(0.914,0.882,0.796),0.0,1.0),0.10);',
+' float hot=exp(-pow((p.x-uLx*uCan.x)/(uCan.x*0.34),2.0))*(1.0-uAll);',
+' vec3 thr=bot*vec3(1.05,1.0,0.90)*fib*ghost*(0.93+0.13*hot);',
+' vec3 col=mix(dark,thr,lit);',
+' col+=vec3(1.0,0.80,0.45)*0.16*uBand.z*(1.0-uAll)*(smoothstep(6.0,0.0,abs(p.y-y0))+smoothstep(6.0,0.0,abs(p.y-y1)))*(0.5+0.5*hot);',
+' o=vec4(col,1.0);}'].join('\n');
+function tableFx(o){var st=o.state,band=[0.2,0.4,0],lx=0.5,all=0,sweep=0,rows=null,rw=0,rh=0;
+ o.fs=FS_TABLE;o.uni=['uBand','uLx','uAll'];o.pointer=true;o.dprMax=1.5;
+ o.canvasH=function(W,H){return H/2};
+ function getRows(S){if(rows&&rw===S.W&&rh===S.H)return rows;var sh=document.getElementById(o.sheet),sr=sh.getBoundingClientRect();
+  rows=$$('.lt-top .row',sh).map(function(r){var b=r.getBoundingClientRect();return [(b.top-sr.top)/S.CH,(b.bottom-sr.top)/S.CH]});rw=S.W;rh=S.H;return rows}
+ o.set=function(gl,U,S){gl.uniform4f(U.uBand,band[0],band[1],band[2],0);gl.uniform1f(U.uLx,lx);gl.uniform1f(U.uAll,all)};
+ o.first=function(S){if(!reduce)sweep=performance.now()};
+ o.loop=function(now,S){var R=getRows(S),want=S.ptr[2]?1:0,ta=st.all?1:0,ri=-1,tx=lx;all=reduce?ta:ease(all,ta,0.09);
+  if(want){sweep=0;tx=S.ptr[0];for(var i=0;i<R.length;i++)if(S.ptr[1]>=R[i][0])ri=i;if(ri<0)ri=0}
+  else if(sweep){var k=(now-sweep)/4200;if(k>=1)sweep=0;else{want=1;ri=Math.min(R.length-1,Math.floor(k*R.length));tx=0.2+0.6*k}}
+  if(ri>=0&&R[ri]){var f=band[2]<0.05||reduce?1:0.22;band[0]=ease(band[0],R[ri][0],f);band[1]=ease(band[1],R[ri][1],f)}
+  lx=ease(lx,tx,0.2);band[2]=reduce?want:ease(band[2],want,0.14);
+  return !!want||!!sweep||band[2]>0.01||Math.abs(all-ta)>0.004};
+ return o}
+
+/* ---------------------------------------------------------------- the skyline: each census count is a tower in 3D with its HTML label on the face */
+var VS_SKY=['uniform mat4 uMVP;uniform vec3 uO;uniform vec3 uA;uniform vec3 uB;out vec3 vP;out vec2 vQ;',
+'void main(){vec3 P=uO+uA*aUv.x+uB*aUv.y;vP=P;vQ=aUv;vUv=aUv;gl_Position=uMVP*vec4(P,1.0);}'].join('\n');
+var FS_SKY=['in vec3 vP;in vec2 vQ;uniform vec4 uF;uniform vec4 uR;uniform vec4 uK;uniform vec3 uEye;',
+'void main(){vec3 col;float ty=uF.x;vec3 night=vec3(0.030,0.045,0.080);',
+' if(ty>2.5){vec2 g=vP.xz;float grid=smoothstep(0.03,0.0,abs(fract(g.x+0.5)-0.5))+smoothstep(0.03,0.0,abs(fract(g.y*0.8)-0.5));',
+'  float pool=exp(-pow((g.y+0.5)*0.55,2.0));col=vec3(0.035,0.05,0.085)+vec3(0.16,0.10,0.04)*pool*0.5+vec3(0.05,0.07,0.11)*grid*0.35*pool;}',
+' else if(ty>1.5){col=vec3(0.05,0.065,0.10)+vec3(0.9,0.6,0.25)*0.10*uK.y;}',
+' else{float hgt=uF.z;float y=vQ.y*hgt;float lab=0.0;',
+'  if(ty<0.5&&y<uF.w){col=tex(uR.xy+vec2(vQ.x,y/uF.w)*uR.zw);lab=1.0;}',
+'  else{vec2 cell=vec2(vQ.x*4.0,(hgt-y)/0.17);vec2 id=floor(cell),f=fract(cell);',
+'   float win=step(0.24,f.x)*step(f.x,0.76)*step(0.26,f.y)*step(f.y,0.80);',
+'   float r=h(id+uF.y*17.0+ty*40.0);float on=step(r,uK.x);',
+'   float tw=0.88+0.12*sin(uK.w*(0.6+r*1.7)+r*30.0);',
+'   vec3 wallc=vec3(0.062,0.082,0.130)*(ty>0.5?0.62:1.0);vec3 litc=vec3(1.0,0.74,0.32)*(0.70+0.30*h(id+3.0))*tw*(ty>0.5?0.7:1.0);',
+'   col=mix(wallc,mix(vec3(0.020,0.028,0.045),litc,on),win);}',
+'  float edge=min(min(vQ.x,1.0-vQ.x)*uK.z,min(y,hgt-y));',
+'  col*=mix(mix(0.62,1.12,uK.y),mix(1.0,1.25,uK.y),lab);col+=vec3(1.0,0.70,0.25)*uK.y*smoothstep(0.035,0.0,edge)*0.7;}',
+' float fog=1.0-exp(-length(uEye-vP)*0.022);col=mix(col,night,clamp(fog-0.14,0.0,0.8));',
+' o=vec4(col,1.0);}'].join('\n');
+function skyFx(o){var st=o.state,data=o.data,yaw=0,cx=3.5,sel=new Float32Array(8),rects=null,rw=0,rh=0,FOV=0.6,T0=performance.now();
+ o.vs=VS_SKY;o.fs=FS_SKY;o.uni=['uMVP','uO','uA','uB','uF','uR','uK','uEye'];o.mesh=[1,1];o.pointer=true;o.mip=true;o.dprMax=1.5;
+ o.canvasH=function(W,H,CW){return clamp(CW*0.56,340,540)};
+ function getRects(S){if(rects&&rw===S.W&&rh===S.H)return rects;var sh=document.getElementById(o.sheet);rects=$$('.cell',sh).map(function(c){return [c.offsetLeft/S.W,c.offsetTop/S.H,c.offsetWidth/S.W,c.offsetHeight/S.H,c.offsetHeight/c.offsetWidth]});rw=S.W;rh=S.H;return rects}
+ function view(S){var a=S.CW/S.CH,th=Math.tan(FOV/2),nvis=clamp(S.CW/112,3.0,8.7),d0=Math.max((nvis+0.5)/(2*th*a),5.3/(2*th)),span=2*th*a*d0,half=Math.max(0,(8.4-span)/2);return {a:a,d:d0*1.12,lo:3.5-half,hi:3.5+half,ty:th*d0-0.75}}
+ o.render=function(gl,U,S,draw){var R=getRects(S),v=view(S),E=[cx+Math.sin(yaw)*v.d,v.ty+0.9,Math.cos(yaw)*v.d-0.5],T=[cx,v.ty,-0.5];
+  var m=mat4mul(persp(FOV,v.a,0.1,80),lookAt(E,T,[0,1,0])),now=(performance.now()-T0)/1000;
+  gl.clearColor(0.030,0.045,0.080,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.BLEND);
+  gl.uniformMatrix4fv(U.uMVP,false,m);gl.uniform3f(U.uEye,E[0],E[1],E[2]);
+  function quad(O,A,B,F,Rc,K){gl.uniform3f(U.uO,O[0],O[1],O[2]);gl.uniform3f(U.uA,A[0],A[1],A[2]);gl.uniform3f(U.uB,B[0],B[1],B[2]);gl.uniform4f(U.uF,F[0],F[1],F[2],F[3]);gl.uniform4f(U.uR,Rc[0],Rc[1],Rc[2],Rc[3]);gl.uniform4f(U.uK,K[0],K[1],K[2],K[3]);draw()}
+  quad([-8,0,5],[24,0,0],[0,0,-16],[3,0,0,0],[0,0,1,1],[0,0,1,now]);
+  for(var row=0;row<2;row++){var z=row===0?-1.15:0.15,peak=row===0?data[0][0]:data[1][0];
+   for(var i=0;i<8;i++){var pop=data[row][i],hh=pop/400000,x=i,rc=R[row*8+i]||[0,0,1,1,0.6],lh=Math.min(0.8*rc[4],hh*0.92),id=row*8+i+1,K=[reduce?pop/peak:pop/peak,sel[i],0.8,reduce?0:now],w=0.4;
+    quad([x-w,hh,z+w],[0.8,0,0],[0,-hh,0],[0,id,hh,lh],rc,K);
+    quad([x+w,hh,z+w],[0,0,-0.8],[0,-hh,0],[1,id,hh,lh],rc,K);
+    quad([x-w,hh,z-w],[0,0,0.8],[0,-hh,0],[1,id+0.5,hh,lh],rc,K);
+    quad([x-w,hh,z+w],[0.8,0,0],[0,0,-0.8],[2,id,hh,lh],rc,K)}}};
+ o.loop=function(now,S){var v=view(S),tc=clamp(st.i,v.lo,v.hi),ty=S.ptr[2]?(S.ptr[0]-0.5)*1.0:(reduce?0:Math.sin(now/5200)*0.16),busy=false;
+  cx=reduce?tc:ease(cx,tc,0.07);yaw=ease(yaw,ty,0.06);
+  for(var i=0;i<8;i++){var w=i===st.i?1:0;if(Math.abs(sel[i]-w)>0.01)busy=true;sel[i]=reduce?w:ease(sel[i],w,0.12)}
+  if(reduce)return busy||Math.abs(yaw-ty)>0.004;return true};
+ return o}
+
+/* ================================================================ the page's own activities */
+/* 01 spark or cause */
+var SORT=[
+ ['Police raid an after-hours club at 12th Street and Clairmount at 3:45 on a Sunday morning.','s','Spark. It explains why Detroit began that morning, on that corner. It does not explain why a crowd was ready.'],
+ ['Federal maps from the 1930s grade Black neighborhoods “hazardous,” so banks will not lend there.','c','Cause. Thirty years of this decided who could buy a house, and where.'],
+ ['Newark police arrest and beat a cab driver, and a rumor spreads that he is dead.','s','Spark. Notice that the rumor was easy for people to believe.'],
+ ['237 of Detroit’s 4,326 police officers are Black.','c','Cause. A nearly all-white force patrolling Black neighborhoods was the first grievance on the commission’s list.'],
+ ['Newark plans to clear 150 acres of a Black neighborhood for a medical school.','c','Cause. About 20,000 people stood to lose their homes.'],
+ ['A crowd gathers on the sidewalk while police load 82 people into wagons.','s','Spark. This is the moment itself, minutes after the raid.'],
+ ['About 1,300 manufacturers leave Newark during the 1960s.','c','Cause. Jobs leaving a city is slow and quiet. It ranked second on the commission’s list.'],
+ ['The mayor of Newark passes over a qualified Black accountant for a top school job.','c','Cause. It told residents that the usual ways of being heard were closed.']];
+(function(){var box=$('#sort'),tally=$('#sortTally'),done={};if(!box)return;
+ SORT.forEach(function(it,i){var row=document.createElement('div');row.className='arg';
+  row.innerHTML='<p></p><div class="btns" role="group" aria-label="Spark or cause"><button class="key" type="button" data-a="s" aria-pressed="false">Spark</button><button class="key" type="button" data-a="c" aria-pressed="false">Cause</button></div><p class="fb" role="status"></p>';
+  row.querySelector('p').textContent=it[0];box.appendChild(row);
+  $$('.key',row).forEach(function(b){b.addEventListener('click',function(){var ok=b.getAttribute('data-a')===it[1];press(row,b);row.className='arg '+(ok?'ok':'bad');
+   row.querySelector('.fb').textContent=(ok?'':'Look again. ')+it[2];done[i]=ok;var n=0,r=0;for(var k in done){n++;if(done[k])r++}
+   tally.textContent=r+' of '+n+' sorted correctly'+(n===SORT.length?'. Three sparks, five causes: the causes were older, and there were more of them.':'.')})})})})();
+
+/* 02 the wall */
+var wallState={i:0};
+$$('#wallKeys .key').forEach(function(b){b.addEventListener('click',function(){press($('#wallKeys'),b);wallState.i=+b.getAttribute('data-i');
+ var S=HIC.stages.wall;if(S&&S.live)wake('wall');else{var s=$$('#wallSheet .slab')[wallState.i];if(s&&s.scrollIntoView)s.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'})}})});
+
+/* 03 predict the list */
+var GRIEV=[['Poor recreation facilities',2],['Police practices',1],['Inadequate welfare programs',3],['Unemployment and underemployment',1],['Disrespectful white attitudes',3],['Inadequate education',2],
+ ['Unfair treatment in the courts',3],['Inadequate housing',1],['Political leaders who do not listen',2],['Unfair prices and credit in stores',3],['Poor city services',3],['Federal programs that fall short',3]];
+(function(){var box=$('#griev'),go=$('#grievGo'),out=$('#grievOut'),shown=false;if(!box)return;var LV=['','First level','Second level','Third level'];
+ GRIEV.forEach(function(g){var b=document.createElement('button');b.type='button';b.className='gv l'+g[1];b.setAttribute('aria-pressed','false');b.appendChild(document.createTextNode(g[0]));
+  var tag=document.createElement('i');tag.textContent=LV[g[1]];b.appendChild(document.createElement('br'));b.appendChild(tag);box.appendChild(b);
+  b.addEventListener('click',function(){if(shown)return;var on=b.getAttribute('aria-pressed')==='true',n=$$('.gv[aria-pressed=true]',box).length;if(!on&&n>=3){out.textContent='Three is the limit. Unpick one to change your mind.';return}
+   b.setAttribute('aria-pressed',String(!on));n=$$('.gv[aria-pressed=true]',box).length;go.disabled=n!==3;out.textContent=n===3?'Ready. Show the ranking.':'Choose '+(3-n)+' more.'})});
+ go.addEventListener('click',function(){shown=true;box.classList.add('shown');go.disabled=true;var hit=$$('.gv.l1[aria-pressed=true]',box).length;
+  out.innerHTML='<strong>You matched '+hit+' of 3.</strong> The first level was police practices, unemployment and underemployment, and inadequate housing. Education, recreation and an unresponsive political system came next. Notice what is at the very top: not poverty by itself, but how people were treated by the police.'})})();
+
+/* 04 the week */
+var STEPS=[null,['The spark','Wednesday, July 12','Sunday, July 23'],['The first day','Thursday, July 13','Sunday, July 23'],['The troops','Friday, July 14','Monday, July 24'],['The gunfire','July 15 and 16','July 25 and 26'],['The count','Monday, July 17','July 27 to August 1']];
+var mapState={},wireState={},stepNow=1;
+function setStep(n,user){stepNow=n;var m=$('#mapSheet');for(var i=1;i<=5;i++)m.classList.toggle('s'+i,i===n);
+ $$('#stepBodies .days').forEach(function(d){d.hidden=+d.getAttribute('data-step')!==n});
+ $$('#wireSheet .wiremsg').forEach(function(d){d.hidden=+d.getAttribute('data-step')!==n});
+ $('#stepTitle').textContent='Step '+n+' · '+STEPS[n][0];$('#nwkDay').textContent=STEPS[n][1];$('#detDay').textContent=STEPS[n][2];
+ $$('#stepKeys .key').forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-s')===n))});
+ if(user){if(mapState.flare)mapState.flare();refresh('map');refresh('wire');var W=HIC.stages.wire;if(W&&W.live&&wireState.print){wireState.print(W);W.wake()}}}
+$$('#stepKeys .key').forEach(function(b){b.addEventListener('click',function(){setStep(+b.getAttribute('data-s'),true)})});
+setStep(1,false);
+
+/* 05 the light table and the lights */
+var tableState={all:false};
+(function(){var b=$('#tableAll');if(!b)return;b.addEventListener('click',function(){tableState.all=!tableState.all;b.setAttribute('aria-pressed',String(tableState.all));wake('table')})})();
+var deadState={};
+(function(){var N=$('#lampsN'),D=$('#lampsD'),key=$('#deadKey');if(!N)return;var i;for(i=0;i<26;i++)N.appendChild(document.createElement('i'));for(i=0;i<43;i++)D.appendChild(document.createElement('i'));
+ var VIEWS={all:{n:[[26,'']],d:[[43,'']],key:[['#ffe2a0','Each light is one person. 57 of the 69 were Black.']]},
+  who:{n:[[24,'c1'],[2,'c2']],d:[[33,'c1'],[10,'c2']],key:[['#ffe2a0','Black: 24 in Newark, 33 in Detroit'],['#6aa6ff','White: 2 in Newark (a police detective and a fire captain), 10 in Detroit']]},
+  fire:{n:[[26,'dim']],d:[[20,'c2'],[7,'c5'],[1,'c3'],[15,'c4']],key:[['#6aa6ff','Detroit police gunfire: 20, and very likely 21'],['#6dffa0','National Guard gunfire: 7, and very likely 9'],['#ffffff','Army gunfire: 1'],['#ff9450','Everything else: store owners, a private guard, rioters, accidents, and deaths the commission could not settle: 15'],['#3d3a35','Newark is dimmed. This page has no matching count for it.']]}};
+ function paint(box,groups){var k=0,ls=$$('i',box);groups.forEach(function(g){for(var j=0;j<g[0];j++){ls[k++].className=g[1]}})}
+ function show(v){var V=VIEWS[v];paint(N,V.n);paint(D,V.d);key.innerHTML='';V.key.forEach(function(r){var li=document.createElement('li');li.style.setProperty('--c',r[0]);li.textContent=r[1];key.appendChild(li)});refresh('dead')}
+ $$('#deadKeys .key').forEach(function(b){b.addEventListener('click',function(){press($('#deadKeys'),b);show(b.getAttribute('data-v'))})});show('all')})();
+
+/* 06 the three choices */
+var CHOICE=['<strong>Choice one: keep the present policies.</strong> The commission’s forecast was blunt. The same spending and the same separation would mean more disorder, harsher police answers, and in time a country split for good into poor Black cities and comfortable white suburbs.',
+ '<strong>Choice two: enrichment only.</strong> Spend heavily to improve life inside the ghetto, and stop trying to integrate. The commission said this could help, but it would still leave two separate societies, and separate had never yet turned out equal.',
+ '<strong>Choice three: enrichment and integration.</strong> Do both. Improve the neighborhoods people live in now, and open jobs, schools and housing everywhere so that a family can choose to leave. This was the commission’s recommendation. It was also the most expensive, and the president was paying for a war.'];
+$$('#choices .choice').forEach(function(b){b.addEventListener('click',function(){press($('#choices'),b,'.choice');$('#choiceOut').innerHTML=CHOICE[+b.getAttribute('data-c')]})});
+
+/* 07 the skyline */
+var YEARS=[1950,1960,1970,1980,1990,2000,2010,2020],POP=[[1849568,1670144,1511482,1203339,1027974,951270,713777,639111],[438776,405220,381930,329248,275221,273546,277140,311549]];
+var SKYNOTE=['Detroit at its peak. The freeways and the suburbs around it are just beginning.','Before anything burned, Detroit had already lost 179,000 people and Newark 34,000.','Three years after. Detroit is down another 159,000 and Newark 23,000. Newark has just elected Kenneth Gibson.',
+ 'The steepest drop on the chart: Detroit lost 308,000 people in the 1970s, and Newark 53,000.','Detroit is barely above one million. Newark has lost more than a third of its 1950 population.','Detroit falls below one million for the first time since the 1920 census. Newark’s count levels off.',
+ 'Detroit lost a quarter of its people in ten years. Newark grew, for the first time since the 1940s.','Detroit is about a third of its 1950 size. Newark is growing again and is back above its 1990 count.'];
+var skyState={i:0};
+function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+(function(){var keys=$('#skyKeys'),out=$('#skyOut');if(!keys)return;
+ function show(i){skyState.i=i;$$('.key',keys).forEach(function(b,k){b.setAttribute('aria-pressed',String(k===i))});
+  out.innerHTML='<strong>'+YEARS[i]+'.</strong> Detroit '+fmt(POP[0][i])+'. Newark '+fmt(POP[1][i])+'. '+SKYNOTE[i];wake('sky')}
+ YEARS.forEach(function(y,i){var b=document.createElement('button');b.type='button';b.className='key';b.textContent=y;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){show(i)});keys.appendChild(b)});show(0)})();
+
+/* 08 the word */
+var WORDS=[['riot','<strong>Riot</strong> is the word most officials, newspapers and newsreels used in 1967, and it is still the most common. It points at the crowd: the looting, the fires, the broken law. It says very little about why.'],
+ ['rebellion','<strong>Rebellion.</strong> Governor Hughes called Newark an “open rebellion,” and he meant it as an accusation. Many Black residents of both cities later took up the same word as an explanation: people rising against the way they were policed and housed. It assumes the crowd had a purpose.'],
+ ['uprising','<strong>Uprising</strong> is used by many historians and by many Detroiters who lived through it. It stresses the long buildup of grievance before the spark. Critics say it can make the looting and the deaths sound planned, or noble.'],
+ ['civil disorder','<strong>Civil disorder</strong> was the commission’s own term, right in its name. It is neutral on purpose. That is its strength and its weakness: it fits everything and blames no one.']];
+function setWord(i){$('#wordSlot').textContent=WORDS[i][0];$('#wordOut').innerHTML=WORDS[i][1];$$('#words .word').forEach(function(b,k){b.setAttribute('aria-pressed',String(k===i))})}
+$$('#words .word').forEach(function(b){b.addEventListener('click',function(){setWord(+b.getAttribute('data-w'))})});setWord(0);
+
+/* ================================================================ the seven HTML in canvas pieces */
+HIC.make('hero',heroFx({stage:'heroStage',sheet:'heroSheet',note:'heroNote',flatNote:'Title card.',liveNote:'Live title card: the heat, smoke and embers are drawn over the real heading. Move your pointer through it.'}));
+HIC.lazy('wall',wallFx({stage:'wallStage',sheet:'wallSheet',note:'wallNote',state:wallState,flatNote:'Five slabs, in order.',liveNote:'Live: the five slabs are real text, standing as one concrete wall in 3D under a street lamp. Point at it to use the flashlight.'}));
+HIC.lazy('map',nightFx({stage:'mapStage',sheet:'mapSheet',note:'mapNote',state:mapState,flatNote:'Two maps.',liveNote:'Live: the maps are drawn at night. Orange marks burn and smoke; your pointer is a searchlight.'}));
+HIC.lazy('wire',wireFx({stage:'wireStage',sheet:'wireSheet',note:'wireNote',state:wireState,flatNote:'The wire.',liveNote:'Live: the paper feeds over the roller and types each step.'}));
+HIC.lazy('table',tableFx({stage:'tableStage',sheet:'tableSheet',note:'tableNote',state:tableState,flatNote:'Both sheets, one after the other.',liveNote:'Live light table: move the lamp to read the finding under each first report.'}));
+HIC.lazy('dead',nightFx({stage:'deadStage',sheet:'deadSheet',note:'deadNote',state:deadState,lights:true,flatNote:'Sixty-nine lights.',liveNote:'Live: sixty-nine lights, glowing.'}));
+HIC.lazy('sky',skyFx({stage:'skyStage',sheet:'skySheet',note:'skyNote',state:skyState,data:POP,flatNote:'Census counts for both cities.',liveNote:'Live: sixteen census counts standing as towers in 3D. Move your pointer to walk around them.'}));
+window.__twoSocieties={HIC:HIC};
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

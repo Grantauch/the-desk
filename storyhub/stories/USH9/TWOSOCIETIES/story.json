@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-TWOSOCIETIES",
+  "course": "USH9",
+  "lessonCode": "TWOSOCIETIES",
+  "title": "two societies",
+  "audience": "students",
+  "narrativeQuestion": "In July 1967 Newark and Detroit burned eleven days apart. What happened in each city, why did it happen, and what were the consequences, measured against what the Kerner Commission said could be done?",
+  "standards": [
+    "MI USHG 8.3.5 Tensions and Reactions to Poverty and Civil Rights"
+  ],
+  "chapters": [
+    {
+      "id": "questions",
+      "title": "Three questions",
+      "claim": "On July 27, 1967, with Detroit still under curfew, President Johnson condemned the violence, named the conditions behind it and created the Kerner Commission to answer three questions: what happened, why, and what can be done.",
+      "namedPeople": [
+        {
+          "name": "Lyndon B. Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Otto Kerner",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "John Lindsay",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Edward Brooke",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Roy Wilkins",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "interactionIds": [
+        "I01",
+        "I02"
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "Why: the wall",
+      "claim": "For thirty years before 1967, federal loan maps, a concrete wall built in 1941, the Sojourner Truth Homes riot of 1942, the 1943 riot and freeway clearance decided where Black families in Detroit could live.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "cities",
+      "title": "Two cities, one list",
+      "claim": "Newark and Detroit looked different from outside, but residents of both named nearly the same grievances: police practices, jobs, housing and a political system that did not listen.",
+      "namedPeople": [
+        {
+          "name": "Jerome Cavanagh",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Wilbur Parker",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Smith",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "week",
+      "title": "What happened: five steps",
+      "claim": "Both cities moved through the same five steps: a police action, a first day of looting and fire, the arrival of thousands of armed men, gunfire that caused most of the deaths, and the count afterward.",
+      "namedPeople": [
+        {
+          "name": "John Smith",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Richard Hughes",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "George Romney",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Frederick Toto",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Rebecca Brown",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Eloise Spellman",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Tanya Blanding",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Carl Cooper",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Aubrey Pollard",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Fred Temple",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Throckmorton",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": [
+        "I05",
+        "I06"
+      ]
+    },
+    {
+      "id": "checked",
+      "title": "First reports, checked",
+      "claim": "The first reports spoke of snipers, a plot and hoodlums. The commission found sniper reports highly exaggerated, no conspiracy, a typical participant who was a lifelong resident, and that police and Guard gunfire caused most of the deaths in Detroit.",
+      "namedPeople": [
+        {
+          "name": "Julius Dorsey",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I07",
+        "I08"
+      ]
+    },
+    {
+      "id": "report",
+      "title": "What can be done: the report",
+      "claim": "The Kerner report of February 29, 1968 blamed white institutions for the ghetto and recommended enrichment plus integration. Johnson set it aside, but after King was killed Congress passed the Fair Housing Act, and Flint voters had already approved open housing by 30 votes.",
+      "namedPeople": [
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Lyndon B. Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A14"
+        },
+        {
+          "name": "Floyd McCree",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Henry Ford II",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "William Cunningham",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Eleanor Josaitis",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A13",
+        "A14"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "after",
+      "title": "The long after",
+      "claim": "Both cities were already losing people before 1967; afterward the loss sped up, both elected their first Black mayors, and neither got the rebuilding the commission called for.",
+      "namedPeople": [
+        {
+          "name": "Coleman Young",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Kenneth Gibson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "word",
+      "title": "The word",
+      "claim": "Riot, rebellion, uprising and civil disorder each carry an argument about who was responsible for July 1967.",
+      "namedPeople": [
+        {
+          "name": "Richard Hughes",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I11"
+      ]
+    },
+    {
+      "id": "finding",
+      "title": "Your finding",
+      "claim": "The student answers the three questions for both cities, comparing causes and consequences.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "The page has no photographs of Newark or Detroit during the July 1967 weeks because no public-domain or no-known-restrictions photographs of them were found. The page says so, and shows the week with maps and bulletins drawn for the lesson. The two 1967 photographs of Newark and of Governor Romney were taken in August 1967.",
+    "The two city maps are simplified. City limits come from U.S. Census Bureau boundary files. Streets are straightened, place markers are approximate, and the orange marks show roughly where looting and fires were reported, placed from the Kerner Commission profiles and later accounts; they are not surveyed locations. The page labels the maps as simplified and approximate.",
+    "The wire bulletins are written for this lesson from the commission's account and are labeled on the page as not real wire copy.",
+    "Counts follow the Kerner Commission and later standard counts: Detroit 43 dead (33 Black, 10 white), 1,189 injured, 7,231 arrests, 2,509 stores looted or burned, 388 families displaced; Newark 26 dead (all but two Black), 727 injured, about 1,500 arrests, about $10 million in damage. The commission itself listed 23 Newark deaths; the page uses the later count of 26. Other counts differ slightly: the blind pig held 82 people in the commission's account and 85 in others, and a University of Michigan project counts at least 47 Detroit deaths.",
+    "Deaths by cause in Detroit are the commission's: police 20 and very likely 21, National Guard 7 and very likely 9, Army 1, store owners 2, a private guard 1, rioters 2 or perhaps 3, accidents 4. The lights chart groups everything outside police, Guard and Army gunfire into one group of 15, which includes deaths the commission could not settle. The page has no matching breakdown for Newark and says so.",
+    "The four first reports on the light table: two are quoted from Universal Newsreel release sheets held by the National Archives (volume 40, releases 58 and 61); the plot and the rioter rows summarize common views of July 1967 and are labeled that way. \"Hoodlum uprising\" is from a Detroit Free Press editorial of July 25, 1967.",
+    "The 258 reported sniper incidents and the finding of very little evidence behind them come from New Jersey investigations after the disorder; the round count for the State Police and National Guard is given as more than 13,000.",
+    "The dates in the Library of Congress records for Arthur Siegel's Sojourner Truth photographs are all February 1942, though the first families moved in at the end of April; captions for the moving-in and soldier photographs give the year only.",
+    "Coleman Young's counts of white residents leaving Detroit (22,000 in 1966, 67,000 in 1967, 80,000 in 1968, 46,000 in 1969) are from his autobiography as quoted in later histories and are his estimates, not census figures.",
+    "The skyline towers use decennial census counts. Lit windows are drawn in proportion to each city's 1950 count, the highest on the chart; Newark's true peak was the 1930 census.",
+    "Martin Luther King Jr.'s response to the report is quoted in one short phrase. Mayor Floyd McCree is quoted in one short phrase. Federal reports, presidential speeches and the newsreel release sheets are quoted directly.",
+    "Flint's February 20, 1968 referendum is described in many accounts as the first open housing law in the nation approved by popular vote; the page says \"it is described as\"."
+  ]
+}
