@@ -1,14 +1,11 @@
 ---
-// us-history.astro — edit the data below; the layout comes from CoursePage.
-// Mark exactly one unit `current: true` to feature it in the "right now" box.
+// us-history.astro — edit the data below; the layout comes from CourseStage.
+// The current unit comes from src/data/classroom-state.ts. StoryHubs reach their unit through src/data/courseShelves.ts.
 // `topics` is optional per unit — it becomes a "what's inside" dropdown.
 // 2026-27: this course runs Reconstruction → the present.
-import CoursePage from '../components/CoursePage.astro';
-import FeaturedMedia from '../components/FeaturedMedia.astro';
-import QuickTake from '../components/QuickTake.astro';
+import CourseStage from '../components/CourseStage.astro';
 import TodayCard from '../components/TodayCard.astro';
 import DailyCard from '../components/DailyCard.astro';
-import DailyDesk from '../components/DailyDesk.astro';
 import siteContent from '../data/site-content.json';
 
 // ---- argue this: one bellringer a day ----
@@ -109,6 +106,7 @@ const exhibits = [
 const units = [
   {
     name: 'Reconstruction',
+    span: '1865–1877',
     hubSlug: 'reconstruction',
     blurb: 'The war is over. Now comes the fight over what it meant.',
     releaseNote: 'reconstruction case file now live',
@@ -126,6 +124,8 @@ const units = [
   },
   {
     name: 'The Gilded Age',
+    span: '1870–1900',
+    short: 'gilded age',
     hubSlug: 'the-gilded-age',
     blurb: 'Railroads, robber barons, and the price of progress.',
     storyhub: {
@@ -143,6 +143,8 @@ const units = [
   },
   {
     name: 'The Progressive Era & Empire',
+    span: '1890–1920',
+    short: 'progressive era',
     hubSlug: 'progressive-era-and-empire',
     blurb: 'Reformers at home, expansion abroad.',
     materialsAudience: 'student',
@@ -162,6 +164,7 @@ const units = [
   },
   {
     name: 'WWI & the Twenties',
+    span: '1914–1929',
     hubSlug: 'wwi-and-the-twenties',
     blurb: 'A world war, then a decade with the volume turned up.',
     topics: [
@@ -188,6 +191,8 @@ const units = [
   },
   {
     name: 'Depression & the New Deal',
+    span: '1929–1941',
+    short: 'depression',
     hubSlug: 'depression-and-the-new-deal',
     blurb: 'The crash, the breadlines, and the argument we still have.',
     topics: [
@@ -200,6 +205,7 @@ const units = [
   },
   {
     name: 'World War II',
+    span: '1939–1945',
     hubSlug: 'world-war-ii',
     blurb: 'Total war, the home front, and the bomb.',
     topics: [
@@ -233,6 +239,8 @@ const units = [
   },
   {
     name: 'Cold War America',
+    span: '1945–1991',
+    short: 'cold war',
     hubSlug: 'cold-war-america',
     blurb: 'Containment abroad, conformity and its cracks at home.',
     topics: [
@@ -250,6 +258,8 @@ const units = [
   },
   {
     name: 'Civil Rights & the Soundtrack of a Movement',
+    span: '1954–1968',
+    short: 'civil rights',
     hubSlug: 'the-civil-rights-movement',
     blurb: 'Strategy, sacrifice, and law.',
     topics: [
@@ -262,6 +272,7 @@ const units = [
   },
   {
     name: 'Vietnam to Watergate',
+    span: '1964–1974',
     hubSlug: 'vietnam-to-watergate',
     blurb: 'The credibility gap years.',
     topics: [
@@ -274,6 +285,7 @@ const units = [
   },
   {
     name: 'Reagan to Right Now',
+    span: '1980–today',
     hubSlug: 'reagan-to-right-now',
     blurb: 'The recent past — where the story meets your lifetime.',
     topics: [
@@ -301,50 +313,19 @@ const resources = [
 
 ---
 
-<CoursePage
+<CourseStage
   title="us history"
   libraryCourse="US History"
   theme="history"
-  identityLabel="american archive // 1865 → now"
+  identityLabel="american archive · 1776 to now"
   tagline={siteContent.courses.usHistory.tagline}
   intro={siteContent.courses.usHistory.intro}
   units={units}
   resources={resources}
 >
-  <FeaturedMedia
-    slot="hero"
-    id="d-day-field-reel"
-    theme="history"
-    reelLabel="field reel"
-    cornerLabel="normandy // 06.06.44"
-    actionLabel="press play. turn it up."
-    eyebrow="world war ii · operation overlord"
-    title="d-day starts in the dark"
-    description="Twenty-eight seconds of D-Day energy: paratroopers gearing up, aircraft over Normandy, and a sky full of silk. Press play—then ask what it takes to step out of that door."
-    src="/media/d-day-hype.mp4"
-    poster="/media/d-day-hype-poster.jpg"
-    duration="00:28"
-    credit="@forgottenframes_in4k on TikTok"
-    accessibleDescription="A fast-cut montage of colorized World War II footage showing American paratroopers preparing for flight, riding in transport aircraft, and parachuting over Normandy."
-  />
-
-  <QuickTake
-    slot="hook"
-    id="us-history-opening-take"
-    eyebrow="history is an argument about what the evidence means."
-    question="What changes the country faster?"
-    options={[
-      { label: 'a president', response: 'Presidents get the headlines. Congress, courts, states, and public opinion decide how far the change actually reaches.' },
-      { label: 'a movement', response: 'Movements can change what feels possible long before the law catches up.' },
-      { label: 'a crisis', response: 'Crises open doors. They do not decide who walks through them—or who gets pushed aside.' },
-    ]}
-  />
-
-  <DailyDesk note="one date, one myth, and one thing worth arguing about.">
-    <TodayCard label="today in history" events={todayEvents} featured />
-    <DailyCard label="myth, busted" entries={myths} />
-    <DailyCard label="exhibit of the day" entries={exhibits} />
-    <TodayCard label="this day in michigan" events={michiganEvents} />
-    <DailyCard label="argue this" entries={argueThis} />
-  </DailyDesk>
-</CoursePage>
+  <TodayCard slot="today" label="today in history" events={todayEvents} featured />
+  <TodayCard slot="today" label="this day in michigan" events={michiganEvents} />
+  <DailyCard slot="today" label="myth, busted" entries={myths} />
+  <DailyCard slot="today" label="exhibit of the day" entries={exhibits} />
+  <DailyCard slot="today" label="argue this" entries={argueThis} />
+</CourseStage>

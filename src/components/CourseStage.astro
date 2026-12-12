@@ -1,0 +1,468 @@
+---
+// CourseStage.astro — the showcase layout for the three course pages.
+// Every StoryHub, ByteSize and course game sits on a unit shelf (see src/data/courseShelves.ts).
+// A WebGL backdrop built from the course's own covers runs behind the page, and the title plate
+// is drawn through a shader with HTML in canvas where the browser supports it.
+import Base from '../layouts/Base.astro';
+import { currentUnitFor } from '../data/classroom-state';
+import { learningCourses } from '../data/learningHubs';
+import resourceLibrary from '../data/resources.json';
+import unitMaterialAssignments from '../data/unit-materials.json';
+import { buildCourseShelves, type CourseKey, type ShelfItem } from '../data/courseShelves.ts';
+import '../styles/course-stage.css';
+
+interface Material {
+  label: string;
+  href: string | null;
+  group?: string;
+  status?: 'coming-soon';
+}
+
+interface Unit {
+  name: string;
+  /** Short label for the unit chip, when the name is long. */
+  short?: string;
+  /** Years or habit of mind shown beside the unit number. */
+  span?: string;
+  hubSlug?: string;
+  blurb: string;
+  current?: boolean;
+  releaseNote?: string;
+  topics?: string[];
+  materialsAudience?: string;
+  materials?: Material[];
+  storyhub?: unknown;
+}
+
+interface Resource {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  title: string;
+  tagline: string;
+  intro: string;
+  units: Unit[];
+  resources: Resource[];
+  libraryCourse: CourseKey;
+  theme: 'history' | 'classified' | 'scoreboard';
+  identityLabel?: string;
+}
+
+const { title, tagline, intro, units, resources, libraryCourse, theme, identityLabel } = Astro.props;
+
+interface CatalogResource {
+  id: string;
+  name: string;
+  type: string;
+  onWebsite: boolean;
+  status?: 'restricted' | 'coming-soon';
+  href?: string | null;
+}
+
+const groupForType = (type: string) => {
+  if (type === 'Slides') return 'slides';
+  if (['Quiz', 'Assessment'].includes(type)) return 'assessments';
+  if (['Activity', 'Game/Sim', 'Review/Game'].includes(type)) return 'activities & games';
+  if (['Reading', 'Packet', 'Study guide', 'Rubric'].includes(type)) return 'readings & packets';
+  return 'more';
+};
+
+const slugify = (value: string) =>
+  value.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
+const catalog = resourceLibrary.resources as CatalogResource[];
+const catalogById = new Map(catalog.map((resource) => [resource.id, resource]));
+const courseAssignments = unitMaterialAssignments.courses[libraryCourse] as Record<string, string[]>;
+const learningCourse = learningCourses.find((course) => course.title === libraryCourse);
+const shelves = buildCourseShelves(libraryCourse, units.map((unit) => unit.name));
+
+const resolvedBase = units.map((unit, index) => {
+  const assigned = (courseAssignments?.[unit.name] ?? [])
+    .map((id) => catalogById.get(id))
+    .filter((resource): resource is CatalogResource =>
+      resource?.onWebsite === true && resource.status !== 'restricted' && (Boolean(resource.href) || resource.status === 'coming-soon'))
+    .map((resource) => ({
+      label: resource.name,
+      href: resource.href ?? null,
+      group: groupForType(resource.type),
+      status: resource.status === 'coming-soon' ? ('coming-soon' as const) : undefined,
+    }));
+  const handWired = unit.materialsAudience === 'student' ? (unit.materials ?? []) : [];
+  const seen = new Set<string>();
+  const materials = [...assigned, ...handWired].filter((material) => {
+    const key = material.href?.trim().toLowerCase() ?? `planned:${material.label.trim().toLowerCase()}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  const habit = unit.blurb.match(/Habit of mind: ([A-Z ]+)\./)?.[1];
+  const [shortName, years] = unit.name.split(/,\s(?=\d)/);
+  const items = shelves.units.get(unit.name) ?? [];
+  return {
+    ...unit,
+    number: String(index + 1).padStart(2, '0'),
+    anchor: `unit-${String(index + 1).padStart(2, '0')}`,
+    chip: (unit.short ?? shortName).toLowerCase(),
+    span: unit.span ?? years ?? (habit ? `habit of mind: ${habit.toLowerCase()}` : undefined),
+    blurbText: unit.blurb.replace(/\s*Habit of mind: [A-Z ]+\./, ''),
+    materials,
+    readyMaterialCount: materials.filter((material) => Boolean(material.href)).length,
+    plannedMaterialCount: materials.filter((material) => !material.href).length,
+    learningHub: learningCourse?.units.find((hub) => hub.slug === unit.hubSlug),
+    materialDialogId: `${slugify(libraryCourse)}-${index + 1}-materials`,
+    groups: [
+      { label: 'storyhubs', kind: 'story', items: items.filter((item) => item.kind === 'story') },
+      { label: 'bytesize · short cases', kind: 'bytesize', items: items.filter((item) => item.kind === 'bytesize') },
+      { label: 'play & practice', kind: 'play', items: items.filter((item) => item.kind === 'play') },
+    ].filter((group) => group.items.length > 0),
+    lessonCount: items.length,
+  };
+});
+
+const currentName = currentUnitFor(libraryCourse, resolvedBase.map((unit) => unit.name));
+const resolved = resolvedBase.map((unit) => ({ ...unit, current: unit.name === currentName }));
+const currentIndex = resolved.findIndex((unit) => unit.current);
+const currentUnit = currentIndex >= 0 ? resolved[currentIndex] : undefined;
+const fan = (currentUnit?.groups.flatMap((group) => group.items) ?? []).filter((item) => item.cover).slice(0, 3);
+
+const skin = {
+  history: { mode: 0, wall: '/course-stage/us-history-wall.webp', now: 'now in class', unitWord: 'unit' },
+  classified: { mode: 1, wall: '/course-stage/hidden-history-wall.webp', now: 'open case', unitWord: 'case file' },
+  scoreboard: { mode: 2, wall: '/course-stage/beyond-the-scoreboard-wall.webp', now: 'now playing', unitWord: 'unit' },
+}[theme];
+
+const normalizeGroup = (value?: string) => {
+  const group = value?.toLowerCase() ?? '';
+  if (group.includes('slide') || group.includes('deck')) return 'slides';
+  if (group.includes('read') || group.includes('packet') || group.includes('source') || group.includes('study')) return 'readings & packets';
+  if (group.includes('activ') || group.includes('game') || group.includes('review')) return 'activities & games';
+  return group === 'more' ? 'more' : 'materials';
+};
+const groupMaterials = (materials: Material[]) =>
+  materials.reduce<{ name: string; items: Material[] }[]>((groups, material) => {
+    const name = normalizeGroup(material.group);
+    const existing = groups.find((group) => group.name === name);
+    if (existing) existing.items.push(material);
+    else groups.push({ name, items: [material] });
+    return groups;
+  }, []).sort((a, b) => {
+    const order = ['slides', 'activities & games', 'readings & packets', 'more', 'materials'];
+    const ai = order.indexOf(a.name);
+    const bi = order.indexOf(b.name);
+    return (ai === -1 ? order.length : ai) - (bi === -1 ? order.length : bi);
+  });
+
+const plateLabel = (item: ShelfItem) => (item.kind === 'play' ? (item.badge ?? 'play') : (item.badge ?? 'bytesize'));
+const hasToday = Astro.slots.has('today');
+---
+
+<Base title={title} stage={theme} wide>
+  <div class="cs" data-cs data-mode={skin.mode} style={`--cs-wall: url('${skin.wall}')`}>
+    <canvas class="cs-backdrop" aria-hidden="true" data-cs-backdrop data-wall={skin.wall}></canvas>
+    <div class="cs-backdrop-fallback" aria-hidden="true"></div>
+
+    <header class="cs-hero">
+      <div class="cs-wrap cs-hero__grid">
+        <div>
+          <div class="cs-titlepad flat" data-cs-titlepad>
+            <div class="cs-sheet" data-cs-sheet>
+              {identityLabel && <p class="cs-identity">{identityLabel}</p>}
+              <h1 class="cs-title">{title}<span>.</span></h1>
+              <p class="cs-tagline">{tagline}</p>
+              <p class="cs-sheet__rule">
+                <span><strong>{shelves.storyCount}</strong>storyhubs</span>
+                <span><strong>{resolved.length}</strong>units</span>
+                <span><strong>{shelves.playCount}</strong>games and reviews</span>
+              </p>
+            </div>
+          </div>
+          <p class="cs-intro">{intro}</p>
+          <div class="cs-actions">
+            {currentUnit && (
+              <a class="cs-btn cs-btn--primary" href={`#${currentUnit.anchor}`}>
+                go to {skin.unitWord} {currentUnit.number} <span aria-hidden="true">↓</span>
+              </a>
+            )}
+            <a class="cs-btn" href="#cs-library">every lesson <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        {currentUnit && (
+          <section class="cs-now" aria-labelledby="right-now-title">
+            <div class="cs-now__status">
+              <p class="cs-kicker cs-now__live">{skin.now}</p>
+              <p class="cs-now__count">{skin.unitWord} {currentUnit.number} of {String(resolved.length).padStart(2, '0')}</p>
+            </div>
+            <h2 id="right-now-title">{currentUnit.name}</h2>
+            <p class="cs-now__blurb">{currentUnit.blurbText}</p>
+            {fan.length > 0 && (
+              <div class="cs-fan">
+                {fan.map((item) => (
+                  <a href={item.href} aria-label={`open ${item.title}`}>
+                    <img src={item.cover} alt="" width="320" height="400" decoding="async" />
+                    <span aria-hidden="true">{item.title}</span>
+                  </a>
+                ))}
+              </div>
+            )}
+            <ol class="cs-route" aria-label={`Course progress: ${skin.unitWord} ${currentIndex + 1} of ${resolved.length}`}>
+              {resolved.map((unit, i) => (
+                <li
+                  data-state={i < currentIndex ? 'complete' : i === currentIndex ? 'current' : 'upcoming'}
+                  aria-current={i === currentIndex ? 'step' : undefined}
+                  title={unit.name}
+                ><span class="sr-only">{unit.name}{i === currentIndex ? ' (current)' : ''}</span></li>
+              ))}
+            </ol>
+            <p class="cs-now__links">
+              <a href={`#${currentUnit.anchor}`}>see all {currentUnit.lessonCount} lessons</a>
+              {currentUnit.learningHub && (
+                <a href={`/learn/${learningCourse!.slug}/${currentUnit.learningHub.slug}/`}>enter this unit's learning hub</a>
+              )}
+            </p>
+          </section>
+        )}
+      </div>
+    </header>
+
+    <nav class="cs-nav" aria-label="jump to a unit" data-cs-nav>
+      <div class="cs-wrap cs-nav__inner">
+        <ol class="cs-chips">
+          {resolved.map((unit) => (
+            <li>
+              <a class="cs-chip" href={`#${unit.anchor}`} data-chip={unit.anchor} data-now={unit.current || undefined}>
+                <b>{unit.number}</b>{unit.chip}
+              </a>
+            </li>
+          ))}
+          {shelves.series.map(({ shelf }) => (
+            <li>
+              <a class="cs-chip cs-chip--series" href={`#shelf-${shelf.id}`} data-chip={`shelf-${shelf.id}`}><b>+</b>{shelf.chip ?? shelf.title}</a>
+            </li>
+          ))}
+          {shelves.play.length > 0 && (
+            <li><a class="cs-chip cs-chip--series" href="#shelf-play" data-chip="shelf-play"><b>+</b>every class</a></li>
+          )}
+        </ol>
+        <button type="button" class="cs-findtoggle" aria-expanded="false" aria-controls="cs-find" data-cs-findtoggle>
+          <span class="sr-only">search lessons</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+        </button>
+        <div class="cs-find" id="cs-find">
+          <label class="cs-search">
+            <span class="sr-only">Search lessons in {title}</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+            <input type="search" placeholder="search lessons" autocomplete="off" data-cs-search />
+          </label>
+          <div class="cs-filters" role="group" aria-label="Show">
+            <button type="button" aria-pressed="true" data-cs-filter="all">all</button>
+            <button type="button" aria-pressed="false" data-cs-filter="story">storyhubs</button>
+            <button type="button" aria-pressed="false" data-cs-filter="bytesize">bytesize</button>
+            <button type="button" aria-pressed="false" data-cs-filter="play">play</button>
+          </div>
+          <p class="cs-count" role="status" data-cs-count></p>
+        </div>
+      </div>
+    </nav>
+
+    {hasToday && (
+      <section class="cs-today cs-wrap" aria-labelledby="cs-today-title">
+        <div class="cs-today__head">
+          <div>
+            <p class="cs-kicker">before the bell</p>
+            <h2 id="cs-today-title" class="cs-h2">today at the desk<span>.</span></h2>
+          </div>
+          <time class="cs-count" data-cs-date>today</time>
+        </div>
+        <div class="cs-today__grid" tabindex="0" role="region" aria-label="today at the desk"><slot name="today" /></div>
+      </section>
+    )}
+
+    <div class="cs-library cs-wrap" id="cs-library">
+      <section class="units-section" aria-labelledby="units-title">
+        <div class="cs-library__head">
+          <div>
+            <p class="cs-kicker">the course, unit by unit</p>
+            <h2 id="units-title" class="cs-h2">every lesson<span>.</span></h2>
+          </div>
+          <p class="cs-muted" style="max-width: 30rem">Each unit holds its StoryHubs, ByteSize cases, games and the slides and packets your teacher posts.</p>
+        </div>
+        <ol class="unit-list">
+          {resolved.map((unit, i) => (
+            <li class="unit-row cs-unit" id={unit.anchor} data-cs-section data-current={unit.current || undefined}>
+              <div class="cs-unit__head">
+                <span class="cs-unit__num" aria-hidden="true">{unit.number}</span>
+                <p class="cs-unit__meta">
+                  <span><b>{skin.unitWord} {unit.number}</b></span>
+                  {unit.span && <span>{unit.span}</span>}
+                  <span>{unit.lessonCount} {unit.lessonCount === 1 ? 'lesson' : 'lessons'}</span>
+                </p>
+                <div class="unit-row__title">
+                  <h3>{unit.name}</h3>
+                  {unit.current && <span>now</span>}
+                </div>
+                <p class="cs-unit__blurb">{unit.blurbText}</p>
+                <div class="cs-unit__actions">
+                  {unit.learningHub && (
+                    <a class="learning-hub-trigger" href={`/learn/${learningCourse!.slug}/${unit.learningHub.slug}/`} aria-label={`learning hub: ${unit.name}`}>
+                      <span>learning hub</span><span aria-hidden="true">→</span>
+                    </a>
+                  )}
+                  {unit.materials.length > 0 && (
+                    <>
+                      <button
+                        type="button"
+                        class="materials-trigger"
+                        data-materials-open={unit.materialDialogId}
+                        aria-haspopup="dialog"
+                        aria-controls={unit.materialDialogId}
+                        aria-label={`unit materials ${unit.materials.length}: ${unit.name}`}
+                      >
+                        <span>slides & packets</span>
+                        <span class="materials-trigger__count">{unit.materials.length}</span>
+                      </button>
+                      <dialog id={unit.materialDialogId} class="materials-dialog" aria-labelledby={`${unit.materialDialogId}-title`}>
+                        <div class="materials-sheet">
+                          <header class="materials-sheet__header">
+                            <div>
+                              <p class="materials-sheet__eyebrow">{skin.unitWord} {String(i + 1).padStart(2, '0')} materials</p>
+                              <h2 id={`${unit.materialDialogId}-title`} class="materials-sheet__title">{unit.name}</h2>
+                              <p class="materials-sheet__count">
+                                {unit.readyMaterialCount} ready
+                                {unit.plannedMaterialCount > 0 && ` · ${unit.plannedMaterialCount} preparing`}
+                              </p>
+                            </div>
+                            <button type="button" class="materials-sheet__close" data-materials-close aria-label="Close materials"><span aria-hidden="true">×</span></button>
+                          </header>
+                          <label class="materials-search">
+                            <span class="sr-only">Search {unit.name} materials</span>
+                            <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+                            <input type="search" placeholder="find a slide, reading, or activity" data-materials-search />
+                          </label>
+                          <div class="materials-sheet__body" data-materials-list>
+                            {groupMaterials(unit.materials).map((group) => (
+                              <section class="materials-group" data-material-group>
+                                <h3>{group.name}</h3>
+                                <ul>
+                                  {group.items.map((material) => (
+                                    <li data-material-item data-search-text={material.label.toLowerCase()}>
+                                      {material.href ? (
+                                        <a href={material.href} target="_blank" rel="noopener"><span>{material.label}</span><span aria-hidden="true">↗</span></a>
+                                      ) : (
+                                        <div class="materials-planned"><span>{material.label}</span><span class="materials-planned__status">preparing</span></div>
+                                      )}
+                                    </li>
+                                  ))}
+                                </ul>
+                              </section>
+                            ))}
+                            <p class="materials-empty" data-materials-empty hidden>Nothing in this unit matches that search.</p>
+                          </div>
+                        </div>
+                      </dialog>
+                    </>
+                  )}
+                  {unit.topics && unit.topics.length > 0 && (
+                    <details class="cs-inside">
+                      <summary>what this unit covers</summary>
+                      <ul>{unit.topics.map((topic) => <li>{topic}</li>)}</ul>
+                    </details>
+                  )}
+                </div>
+              </div>
+              {unit.groups.length > 0 ? (
+                <div class="cs-shelf">
+                  {unit.groups.map((group) => (
+                    <div data-cs-group>
+                      <p class="cs-group__label">{group.label}</p>
+                      <ul class:list={['cs-grid', group.kind !== 'story' && 'cs-grid--small']}>
+                        {group.items.map((item) => (
+                          <li data-card data-kind={item.kind} data-search={item.search}>
+                            <article class:list={['cs-card', `cs-card--${item.kind}`]}>
+                              <div class="cs-card__media">
+                                {item.cover && item.kind !== 'play'
+                                  ? <img src={item.cover} alt="" loading="lazy" decoding="async" width="640" height="400" />
+                                  : <span class="cs-card__plate" aria-hidden="true">{plateLabel(item)}</span>}
+                                {item.badge && item.cover && <span class="cs-card__badge" aria-hidden="true">{item.badge}</span>}
+                              </div>
+                              <div class="cs-card__body">
+                                <p class="cs-card__period">{item.period}</p>
+                                <h4><a href={item.href}>{item.title}</a></h4>
+                                <p class="cs-card__q">{item.question}</p>
+                              </div>
+                            </article>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p class="cs-empty">StoryHubs for this unit open when the class gets here. Slides and packets are in the unit materials.</p>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {(shelves.series.length > 0 || shelves.play.length > 0) && (
+        <div class="cs-series-list">
+          {[...shelves.series.map(({ shelf, items }) => ({ id: shelf.id, title: shelf.title, blurb: shelf.blurb, items })),
+            ...(shelves.play.length ? [{ id: 'play', title: 'for every class', blurb: 'Review games, buzzers and source labs that work in any unit.', items: shelves.play }] : [])
+          ].map((shelf) => (
+            <section class="cs-series" id={`shelf-${shelf.id}`} data-cs-section aria-labelledby={`shelf-${shelf.id}-title`}>
+              <div class="cs-series__head">
+                <p class="cs-kicker">{shelf.items.length} {shelf.items.length === 1 ? 'lesson' : 'lessons'}</p>
+                <h3 id={`shelf-${shelf.id}-title`}>{shelf.title}</h3>
+                <p>{shelf.blurb}</p>
+              </div>
+              <ul class="cs-grid" data-cs-group>
+                {shelf.items.map((item) => (
+                  <li data-card data-kind={item.kind} data-search={item.search}>
+                    <article class:list={['cs-card', `cs-card--${item.kind}`]}>
+                      <div class="cs-card__media">
+                        {item.cover && item.kind !== 'play'
+                          ? <img src={item.cover} alt="" loading="lazy" decoding="async" width="640" height="400" />
+                          : <span class="cs-card__plate" aria-hidden="true">{plateLabel(item)}</span>}
+                        {item.badge && item.cover && <span class="cs-card__badge" aria-hidden="true">{item.badge}</span>}
+                      </div>
+                      <div class="cs-card__body">
+                        <p class="cs-card__period">{item.period}</p>
+                        <h4><a href={item.href}>{item.title}</a></h4>
+                        <p class="cs-card__q">{item.question}</p>
+                      </div>
+                    </article>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      )}
+
+      <div class="cs-noresults" data-cs-noresults hidden>
+        <p>No lesson matches that search.</p>
+        <button type="button" data-cs-clear>Clear the search</button>
+      </div>
+    </div>
+
+    {resources.length > 0 && (
+      <section class="cs-links cs-wrap" aria-labelledby="cs-links-title">
+        <p class="cs-kicker">everything else</p>
+        <h2 id="cs-links-title" class="cs-h2">class links<span>.</span></h2>
+        <ul>
+          {resources.map((resource) => (
+            <li><a href={resource.href}><span>{resource.label}</span><span aria-hidden="true">→</span></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
+</Base>
+
+<script>
+  import { startCourseStage } from '../scripts/course-stage';
+  startCourseStage();
+</script>
