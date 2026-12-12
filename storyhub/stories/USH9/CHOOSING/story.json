@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-CHOOSING",
+  "course": "USH9",
+  "lessonCode": "CHOOSING",
+  "title": "choosing sides",
+  "audience": "students",
+  "narrativeQuestion": "How did a country that could agree on one candidate in 49 states become a country split down the middle?",
+  "standards": [
+    "MI USHG 9.1.2 Transformation of American Politics: analyze the transformation of American politics in the late 20th and early 21st centuries using examples such as the growth of the conservative movement, the role of religion in politics, the increasing partisanship of politics, the debate over the role of government, and regional realignment"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "Choosing Sides",
+      "claim": "A country that gave one candidate 49 states in 1984 now splits almost exactly in half, and Michigan has been decided three times in a row by a few points.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "A choice, not an echo",
+      "claim": "In 1964 conservatives took the Republican Party away from its moderates and lost 44 states, but the campaign left a movement: donors, a mailing list, a breach in the Solid South and a new speaker named Ronald Reagan.",
+      "namedPeople": [
+        {
+          "name": "Barry Goldwater",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "George Romney",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "William Scranton",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02",
+        "A03",
+        "A04"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "short",
+      "title": "Three states short",
+      "claim": "Busing, the Equal Rights Amendment and tax revolts gave the movement new and angry recruits from 1968 to 1982, many of them former Democrats and women new to politics.",
+      "namedPeople": [
+        {
+          "name": "George Wallace",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Phyllis Schlafly",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "detroit",
+      "title": "Detroit, 1980",
+      "claim": "Republicans nominated Reagan in Detroit to reach working people, and he won 44 states by saying what Goldwater had said to a country that had stopped trusting its government.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A24"
+        },
+        {
+          "name": "Barry Goldwater",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        }
+      ],
+      "visualAnchorIds": [
+        "A09",
+        "A10",
+        "A11"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "macomb",
+      "title": "Reagan Democrats",
+      "claim": "Macomb County, the most Democratic suburb in America in 1960, gave Reagan 66 percent in 1984, and its union families became the Reagan Democrats every campaign since has chased.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Stanley Greenberg",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Walter Mondale",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "V01",
+        "A13",
+        "A14"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "I endorse you",
+      "claim": "After 1976 white evangelical Protestants moved from staying out of politics to voting Republican by large margins, and in Michigan they organized to win seats inside the party itself.",
+      "namedPeople": [
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Jerry Falwell",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A16"
+        },
+        {
+          "name": "Billy Graham",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A18"
+        },
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A17"
+        },
+        {
+          "name": "Pat Robertson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "problem",
+      "title": "Government is the problem",
+      "claim": "Reagan cut the top tax rate from 70 to 50 percent and won the argument over government, but the biggest programs survived and the federal debt nearly tripled.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A19"
+        },
+        {
+          "name": "Tip O'Neill",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A20"
+        },
+        {
+          "name": "Thomas Kean",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A21"
+        },
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "sorted",
+      "title": "The revolution of 1994",
+      "claim": "Newt Gingrich turned hundreds of House races into one national campaign, Republicans took the House in 1994, and with new partisan media the voters in the middle began to disappear.",
+      "namedPeople": [
+        {
+          "name": "Newt Gingrich",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A22"
+        },
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A23"
+        },
+        {
+          "name": "Ross Perot",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A24"
+        },
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A24"
+        },
+        {
+          "name": "Rush Limbaugh",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A22",
+        "A23",
+        "A24",
+        "A25"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "florida",
+      "title": "Red and blue",
+      "claim": "In 2000 the presidency came down to how Florida counties read punch-card ballots, the Supreme Court stopped the recount, and a television color scheme became the language of a divided country.",
+      "namedPeople": [
+        {
+          "name": "Al Gore",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A25"
+        },
+        {
+          "name": "George W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A26"
+        },
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A26"
+        }
+      ],
+      "visualAnchorIds": [
+        "A26"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "whose",
+      "title": "Whose government?",
+      "claim": "Big laws that once drew votes from both parties now pass with one, and divided governments fight over health care, the border and taxes with shutdowns.",
+      "namedPeople": [
+        {
+          "name": "Barack Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A27"
+        },
+        {
+          "name": "Donald Trump",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A27",
+        "A28",
+        "A29"
+      ],
+      "interactionIds": [
+        "I10",
+        "I11"
+      ]
+    },
+    {
+      "id": "regions",
+      "title": "Two countries, one map",
+      "claim": "The Solid South turned Republican from the top of the ballot down, the Northeast and the Pacific coast turned Democratic, and a new line now runs between cities and the countryside inside every state.",
+      "namedPeople": [
+        {
+          "name": "George Wallace",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        }
+      ],
+      "visualAnchorIds": [
+        "A30",
+        "A31"
+      ],
+      "interactionIds": [
+        "I12"
+      ]
+    },
+    {
+      "id": "michigan",
+      "title": "Michigan decides",
+      "claim": "Michigan holds a piece of every change in this lesson, swings between the parties by a few points, and in 2018 its voters took the drawing of district lines away from politicians.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A32"
+      ],
+      "interactionIds": [
+        "I13",
+        "I14"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The five lenses (the movement, religion, partisanship, role of government, regions) are the five examples standard 9.1.2 names.",
+    "Electoral votes, states won and popular-vote margins follow the National Archives Electoral College records. Maine and Nebraska district splits are not drawn; each state takes its statewide winner. The 2000 Florida margin of 537 votes and the national popular vote follow the Federal Election Commission.",
+    "The flip-disc board, balloons, braid, stamps, liquid, glass, engraving, lamp, magnifier, beam, sign spin, stitching, watercolor and marker are canvas effects over the same HTML and change no historical content.",
+    "The three wings are a teaching model of the conservative coalition, not a membership list; the page says the groups agreed to work together.",
+    "Equal Rights Amendment ratification and rescission dates follow the Congressional Research Service and the National Archives: 35 states approved, Nebraska, Tennessee, Idaho, Kentucky and South Dakota voted to take approval back,. Michigan approved on May 22, 1972.",
+    "The 1972 Michigan Democratic primary (Wallace 51 percent, 79 of 83 counties) follows Michigan Advance and contemporary returns. Milliken v. Bradley (1974) blocked the cross-district busing plan.",
+    "Trust figures are Pew Research Center's combined series (National Election Study, Gallup, Pew and others) as published in 'Public Trust in Government: 1958 to 2025'. The 2025 party split is Pew's.",
+    "Macomb County shares for 1960 to 2024 follow Michigan Department of State results. The claim that no suburban county voted more Democratic in 1960 follows Stanley Greenberg, Middle Class Dreams (1995); the summary of his 1985 focus groups is paraphrased and his finding about racial resentment is stated plainly because it is central to his report.",
+    "The film is one continuous 27-second excerpt of the real recording. Captions follow the Public Papers of the Presidents, October 10, 1984.",
+    "White evangelical Republican shares follow PRRI's analysis of the American National Election Studies and PRRI's 2024 survey; the page marks 1992 as approximate. The page notes that Black Protestants have voted heavily Democratic throughout.",
+    "Pat Robertson's 1986 Michigan precinct-delegate drive (about $400,000 and a dozen organizers) follows Christianity Today reporting from 1986.",
+    "Top marginal tax rates follow the IRS Statistics of Income and Tax Policy Center historical tables. The page says almost nobody pays the top rate on all of their income.",
+    "Split-ticket district counts follow Brookings Institution, Vital Statistics on Congress, through 2020, and the University of Virginia Center for Politics for 2024. The punch card shows how many districts split, not which ones.",
+    "The twelve ballots are examples made for the lesson and labeled as such. The four rules are the standards Florida counties argued over in 2000; Bush v. Gore, 531 U.S. 98 (2000), is summarized as seven justices finding an equal protection problem and five voting to end the recount.",
+    "House roll calls are 1965 H.R. 6675 (Social Security Amendments, from the Social Security Administration's vote tallies) and Clerk of the House roll calls 406 (1993), 383 (1996), 165 (2010) and 699 (2017). Seat counts include only members who voted.",
+    "Shutdown dates and lengths follow the Congressional Research Service, 'Federal Funding Gaps: A Brief Overview', and news reports for 2025 and 2026. Each side's position is described in the same plain terms.",
+    "Regional results use the four Census Bureau regions with Washington, D.C., in the South. The 2000 to 2024 same-party count is computed from the quilt data on the page. Feelings toward the other party are the American National Election Studies thermometer averages.",
+    "Michigan county results for 2016, 2020 and 2024 follow the Michigan Department of State. Proposal 18-2 passed with 61 percent; the commission has thirteen members chosen by random draw from applicants. The fifty-household town is a model made for the lesson.",
+    "State and county shapes are drawn from U.S. Census Bureau boundary files as prepared in the us-atlas project (ISC license), credited in the page source."
+  ]
+}

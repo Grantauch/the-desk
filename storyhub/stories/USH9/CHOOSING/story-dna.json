@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-CHOOSING",
+  "title": "choosing sides",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "an election night that never quite ends: confident, a little loud, told plainly, with each side given its own words"
+    ],
+    "paletteIntent": "ballot paper and manila folders, ink black, a Republican red and a Democratic blue that meet in a split down the page, and convention-balloon gold as the only accent",
+    "typographyIntent": "a heavy slab serif for headlines like a campaign broadside, a typewriter mono for ballot labels, keys and datelines, and a clear sans for the story",
+    "textureLanguage": [
+      "ballot sheets with clipped corners and timing marks",
+      "manila tabs with two indicator dots, one red and one blue",
+      "a background that turns from paper into a red and blue split"
+    ],
+    "shapeLanguage": "numbered ballots, manila folder bars, a results board, punch cards, a hemicycle, a quilt grid, a hanging sign, county and district maps",
+    "motionGrammar": [
+      "discs flip across a results board",
+      "balloons fall at a convention",
+      "ropes braid together",
+      "stamps hit a ledger",
+      "liquid sloshes in a tank",
+      "a needle swings",
+      "a window fills with light",
+      "a dollar is engraved",
+      "a card is backlit",
+      "a magnifier jumps to a ballot",
+      "a beam sweeps a chamber",
+      "a sign spins on its string",
+      "patches are stitched",
+      "watercolor soaks outward",
+      "a marker draws a line"
+    ],
+    "interactionSignature": [
+      "move the year",
+      "sort the wings",
+      "count the states",
+      "read the tank",
+      "swing the county",
+      "fill the window",
+      "split the dollar",
+      "punch the card",
+      "choose the rule",
+      "call the roll",
+      "flip the sign",
+      "read the quilt",
+      "paint the state",
+      "draw the lines"
+    ],
+    "densityRhythm": "Eleven numbered ballot sheets, each followed by one or two instruments, with ten written reports, eighteen key terms, a captioned film and a close on the Michigan Capitol.",
+    "archivalBehavior": "Every picture carries a dateline caption and its archive; the film is captioned from the Public Papers; every instrument names its source; examples made for the lesson (the twelve ballots and the fifty-household town) are labeled as such.",
+    "endingLanguage": "The student draws district lines for a town, then writes how the five changes named in the standard came together in Michigan, and the page ends at the Capitol at dusk."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Paper ballots, manila election folders, the red and blue of television election maps since 2000, and convention balloons",
+    "edgeTreatment": "Clipped ballot corners, timing-mark stripes, manila title bars with a red and a blue dot on every instrument",
+    "controlLanguage": "Typewriter mono keys with a solid ink pressed state, gold slider thumbs, lens chips in five colors",
+    "spacingLanguage": "Each part is a numbered ballot sheet with a dateline over a slab headline and lens chips for the five changes the standard names",
+    "transitionLanguage": "Natural scrolling, with shader and 2D canvas transitions inside instruments and no page-level animation"
+  }
+}
