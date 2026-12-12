@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-RUSTCHROME",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas stamped steel and rust",
+      "teaches": "That Michigan's auto jobs rose and fell with the industry, and how far they fell after 2000",
+      "studentAction": "Runs the paint line, taps the panel, and drags a year slider from 1990 to 2025",
+      "feedback": "The live HTML title is drawn through a WebGL shader as a stamped steel body panel that is primed, painted and clear coated; the year slider rusts the panel in proportion to the jobs lost since 2000 while a line chart and sentence give the real numbers",
+      "staticFallback": "Where HTML in canvas is unavailable the panel stays HTML with CSS backgrounds for each paint stage and a rust overlay set by the same slider; the chart and sentence work the same, and #flat forces this version",
+      "identityFit": "A stamped car body panel on a dark plant floor native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "shock",
+      "type": "html-in-canvas dashboard gauge",
+      "teaches": "How the average new vehicle's fuel economy changed from 1975 to 2025 and why it fell after 1987",
+      "studentAction": "Drags a model year slider or presses a key year",
+      "feedback": "A fuel gauge needle and a line chart move to the year; the gauge is drawn through a shader as backlit instrument-cluster glass whose glare follows the pointer; a sentence gives the value and the year's cause",
+      "staticFallback": "The gauge is plain SVG with the same needle, and every value is in the sentence",
+      "identityFit": "Dashboard glass and a yellow needle",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "imports",
+      "type": "html-in-canvas showroom lot",
+      "teaches": "How the Detroit Three's share of American sales fell from 95 of every 100 vehicles in 1955 to 38 in 2024",
+      "studentAction": "Presses a year",
+      "feedback": "100 cars recolor between chrome (Detroit Three) and teal (everyone else); the lot is drawn in perspective under sodium lights through a shader, and a wave of change rolls across the lot",
+      "staticFallback": "The lot is plain SVG with the same colors and a text readout of the share",
+      "identityFit": "A parking lot seen from a light pole",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "poletown",
+      "type": "html-in-canvas site plan",
+      "teaches": "The scale of what Poletown lost, the jobs promised against the jobs delivered, and the 2004 reversal",
+      "studentAction": "Steps through five stages",
+      "feedback": "About 1,500 homes, 144 businesses and 16 churches are demolished in dust, the plant is built up from the ground, 60 job figures compare promise and result, and an OVERRULED stamp lands; text describes each step",
+      "staticFallback": "The plan is plain SVG with opacity changes and the same text",
+      "identityFit": "A schematic plan, not a map",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "crash",
+      "type": "paired-bar-ledger",
+      "teaches": "What taxpayers put into the 1980 and 2009 rescues and what came back",
+      "studentAction": "Presses each rescue",
+      "feedback": "Paired bars highlight and a sentence explains the money in, the money back and the loss or gain",
+      "staticFallback": "All values are in the bar labels and the sentence",
+      "identityFit": "Steel gray and yellow bars",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "ads",
+      "type": "html-in-canvas message matcher",
+      "teaches": "How the medium and the moment shaped three messages: a chairman on TV, a Super Bowl ad and a union's live video",
+      "studentAction": "Matches each message to the problem it answered",
+      "feedback": "Right and wrong choices are marked with feedback; each card is drawn as its own screen through a shader: a 1980s television, a stadium broadcast and a phone live stream",
+      "staticFallback": "Plain cards with the same buttons and feedback",
+      "identityFit": "Three screens, three eras",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "why",
+      "type": "rank-and-sign",
+      "teaches": "That historians and students weigh the forces of economic change differently",
+      "studentAction": "Moves eight forces up and down, then signs the build sheet",
+      "feedback": "The ranked list updates; the build sheet prints off a tractor-feed printer through a 2D canvas and is stamped INSPECTED",
+      "staticFallback": "Arrow buttons with text labels; the sheet appears as plain HTML with the stamp",
+      "identityFit": "A plant build sheet",
+      "status": "implemented"
+    }
+  ]
+}

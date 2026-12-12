@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-RUSTCHROME",
+  "course": "USH9",
+  "lessonCode": "RUSTCHROME",
+  "title": "rust and chrome",
+  "audience": "students",
+  "narrativeQuestion": "The car industry built modern Michigan. From the oil shocks of 1973 to the tariffs and electric vehicle pullback of 2025, what forces remade the American auto economy, and who paid for the change?",
+  "standards": [
+    "MI USHG 9.1.1 Economic Changes: using the American automobile industry as a case study, analyze the causes and effects of changes in the American economy, including changing markets, natural resources, technologies, corporate structures, international competition, new sources and methods of production, energy issues, and mass communication"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "Rust and chrome",
+      "claim": "The auto industry built modern Michigan, and eight forces remade it from 1973 to now.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "line",
+      "title": "The line, 1978",
+      "claim": "In 1978 the Detroit Three dominated American car sales and Michigan employment, and Dodge Main closed in January 1980.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "shock",
+      "title": "Out of gas",
+      "claim": "The 1973 and 1979 oil shocks changed what buyers wanted and brought fuel economy rules tested in Ann Arbor.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A04",
+        "A05"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "imports",
+      "title": "Small cars from far away",
+      "claim": "Japanese small cars won American buyers, the 1981 export limit pushed Japanese companies to build in America, including Flat Rock, Michigan.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A06"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "chrysler",
+      "title": "Bailout number one",
+      "claim": "The 1980 Chrysler loan guarantee asked lenders, suppliers, governments and workers to share the cost, and it was repaid early.",
+      "namedPeople": [
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Lee Iacocca",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Douglas Fraser",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "chin",
+      "title": "Michigan, 1982",
+      "claim": "In the deepest recession since the 1930s, anger at Japanese competition turned deadly in the killing of Vincent Chin in Highland Park.",
+      "namedPeople": [
+        {
+          "name": "Vincent Chin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lily Chin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ronald Ebens",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Michael Nitz",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "poletown",
+      "title": "Poletown",
+      "claim": "Detroit used eminent domain to clear a neighborhood for a GM plant, and the 2004 Hathcock ruling reversed the legal reasoning.",
+      "namedPeople": [
+        {
+          "name": "Coleman Young",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "orion",
+      "title": "Robots and a promise",
+      "claim": "GM bet on robots and new plants, learned lean production from Toyota at NUMMI, and launched Saturn; Reagan dedicated Orion Assembly in 1984.",
+      "namedPeople": [
+        {
+          "name": "Ronald Reagan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Roger Smith",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11",
+        "V01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "map",
+      "title": "A bigger map",
+      "claim": "NAFTA, cross-border supply chains, the DaimlerChrysler merger and the SUV boom reshaped the industry, and Michigan jobs peaked in 2000.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "crash",
+      "title": "Bankrupt",
+      "claim": "The 2008 crash and $4 gas pushed GM and Chrysler into bankruptcy; about $80 billion in rescue money returned about $70 billion.",
+      "namedPeople": [
+        {
+          "name": "George W. Bush",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Barack Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        }
+      ],
+      "visualAnchorIds": [
+        "A13"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "detroit",
+      "title": "The city pays",
+      "claim": "Detroit lost two thirds of its people from 1950 to 2020 and filed the largest city bankruptcy in American history in 2013.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A14"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "ads",
+      "title": "Selling it",
+      "claim": "Automakers and the UAW used television, the Super Bowl and live video to answer the problem of each moment.",
+      "namedPeople": [
+        {
+          "name": "Lee Iacocca",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Eminem",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Shawn Fain",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "now",
+      "title": "Right now",
+      "claim": "Factory ZERO, the 2023 Stand Up Strike, the 2025 tariffs and the end of the electric vehicle tax credit are deciding what comes next.",
+      "namedPeople": [
+        {
+          "name": "Joe Biden",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Barack Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        }
+      ],
+      "visualAnchorIds": [
+        "A15"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "why",
+      "title": "Final inspection",
+      "claim": "Students rank the eight forces and defend their order with evidence.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I07"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "Michigan jobs are BLS Current Employment Statistics annual averages for motor vehicle manufacturing (NAICS 3361) plus parts (3363), 1990 to 2025, via FRED. The 1978 figure of 471,909 is the Mackinac Center's count from federal data under an older industry definition and is used only in the text.",
+    "Fuel economy is EPA real-world fuel economy for all new light-duty vehicles by model year (Automotive Trends Report 2025, Table 2.1). The 2025 value is preliminary. The 27.5 mpg CAFE target for cars was measured on a different lab test; the page says real-world values run lower.",
+    "Detroit Three shares come from two sources (Chicago Fed 2012; ITIF 2026 citing David G. Anderson) that count slightly differently; the page tells students to read the trend.",
+    "The 1981 export limit figures (May 1, 1981; 1.68 million cars) and Japan's share (about 9 percent in 1976, about 22 percent in 1980) follow the National Security Archive working paper.",
+    "Chrysler 1980 figures ($1.5 billion limit, $1.43 billion from others, $1.2 billion used, $311 million from warrants) follow the Congressional Research Service.",
+    "2009 rescue figures are Treasury's: GM $51.0 billion in and $39.7 billion back; Chrysler $12.5 billion in and more than $11.2 billion back; Ally $17.2 billion in and $19.6 billion back; about $80 billion in and about $70 billion back overall. The 'more than a million jobs' figure is attributed to Treasury, which cites outside estimates.",
+    "Poletown figures (465 acres, about 1,500 homes, 144 businesses, 16 churches, about 6,000 jobs promised and about half at opening, a 29 day sit-in) follow the Detroit Historical Society. The site plan is a diagram placed by count, and the page says so.",
+    "The Carter photograph is cropped from a White House contact sheet; the caption says so.",
+    "The Orion film is a 77 second excerpt; captions were timed by automatic speech alignment and the wording follows the Public Papers of the Presidents text.",
+    "The 2025 tariff and electric vehicle details (25 percent tariff from April 2025, lower negotiated rates for Japan and others, the end of the $7,500 credit after September 30, 2025, GM's $1.6 billion charge and about 2,200 Factory ZERO layoffs, Ford's about $19 billion in charges) are stated at the level reported by the cited news coverage.",
+    "Canvas effects are decorative or instructional over the same HTML and change no historical content. The rust on the hero panel is set by the real jobs series."
+  ]
+}

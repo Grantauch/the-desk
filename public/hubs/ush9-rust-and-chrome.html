@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rust and Chrome | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the American auto industry and Michigan from 1973 to right now: oil shocks, Japanese competition, the Chrysler rescue, Vincent Chin, Poletown, robots and lean production, NAFTA, the 2009 bankruptcies, Detroit's bankruptcy, car advertising and the electric vehicle turn.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Overpass+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sheet:#f3f0e6;--sheet2:#e9e4d5;--rule:#d6cfbb;--ink:#17191c;--soft:#43464b;--faint:#5c5f65;
+  --floor:#16181b;--floor2:#202328;--floor3:#2d3137;--steel:#aeb5bc;--chrome:#e6ecf2;--dim:#a3a9b1;
+  --yellow:#f2c230;--rust:#a3431b;--rust2:#ff8a52;--red:#9f1b29;--teal:#1c6f6c;--teal2:#56c2ba;--blue:#2b58a6;--blue2:#9cc0ff;--green:#2d7a46;
+  --badge:'Archivo','Arial Black',Impact,sans-serif;--serif:'Source Serif 4',Georgia,serif;--mono:'Overpass Mono','Courier New',monospace;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--sheet);color:var(--ink);font:400 1.16rem/1.64 var(--serif);-webkit-font-smoothing:antialiased}
+/* tractor-feed printout paper: faint bars and the punched edge strips on wide screens */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:repeating-linear-gradient(180deg,transparent 0 56px,rgba(64,110,72,.045) 56px 112px)}
+@media (min-width:1260px){body::after{content:"";position:fixed;top:0;bottom:0;left:0;right:0;pointer-events:none;z-index:1;
+  background:radial-gradient(circle at 18px 14px,rgba(23,25,28,.12) 0 5px,transparent 5.5px) 0 0/36px 28px repeat-y,radial-gradient(circle at 18px 14px,rgba(23,25,28,.12) 0 5px,transparent 5.5px) 100% 0/36px 28px repeat-y}}
+main{position:relative;z-index:2}
+a{color:var(--blue)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yellow);color:#000;padding:8px 12px;z-index:50}.skip:focus{left:8px}
+.wrap{width:var(--w);margin:0 auto}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.seg :focus-visible,.prose :focus-visible{outline-color:var(--blue)}
+
+/* ---------------- hero: the press line */
+.hero{background:radial-gradient(120% 90% at 50% 0%,#2a2e34 0%,var(--floor) 62%);color:#eef1f4;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:linear-gradient(var(--yellow),var(--yellow)) 0 0/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--yellow) 0 26px,transparent 26px 44px) 0 8px/100% 2px no-repeat}
+.topline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;font:600 .74rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.topline a{color:var(--yellow);text-decoration:underline;text-underline-offset:3px}
+.bay{width:var(--w);margin:18px auto 0;position:relative}
+.bay .hook{position:absolute;top:-18px;width:4px;height:22px;background:linear-gradient(#5b6168,#30353b);z-index:3}
+.bay .hook.l{left:16%}.bay .hook.r{right:16%}
+.press{position:relative;border-radius:16px;filter:drop-shadow(0 26px 30px rgba(0,0,0,.55))}
+.press canvas.hic{display:block;border-radius:16px;touch-action:pan-y;cursor:crosshair}
+/* the body panel: ordinary HTML first; the canvas version paints it as stamped steel */
+.panel{position:relative;border-radius:16px;padding:clamp(22px,4vw,46px) clamp(20px,4.5vw,58px) clamp(26px,4vw,44px);min-height:clamp(250px,34vw,380px);display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+  background:linear-gradient(100deg,#7d848b 0%,#c4cad0 22%,#8d949b 40%,#d4d9de 58%,#8a9198 78%,#b7bdc3 100%);color:#2c3035;transition:background .6s,color .6s}
+.panel .pn-code{font:600 .76rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px}
+.panel h1{font-family:var(--badge);font-stretch:125%;font-weight:900;font-size:clamp(3rem,10.4vw,8.6rem);line-height:.86;letter-spacing:-.01em;margin:0;text-transform:uppercase}
+.panel h1 .amp{font-stretch:100%;font-weight:700;font-size:.72em;vertical-align:.08em;padding:0 .04em}
+.panel .pn-sub{font-family:var(--badge);font-stretch:112%;font-weight:700;font-size:clamp(1rem,2.3vw,1.6rem);margin:14px 0 0;letter-spacing:.02em}
+.panel .rivet{position:absolute;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#eef1f4,#6d747b 60%,#3b4046);box-shadow:0 1px 1px rgba(0,0,0,.4)}
+.panel .rv1{top:14px;left:14px}.panel .rv2{top:14px;right:14px}.panel .rv3{bottom:14px;left:14px}.panel .rv4{bottom:14px;right:14px}
+.panel .pn-vin{position:absolute;right:clamp(20px,4.5vw,58px);bottom:18px;font:600 .72rem/1 var(--mono);letter-spacing:.18em}
+/* fallback stages (also the look before the canvas takes over) */
+.press[data-stage="2"] .panel{background:linear-gradient(100deg,#80858a,#9a9fa4 50%,#84898e);color:#3a3e42}
+.press[data-stage="3"] .panel,.press[data-stage="4"] .panel{background:linear-gradient(100deg,#5e0d16,#9f1b29 45%,#6e111c);color:#f3f5f7}
+.press[data-stage="4"] .panel{background:linear-gradient(160deg,rgba(255,255,255,.34) 0 12%,transparent 30% 66%,rgba(255,255,255,.18) 78%,transparent 90%),linear-gradient(100deg,#5e0d16,#a31d2b 45%,#6e111c)}
+.panel::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:var(--rust,0);transition:opacity .5s;mix-blend-mode:multiply;
+  background:radial-gradient(60% 50% at 12% 88%,#8a3a12 0 40%,transparent 70%),radial-gradient(40% 40% at 92% 14%,#8a3a12 0 35%,transparent 70%),radial-gradient(30% 34% at 60% 96%,#9b4a1a 0 40%,transparent 70%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .22 0 0 0 0 .08 0 0 0 2.4 -1.1'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23r)'/%3E%3C/svg%3E")}
+/* when the canvas runs the panel, the HTML is drawn as ink on clear so the shader can read it as a stamping die */
+.press.live .panel{background:none!important;color:#000!important;transition:none}
+.press.live .panel::after{display:none}
+.press.live .panel .rivet{background:#000;box-shadow:none}
+.linebar{width:var(--w);margin:22px auto 0;display:grid;grid-template-columns:auto 1fr;gap:14px 22px;align-items:center}
+.stations{display:flex;gap:6px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.stations li{font:600 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:8px 10px;border:1px solid #4a5058;border-radius:4px;color:var(--dim)}
+.stations li.on{background:var(--yellow);border-color:var(--yellow);color:#000}
+.stations li.done{border-color:var(--yellow);color:var(--yellow)}
+.btn{appearance:none;border:2px solid var(--yellow);background:var(--yellow);color:#111;font:700 .82rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:6px;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--yellow)}
+.btn.small{padding:9px 12px;font-size:.74rem}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hicnote{grid-column:1/-1;margin:0;font:400 .92rem/1.5 var(--serif);color:var(--dim);max-width:62em}
+.jobs{width:var(--w);margin:18px auto 0;padding:18px 0 30px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 30px;align-items:center;border-top:1px solid #353a41}
+.jobs label{display:block;font:600 .74rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-bottom:8px}
+.jobs input[type=range]{width:100%;accent-color:var(--yellow)}
+.jobs .scale{display:flex;justify-content:space-between;font:400 .74rem/1 var(--mono);color:var(--dim);margin-top:4px}
+.jobs output{display:block;font:400 1rem/1.5 var(--serif);color:#eef1f4;margin-top:10px;min-height:4.5em}
+.jobs output b{font-family:var(--badge);font-stretch:118%;font-weight:800;font-size:1.25rem;color:var(--yellow)}
+.spark{width:100%;height:auto;display:block}
+@media (max-width:820px){.jobs{grid-template-columns:minmax(0,1fr)}.linebar{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------------- opening sheet */
+.opening{padding:clamp(34px,5vw,60px) 0 20px}
+.lede{font-size:clamp(1.18rem,1.9vw,1.36rem);max-width:40em;margin:0}
+.bigq{font-family:var(--badge);font-stretch:110%;font-weight:800;font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.18;margin:22px 0 0;max-width:30em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.meta span{font:600 .74rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;border:1.5px solid var(--ink);border-radius:3px;background:#fff}
+.forces{margin:28px 0 0;padding:18px 20px;border:1.5px solid var(--ink);background:#fff;box-shadow:6px 6px 0 var(--ink);max-width:56em}
+.forces h2{font:800 1rem/1.2 var(--badge);font-stretch:118%;margin:0 0 6px;text-transform:uppercase;letter-spacing:.03em}
+.forces p{margin:0 0 10px;font-size:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.chip{font:600 .7rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 8px;border-radius:999px;border:1.5px solid currentColor;color:var(--soft);background:#fff}
+.toc{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.toc a{display:grid;grid-template-columns:3.6em 1fr;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#fff;border:1.5px solid var(--ink);padding:8px 10px 8px 8px;border-radius:4px;font:600 .98rem/1.25 var(--serif)}
+.toc a:hover{background:var(--yellow)}
+.toc b{font:800 .78rem/1 var(--badge);font-stretch:118%;background:linear-gradient(135deg,#dfe4e8,#9aa2aa);border:1px solid #6b737b;border-radius:3px;padding:7px 0;text-align:center}
+
+/* ---------------- stations */
+.seg{padding:clamp(40px,6vw,74px) 0;border-top:1.5px solid var(--rule);position:relative}
+.seghead{display:grid;grid-template-columns:auto 1fr;gap:16px 20px;align-items:center;margin-bottom:22px}
+.plate{position:relative;width:96px;height:72px;border-radius:6px;background:linear-gradient(135deg,#eef1f4 0%,#aeb5bc 48%,#d8dde2 70%,#8b939b 100%);border:1px solid #5d656d;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),3px 3px 0 var(--ink);display:grid;place-items:center;text-align:center}
+.plate::before,.plate::after{content:"";position:absolute;width:6px;height:6px;border-radius:50%;background:#59616a;top:6px;left:6px;box-shadow:78px 0 0 #59616a,0 54px 0 #59616a,78px 54px 0 #59616a}
+.plate::after{display:none}
+.plate span{display:block;font:600 .58rem/1 var(--mono);letter-spacing:.2em;color:#30353b}
+.plate b{display:block;font:900 1.9rem/1 var(--badge);font-stretch:125%;color:#1c1f23;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.dateline{font:600 .74rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--rust);display:block}
+.seg h2{font-family:var(--badge);font-stretch:118%;font-weight:800;font-size:clamp(1.65rem,3.6vw,2.6rem);line-height:1.04;margin:6px 0 0;overflow-wrap:break-word}
+.seg .chips{margin-top:10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px 40px;align-items:start}
+@media (max-width:880px){.cols{grid-template-columns:minmax(0,1fr)}}
+.prose{max-width:40em}
+.prose p{margin:0 0 1em}
+.prose p:last-child{margin-bottom:0}
+.prose strong{font-weight:600}
+blockquote.voice{margin:1.2em 0;padding:14px 18px;border-left:6px solid var(--rust);background:#fff;font-style:italic}
+blockquote.voice footer{font:600 .76rem/1.4 var(--mono);font-style:normal;letter-spacing:.04em;margin-top:8px;color:var(--soft)}
+figure.ph{margin:0 0 22px;background:#fff;border:1.5px solid var(--ink);padding:10px;box-shadow:6px 6px 0 rgba(23,25,28,.85)}
+figure.ph img{display:block;width:100%;height:auto;background:#ddd}
+figure.ph figcaption{font:400 .92rem/1.45 var(--serif);color:var(--soft);margin-top:9px}
+figure.ph figcaption b{display:block;font:600 .7rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--rust);margin-bottom:2px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media (max-width:620px){.pair{grid-template-columns:minmax(0,1fr)}}
+.facts{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.facts li{background:#fff;border:1.5px solid var(--ink);padding:10px 12px;font-size:.95rem;line-height:1.35}
+.facts li b{display:block;font:800 1.45rem/1.05 var(--badge);font-stretch:115%;color:var(--rust);margin-bottom:4px}
+.casecard{background:#fff;border:1.5px solid var(--ink);border-top:10px solid var(--ink);padding:18px 20px;box-shadow:6px 6px 0 rgba(23,25,28,.85)}
+.casecard h3{font:800 1rem/1.2 var(--badge);font-stretch:118%;text-transform:uppercase;margin:0 0 10px;letter-spacing:.03em}
+.casecard ol{margin:0;padding-left:1.2em}
+.casecard li{margin:0 0 8px}
+
+/* ---------------- instruments sit on the plant floor */
+.floor{background:var(--floor);color:#eef1f4;border-radius:10px;padding:22px clamp(16px,3vw,28px) 24px;margin:30px 0 0;position:relative;box-shadow:0 0 0 1px #000}
+.floor::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;border-radius:10px 10px 0 0;background:linear-gradient(var(--yellow),var(--yellow)) 0 0/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--yellow) 0 26px,transparent 26px 44px) 0 7px/100% 2px no-repeat}
+.floor h3{font:800 1.05rem/1.2 var(--badge);font-stretch:118%;letter-spacing:.03em;text-transform:uppercase;margin:6px 0 4px;color:var(--yellow)}
+.floor .how{margin:0 0 14px;color:var(--dim);font-size:.98rem;max-width:52em}
+.floor .src{font:400 .74rem/1.5 var(--mono);color:var(--dim);margin:14px 0 0}
+.floor output,.floor .readout{display:block;font:400 1.02rem/1.55 var(--serif);color:#eef1f4;margin-top:12px;min-height:3.2em}
+.floor output b,.floor .readout b{color:var(--yellow);font-weight:600}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.key{appearance:none;background:var(--floor2);color:#eef1f4;border:1.5px solid #4b5159;border-radius:5px;padding:8px 10px;font:600 .78rem/1 var(--mono);cursor:pointer}
+.key[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#000}
+.key:hover{border-color:var(--yellow)}
+.floor svg{display:block;width:100%;height:auto}
+.floor input[type=range]{width:100%;accent-color:var(--yellow)}
+
+/* gauge */
+.gaugewrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px 26px;align-items:center}
+@media (max-width:760px){.gaugewrap{grid-template-columns:minmax(0,1fr)}}
+/* lot */
+.lotwrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:18px 24px;align-items:center}
+@media (max-width:760px){.lotwrap{grid-template-columns:minmax(0,1fr)}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font:600 .74rem/1.3 var(--mono);color:var(--dim);margin-top:8px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+/* site plan */
+.siteplan{background:#0f1113;border:1px solid #3a4047;border-radius:6px}
+/* ledger */
+.ledger{display:grid;gap:10px;margin-top:6px}
+.lrow{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;font:600 .78rem/1.2 var(--mono)}
+.lbar{position:relative;height:26px;background:#2a2e34;border-radius:3px;overflow:hidden}
+.lbar span{position:absolute;left:0;top:0;bottom:0;width:0;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.lbar .in{background:#6d757e}
+.lbar .back{background:var(--yellow);height:12px;top:7px}
+.lbar em{position:absolute;right:6px;top:5px;font-style:normal;color:#fff;font:600 .74rem/1.2 var(--mono);text-shadow:0 1px 2px #000}
+/* video */
+.film{background:#000;border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(23,25,28,.85);margin:0}
+.film video{display:block;width:100%;height:auto;background:#000}
+.film figcaption{background:#fff;padding:10px 12px;font:400 .92rem/1.45 var(--serif);color:var(--soft)}
+.film figcaption b{display:block;font:600 .7rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+details.transcript{margin-top:14px;background:#fff;border:1.5px solid var(--ink);padding:10px 14px}
+details.transcript summary{cursor:pointer;font:600 .78rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+details.transcript p{font-size:1rem;margin:.6em 0}
+details.transcript .t{font:600 .72rem/1 var(--mono);color:var(--rust);margin-right:6px}
+/* ad cards */
+.ads{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ad{background:var(--floor2);border:1.5px solid #4b5159;border-radius:8px;padding:14px}
+.ad .yr{font:600 .72rem/1 var(--mono);letter-spacing:.1em;color:var(--dim)}
+.ad blockquote{margin:8px 0 10px;font:800 1.15rem/1.2 var(--badge);font-stretch:110%;color:#fff}
+.ad .who{font-size:.9rem;color:var(--dim);margin:0 0 10px}
+.ad .opts{display:grid;gap:6px}
+.ad .opts .key{text-align:left;white-space:normal;line-height:1.3;font-family:var(--serif);font-weight:400;font-size:.92rem}
+.ad .opts .key.right{background:var(--green);border-color:#7fd19a;color:#fff}
+.ad .opts .key.wrong{border-color:var(--rust2);color:var(--rust2)}
+.ad .fb{font-size:.92rem;margin:10px 0 0;min-height:1em;color:#eef1f4}
+/* forces rank */
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:6px;counter-reset:r}
+.rank li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--floor2);border:1.5px solid #4b5159;border-radius:6px;padding:8px 10px;counter-increment:r}
+.rank li::before{content:counter(r);font:900 1.1rem/1 var(--badge);font-stretch:118%;color:var(--yellow);text-align:center}
+.rank li b{display:block;font-weight:600}
+.rank li span{display:block;font-size:.88rem;color:var(--dim);line-height:1.35}
+.rank .mv{display:flex;gap:4px}
+.rank .mv button{appearance:none;width:34px;height:34px;border-radius:5px;border:1.5px solid #4b5159;background:#2a2e34;color:#fff;cursor:pointer;font:700 .9rem/1 var(--mono)}
+.rank .mv button:hover{border-color:var(--yellow)}
+.rank li.moved{border-color:var(--yellow)}
+.buildsheet{margin-top:16px;background:var(--sheet);color:var(--ink);border-radius:4px;padding:16px 18px;font:400 1rem/1.5 var(--serif);position:relative}
+.buildsheet h4{font:800 .9rem/1 var(--badge);font-stretch:118%;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
+.buildsheet .stamp{position:absolute;right:14px;top:10px;transform:rotate(-8deg);border:3px solid var(--red);color:var(--red);font:900 1rem/1 var(--badge);font-stretch:118%;padding:6px 8px;letter-spacing:.06em}
+/* reports */
+.qbox{margin:30px 0 0;background:#fff;border:1.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);max-width:52em}
+.qbox h4{margin:0;background:var(--ink);color:var(--yellow);font:700 .78rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:10px 14px}
+.q{padding:14px 16px 16px}
+.q label{display:block;font-weight:600;margin-bottom:10px;line-height:1.45}
+.q textarea{width:100%;font:400 1.04rem/28px var(--serif);padding:10px 12px;border:1px solid #9c9686;background:repeating-linear-gradient(0deg,#fffdf8 0 27px,#e6e0d0 27px 28px);color:var(--ink);resize:vertical;min-height:8em}
+.terms{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.terms li{background:#fff;border:1.5px solid var(--ink);padding:12px 14px;font-size:1rem;line-height:1.45}
+.terms b{display:block;font:800 1rem/1.2 var(--badge);font-stretch:112%;margin-bottom:4px}
+.terms a{font:600 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:inline-block;margin-top:6px}
+footer.src{background:var(--floor);color:#dfe3e8;padding:44px 0 120px;font-size:.98rem;position:relative;z-index:2}
+footer.src h3{font:800 1rem/1.2 var(--badge);font-stretch:118%;text-transform:uppercase;color:var(--yellow);letter-spacing:.04em;margin:0 0 10px}
+footer.src ul{margin:0 0 26px;padding-left:1.2em}
+footer.src li{margin:0 0 7px}
+footer.src a{color:var(--blue2)}
+/* cast bar */
+.cast{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(22,24,27,.96);color:#eef1f4;border-top:3px solid var(--yellow)}
+.castrow{width:var(--w);margin:0 auto;display:flex;align-items:center;gap:6px;padding:8px 0}
+.cast button{appearance:none;background:#2a2e34;color:#eef1f4;border:1.5px solid #4b5159;border-radius:5px;padding:8px 12px 7px;font:600 .76rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.cast button[aria-expanded="true"]{background:var(--yellow);border-color:var(--yellow);color:#000}
+.castnow{margin-left:auto;font:600 .78rem/1.2 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:14px;max-width:46%}
+.castpanel{width:var(--w);margin:0 auto;padding:12px 0 4px;font:400 1rem/1.5 var(--serif)}
+.castpanel b{font:600 .74rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-right:10px}
+@media (max-width:900px){.castnow{padding-left:0}}
+@media (max-width:560px){.castnow{display:none}.cast button{padding:8px 9px 7px;font-size:.7rem}.seg h2{font-size:1.5rem}.plate{width:78px;height:62px}.plate b{font-size:1.5rem}.plate::before{box-shadow:60px 0 0 #59616a,0 44px 0 #59616a,60px 44px 0 #59616a}}
+canvas.hic{display:block;max-width:100%}
+.nofade,.nofade *{transition:none!important}
+.sheetlive .stamp{visibility:hidden}
+.seghead canvas.hic{border-radius:6px;box-shadow:3px 3px 0 var(--ink)}
+.gaugewrap canvas.hic,.lotwrap canvas.hic,.siteplan+canvas.hic{border-radius:8px}
+.livebadge{display:inline-block;background:#c8202e;color:#fff;font:700 .7rem/1 var(--mono);letter-spacing:.14em;padding:4px 7px;border-radius:3px;margin:0 0 8px}
+.hichome{min-width:0}
+.buildsheet{padding-left:32px;padding-right:32px}
+</style>
+</head>
+<body>
+<a class="skip" href="#stations">Skip to the lesson</a>
+<main>
+<header class="hero" id="top" data-title="Rust and Chrome" data-who="Autoworkers and their families, the Detroit Three automakers (General Motors, Ford and Chrysler), their foreign competitors, the United Auto Workers, and the presidents and courts that stepped in." data-what="How the American auto industry, and Michigan with it, was remade by oil shocks, foreign competition, new technology, new kinds of companies, bankruptcy and new ways of selling." data-when="1973 to right now" data-where="Detroit, Hamtramck, Orion Township, Flat Rock, Highland Park and Ann Arbor in Michigan; Washington; Tokyo; and plants across North America.">
+ <div class="wrap topline"><span><a href="/storyhubs/">StoryHubs</a> · U.S. History 9 · Reagan to right now</span><span>Michigan 9.1.1 · Economic change</span></div>
+ <div class="bay" id="bay">
+  <span class="hook l" aria-hidden="true"></span><span class="hook r" aria-hidden="true"></span>
+  <div class="press" id="press" data-stage="1">
+   <div class="panel" id="panel">
+    <span class="rivet rv1" aria-hidden="true"></span><span class="rivet rv2" aria-hidden="true"></span><span class="rivet rv3" aria-hidden="true"></span><span class="rivet rv4" aria-hidden="true"></span>
+    <p class="pn-code" aria-hidden="true">Body panel · station 00 · Michigan</p>
+    <h1>Rust <span class="amp">&amp;</span> Chrome</h1>
+    <p class="pn-sub">The auto industry remakes America, 1973 to now</p>
+    <p class="pn-vin" aria-hidden="true">9.1.1 · MI · USHG</p>
+   </div>
+  </div>
+ </div>
+ <div class="linebar">
+  <ol class="stations" id="stageList" aria-label="Stations on the paint line">
+   <li data-s="1" class="done">Stamp</li><li data-s="2">Prime</li><li data-s="3">Paint</li><li data-s="4">Clear coat</li>
+  </ol>
+  <div class="btnrow">
+   <button type="button" class="btn" id="runLine">Run the line</button>
+   <button type="button" class="btn ghost" id="resetLine">Back to bare steel</button>
+   <span class="hicnote" id="lineStatus" aria-live="polite" style="grid-column:auto">Stamped steel, waiting for paint.</span>
+  </div>
+  <p class="hicnote" id="hicNote">Run the line to prime, paint and clear coat the panel. Then drag the year slider below and watch what happened to the jobs that built it.</p>
+ </div>
+ <div class="jobs">
+  <div>
+   <label for="jobYear">Michigan jobs building vehicles and parts</label>
+   <input type="range" id="jobYear" min="1990" max="2025" step="1" value="2000" data-desk-skip aria-describedby="jobOut">
+   <div class="scale" aria-hidden="true"><span>1990</span><span>2000</span><span>2009</span><span>2025</span></div>
+   <output id="jobOut" for="jobYear"></output>
+  </div>
+  <svg class="spark" id="spark" viewBox="0 0 520 170" role="img" aria-label="Line chart of Michigan jobs making motor vehicles and parts, 1990 to 2025: about 282,000 in 1990, a peak of about 315,000 in 2000, a low of about 108,500 in 2009, and about 156,600 in 2025."></svg>
+ </div>
+</header>
+
+<div id="stations"></div>
+<section class="opening wrap" aria-labelledby="openH">
+ <h2 id="openH" class="sr" style="position:absolute;left:-9999px">About this lesson</h2>
+ <p class="lede">In 1978 three companies in and around Detroit sold more than three out of every four new cars and light trucks in America, and close to half a million people in Michigan made cars and car parts. Then the oil ran short, the Japanese arrived, the robots came, the borders opened, and twice the government had to decide whether to let a Detroit company die. This lesson follows the car business station by station, the way a car moves down an assembly line, from 1973 to right now.</p>
+ <p class="bigq">The car industry built modern Michigan. What forces remade it, and who paid for the change?</p>
+ <div class="meta"><span>Michigan USHG 9.1.1</span><span>12 stations</span><span>7 instruments</span><span>9 written reports</span><span>About 75 minutes</span></div>
+ <div class="forces">
+  <h2>Eight forces to watch</h2>
+  <p>Michigan's standard asks you to use the auto industry as a case study of how the whole American economy changed. Each station is tagged with the forces it shows. You will rank them at the end.</p>
+  <ul class="chips">
+   <li class="chip">New markets</li><li class="chip">Natural resources</li><li class="chip">Technologies</li><li class="chip">Corporate structures</li><li class="chip">International competition</li><li class="chip">Production methods</li><li class="chip">Energy issues</li><li class="chip">Mass communication</li>
+  </ul>
+ </div>
+ <ol class="toc" aria-label="Stations in this lesson">
+  <li><a href="#line"><b>01</b><span>The line, 1978</span></a></li>
+  <li><a href="#shock"><b>02</b><span>Out of gas</span></a></li>
+  <li><a href="#imports"><b>03</b><span>Small cars from far away</span></a></li>
+  <li><a href="#chrysler"><b>04</b><span>Bailout number one</span></a></li>
+  <li><a href="#chin"><b>05</b><span>Michigan, 1982</span></a></li>
+  <li><a href="#poletown"><b>06</b><span>Poletown</span></a></li>
+  <li><a href="#orion"><b>07</b><span>Robots and a promise</span></a></li>
+  <li><a href="#map"><b>08</b><span>A bigger map</span></a></li>
+  <li><a href="#crash"><b>09</b><span>Bankrupt</span></a></li>
+  <li><a href="#detroit"><b>10</b><span>The city pays</span></a></li>
+  <li><a href="#ads"><b>11</b><span>Selling it</span></a></li>
+  <li><a href="#now"><b>12</b><span>Right now</span></a></li>
+  <li><a href="#why"><b>13</b><span>Final inspection</span></a></li>
+ </ol>
+</section>
+
+<section class="seg" id="line" data-who="Workers at Dodge Main and across Michigan, and the Detroit Three: General Motors, Ford and Chrysler." data-what="The American auto industry at its height, and one of its oldest plants at its end." data-when="1955 to January 1980" data-where="Dodge Main, on Joseph Campau Avenue in Hamtramck, Michigan, and auto plants across the state.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>01</b></div></div><div><span class="dateline">Hamtramck, Michigan · 1978 to 1980</span><h2>The line, 1978</h2><ul class="chips" aria-label="Forces"><li class="chip">Production methods</li><li class="chip">Corporate structures</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In 1978 the American car business looked permanent. Three companies, General Motors, Ford and Chrysler, sold about three of every four new cars and light trucks in the United States. People called them the Big Three. Today they are usually called the Detroit Three. In 1955 their share had been 95 percent.</p>
+    <p>Michigan built them. By one count of federal job figures, about 472,000 people in Michigan worked making cars and car parts in 1978, the most ever. Whole towns grew up around one plant, and a high school graduate could often get a union job that paid enough to buy a house and a new car.</p>
+    <p>One of the oldest plants was Dodge Main, in Hamtramck, a small city surrounded by Detroit. The Dodge brothers started building it in 1910. Its tall concrete buildings moved car bodies between floors on conveyors, the way factories were built before World War II. Newer plants were built long and low, on one floor, so the line could run straight. Federal historians who surveyed Dodge Main in 1980 called it the last large reinforced concrete auto plant left in the Detroit area.</p>
+    <p>That January the last car rolled off its line, a navy blue Dodge Aspen. Chrysler was nearly broke, and Dodge Main would soon be torn down. What happened to the Detroit Three after 1978 is a case study in how the whole American economy changed.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/line-1980.webp" width="1024" height="809" loading="lazy" alt="A long, empty factory aisle with a track down the middle, overhead pipes and tall windows on the right."><figcaption><b>Dodge Main · 1980</b>The final assembly line on the second floor of Assembling Building 1, photographed for the Historic American Engineering Record after the plant closed.</figcaption></figure>
+   </div>
+  </div>
+  <div class="pair" style="margin-top:6px">
+   <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/conveyor-1980.webp" width="1024" height="815" loading="lazy" alt="Steel frames of an overhead body conveyor inside a dark factory floor."><figcaption><b>Dodge Main · 1980</b>The body conveyor on the second floor of Main Building 2. Car bodies rode overhead from one job to the next.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/gate-1980.webp" width="1024" height="809" loading="lazy" alt="A small guard house at a gate in front of a long multistory brick factory, with a traffic light at the corner."><figcaption><b>Joseph Campau Avenue · 1980</b>The main gate and guard house at Dodge Main, where shifts of workers came and went for seventy years.</figcaption></figure>
+  </div>
+  <ul class="facts">
+   <li><b>95%</b>Detroit Three share of U.S. new vehicle sales, 1955</li>
+   <li><b>75%</b>Their share in 1980</li>
+   <li><b>472,000</b>Michigan jobs making cars and parts in 1978, the peak</li>
+   <li><b>1910</b>Dodge Main begins. It closes in January 1980.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="seg" id="shock" data-who="American drivers, Arab oil producers, the government of Iran, Congress and the Environmental Protection Agency." data-what="The oil shocks of 1973 and 1979, the gas lines, and the first federal fuel economy rules for cars." data-when="October 1973 to 1985" data-where="Gas stations across the country, Portland in Oregon, the Middle East, Washington, and the EPA laboratory in Ann Arbor, Michigan.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>02</b></div></div><div><span class="dateline">Portland, Oregon and Ann Arbor, Michigan · 1973 to 1985</span><h2>Out of gas</h2><ul class="chips" aria-label="Forces"><li class="chip">Energy issues</li><li class="chip">Natural resources</li><li class="chip">Technologies</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In October 1973 Arab oil producing countries stopped selling oil to the United States to punish it for supporting Israel in the Yom Kippur War. The embargo lasted until March 1974, and the world price of oil roughly quadrupled. Gas stations ran short. Drivers waited in lines that wrapped around the block, and some states let drivers buy gas only on odd or even days, by the last number on their license plate.</p>
+    <p>In 1979 it happened again. A revolution in Iran cut its oil production, prices doubled, and the gas lines came back.</p>
+    <p>Detroit's big cars had been built for cheap gas. In model year 1975 the average new car or light truck sold in America went about 13 miles on a gallon, according to the EPA.</p>
+    <p>Congress answered in December 1975 with the Energy Policy and Conservation Act. It created Corporate Average Fuel Economy rules, called CAFE: each company's new cars had to average 18 miles per gallon by 1978 and 27.5 by 1985. The Environmental Protection Agency checks automakers' mileage numbers at its laboratory in Ann Arbor, Michigan, where cars are still tested on rollers.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/gas-line-1973.webp" width="1100" height="746" loading="lazy" alt="A line of cars at a gas station. The last car has a red sign reading SORRY hung on its back bumper."><figcaption><b>Portland, Oregon · December 1973</b>A station hangs a SORRY sign on the last car that will get gas that day, so the drivers behind it know to give up. EPA Documerica project.</figcaption></figure>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/epa-lab-1973.webp" width="1100" height="748" loading="lazy" alt="A station wagon sits on test rollers in a laboratory while a thick hose collects its exhaust."><figcaption><b>Ann Arbor, Michigan · June 1973</b>The EPA laboratory measures the exhaust of a new car. EPA Documerica project.</figcaption></figure>
+   </div>
+  </div>
+  <div class="floor" id="gaugeBox">
+   <h3>The fuel gauge</h3>
+   <p class="how">How far did the average new vehicle go on a gallon? Drag through the model years, or press a key year. Numbers are the EPA's real-world estimates for all new cars and light trucks.</p>
+   <div class="keys" id="mpgKeys" role="group" aria-label="Key model years">
+    <button type="button" class="key" data-y="1975" aria-pressed="true">1975</button><button type="button" class="key" data-y="1987" aria-pressed="false">1987</button><button type="button" class="key" data-y="2004" aria-pressed="false">2004</button><button type="button" class="key" data-y="2024" aria-pressed="false">2024</button>
+   </div>
+   <div class="gaugewrap">
+    <svg id="gauge" viewBox="0 0 360 220" role="img" aria-label="A fuel economy gauge reading from 0 to 35 miles per gallon. The reading is given in the text beside it."></svg>
+    <div>
+     <label for="mpgYear" style="font:600 .74rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--yellow)">Model year</label>
+     <input type="range" id="mpgYear" min="0" max="20" step="1" value="0" data-desk-skip>
+     <svg id="mpgLine" viewBox="0 0 420 120" role="img" aria-label="Line of average fuel economy by model year, from 13.1 miles per gallon in 1975 to 22.0 in 1987, down to 19.3 in 2004, and up to 27.2 in 2024."></svg>
+     <output id="mpgOut" for="mpgYear" aria-live="polite"></output>
+    </div>
+   </div>
+   <p class="src">Source: EPA Automotive Trends Report 2025, Table 2.1, February 2026. 2025 is preliminary.</p>
+  </div>
+  <div class="qbox"><h4>Report 01 · Energy</h4>
+   <div class="q"><label for="q-shock-1">How did the oil shocks of 1973 and 1979 change what Americans wanted from a car, and how did the government respond? Use the gauge and one photograph as evidence. Then explain why fuel economy fell again after 1987.</label><textarea id="q-shock-1" rows="7" data-q="How did the oil shocks of 1973 and 1979 change what Americans wanted from a car, and how did the government respond? Use the gauge and one photograph as evidence. Then explain why fuel economy fell again after 1987."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="imports" data-who="Japanese automakers including Toyota, Nissan, Honda and Mazda, American buyers, the Reagan administration, the government of Japan, and new workers at transplant factories." data-what="Japanese competition, the 1981 limit on Japanese car exports, and Japanese companies building cars in America." data-when="1976 to 1994" data-where="Japan; Washington; Marysville, Ohio; Smyrna, Tennessee; Fremont, California; and Flat Rock, Michigan.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>03</b></div></div><div><span class="dateline">Tokyo, Washington and Flat Rock, Michigan · 1976 to 1994</span><h2>Small cars from far away</h2><ul class="chips" aria-label="Forces"><li class="chip">International competition</li><li class="chip">New markets</li><li class="chip">Production methods</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Japanese automakers were ready when gas got expensive. Toyota, Datsun (now Nissan) and Honda sold small cars that were cheap to run and, buyers found, well built. Honda's CVCC engine met the 1975 clean air rules without the catalytic converter American cars needed. Japan's share of the American new car market rose from about 9 percent in 1976 to about 22 percent in 1980.</p>
+    <p>Detroit companies and the United Auto Workers asked Washington for help. President Reagan did not want Congress to pass a quota law, so his administration pressed Japan to limit itself. On May 1, 1981, Japan announced a "voluntary" limit of 1.68 million cars a year shipped to the United States. A limit stayed in place until 1994. With fewer Japanese cars for sale, prices rose for every buyer.</p>
+    <p>The limit had a side effect. It counted cars shipped from Japan, not cars built in America. Honda's plant in Marysville, Ohio, built its first Accord in November 1982. Nissan opened in Smyrna, Tennessee, in 1983. In 1984 General Motors and Toyota opened a joint plant in Fremont, California. In 1987 Mazda opened a plant in Flat Rock, Michigan, just south of Detroit. Americans called these plants transplants. Most were built outside Michigan, many in the South, and most had no UAW contract.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/gas-can-1973.webp" width="1100" height="745" loading="lazy" alt="A man holding a red gas can stands in a line of cars at a station. A Toyota dealership sign is behind him."><figcaption><b>Portland, Oregon · December 1973</b>A driver who ran out of gas waits in line with a can. Look at the sign behind him: Toyota. EPA Documerica project.</figcaption></figure>
+   </div>
+  </div>
+  <div class="floor" id="lotBox">
+   <h3>The showroom lot</h3>
+   <p class="how">Each lot holds 100 new vehicles sold in America. Chrome cars came from the Detroit Three. Teal cars came from every other company, including Japanese, Korean and European makers and the cars they build in the United States. Press a year.</p>
+   <div class="keys" id="lotKeys" role="group" aria-label="Years"></div>
+   <div class="lotwrap">
+    <svg id="lot" viewBox="0 0 600 330" role="img" aria-label="A parking lot of 100 vehicles. The share from the Detroit Three is given in the text."></svg>
+    <div>
+     <output id="lotOut" aria-live="polite"></output>
+     <div class="legend"><span><i style="background:#dfe5eb"></i>Detroit Three</span><span><i style="background:#56c2ba"></i>Everyone else</span></div>
+    </div>
+   </div>
+   <p class="src">Sources: Federal Reserve Bank of Chicago, Economic Perspectives, 2012 (1955 to 2011, light vehicles); Information Technology and Innovation Foundation, 2026, from David G. Anderson (1965, 2015, 2024). Sources count slightly differently, so read the trend, not the last digit.</p>
+  </div>
+  <div class="qbox"><h4>Report 02 · Competition</h4>
+   <div class="q"><label for="q-imports-1">Why did Japanese automakers win American buyers in the 1970s and 1980s, and why did they start building cars in the United States, even in Flat Rock, Michigan? Was the 1981 export limit good for Michigan? Use the showroom lot as evidence.</label><textarea id="q-imports-1" rows="7" data-q="Why did Japanese automakers win American buyers in the 1970s and 1980s, and why did they start building cars in the United States, even in Flat Rock, Michigan? Was the 1981 export limit good for Michigan? Use the showroom lot as evidence."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="chrysler" data-who="Chrysler chairman Lee Iacocca, President Jimmy Carter, Congress, UAW president Douglas Fraser, and Chrysler's workers, lenders, suppliers and dealers." data-what="The Chrysler Corporation Loan Guarantee Act, the first federal rescue of a Detroit automaker." data-when="1979 to 1983" data-where="Chrysler's headquarters in Highland Park, Michigan, and the White House.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>04</b></div></div><div><span class="dateline">Highland Park, Michigan and Washington · 1979 to 1983</span><h2>Bailout number one</h2><ul class="chips" aria-label="Forces"><li class="chip">Corporate structures</li><li class="chip">International competition</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Chrysler, based in Highland Park, Michigan, lost more than a billion dollars in 1979. Its new chairman, Lee Iacocca, who had been fired as president of Ford, asked the federal government for help. Many members of Congress said a company that failed should be allowed to fail. Others pointed to the jobs at stake in Michigan and beyond.</p>
+    <p>On January 7, 1980, President Jimmy Carter signed the Chrysler Corporation Loan Guarantee Act. The government did not hand Chrysler money. It promised to repay up to $1.5 billion in loans if Chrysler could not. In return Chrysler had to raise at least $1.43 billion more from everyone with a stake in it: banks, suppliers, dealers, state and local governments, and its own workers, who gave up pay and benefits. Chrysler also had to set up a plan to give employees company stock.</p>
+    <p>The deal changed how the company was run. Iacocca cut his own salary to one dollar a year. In 1980 UAW president Douglas Fraser joined Chrysler's board of directors, the first union leader on the board of a major American company.</p>
+    <p>Chrysler used $1.2 billion of the guarantee and paid the loans off early, by 1983. The government had also taken warrants, the right to buy Chrysler stock at $13 a share. When Chrysler bought them back in 1983, the government made $311 million.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/chrysler-bill-1980.webp" width="1100" height="743" loading="lazy" alt="Part of a sheet of small color negatives showing President Carter at a desk signing a bill with a crowd of men standing behind him, with a label reading CHRYSLER BILL and the date 7 January 1980."><figcaption><b>The White House · January 7, 1980</b>President Carter signs the Chrysler bill. This is part of the White House photographer's contact sheet, a print of a whole roll of film, cut down to its last three rows. Jimmy Carter Library, National Archives.</figcaption></figure>
+    <div class="casecard">
+     <h3>Who gave what, 1980</h3>
+     <ol>
+      <li><b>Taxpayers:</b> a promise to back up to $1.5 billion in loans.</li>
+      <li><b>Banks, suppliers, dealers and governments:</b> new loans, delayed bills and other help.</li>
+      <li><b>Workers:</b> wages and benefits given back, in exchange for stock.</li>
+      <li><b>Management:</b> a $1 salary for the chairman and a union president on the board.</li>
+     </ol>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="chin" data-who="Vincent Chin, a 27 year old Chinese American draftsman; Ronald Ebens, a Chrysler plant supervisor, and his stepson Michael Nitz, a laid-off autoworker; Lily Chin; and American Citizens for Justice." data-what="The deepest recession since the 1930s, anger at foreign competition, and the killing of Vincent Chin." data-when="June 19, 1982, to 1987" data-where="Highland Park and Detroit, Michigan, and federal courts in Detroit and Cincinnati.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>05</b></div></div><div><span class="dateline">Highland Park and Detroit, Michigan · 1982 to 1987</span><h2>Michigan, 1982</h2><ul class="chips" aria-label="Forces"><li class="chip">International competition</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>By 1982 the country was in its worst recession since the Great Depression, and Michigan was hit hardest. In December 1982, 16.5 percent of Michigan workers who wanted a job could not find one, by the federal count. Laid-off autoworkers blamed management, the government and, very often, Japan.</p>
+    <p>On the night of June 19, 1982, Vincent Chin, a 27 year old Chinese American draftsman who was about to be married, was at his bachelor party at a club in Highland Park. Two white men got into a fight with him: Ronald Ebens, a supervisor at a Chrysler plant, and his stepson Michael Nitz, who had been laid off. Witnesses said the men used racial slurs and blamed Chin and other Asian Americans for taking autoworkers' jobs. After the fight the two men hunted for Chin and found him outside a McDonald's on Woodward Avenue, where Ebens beat him with a baseball bat. Chin died four days later.</p>
+    <p>In March 1983, under plea deals for manslaughter, a Wayne County judge sentenced both men to three years' probation and a $3,000 fine. Neither spent a day in jail. Asian Americans in Detroit formed American Citizens for Justice and pushed for a federal case. In 1984 a federal jury convicted Ebens of violating Chin's civil rights and acquitted Nitz. An appeals court threw out Ebens's conviction, and in 1987 a new jury in Cincinnati acquitted him. A civil court later ordered Ebens to pay Chin's estate $1.5 million.</p>
+    <p>The case became a turning point for Asian American civil rights organizing across the country. It also shows how fear about foreign competition could turn into hatred of neighbors.</p>
+   </div>
+   <div>
+    <div class="casecard">
+     <h3>Case file: the Vincent Chin case</h3>
+     <ol>
+      <li><b>June 19, 1982.</b> Chin is beaten in Highland Park.</li>
+      <li><b>June 23, 1982.</b> He dies at Henry Ford Hospital.</li>
+      <li><b>March 1983.</b> Probation and a $3,000 fine for both men.</li>
+      <li><b>1983.</b> American Citizens for Justice is formed in Detroit.</li>
+      <li><b>1984.</b> A federal jury convicts Ebens of a civil rights crime.</li>
+      <li><b>1987.</b> On retrial, a jury acquits him.</li>
+     </ol>
+    </div>
+    <ul class="facts">
+     <li><b>16.5%</b>Michigan unemployment, December 1982</li>
+     <li><b>1.68M</b>Japan's 1981 limit on cars shipped to the U.S. each year</li>
+    </ul>
+   </div>
+  </div>
+  <div class="qbox"><h4>Report 03 · Michigan, 1982</h4>
+   <div class="q"><label for="q-chin-1">How did fear about foreign competition turn into violence in 1982? Explain how the Vincent Chin case was handled by the courts and how Asian Americans in Michigan responded, and why the case still matters.</label><textarea id="q-chin-1" rows="7" data-q="How did fear about foreign competition turn into violence in 1982? Explain how the Vincent Chin case was handled by the courts and how Asian Americans in Michigan responded, and why the case still matters."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="poletown" data-who="General Motors, Detroit Mayor Coleman Young's administration, the residents and parishes of Poletown, and the Michigan Supreme Court." data-what="Detroit's use of eminent domain to clear a neighborhood for a new General Motors assembly plant, and the court fight over it." data-when="1980 to 1985, and the 2004 Hathcock ruling" data-where="Poletown, on the Detroit and Hamtramck line, including Chene Street and Immaculate Conception Church.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>06</b></div></div><div><span class="dateline">Detroit and Hamtramck, Michigan · 1980 to 2004</span><h2>Poletown</h2><ul class="chips" aria-label="Forces"><li class="chip">Production methods</li><li class="chip">Technologies</li><li class="chip">Corporate structures</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In 1980 General Motors told Detroit it would build a new Cadillac assembly plant in the city, but only on a big, flat site it could have fast. Mayor Coleman Young's administration chose 465 acres on the Detroit and Hamtramck line, including the old Dodge Main site and a working-class neighborhood called Poletown for the Polish immigrants who settled it.</p>
+    <p>The land held about 1,500 homes, 144 businesses and 16 churches. A new Michigan law, called the quick-take law, let the city use eminent domain to get it fast. Eminent domain is the government's power to take private property for public use, as long as it pays the owners. Most residents took the buyouts. Some fought, arguing that handing their land to a private company was not public use.</p>
+    <p>In March 1981 the Michigan Supreme Court ruled 5 to 2 for the city: bringing jobs and taxes to a struggling city was a public purpose. At Immaculate Conception Church, parishioners held a 29 day sit-in. The wrecking ball came two days after police led them out.</p>
+    <p>GM had promised about 6,000 jobs. When the Detroit-Hamtramck plant opened in 1985, it employed about half that, partly because so much of the work was done by machines. In 2004, in <i>County of Wayne v. Hathcock</i>, the Michigan Supreme Court overturned its Poletown ruling: taking private land to give to a private business is not a public use under the state constitution.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/church-1981.webp" width="1024" height="818" loading="lazy" alt="The brick front of a church with two short towers, a round window and a cross, seen across an empty street."><figcaption><b>Trombly Avenue, Poletown · before 1981</b>Immaculate Conception Church, built in 1928 for a Polish parish. Historic American Buildings Survey, recorded before demolition.</figcaption></figure>
+   </div>
+  </div>
+  <div class="pair">
+   <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/chene-street-1980.webp" width="1024" height="817" loading="lazy" alt="A city street of two and three story brick stores, with a Capital Drug Co. sign and an apartment building behind."><figcaption><b>Chene Street, Poletown · before 1981</b>The neighborhood's main shopping street, recorded by the Historic American Buildings Survey. It was demolished in 1981.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/church-interior-1981.webp" width="1024" height="822" loading="lazy" alt="The inside of a church with rows of pews, a tiled floor and a painted altar under arches."><figcaption><b>Immaculate Conception · before 1981</b>The tile floor, pews and altar, recorded by the Historic American Buildings Survey before the church came down.</figcaption></figure>
+  </div>
+  <div class="floor" id="siteBox">
+   <h3>Clear the site</h3>
+   <p class="how">Each small square is one home, each yellow square a business, each white cross a church. Step through what happened to the 465 acres.</p>
+   <div class="keys" id="siteKeys" role="group" aria-label="Steps">
+    <button type="button" class="key" data-s="0" aria-pressed="true">1980: the neighborhood</button><button type="button" class="key" data-s="1" aria-pressed="false">1981: cleared</button><button type="button" class="key" data-s="2" aria-pressed="false">1985: the plant</button><button type="button" class="key" data-s="3" aria-pressed="false">The jobs</button><button type="button" class="key" data-s="4" aria-pressed="false">2004: the court</button>
+   </div>
+   <svg id="site" class="siteplan" viewBox="0 0 720 360" role="img" aria-label="A schematic plan of the Poletown site. What it shows at each step is described in the text below it."></svg>
+   <output id="siteOut" aria-live="polite"></output>
+   <p class="src">Sources: Detroit Historical Society, Encyclopedia of Detroit, "Poletown"; State Bar of Michigan, Michigan Legal Milestones. The plan is a diagram, not a map: squares are placed by count, not address.</p>
+  </div>
+  <div class="qbox"><h4>Report 04 · Poletown</h4>
+   <div class="q"><label for="q-poletown-1">Was Detroit right to take Poletown for General Motors? Weigh what the neighborhood gave up against what the city got, and explain how the 1981 and 2004 court decisions answered the question differently.</label><textarea id="q-poletown-1" rows="7" data-q="Was Detroit right to take Poletown for General Motors? Weigh what the neighborhood gave up against what the city got, and explain how the 1981 and 2004 court decisions answered the question differently."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="orion" data-who="President Ronald Reagan, GM chairman Roger Smith, the workers of GM's Orion Assembly plant, Toyota and the UAW." data-what="New technology and new ways of building cars: robot-filled plants, lean production at NUMMI, and the Saturn company." data-when="1983 to 1990" data-where="Orion Township in Oakland County, Michigan; Fremont, California; and Spring Hill, Tennessee.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>07</b></div></div><div><span class="dateline">Orion Township, Michigan · 1983 to 1990</span><h2>Robots and a promise</h2><ul class="chips" aria-label="Forces"><li class="chip">Technologies</li><li class="chip">Production methods</li><li class="chip">Corporate structures</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>General Motors' first answer to Japan was technology. Through the 1980s it spent billions on new plants and machines, including robots for welding and painting. GM's Orion Assembly plant in Oakland County opened in 1983. On July 5, 1984, the day after the Fourth of July, in an election year, with the economy recovering, President Reagan came to dedicate it.</p>
+    <p>Machines alone did not close the gap. At NUMMI, the plant GM and Toyota opened together in Fremont, California, in 1984, Toyota taught American workers its own system, now called lean production: small teams, very little stockpiled inventory, and any worker allowed to stop the line to fix a problem. GM sent managers to study it.</p>
+    <p>In January 1985 GM announced Saturn, a new car company inside GM, with its own plant in Spring Hill, Tennessee, its own dealers and its own contract with the UAW. The first Saturn was built in 1990. GM closed the brand in 2010.</p>
+   </div>
+   <div>
+    <figure class="film">
+     <video id="orionFilm" controls preload="none" playsinline poster="/storyhub/ush9/rust-and-chrome/assets/orion-1984.webp" width="640" height="480">
+      <source src="/storyhub/ush9/rust-and-chrome/media/orion-1984.mp4" type="video/mp4">
+      <track kind="captions" src="/storyhub/ush9/rust-and-chrome/media/orion-1984.vtt" srclang="en" label="English" default>
+     </video>
+     <figcaption><b>Orion Assembly · July 5, 1984</b>One minute and seventeen seconds of President Reagan's dedication speech. White House Television, Ronald Reagan Library, National Archives.</figcaption>
+    </figure>
+    <details class="transcript">
+     <summary>Transcript of the clip</summary>
+     <p><span class="t">0:01</span>It took great courage for all of you to make this kind of an investment. In a time of great uncertainty, General Motors proved that they had faith in our country and faith in our country's economy.</p>
+     <p><span class="t">0:13</span>Since 1979 more than $50 billion has been spent by your industry, scrapping old lines, building new ones, developing technology and retraining employees. Over $23 billion of that 50 was spent by General Motors right here in America.</p>
+     <p><span class="t">0:32</span>President Dwight Eisenhower, who dedicated the GM Tech Center, which I just visited, once said, "The future will belong, not to the faint-hearted, but to those who believe in it and prepare for it." Well, you're preparing for our future, for a better future.</p>
+     <p><span class="t">0:51</span>So, let our competitors take note today: The American automobile industry is back, back with pride, back with teamwork, and back with performance that can and will make us number one. <i>[Applause]</i></p>
+    </details>
+   </div>
+  </div>
+  <div class="qbox"><h4>Report 05 · Technology</h4>
+   <div class="q"><label for="q-orion-1">In 1984 Reagan told the Orion workers that "the American automobile industry is back." Using the jobs slider, the showroom lot and this station, how far was he right? What did robots, lean production and Saturn each change?</label><textarea id="q-orion-1" rows="7" data-q="In 1984 Reagan told the Orion workers that &quot;the American automobile industry is back.&quot; Using the jobs slider, the showroom lot and this station, how far was he right? What did robots, lean production and Saturn each change?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="map" data-who="Automakers and parts suppliers in three countries, Daimler-Benz and Chrysler, and Michigan's autoworkers." data-what="NAFTA, supply chains across borders, the DaimlerChrysler merger, the truck and SUV boom, and the slide in Michigan auto jobs after 2000." data-when="1994 to 2007" data-where="The United States, Canada and Mexico, and the Renaissance Center in Detroit.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>08</b></div></div><div><span class="dateline">Detroit, Canada and Mexico · 1994 to 2007</span><h2>A bigger map</h2><ul class="chips" aria-label="Forces"><li class="chip">New markets</li><li class="chip">Corporate structures</li><li class="chip">International competition</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>The North American Free Trade Agreement, NAFTA, took effect on January 1, 1994. It phased out most tariffs among the United States, Canada and Mexico. Automakers built supply chains that crossed the borders: an engine from one country, seats and wiring from another, final assembly in a third. Parts plants with lower wages grew in Mexico. Michigan kept engineering, headquarters and many assembly plants.</p>
+    <p>Companies changed shape too. In 1998 Germany's Daimler-Benz merged with Chrysler to form DaimlerChrysler. The merger never worked well, and in 2007 Daimler sold most of Chrysler to a private investment firm. General Motors bought Detroit's Renaissance Center in 1996 and made it its world headquarters.</p>
+    <p>Through the 1990s the Detroit Three made their best profits on pickups, minivans and SUVs, which counted as trucks under fuel economy rules. Gas was cheap again, and the fuel gauge slid back. Michigan jobs making vehicles and parts peaked again in 2000 at about 315,000, then fell almost every year as plants closed and parts work moved. Move the slider at the top of the page to 2000, then to 2007.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/rencen-2006.webp" width="785" height="1024" loading="lazy" alt="A cluster of round glass towers rising above trees against a blue sky."><figcaption><b>Detroit · June 4, 2006</b>The Renaissance Center on the Detroit River, General Motors' headquarters since 1996. Carol M. Highsmith, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="crash" data-who="General Motors, Chrysler and Ford; Presidents George W. Bush and Barack Obama; the Treasury's auto task force; Fiat; and autoworkers, retirees and taxpayers." data-what="The 2008 financial crisis, the federal loans to GM and Chrysler, and their bankruptcies and rescue." data-when="December 2008 to December 2014" data-where="Detroit, Auburn Hills, Washington, and bankruptcy court in New York.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>09</b></div></div><div><span class="dateline">Detroit and Washington · 2008 to 2014</span><h2>Bankrupt</h2><ul class="chips" aria-label="Forces"><li class="chip">Corporate structures</li><li class="chip">Energy issues</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In the summer of 2008 gas passed $4 a gallon, and buyers stopped wanting big trucks. That fall the banking system nearly collapsed, and almost nobody could get a car loan. Sales fell off a cliff. GM and Chrysler ran out of cash.</p>
+    <p>In December 2008 President George W. Bush lent GM and Chrysler $17.4 billion from the Troubled Asset Relief Program, called TARP, to keep them alive into the next administration. President Barack Obama's auto task force demanded deeper changes. Chrysler filed for bankruptcy on April 30, 2009, and came out in June partly owned by the Italian automaker Fiat. GM filed on June 1, 2009, and came out 40 days later, with the government as its biggest owner. Ford had borrowed heavily from private banks in 2006, before the crash, and did not take TARP money.</p>
+    <p>Bankruptcy let the companies close plants, drop brands such as Pontiac and Saturn, cut dealers and get out from under old debts. UAW members gave up raises and some benefits, and new hires were paid on a lower scale. Michigan jobs making vehicles and parts hit bottom in 2009, at about 108,500.</p>
+    <p>About $80 billion went to GM, Chrysler and their lending companies. Treasury says the rescue saved more than a million jobs, citing outside estimates. Critics said the government picked winners, pushed losses onto some lenders, and lost taxpayer money.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/jefferson-north-2010.webp" width="1024" height="682" loading="lazy" alt="President Obama, seen from behind, talks with a smiling worker in a cap and safety sleeves leaning on a yellow railing on a factory line."><figcaption><b>Jefferson North Assembly, Detroit · July 30, 2010</b>President Obama talks with a worker on Chrysler's door line. The plant had just added a second shift of about 1,100 jobs. White House photograph, National Archives.</figcaption></figure>
+   </div>
+  </div>
+  <div class="floor" id="ledgerBox">
+   <h3>Two rescues, one ledger</h3>
+   <p class="how">Gray is what taxpayers put in or promised. Yellow is what came back. Press each rescue.</p>
+   <div class="keys" id="ledgerKeys" role="group" aria-label="Rescues"></div>
+   <div class="ledger" id="ledger"></div>
+   <output id="ledgerOut" aria-live="polite"></output>
+   <p class="src">Sources: Congressional Research Service on the 1979 act; U.S. Treasury, Troubled Asset Relief Program, Auto Industry pages. Dollars are as spent, not adjusted for inflation.</p>
+  </div>
+  <div class="qbox"><h4>Report 06 · Rescue</h4>
+   <div class="q"><label for="q-crash-1">Compare the Chrysler rescue of 1980 with the GM and Chrysler rescue of 2009. What did each ask of taxpayers, workers and lenders, and what came back? Which was the better use of public money, and why?</label><textarea id="q-crash-1" rows="7" data-q="Compare the Chrysler rescue of 1980 with the GM and Chrysler rescue of 2009. What did each ask of taxpayers, workers and lenders, and what came back? Which was the better use of public money, and why?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="detroit" data-who="The people of Detroit, its city retirees and lenders, its emergency manager, foundations, the State of Michigan and the Detroit Institute of Arts." data-what="Detroit's long loss of people and jobs and its 2013 bankruptcy, the largest city bankruptcy in American history." data-when="1950 to December 2014" data-where="Detroit, Michigan, including the abandoned Packard plant.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>10</b></div></div><div><span class="dateline">Detroit · 1950 to 2014</span><h2>The city pays</h2><ul class="chips" aria-label="Forces"><li class="chip">Production methods</li><li class="chip">New markets</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>The companies survived 2009. Their home city had a harder time. Detroit had 1,849,568 people in 1950. Factories moved to the suburbs, to other states and to other countries, and families moved too. By 2010 Detroit had 713,777 people, and in 2020, 639,111.</p>
+    <p>Fewer people and fewer factories meant less tax money for the same streets, police, firefighters, pensions and old debts. On July 18, 2013, Detroit filed for bankruptcy, owing about $18 billion, the largest city bankruptcy in American history.</p>
+    <p>To get out, the city cut what it paid lenders and cut the pensions of retired city workers. Foundations, the State of Michigan and the Detroit Institute of Arts put together more than $800 million, called the grand bargain, to soften the pension cuts and keep the museum's art from being sold. Detroit left bankruptcy on December 10, 2014.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/packard-2020.webp" width="1024" height="683" loading="lazy" alt="An aerial view of a huge abandoned factory complex stretching along a freeway, with the Detroit skyline far in the distance."><figcaption><b>Detroit · February 22, 2020</b>The Packard plant, designed by Albert Kahn, made Packard cars until 1958 and stood empty for decades. Carol M. Highsmith, Library of Congress.</figcaption></figure>
+    <div class="floor" style="margin-top:0">
+     <h3>Detroit's population</h3>
+     <svg id="pop" viewBox="0 0 420 170" role="img" aria-label="Bar chart of Detroit's population: 1,849,568 in 1950, 1,203,339 in 1980, 713,777 in 2010 and 639,111 in 2020."></svg>
+     <p class="src">Source: U.S. Census Bureau, decennial census.</p>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Report 07 · The city</h4>
+   <div class="q"><label for="q-detroit-1">Why did the city of Detroit go bankrupt in 2013, after the companies had survived? Connect at least two earlier stations to the city's story, and explain who paid the cost of the bankruptcy.</label><textarea id="q-detroit-1" rows="7" data-q="Why did the city of Detroit go bankrupt in 2013, after the companies had survived? Connect at least two earlier stations to the city's story, and explain who paid the cost of the bankruptcy."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="ads" data-who="Chrysler chairman Lee Iacocca, Chrysler's 2011 Super Bowl ad, UAW president Shawn Fain, and the American public watching on television and phones." data-what="How automakers and autoworkers used mass communication to win buyers and public support." data-when="1980 to 2023" data-where="Network television, the Super Bowl and Facebook Live.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>11</b></div></div><div><span class="dateline">Television and phones · 1980 to 2023</span><h2>Selling it</h2><ul class="chips" aria-label="Forces"><li class="chip">Mass communication</li></ul></div></div>
+  <div class="prose">
+   <p>Cars have always been sold with pictures and stories, and the business changed as the ways of reaching people changed. In the 1980s Lee Iacocca became the face of Chrysler, starring in its television ads himself and telling viewers, "If you can find a better car, buy it." During the Super Bowl on February 6, 2011, Chrysler ran a two minute ad starring Detroit rapper Eminem driving through the city. It ended with the words "Imported from Detroit." In 2023, when the UAW struck all three companies at once, its president Shawn Fain announced which plants would walk out next in live video on Facebook, talking straight to members and the public with no reporter in between.</p>
+  </div>
+  <div class="floor" id="adBox">
+   <h3>Match the message to the moment</h3>
+   <p class="how">Each message answered a problem. Pick the problem it was answering.</p>
+   <div class="ads" id="adCards"></div>
+  </div>
+  <div class="qbox"><h4>Report 08 · Mass communication</h4>
+   <div class="q"><label for="q-ads-1">Compare two of the three messages. Who was each one trying to reach, what problem was it answering, and why did the medium (a chairman on TV, a Super Bowl ad, a live video) matter?</label><textarea id="q-ads-1" rows="7" data-q="Compare two of the three messages. Who was each one trying to reach, what problem was it answering, and why did the medium (a chairman on TV, a Super Bowl ad, a live video) matter?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="now" data-who="General Motors and Ford, the UAW and President Joe Biden, and the Congress and administration that set tariffs and ended the electric vehicle tax credit." data-what="Factory ZERO and the electric vehicle push, the 2023 Stand Up Strike, the 2025 auto tariffs, and the pullback from electric vehicles." data-when="2020 to now" data-where="Factory ZERO on the Detroit and Hamtramck line; Ford's Michigan Assembly Plant in Wayne; picket lines across Michigan.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>12</b></div></div><div><span class="dateline">Detroit, Hamtramck and Wayne, Michigan · 2020 to now</span><h2>Right now</h2><ul class="chips" aria-label="Forces"><li class="chip">Technologies</li><li class="chip">Energy issues</li><li class="chip">International competition</li><li class="chip">Natural resources</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In 2020 GM renamed the Detroit-Hamtramck plant, the one built on Poletown, Factory ZERO, and spent $2.2 billion rebuilding it to make electric trucks. President Joe Biden came to its grand opening on November 17, 2021. Electric vehicles need batteries made from minerals such as lithium, and states competed for the new battery plants.</p>
+    <p>From September 15 to October 30, 2023, the UAW struck all three Detroit companies at once for the first time. Ford's Michigan Assembly Plant in Wayne was one of the first three plants to walk out. On September 26 Biden joined a picket line in Michigan, the first sitting president to do so. The new contracts raised pay 25 percent over the next four and a half years.</p>
+    <p>Then the ground moved again. In April 2025 the federal government put a 25 percent tariff on imported cars, and later cut deals that set lower rates for cars from Japan and some other countries. Congress ended the $7,500 federal tax credit for buying a new electric vehicle after September 30, 2025. GM took a $1.6 billion charge as it scaled back electric vehicle plans and in October 2025 said about 2,200 Factory ZERO workers would be laid off indefinitely. In December 2025 Ford said it would take about $19 billion in charges to shift factories from electric vehicles toward gas ones.</p>
+    <p>In 2025 Michigan averaged about 156,600 jobs making vehicles and parts, about half its 2000 level. In 2024 the Detroit Three sold fewer than two of every five new vehicles in America. Michigan still builds more cars than almost any state, and its engineers still design cars sold around the world. What comes next is being decided right now.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/rust-and-chrome/assets/volt-2010.webp" width="1100" height="733" loading="lazy" alt="President Obama sits at the wheel of a black Chevrolet Volt on a factory floor while managers and workers watch from behind a railing."><figcaption><b>Detroit-Hamtramck Assembly · July 30, 2010</b>Before it was Factory ZERO: President Obama drives a new Chevy Volt, an early plug-in car, with assembly manager Teri Quigley. White House photograph, National Archives.</figcaption></figure>
+    <ul class="facts">
+     <li><b>$2.2B</b>GM's rebuild of the Poletown plant as Factory ZERO</li>
+     <li><b>46 days</b>The 2023 Stand Up Strike</li>
+     <li><b>25%</b>Federal tariff on imported cars from April 2025</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="why" data-who="You." data-what="Ranking the forces that remade the American auto economy." data-when="1973 to now" data-where="Michigan and the world it sells to.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>STA</span><b>13</b></div></div><div><span class="dateline">Your desk · final inspection</span><h2>Final inspection</h2></div></div>
+  <div class="prose"><p>Every car gets a final inspection before it leaves the plant. This is yours. Put the eight forces in order, from the one that changed the auto economy most to the one that changed it least, using what you saw at each station. Then sign the build sheet.</p></div>
+  <div class="floor" id="rankBox">
+   <h3>Rank the forces</h3>
+   <p class="how">Use the arrow buttons to move a force up or down.</p>
+   <ol class="rank" id="rank"></ol>
+   <div class="btnrow" style="margin-top:14px"><button type="button" class="btn" id="signSheet">Sign the build sheet</button></div>
+   <div class="buildsheet" id="sheet" hidden></div>
+  </div>
+  <div class="qbox"><h4>Report 09 · Final</h4>
+   <div class="q"><label for="q-why-1">Which force changed the American auto economy most from 1973 to now? Defend your top choice with evidence from at least three stations, and explain why you ranked one other force lower. Then predict the next big change and who in Michigan will pay for it or gain from it.</label><textarea id="q-why-1" rows="9" data-q="Which force changed the American auto economy most from 1973 to now? Defend your top choice with evidence from at least three stations, and explain why you ranked one other force lower. Then predict the next big change and who in Michigan will pay for it or gain from it."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="terms" data-who="Everyone you met in this lesson." data-what="Key terms, each tied to the station where it appears." data-when="1955 to now" data-where="Michigan, Washington, Japan and North America.">
+ <div class="wrap">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>KEY</span><b>KT</b></div></div><div><span class="dateline">Index</span><h2>Key terms</h2></div></div>
+  <ul class="terms">
+   <li><b>Detroit Three</b>General Motors, Ford and Chrysler, once called the Big Three. Chrysler is now part of Stellantis. <a href="#line">Station 01</a></li>
+   <li><b>Oil embargo</b>The 1973 and 1974 cutoff of Arab oil sales to the United States, which set off the first gas lines. <a href="#shock">Station 02</a></li>
+   <li><b>CAFE</b>Corporate Average Fuel Economy, the 1975 law that set a mileage average each company's new cars must meet. <a href="#shock">Station 02</a></li>
+   <li><b>Voluntary export restraint</b>Japan's 1981 limit of 1.68 million cars a year shipped to the United States, agreed under American pressure. <a href="#imports">Station 03</a></li>
+   <li><b>Transplant</b>A plant in the United States owned by a foreign automaker, like Honda's in Ohio or Mazda's in Flat Rock. <a href="#imports">Station 03</a></li>
+   <li><b>Loan guarantee</b>A government promise to repay a loan if the borrower cannot, used to rescue Chrysler in 1980. <a href="#chrysler">Station 04</a></li>
+   <li><b>American Citizens for Justice</b>The Detroit group formed after the Vincent Chin case to demand justice for Asian Americans. <a href="#chin">Station 05</a></li>
+   <li><b>Eminent domain</b>The government's power to take private property for public use, with payment. <a href="#poletown">Station 06</a></li>
+   <li><b>Lean production</b>Toyota's system of small teams, small inventories and constant fixes, taught to Americans at NUMMI. <a href="#orion">Station 07</a></li>
+   <li><b>NAFTA</b>The 1994 free trade agreement among the United States, Canada and Mexico, replaced by the USMCA in 2020. <a href="#map">Station 08</a></li>
+   <li><b>TARP</b>The Troubled Asset Relief Program of 2008, which funded the rescue of GM and Chrysler. <a href="#crash">Station 09</a></li>
+   <li><b>Municipal bankruptcy</b>A court process that lets a city cut its debts. Detroit's, in 2013, was the largest in American history. <a href="#detroit">Station 10</a></li>
+   <li><b>Tariff</b>A tax on imported goods, like the 25 percent tariff on imported cars in 2025. <a href="#now">Station 12</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="seg" id="close" data-who="You." data-what="Turning in your nine reports." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="prose" style="max-width:46em">
+   <h2>Turn in your reports</h2>
+   <p style="margin-top:14px">Check that each of your nine reports answers the whole question and uses evidence from its station. Then turn in your work.</p>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+</main>
+
+<footer class="src">
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>U.S. Environmental Protection Agency, <i>The 2025 EPA Automotive Trends Report</i>, EPA-420-R-26-001, February 2026, Table 2.1 (real-world fuel economy by model year).</li>
+   <li>Thomas H. Klier and James Rubenstein, "Detroit back from the brink? Auto industry crisis and restructuring, 2008 to 2011," Federal Reserve Bank of Chicago, <i>Economic Perspectives</i>, 2nd quarter 2012 (Detroit Three market share and the rescue's dollar figures). Information Technology and Innovation Foundation, "Explaining the Relative Competitive Decline of America's Automotive Industry," April 2026, citing David G. Anderson (1965, 2015 and 2024 shares).</li>
+   <li>U.S. Bureau of Labor Statistics, Current Employment Statistics for Michigan, motor vehicle manufacturing and motor vehicle parts manufacturing, annual averages 1990 to 2025, via the Federal Reserve Bank of St. Louis (FRED). Michigan unemployment rate, December 1982, Local Area Unemployment Statistics via FRED. The 1978 figure of 471,909 Michigan auto and parts jobs is the Mackinac Center's count from federal data, reported in January 2023, and uses an older industry definition.</li>
+   <li>Stephen D. Cohen, "The Route to Japan's Voluntary Export Restraints on Automobiles," National Security Archive working paper (the May 1, 1981 announcement, the 1.68 million car limit, and Japan's market share).</li>
+   <li>Congressional Research Service, report on the Chrysler Corporation Loan Guarantee Act of 1979 (Public Law 96-185): the $1.5 billion limit, the $1.43 billion in other help, the $1.2 billion used and the $311 million from warrants. Barrett Seaman, "In Michigan: Goodbye, Dodge Main," <i>Time</i>, February 11, 1980.</li>
+   <li>National Park Service, "Vincent Chin" (people profile); American Citizens for Justice.</li>
+   <li>Detroit Historical Society, Encyclopedia of Detroit, "Poletown." State Bar of Michigan, Michigan Legal Milestones, "Poletown and eminent domain." <i>Poletown Neighborhood Council v. City of Detroit</i>, 410 Mich. 616 (1981); <i>County of Wayne v. Hathcock</i>, 471 Mich. 445 (2004).</li>
+   <li>Ronald Reagan, remarks at the dedication of the General Motors Assembly Plant in Orion Township, Michigan, July 5, 1984, Public Papers of the Presidents, via the Ronald Reagan Presidential Library and the American Presidency Project.</li>
+   <li>U.S. Department of the Treasury, Troubled Asset Relief Program, Automotive Industry Financing Program overview and final figures.</li>
+   <li>U.S. Census Bureau, decennial census counts for Detroit, 1950, 1980, 2010 and 2020. Coverage of the City of Detroit bankruptcy, 2013 and 2014.</li>
+   <li>General Motors news release on the Factory ZERO grand opening, November 17, 2021. Bridge Michigan, timeline of the 2023 UAW strike. White House fact sheet on the 2025 automobile tariff proclamation; Associated Press on the Japan trade deal, July 2025. Al Jazeera and Bloomberg News on GM's electric vehicle charges and Factory ZERO layoffs, October 2025. Bridge Michigan, January 2026, on Ford's December 2025 charges and the Detroit Three's market share.</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>Historic American Engineering Record, Library of Congress: Dodge Brothers Motor Car Company Plant (Dodge Main), HAER MI-6, photographs 70, 140 and 35, 1980.</li>
+   <li>Historic American Buildings Survey, Library of Congress: Poletown Historic District, Immaculate Conception Catholic Church (HABS MI-275-6, photographs 1 and 8) and Chene Street Commercial District (HABS MI-275-15, photograph 1).</li>
+   <li>National Archives: EPA Documerica project (NAIDs 555459, 555460 and 553895); Jimmy Carter Library contact sheet C14971, January 7, 1980, cropped to its last rows; Barack Obama White House photographs NAIDs 176550850 and 674695472.</li>
+   <li>Film of Reagan's Orion remarks: White House Television, Ronald Reagan Library, National Archives NAID 75502422, 1:17 cut from the dedication tape. Captions transcribed from the film and checked against the official text.</li>
+   <li>Carol M. Highsmith Archive, Library of Congress: General Motors Building, Detroit, June 4, 2006 (2010630931), and the Packard Automotive Plant, February 22, 2020 (2020742395). No known restrictions.</li>
+  </ul>
+  <p>Michigan standard 9.1.1, economic changes, using the American automobile industry as a case study. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+var NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function clear(s){while(s.firstChild)s.removeChild(s.firstChild)}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panelC=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panelC.hidden=true;return}panelC.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- I01 Michigan jobs (BLS via FRED, annual averages, thousands) */
+var J0=1990,
+ MV=[91.3,79.3,83.3,78.6,82.1,81.9,75.5,78.9,84.0,84.3,87.5,82.8,77.0,69.8,64.1,57.2,49.9,48.1,38.7,26.7,27.2,29.8,32.4,36.0,37.9,39.4,39.9,40.5,40.2,39.9,36.8,44.2,48.4,48.9,48.3,44.9],
+ PT=[191.0,185.2,188.3,191.3,204.4,210.9,213.2,214.9,217.9,226.9,227.5,203.5,192.2,178.2,170.3,159.1,146.8,130.8,110.5,81.8,85.6,95.8,105.1,111.5,118.8,124.1,129.9,132.2,135.7,133.5,112.4,120.5,123.1,123.0,118.0,111.7],
+ JOB=MV.map(function(v,i){return v+PT[i]}),PEAK=Math.max.apply(null,JOB),
+ JNOTE={1990:'A recession begins that summer.',1991:'Recession year.',1994:'NAFTA takes effect on January 1.',1998:'Daimler-Benz and Chrysler merge.',2000:'The high point since 1990.',2001:'Recession, and parts work starts to leave.',2005:'Plants close as sales of big SUVs slow.',2008:'Gas passes $4 a gallon, then the financial crisis.',2009:'The bottom: GM and Chrysler go through bankruptcy.',2010:'The recovery begins.',2013:'Detroit files for bankruptcy.',2016:'Strong sales of trucks and SUVs.',2020:'The pandemic shuts plants for weeks in the spring.',2021:'Factory ZERO opens in November.',2023:'The UAW strikes all three Detroit companies in the fall.',2025:'Tariffs on imported cars, and the pullback from electric vehicles.'};
+function jobsAt(y){return JOB[y-J0]}
+function drawSpark(y){
+  var s=$('#spark');clear(s);
+  var L=44,R=508,T=16,B=140,x=function(yy){return L+(yy-J0)/35*(R-L)},yv=function(v){return B-v/340*(B-T)};
+  [0,100,200,300].forEach(function(v){el('line',{x1:L,x2:R,y1:yv(v),y2:yv(v),stroke:'#353a41'},s);el('text',{x:L-6,y:yv(v)+4,'text-anchor':'end','font-size':11,fill:'#a3a9b1','font-family':'Overpass Mono, monospace'},s,v?v+'k':'0')});
+  [1990,2000,2009,2020,2025].forEach(function(t){el('text',{x:x(t),y:B+18,'text-anchor':'middle','font-size':11,fill:'#a3a9b1','font-family':'Overpass Mono, monospace'},s,t)});
+  var d=JOB.map(function(v,i){return(i?'L':'M')+x(J0+i).toFixed(1)+' '+yv(v).toFixed(1)}).join(' ');
+  el('path',{d:d+' L'+x(2025)+' '+B+' L'+L+' '+B+' Z',fill:'#f2c230',opacity:.1},s);
+  el('path',{d:d,fill:'none',stroke:'#f2c230','stroke-width':2.5,'stroke-linejoin':'round'},s);
+  el('path',{d:MV.map(function(v,i){return(i?'L':'M')+x(J0+i).toFixed(1)+' '+yv(v).toFixed(1)}).join(' '),fill:'none',stroke:'#9cc0ff','stroke-width':1.5,'stroke-dasharray':'4 3'},s);
+  el('text',{x:x(2025)-2,y:yv(44.9)-8,'text-anchor':'end','font-size':10,fill:'#9cc0ff','font-family':'Overpass Mono, monospace'},s,'vehicles only');
+  el('line',{x1:x(y),x2:x(y),y1:T,y2:B,stroke:'#fff','stroke-width':1,opacity:.5},s);
+  el('circle',{cx:x(y),cy:yv(jobsAt(y)),r:6,fill:'#f2c230',stroke:'#16181b','stroke-width':2},s);
+}
+function jobText(y){var v=jobsAt(y),lost=Math.round((1-v/PEAK)*100);
+  return '<b>'+y+'</b> About '+fmt(v*1000)+' jobs: '+fmt(MV[y-J0]*1000)+' building vehicles and '+fmt(PT[y-J0]*1000)+' making parts. '+(lost>0?lost+' percent below the 2000 peak. ':'')+(JNOTE[y]||'')}
+
+/* ---------------- I01 the press line: stamped steel drawn through HTML in canvas */
+var pressEl=$('#press'),panel=$('#panel'),stageList=$('#stageList'),lineStatus=$('#lineStatus');
+var STAGE_TXT=['Bare steel blank.','Stamped steel, waiting for paint.','Primed: gray primer protects the steel.','Painted: color coat on, chrome trim showing.','Clear coat: finished and polished.'];
+var tw={st:{from:1,to:1,t0:0,dur:0},rust:{from:0,to:0,t0:0,dur:0}},slamT=-1e9,live=null,domStage=-1;
+function tv(k,now){var t=tw[k],u=t.dur?Math.min(1,(now-t.t0)/t.dur):1;return t.from+(t.to-t.from)*(k==='st'&&t.to>t.from&&t.from<1?u*u*u:ease(u))}
+function tween(k,to,dur){var now=performance.now();tw[k]={from:tv(k,now),to:to,t0:now,dur:reduce?0:dur}}
+function busy(){var now=performance.now();return now<tw.st.t0+tw.st.dur+40||now<tw.rust.t0+tw.rust.dur+40||now-slamT<500}
+function setStageDom(k){
+  if(k===domStage)return;domStage=k;pressEl.setAttribute('data-stage',String(k));
+  $$('li',stageList).forEach(function(li){var s=+li.getAttribute('data-s');li.className=s<k?'done':s===k?'on':''});
+  lineStatus.textContent=STAGE_TXT[k];
+}
+function watchStage(){
+  var k=Math.floor(tv('st',performance.now())+1e-3);setStageDom(Math.max(0,Math.min(4,k)));
+  if(busy())requestAnimationFrame(watchStage);
+}
+function animate(){if(live)live.kick();requestAnimationFrame(watchStage)}
+function slam(){tw.st={from:0,to:1,t0:performance.now(),dur:reduce?0:430};slamT=reduce?-1e9:performance.now()+430;animate()}
+function runLine(){var now=performance.now(),s=tv('st',now);if(s>=3.99||now<tw.st.t0+tw.st.dur)return;tween('st',4,(4-Math.max(1,s))*1350);animate()}
+$('#runLine').addEventListener('click',runLine);
+$('#resetLine').addEventListener('click',function(){slam()});
+var jy=$('#jobYear');
+function setYear(y,anim){
+  $('#jobOut').innerHTML=jobText(y);drawSpark(y);
+  var r=Math.max(0,1-jobsAt(y)/PEAK);
+  panel.style.setProperty('--rust',(r*1.2).toFixed(3));
+  tween('rust',r,anim?650:0);animate();
+}
+jy.addEventListener('input',function(){setYear(+jy.value,true)});
+
+var PRESS_FS=[
+'uniform float uStage,uRust,uShake;uniform vec3 uPaint;',
+'float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+'float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+vec2(1.,1.)),f.x),f.y);}',
+'float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*vn(p);p=p*2.07+vec2(1.7,9.2);a*=.5;}return s;}',
+'float A(vec2 px){return texture(uT,px/uRes).a;}',
+'float H(vec2 px){float s=A(px)*.2;for(int i=0;i<8;i++){float a=float(i)*.7854;s+=A(px+vec2(cos(a),sin(a))*2.3)*.1;}return s;}',
+'float box(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}',
+'float flange(vec2 px){float d=-box(px-uRes*.5,uRes*.5-1.,16.);return smoothstep(9.,22.,d);}',
+'void main(){',
+' vec2 px=vUv*uRes;',
+' px+=vec2(h21(vec2(uTime*61.,1.))-.5,h21(vec2(uTime*47.,2.))-.5)*uShake;',
+' float d=box(px-uRes*.5,uRes*.5-1.,16.);',
+' float inside=1.-smoothstep(-1.,1.,d);',
+' if(inside<=0.){o=vec4(0.);return;}',
+' float stamp=clamp(uStage,0.,1.);',
+' float e=2.;',
+' float hc=H(px);',
+' float hx=H(px+vec2(e,0.))-H(px-vec2(e,0.));',
+' float hy=H(px+vec2(0.,e))-H(px-vec2(0.,e));',
+' float fx=flange(px+vec2(e,0.))-flange(px-vec2(e,0.));',
+' float fy=flange(px+vec2(0.,e))-flange(px-vec2(0.,e));',
+' float g=length(vec2(hx,hy));',
+' float depth=5.2*stamp;',
+' float inward=-d;',
+' float rf=fbm(px*.012)*.85+fbm(px*.06+4.)*.22+g*1.1+(1.-smoothstep(0.,70.,inward))*.45;',
+' float thr=1.32-uRust*1.2;',
+' float rust=uRust>.002?smoothstep(thr,thr+.05,rf):0.;',
+' float ring=uRust>.002?max(smoothstep(thr-.06,thr,rf)-rust,0.):0.;',
+' float pit=fbm(px*.45+9.);',
+' vec3 n=normalize(vec3(-hx*depth-fx*2.2*stamp,-hy*depth-fy*2.2*stamp,1.));',
+' n=normalize(n+vec3(vn(px*.5)-.5,vn(px*.5+3.)-.5,0.)*1.1*rust+vec3(hx,hy,0.)*ring*2.);',
+' float jit=(vn(vec2(px.y*.04,7.))-.5)*50.;',
+' float W=uRes.x+140.;',
+' float f1=clamp(uStage-1.,0.,1.)*W-70.,f2=clamp(uStage-2.,0.,1.)*W-70.,f3=clamp(uStage-3.,0.,1.)*W-70.;',
+' float prim=1.-smoothstep(f1-28.,f1+28.,px.x+jit);',
+' float pnt=1.-smoothstep(f2-28.,f2+28.,px.x+jit);',
+' float clr=1.-smoothstep(f3-28.,f3+28.,px.x+jit);',
+' float br=vn(vec2(px.x*.012,px.y*1.6))*.6+vn(vec2(px.x*.05,px.y*4.))*.4;',
+' vec3 steel=vec3(.58,.61,.64)+(br-.5)*.14;',
+' vec3 primer=vec3(.47,.48,.49)+(vn(px*.7)-.5)*.035;',
+' vec3 paint=uPaint*(.88+.24*vn(px*.015));',
+' vec3 base=mix(mix(steel,primer,prim),paint,pnt);',
+' float badge=smoothstep(.42,.75,hc)*pnt;',
+' base=mix(base,vec3(.5,.52,.55),badge);',
+' float rough=mix(mix(.42,.92,prim),.5,pnt);rough=mix(rough,.14,clr);rough=mix(rough,.05,badge);',
+' float metal=max(.85*(1.-prim)*(1.-pnt),badge);',
+' vec3 L=uPtr.z>.5?normalize(vec3((uPtr.xy-px)/max(uRes.x,1.)*2.4,.6)):normalize(vec3(-.5,-.62,.6));',
+' vec3 V=vec3(0.,0.,1.),Hh=normalize(L+V);',
+' float diff=max(dot(n,L),0.);',
+' float sp=pow(max(dot(n,Hh),0.),mix(6.,260.,1.-rough))*mix(.15,1.3,1.-rough);',
+' vec3 r=reflect(-V,n);',
+' float s=px.y/uRes.y*.9+r.y*1.8+r.x*.25;',
+' float tubes=pow(.5+.5*cos(6.2831*(s*2.4+.15)),36.);',
+' float sky=.5-.5*r.y;',
+' float envAmt=metal*.55+clr*.45*(1.-badge)+badge*.75;',
+' vec3 env=mix(vec3(.16,.18,.21),vec3(.72,.77,.84),sky)*.4+vec3(1.,.98,.93)*tubes;',
+' vec3 spc=mix(vec3(1.),base*1.6+.1,metal*.5);',
+' vec3 col=base*(.3+.8*diff)+sp*spc+env*envAmt;',
+' vec3 rc=mix(vec3(.30,.11,.04),vec3(.70,.31,.11),fbm(px*.09+2.));',
+' rc=mix(rc,vec3(.15,.06,.03),smoothstep(.55,.8,pit));',
+' col=mix(col,rc*(.38+.82*diff)+sp*.06,rust);',
+' col=mix(col,col*1.15+vec3(.04),ring*.6);',
+' if(uStage>2.&&uStage<3.){float m=exp(-pow((px.x+jit-f2)/22.,2.));col=mix(col,uPaint*1.3+.08,m*.4);if(h21(floor(px/2.)+floor(uTime*24.))>.985-m*.05)col+=vec3(.22)*m;}',
+' if(uStage>1.&&uStage<2.){float m=exp(-pow((px.x+jit-f1)/22.,2.));col=mix(col,vec3(.62),m*.35);}',
+' if(uStage>3.&&uStage<4.){float m=exp(-pow((px.x+jit-f3)/30.,2.));col+=vec3(.18)*m;}',
+' col*=.84+.16*smoothstep(0.,40.,inward);',
+' o=vec4(col*inside,inside);',
+'}'].join('\n');
+/* ---------------------------------------------------------------- HTML-in-canvas core
+   Puts one real HTML element inside a <canvas>, draws it into a WebGL texture every time
+   the browser repaints it, and runs this hub's own fragment shader over it.
+   Returns null (and leaves the page untouched) where the browser cannot do it.
+   opts: el, fs (fragment shader body using uT, uRes, uTime, uPtr), label, uniforms(gl,u), busy(), onPtr(x,y,on) */
+function HIC(opts){
+  try{
+    var cp=HTMLCanvasElement.prototype,GP=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+    if(/[#&](flat|fallback)\b/.test(location.hash))return null;
+    if(!GP||!('requestPaint' in cp||'onpaint' in cp)||!('texElementSubImage2D' in GP||'texElementImage2D' in GP))return null;
+  }catch(e){return null}
+  var el=opts.el,home=el.parentNode,next=el.nextSibling;
+  var c=document.createElement('canvas');
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');
+  c.className='hic';c.setAttribute('aria-label',opts.label||'');
+  var gl=c.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false,preserveDrawingBuffer:false});
+  if(!gl)return null;
+  var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;out vec4 o;uniform sampler2D uT,uP;uniform vec2 uRes;uniform float uTime;uniform vec3 uPtr;\n'+opts.fs;
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}catch(e){console.warn('[hic]',e);return null}
+  var U={};['uT','uP','uRes','uTime','uPtr'].forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  (opts.names||[]).forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  var vao=gl.createVertexArray();
+  function mk(){var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t}
+  var texs=[mk(),mk()],cur=0,tex=texs[0],sizes=[[0,0],[0,0]],hasPrev=false;
+
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var api={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=sizes[0],ready=false,dirty=true,t0=performance.now(),ptr=[0,0,0],visible=true,dead=false;
+  function layout(){
+    var w=Math.max(1,(home.clientWidth||c.parentNode.clientWidth));
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight);
+    W=w;H=h;dpr=Math.min(2,window.devicePixelRatio||1);
+    c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);
+    dirty=true;geom();kick();
+  }
+  function geom(){try{if(typeof c.updateElementGeometry==='function')c.updateElementGeometry(el,{canvasTransform:new DOMMatrix()})}catch(e){}}
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size[0]=w;size[1]=h}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      if(api.sub){
+        var done=false;
+        if(api.cfg!==false){var tw=Math.round(W*dpr),th=Math.round(H*dpr);alloc(tw,th);
+          try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el,{width:tw,height:th});done=true;if(api.cfg===null){api.cfg=gl.getError()===gl.NO_ERROR;done=api.cfg}}
+          catch(e){if(e instanceof TypeError)api.cfg=false;else throw e}}
+        if(!done){var s=c.getElementImageDefaultSize(el);alloc(Math.max(1,Math.ceil(s.width)),Math.max(1,Math.ceil(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el)}
+      }else{
+        if(api.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,el)}catch(e){if(e instanceof TypeError)api.sig=6;else throw e}}
+        if(api.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,el);
+        size[0]=size[1]=-1;
+      }
+      ready=true;dirty=false;
+    }catch(e){api.err=String(e)}
+  }
+  function draw(){
+    if(dirty)upload();
+    gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    if(!ready)return;
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,hasPrev?texs[cur^1]:tex);gl.uniform1i(U.uP,1);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uTime,(performance.now()-t0)/1000);gl.uniform3f(U.uPtr,ptr[0],ptr[1],ptr[2]);
+    if(opts.uniforms)opts.uniforms(gl,U,W,H);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  function kick(){if(!dead&&visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(ev){
+    api.paints++;
+    if(!ev.changedElements||ev.changedElements.length||!ready)dirty=true;
+    geom();draw();
+    if(opts.busy&&opts.busy())kick();
+  });
+  function pos(e){var r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+  c.addEventListener('pointermove',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],1);kick()});
+  c.addEventListener('pointerdown',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],2);kick()});
+  c.addEventListener('pointerleave',function(){ptr[2]=0;if(opts.onPtr)opts.onPtr(ptr[0],ptr[1],0);kick()});
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!api.paints||!ready)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)arm();kick()}).observe(c);else arm();
+  if('ResizeObserver' in window)new ResizeObserver(function(){if(Math.abs(el.offsetHeight-H)>1||Math.abs(home.clientWidth-W)>1)layout()}).observe(home);
+  addEventListener('resize',layout);
+  function undo(why){
+    if(dead)return;dead=true;console.info('[hic] plain version:',why,api.err||'');
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(opts.onFallback)opts.onFallback();
+  }
+  layout();
+  function snap(){if(dead||!ready)return;cur^=1;tex=texs[cur];size=sizes[cur];hasPrev=true;dirty=true;kick()}
+  return{kick:kick,dirty:function(){dirty=true;kick()},snap:snap,api:api,canvas:c,undo:undo,live:function(){return!dead},size:function(){return[W,H]}};
+}
+
+var PAINT=[.55,.07,.10];
+live=HIC({el:panel,fs:PRESS_FS,label:'A steel car body panel stamped with the title Rust and Chrome',
+  names:['uStage','uRust','uShake','uPaint'],
+  uniforms:function(gl,U){var now=performance.now(),k=now-slamT;
+    gl.uniform1f(U.uStage,tv('st',now));gl.uniform1f(U.uRust,tv('rust',now));
+    gl.uniform1f(U.uShake,k>0&&k<420?(1-k/420)*7:0);gl.uniform3f(U.uPaint,PAINT[0],PAINT[1],PAINT[2])},
+  busy:busy,
+  onPtr:function(x,y,on){if(on===2)runLine()},
+  onFallback:function(){pressEl.classList.remove('live');setStageDom(Math.max(1,Math.round(tv('st',performance.now()))))}});
+if(live){pressEl.classList.add('live');slam()}
+setYear(+jy.value,false);
+
+/* ---------------- I02 fuel gauge */
+var MPG=[[1975,13.1],[1978,15.8],[1980,19.2],[1981,20.5],[1985,21.3],[1987,22.0],[1990,21.2],[1995,20.5],[2000,19.8],[2004,19.3],[2005,19.9],[2008,21.0],[2010,22.6],[2012,23.6],[2015,24.6],[2018,25.1],[2020,25.4],[2022,26.0],[2023,27.1],[2024,27.2],[2025,28.1]],
+ MNOTE={1975:'Big cars built for cheap gas, two years after the first oil shock.',1978:'The first year of the CAFE rules for cars.',1980:'After the second oil shock, buyers want small cars.',1981:'Japanese small cars are selling fast.',1985:'The car goal reaches 27.5 miles per gallon.',1987:'The best year for more than twenty years. Gas is cheap again after oil prices crash in 1986.',1990:'Pickups, minivans and SUVs count as trucks, which have an easier goal.',1995:'The SUV boom.',2000:'Michigan auto jobs hit their peak.',2004:'The low point of the SUV era.',2005:'Gas prices start to climb.',2008:'Gas passes $4 a gallon.',2010:'New national rules raise the goals for 2012 and later.',2012:'Smaller engines with turbochargers spread.',2015:'Gas is cheap again, and SUV sales climb.',2018:'Most new vehicles sold are now SUVs and pickups.',2020:'The pandemic year.',2022:'Electric vehicles start to raise the average.',2023:'Hybrids and electric vehicles keep climbing.',2024:'A record, even with most buyers in SUVs and pickups.',2025:'Preliminary number, another record.'};
+var gauge=$('#gauge'),mpgLine=$('#mpgLine'),mpgYear=$('#mpgYear'),needle,gaugeRead;
+(function(){
+  var cx=180,cy=196,R=150;
+  function pt(v,r){var a=Math.PI*(1-v/35);return[cx+r*Math.cos(a),cy-r*Math.sin(a)]}
+  var a0=pt(0,R),a1=pt(35,R);
+  el('path',{d:'M'+a0[0]+' '+a0[1]+' A'+R+' '+R+' 0 0 1 '+a1[0]+' '+a1[1],fill:'none',stroke:'#2d3137','stroke-width':26},gauge);
+  var r0=pt(0,R),r1=pt(15,R);
+  el('path',{d:'M'+r0[0]+' '+r0[1]+' A'+R+' '+R+' 0 0 1 '+r1[0]+' '+r1[1],fill:'none',stroke:'#a3431b','stroke-width':26,opacity:.7},gauge);
+  for(var v=0;v<=35;v+=5){var p=pt(v,R-20),q=pt(v,R+13),t=pt(v,R-38);el('line',{x1:p[0],y1:p[1],x2:q[0],y2:q[1],stroke:'#eef1f4','stroke-width':2},gauge);el('text',{x:t[0],y:t[1]+4,'text-anchor':'middle','font-size':13,fill:'#eef1f4','font-family':'Overpass Mono, monospace'},gauge,v)}
+  var g1=pt(27.5,R-16),g2=pt(27.5,R+16),gl=pt(27.5,R+30);
+  el('line',{x1:g1[0],y1:g1[1],x2:g2[0],y2:g2[1],stroke:'#f2c230','stroke-width':4},gauge);
+  el('text',{x:gl[0]+6,y:gl[1],'font-size':11,fill:'#f2c230','font-family':'Overpass Mono, monospace'},gauge,'1985 goal');
+  el('text',{x:8,y:16,'font-size':11,fill:'#a3a9b1','font-family':'Overpass Mono, monospace','letter-spacing':'2'},gauge,'MILES PER GALLON');
+  gaugeRead=el('text',{x:352,y:16,'text-anchor':'end','font-size':13,'font-weight':700,fill:'#f2c230','font-family':'Overpass Mono, monospace'},gauge,'');
+  needle=el('g',{},gauge);
+  el('path',{d:'M'+(cx-5)+' '+cy+' L'+cx+' '+(cy-R+6)+' L'+(cx+5)+' '+cy+' Z',fill:'#f2c230'},needle);
+  el('circle',{cx:cx,cy:cy,r:11,fill:'#eef1f4',stroke:'#16181b','stroke-width':3},gauge);
+  needle.style.transformOrigin=cx+'px '+cy+'px';needle.style.transformBox='view-box';needle.style.transition='transform .6s cubic-bezier(.3,1.4,.5,1)';
+})();
+function drawMpgLine(i){
+  clear(mpgLine);var L=28,R=410,T=10,B=96,x=function(y){return L+(y-1975)/50*(R-L)},yv=function(v){return B-(v-10)/20*(B-T)};
+  [10,20,30].forEach(function(v){el('line',{x1:L,x2:R,y1:yv(v),y2:yv(v),stroke:'#353a41'},mpgLine);el('text',{x:L-5,y:yv(v)+4,'text-anchor':'end','font-size':10,fill:'#a3a9b1','font-family':'Overpass Mono, monospace'},mpgLine,v)});
+  [1975,2000,2025].forEach(function(t){el('text',{x:x(t),y:B+16,'text-anchor':'middle','font-size':10,fill:'#a3a9b1','font-family':'Overpass Mono, monospace'},mpgLine,t)});
+  el('path',{d:MPG.map(function(m,k){return(k?'L':'M')+x(m[0]).toFixed(1)+' '+yv(m[1]).toFixed(1)}).join(' '),fill:'none',stroke:'#f2c230','stroke-width':2.5},mpgLine);
+  el('circle',{cx:x(MPG[i][0]),cy:yv(MPG[i][1]),r:5.5,fill:'#f2c230',stroke:'#16181b','stroke-width':2},mpgLine);
+}
+function setMpg(i){
+  var m=MPG[i];gaugeRead.textContent=m[0]+' \u00b7 '+m[1].toFixed(1);needle.style.transform='rotate('+((m[1]/35)*180-90)+'deg)';drawMpgLine(i);
+  $('#mpgOut').innerHTML='<b>Model year '+m[0]+': '+m[1].toFixed(1)+' miles per gallon.</b> '+MNOTE[m[0]]+(i===0?' The yellow tick is the 27.5 mile goal for cars in 1985. The goal was checked on a gentler lab test, so real-world numbers like these run lower.':'');
+  $$('.key',$('#mpgKeys')).forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-y')===m[0]))});
+}
+mpgYear.addEventListener('input',function(){setMpg(+mpgYear.value)});
+$$('.key',$('#mpgKeys')).forEach(function(b){b.addEventListener('click',function(){var y=+b.getAttribute('data-y');for(var i=0;i<MPG.length;i++)if(MPG[i][0]===y){mpgYear.value=i;setMpg(i)}})});
+setMpg(0);
+
+/* ---------------- I03 showroom lot */
+var LOT=[[1955,95,'Almost every new car or truck sold in America came from GM, Ford or Chrysler.'],[1965,92,'Volkswagen Beetles were the main import.'],[1980,75,'After two oil shocks, one of every four buyers chose someone else, mostly Japanese small cars.'],[1997,72,'Pickups, minivans and SUVs kept the Detroit Three on top.'],[2007,50,'Gas prices climbed, and half of all buyers chose another company.'],[2009,44,'The year GM and Chrysler went through bankruptcy.'],[2015,45,'The rescued companies held on.'],[2024,38,'Fewer than two of every five.']];
+var lot=$('#lot'),cars=[],order=[];
+(function(){
+  for(var i=0;i<100;i++)order.push(i);
+  var s=91;function rnd(){s=(s*16807)%2147483647;return s/2147483647}
+  for(var i=99;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=order[i];order[i]=order[j];order[j]=t}
+  el('rect',{x:0,y:0,width:600,height:330,rx:8,fill:'#24272c'},lot);
+  for(var r=0;r<5;r++){var y0=14+r*63;
+    el('line',{x1:14,x2:586,y1:y0+53,y2:y0+53,stroke:'#f2c230','stroke-width':1,opacity:.25},lot);
+    for(var c=0;c<20;c++){var x0=18+c*28.4;
+      el('line',{x1:x0-3,x2:x0-3,y1:y0,y2:y0+50,stroke:'#eef1f4','stroke-width':1.2,opacity:.35},lot);
+      var g=el('g',{transform:'translate('+x0+' '+(y0+3)+')'},lot);
+      var body=el('rect',{x:2,y:0,width:20,height:44,rx:6,fill:'#dfe5eb',style:'transition:fill .5s'},g);
+      el('rect',{x:5,y:9,width:14,height:8,rx:2,fill:'#16181b',opacity:.75},g);
+      el('rect',{x:5,y:30,width:14,height:6,rx:2,fill:'#16181b',opacity:.6},g);
+      cars.push(body);
+    }}
+})();
+var lotKeys=$('#lotKeys');
+LOT.forEach(function(l,k){var b=document.createElement('button');b.type='button';b.className='key';b.textContent=l[0];b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){setLot(k)});lotKeys.appendChild(b)});
+function setLot(k){
+  var l=LOT[k];order.forEach(function(ci,n){var cr=cars[ci];cr.setAttribute('fill',n<l[1]?'#dfe5eb':'#56c2ba');cr.style.fill=n<l[1]?'#dfe5eb':'#56c2ba'});
+  press(lotKeys,lotKeys.children[k]);
+  $('#lotOut').innerHTML='<b>'+l[0]+': '+l[1]+' of every 100 new vehicles came from the Detroit Three.</b> '+l[2];
+}
+setLot(0);
+
+/* ---------------- I04 clear the site */
+var site=$('#site'),homes=[],biz=[],churches=[],plant,jobsG,court;
+(function(){
+  el('rect',{x:0,y:0,width:720,height:360,fill:'#0f1113'},site);
+  var streetsX=[11,23,34,46,57],streetsY=[8,16],cols=68,rows=25,s=7;
+  var gx=function(c){return 20+c*9.7+streetsX.filter(function(v){return c>=v}).length*4},gy=function(r){return 30+r*12+streetsY.filter(function(v){return r>=v}).length*5};
+  el('text',{x:20,y:20,'font-size':11,fill:'#a3a9b1','font-family':'Overpass Mono, monospace','letter-spacing':'1'},site,'465 ACRES \u00b7 DETROIT AND HAMTRAMCK');
+  var churchAt={},slots=[],sd=7;function rnd(){sd=(sd*16807)%2147483647;return sd/2147483647}
+  [[3,4],[14,2],[27,6],[40,3],[52,5],[63,2],[6,13],[19,11],[31,14],[44,12],[57,15],[9,21],[24,19],[37,22],[50,20],[61,23]].forEach(function(p){churchAt[p[0]+','+p[1]]=1});
+  for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){
+    var x=gx(c),y=gy(r);
+    if(churchAt[c+','+r]){var g=el('g',{transform:'translate('+x+' '+y+')',style:'transition:opacity .6s'},site);el('rect',{x:2.3,y:-1,width:2.4,height:9,fill:'#fff'},g);el('rect',{x:0,y:1.4,width:7,height:2.4,fill:'#fff'},g);churches.push(g);continue}
+    slots.push({x:x,y:y,k:(c===22||c===45?0:1)+rnd()});
+  }
+  slots.sort(function(a,b){return a.k-b.k});
+  slots.forEach(function(p,i){if(i<144)biz.push(el('rect',{x:p.x,y:p.y,width:s,height:s,fill:'#f2c230',style:'transition:opacity .6s'},site));else if(i<1644)homes.push(el('rect',{x:p.x,y:p.y,width:s,height:s,fill:'#9aa3ac',style:'transition:opacity .6s'},site))});
+  plant=el('g',{opacity:0,style:'transition:opacity .6s'},site);
+  el('rect',{x:120,y:70,width:480,height:200,rx:4,fill:'#2d3137',stroke:'#eef1f4','stroke-width':2},plant);
+  for(var i=0;i<12;i++)el('rect',{x:132+i*39,y:82,width:30,height:176,fill:'#353a41'},plant);
+  el('text',{x:360,y:122,'text-anchor':'middle','font-size':17,'font-weight':800,fill:'#eef1f4','font-family':'Archivo, Arial Black, sans-serif'},plant,'GM DETROIT-HAMTRAMCK ASSEMBLY');
+  el('text',{x:360,y:144,'text-anchor':'middle','font-size':12,fill:'#f2c230','font-family':'Overpass Mono, monospace'},plant,'OPENED 1985 · FACTORY ZERO SINCE 2020');
+  jobsG=el('g',{opacity:0,style:'transition:opacity .6s'},site);
+  el('rect',{x:0,y:0,width:720,height:360,fill:'#0f1113',opacity:.9},jobsG);
+  el('text',{x:360,y:40,'text-anchor':'middle','font-size':13,fill:'#eef1f4','font-family':'Overpass Mono, monospace'},jobsG,'EACH FIGURE = 100 JOBS');
+  for(var k=0;k<60;k++){var px=96+(k%15)*36,py=70+Math.floor(k/15)*62,on=k<30,f=el('g',{transform:'translate('+px+' '+py+')'},jobsG);
+    el('circle',{cx:12,cy:9,r:7,fill:on?'#f2c230':'none',stroke:'#f2c230','stroke-width':1.6},f);
+    el('path',{d:'M1 42 Q1 20 12 20 Q23 20 23 42 Z',fill:on?'#f2c230':'none',stroke:'#f2c230','stroke-width':1.6},f)}
+  el('text',{x:96,y:336,'font-size':12,fill:'#f2c230','font-family':'Overpass Mono, monospace'},jobsG,'FILLED: ABOUT 3,000 AT OPENING   OUTLINE: 6,000 PROMISED');
+  court=el('g',{opacity:0,style:'transition:opacity .6s'},site);
+  el('rect',{x:166,y:166,width:388,height:96,rx:6,fill:'#16181b',stroke:'#ff8a52','stroke-width':5,transform:'rotate(-5 360 214)'},court);
+  el('text',{x:360,y:214,'text-anchor':'middle','font-size':38,'font-weight':900,fill:'#ff8a52','font-family':'Archivo, Arial Black, sans-serif',transform:'rotate(-5 360 214)'},court,'OVERRULED');
+  el('text',{x:360,y:244,'text-anchor':'middle','font-size':13,fill:'#ff8a52','font-family':'Overpass Mono, monospace',transform:'rotate(-5 360 214)'},court,'COUNTY OF WAYNE v. HATHCOCK · 2004');
+})();
+var SITE=['<b>1980:</b> About 1,500 homes, 144 businesses and 16 churches, along streets like Chene, on the Detroit and Hamtramck line. The old Dodge Main plant sat at the north end.',
+ '<b>1981:</b> The city bought or took the property under the quick-take law, and the buildings came down. Immaculate Conception was among the last.',
+ '<b>1985:</b> General Motors opened its Detroit-Hamtramck Assembly plant on the cleared land. It is still there, now called Factory ZERO.',
+ '<b>The jobs:</b> GM promised about 6,000 jobs. When the plant opened it had about 3,000, partly because machines did so much of the work.',
+ '<b>2004:</b> The Michigan Supreme Court overturned its own Poletown ruling. The plant stays, but Michigan can no longer take private land to hand to a private business.'];
+function setSite(k){
+  var gone=k>=1;homes.concat(biz,churches).forEach(function(e){e.style.opacity=gone?.08:1});
+  plant.style.opacity=k>=2?1:0;jobsG.style.opacity=k===3?1:0;court.style.opacity=k===4?1:0;
+  $('#siteOut').innerHTML=SITE[k];press($('#siteKeys'),$$('.key',$('#siteKeys'))[k]);
+}
+$$('.key',$('#siteKeys')).forEach(function(b){b.addEventListener('click',function(){setSite(+b.getAttribute('data-s'))})});
+setSite(0);
+
+/* ---------------- I05 ledger */
+var LEDGER=[
+ {k:'1980 Chrysler',inn:1.5,back:.311,lab:'$1.5B promised · $0.3B gained',t:'<b>1980 Chrysler: </b>The government promised to repay up to $1.5 billion of Chrysler\'s loans if it failed. Chrysler used $1.2 billion of that promise and paid the loans off in 1983. Taxpayers never had to pay a cent, and the government made $311 million selling back its stock warrants. The bar is so small because the 2009 rescue was so much bigger.'},
+ {k:'2009 GM',inn:51.0,back:39.7,lab:'$51.0B in · $39.7B back',t:'<b>2009 General Motors: </b>About $51 billion went in, much of it traded for GM stock. When the government sold the last of its shares in 2013, about $39.7 billion had come back. Taxpayers lost about $11 billion.'},
+ {k:'2009 Chrysler',inn:12.5,back:11.2,lab:'$12.5B in · $11.2B+ back',t:'<b>2009 Chrysler: </b>About $12.5 billion went in. Chrysler, by then run with Fiat, repaid its loans in 2011, and more than $11.2 billion came back.'},
+ {k:'2009 Ally',inn:17.2,back:19.6,lab:'$17.2B in · $19.6B back',t:'<b>2009 Ally (GMAC): </b>GM\'s old lending company made the loans that let dealers stock cars and buyers pay for them. About $17.2 billion went in and $19.6 billion came back: a profit of about $2.4 billion.'},
+ {k:'2009 total',inn:80,back:70,lab:'About $80B in · about $70B back',t:'<b>All 2009 auto rescues: </b>About $80 billion in and about $70 billion back, a loss of roughly $10 billion. The Treasury says the rescue saved more than a million jobs. Critics say the government picked winners and should have let bankruptcy courts handle it.'}];
+var ledger=$('#ledger'),ledgerKeys=$('#ledgerKeys'),lrows=[];
+(function(){
+  var svg=el('svg',{viewBox:'0 0 640 '+(LEDGER.length*58+16),role:'img','aria-label':'Bars comparing what taxpayers put in and what came back for each auto rescue. Each value is in the text below the bars.'},ledger);
+  LEDGER.forEach(function(r,i){var y=10+i*58,sc=function(v){return Math.max(1.5,v/80*440)},g=el('g',{},svg);
+    var hl=el('rect',{x:2,y:y-6,width:636,height:54,rx:6,fill:'none',stroke:'#f2c230','stroke-width':2,opacity:0},g);
+    el('text',{x:10,y:y+13,'font-size':13,'font-weight':700,fill:'#eef1f4','font-family':'Archivo, Arial, sans-serif'},g,r.k);
+    el('rect',{x:150,y:y+2,width:sc(r.inn),height:16,fill:'#7a828b'},g);
+    el('rect',{x:150,y:y+22,width:sc(r.back),height:16,fill:'#f2c230'},g);
+    el('text',{x:10,y:y+33,'font-size':11,fill:'#a3a9b1','font-family':'Overpass Mono, monospace'},g,r.lab);
+    lrows.push(hl);
+    var b=document.createElement('button');b.type='button';b.className='key';b.textContent=r.k;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){setLedger(i)});ledgerKeys.appendChild(b);
+  });
+})();
+function setLedger(i){lrows.forEach(function(h,k){h.setAttribute('opacity',k===i?1:0)});press(ledgerKeys,ledgerKeys.children[i]);$('#ledgerOut').innerHTML=LEDGER[i].t}
+setLedger(0);
+
+/* ---------------- Detroit population */
+(function(){var s=$('#pop'),P=[[1950,1849568],[1980,1203339],[2010,713777],[2020,639111]];
+  P.forEach(function(p,i){var w=p[1]/1849568*270,y=14+i*38;
+    el('text',{x:0,y:y+17,'font-size':13,'font-weight':700,fill:'#eef1f4','font-family':'Overpass Mono, monospace'},s,p[0]);
+    el('rect',{x:48,y:y,width:w,height:24,fill:i?'#7a828b':'#f2c230'},s);
+    el('text',{x:54+w,y:y+17,'font-size':12,fill:'#eef1f4','font-family':'Overpass Mono, monospace'},s,fmt(p[1]))})})();
+
+/* ---------------- I06 match the message */
+var PROB=['A company just rescued by taxpayers needed buyers to trust it again.','A company and its city, both just out of bankruptcy, wanted Americans to feel proud of them.','Striking workers wanted the public on their side, with no reporter in between.'];
+var ADS=[{yr:'1980s · Network television',q:'"If you can find a better car, buy it."',who:'Lee Iacocca, chairman of Chrysler, in his own ads',a:0,fb:'Right. After the 1980 rescue, Chrysler had to convince buyers it would survive. Its chairman put his own face and name behind the cars.'},
+ {yr:'February 6, 2011 · Super Bowl',q:'"Imported from Detroit."',who:'Chrysler, starring Eminem driving through Detroit',a:1,fb:'Right. Chrysler had just come out of bankruptcy, and Detroit was struggling. The ad turned the city\'s hard image into a selling point.'},
+ {yr:'September 2023 · Facebook Live',q:'"Stand Up Strike."',who:'UAW president Shawn Fain, naming the next plants to walk out',a:2,fb:'Right. The union talked straight to members and the public, picked which plants struck each week, and kept the companies guessing.'}];
+(function(){var box=$('#adCards');
+  ADS.forEach(function(ad,i){var d=document.createElement('div');d.className='ad';
+    d.innerHTML='<p class="yr">'+ad.yr+'</p><blockquote>'+ad.q+'</blockquote><p class="who">'+ad.who+'</p><div class="opts" role="group" aria-label="What problem was this answering?"></div><p class="fb" aria-live="polite"></p>';
+    var opts=d.querySelector('.opts'),fb=d.querySelector('.fb'),ord=[[1,0,2],[0,2,1],[2,1,0]][i];
+    ord.forEach(function(p){var b=document.createElement('button');b.type='button';b.className='key';b.textContent=PROB[p];b.setAttribute('aria-pressed','false');
+      b.addEventListener('click',function(){press(opts,b);$$('.key',opts).forEach(function(x){x.classList.remove('right','wrong')});
+        if(p===ad.a){b.classList.add('right');fb.textContent=ad.fb}else{b.classList.add('wrong');fb.textContent='Not quite. Look at the year, and ask who was in trouble right then.'}});
+      opts.appendChild(b)});
+    box.appendChild(d)});
+})();
+
+/* ---------------- I07 rank the forces */
+var FORCES=[['Energy issues','Oil shocks, gas prices and fuel economy rules. Stations 02, 09, 12.'],['International competition','Japan, then Korea, Mexico and China. Stations 03, 08, 12.'],['Technologies','Robots, computers and electric drive. Stations 07, 12.'],['Production methods','Lean production and supply chains across borders. Stations 07, 08.'],['Corporate structures','Bailouts, mergers, bankruptcies and a union leader on the board. Stations 04, 08, 09.'],['New markets','Pickups, SUVs and buyers around the world. Stations 03, 08, 10.'],['Natural resources','Oil, and now lithium and minerals for batteries. Stations 02, 12.'],['Mass communication','Television, the Super Bowl and live video. Station 11.']];
+var rankEl=$('#rank'),rorder=FORCES.map(function(f,i){return i});
+function drawRank(moved,focusDir){
+  rankEl.innerHTML='';
+  rorder.forEach(function(fi,pos){var li=document.createElement('li');if(fi===moved)li.className='moved';
+    li.innerHTML='<div><b>'+FORCES[fi][0]+'</b><span>'+FORCES[fi][1]+'</span></div><div class="mv"><button type="button" aria-label="Move '+FORCES[fi][0]+' up">&#9650;</button><button type="button" aria-label="Move '+FORCES[fi][0]+' down">&#9660;</button></div>';
+    var bs=li.querySelectorAll('button');
+    bs[0].disabled=pos===0;bs[1].disabled=pos===rorder.length-1;
+    bs[0].addEventListener('click',function(){mv(pos,-1)});bs[1].addEventListener('click',function(){mv(pos,1)});
+    rankEl.appendChild(li);
+    if(fi===moved&&focusDir){var t=bs[focusDir<0?0:1];if(t.disabled)t=bs[focusDir<0?1:0];t.focus()}
+  });
+}
+function mv(pos,d){var to=pos+d;if(to<0||to>=rorder.length)return;var t=rorder[pos];rorder[pos]=rorder[to];rorder[to]=t;drawRank(t,d);hideSheet()}
+function hideSheet(){$('#sheet').hidden=true}
+drawRank(-1);
+$('#signSheet').addEventListener('click',function(){
+  var sh=$('#sheet'),top=rorder.slice(0,3).map(function(fi){return FORCES[fi][0]});
+  sh.innerHTML='<span class="stamp">INSPECTED</span><h4>Build sheet · final inspection</h4><p>1. '+top[0]+'<br>2. '+top[1]+'<br>3. '+top[2]+'</p><p>Last on your list: '+FORCES[rorder[7]][0]+'. Now defend your order in Report 09 below.</p>';
+  sh.hidden=false;
+});
+
+/* ================================================================ more HTML in canvas, station by station */
+var FLAT=/[#&](flat|fallback)\b/.test(location.hash);
+function T(v){return{from:v,to:v,t0:0,d:0}}
+function tval(o,now){var u=o.d?Math.min(1,((now||performance.now())-o.t0)/o.d):1;return o.from+(o.to-o.from)*ease(u)}
+function tgo(o,from,to,d){o.from=from;o.to=to;o.t0=performance.now();o.d=reduce?0:d}
+function trun(o){return performance.now()<o.t0+o.d+60}
+/* put an element in its own block so the canvas measures the right width; svg needs a div to be drawn */
+function boxed(node,inner){
+  var home=document.createElement('div');home.className='hichome';node.parentNode.insertBefore(home,node);
+  if(!inner){home.appendChild(node);return node}
+  var d=document.createElement('div');d.className='hicinner';home.appendChild(d);d.appendChild(node);return d;
+}
+var GLSL=[
+'float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+'float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+vec2(1.,1.)),f.x),f.y);}',
+'float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*vn(p);p=p*2.07+vec2(1.7,9.2);a*=.5;}return s;}',
+'float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}',''].join('\n');
+
+/* ---- station 02: the fuel gauge behind instrument-cluster glass */
+var GAUGE_FS=GLSL+[
+'uniform vec2 uC;uniform float uR;',
+'void main(){',
+' vec2 px=vUv*uRes;vec4 t=texture(uT,vUv);',
+' vec3 bl=vec3(0.);',
+' for(int i=0;i<10;i++){float a=float(i)*.6283;for(int j=1;j<3;j++){vec2 q=vec2(cos(a),sin(a))*float(j)*4.5;vec4 s=texture(uT,(px+q)/uRes);bl+=s.rgb*smoothstep(.55,.95,max(s.r,max(s.g,s.b)));}}',
+' bl/=20.;',
+' vec2 q=(px-uC)/uR;float d=length(q);',
+' vec3 face=mix(vec3(.12,.13,.14),vec3(.03,.035,.04),smoothstep(.1,1.3,d));',
+' face+=vec3(1.,.72,.25)*.08*(1.-smoothstep(0.,.95,d))*(q.y<0.?1.:.35);',
+' face*=.93+.07*vn(px*.9);',
+' vec3 col=t.rgb+face*(1.-t.a);',
+' col+=bl*vec3(1.,.8,.4)*1.4;',
+' vec2 L=uPtr.z>.5?(uPtr.xy-uC)/uR:vec2(-.55,-.8);',
+' float dome=1.-smoothstep(1.06,1.16,d);',
+' float sl=dot(q-L*.35,normalize(vec2(1.,.55)));',
+' col+=vec3(exp(-sl*sl*30.)*.14*smoothstep(1.1,.25,d)+exp(-dot(q-L*.55,q-L*.55)*10.)*.2)*dome;',
+' float bez=1.-smoothstep(0.,.03,abs(d-1.17));',
+' col=mix(col,vec3(.74,.78,.83)*(.55+.45*clamp(-q.y,0.,1.)),bez*.75);',
+' col*=1.-.42*smoothstep(.5,1.,length((vUv-.5)*vec2(1.,1.25)));',
+' o=vec4(col,1.);',
+'}'].join('\n');
+
+/* ---- station 03: the showroom lot seen from a light pole, in perspective */
+var LOT_FS=GLSL+[
+'uniform float uMix,uGlint;',
+'void main(){',
+' vec2 m=uPtr.z>.5?uPtr.xy/uRes-.5:vec2(0.);',
+' float hz=2.4+m.y*1.2;',
+' float zb=1./(1.+hz),zt=1./hz,z=1./(vUv.y+hz);',
+' float u=.5+(vUv.x-.5+m.x*.05)*(z/zb);',
+' float v=1.-(z-zb)/(zt-zb);',
+' vec2 g=vec2((u-.5)*1.06+.5,(v-.5)*1.08+.5);',
+' float inl=step(0.,g.x)*step(g.x,1.)*step(0.,g.y)*step(g.y,1.);',
+' vec4 c=texture(uT,g),p=texture(uP,g);',
+' float w=uMix*1.3-.15,nz=vn(g*vec2(24.,5.))*.12;',
+' float mm=1.-smoothstep(w-.04,w+.04,(1.-g.y)+nz);',
+' vec3 asp=vec3(.13,.14,.155)*(.8+.25*vn(g*300.)+.15*vn(g*40.));',
+' vec3 base=mix(asp,mix(p.rgb,c.rgb,mm),inl);',
+' float L=lum(base),sat=max(base.r,max(base.g,base.b))-min(base.r,min(base.g,base.b));',
+' float body=smoothstep(.3,.45,L)*inl;',
+' float chrome=body*smoothstep(.12,.05,sat),paint=body*smoothstep(.06,.16,sat);',
+' float sh=inl*(1.-body)*smoothstep(.3,.45,lum(texture(uT,g+vec2(-.006,-.014)).rgb));',
+' float pool=0.;',
+' pool+=exp(-dot((g-vec2(.27,.36))*vec2(1.5,1.),(g-vec2(.27,.36))*vec2(1.5,1.))*8.);',
+' pool+=exp(-dot((g-vec2(.73,.36))*vec2(1.5,1.),(g-vec2(.73,.36))*vec2(1.5,1.))*8.);',
+' pool+=exp(-dot((g-vec2(.27,.84))*vec2(1.5,1.),(g-vec2(.27,.84))*vec2(1.5,1.))*8.);',
+' pool+=exp(-dot((g-vec2(.73,.84))*vec2(1.5,1.),(g-vec2(.73,.84))*vec2(1.5,1.))*8.);',
+' vec3 col=base*(.62+.55*pool*vec3(1.,.78,.5));',
+' col*=1.-sh*.6;',
+' float gl=exp(-pow((g.x+g.y*.35-uGlint)*6.,2.));',
+' col+=chrome*(vec3(.5,.56,.66)*(.18+.4*vn(g*vec2(34.,5.)))+gl*vec3(1.,.95,.85)*.9);',
+' col+=paint*(gl*.35+pool*.08);',
+' col+=inl*exp(-pow(((1.-g.y)+nz-w)/.025,2.))*step(uMix,.999)*vec3(.95,.78,.25)*.7;',
+' float far=clamp((z-zb)/(zt-zb),0.,1.);',
+' col=mix(col,vec3(.07,.075,.09),far*.3);',
+' col*=1.-.38*smoothstep(.45,.95,length((vUv-.5)*vec2(1.25,1.)));',
+' o=vec4(col,1.);',
+'}'].join('\n');
+
+/* ---- station 06: the Poletown site, demolished, built and overruled */
+var SITE_FS=GLSL+[
+'uniform float uMix,uMode,uShake;',
+'void main(){',
+' vec2 px=vUv*uRes;',
+' px+=vec2(vn(vec2(uTime*40.,1.))-.5,vn(vec2(uTime*37.,5.))-.5)*uShake;',
+' vec2 uv=px/uRes;',
+' vec4 a=texture(uP,uv),b=texture(uT,uv);',
+' float n=fbm(px*.028)*.85+vn(px*.3)*.15;',
+' float m=uMix;vec3 add=vec3(0.);float dust=0.;',
+' if(uMode<.5){float w=uMix*1.25-.12;m=1.-smoothstep(w-.025,w+.025,n);',
+'   add+=exp(-pow((n-w)/.02,2.))*step(uMix,.999)*vec3(1.,.5,.18)*.8;dust=sin(3.1416*clamp(uMix,0.,1.));}',
+' else if(uMode<1.5){float y=1.-uv.y,w=uMix*1.12-.06;m=1.-smoothstep(w-.008,w+.008,y);',
+'   add+=exp(-pow((y-w)/.005,2.))*step(uMix,.999)*vec3(.35,.8,1.);',
+'   float gr=max(step(.94,fract(px.x/24.)),step(.94,fract(px.y/24.)));add+=gr*smoothstep(w,w+.02,y)*step(uMix,.999)*vec3(.12,.3,.45);}',
+' else if(uMode<2.5){m=smoothstep(0.,1.,uMix);}',
+' else {m=step(.12,uMix);add+=vec3(1.,.45,.25)*.3*exp(-uMix*4.)*step(.12,uMix);}',
+' vec3 col=mix(a.rgb,b.rgb,m)+add;',
+' if(dust>0.){float d=fbm(px*.011+vec2(uTime*.04,-uTime*.22))*fbm(px*.026-vec2(0.,uTime*.35));col=mix(col,vec3(.56,.48,.39),clamp(d*2.2*dust,0.,.7));}',
+' o=vec4(col,1.);',
+'}'].join('\n');
+
+/* ---- station 11: three messages on three screens */
+var ADS_FS=GLSL+[
+'uniform vec4 uR0,uR1,uR2;uniform float uAnim;',
+'float inR(vec2 p,vec4 r){return step(r.x,p.x)*step(p.x,r.x+r.z)*step(r.y,p.y)*step(p.y,r.y+r.w);}',
+'float edge(vec2 p,vec4 r){return min(min(p.x-r.x,r.x+r.z-p.x),min(p.y-r.y,r.y+r.w-p.y));}',
+'void main(){',
+' vec2 px=vUv*uRes;vec4 t=texture(uT,vUv);vec3 col=t.rgb;',
+' if(inR(px,uR0)>0.){vec2 l=(px-uR0.xy)/uR0.zw;',
+'  col=vec3(texture(uT,(px+vec2(.8,0.))/uRes).r,col.g,texture(uT,(px-vec2(.8,0.))/uRes).b);',
+'  col*=.88+.12*step(.5,fract(px.y/3.));',
+'  col+=exp(-pow(fract(l.y-uTime*.07)-.5,2.)*70.)*.05*uAnim;',
+'  col*=1.-.6*pow(length((l-.5)*vec2(1.,1.2)),3.);',
+'  col+=vec3(.05,.09,.06)*smoothstep(10.,0.,edge(px,uR0));}',
+' if(inR(px,uR1)>0.){vec2 l=(px-uR1.xy)/uR1.zw;',
+'  float s=fract(uTime*.1)*2.6-.8;',
+'  col+=exp(-pow((l.x+l.y*.45-s)*6.,2.))*.2*uAnim*vec3(1.,.97,.9);',
+'  col+=vec3(1.,.95,.82)*.09*(exp(-dot(l-vec2(.08,0.),l-vec2(.08,0.))*12.)+exp(-dot(l-vec2(.92,0.),l-vec2(.92,0.))*12.));}',
+' if(inR(px,uR2)>0.){float pulse=.5+.5*sin(uTime*4.)*uAnim;',
+'  col+=vec3(.95,.16,.22)*smoothstep(7.,0.,edge(px,uR2))*(.22+.3*pulse);',
+'  float red=step(.55,col.r)*step(col.g,.3)*step(col.b,.35);col+=red*pulse*.25;}',
+' o=vec4(col,t.a);',
+'}'].join('\n');
+
+var gaugeFx=null,lotFx=null,siteFx=null,adsFx=null;
+if(live&&!FLAT){
+  try{
+    gaugeFx=HIC({el:boxed($('#gauge'),true),fs:GAUGE_FS,label:'Fuel economy gauge',names:['uC','uR'],
+      uniforms:function(gl,U,W,H){gl.uniform2f(U.uC,W*.5,H*196/220);gl.uniform1f(U.uR,W*150/360)}});
+  }catch(e){console.warn(e)}
+  var lotMix=T(1);
+  try{
+    $('#lot').classList.add('nofade');
+    lotFx=HIC({el:boxed($('#lot'),true),fs:LOT_FS,label:'The showroom lot seen from above',names:['uMix','uGlint'],
+      uniforms:function(gl,U){var v=tval(lotMix);gl.uniform1f(U.uMix,v);gl.uniform1f(U.uGlint,-.6+v*2.5)},
+      busy:function(){return trun(lotMix)}});
+    if(!lotFx)$('#lot').classList.remove('nofade');
+  }catch(e){console.warn(e)}
+  if(lotFx){var _setLot=setLot;setLot=function(k){lotFx.snap();tgo(lotMix,0,1,1500);_setLot(k);lotFx.kick()}}
+  var siteMix=T(1),siteMode=2,siteShake=-1e9;
+  try{
+    $('#site').classList.add('nofade');
+    siteFx=HIC({el:boxed($('#site'),true),fs:SITE_FS,label:'Plan of the Poletown site',names:['uMix','uMode','uShake'],
+      uniforms:function(gl,U){var now=performance.now(),k=now-siteShake;gl.uniform1f(U.uMix,tval(siteMix,now));gl.uniform1f(U.uMode,siteMode);gl.uniform1f(U.uShake,!reduce&&k>0&&k<500?(1-k/500)*5:0)},
+      busy:function(){return trun(siteMix)}});
+    if(!siteFx)$('#site').classList.remove('nofade');
+  }catch(e){console.warn(e)}
+  if(siteFx){var _setSite=setSite;setSite=function(k){siteFx.snap();siteMode=k===1?0:k===2?1:k===4?3:2;
+    tgo(siteMix,0,1,[1800,1500,700,700][siteMode]);if(siteMode===0||siteMode===3)siteShake=performance.now()+(siteMode===3?60:0);_setSite(k);siteFx.kick()}}
+  try{
+    var cards=$$('.ad',$('#adCards'));
+    var live2=document.createElement('span');live2.className='livebadge';live2.textContent='LIVE';cards[2].insertBefore(live2,cards[2].firstChild);
+    adsFx=HIC({el:boxed($('#adCards')),fs:ADS_FS,label:'Three advertising messages',names:['uR0','uR1','uR2','uAnim'],
+      uniforms:function(gl,U){var cr=adsFx?adsFx.canvas.getBoundingClientRect():null;
+        ['uR0','uR1','uR2'].forEach(function(n,i){var r=cards[i].getBoundingClientRect();gl.uniform4f(U[n],cr?r.left-cr.left:0,cr?r.top-cr.top:0,r.width,r.height)});
+        gl.uniform1f(U.uAnim,reduce?0:1)},
+      busy:function(){return!reduce}});
+    if(!adsFx)live2.remove();
+  }catch(e){console.warn(e)}
+}
+
+/* ---- 2D HTML in canvas: chrome station plates and the printed build sheet */
+var CAN2D=false;
+try{CAN2D=!FLAT&&'requestPaint' in HTMLCanvasElement.prototype&&'drawElementImage' in CanvasRenderingContext2D.prototype}catch(e){}
+function hic2d(el,o){
+  if(!CAN2D||!el)return null;
+  var home=el.parentNode,c=document.createElement('canvas'),ctx=null;
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');c.className='hic';if(o.label)c.setAttribute('aria-label',o.label);
+  if(o.hide)c.setAttribute('aria-hidden','true');
+  try{ctx=c.getContext('2d')}catch(e){}
+  if(!ctx)return null;
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var S={c:c,ctx:ctx,el:el,W:0,H:0,dpr:1,busy:false,dead:false,visible:true,paints:0};
+  function layout(){
+    if(S.dead)return;
+    var w;if(o.fixed){el.style.width='';w=el.offsetWidth}else w=Math.max(1,home.clientWidth);
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight),d=Math.min(2,window.devicePixelRatio||1);
+    if(w!==S.W||h!==S.H||d!==S.dpr){S.W=w;S.H=h;S.dpr=d;c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*d);c.height=Math.round(h*d)}
+    kick();
+  }
+  function kick(){if(!S.dead&&S.visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(){
+    if(S.dead)return;
+    try{ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,c.width,c.height);ctx.setTransform(S.dpr,0,0,S.dpr,0,0);o.draw(S);S.paints++}
+    catch(e){undo(e);return}
+    if(S.busy)kick();
+  });
+  function undo(why){
+    if(S.dead)return;S.dead=true;try{console.info('[hic2d] plain version:',String(why&&why.message||why))}catch(e){}
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(o.off)o.off();
+  }
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!S.paints)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){S.visible=es[es.length-1].isIntersecting;if(S.visible){arm();kick()}},{rootMargin:'60px 0px'}).observe(c);else arm();
+  if('ResizeObserver' in window&&!o.fixed)new ResizeObserver(function(){requestAnimationFrame(layout)}).observe(home);
+  addEventListener('resize',function(){requestAnimationFrame(layout)});
+  S.kick=kick;S.undo=undo;S.layout=layout;layout();
+  return S;
+}
+/* station plates: brushed chrome that catches the plant lights as it moves up the page */
+var plates=[];
+$$('.seghead .plate').forEach(function(p){
+  var S=hic2d(p,{fixed:true,hide:true,draw:function(S){
+    var ctx=S.ctx,W=S.W,H=S.H;ctx.drawElementImage(S.el,0,0,W,H);
+    var r=S.c.getBoundingClientRect(),f=reduce?.45:Math.max(-.3,Math.min(1.3,(r.top+r.height/2)/(window.innerHeight||800)));
+    var x=(1.15-f*1.5)*W*1.4;
+    ctx.globalCompositeOperation='source-atop';
+    var g=ctx.createLinearGradient(x-W*.55,-H*.2,x+W*.55,H*.9);
+    g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.45,'rgba(255,255,255,.15)');g.addColorStop(.5,'rgba(255,255,255,.85)');g.addColorStop(.56,'rgba(120,160,210,.25)');g.addColorStop(1,'rgba(255,255,255,0)');
+    ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+    ctx.globalAlpha=.08;ctx.fillStyle='#000';for(var y=1;y<H;y+=2)ctx.fillRect(0,y,W,1);
+    ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+  }});
+  if(S)plates.push(S);
+});
+if(plates.length&&!reduce){var pq=0;addEventListener('scroll',function(){if(pq)return;pq=requestAnimationFrame(function(){pq=0;plates.forEach(function(S){if(S.visible)S.kick()})})},{passive:true})}
+
+/* the build sheet prints off a tractor-feed printer, then gets stamped */
+var sheet=$('#sheet'),sheetFx=null,sheetT0=0;
+if(CAN2D)boxed(sheet);
+function sheetDraw(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=(performance.now()-sheetT0)/1000,p=reduce?1:Math.min(1,t/1.25),h=Math.round(H*ease(p));
+  ctx.save();ctx.beginPath();ctx.rect(0,0,W,h);ctx.clip();
+  ctx.drawElementImage(S.el,0,0,W,H);
+  ctx.globalCompositeOperation='destination-out';
+  for(var y=9;y<H;y+=16){ctx.beginPath();ctx.arc(8,y,3,0,7);ctx.fill();ctx.beginPath();ctx.arc(W-8,y,3,0,7);ctx.fill()}
+  ctx.globalCompositeOperation='source-over';
+  ctx.strokeStyle='rgba(23,25,28,.28)';ctx.lineWidth=1;ctx.setLineDash([2,3]);ctx.beginPath();ctx.moveTo(18.5,0);ctx.lineTo(18.5,h);ctx.moveTo(W-18.5,0);ctx.lineTo(W-18.5,h);ctx.stroke();ctx.setLineDash([]);
+  ctx.restore();
+  if(p<1){ctx.fillStyle='#2d3137';ctx.fillRect(0,h-4,W,9);ctx.fillStyle='#f2c230';ctx.fillRect((t*1100)%(W+40)-20,h-3,22,7)}
+  var q=reduce?1:(t-1.4)/.3;
+  if(q>0){q=Math.min(1,q);var sc=1+Math.pow(1-q,2)*1.7;
+    ctx.save();ctx.translate(W-96,34);ctx.rotate(-.14);ctx.scale(sc,sc);ctx.globalAlpha=Math.min(1,q*1.5)*.92;
+    ctx.strokeStyle='#9f1b29';ctx.lineWidth=3;ctx.strokeRect(-72,-19,144,38);ctx.lineWidth=1;ctx.strokeRect(-67,-14,134,28);
+    ctx.fillStyle='#9f1b29';ctx.font='900 21px Archivo, "Arial Black", sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('INSPECTED',0,1);
+    ctx.restore()}
+  S.busy=!reduce&&t<1.9;
+}
+$('#signSheet').addEventListener('click',function(){
+  if(!CAN2D)return;
+  sheetT0=performance.now();
+  if(!sheetFx){sheet.classList.add('sheetlive');sheetFx=hic2d(sheet,{label:'Your signed build sheet',draw:sheetDraw,off:function(){sheet.classList.remove('sheetlive')}});if(!sheetFx)sheet.classList.remove('sheetlive')}
+  else{sheetFx.c.style.display='';sheetFx.layout()}
+  if(sheetFx){sheetFx.busy=true;sheetFx.kick()}
+});
+var _hideSheet=hideSheet;hideSheet=function(){_hideSheet();if(sheetFx)sheetFx.c.style.display='none'};
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
