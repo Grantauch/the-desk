@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 106,
+  "catalogueCount": 107,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -529,6 +529,11 @@
     },
     {
       "hub": "ush9-rust-and-chrome.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-help-wanted.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }

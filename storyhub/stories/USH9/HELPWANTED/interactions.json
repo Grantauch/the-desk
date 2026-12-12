@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-HELPWANTED",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "pay",
+      "type": "html-in-canvas-screen-print",
+      "teaches": "That the 59 cent figure was a rallying number printed on posters and buttons",
+      "studentAction": "Reads the hero poster and presses Pull another print",
+      "feedback": "The live HTML poster is printed through a gold screen, then a purple screen, by a WebGL shader, each pull out of register in a new way",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML styled as a cream poster. Reduced motion shows a finished print with no squeegee",
+      "identityFit": "The hub's signature object: a two-ink silkscreen poster",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "numbers",
+      "type": "html-in-canvas-relief-chart",
+      "teaches": "How women's work for pay, mothers' work and births per woman changed from 1950 to 1980",
+      "studentAction": "Chooses one of three measures and tilts the plate with the pointer",
+      "feedback": "The bars are live HTML set as raised type in a printer's chase; changed bars grow in 3D and the readout explains the change",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML bars with the same readout. Reduced motion holds a fixed tilt",
+      "identityFit": "Letterpress type from the same print shop as the posters",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "pay",
+      "type": "dot-grid",
+      "teaches": "How many cents a woman working full time was paid for each dollar paid to a man, from 1955 to 1977",
+      "studentAction": "Chooses one of five years",
+      "feedback": "A grid of 100 dots fills gold to the cents figure and a sentence explains why the gap barely moved",
+      "staticFallback": "Plain HTML dots and text; 1963 shows without any action",
+      "identityFit": "Round dots in the poster's gold",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "pay",
+      "type": "html-in-canvas-3d-button",
+      "teaches": "That the pay gap became a slogan people wore",
+      "studentAction": "Tilts the button with the pointer and presses Turn the button over",
+      "feedback": "A domed celluloid 59 cent button drawn in 3D from live HTML catches the light, sways and turns over to show its tin back and pin",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML drawn as a flat round button. Reduced motion holds it still",
+      "identityFit": "A campaign button from the movement's own merchandise",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "ads",
+      "type": "html-in-canvas-newsprint",
+      "teaches": "What separate Male and Female want ad columns did to women's job searches, and what the 1973 Pittsburgh Press ruling changed",
+      "studentAction": "Switches between the 1965 page and the 1973 page, sorts by pay, and reads the small type through a magnifying glass",
+      "feedback": "The live HTML page is printed on newsprint with show-through and a fold; a fresh press run rolls down when the edition changes, and a lens follows the pointer or finger",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML styled as a newspaper page. Reduced motion skips the press run and fades nothing",
+      "identityFit": "A classified page from the newspapers the movement picketed",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "now",
+      "type": "html-in-canvas-sign-maker",
+      "teaches": "What the Women's Strike for Equality demanded and how slogans carried an argument",
+      "studentAction": "Types a slogan into a real text box inside the canvas, chooses inks and pulls a print",
+      "feedback": "The slogan is printed through two screens like the hero poster, and every pull differs",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML with a plain text box. The sign is practice and is not turned in",
+      "identityFit": "The hero's silkscreen, made by the student",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "era",
+      "type": "html-in-canvas-relief-map",
+      "teaches": "How fast the Equal Rights Amendment was ratified, where it stalled, and which states voted to take it back",
+      "studentAction": "Chooses a year from 1972 to June 1982 and tilts the plate with the pointer",
+      "feedback": "Each state is a block of type raised in 3D: ratified states stand tallest, rescinding states lower; the count, meter and a sentence update, and Michigan has a gold border",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML tile map with the same count, legend and text. Reduced motion holds a fixed tilt",
+      "identityFit": "Type set in a chase, from the same print shop",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "nine",
+      "type": "html-in-canvas-scoreboard",
+      "teaches": "How many more girls played high school sports six years after Title IX",
+      "studentAction": "Chooses the 1971 to 1972 or 1977 to 1978 school year",
+      "feedback": "The live HTML scoreboard is relit bulb by bulb, row by row, with the new totals, and the readout gives exact counts",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML styled as a dark scoreboard. Reduced motion lights it at once",
+      "identityFit": "A gym scoreboard for a law that changed school sports",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "stop",
+      "type": "html-in-canvas-3d-buttons",
+      "teaches": "That both sides of the ERA fight campaigned with slogans people wore",
+      "studentAction": "Tilts the two buttons with the pointer and presses Turn the buttons over",
+      "feedback": "An ERA Yes button and a red octagon STOP ERA button are drawn in 3D from live HTML and turn over together",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML drawn as flat buttons. Reduced motion holds them still",
+      "identityFit": "The same celluloid buttons as the 59 cent button, now for both sides",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "stop",
+      "type": "argument-sort",
+      "teaches": "The arguments ERA supporters and STOP ERA made in the 1970s",
+      "studentAction": "Assigns each of eight arguments to ERA supporters or STOP ERA",
+      "feedback": "Correct cards explain the argument; wrong cards ask the student to think again without giving the answer; a tally counts correct sorts",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "White cards on the instrument desk with plum and rust edges",
+      "status": "implemented"
+    }
+  ]
+}
