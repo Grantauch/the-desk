@@ -209,6 +209,42 @@ footer li{margin-bottom:4px}
   .tv{padding:14px 14px 44px;border-radius:20px}
   .tv .bezel{padding:9px}
 }
+
+/* glass: sheets drawn through WebGL with HTML in canvas */
+.glass{position:relative}
+.seg{overflow-x:clip}
+.glass .ghost{visibility:hidden}
+.glass-c{position:absolute;display:block;pointer-events:none;z-index:1}
+.slipbox{margin:18px 0 8px;max-width:440px}
+.slip{background:#f4ead4;color:#2a1d10;padding:14px 18px 12px;border-radius:3px;font:400 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:grid;gap:4px}
+.slip b{font:800 clamp(1.5rem,5vw,2.1rem)/1.05 var(--head);letter-spacing:.01em;text-transform:none}
+.slip em{font:700 1.05rem/1 var(--mono);font-style:normal;color:#a8471b}
+.glass.flat .slip{box-shadow:0 8px 18px rgba(0,0,0,.45);transform:rotate(-1.2deg)}
+.xerox{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.xglass{background:linear-gradient(180deg,#30363a,#1d2225);border:1px solid #4b5458;border-radius:10px;padding:34px 30px;box-shadow:inset 0 0 0 6px #262c2f,inset 0 0 40px rgba(121,201,160,.12)}
+.xsheet{background:#fbfaf6;color:#111;padding:30px 22px;text-align:center;font:400 .8rem/1.35 'Courier New',var(--mono);display:grid;gap:10px;aspect-ratio:8.5/11;align-content:center}
+.xsheet p{margin:0}
+.xstamp{font-weight:700;letter-spacing:.12em;font-size:.78rem;border:2px solid #111;padding:3px 6px;justify-self:center}
+.xt{font-weight:700;font-size:1.02rem;letter-spacing:.04em}
+.xy{font-weight:700;font-size:.95rem}
+.xs{font-style:italic}
+.xv{letter-spacing:.08em}
+.glass.flat .xsheet{box-shadow:0 2px 0 #ccc,0 10px 24px rgba(0,0,0,.5)}
+.opwrap{max-width:720px;margin:6px auto 0}
+.opsheet{background:#f4eee0;color:#1a1713;padding:36px clamp(18px,5vw,54px) 40px;font:400 1rem/1.62 Georgia,'Literata',serif;border-radius:2px}
+.opsheet p{margin:0 0 12px;text-align:justify;hyphens:auto}
+.oph{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:400 .74rem/1.3 Georgia,serif;letter-spacing:.08em;border-bottom:1px solid #1a1713;padding-bottom:6px;text-align:left!important}
+.opc{text-align:center!important;font-variant:small-caps;letter-spacing:.1em;margin-top:6px!important}
+.ops{text-align:center!important;letter-spacing:.6em}
+.glass.flat .opsheet{box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.wallwrap{margin:8px 0 0}
+.granite{display:grid;grid-template-columns:1fr 1fr;background:#0a0a0b;color:#c9c9c9;font:500 clamp(.6rem,1.5vw,.86rem)/1.9 'Optima','Jost','Candara',var(--head);letter-spacing:.14em;text-transform:uppercase;min-height:300px}
+.gw{padding:26px clamp(12px,3vw,34px);display:flex;flex-direction:column;gap:10px}
+.gw:first-child{justify-content:flex-end;text-align:right}
+.gw p{margin:0}
+.gy{font-size:1.5em;letter-spacing:.2em}
+.glass.flat .granite{background:linear-gradient(100deg,#0b0b0c,#18191b 48%,#060607 50%,#141517)}
+@media (max-width:760px){.xerox{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -350,6 +386,25 @@ footer li{margin-bottom:4px}
    <p class="how">Read what each official said in public. Then guess what the same government was saying in private, and open the file.</p>
    <div class="pp" id="pp"></div>
   </div>
+  <div class="desk">
+   <p class="lab">Instrument · The copy machine</p>
+   <div class="xerox">
+    <div class="xglass"><div class="xsheet" id="xsheet">
+     <p class="xstamp">TOP SECRET – SENSITIVE</p>
+     <p class="xt">UNITED STATES – VIETNAM RELATIONS</p>
+     <p class="xy">1945 – 1967</p>
+     <p class="xs">A Study Prepared by the Department of Defense</p>
+     <p class="xv" id="xvol">Volume 1 of 47</p>
+     <p class="xstamp">TOP SECRET – SENSITIVE</p>
+    </div></div>
+    <div>
+     <p class="how">The secret study filled 47 volumes, about 7,000 pages. In October 1969 Daniel Ellsberg and his friend Anthony Russo began copying it at night on a Xerox machine in a small Los Angeles office. Run the volumes through yourself.</p>
+     <button type="button" class="key" id="xgo">Copy this volume</button>
+     <p class="readout" id="xout" aria-live="polite">0 of 47 volumes copied.</p>
+     <p class="tvnote">The cover is reset in type from the declassified study.</p>
+    </div>
+   </div>
+  </div>
   <div class="qbox"><h4>Note to the newsroom</h4>
    <div class="q"><label for="q-gap-1">Pick one public and private pair. Can a government ever have a good reason to say one thing in public and another in private during a war? What happens to a democracy when voters find out?</label><textarea id="q-gap-1" rows="6" data-q="Pick one public and private pair. Can a government ever have a good reason to say one thing in public and another in private during a war? What happens to a democracy when voters find out?"></textarea><small>About 120 to 150 words.</small></div>
   </div>
@@ -382,6 +437,7 @@ footer li{margin-bottom:4px}
       <span class="capsule" id="lnum" aria-live="polite">–</span>
      </div>
      <p class="readout" id="lout" aria-live="polite"></p>
+     <div class="slipbox"><div class="slip" id="slip"><span>Selective Service System · December 1, 1969</span><b id="slipDate">January 1</b><span>Draft number <em id="slipNo">305</em></span></div></div>
      <div class="keys" role="group" aria-label="Calendar view" style="margin-top:16px">
       <button type="button" class="key" id="lavg" aria-pressed="false">Show each month's average number</button>
      </div>
@@ -489,6 +545,20 @@ footer li{margin-bottom:4px}
     <p>Hundreds of colleges shut down in a national student strike. A Gallup poll taken after Kent State found that more Americans blamed the students than the Guard.</p>
    </div>
   </div>
+  <div class="desk">
+   <p class="lab">Document · The opinion of the Court</p>
+   <p class="how">Three passages from Justice Fortas's opinion for the Court, reset in type. Move across the page to rake the light over the pressed letters.</p>
+   <div class="opwrap"><div class="opsheet" id="opsheet">
+    <p class="oph"><span>TINKER v. DES MOINES SCHOOL DIST.</span><span>393 U.S. 503 (1969)</span></p>
+    <p class="opc">Opinion of the Court</p>
+    <p>MR. JUSTICE FORTAS delivered the opinion of the Court.</p>
+    <p>Petitioner John F. Tinker, 15 years old, and petitioner Christopher Eckhardt, 16 years old, attended high schools in Des Moines, Iowa. Petitioner Mary Beth Tinker, John's sister, was a 13-year-old student in junior high school.</p>
+    <p class="ops">* * *</p>
+    <p>First Amendment rights, applied in light of the special characteristics of the school environment, are available to teachers and students. It can hardly be argued that either students or teachers shed their constitutional rights to freedom of speech or expression at the schoolhouse gate.</p>
+    <p class="ops">* * *</p>
+    <p>But, in our system, undifferentiated fear or apprehension of disturbance is not enough to overcome the right to freedom of expression.</p>
+   </div></div>
+  </div>
   <div class="qbox"><h4>Note to the newsroom</h4>
    <div class="q"><label for="q-campus-1">Tinker protected a silent armband. Kent State began with a protest that burned a building. Where should the line between protected protest and unprotected action fall? Use the Tinker rule and one fact from Kent State or Jackson State.</label><textarea id="q-campus-1" rows="6" data-q="Tinker protected a silent armband. Kent State began with a protest that burned a building. Where should the line between protected protest and unprotected action fall? Use the Tinker rule and one fact from Kent State or Jackson State."></textarea><small>About 120 to 150 words.</small></div>
   </div>
@@ -535,6 +605,14 @@ footer li{margin-bottom:4px}
     <p>About 58,000 Americans died in the war, 2,657 of them from Michigan. Estimates of Vietnamese dead, soldiers and civilians on both sides, run from about 2 to 3 million. In 1982 the country dedicated the Vietnam Veterans Memorial in Washington, designed by Maya Lin, a 21 year old architecture student. It is a black granite wall with every American name carved in the order the soldiers died. Visitors see their own faces reflected behind the names.</p>
     <figure class="plate sm" style="--t:-.5deg;margin-top:20px"><img src="/storyhub/ush9/living-room-war/assets/the-wall.webp" width="975" height="1300" alt="Visitors walk along the polished black granite wall of the Vietnam Veterans Memorial, the names reflecting the trees and sky." loading="lazy"><figcaption>The Vietnam Veterans Memorial, Washington, D.C.<small>National Park Service, National Archives 406-NSB-046</small></figcaption></figure>
    </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Memorial · Where the two walls meet</p>
+   <p class="how">The names begin at the top of the east wall in 1959 and end at the bottom of the west wall in 1975, so the first and last names meet here at the center. These are the words carved beside them. Move across the granite and watch your own reflection pass behind the words, the way Maya Lin designed it.</p>
+   <div class="wallwrap"><div class="granite" id="granite">
+    <div class="gw"><p>Our nation honors the courage, sacrifice and devotion to duty and country of its Vietnam veterans. This memorial was built with private contributions from the American people. November 11, 1982</p><p class="gy">1975</p></div>
+    <div class="gw"><p class="gy">1959</p><p>In honor of the men and women of the armed forces of the United States who served in the Vietnam War. The names of those who gave their lives and of those who remain missing are inscribed in the order they were taken from us.</p></div>
+   </div></div>
   </div>
   <div class="qbox"><h4>Note to the newsroom</h4>
    <div class="q"><label for="q-finished-1">Ford said the war was "finished as far as America is concerned." Was it? Name one way the war kept shaping American life after 1975, using something from this lesson.</label><textarea id="q-finished-1" rows="5" data-q="Ford said the war was &quot;finished as far as America is concerned.&quot; Was it? Name one way the war kept shaping American life after 1975, using something from this lesson."></textarea><small>About 100 to 150 words.</small></div>
@@ -774,6 +852,225 @@ function startLive(tv,screen,feed,api){
   }
 }
 
+/* ---------------------------------------------------------------- glass
+   Glass draws an ordinary HTML sheet through WebGL on a bendable plane (HTML in canvas), so the
+   sheet can roll, fold, tilt and catch light in 3D while it stays real, selectable text in the page.
+   A hidden twin keeps the sheet's space so the layout never jumps. Where the browser has no HTML in
+   canvas, or #flat is in the address, the sheet simply stays plain HTML with a CSS finish (.glass.flat).
+   Each effect supplies bend(uv), which places a point of the sheet in 3D (pixels, y down, z toward
+   you), and shade(), which colours it. A surface only starts when it nears the screen and only
+   redraws while something moves. */
+var GL_VS='#version 300 es\nprecision highp float;\nin vec2 aP;\nuniform vec2 uRes,uCan,uPtr;uniform float uTime,uT1,uT2,uT3,uMotion;\nout vec2 vUv;out vec3 vN,vP;\n'+
+  'vec3 tilt(vec3 p,vec2 a){float c=cos(a.x),s=sin(a.x);p=vec3(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);c=cos(a.y);s=sin(a.y);return vec3(p.x,c*p.y-s*p.z,s*p.y+c*p.z);}\n';
+var GL_VS_MAIN='void main(){vUv=aP;vec3 p=bend(aP);vec3 a=bend(aP+vec2(0.0015,0.0)),b=bend(aP+vec2(0.0,0.0015));vN=normalize(cross(a-p,b-p));vP=p;'+
+  'float D=max(uCan.x,uCan.y)*1.6;float w=max(0.05,(D-p.z)/D);gl_Position=vec4(p.x*2.0/uCan.x,-p.y*2.0/uCan.y,-p.z/(D*4.0)*w,w);}';
+var GL_FS='#version 300 es\nprecision highp float;\nin vec2 vUv;in vec3 vN,vP;\nuniform sampler2D uT;uniform vec2 uRes,uCan,uPtr,uTex;uniform float uTime,uT1,uT2,uT3,uMotion,uReady;\nout vec4 o;\n'+
+  'float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}\n'+
+  'float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}\n'+
+  'float lum(vec3 c){return dot(c,vec3(0.299,0.587,0.114));}\n'+
+  'vec4 tex(vec2 uv){return uReady>0.5?texture(uT,uv):vec4(0.5,0.5,0.5,1.0);}\n';
+var GL_FS_MAIN='void main(){o=shade();}';
+
+function Glass(sheet,o){
+  var stage=sheet.parentNode,api={live:false,t1:o.t1||0,t2:o.t2||0,t3:o.t3||0,kick:function(){},changed:function(){},to:function(k,v){api[k]=v}};
+  stage.classList.add('glass','flat');
+  if(!HIC)return api;
+  var go=function(){go=null;begin()};
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&go){io.disconnect();go()}},{rootMargin:'900px 0px'});io.observe(stage)}
+  else go();
+  return api;
+
+  function begin(){
+    var canvas=document.createElement('canvas');canvas.className='glass-c';
+    canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+    var gl=canvas.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:true,depth:true});
+    if(!gl)return;
+    var ghost=sheet.cloneNode(true);
+    function scrub(n){n.removeAttribute('id');n.removeAttribute('aria-live');$$('[id]',n).forEach(function(x){x.removeAttribute('id')})}
+    scrub(ghost);ghost.setAttribute('aria-hidden','true');ghost.classList.add('ghost');
+    sheet.setAttribute('drawable','');stage.insertBefore(ghost,sheet);stage.appendChild(canvas);canvas.appendChild(sheet);
+    stage.classList.remove('flat');stage.classList.add('live');
+    function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+    var P,U={};
+    try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,GL_VS+o.bend+'\n'+GL_VS_MAIN));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,GL_FS+o.shade+'\n'+GL_FS_MAIN));
+      gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}
+    catch(e){console.warn('[glass '+o.name+']',e);undo();return}
+    ['uT','uRes','uCan','uPtr','uTex','uTime','uT1','uT2','uT3','uMotion','uReady'].forEach(function(k){U[k]=gl.getUniformLocation(P,k)});
+    /* the plane: a grid of points from 0 to 1 */
+    var nx=o.grid?o.grid[0]:48,ny=o.grid?o.grid[1]:24,pts=[],idx=[];
+    for(var j=0;j<=ny;j++)for(var i=0;i<=nx;i++)pts.push(i/nx,j/ny);
+    for(j=0;j<ny;j++)for(i=0;i<nx;i++){var a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;idx.push(a,c,b,b,c,d)}
+    var vao=gl.createVertexArray();gl.bindVertexArray(vao);
+    var vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(pts),gl.STATIC_DRAW);
+    var loc=gl.getAttribLocation(P,'aP');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+    var ib=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(idx),gl.STATIC_DRAW);
+    gl.bindVertexArray(null);
+    var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+    var padX=o.pad?o.pad[0]:40,padY=o.pad?o.pad[1]:40,W=1,H=1,dpr=1,size=[0,0],TW=1,TH=1,ready=false,dirty=true,paints=0,err=null,cfg=null,mip=true;
+    var ptr=[0,0],aim=[0,0],tw={},visible=false,raf=0,t0=performance.now(),last=0;
+    function layout(){
+      var r=ghost.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);dpr=Math.min(1.75,window.devicePixelRatio||1);
+      canvas.style.left=(-padX)+'px';canvas.style.top=(-padY)+'px';canvas.style.width=(W+2*padX)+'px';canvas.style.height=(H+2*padY)+'px';
+      canvas.width=Math.ceil((W+2*padX)*dpr);canvas.height=Math.ceil((H+2*padY)*dpr);
+      sheet.style.width=W+'px';dirty=true;kick();
+    }
+    function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size=[w,h]}
+    function upload(){
+      gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+      try{
+        if(typeof gl.texElementSubImage2D==='function'){
+          var done=false;TW=Math.ceil(W*dpr);TH=Math.ceil(H*dpr);
+          if(cfg!==false){alloc(TW,TH);try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet,{width:TW,height:TH});done=gl.getError()===gl.NO_ERROR;if(cfg===null)cfg=done}catch(e){if(e instanceof TypeError)cfg=false;else throw e}}
+          if(!done){var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:TW,height:TH};TW=Math.max(1,Math.ceil(s.width));TH=Math.max(1,Math.ceil(s.height));alloc(TW,TH);gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+        }else{
+          try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet)}catch(e){if(e instanceof TypeError)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);else throw e}
+          TW=Math.ceil(W*dpr);TH=Math.ceil(H*dpr);size=[-1,-1];
+        }
+        if(mip){try{gl.generateMipmap(gl.TEXTURE_2D)}catch(e){mip=false;gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR)}}
+        ready=true;dirty=false;
+      }catch(e){err=String(e)}
+    }
+    function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+    api.to=function(k,v,ms){if(reduce||!ms){delete tw[k];api[k]=v;kick();return}tw[k]={a:api[k],b:v,s:performance.now(),d:ms};kick()};
+    function step(now){
+      var moving=false;
+      for(var k in tw){var t=tw[k],x=Math.min(1,(now-t.s)/t.d);api[k]=t.a+(t.b-t.a)*ease(x);if(x>=1)delete tw[k];else moving=true}
+      var dt=Math.min(.05,(now-(last||now))/1000);last=now;
+      for(var i=0;i<2;i++){var d=aim[i]-ptr[i];ptr[i]+=d*Math.min(1,dt*6);if(Math.abs(d)>.002)moving=true}
+      return moving;
+    }
+    function draw(now){
+      if(dirty)upload();
+      gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+      gl.enable(gl.DEPTH_TEST);gl.useProgram(P);gl.bindVertexArray(vao);
+      gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+      gl.uniform2f(U.uRes,W,H);gl.uniform2f(U.uCan,W+2*padX,H+2*padY);gl.uniform2f(U.uPtr,ptr[0],ptr[1]);gl.uniform2f(U.uTex,TW,TH);
+      gl.uniform1f(U.uTime,(now-t0)/1000);gl.uniform1f(U.uT1,api.t1);gl.uniform1f(U.uT2,api.t2);gl.uniform1f(U.uT3,api.t3);
+      gl.uniform1f(U.uMotion,reduce?0:1);gl.uniform1f(U.uReady,ready?1:0);
+      gl.drawElements(gl.TRIANGLES,idx.length,gl.UNSIGNED_SHORT,0);
+    }
+    canvas.addEventListener('paint',function(ev){paints++;if(!ev||!ev.changedElements||ev.changedElements.length||!ready)dirty=true;draw(performance.now())});
+    function loop(now){raf=0;if(!canvas.isConnected)return;var m=step(now);try{canvas.requestPaint()}catch(e){}if(visible&&(m||(o.idle&&!reduce)))raf=requestAnimationFrame(loop)}
+    function kick(){if(!raf)raf=requestAnimationFrame(loop)}
+    api.kick=kick;
+    api.changed=function(){ghost.innerHTML=sheet.innerHTML;$$('[id]',ghost).forEach(function(x){x.removeAttribute('id')});$$('[aria-live]',ghost).forEach(function(x){x.removeAttribute('aria-live')});dirty=true;kick()};
+    if(o.follow!==false&&!reduce){
+      stage.addEventListener('pointermove',function(e){var r=ghost.getBoundingClientRect();aim=[Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width)*2-1)),Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height)*2-1))];kick()});
+      stage.addEventListener('pointerleave',function(){aim=[0,0];kick()});
+    }
+    new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)kick()}).observe(stage);
+    if('ResizeObserver' in window){var lh=0,lw=0;new ResizeObserver(function(){var r=ghost.getBoundingClientRect();if(Math.abs(r.height-lh)>.5||Math.abs(r.width-lw)>.5){lh=r.height;lw=r.width;layout()}}).observe(ghost)}
+    else addEventListener('resize',layout);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){dirty=true;layout()});
+    layout();api.live=true;
+    setTimeout(function(){if(!paints||!ready){console.warn('[glass '+o.name+'] HTML in canvas did not paint',err);undo()}},3500);
+    function undo(){
+      api.live=false;api.kick=function(){};api.changed=function(){};
+      sheet.style.width='';sheet.removeAttribute('drawable');
+      if(ghost.parentNode)ghost.parentNode.replaceChild(sheet,ghost);else stage.appendChild(sheet);
+      if(canvas.parentNode)canvas.parentNode.removeChild(canvas);
+      stage.classList.remove('live');stage.classList.add('flat');
+    }
+  }
+}
+
+/* ---------------------------------------------------------------- four more sheets of glass */
+var FX={};
+/* the capsule slip: a paper slip unrolls out of the capsule each time you pick a birthday */
+FX.slip=Glass($('#slip'),{name:'slip',t1:1,grid:[140,6],pad:[60,70],
+  bend:'vec3 bend(vec2 uv){float W=uRes.x,H=uRes.y,x=uv.x*W,b=uT1*W,R=H*0.17;vec3 p;'+
+    'if(x<=b)p=vec3(x,uv.y*H,0.0);else{float a=(x-b)/R;float r=max(R*0.3,R-a*R*0.03);p=vec3(b+r*sin(a),uv.y*H,R-r*cos(a));}'+
+    'p.xy-=vec2(W,H)*0.5;p.z+=sin(uv.x*3.14159)*5.0*uT1+cos(uv.y*3.14159-1.57)*2.0;'+
+    'return tilt(p,vec2(uPtr.x*0.28,0.34+uPtr.y*0.14));}',
+  shade:'vec4 shade(){vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;vec3 L=normalize(vec3(-0.35+uPtr.x*0.6,-0.6,0.75));'+
+    'float d=0.58+0.48*max(dot(n,L),0.0);vec3 c=gl_FrontFacing?tex(vUv).rgb:vec3(0.84,0.8,0.7);'+
+    'c*=0.95+0.06*noise(vUv*uRes*0.3)+0.03*noise(vUv*uRes*1.7);'+
+    'float sp=pow(max(dot(reflect(-L,n),vec3(0,0,1)),0.0),30.0)*0.14;return vec4(c*d+sp,1.0);}'});
+
+/* the copy machine: a light bar scans the cover and leaves a toner copy behind it */
+FX.copy=Glass($('#xsheet'),{name:'copier',grid:[24,32],pad:[50,60],
+  bend:'vec3 bend(vec2 uv){vec3 p=vec3((uv-0.5)*uRes,0.0);p.z+=sin(uv.x*3.14159)*sin(uv.y*3.14159)*3.0;p*=0.9;return tilt(p,vec2(uPtr.x*0.2,0.26+uPtr.y*0.08));}',
+  shade:'vec4 shade(){vec2 uv=vUv;vec3 org=tex(uv).rgb;float l=lum(org);'+
+    'float g=noise(uv*uRes*0.8)*0.6+hash(floor(uv*uRes))*0.4;float ink=smoothstep(0.66,0.36,l+(g-0.5)*0.22);'+
+    'vec3 cp=mix(vec3(0.94,0.94,0.91),vec3(0.06),ink);cp-=step(0.9965,hash(floor(uv*uRes*0.5)+3.0))*0.55;'+
+    'cp*=1.0-0.12*smoothstep(0.7,1.0,abs(uv.x*2.0-1.0))-0.08*smoothstep(0.8,1.0,abs(uv.y*2.0-1.0));'+
+    'float done=step(uv.y,uT1)*uT3;vec3 c=mix(org,cp,done);'+
+    'float dd=uv.y-uT1;float bar=uT2*(exp(-dd*dd*2600.0)*1.5+exp(-abs(dd)*30.0)*0.12);'+
+    'c+=vec3(0.7,1.0,0.82)*bar;vec3 n=normalize(vN);float s=0.82+0.22*max(dot(n,normalize(vec3(0.2,-0.5,0.85))),0.0);'+
+    'return vec4(c*s,1.0);}'});
+
+/* the opinion of the Court: the page turns down into place as you scroll, and the light rakes across the pressed type */
+FX.op=Glass($('#opsheet'),{name:'opinion',grid:[56,40],pad:[40,90],
+  bend:'vec3 bend(vec2 uv){float W=uRes.x,H=uRes.y,ang=(1.0-uT1)*1.75,t0=0.55*ang,k=max(0.45*ang/W,1e-5),x=uv.x*W;'+
+    'vec3 p=vec3((sin(t0+k*x)-sin(t0))/k,uv.y*H,(cos(t0)-cos(t0+k*x))/k);p.xy-=vec2(W,H)*0.5;'+
+    'p.z+=sin(uv.y*3.14159)*4.0;return tilt(p,vec2(uPtr.x*0.1,uPtr.y*0.07));}',
+  shade:'vec4 shade(){vec2 e=1.0/uTex;float h0=lum(tex(vUv).rgb);'+
+    'float hx=lum(tex(vUv+vec2(e.x,0.0)).rgb)-lum(tex(vUv-vec2(e.x,0.0)).rgb),hy=lum(tex(vUv+vec2(0.0,e.y)).rgb)-lum(tex(vUv-vec2(0.0,e.y)).rgb);'+
+    'vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;vec3 bn=normalize(n+vec3(hx,hy,0.0)*1.8);'+
+    'vec3 L=normalize(vec3(-0.7-uPtr.x*0.9,-0.55-uPtr.y*0.7,0.42));float rake=0.66+0.42*max(dot(bn,L),0.0);'+
+    'vec3 paper=vec3(0.95,0.92,0.84)*(0.95+0.05*noise(vUv*uRes*0.2))*(0.97+0.04*noise(vUv*uRes*1.9));'+
+    'vec3 c=mix(vec3(0.09,0.08,0.07),paper,smoothstep(0.08,0.92,h0));'+
+    'if(!gl_FrontFacing)c=paper*0.86-(1.0-lum(tex(vec2(1.0-vUv.x,vUv.y)).rgb))*0.06;'+
+    'c*=rake;c*=1.0-0.12*pow(length(vUv-0.5)*1.3,3.0);return vec4(c,1.0);}'});
+(function(){
+  var st=$('#opsheet').parentNode;if(reduce){FX.op.t1=1;return}FX.op.t1=0;
+  function on(){var r=st.getBoundingClientRect(),v=innerHeight||800,p=Math.max(0,Math.min(1,(v*0.92-r.top)/(v*0.5)));if(Math.abs(p-FX.op.t1)>.001){FX.op.t1=p;FX.op.kick()}}
+  addEventListener('scroll',on,{passive:true});on();
+})();
+
+/* the Wall: two wings of polished black granite meet at an angle, and your reflection passes behind the words */
+FX.wall=Glass($('#granite'),{name:'wall',grid:[80,8],pad:[30,110],idle:true,
+  bend:'vec3 bend(vec2 uv){float W=uRes.x,H=uRes.y,s=uv.x-0.5,th=0.478;'+
+    'vec3 p=vec3(s*W*cos(th),(uv.y-0.5)*H,-abs(s)*W*sin(th)+W*0.12);return tilt(p,vec2(uPtr.x*0.16,-0.05+uPtr.y*0.06));}',
+  shade:'vec4 shade(){vec3 n=normalize(vN);vec3 V=normalize(vec3(0.0,0.0,1.0));vec3 R=reflect(-V,n);'+
+    'vec2 e=1.0/uTex;float t=lum(tex(vUv).rgb),tx=lum(tex(vUv+vec2(e.x,0.0)).rgb)-lum(tex(vUv-vec2(e.x,0.0)).rgb),ty=lum(tex(vUv+vec2(0.0,e.y)).rgb)-lum(tex(vUv-vec2(0.0,e.y)).rgb);'+
+    /* the reflected world: sky, a band of trees, the Mall */
+    'float y=vUv.y+R.y*0.25;float drift=uTime*0.012*uMotion;'+
+    'vec3 sky=mix(vec3(0.62,0.7,0.78),vec3(0.36,0.44,0.52),smoothstep(0.0,0.45,y));'+
+    'sky=mix(sky,vec3(0.82,0.85,0.88),smoothstep(0.55,0.8,noise(vec2(vUv.x*3.0+R.x*2.0+drift,y*4.0)))*0.5*(1.0-smoothstep(0.3,0.5,y)));'+
+    'float tree=smoothstep(0.38,0.46,y+0.06*noise(vec2(vUv.x*14.0+R.x*6.0,2.0)));vec3 env=mix(sky,vec3(0.12,0.17,0.11),tree);env=mix(env,vec3(0.2,0.22,0.2),smoothstep(0.7,0.78,y));'+
+    /* you: a dark figure standing in the reflection, moving with the pointer */
+    'vec2 me=vec2(0.5+uPtr.x*0.42,0.62);vec2 d=(vUv-me)*vec2(uRes.x/uRes.y,1.0);'+
+    'float head=smoothstep(0.075,0.06,length(d-vec2(0.0,-0.2)));float body=smoothstep(0.17,0.15,length(d*vec2(1.0,0.55)-vec2(0.0,0.07)))*step(-0.12,d.y);'+
+    'env=mix(env,vec3(0.05,0.05,0.06),max(head,body)*0.85);'+
+    'float fres=0.06+0.2*pow(1.0-max(dot(n,V),0.0),2.0);'+
+    'vec3 stone=vec3(0.025,0.026,0.03)+0.012*noise(vUv*uRes*0.7);vec3 c=stone+env*(0.17+fres);'+
+    /* the cut letters: rough grey stone inside, a lit bevel where the light catches the cut */
+    'vec3 L=normalize(vec3(-0.4-uPtr.x*0.6,-0.7,0.6));float cut=smoothstep(0.25,0.6,t);float bev=dot(normalize(vec3(-tx,-ty,0.35)),L);'+
+    'vec3 letter=vec3(0.5,0.5,0.5)*(0.75+0.25*noise(vUv*uRes*1.3))+max(bev,0.0)*0.18;c=mix(c,letter,cut*0.9);'+
+    'float seam=smoothstep(0.004,0.0,abs(vUv.x-0.5));c=mix(c,vec3(0.0),seam*0.6);'+
+    'float sp=pow(max(dot(reflect(-L,n),V),0.0),40.0)*0.25;return vec4(c+sp,1.0);}'});
+
+/* the slip follows the birthday picker */
+var MONL=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var slipKey='';
+function slipShow(m,d,n){
+  if(slipKey===m+'-'+d)return;slipKey=m+'-'+d;
+  $('#slipDate').textContent=MONL[m]+' '+d;$('#slipNo').textContent=('00'+n).slice(-3);
+  FX.slip.changed();if(FX.slip.live&&!reduce){FX.slip.t1=0.04;FX.slip.to('t1',1,1300)}
+}
+
+/* the copy machine counts the volumes */
+(function(){
+  var n=0,busy=false,btn=$('#xgo'),out=$('#xout');
+  btn.addEventListener('click',function(){
+    if(busy)return;
+    if(n>=47){n=0;$('#xvol').textContent='Volume 1 of 47';FX.copy.changed();btn.textContent='Copy this volume';out.textContent='0 of 47 volumes copied.';return}
+    busy=true;var f=FX.copy;
+    function finish(){
+      n++;
+      out.innerHTML=n<47?'<b>'+n+' of 47 volumes copied.</b> About '+fmt(n*7000/47)+' of 7,000 pages.':'<b>All 47 volumes, about 7,000 pages.</b> It took Ellsberg and Russo months of nights. In 1971 Ellsberg gave a copy to the New York Times, which began printing on June 13.';
+      if(n<47){$('#xvol').textContent='Volume '+(n+1)+' of 47';}else btn.textContent='Start over';
+      busy=false;
+    }
+    if(!f.live||reduce){finish();f.changed();return}
+    f.t1=0;f.t3=1;f.to('t2',1,180);f.to('t1',1,1700);
+    setTimeout(function(){f.to('t2',0,250);finish();setTimeout(function(){f.to('t3',0,600);setTimeout(function(){f.changed()},620)},1100)},1750);
+  });
+})();
+
 /* hero set: cycles through five bulletins */
 var hero=makeTV($('#heroTv'));
 (function(){
@@ -898,6 +1195,7 @@ function drawL(){
   var msg='<b>'+MON[m]+' '+d+': number '+n+'.</b> ';
   msg+=n<=195?'In 1970 the draft reached number 195. You would have been called for a physical and, if you passed and had no deferment, inducted into the Army.':'In 1970 the draft stopped at number 195. You would almost certainly not have been drafted that year.';
   $('#lout').innerHTML=msg;
+  slipShow(m,d,n);
 }
 lm.addEventListener('change',function(){fillDays();drawL()});ld.addEventListener('change',drawL);
 lm.value=8;fillDays();ld.value=14;buildCal();drawL();
