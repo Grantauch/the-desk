@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LONESUPER",
+  "title": "the lone superpower",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a situation room after midnight: a lit globe, map sheets under pins, amber console screens, and one question asked six times"
+    ],
+    "paletteIntent": "deep navy for the room, pale map paper for reading, United Nations blue for peacekeeping and alliances, amber for war and for controls, red for attacks and for decisions not made, phosphor green on the radar plates",
+    "typographyIntent": "a heavy grotesque for headlines like a briefing slide, a newspaper serif for the story, and a typewriter mono for labels, datelines and the memo",
+    "textureLanguage": [
+      "a faint latitude and longitude grid on the page",
+      "fold lines on the map sheets",
+      "scan lines and phosphor bloom on the consoles"
+    ],
+    "shapeLanguage": "map sheets with sheet numbers, pinned prints, dark consoles with an indicator strip, round radar plates for part numbers",
+    "motionGrammar": [
+      "the globe turns to the place being discussed",
+      "console screens refresh with a sweep",
+      "a map sheet peels to the next",
+      "clouds drift under the bombsight",
+      "the radar plates sweep as the page scrolls",
+      "the memo types itself and is stamped"
+    ],
+    "interactionSignature": [
+      "turn the globe",
+      "read the budget monitor",
+      "call the roll",
+      "check the bill",
+      "look through the bomb camera",
+      "watch the mission grow",
+      "count the days",
+      "climb the ladder",
+      "lay down the maps",
+      "choose an altitude",
+      "read the incident log",
+      "file the memo"
+    ],
+    "densityRhythm": "Eleven numbered parts alternating map-paper reading sheets with dark instruments, nine written reports, fifteen key terms and a closing memo.",
+    "archivalBehavior": "Every picture carries a dateline caption and its archive; contact sheet strips and film stills are labeled as such; every chart names its source; the Rwanda grid is deliberately plain.",
+    "endingLanguage": "The student rates six decisions, files a memo and defends a rule for when a superpower should act."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "CIA map sheets of the 1990s, United Nations blue, amber plasma displays and infrared targeting film",
+    "edgeTreatment": "Ruled top edges and sheet numbers on map paper, pinned photograph corners, indicator strips on consoles",
+    "controlLanguage": "Amber keys on navy consoles, UN blue links, round radar plates for part numbers",
+    "spacingLanguage": "Each part is a numbered sheet with a dateline above a headline and lens chips for advantage, disadvantage and new challenge",
+    "transitionLanguage": "Natural scrolling, with shader transitions inside instruments and a scroll-linked radar sweep on the part plates"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LONESUPER",
+  "course": "USH9",
+  "lessonCode": "LONESUPER",
+  "title": "the lone superpower",
+  "audience": "students",
+  "narrativeQuestion": "When the Cold War ended the United States was the only superpower left. From the Gulf War to Kosovo, how did it use that power, what did being alone at the top gain and cost, and what new dangers appeared?",
+  "standards": [
+    "MI USHG 9.2.1 United States in the Post-Cold War World: explain the role of the United States as a superpower in the post-Cold War world, including advantages, disadvantages, and new challenges"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "The Lone Superpower",
+      "claim": "From 1989 to 2001 American forces were sent to the Persian Gulf, Somalia, Haiti, Bosnia and Kosovo, and not to Rwanda.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "alone",
+      "title": "The last one standing",
+      "claim": "With the Soviet Union gone the United States had no rival, cut its defense spending as a share of the economy, and had to decide what its power was for.",
+      "namedPeople": [
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "line",
+      "title": "A line in the sand",
+      "claim": "After Iraq invaded Kuwait in August 1990 the United States built a coalition, won a UN deadline, and Congress voted narrowly for war, with most of Michigan's delegation voting no.",
+      "namedPeople": [
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Saddam Hussein",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Norman Schwarzkopf",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "John Dingell",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Dale Kildee",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Carl Levin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Donald Riegle",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "storm",
+      "title": "One hundred hours",
+      "claim": "The coalition freed Kuwait in six weeks of bombing and a hundred hours of ground war, allies paid most of the bill, television showed a war of precise bombs, and Saddam Hussein stayed in power.",
+      "namedPeople": [
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Colin Powell",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Saddam Hussein",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "V01"
+      ],
+      "interactionIds": [
+        "I04",
+        "I05"
+      ]
+    },
+    {
+      "id": "dearborn",
+      "title": "The war comes home to Dearborn",
+      "claim": "Iraqi refugees admitted after the failed 1991 uprisings joined a century-old Arab American community in Dearborn and Detroit.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A16"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "somalia",
+      "title": "Feed the hungry, then what?",
+      "claim": "A mission to guard food in Somalia grew into a hunt for a warlord, eighteen Americans died in Mogadishu in October 1993, and the troops left.",
+      "namedPeople": [
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A19"
+        },
+        {
+          "name": "Colin Powell",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A18"
+        },
+        {
+          "name": "Dick Cheney",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A18"
+        },
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A23"
+        },
+        {
+          "name": "Mohamed Farrah Aidid",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A17",
+        "A18",
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "rwanda",
+      "title": "One hundred days",
+      "claim": "In 1994 the United States and the UN chose not to act while, by the United Nations estimate, more than one million Rwandans were murdered, and President Clinton later said the world bore its share of responsibility.",
+      "namedPeople": [
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A23"
+        },
+        {
+          "name": "Roméo Dallaire",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A22"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "haiti",
+      "title": "Restore democracy",
+      "claim": "The United States used words, sanctions, a UN resolution and the threat of invasion to return Haiti's elected president in 1994 without a battle.",
+      "namedPeople": [
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A23"
+        },
+        {
+          "name": "Jean-Bertrand Aristide",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A23"
+        },
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Sam Nunn",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Colin Powell",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        }
+      ],
+      "visualAnchorIds": [
+        "A23",
+        "A24"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "bosnia",
+      "title": "The road to Dayton",
+      "claim": "After three years of war and the massacre at Srebrenica, NATO bombing and American diplomacy produced the Dayton Accords, and a one-year peacekeeping mission lasted nine.",
+      "namedPeople": [
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A29"
+        },
+        {
+          "name": "Slobodan Milošević",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Richard Holbrooke",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A25",
+        "A26",
+        "A27",
+        "A28",
+        "A29"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "kosovo",
+      "title": "War from 15,000 feet",
+      "claim": "NATO bombed Serbia for 78 days in 1999 without UN approval and without a combat death, flying high enough to protect pilots and too high to always tell a convoy from refugees; Kosovar families were resettled in Detroit.",
+      "namedPeople": [
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A29"
+        },
+        {
+          "name": "Slobodan Milošević",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Carl Levin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Sander Levin",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A30",
+        "A31"
+      ],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "threats",
+      "title": "New kinds of enemies",
+      "claim": "Four attacks from 1993 to 2000 showed that the most powerful military in the world could be hurt by small networks with no country to bomb.",
+      "namedPeople": [
+        {
+          "name": "Bill Clinton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A29"
+        },
+        {
+          "name": "Osama bin Laden",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A32"
+      ],
+      "interactionIds": [
+        "I11"
+      ]
+    },
+    {
+      "id": "verdict",
+      "title": "The world's policeman?",
+      "claim": "Students judge six decisions and argue when a superpower should act.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I12"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The three lenses (advantage, disadvantage, new challenge) come directly from the wording of standard 9.2.1 and are applied to every part.",
+    "Defense spending is OMB Historical Tables national defense outlays as a percentage of GDP by fiscal year.",
+    "Roll call votes are the January 12, 1991 votes on the Authorization for Use of Military Force Against Iraq Resolution: Senate 52 to 47, House 250 to 183. Michigan's 20 members voted 12 to 8 against; party labels and votes follow the Congressional Record.",
+    "Gulf War cost and allied contributions (about 61 billion dollars, about 54 billion from allies) follow Department of Defense and Congressional Research Service figures and are rounded. The 92 percent unguided figure is from GAO/NSIAD-97-134.",
+    "The Safwan film is raw infrared footage shown silent. Its captions describe what is on screen and were written for this lesson; the page says so. The infrared sight over the three other pictures is a visual effect, labeled as one, and is not real sensor footage.",
+    "Department of Defense film stills come from a National Archives series whose catalog records carry a general 'use: possibly restricted' note. The reels used are raw military camera footage without music, narration or outside material, which is a U.S. government work.",
+    "Dearborn: 10,046 Iraqi refugees admitted from Saudi Arabia by the end of 1996 follows the U.S. Committee for Refugees; the school detail follows Education Week, March 18, 1998. No refugee is named or pictured.",
+    "Somalia dates and figures follow the State Department Office of the Historian and the PBS Frontline chronology: 18 Americans killed and 84 wounded on October 3 and 4, 1993.",
+    "Rwanda: the page uses the United Nations estimate of more than one million people murdered and quotes President Clinton's March 25, 1998 Kigali remarks exactly. The day grid has no canvas effect by design.",
+    "Bosnia: the 51 and 49 percent division and the Dayton dates follow State Department histories. The three CIA maps were scaled and aligned so borders match; no map content was changed.",
+    "Kosovo: about 500 civilian deaths in 90 incidents and the April 14, 1999 convoy bombing follow Human Rights Watch, February 2000. The altitude view is drawn on a 1999 CIA map, not a photograph, and the page says so.",
+    "Attack figures follow FBI case histories and the Clinton Library: six killed in 1993, 19 American airmen at Khobar Towers, 224 in the 1998 embassy bombings, 17 sailors on the USS Cole.",
+    "The globe and hero map are drawn from Natural Earth public domain data; country shapes are simplified and the map shows only the places in the lesson.",
+    "Canvas effects are decorative or instructional over the same HTML and change no historical content."
+  ]
+}

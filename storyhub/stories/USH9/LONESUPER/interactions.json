@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LONESUPER",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas globe",
+      "teaches": "Where American forces were sent each year from 1989 to 2001, and where they were not",
+      "studentAction": "Drags a year slider, presses a place to fly there, or drags the globe",
+      "feedback": "The page's own SVG map is wrapped around a WebGL sphere with a light that follows the pointer and a pulse ring on the chosen place; countries recolor by year and a sentence names the year's events and the missions under way",
+      "staticFallback": "Where HTML in canvas is unavailable the same SVG shows as a flat map with the same slider, buttons, colors and sentences; #flat forces this version",
+      "identityFit": "A situation-room globe native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "alone",
+      "type": "html-in-canvas budget monitor",
+      "teaches": "That defense spending fell from 5.6 to 3.0 percent of the economy between 1989 and 2000, the peace dividend",
+      "studentAction": "Presses a year",
+      "feedback": "The bar for that year lights and a sentence gives the value, the change since 1989 and what was happening; the chart is drawn as a phosphor console screen that refreshes with a sweep",
+      "staticFallback": "The same HTML bars and sentence with no screen effect",
+      "identityFit": "A dark instrument console",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "line",
+      "type": "html-in-canvas roll call board",
+      "teaches": "That Congress approved the Gulf War narrowly and that Michigan's delegation voted 12 to 8 against it",
+      "studentAction": "Predicts how Michigan voted, then calls the roll",
+      "feedback": "Twenty tiles turn yes or no one by one, tallies for the Senate and House fill, and a sentence checks the prediction and names who crossed party lines",
+      "staticFallback": "The tiles and tallies are plain HTML and show the result at once under reduced motion",
+      "identityFit": "A vote board on a console screen",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "storm",
+      "type": "html-in-canvas ledger",
+      "teaches": "That allies paid about 54 of the 61 billion dollars the Gulf War cost",
+      "studentAction": "Guesses the share with a slider, then shows the bill",
+      "feedback": "Four bars fill with each group's contribution and a sentence compares the guess to the result",
+      "staticFallback": "Plain HTML bars with values in the labels",
+      "identityFit": "A console ledger",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "storm",
+      "type": "html-in-canvas infrared sight",
+      "teaches": "What a bomb camera shows and what it leaves out",
+      "studentAction": "Moves a round sight across three pictures or switches the whole picture to the bomb camera view",
+      "feedback": "Inside the sight a shader renders the photograph as white-hot infrared with a reticle; text says what can and cannot be seen",
+      "staticFallback": "A button applies a CSS grayscale and contrast filter to the whole picture, with the same text",
+      "identityFit": "The weapon-sight view that defined the war on television",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "somalia",
+      "type": "html-in-canvas mission meter",
+      "teaches": "How the Somalia mission grew from guarding food to hunting a warlord",
+      "studentAction": "Steps through four moments",
+      "feedback": "A needle moves along a scale from guard the food to hunt a warlord and a paragraph gives the date and what changed",
+      "staticFallback": "The needle is plain HTML and the paragraph carries every fact",
+      "identityFit": "A console gauge",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "rwanda",
+      "type": "day grid",
+      "teaches": "How many days passed during the genocide and what outsiders decided on eight of them",
+      "studentAction": "Presses a marked day or steps to the next decision",
+      "feedback": "Days fill in up to the chosen day and a card gives the date and the decision",
+      "staticFallback": "This instrument is plain HTML at every width by design",
+      "identityFit": "One hundred squares with no effects, on purpose",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "haiti",
+      "type": "pressure ladder",
+      "teaches": "That a superpower has tools short of war, and which one worked in Haiti",
+      "studentAction": "Climbs five rungs from words to planes in the air",
+      "feedback": "Each rung lights and a paragraph says what that tool did",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "A ladder of escalating pressure",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "bosnia",
+      "type": "html-in-canvas map peel",
+      "teaches": "How the Dayton line was drawn from the cease-fire line and how peacekeepers divided the country",
+      "studentAction": "Lays down three aligned maps in order",
+      "feedback": "A shader peels one map sheet away to show the next and a paragraph explains what the colors mean",
+      "staticFallback": "The maps cross-fade as stacked images, instantly under reduced motion",
+      "identityFit": "Map sheets on a light table",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "kosovo",
+      "type": "html-in-canvas altimeter",
+      "teaches": "Why bombing from 15,000 feet protected pilots and made it harder to tell who was on the ground",
+      "studentAction": "Drags an altitude slider from 500 to 15,000 feet",
+      "feedback": "The map shrinks and a shader adds haze, drifting cloud and a bombsight; a paragraph says what can be read at that height and what happened on April 14, 1999",
+      "staticFallback": "The DOM scales and blurs the map with CSS; the paragraph is the same",
+      "identityFit": "A view through a bombsight",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "threats",
+      "type": "incident log",
+      "teaches": "That attacks on Americans from 1993 to 2000 came from networks, not armies",
+      "studentAction": "Presses each of four attacks",
+      "feedback": "A paragraph gives the date, the toll, who was responsible and what the United States could do in reply",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "A console incident log",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "verdict",
+      "type": "html-in-canvas memo",
+      "teaches": "That judging when to intervene requires weighing results against costs",
+      "studentAction": "Rates six decisions as right, mixed or wrong, then files a memo",
+      "feedback": "A memo for the president is typed line by line on a 2D canvas and stamped FILED; it is a thinking tool and is not saved",
+      "staticFallback": "The memo appears at once as plain HTML with the stamp",
+      "identityFit": "A typed memorandum",
+      "status": "implemented"
+    }
+  ]
+}

@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lone Superpower | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the United States as the only superpower after the Cold War, 1990 to 2001: the Gulf War, Iraqi refugees in Dearborn, Somalia, Rwanda, Haiti, Bosnia and the Dayton Accords, Kosovo, and the rise of terrorist networks. Michigan standard 9.2.1.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@500;700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1220;--navy2:#0e1626;--navy3:#18243b;--line:#2a3b5c;--dim:#9fb0cc;--bright:#e8eefc;
+  --paper:#eef1ec;--paper2:#e2e7df;--rule:#c3cabf;--ink:#16202f;--soft:#3c4759;
+  --un:#4b92db;--un2:#8fc0f5;--blue:#1b5aa6;--amber:#ffb000;--amberd:#7a5200;--red:#c8102e;--red2:#ff6b81;--green:#8dffb5;
+  --head:'Chivo','Arial Narrow',Arial,sans-serif;--serif:'Newsreader',Georgia,'Times New Roman',serif;--mono:'Space Mono','Courier New',monospace;
+  --w:min(1120px,94vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--navy);color:var(--ink);font:400 1.17rem/1.62 var(--serif);-webkit-font-smoothing:antialiased}
+/* the table under the maps: a faint latitude and longitude grid */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:linear-gradient(rgba(75,146,219,.075) 1px,transparent 1px) 0 0/100% 72px,linear-gradient(90deg,rgba(75,146,219,.075) 1px,transparent 1px) 0 0/72px 100%}
+main{position:relative;z-index:2}
+a{color:var(--blue)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--amber);color:#000;padding:8px 12px;z-index:50}.skip:focus{left:8px}
+.wrap{width:var(--w);margin:0 auto}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.sheet :focus-visible{outline-color:var(--blue)}
+.console :focus-visible{outline-color:var(--amber)}
+.sr{position:absolute;left:-9999px}
+
+/* ---------------- hero: the situation map */
+.hero{color:var(--bright);padding:18px 0 34px;position:relative;overflow:hidden;
+  background:radial-gradient(90% 70% at 72% 38%,#16284a 0%,rgba(11,18,32,0) 70%),var(--navy)}
+.topline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;font:700 .72rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.topline a{color:var(--amber);text-decoration:underline;text-underline-offset:3px}
+.stage{width:var(--w);margin:26px auto 0;display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:26px 44px;align-items:center}
+@media (max-width:979px){.stage{grid-template-columns:minmax(0,1fr)}}
+.kicker{font:700 .76rem/1.3 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(200,16,46,.25)}
+.hero h1{font-family:var(--head);font-weight:900;font-size:clamp(2.1rem,5.6vw,4.3rem);line-height:.92;letter-spacing:-.01em;margin:0;text-transform:uppercase;overflow-wrap:anywhere}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--un2)}
+.hero .sub{font:500 clamp(1.05rem,2vw,1.4rem)/1.3 var(--head);margin:16px 0 0;color:var(--bright)}
+.yearbox{margin:26px 0 0;padding:16px 18px 18px;background:rgba(14,22,38,.86);border:1px solid var(--line);border-radius:8px}
+.yearbox label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:700 .74rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+.yearbox label b{font:900 1.9rem/1 var(--head);letter-spacing:0;color:#fff}
+.yearbox input[type=range],.console input[type=range]{width:100%;accent-color:var(--amber)}
+.scale{display:flex;justify-content:space-between;font:400 .72rem/1 var(--mono);color:var(--dim);margin-top:4px}
+.yearbox output{display:block;font:400 1.02rem/1.5 var(--serif);color:var(--bright);margin-top:12px;min-height:6em}
+.yearbox output b{color:var(--amber);font-weight:600}
+.globe{position:relative;min-width:0}
+.mapsheet{position:relative;background:#0c1830;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.mapsheet svg{display:block;width:100%;height:auto;aspect-ratio:2/1}
+.globe.live .mapsheet{border:0;border-radius:0;background:none;pointer-events:none}
+.globe.live .mapsheet svg{height:100%;aspect-ratio:auto}
+.globe.live .mapsheet{aspect-ratio:1/1;max-height:560px}
+.globe canvas.hic{touch-action:pan-y;cursor:grab;margin:0 auto}
+.globe canvas.hic.drag{cursor:grabbing}
+/* map ink */
+#world .sea{fill:#0c1830}
+#world .land{fill:#31476b;stroke:#4d6692;stroke-width:.18}
+#world .grat{stroke:rgba(143,192,245,.22);stroke-width:.14;fill:none}
+#world .eq{stroke:rgba(143,192,245,.4);stroke-width:.2;fill:none}
+#world .c{fill:#31476b;stroke:none;transition:fill .4s}
+#world .c.on{fill:var(--amber)}
+#world .c.keep{fill:var(--un)}
+#world .c.hit{fill:var(--red)}
+#world .c.none{fill:#31476b;stroke:#fff;stroke-width:.35;stroke-dasharray:.8 .6}
+#world .c.past{fill:#5a6f93}
+#world .pin{cursor:pointer}
+#world .pin .halo{fill:rgba(255,176,0,.18);stroke:var(--amber);stroke-width:.25}
+#world .pin .dot{fill:#fff;stroke:#0c1830;stroke-width:.2}
+#world .pin text{font:700 3.5px var(--mono);fill:#fff;paint-order:stroke;stroke:#0c1830;stroke-width:.9;stroke-linejoin:round;letter-spacing:.02em}
+#world .pin.later{opacity:.35}
+#world .pin.past .halo{stroke:#9fb0cc;fill:rgba(159,176,204,.14)}
+#world .pin.sel .halo{stroke:#fff;stroke-width:.5;fill:rgba(255,255,255,.22)}
+#world .pin.home .halo{stroke:var(--un2);fill:rgba(143,192,245,.2)}
+#world .atk{stroke:var(--red2);stroke-width:.55;stroke-linecap:round;opacity:0;transition:opacity .4s}
+#world .atk.on{opacity:1}
+#world .atk.past{opacity:.55}
+@media (max-width:620px){.globe:not(.live) #world .pin text{display:none}}
+.maplegend{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font:400 .68rem/1.3 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.maplegend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-2px}
+.maplegend .k1{background:var(--amber)}.maplegend .k2{background:var(--un)}.maplegend .k3{background:var(--red2)}.maplegend .k4{border:1.5px dashed #fff}
+.missions{width:var(--w);margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.missions .lab{font:700 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-right:4px}
+.hicnote{width:var(--w);margin:14px auto 0;font:400 .96rem/1.5 var(--serif);color:var(--dim);max-width:none}
+.flyout{width:var(--w);margin:12px auto 0;min-height:3.4em;font:400 1.04rem/1.5 var(--serif);color:var(--bright)}
+.flyout b{color:var(--amber);font-weight:600}
+.flyout a{color:var(--un2);text-decoration:underline;text-underline-offset:3px}
+
+/* ---------------- map sheets on the table */
+.opening{padding:clamp(18px,3vw,30px) 0 0}
+.sheet{background:var(--paper);color:var(--ink);position:relative;border-radius:3px;padding:clamp(24px,4.2vw,50px) clamp(16px,4vw,48px) clamp(26px,4.2vw,50px);box-shadow:0 22px 44px rgba(0,0,0,.5);
+  background-image:linear-gradient(90deg,transparent calc(33.33% - .5px),rgba(22,32,47,.06) calc(33.33% - .5px),rgba(22,32,47,.06) calc(33.33% + .5px),transparent calc(33.33% + .5px)),linear-gradient(90deg,transparent calc(66.66% - .5px),rgba(22,32,47,.06) calc(66.66% - .5px),rgba(22,32,47,.06) calc(66.66% + .5px),transparent calc(66.66% + .5px))}
+.sheet::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;background:repeating-linear-gradient(90deg,rgba(22,32,47,.5) 0 1px,transparent 1px 14px),linear-gradient(rgba(22,32,47,.5),rgba(22,32,47,.5)) 0 100%/100% 1px no-repeat}
+.sheet::after{content:attr(data-sheet);position:absolute;right:16px;top:16px;font:700 .62rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+@media (max-width:760px){.sheet::after{display:none}}
+.lede{font-size:clamp(1.18rem,1.9vw,1.36rem);max-width:41em;margin:0}
+.bigq{font-family:var(--head);font-weight:900;font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.16;margin:22px 0 0;max-width:30em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.meta span{font:700 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;border:1.5px solid var(--ink);border-radius:2px;background:#fff}
+.lenses{margin:28px 0 0;padding:18px 20px;border:1.5px solid var(--ink);background:#fff;max-width:56em}
+.lenses h2{font:900 1rem/1.2 var(--head);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.lenses p{margin:0 0 12px;font-size:1.02rem}
+.lenses dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 22px}
+.lenses dt{margin:0 0 4px}
+.lenses dd{margin:0;font-size:.98rem;line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.chip{display:inline-block;font:700 .68rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:2px;border:1.5px solid currentColor;background:#fff}
+.chip.adv{color:var(--blue)}.chip.dis{color:var(--red)}.chip.chal{color:var(--amberd)}
+.toc{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.toc a{display:grid;grid-template-columns:2.9em minmax(0,1fr);align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#fff;border:1.5px solid var(--ink);padding:7px 10px 7px 7px;border-radius:2px;font:600 .98rem/1.25 var(--serif)}
+.toc a:hover{background:#ffe9b0}
+.toc b{font:700 .8rem/1 var(--mono);background:var(--navy);color:var(--green);border-radius:50%;width:2.9em;height:2.9em;display:grid;place-items:center}
+
+.seg{padding:clamp(20px,3.4vw,36px) 0 0;position:relative}
+.seg.last{padding-bottom:clamp(30px,5vw,60px)}
+.seghead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 20px;align-items:center;margin-bottom:24px}
+/* part marker: a radar scope */
+.plate{position:relative;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;text-align:center;
+  background:radial-gradient(circle,transparent 0 30%,rgba(141,255,181,.16) 30% 31%,transparent 31% 62%,rgba(141,255,181,.16) 62% 63%,transparent 63%),linear-gradient(rgba(141,255,181,.18),rgba(141,255,181,.18)) 50% 0/1px 100% no-repeat,linear-gradient(rgba(141,255,181,.18),rgba(141,255,181,.18)) 0 50%/100% 1px no-repeat,radial-gradient(circle,#123222 0,#07140e 78%);
+  border:3px solid #1d2a3f;box-shadow:0 0 0 1.5px #56688a,3px 4px 0 rgba(22,32,47,.8)}
+.plate span{display:block;font:700 .56rem/1 var(--mono);letter-spacing:.22em;color:#8dffb5;opacity:.85}
+.plate b{display:block;font:900 1.85rem/1 var(--head);color:#c9ffe0;text-shadow:0 0 8px rgba(141,255,181,.8)}
+.dateline{font:700 .72rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);display:block}
+.seg h2{font-family:var(--head);font-weight:900;font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.04;margin:6px 0 0;overflow-wrap:break-word}
+.seg .seghead .chips{margin-top:10px}
+.seg h3.sub{font:900 1.2rem/1.2 var(--head);margin:34px 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px 40px;align-items:start}
+@media (max-width:880px){.cols{grid-template-columns:minmax(0,1fr)}}
+.prose{max-width:40em}
+.prose p{margin:0 0 1em}
+.prose p:last-child{margin-bottom:0}
+.prose strong{font-weight:600}
+blockquote.voice{margin:1.2em 0;padding:14px 18px;border-left:6px solid var(--blue);background:#fff;font-style:italic}
+blockquote.voice footer{font:700 .72rem/1.4 var(--mono);font-style:normal;letter-spacing:.04em;margin-top:8px;color:var(--soft)}
+/* photographs are pinned to the sheet */
+figure.ph{margin:0 0 26px;background:#fff;border:1px solid #9aa39a;padding:10px 10px 12px;box-shadow:4px 6px 14px rgba(22,32,47,.28);position:relative}
+figure.ph::before{content:"";position:absolute;left:50%;top:-9px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8fa0 0 18%,var(--red) 40%,#6d0718 100%);box-shadow:1px 3px 3px rgba(0,0,0,.4);z-index:2}
+figure.ph.map::before{background:radial-gradient(circle at 35% 30%,#bfe0ff 0 18%,var(--un) 40%,#143a66 100%)}
+figure.ph img{display:block;width:100%;height:auto;background:#d5dad2}
+figure.ph figcaption{font:400 .92rem/1.45 var(--serif);color:var(--soft);margin-top:9px}
+figure.ph figcaption b{display:block;font:700 .68rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:2px}
+@media (min-width:980px){.cols>div:last-child figure.ph:nth-of-type(odd){transform:rotate(.5deg)}.cols>div:last-child figure.ph:nth-of-type(even){transform:rotate(-.4deg)}}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:30px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+@media (max-width:760px){.pair,.trio{grid-template-columns:minmax(0,1fr)}}
+.facts{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.facts li{background:#fff;border:1.5px solid var(--ink);padding:10px 12px;font-size:.95rem;line-height:1.35}
+.facts li b{display:block;font:900 1.5rem/1.05 var(--head);color:var(--blue);margin-bottom:4px}
+.lensnote{margin:26px 0 0;padding:14px 16px;background:#fff;border:1.5px solid var(--ink);border-left-width:8px;max-width:52em;font-size:1.04rem}
+.lensnote .chip{margin:0 8px 6px 0}
+.lensnote p{margin:6px 0 0}
+
+/* ---------------- instruments are consoles set into the sheet */
+.console{background:var(--navy2);color:var(--bright);border-radius:8px;padding:0 clamp(14px,3vw,26px) 22px;margin:32px 0 0;position:relative;border:1px solid #000;box-shadow:inset 0 0 0 1px var(--line),0 10px 22px rgba(22,32,47,.35)}
+.console .bar{display:flex;align-items:center;gap:8px;margin:0 calc(-1*clamp(14px,3vw,26px)) 16px;padding:9px clamp(14px,3vw,26px);border-bottom:1px solid var(--line);background:var(--navy3);border-radius:8px 8px 0 0;font:700 .66rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.console .bar i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 6px var(--green)}
+.console .bar i+i{background:var(--amber);box-shadow:0 0 6px var(--amber)}
+.console h3{font:900 1.1rem/1.2 var(--head);letter-spacing:.02em;text-transform:uppercase;margin:0 0 4px;color:var(--amber)}
+.console .how{margin:0 0 14px;color:var(--dim);font-size:.99rem;max-width:52em}
+.console .srcnote{font:400 .72rem/1.5 var(--mono);color:var(--dim);margin:14px 0 0}
+.console output,.console .readout{display:block;font:400 1.03rem/1.55 var(--serif);color:var(--bright);margin-top:12px;min-height:4.7em}
+.console output b,.console .readout b{color:var(--amber);font-weight:600}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.key{appearance:none;background:var(--navy3);color:var(--bright);border:1.5px solid #3b4f77;border-radius:4px;padding:9px 11px;font:700 .74rem/1.1 var(--mono);letter-spacing:.03em;cursor:pointer}
+.key[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#000}
+.key:hover{border-color:var(--amber)}
+.btn{appearance:none;border:2px solid var(--amber);background:var(--amber);color:#111;font:700 .8rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:4px;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:var(--amber)}
+.btn[disabled]{opacity:.45;cursor:default}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.screen{background:#0a111f;border:1px solid var(--line);border-radius:6px;padding:14px 14px 12px;position:relative}
+.screen svg{display:block;width:100%;height:auto}
+.split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px 26px;align-items:start}
+@media (max-width:800px){.split{grid-template-columns:minmax(0,1fr)}}
+.hichome{min-width:0}
+canvas.hic{display:block;max-width:100%}
+.console canvas.hic{border-radius:6px}
+.nofade,.nofade *{transition:none!important}
+/* budget bars */
+.bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(2px,.8vw,8px);align-items:end;padding:6px 0 2px}
+.bars .b{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:0}
+.bars .b i{display:block;width:100%;background:var(--blue);border-radius:2px 2px 0 0;transition:background .3s}
+.bars .b.on i{background:var(--amber)}
+.bars .b span{font:700 .64rem/1 var(--mono);color:var(--bright);margin-bottom:4px}
+.bars .b em{font:400 .6rem/1 var(--mono);font-style:normal;color:var(--dim);margin-top:6px}
+.bars .b.on em{color:var(--amber)}
+.seghead canvas.hic{border-radius:50%;box-shadow:0 0 0 1.5px #56688a,3px 4px 0 rgba(22,32,47,.8)}
+.globe{overflow:clip}
+/* roll call */
+.tally{display:grid;gap:10px;margin:0 0 16px}
+.trow{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;align-items:center;font:700 .76rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.tbar{position:relative;height:30px;background:#1a2740;border-radius:3px;overflow:hidden;display:flex}
+.tbar span{display:block;height:100%;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.tbar .y{background:var(--un)}.tbar .n{background:var(--amber);margin-left:auto}
+.trow{grid-template-columns:5.2em minmax(0,1fr) 12em}
+.tnum{visibility:hidden;font:700 .74rem/1.2 var(--mono);letter-spacing:.02em;text-transform:none;color:var(--bright)}
+.tally.shown .tnum{visibility:visible}
+@media (max-width:560px){.trow{grid-template-columns:4.6em minmax(0,1fr)}.tnum{grid-column:1/-1}}
+.deleg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px}
+.deleg li{background:#141f35;border:1.5px solid #3b4f77;border-radius:4px;padding:7px 9px 24px;font:400 .95rem/1.25 var(--serif);min-height:4.2em;position:relative;transition:background .35s,border-color .35s,color .35s}
+.deleg li small{display:block;font:400 .66rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.deleg li em{position:absolute;right:7px;bottom:6px;font:700 .68rem/1 var(--mono);font-style:normal;letter-spacing:.08em;opacity:0}
+.deleg li.y{background:#17406e;border-color:var(--un2)}
+.deleg li.n{background:#5a3f00;border-color:var(--amber)}
+.deleg li.y em,.deleg li.n em{opacity:1}
+.deleg li.y small,.deleg li.n small{color:#e3e9f7}
+/* who paid */
+.ledger{display:grid;gap:10px;margin-top:14px}
+.lrow{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;font:700 .74rem/1.25 var(--mono)}
+.lbar{position:relative;height:28px;background:#1a2740;border-radius:3px;overflow:hidden}
+.lbar span{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--blue);transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.lbar.us span{background:var(--amber)}
+.lbar em{position:absolute;right:8px;top:6px;font:700 .74rem/1.3 var(--mono);font-style:normal;color:#fff;text-shadow:0 1px 2px #000}
+@media (max-width:520px){.lrow{grid-template-columns:minmax(0,1fr)}}
+/* film */
+.film{background:#000;border:1px solid #9aa39a;box-shadow:4px 6px 14px rgba(22,32,47,.28);margin:0}
+.film video{display:block;width:100%;height:auto;background:#000}
+.film figcaption{background:#fff;padding:10px 12px;font:400 .92rem/1.45 var(--serif);color:var(--soft)}
+.film figcaption b{display:block;font:700 .68rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+details.transcript{margin-top:14px;background:#fff;border:1.5px solid var(--ink);padding:10px 14px}
+details.transcript summary{cursor:pointer;font:700 .74rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+details.transcript p{font-size:1rem;margin:.6em 0}
+details.transcript .t{font:700 .7rem/1 var(--mono);color:var(--blue);margin-right:6px}
+/* the bomb camera */
+.lens{margin:0;position:relative;background:#000;border-radius:6px;overflow:hidden}
+.camwrap{max-width:780px}
+.lens img{display:block;width:100%;height:auto}
+.lens.cam img{filter:grayscale(1) contrast(1.7) brightness(1.15) blur(.6px)}
+.lens canvas.hic{cursor:crosshair;touch-action:pan-y}
+/* mission meter */
+.meter{position:relative;height:44px;margin:6px 0 4px}
+.meter .track{position:absolute;left:0;right:0;top:18px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--un),var(--amber) 60%,var(--red))}
+.meter .needle{position:absolute;top:6px;width:4px;height:32px;margin-left:-2px;background:#fff;border-radius:2px;box-shadow:0 0 8px #fff;left:6%;transition:left .7s cubic-bezier(.2,.8,.2,1)}
+.meterlab{display:flex;justify-content:space-between;font:700 .66rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);gap:10px}
+/* one hundred days: plain on purpose */
+.days{margin:16px 0 0;display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px;max-width:760px}
+@media (max-width:620px){.days{grid-template-columns:repeat(10,minmax(0,1fr));gap:2px}}
+.days span,.days button{display:block;aspect-ratio:1/1;border:1.5px solid var(--ink);background:#fff;min-width:0}
+.days span.gone{background:var(--ink)}
+.days button{appearance:none;border:2.5px solid var(--red);color:var(--red);font:700 .62rem/1 var(--mono);cursor:pointer;padding:0;display:grid;place-items:center}
+.days button.gone{background:var(--ink);color:#fff}
+.days button[aria-pressed="true"]{background:var(--red);color:#fff}
+.dayout{margin:16px 0 0;padding:14px 16px;background:#fff;border:1.5px solid var(--ink);max-width:760px;min-height:6.5em;font-size:1.04rem}
+.dayout b{display:block;font:700 .72rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.daykeys{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.daykeys button{appearance:none;background:#fff;border:1.5px solid var(--ink);border-radius:2px;padding:9px 12px;font:700 .74rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
+.daykeys button:hover{background:var(--paper2)}
+/* pressure ladder */
+.ladder{list-style:none;margin:0;padding:0;display:flex;flex-direction:column-reverse;gap:6px;counter-reset:r}
+.ladder button{counter-increment:r;width:100%;text-align:left;appearance:none;background:var(--navy3);color:var(--bright);border:1.5px solid #3b4f77;border-radius:4px;padding:10px 12px 10px 46px;font:600 1rem/1.3 var(--serif);cursor:pointer;position:relative}
+.ladder button::before{content:counter(r);position:absolute;left:10px;top:50%;margin-top:-13px;width:26px;height:26px;border-radius:50%;background:#0a111f;border:1.5px solid var(--un2);color:var(--un2);font:700 .78rem/23px var(--mono);text-align:center}
+.ladder button small{display:block;font:400 .68rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.ladder button[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#000}
+.ladder button[aria-pressed="true"] small{color:#3a2a00}
+.ladder button[aria-pressed="true"]::before{background:#000;border-color:#000;color:var(--amber)}
+/* map layers */
+.layers{position:relative;aspect-ratio:1000/997;background:#dfe5dc;border-radius:6px;overflow:hidden}
+.layers img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.layers img.on{opacity:1}
+/* altitude */
+.alt{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:#cfd6cc}
+.alt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform-origin:48% 40%;transition:transform .3s,filter .3s}
+.alt .haze{position:absolute;inset:0;background:linear-gradient(#dfe9f5,#c9d6e6);opacity:0;transition:opacity .3s;pointer-events:none}
+.altlab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:700 .74rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin:14px 0 8px}
+.altlab b{font:900 1.5rem/1 var(--head);color:#fff;letter-spacing:0}
+/* scorecard */
+.score{display:grid;gap:8px;margin:0}
+.srow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;background:#141f35;border:1.5px solid #3b4f77;border-radius:4px;padding:9px 12px}
+.srow b{font-weight:600}
+.srow span{display:block;font-size:.9rem;color:var(--dim);line-height:1.35}
+.srow .keys{margin:0}
+@media (max-width:640px){.srow{grid-template-columns:minmax(0,1fr)}}
+.memowrap{margin-top:18px;max-width:46em}
+.memo{background:#fbfaf4;color:var(--ink);border-radius:2px;padding:22px 26px 24px;font:400 .98rem/1.6 var(--mono);position:relative}
+.memo h4{font:700 .98rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.memo p{margin:0 0 4px}
+.memo .stamp{position:absolute;right:18px;top:16px;transform:rotate(-9deg);border:3px solid var(--red);color:var(--red);font:900 1.05rem/1 var(--head);padding:6px 9px;letter-spacing:.1em}
+.memolive .stamp{visibility:hidden}
+.memo h4{padding-right:6.2em}
+@media (max-width:520px){.memo{padding:18px 16px 20px}.memo h4{padding-right:0;padding-top:44px}.memo .stamp{right:12px;top:10px}}
+/* reports */
+.qbox{margin:34px 0 0;background:#fff;border:1.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);max-width:52em}
+.qbox h4{margin:0;background:var(--ink);color:var(--amber);font:700 .76rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:10px 14px}
+.q{padding:14px 16px 16px}
+.q label{display:block;font-weight:600;margin-bottom:10px;line-height:1.45}
+.q textarea{width:100%;font:400 1.04rem/28px var(--serif);padding:10px 12px;border:1px solid #8f988f;background:repeating-linear-gradient(0deg,#fdfefb 0 27px,#d9e0d6 27px 28px);color:var(--ink);resize:vertical;min-height:8em}
+.terms{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.terms li{background:#fff;border:1.5px solid var(--ink);padding:12px 14px;font-size:1rem;line-height:1.45}
+.terms b{display:block;font:900 1rem/1.2 var(--head);margin-bottom:4px}
+.terms a{font:700 .7rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:inline-block;margin-top:6px}
+footer.src{background:#070c16;color:#d7dfee;padding:44px 0 120px;font-size:.98rem;position:relative;z-index:2;border-top:1px solid var(--line)}
+footer.src h3{font:900 1rem/1.2 var(--head);text-transform:uppercase;color:var(--amber);letter-spacing:.04em;margin:0 0 10px}
+footer.src ul{margin:0 0 26px;padding-left:1.2em}
+footer.src li{margin:0 0 7px}
+footer.src a{color:var(--un2)}
+/* context bar */
+.cast{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(7,12,22,.97);color:var(--bright);border-top:3px solid var(--un)}
+.castrow{width:var(--w);margin:0 auto;display:flex;align-items:center;gap:6px;padding:8px 0}
+.cast button{appearance:none;background:var(--navy3);color:var(--bright);border:1.5px solid #3b4f77;border-radius:4px;padding:8px 12px 7px;font:700 .74rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.cast button[aria-expanded="true"]{background:var(--amber);border-color:var(--amber);color:#000}
+.castnow{margin-left:auto;font:700 .74rem/1.2 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:14px;max-width:46%}
+.castpanel{width:var(--w);margin:0 auto;padding:12px 0 4px;font:400 1rem/1.5 var(--serif)}
+.castpanel b{font:700 .72rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-right:10px}
+@media (max-width:560px){.castnow{display:none}.cast button{padding:8px 9px 7px;font-size:.68rem}.seg h2{font-size:1.45rem}.plate{width:68px;height:68px}.plate b{font-size:1.4rem}.seghead{gap:12px 14px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#parts">Skip to the lesson</a>
+<main>
+<header class="hero" id="top" data-title="The Lone Superpower" data-who="Presidents George H. W. Bush and Bill Clinton, Congress, the American military, the United Nations and NATO, and the people of Kuwait, Iraq, Somalia, Rwanda, Haiti, Bosnia and Kosovo." data-what="How the United States used its power as the world's only superpower in the ten years after the Cold War, and what it gained, what it cost and what new dangers appeared." data-when="1989 to 2001" data-where="Washington, the Persian Gulf, the Horn of Africa, central Africa, the Caribbean, the Balkans, and Dearborn and Detroit, Michigan.">
+ <div class="wrap topline"><span><a href="/storyhubs/">StoryHubs</a> · U.S. History 9 · Reagan to right now</span><span>Michigan 9.2.1 · After the Cold War</span></div>
+ <div class="stage">
+  <div class="brief">
+   <p class="kicker">Situation map · 1989 to 2001</p>
+   <h1><span>The Lone</span> <span class="l2">Superpower</span></h1>
+   <p class="sub">America after the Cold War, 1990 to 2001</p>
+   <div class="yearbox">
+    <label for="yr"><span>Year on the map</span><b id="yrBig">1991</b></label>
+    <input type="range" id="yr" min="1989" max="2001" step="1" value="1991" data-desk-skip aria-describedby="yrOut">
+    <div class="scale" aria-hidden="true"><span>1989</span><span>1993</span><span>1997</span><span>2001</span></div>
+    <output id="yrOut" for="yr">Move the slider to see where American forces were at work each year.</output>
+   </div>
+  </div>
+  <div class="globe" id="globe">
+   <div class="mapsheet" id="mapSheet">
+    <svg id="world" viewBox="80 20 180 90" role="img" aria-label="Map of the world from North America to the Persian Gulf. Marked places: Michigan, Haiti, Bosnia, Kosovo, Rwanda, Somalia and the Persian Gulf.">
+     <rect class="sea" x="-10" y="-10" width="380" height="200"/>
+     <g id="grat"></g>
+     <path class="land" d="M120.4,170 119.8,171 113.7,170.3ZM20.8,169.5 18.9,169.6 16.3,168.6 18.8,168.4ZM134.8,168 136.1,168.5 136.7,170 129.5,171 125.8,170.6 131.3,168ZM81,161.9 83.8,162.5 77.7,161.9ZM111.5,161 111.2,162.2 108.9,162.5 105.8,162.4 105,161.7 107.9,161.2 108.3,159.5 109.7,158.9ZM121.4,154.2 118,154.8 117.4,155.5 117.9,156.2 114.3,158 118.2,160.7 119.2,163.7 115.6,165.3 109.4,166.6 102.8,166.7 106.3,167.9 102.1,168.4 102,169.2 104.6,170.3 120.3,172.4 121.8,173.2 130.2,171.7 137.2,172.1 139.2,171.4 151.5,170.3 150.3,169.3 144.4,169.5 144.2,168.3 162.5,165.1 164.3,164.5 164.6,164.1 163.5,163.9 164.6,163.1 169.7,161.3 172.6,161.7 173.1,160.9 179.8,161.6 187.7,159.9 190.8,160.8 193.4,160 207.1,160.5 212,159.7 213.9,158.5 218.6,159.8 234.5,155.8 241.4,158 244.1,157.4 248.9,157.9 249.7,159.2 247.8,160.3 249.1,160.7 247.9,161.9 249.9,162.3 253.9,159.9 257.6,159.5 262.8,157.2 266.8,157.2 268,156.2 269.7,157.2 275.8,157.4 279.7,157.2 282.8,155.6 286.2,156.9 293.6,155.9 299.8,157.3 303.2,156.5 314.8,156.2 315.1,155.3 317.5,157 325.5,156.9 328.8,158.4 334.3,158.6 341.6,160.6 351.2,161.7 349.3,163.7 346.1,164.4 343.6,166.2 343.5,167.1 344.7,168.2 347,168.8 341.8,169.2 339.8,170.9 349.4,173.8 360,174.7 360,180 0,180 0,174.7 0.9,174.1 5.6,174.5 10,173.9 21.9,175.4 36.9,175 37.1,174.6 26.4,173.7 27.1,172 23.2,171.1 29.4,171.3 33.6,170.3 30.5,169.4 24.7,169.1 21.9,168 21.6,166.9 28.7,167.4 33.9,166.5 33.8,165.4 44.8,164.3 58.9,164.5 66.1,163.7 67.7,164.7 72.4,165.2 79.9,164.9 77.5,164.1 76.3,162.6 83.7,163.6 89.9,163.3 90.8,162.6 98.5,163.9 99.7,163.1 105.1,163.9 112.6,162.5 111.5,159.7 112.6,158.1 112.3,157.3 117,154.6 122.8,153.5ZM112.2,143.8 115,144.7 110.8,145.5 105.3,142.8 108.9,144.1 110.7,142.5ZM325.4,130.8 328.3,130.9 327.9,133.2 326,133.5 324.7,131.2ZM353,130.9 354.2,131.3 352.7,133.4 353.1,133.9 351.5,134.2 350.6,135.9 349.3,136.6 346.7,136.2 347,135.1 350.5,133 352.1,131ZM354.6,126.2 356.8,127.9 358.5,127.7 358,129.2 357.2,129.1 355.2,131.7 354.7,131.3 354.9,129.9 353.8,129.5 354.7,127.4 352.6,124.5 354.3,125.3ZM230.1,103.6 230.4,105.7 229.7,105.7 227.1,114.9 225.4,115.6 224,115 223.3,112.1 224.4,110.1 224,107.4 224.4,106.2 227.7,104.6 229.2,102ZM323.6,103.8 325.4,105 326.4,109 328.8,110.4 329.7,112.3 330.7,112.4 333.1,116.1 333.6,118.1 332.9,121.6 330.3,125.7 330,127.4 326.3,129 324.9,128.4 325,127.9 323.6,128.8 320.6,128 319.6,126.1 318.1,125.6 318.2,124.4 316.8,125.3 317.8,122.9 316,124.9 314.3,122.6 311.3,121.5 306.1,122.2 304.2,123 303.7,123.9 299.9,124 298,125.1 295,124.2 295.7,121.6 293.3,116.1 293.8,116.5 293.4,115.6 294.2,116.3 293.4,114.4 294.1,111.8 294.2,112.5 296.7,110.7 300.9,109.7 303,106.4 303.9,107.1 303.5,106.6 305.7,104.2 307.1,103.8 309.6,105 310.6,102.5 312.6,102.1 311.8,101.3 312.4,101.1 315.3,102.2 316.5,101.9 317,102.4 315.5,105 320.2,107.7 321.3,106.4 322.5,100.7ZM288.6,96.8 290.8,96.5 295.7,98.4 294.6,98.8 285.4,96.9 286.1,95.9ZM332,95.5 330.2,96.3 328.3,95.7 330.1,95 330.8,95.5 331.5,94.2 332.3,94.3ZM314.1,91.2 314.4,92.8 315.5,93.4 316.3,92.3 318.3,91.7 324.6,93.9 326,95.5 327.6,96.1 327.2,97.4 330.7,100.6 327.9,100.1 326,98.1 324.7,97.6 322.6,99.3 319.1,98.1 317.6,98.4 318.7,97.3 317.9,95.4 313.7,93.5 313,94.1 312,92.8 313.7,92.2 312.2,92.2 310.5,90.9 312.4,90.4ZM305.2,88.6 303.7,89.8 300.2,89.8 300.9,91.4 303.3,90.6 301.5,91.9 303.2,95.3 302.2,95.3 302.7,94.5 301.5,94.6 301,92.6 300.3,92.9 300.4,95.5 299.4,95.4 299.5,93.5 298.8,92.8 300,89.4 300.9,88.7 302.9,89.1ZM285.8,95.9 284.7,95.9 282.6,94.2 275.3,84.5 277.5,84.8 280.6,87.9 281.7,87.9 283.8,89.9 283.4,90.7 286.1,93.1ZM297.9,88.2 299,89.1 297.8,89.2 296.1,94 290.2,92.9 289.1,90.5 289.7,88 291.2,88.1 291.4,87.3 293,86.9 296.7,83.1 299.2,84.6 297.3,86.8ZM306.4,81.6 306.5,82.8 306.2,83.7 305.8,82.7 305.4,83.2 305.4,84.4 304.2,83.8 303.6,82.2 301.9,82.8 303.5,81.3 303.8,81.8 305.5,81 305.4,80.2ZM261.2,83.8 260.3,84 259.9,83.2 260.1,80.2 261.8,82.5ZM301.3,71.5 302.2,71.5 302.5,72.9 301.7,74.1 301.7,75.7 304,76.2 304.1,77.5 302.9,76.4 300.6,76.1 301,75.5 300.1,75 299.9,73.6 300.3,74 300.7,71.5ZM107.4,70.1 110,70.4 111.7,71.4 109.3,71.6 108.6,72.4 105.5,71.7 107.7,71.3 106.6,70.4ZM290.3,71.3 288.7,71.5 288.6,70.6 290.8,69.9ZM100.3,67.2 105.8,69.7 102.2,70.1 102.9,69.6 101.3,68.4 97.8,67.6 98.2,67.4 95,68.1 97.7,66.8ZM301.2,67.2 300.7,68 300.1,66.4 301.5,64.7 302,65ZM195.5,51.8 195.1,53.4 192.4,52.4 192.6,51.9ZM189.2,48.8 189.7,50.8 188.8,51.1 188.2,49ZM321,52.9 320.3,54.9 317.2,55.4 315.8,56.5 315.1,55.4 311,56.1 312,56.9 311.3,58.5 310.2,58.6 310.4,57.7 309.4,56.7 312.6,54.6 315.7,54.5 316.7,52.7 317.4,53.2 319.4,51.8 319.9,49.4 321.4,48.6 321.9,50.8ZM323.9,45.8 325.3,45.6 325.5,46.7 324.1,47 323.2,48 321.6,47.3 321.1,48.4 320,48.4 319.8,47.4 321.4,46.6 322,44.4ZM56.5,41.5 54.3,41.2 51.9,40 51.6,39.2 54.2,39.7ZM123.9,39.3 123.2,40.2 126.5,40.8 126.2,41.5 126.9,41.3 127.4,42.5 126.9,43.3 125.8,43.2 125.8,42.2 124.6,43.1 124,43.1 124.7,42.6 123.7,42.4 120.7,42.4 120.8,41.5 122.6,39.3 124.6,38.4ZM323.6,39.3 324.7,41 323.2,40.7 322.6,42.1 323.5,43.9 322.7,43.3 322.1,44 322.2,39 321.6,38.1 321.7,36.7 322.6,36.2 322.2,35.8 322.7,35.6ZM173.2,37.7 170,38.2 170.8,37.1 170.3,36.1 173.3,34.8 174.3,35.4ZM177,31.4 175.9,32.4 178,32.3 176.9,34 177.9,34.1 180.5,37.1 181.7,37.3 181.1,38.2 181.4,38.7 174.8,40 174.2,39.8 176.6,38.6 174.7,38 175.8,37.7 175.4,36.5 176.9,36.6 177.1,36 175.2,35.2 175,34.2 174.4,34.7 173.9,33.2 175,31.4ZM94.8,24.3 99.9,26.3 96.9,25.9 94.5,26.9 94.1,26.4 92.8,26.5 93.6,26 94.1,24.3ZM165.5,23.5 165.3,24.2 166.4,24.9 161.3,26.5 157.2,26 158.2,25.6 156,25.1 157.8,24.6 155.7,24.4 157.9,23.6 159.4,24.3ZM5,23.4 8.1,23.1 10.1,24 7.5,24.6 7,25.7 1.6,24.6 1.3,23.9 0.1,24.1 0.6,24.6 0,25 0,21 5.1,22.8ZM84.4,20.9 80.2,20.6 81.8,19.9ZM89.5,20.5 89.4,21.5 90.8,20.7 92,21.4 91.7,22.1 92.6,22.8 94.4,21.2 94.5,20.1 97.4,20.3 98.7,20.8 98,21.9 98.7,22.4 96.7,23.6 94.2,23.4 92.7,25.2 86.8,28 85.8,29.1 85.3,31.1 86.8,31.2 87.7,32.9 89.1,32.7 95,34.7 97.7,34.9 97.9,36.7 100.1,38.8 101.4,37.4 100.2,35.3 103.5,33.5 101.5,31.2 102.7,30.1 101.9,27.7 106.2,27.6 108.6,28.9 110.4,28.9 110.7,31 112.4,31.8 115.4,29.7 118.6,33 118.2,33.7 122.7,35.4 124.2,36.7 124.3,37.9 120,39.8 113.6,39.8 108.9,43.2 111.3,41.7 114.9,40.8 115.8,41.3 114.9,41.9 115.5,43.8 118.5,44.1 119.5,43 120.2,44.1 114.6,46.5 113.9,46.4 113.8,45.5 115.6,44.7 112.9,44.9 109.3,47 110,48.4 106.3,49.1 108.1,49.1 106,49.2 105.1,51.1 104.5,50.5 104.9,51.6 104.1,52.8 103.7,50.8 103.7,51.9 103,51.8 103.7,52.1 104.3,54.4 98.7,58.6 99.9,63.1 99.6,64.8 98.3,64.1 97.1,60.9 95.9,59.9 94.9,60.4 93.6,59.6 90.8,59.7 90.8,60.7 89.8,60.9 86.2,60.3 83.4,61.7 82.6,62.6 82.1,67.6 83.7,70.7 85.6,71.9 88,71.3 89.2,70.7 89.7,69 92.9,68.5 91.1,74.1 95,74 96.6,74.7 96.2,78.9 98.6,81.2 100.4,80.4 103.2,81.4 105.1,78.9 106.6,78.8 108.2,77.6 108.9,77.9 108.1,78.6 108.3,80.9 109,80.1 108.6,79 109.8,78.6 110.1,77.8 111.8,79.4 115.1,79.9 118.1,79.3 117.3,79.6 117.6,80.1 119.2,80.6 119.3,81.4 120.9,82 122.9,84 126,84.2 128.7,85.8 130,88.3 129.6,90.1 131.4,90.2 131.4,91.2 132.2,90.6 135.1,91.6 135.4,92.7 140,92.9 142.8,94.8 144.4,95.1 145.3,97.3 144.9,99 141.3,103.1 140.7,107.9 139.1,111.9 138,113 135.4,113.4 132.4,114.9 131.5,115.9 131.1,118.7 126.2,124.4 123.8,124.9 121.6,123.9 123.2,126.9 122.3,128.2 120.8,128.7 117.7,128.8 117.9,130.7 117.3,131 114.9,131.1 115,132.1 116.5,132.6 114.8,133.5 114.4,135 112.7,135.6 112.4,136.3 114.4,137.2 114,138.1 110.9,140.7 111.8,142.3 109.2,142.9 109,143.8 105.1,142.3 104.4,138.7 105.9,136.9 104.4,136.6 105.6,134.1 106.8,134.5 107.3,132.4 106.6,132.1 106.3,133.4 105.7,133.2 106.8,129.3 106.4,127.2 108.6,122.4 109.8,109.8 109.6,108.3 108.5,107.4 104,104.6 100.2,97.2 98.8,96.1 98.6,94.7 100.2,92.7 99,92.2 99.1,91.1 99.9,89.2 101.1,88.6 102.9,86.2 101.8,81.7 100.4,81.1 99.5,81.9 100,82.5 99.1,82.8 98.9,82.2 96.5,81.6 95,79.9 94.9,80.4 94.3,80.1 94.3,78.9 92.5,76.7 88.8,76.1 85.3,73.8 83.4,74.3 76.5,71.7 74.5,70.1 74.7,68.6 74,67.2 67.8,61 66.9,58.8 65.2,58.2 65.3,59.8 70.6,66.8 70,67.2 67.8,65.3 67.7,64 64.9,62.3 65.8,61.4 64.5,60.4 62.7,57 59.4,55.4 55.6,49.7 56.1,44.5 55.3,41.8 56.9,42 57.4,42.9 57.2,41 52.6,39.2 52.1,37.7 50.9,37.2 45.9,31.9 32.9,29.1 31.8,29.3 32,30 28.3,30.8 29.4,28.7 26,30.6 26.7,31.1 25.8,31.9 21.6,34 15.2,35.6 22.3,32.4 23,31.1 18,31.3 18.1,30.4 16.2,30.2 13.9,28.5 15.4,26.9 19.2,26.2 18.5,25.6 19.2,25.2 15,25.6 11.9,24.3 15.5,23.4 18.3,23.9 13.2,21.6 18.1,19.7 23.4,18.6 43.5,21.1 50.2,19.8 50.9,20.2 51.9,19.5 54.2,20.5 55.6,19.8 55.7,20.6 58.5,20.2 66.1,21.6 64.7,22.1 70.1,22 71.1,22.6 72.2,22.1 71.2,21.7 71.8,21.3 73.8,21.2 78.5,22.4 81.6,22.2 81.4,21.6 82.3,21.4 83.9,21.8 83.9,22.7 85.8,20.9 83.5,19.9 83.6,18.8 84.8,18.1 88.5,19.8 87.6,20.3ZM65.8,16.9 65.3,17.3 70.1,17 71.8,18.3 72.3,17.9 71.6,16.9 73.5,16.9 74.6,17.3 75.5,19 78.9,20.4 77.3,20.5 77.6,21.2 74,20.8 66.7,21.5 62.7,20 67.6,19.6 62.1,19.5 61.6,19.1 63.9,18.7 60.6,18.4 62.1,17.3ZM103.7,16.9 100.5,17.3 99.1,16.7 101.9,16.3ZM93.4,16.8 94.2,17.5 95.1,16.7 97.7,16.2 99.4,17.3 99.3,17.9 102.2,17.3 105.9,18.7 107.8,18.4 111.2,19.5 113,20.8 111.2,21.3 118.1,23.1 116.1,25 113.3,23.6 112,23.7 111.9,24.3 114.7,25.6 115.3,26.6 115,27.3 111.2,26.3 113.8,28.1 109,27.1 105.2,25.3 102.3,25.8 101.4,25.4 102.1,24.7 106,24.5 105.7,24.2 107.3,22.7 107.1,22.3 101,19.8 95.1,20 91.3,19.6 90.5,19.2 91.5,18.8 90.1,18.8 89.8,17.8 90.6,16.9 94.2,16.2ZM79.6,16.2 82.6,16.2 81.9,17 83.5,17.4 83.3,18.3 80.7,18.6 77.5,17.5 79.6,17.3 78.5,16.6ZM86.8,17.2 84.6,17.9 84,16.6 85.5,15.9 89.5,16.1ZM59.5,18.6 56.9,19.1 54.1,18.1 56.1,16.3 55.1,15.7 62.4,15.8 64.5,16.5 60.8,17.5ZM325.1,14.4 324.3,15.2 319,15.4 317,14.7 318.8,13.9ZM81.5,13.3 82.3,13.7 81.8,15 77.5,14.4 77.4,13.7ZM71.8,13.8 74.3,14.5 67.8,15.6 66.1,15.3 68.2,14.8 62.3,14.8 64.6,13.5 70.9,14.5 69.5,13.6 70.4,13.2ZM237.5,19.3 233.7,19.2 231.5,18 234.4,16.4 233.5,16.3 235.9,15.4 235.6,14.9 241.2,13.7 248.9,13.5 238.5,15.7 235.4,17.6 235.6,18.5ZM85.3,12.9 88.4,13.2 90.8,14.4 98.9,14.3 100.2,15.1 90.2,15.5 87.6,15.2 86.1,13.7 82.9,13.2ZM63.8,12.4 62.9,13.5 57.1,13.9 60.9,12.5ZM287,13 294.1,14.2 289.4,15.8 293,16 293.5,16.7 295.6,16.2 303.2,17 303.3,16.3 307,16.4 308.6,17 309.1,17.6 308.5,18 311.3,19.2 312.3,18.2 319.9,18.5 319.1,17.6 320.5,17.2 329.5,17.8 333,19.2 339,19.1 339.8,19.5 339.7,20.3 340.9,20.6 347.8,20.4 349.6,21.3 350.8,21 350,20.3 350.5,19.9 355.7,20.1 360,21 360,25 357.4,25.4 359.4,27 359.2,27.7 353.7,28.3 350.3,30.1 348.9,29.4 343.5,30.1 342,31.8 343.2,32.4 343.1,33.8 342.1,33.9 341.7,34.7 342.1,35.1 340.4,35.7 340,36.8 338.5,37 338.2,38.1 336.8,39 335.4,34.6 335.9,33.2 336.8,32.2 338.4,31.9 343.7,28.9 344.5,27.4 340.1,29.5 339.3,28.2 336.7,28.6 334.2,30.2 335,30.9 331.3,31.2 331.3,30.5 329.8,30.3 322.2,31 315.1,35.3 318.2,36.2 319.9,35.8 321.3,36.9 321.4,37.8 320.1,41.6 318.2,43.7 314.9,46.6 313.5,47.2 312.3,46.7 307.5,50.2 309.5,53.2 309.1,54.9 306.5,55.6 306.1,53.3 306.9,53.1 304.7,51.9 305.3,50.4 304.3,50.1 301.1,51.1 302.2,49.6 301.6,49.1 298,50.8 297.5,51.3 298.9,52.6 302.4,52.5 302.5,53.1 301.1,53.3 299.2,55.1 300.2,55.6 301.9,58.3 301.3,59.3 302.1,60.2 301.7,61.8 298.7,65.5 295.9,67.2 290.8,68.6 290.4,69.7 289.9,69.7 289.9,68.6 288.5,68.3 285.9,70.2 285.7,70.9 288.9,74.7 289.3,76.6 289.2,78.3 285.2,81.4 285.1,80.1 283.5,79.4 282.6,77.8 280.8,77.4 281,76.6 280.1,76.6 279.2,80.8 283,84.5 284.2,88.7 281.4,87.2 280.1,83.5 278.5,81.6 278.3,82.2 278.8,78.6 277.2,73.1 275.4,74.3 274.2,74 274.3,71.8 271.4,67.2 270.5,67.2 270.3,68.2 267,68.5 266.5,69.8 262.2,73.4 260.3,74.1 259.9,79.6 257.5,82 253.5,74 252.6,68.6 250.5,69.1 249.2,67.9 249.3,67.2 246.4,64.6 241.5,64.9 237.4,64.3 236.5,62.9 234.7,63.5 231.5,62.1 230.1,59.9 228,60 230.8,65.2 231,64 231.6,64.2 231.8,66 234,65.9 236.4,63.6 236.8,65.8 238.7,66.4 239.8,67.7 237.8,69.8 237.7,71.1 235.3,72.8 232.4,73.6 232.2,74.4 228.7,76 223.5,77.4 222.6,73.2 219.1,68.7 218.5,66.3 214.6,61.9 214.9,60.5 213.9,62.4 212.4,60.1 215.7,66.1 215.5,66.9 216.9,68 217.5,71.4 219.3,74.1 223.3,77.6 222.7,78.3 224.6,79.6 231.1,78 231,79.4 227.7,85.8 220.3,92.6 219.2,94.7 218.8,96.5 219.4,96.8 219.2,98.5 220.5,100.8 220.8,104.7 219.5,106.7 214.8,109.8 215.6,113.7 212.6,115.7 212.2,118.8 208.2,122.8 205.8,123.9 202.6,123.9 199.6,124.8 198.4,124.1 198.2,121.7 195.2,117.1 194.3,112.1 191.8,108.1 191.8,105.8 193.7,100.7 191.9,95 188.8,91.1 189.8,86.9 189.4,86.3 188.5,85.2 185.9,85.7 184.3,83.7 181.9,83.9 178,85.3 175.4,84.8 172.5,85.7 171,85.2 167.6,82.7 165.2,79.1 163.4,77.8 162.4,75.3 163.5,73.9 163.9,71.9 163,68.1 165.6,63.7 170.4,60.1 170.7,57.4 173.1,55.9 174.1,54.2 177.8,54.8 181.5,53.4 189.5,52.6 191.1,53.1 190.3,56.2 199.1,59.7 200.1,59 200.1,57.8 201.5,57.2 208.9,59.1 211,58.4 213.8,59 216,55.4 216.2,53.3 212.5,53.9 207.6,53.3 206.3,51.8 206.8,51 206.2,50.5 207.3,49.6 208.8,49.5 209.2,48.8 211.1,48.9 213.5,48 218.3,49.1 220.4,49 221.7,48 216.7,44.8 219.1,42.7 215,43.7 216.3,44.9 213.9,45.6 212.5,44.7 213.3,43.9 210.7,43.4 208.8,45.1 207.7,47.4 208.8,48.9 206.4,49.8 204.9,49.1 203.7,49.3 204.4,49.9 203.9,50 202.6,49.7 204,52.3 203.1,52.1 203.2,53.6 202.5,53.6 199.4,49.7 199.5,48.3 193.1,44.3 192.3,44.6 192.6,45.9 198.5,49.8 196.9,49.6 196.4,50.2 197.1,51.1 196.1,52 195.4,50 188.9,45.6 186.5,46.9 183.1,46.9 183,48.1 180.8,49 179.7,50.7 180.1,51.3 177.9,53.3 175.6,53.3 174.6,54.1 173.5,53.1 171.1,53.1 171.2,51.7 170.5,51.3 171.2,49.2 170.6,47 172,46.3 178.1,46.6 178.6,46 178.8,44 175.5,42 175.4,41.3 178.4,41.4 178.1,40.2 179,40.7 181.3,39.9 181.6,39.1 183.8,38.4 184.7,36.9 188.1,36.5 188.8,36 188.1,34.5 188.5,32.9 190.6,32.3 190.3,33.1 190.9,33.5 189.7,34.5 190.9,36 192.5,35.5 194.1,36.2 197.6,35.1 199.7,35.6 201.3,34.8 201.6,32.6 202.5,32.2 204.1,33 204.4,31.6 203.3,30.8 209.1,30 208.1,29.5 202.9,30.2 201.3,29.3 201.5,26.8 205.4,24.9 203.9,24 202.2,24.3 201.2,25 201.4,25.6 197.8,27.3 197.1,28.7 198.8,29.9 196.8,31.3 195.9,33.9 192.9,34.6 190.4,30.5 188.4,31.7 185.7,31.4 185,28 190.5,25.5 194.8,22.2 199.2,20.2 203,19.8 204.5,19 208.2,18.8 211.3,19.5 210,19.8 211.1,20.4 216.5,20.9 221.1,22.5 221.1,23.2 218.4,24 213.2,23.4 214.8,24.1 214.9,25.6 217,26.2 216.5,25.2 217.2,24.9 219.6,25.5 220.4,25.2 219.8,24.5 222.1,23.5 223.9,23.9 224.5,23.2 223.5,21.4 226.3,21.7 226.8,22.3 225.6,22.4 225.6,23 226.3,23.3 233.7,21.1 234.5,21.2 233.5,21.8 238.8,21.1 239.9,21.7 241.1,21.1 240,20.5 240.6,20.1 248.5,21.9 249.2,21.4 246.9,20.5 246.7,19 249.2,17.2 252.6,17.2 251.8,18.6 252.8,19.6 252.6,21 253.7,21.6 251.3,23.7 252.4,23.8 255.1,22.2 254.5,21.7 254.9,21 253.6,20.4 254.4,19.4 253.1,18.6 254.9,17.9 254.7,17.2 255.7,17.7 255.3,18.7 256.4,18.8 255.9,18.1 257.6,17.7 261.5,18.2 260.5,16.4 266.8,16.1 266,15.5 267.2,14.9 280.8,13.6 284.4,12.3 286.1,12.6 284.7,12.9ZM79.9,11.7 80.3,12.1 74.8,11.6 75.8,11.3 74.5,10.7ZM285.1,11.7 279.4,12.1 282.1,10.7 285.4,11.3ZM198.3,10.3 201.5,11 199,11.4 197.1,13.2 195.9,13.2 193.8,12.6 194.7,12.3 190.4,10.3ZM205.4,9.6 207.4,9.9 203,10.6 197.4,9.7ZM279.9,11.1 275,11 271.2,9.7 275.9,8.7 280.2,10.2ZM93,10.3 94.2,10.7 89.2,11.8 87.1,11.7 86,11.2 86.9,10.6 83.3,9.8 85.7,9 85.3,8.8 87.6,8.7ZM111.5,6.9 118.2,7.4 112.3,8.5 114.5,8.5 108.8,10.2 103.1,10.7 104.5,10.8 103.8,11 104.6,11.5 100.2,12.8 102.1,13.2 99.4,13.8 90.5,13.5 90.4,13 92.2,12.8 91.7,12.1 95,12.5 92,11.6 94.9,10.7 93.1,9.7 98.2,9.5 92.4,9.5 88.4,8.1 100.7,6.9ZM152.9,6.5 159.2,7.3 148.1,7.8 157.9,8.3 156.8,8.8 164.2,8.1 167.8,8.7 160,9.8 162.3,9.9 160.3,11.2 160.3,12.4 161.5,13 158.3,13.4 160.2,13.9 160.4,14.8 159.3,14.8 160.6,15.7 158.4,15.8 159.6,16.2 159.2,16.5 156.4,16.7 157.7,17.8 155.2,17.7 157.9,18.5 158.2,19.3 156.5,19.5 154.5,18.6 154.8,19.2 153.6,19.8 157.7,19.9 152.3,21.5 148.2,21.9 145.8,23.3 140.2,24.5 138.8,26.5 137.2,27.3 137.6,28.1 136.6,29.9 131.7,29.1 128.4,26.4 126,22.8 127,21.6 128.5,21.3 129.1,20.1 125.3,20.4 125.6,19.2 128.6,19.4 124.2,18.3 125.3,17.4 121.4,14.5 111.5,13.9 108.6,13 113.2,12.6 106.7,12 114.3,10.6 114.7,10.2 112,9.9 117.8,8.7 117.3,8.2 129.6,7.6 135.5,8.3 133.2,7.4 141.4,6.5Z"/>
+     <g id="ctry"></g><g id="atks"></g><g id="pins"></g>
+    </svg>
+   </div>
+   <ul class="maplegend" aria-label="Map key">
+    <li><i class="k1"></i>War or military mission</li><li><i class="k2"></i>Peacekeepers or air patrols</li><li><i class="k3"></i>Attack on Americans</li><li><i class="k4"></i>No mission sent</li>
+   </ul>
+  </div>
+ </div>
+ <div class="missions" id="missions" role="group" aria-label="Fly to a place on the map">
+  <span class="lab" aria-hidden="true">Fly to</span>
+  <button type="button" class="key" data-m="gulf" aria-pressed="false">Persian Gulf</button>
+  <button type="button" class="key" data-m="somalia" aria-pressed="false">Somalia</button>
+  <button type="button" class="key" data-m="rwanda" aria-pressed="false">Rwanda</button>
+  <button type="button" class="key" data-m="haiti" aria-pressed="false">Haiti</button>
+  <button type="button" class="key" data-m="bosnia" aria-pressed="false">Bosnia</button>
+  <button type="button" class="key" data-m="kosovo" aria-pressed="false">Kosovo</button>
+  <button type="button" class="key" data-m="michigan" aria-pressed="false">Michigan</button>
+ </div>
+ <p class="flyout" id="flyOut" aria-live="polite">Seven places, ten years, one superpower. Pick a place to see what happened there.</p>
+ <p class="hicnote" id="hicNote">Pick a year to see where American forces were at work. Pick a place to read what happened there.</p>
+</header>
+
+<div id="parts"></div>
+<section class="opening" aria-labelledby="openH">
+ <div class="wrap sheet" data-sheet="Briefing sheet">
+  <h2 id="openH" class="sr">About this lesson</h2>
+  <p class="lede">On Christmas Day 1991 the red Soviet flag came down over the Kremlin for the last time. For forty-five years the United States had measured everything it did overseas against one rival. Now the rival was gone, and no country on Earth could match American money, weapons or reach. This lesson follows what the United States did with that power in the ten years that came next: one big war, four smaller missions, one genocide it chose not to stop, and a new kind of enemy that armies were not built to fight.</p>
+  <p class="bigq">When you are the only superpower, every crisis lands on your desk. Which ones do you answer?</p>
+  <div class="meta"><span>Michigan USHG 9.2.1</span><span>11 parts</span><span>12 instruments</span><span>9 written reports</span><span>About 75 minutes</span></div>
+  <div class="lenses">
+   <h2>Three lenses to carry</h2>
+   <p>Michigan's standard asks you to explain the role of the United States as a superpower after the Cold War, including its advantages, its disadvantages and its new challenges. Every part of this lesson is tagged with the lenses it shows best.</p>
+   <dl>
+    <div><dt><span class="chip adv">Advantage</span></dt><dd>What being the strongest country let the United States do that no one else could.</dd></div>
+    <div><dt><span class="chip dis">Disadvantage</span></dt><dd>What that power cost, in lives, money, trust and blame.</dd></div>
+    <div><dt><span class="chip chal">New challenge</span></dt><dd>Problems the Cold War never prepared the country for.</dd></div>
+   </dl>
+  </div>
+  <ol class="toc" aria-label="Parts of this lesson">
+   <li><a href="#alone"><b>01</b><span>The last one standing</span></a></li>
+   <li><a href="#line"><b>02</b><span>A line in the sand</span></a></li>
+   <li><a href="#storm"><b>03</b><span>One hundred hours</span></a></li>
+   <li><a href="#dearborn"><b>04</b><span>The war comes home to Dearborn</span></a></li>
+   <li><a href="#somalia"><b>05</b><span>Feed the hungry, then what?</span></a></li>
+   <li><a href="#rwanda"><b>06</b><span>One hundred days</span></a></li>
+   <li><a href="#haiti"><b>07</b><span>Restore democracy</span></a></li>
+   <li><a href="#bosnia"><b>08</b><span>The road to Dayton</span></a></li>
+   <li><a href="#kosovo"><b>09</b><span>War from 15,000 feet</span></a></li>
+   <li><a href="#threats"><b>10</b><span>New kinds of enemies</span></a></li>
+   <li><a href="#verdict"><b>11</b><span>The world's policeman?</span></a></li>
+  </ol>
+ </div>
+</section>
+
+<section class="seg" id="alone" data-who="President George H. W. Bush, Soviet leader Mikhail Gorbachev, Congress and the American military." data-what="The end of the Cold War leaves the United States as the only superpower, and Americans expect a peace dividend." data-when="1989 to 1991" data-where="Washington, Berlin and Moscow.">
+ <div class="wrap sheet" data-sheet="Sheet 01 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>01</b></div></div><div><span class="dateline">Washington, Berlin and Moscow · 1989 to 1991</span><h2>The last one standing</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>A <strong>superpower</strong> is a country strong enough to shape events anywhere in the world. From 1945 to 1991 there were two of them. Then the Berlin Wall opened in November 1989, Germany reunited in 1990, and on December 25, 1991, the Soviet Union broke apart into fifteen countries.</p>
+    <p>That left the United States with advantages no country had held in modern times. It had the largest economy in the world. It had the only military that could carry a large army across an ocean and keep it supplied. It had allies on every continent. And it had no enemy able to stop it.</p>
+    <p>It also left questions. For forty-five years the answer to "Why are American troops there?" had been "To hold back communism." What was the answer now? And if the great threat was gone, did the country still need a Cold War sized military? Americans began to talk about a <strong>peace dividend</strong>: money saved on defense that could be spent at home or left in taxpayers' pockets.</p>
+    <p>President George H. W. Bush gave his answer to Congress on September 11, 1990, six weeks after Iraq invaded its neighbor Kuwait. Out of the crisis, he said, could come "a new world order," in which countries work together to turn back aggression, with the United States in the lead. The rest of this lesson tests that idea against what happened.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/congress-1990.webp" width="700" height="500" alt="President George H. W. Bush speaks at the rostrum of the House chamber. Vice President Dan Quayle and Speaker Tom Foley sit behind him in front of a large American flag." loading="lazy"><figcaption><b>September 11, 1990</b>President Bush tells a joint session of Congress that a "new world order" can come out of the Persian Gulf crisis. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="console" id="divC">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Budget monitor · national defense</div>
+   <h3>The peace dividend</h3>
+   <p class="how">Each bar is one year. Its height is the share of everything the American economy produced that the government spent on national defense. Press a year to read what else was happening.</p>
+   <div class="keys" id="divKeys" role="group" aria-label="Year"></div>
+   <div class="screen" id="divScreen">
+    <div class="bars" id="divBars" role="img" aria-label="Bar chart of United States national defense spending as a share of the economy, 1989 to 2000. It falls from 5.6 percent in 1989 to 3.0 percent in 1999 and 2000, with a small rise to 5.4 percent in 1991, the year of the Gulf War."></div>
+   </div>
+   <p class="readout" id="divOut" aria-live="polite">In 1985, at the height of the Reagan military buildup, defense took 6.1 percent of the economy. Press a year to follow what happened next.</p>
+   <p class="srcnote">Source: Office of Management and Budget, Historical Tables, national defense outlays as a percentage of gross domestic product, fiscal years 1985 to 2000.</p>
+  </div>
+
+  <div class="qbox"><h4>Report 01 · The only superpower</h4>
+   <div class="q"><label for="q-alone-1">What advantages did the United States have as the world's only superpower in 1991? Then use the peace dividend chart: what happened to defense spending during the 1990s, and what problem could that cause for a country that keeps taking on new missions?</label><textarea id="q-alone-1" rows="7" data-q="What advantages did the United States have as the world's only superpower in 1991? Then use the peace dividend chart: what happened to defense spending during the 1990s, and what problem could that cause for a country that keeps taking on new missions?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="line" data-who="Iraqi dictator Saddam Hussein, President George H. W. Bush, General Norman Schwarzkopf, the United Nations Security Council, Congress, and Michigan's two senators and eighteen representatives." data-what="Iraq's invasion of Kuwait, the coalition the United States built against it, and the vote in Congress to authorize war." data-when="August 2, 1990 to January 15, 1991" data-where="Kuwait, Saudi Arabia, the United Nations in New York, and the Capitol in Washington.">
+ <div class="wrap sheet" data-sheet="Sheet 02 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>02</b></div></div><div><span class="dateline">Kuwait, Saudi Arabia and Washington · August 1990 to January 1991</span><h2>A line in the sand</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li><li class="chip dis">Disadvantage</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>On August 2, 1990, Iraq's dictator, Saddam Hussein, sent his army into Kuwait, a small neighbor rich in oil, and announced that Kuwait now belonged to Iraq. His tanks stopped at the border of Saudi Arabia, which held more oil than any country on Earth.</p>
+    <p>President Bush met with his National Security Council that morning. Three days later he gave his answer to reporters on the White House lawn: "This will not stand, this aggression against Kuwait." Within the week American troops were landing in Saudi Arabia to defend it. By winter there were hundreds of thousands of them.</p>
+    <p>Here is the superpower's advantage at work. During the Cold War, the Soviet Union would have blocked the United States at the United Nations. Now it voted with it. On November 29, 1990, Security Council Resolution 678 gave Iraq until January 15, 1991, to leave Kuwait and approved "all necessary means" to force it out after that. More than 30 countries joined the American-led <strong>coalition</strong>, including Arab countries such as Egypt, Syria and Saudi Arabia.</p>
+    <p>One step was left. The Constitution gives Congress, not the president, the power to declare war. For three days in January 1991 the House and Senate debated. Supporters said that aggression left alone invites more of it, and that <strong>sanctions</strong> (cutting off Iraq's trade) would never push Saddam out. Opponents said sanctions needed more time and warned that thousands of Americans could die in the desert. On January 12 they voted.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/nsc-1990.webp" width="1100" height="873" alt="President Bush sits at the long Cabinet Room table with his advisers while a crowd of photographers and microphone booms lean in from the far side of the room." loading="lazy"><figcaption><b>August 2, 1990</b>The National Security Council meets hours after Iraq invades Kuwait. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/kuwait-map-1991.webp" width="1000" height="833" alt="Map of the Middle East. Kuwait is a small country at the top of the Persian Gulf, between Iraq to the north and Saudi Arabia to the south." loading="lazy"><figcaption><b>The Middle East, 1991</b>Find Kuwait at the top of the Persian Gulf, squeezed between Iraq and Saudi Arabia. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+  <div class="pair">
+   <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/troops-1990.webp" width="700" height="475" alt="Hundreds of American soldiers in desert camouflage sit packed together on the sand, facing a distant platform." loading="lazy"><figcaption><b>November 22, 1990</b>American troops in the Saudi desert gather to hear the president on Thanksgiving Day. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/humvee-1990.webp" width="1100" height="733" alt="President Bush, in a light blue shirt, leans out of the back window of a tan military truck. General Norman Schwarzkopf, in desert camouflage, leans out of the front window." loading="lazy"><figcaption><b>Thanksgiving 1990</b>President Bush rides with General Norman Schwarzkopf, the American commander, in Saudi Arabia. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+  </div>
+
+  <div class="console" id="rollcall">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Roll call · January 12, 1991</div>
+   <h3>Call the roll</h3>
+   <p class="how">Make a prediction first. In 1991 Michigan had 20 members of Congress: two senators and eighteen representatives. How do you think they voted on going to war?</p>
+   <div class="keys" id="rcGuess" role="group" aria-label="Your prediction for Michigan">
+    <button type="button" class="key" data-g="yes" aria-pressed="false">Most voted yes</button>
+    <button type="button" class="key" data-g="split" aria-pressed="false">Close to even</button>
+    <button type="button" class="key" data-g="no" aria-pressed="false">Most voted no</button>
+   </div>
+   <div class="btnrow"><button type="button" class="btn" id="rcCall">Call the roll</button></div>
+   <div class="screen" id="rcScreen">
+    <div class="tally" id="rcTally">
+     <div class="trow"><span>Senate</span><div class="tbar"><span class="y" data-w="52.5"></span><span class="n" data-w="47.5"></span></div><span class="tnum">52 yes · 47 no</span></div>
+     <div class="trow"><span>House</span><div class="tbar"><span class="y" data-w="57.7"></span><span class="n" data-w="42.3"></span></div><span class="tnum">250 yes · 183 no</span></div>
+    </div>
+    <ul class="deleg" id="rcDeleg" aria-label="Michigan's members of Congress, January 1991">
+     <li data-v="n"><small>Senate · Democrat</small>Carl Levin<em></em></li>
+     <li data-v="n"><small>Senate · Democrat</small>Donald Riegle<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>David Bonior<em></em></li>
+     <li data-v="y"><small>House · Republican</small>William Broomfield<em></em></li>
+     <li data-v="y"><small>House · Republican</small>Dave Camp<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Bob Carr<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Barbara-Rose Collins<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>John Conyers<em></em></li>
+     <li data-v="y"><small>House · Republican</small>Robert Davis<em></em></li>
+     <li data-v="y"><small>House · Democrat</small>John Dingell<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>William Ford<em></em></li>
+     <li data-v="y"><small>House · Republican</small>Paul Henry<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Dennis Hertel<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Dale Kildee<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Sander Levin<em></em></li>
+     <li data-v="y"><small>House · Republican</small>Carl Pursell<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Bob Traxler<em></em></li>
+     <li data-v="y"><small>House · Republican</small>Fred Upton<em></em></li>
+     <li data-v="y"><small>House · Republican</small>Guy Vander Jagt<em></em></li>
+     <li data-v="n"><small>House · Democrat</small>Howard Wolpe<em></em></li>
+    </ul>
+   </div>
+   <p class="readout" id="rcOut" aria-live="polite">Blue will mean yes, use force. Amber will mean no, not yet.</p>
+   <p class="srcnote">Source: Congressional Record, January 12, 1991: Senate Joint Resolution 2 and House Joint Resolution 77, the Authorization for Use of Military Force Against Iraq Resolution.</p>
+  </div>
+
+  <div class="qbox"><h4>Report 02 · The vote</h4>
+   <div class="q"><label for="q-line-1">Congress approved the use of force by 52 to 47 in the Senate and 250 to 183 in the House, and Michigan's own delegation split. Give the strongest argument for voting yes and the strongest argument for voting no. Which way would you have voted, and why?</label><textarea id="q-line-1" rows="7" data-q="Congress approved the use of force by 52 to 47 in the Senate and 250 to 183 in the House, and Michigan's own delegation split. Give the strongest argument for voting yes and the strongest argument for voting no. Which way would you have voted, and why?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="storm" data-who="The coalition's pilots and soldiers, General Colin Powell, General Norman Schwarzkopf, Iraq's army, and Iraqi Kurds and Shia who rose up after the war." data-what="Operation Desert Storm: five weeks of bombing, a ground war of about one hundred hours, who paid for it, and what it left unfinished." data-when="January 16 to April 1991, and the twelve years of patrols that followed" data-where="Kuwait, Iraq, the Persian Gulf, and American living rooms.">
+ <div class="wrap sheet" data-sheet="Sheet 03 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>03</b></div></div><div><span class="dateline">Kuwait and Iraq · January to April 1991</span><h2>One hundred hours</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li><li class="chip dis">Disadvantage</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>The deadline passed. On the night of January 16, 1991, coalition aircraft and cruise missiles struck Iraq, and Americans watched a war begin live on television. For five weeks the coalition bombed Iraq's air defenses, command posts, bridges and army.</p>
+    <p>On February 24 the ground war began. Instead of charging straight into Kuwait, coalition tanks swung wide through the empty desert to the west and cut the Iraqi army off from behind. It was over in about one hundred hours. Kuwait was free, and President Bush ordered the shooting to stop.</p>
+    <p>About 697,000 Americans served in the war. One hundred forty-seven died in battle and 145 more in accidents and from other causes. Iraq's losses were far higher, and no one has an exact count. Americans who remembered Vietnam had braced for something much worse.</p>
+    <p>The war also showed what a superpower's friends could be asked to do. Other countries did not just send troops. They sent money.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/oval-tv-1991.webp" width="700" height="465" alt="President Bush, in shirtsleeves at a desk, reaches out to adjust a small television set showing a news broadcast." loading="lazy"><figcaption><b>January 16, 1991</b>The president watches television news of the first air strikes from his study next to the Oval Office. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/powell-brief-1991.webp" width="600" height="412" alt="General Colin Powell, in uniform, stands beside two large maps on easels and gestures while the president and his advisers sit listening in a White House room." loading="lazy"><figcaption><b>February 24, 1991</b>General Colin Powell, the nation's top military officer, briefs the president on the first day of the ground war. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+  <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/briefing-graphic-1991.webp" width="1100" height="761" alt="Military map of Kuwait, southern Iraq and northern Saudi Arabia showing terrain, roads and airfields." loading="lazy"><figcaption><b>Briefing map, 1991</b>The Defense Mapping Agency printed this map of Kuwait and southern Iraq for briefings during the war. Trace the open desert west of Kuwait, where the coalition's tanks went around. Library of Congress.</figcaption></figure>
+
+  <div class="console" id="paid">
+   <div class="bar" aria-hidden="true"><i></i><i></i>The bill · 1991</div>
+   <h3>Who paid for the Gulf War?</h3>
+   <p class="how">The war cost the United States about $61 billion. Guess first: what share of that did other countries pay?</p>
+   <label class="altlab" for="paidGuess"><span>Your guess: paid by other countries</span><b id="paidBig">50%</b></label>
+   <input type="range" id="paidGuess" min="0" max="100" step="5" value="50" data-desk-skip>
+   <div class="btnrow" style="margin-top:14px"><button type="button" class="btn" id="paidShow">Show the bill</button></div>
+   <div style="margin-top:16px"><div class="screen" id="paidScreen">
+    <div class="ledger" id="paidLedger">
+     <div class="lrow"><span>Saudi Arabia, Kuwait and other Gulf states</span><div class="lbar"><span data-w="59"></span><em data-t="$36 billion"></em></div></div>
+     <div class="lrow"><span>Germany and Japan</span><div class="lbar"><span data-w="26"></span><em data-t="$16 billion"></em></div></div>
+     <div class="lrow"><span>Other allies</span><div class="lbar"><span data-w="3.3"></span><em data-t="about $2 billion"></em></div></div>
+     <div class="lrow"><span>American taxpayers</span><div class="lbar us"><span data-w="11.5"></span><em data-t="about $7 billion"></em></div></div>
+    </div>
+   </div></div>
+   <output id="paidOut" for="paidGuess">Set your guess, then show the bill.</output>
+   <p class="srcnote">Source: Department of Defense and Congressional Research Service figures on the cost of the war and on allied contributions. Rounded.</p>
+  </div>
+
+  <h3 class="sub">The war on television</h3>
+  <div class="cols">
+   <div class="prose">
+    <p>This was the first war Americans watched through the nose of a bomb. Night after night, military briefers played video from aircraft cameras: a gray building in the crosshairs, a silent flash, the next target. It looked clean and exact.</p>
+    <p>The film here is one of those tapes. An A-6 Intruder from the aircraft carrier USS <i>Theodore Roosevelt</i> is bombing an Iraqi radar station at Safwan, near the Kuwait border, on January 30, 1991. The camera sees heat, not light, so warm things glow white. There is no sound, and you never see a person.</p>
+    <p>Years later Congress's own investigators checked the claims. The General Accounting Office found in 1997 that 92 percent of the munitions dropped in the air war were ordinary unguided bombs, and that the claim of "one target, one bomb" could not be backed up. The war on the screen was real. It was also a small, carefully chosen slice of the war.</p>
+   </div>
+   <div>
+    <figure class="film">
+     <video id="safwanFilm" controls preload="none" playsinline poster="/storyhub/ush9/lone-superpower/assets/safwan-poster.webp" width="640" height="480">
+      <source src="/storyhub/ush9/lone-superpower/media/safwan-1991.mp4" type="video/mp4">
+      <track kind="captions" src="/storyhub/ush9/lone-superpower/media/safwan-1991.vtt" srclang="en" label="English" default>
+     </video>
+     <figcaption><b>Safwan, Iraq · January 30, 1991</b>Fifty-three seconds of infrared bomb camera film from a Navy A-6E Intruder. Silent. Department of Defense film, National Archives.</figcaption>
+    </figure>
+    <details class="transcript">
+     <summary>What the film shows</summary>
+     <p><span class="t">0:00</span>A handwritten title card: "30 JAN. SAFWAN GCI SITE." It names the two-man crew and the bombs, Mark 82s. A GCI site is a radar station that guides fighter planes.</p>
+     <p><span class="t">0:03</span>The infrared camera looks down at the desert at night. Warm things look white and cool things look dark.</p>
+     <p><span class="t">0:27</span>The crew holds the camera steady on a group of buildings as the plane flies toward them.</p>
+     <p><span class="t">0:44</span>The bombs hit. The screen fills with white, then the glow fades. No people can be seen at any point.</p>
+    </details>
+   </div>
+  </div>
+
+  <div class="console" id="cam">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Bomb camera</div>
+   <h3>Two ways to see a war</h3>
+   <p class="how" id="camHow">Pick a picture. Then press Bomb camera view to see it the way an infrared sight would show it. Ask yourself what the sight keeps and what it leaves out.</p>
+   <div class="keys" id="camPick" role="group" aria-label="Picture">
+    <button type="button" class="key" data-i="0" aria-pressed="true">The convoy</button>
+    <button type="button" class="key" data-i="1" aria-pressed="false">The flight deck</button>
+    <button type="button" class="key" data-i="2" aria-pressed="false">The soldier</button>
+   </div>
+   <div class="btnrow" style="margin-bottom:12px"><button type="button" class="btn ghost" id="camAll" aria-pressed="false">Bomb camera view</button></div>
+   <div class="camwrap"><div class="lens" id="camFig"><img id="camImg" src="/storyhub/ush9/lone-superpower/assets/convoy-1991.webp" width="921" height="684" alt="A line of American Army trucks and Humvees drives toward the camera on a desert road under a hazy pink sky." loading="lazy"></div></div>
+   <p class="readout" id="camOut" aria-live="polite"></p>
+   <p class="srcnote">Stills from Department of Defense films, National Archives. The infrared look is drawn by this page and is a simulation, not real sensor footage.</p>
+  </div>
+
+  <h3 class="sub">What the war left behind</h3>
+  <div class="cols">
+   <div class="prose">
+    <p>President Bush stopped the war once Kuwait was free. The United Nations had approved freeing Kuwait, not taking over Iraq, and the Arab countries in the coalition had not signed up to occupy an Arab capital. So Saddam Hussein stayed in power.</p>
+    <p>In March 1991, Shia Muslims in southern Iraq and Kurds in the north rose up against him. His army crushed both revolts, and huge numbers of people fled toward the borders. The United States, Britain and France answered with <strong>no-fly zones</strong>: parts of Iraq's sky where Iraqi aircraft were forbidden. American pilots patrolled them for the next twelve years, flying from bases in Saudi Arabia and Turkey. The sanctions on Iraq stayed in place too.</p>
+    <p>The hundred-hour war never quite ended. Keep an eye on those troops in Saudi Arabia. They come back into the story in Part 10.</p>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/kurdish-lands-1992.webp" width="1000" height="1080" alt="Map showing the lands where Kurdish people live, shaded across the mountains where Turkey, Iraq, Iran and Syria meet." loading="lazy"><figcaption><b>The Kurdish lands, 1992</b>The shaded area is where Kurds live, split among four countries. Iraq's Kurds rose up in March 1991 and fled into these mountains when the revolt failed. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+  <div class="pair">
+   <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/congress-1991.webp" width="1100" height="738" alt="Members of Congress stand and applaud on the House floor as President Bush stands at the rostrum under a large American flag." loading="lazy"><figcaption><b>March 6, 1991</b>Congress gives the president a standing ovation as he reports that the war is over. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/parade-1991.webp" width="1100" height="733" alt="Soldiers in desert camouflage march down a wide Washington avenue carrying the American flag and military flags while crowds line both sides of the street." loading="lazy"><figcaption><b>June 8, 1991</b>The National Victory Celebration parade in Washington welcomes the troops home. George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+  </div>
+
+  <div class="qbox"><h4>Report 03 · Desert Storm</h4>
+   <div class="q"><label for="q-storm-1">Was the Gulf War a success for the United States? Use the bill and at least one photograph or the bomb camera film as evidence. Then explain one thing the war left unfinished.</label><textarea id="q-storm-1" rows="7" data-q="Was the Gulf War a success for the United States? Use the bill and at least one photograph or the bomb camera film as evidence. Then explain one thing the war left unfinished."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="dearborn" data-who="Iraqi refugees, many of them Shia Muslims from southern Iraq, the Arab American families already living in Dearborn and Detroit, the community group ACCESS, and Dearborn's public schools." data-what="How refugees from the Gulf War and the failed 1991 uprisings were resettled in southeast Michigan." data-when="1991 to 1998" data-where="Dearborn and Detroit, Michigan, and a refugee camp in the Saudi desert.">
+ <div class="wrap sheet" data-sheet="Sheet 04 of 11 · Michigan">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>04</b></div></div><div><span class="dateline">Dearborn and Detroit, Michigan · 1991 to 1998</span><h2>The war comes home to Dearborn</h2><ul class="chips" aria-label="Lenses"><li class="chip dis">Disadvantage</li><li class="chip chal">New challenge</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Wars set people moving. When the 1991 uprisings failed, tens of thousands of Iraqis fled across the border into Saudi Arabia and were held in a camp in the open desert. Many were Shia Muslims from southern Iraq. They could not go home while Saddam Hussein ruled, and Saudi Arabia would not let them stay for good.</p>
+    <p>The United States had encouraged Iraqis to rise up. Now it agreed to take some of them in. Between June 1991 and the end of 1996, it admitted 10,046 Iraqi refugees from Saudi Arabia.</p>
+    <p>Many of them chose southeast Michigan, and for a good reason. Dearborn and Detroit were already home to one of the largest Arab American communities in the country, built over a hundred years by Lebanese, Yemeni, Palestinian and Iraqi families, many of whom first came to work in the auto plants. A newcomer could find a mosque or a church, a grocery store with familiar food, and neighbors who spoke Arabic. ACCESS, a community center founded in Dearborn in 1971, helped families find housing, jobs and English classes.</p>
+    <p>Starting in 1995, Dearborn's public schools enrolled more than 620 Iraqi refugee students. Many had spent years in the desert camp. At schools such as Salina Elementary, in the south end near the Ford Rouge plant, children learned English and caught up on missed school at the same time.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/dearborn-museum.webp" width="1024" height="609" alt="The front of the Arab American National Museum, a pale stone building with patterned screens and a blue tile panel with Arabic calligraphy over the entrance." loading="lazy"><figcaption><b>Dearborn, Michigan</b>The Arab American National Museum opened on Michigan Avenue in 2005 to tell the story of families like the ones in this part. Photograph by Carol M. Highsmith, 2019, Library of Congress.</figcaption></figure>
+    <ul class="facts">
+     <li><b>10,046</b>Iraqi refugees admitted to the United States from Saudi Arabia, June 1991 to 1996</li>
+     <li><b>620+</b>Iraqi refugee students enrolled in Dearborn schools starting in 1995</li>
+     <li><b>1971</b>The year ACCESS opened in Dearborn's south end</li>
+    </ul>
+   </div>
+  </div>
+  <div class="lensnote"><span class="chip dis">Disadvantage</span><span class="chip chal">New challenge</span><p>A superpower's wars do not stay overseas. They come home as veterans, as bills, and as new neighbors who need a place to live and a seat in school. Michigan was part of the Gulf War in the vote in Part 02, and it was part of what came after.</p></div>
+
+  <div class="qbox"><h4>Report 04 · Michigan</h4>
+   <div class="q"><label for="q-dearborn-1">How did a war on the other side of the world change a Michigan city? Explain why Iraqi refugees came to Dearborn and what the community and its schools did to receive them. What does this show about the responsibilities that follow a war?</label><textarea id="q-dearborn-1" rows="7" data-q="How did a war on the other side of the world change a Michigan city? Explain why Iraqi refugees came to Dearborn and what the community and its schools did to receive them. What does this show about the responsibilities that follow a war?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="somalia" data-who="Somalis caught in a famine and a civil war, President George H. W. Bush, President Bill Clinton, United Nations peacekeepers, the warlord Mohamed Farrah Aidid, and the American soldiers of Task Force Ranger." data-what="Operation Restore Hope, a mission to protect food aid that grew into a hunt for a warlord and ended after the Battle of Mogadishu." data-when="December 1992 to March 1994" data-where="Mogadishu and Baidoa, Somalia, on the Horn of Africa.">
+ <div class="wrap sheet" data-sheet="Sheet 05 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>05</b></div></div><div><span class="dateline">Mogadishu and Baidoa, Somalia · December 1992 to March 1994</span><h2>Feed the hungry, then what?</h2><ul class="chips" aria-label="Lenses"><li class="chip dis">Disadvantage</li><li class="chip chal">New challenge</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>By 1992 Somalia, on the Horn of Africa, had no government at all. Rival militias fought over the capital, Mogadishu, and stole the food that relief agencies shipped in. An estimated 300,000 Somalis starved to death. Americans saw the pictures on the evening news.</p>
+    <p>In December 1992, in his last weeks as president, George H. W. Bush ordered 25,000 American troops to Somalia to guard the food. He called it Operation Restore Hope. The first Marines came ashore on December 9.</p>
+    <p>Notice what was missing. There was no oil at stake, no ally to defend and no enemy army. A superpower was using its military simply to keep strangers alive. People began calling this kind of mission a <strong>humanitarian intervention</strong>.</p>
+    <p>At first it worked. Convoys got through and the famine eased. On New Year's Day 1993, Bush visited an orphanage in the town of Baidoa. Then the mission began to change.</p>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/somalia-map.webp" width="900" height="1016" alt="Map of Somalia, a long country shaped like the number 7 along the coast of the Indian Ocean and the Gulf of Aden, bordered by Ethiopia and Kenya. Mogadishu is on the southern coast." loading="lazy"><figcaption><b>Somalia</b>Find Mogadishu, the capital, on the southern coast. Baidoa is inland to the northwest. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+  <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/somalia-brief-1992.webp" width="1100" height="208" alt="A strip of five film frames from a photographer's contact sheet. In each, President Bush sits in the Oval Office with General Colin Powell, in uniform, and other advisers around a low table with yellow flowers." loading="lazy"><figcaption><b>December 3, 1992</b>Five frames from one roll of film: the president is briefed on Somalia by General Colin Powell and Defense Secretary Dick Cheney, the day before he announces the mission. Photographs by Carol Powers, George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+  <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/baidoa-1993.webp" width="1100" height="423" alt="Two rows of film frames from a photographer's contact sheet. In each frame President Bush, in a tan military shirt, stands in a crowd of Somali children and American soldiers." loading="lazy"><figcaption><b>January 1, 1993</b>A strip from the White House photographer's contact sheet: President Bush among children at an orphanage in Baidoa. Photographs by David Valdez, George H. W. Bush Presidential Library, National Archives.</figcaption></figure>
+
+  <div class="console" id="creep">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Mission log · Somalia</div>
+   <h3>Watch the mission grow</h3>
+   <p class="how">Step through four moments. The needle shows how big a job the troops were being asked to do.</p>
+   <div class="keys" id="creepKeys" role="group" aria-label="Moment in the mission">
+    <button type="button" class="key" data-i="0" aria-pressed="true">Dec 1992 · Guard the food</button>
+    <button type="button" class="key" data-i="1" aria-pressed="false">May 1993 · Hand it to the UN</button>
+    <button type="button" class="key" data-i="2" aria-pressed="false">Summer 1993 · Hunt a warlord</button>
+    <button type="button" class="key" data-i="3" aria-pressed="false">Oct 3, 1993 · Mogadishu</button>
+   </div>
+   <div class="screen" id="creepScreen">
+    <div class="meterlab" aria-hidden="true"><span>Guard the food</span><span>Rebuild a country</span><span>Hunt a warlord</span></div>
+    <div class="meter" aria-hidden="true"><div class="track"></div><div class="needle" id="creepNeedle"></div></div>
+    <p class="readout" id="creepOut" aria-live="polite"><b>December 1992.</b> Operation Restore Hope. About 25,000 American troops lead a force from many countries. The job is narrow: open the roads and protect the food. The famine eases.</p>
+   </div>
+   <p class="srcnote">Sources: Office of the Historian, U.S. Department of State, "Somalia, 1992 to 1993"; PBS Frontline, "Ambush in Mogadishu," chronology.</p>
+  </div>
+
+  <div class="pair">
+   <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/somalia-street-1993.webp" width="921" height="684" alt="Two American soldiers in desert helmets and body armor, one holding a rifle, stand close to a Somali man in a narrow street." loading="lazy"><figcaption><b>January 18, 1993</b>American soldiers talk with a Somali man during Operation Restore Hope. Still from a Department of Defense film, National Archives.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/somalia-search-1993.webp" width="921" height="684" alt="Seen from inside a dark building, an American soldier with a rifle stands in a bright doorway looking out at green scrubland." loading="lazy"><figcaption><b>January 25, 1993</b>A soldier stands guard in a doorway during a search for weapons. Still from a Department of Defense film, National Archives.</figcaption></figure>
+  </div>
+  <div class="lensnote"><span class="chip dis">Disadvantage</span><span class="chip chal">New challenge</span><p>A job that keeps growing past what the troops were sent to do is called <strong>mission creep</strong>. Americans had supported feeding starving people. They did not support losing soldiers in a fight they did not understand. On May 3, 1994, President Clinton signed new rules that set strict tests before the United States would join or support a United Nations peacekeeping mission. By then the next crisis had already begun.</p></div>
+
+  <div class="qbox"><h4>Report 05 · Mission creep</h4>
+   <div class="q"><label for="q-somalia-1">Explain mission creep using Somalia. How did the job change between December 1992 and October 1993, and why did the United States leave? What lesson do you think American leaders took away?</label><textarea id="q-somalia-1" rows="7" data-q="Explain mission creep using Somalia. How did the job change between December 1992 and October 1993, and why did the United States leave? What lesson do you think American leaders took away?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="rwanda" data-who="Rwanda's Tutsi minority and Hutu majority, a small United Nations force led by Canadian General Roméo Dallaire, the UN Security Council, and President Bill Clinton and his advisers." data-what="The genocide in Rwanda, and the decision by the United States and the United Nations not to step in." data-when="April 6 to mid-July 1994, and Clinton's visit on March 25, 1998" data-where="Kigali, Rwanda, in central Africa; the United Nations in New York; and Washington.">
+ <div class="wrap sheet" data-sheet="Sheet 06 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>06</b></div></div><div><span class="dateline">Kigali, Rwanda, New York and Washington · April to July 1994</span><h2>One hundred days</h2><ul class="chips" aria-label="Lenses"><li class="chip dis">Disadvantage</li><li class="chip chal">New challenge</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Rwanda is a small, crowded country in central Africa. On the evening of April 6, 1994, a plane carrying its president was shot down. Within hours, extremists from the Hutu majority began to carry out a plan: kill every member of the Tutsi minority, and any Hutu who stood in the way. Soldiers and militias did the killing, and neighbors were pushed to join in. Radio broadcasts told them where to go.</p>
+    <p>The United Nations estimates that more than one million people were murdered in about one hundred days.</p>
+    <p>A small UN peacekeeping force was already in the country, led by a Canadian general, Roméo Dallaire. On the first day, ten of its Belgian soldiers were killed, and Belgium brought the rest home. Two weeks later the Security Council, with American support, cut the force from 2,165 soldiers to 270.</p>
+    <p>The United States sent no troops. Its last soldiers had left Somalia twelve days before the killing began, and no one in Washington wanted another mission in Africa. Officials even avoided the word <strong>genocide</strong>, because the United States had signed a treaty promising to prevent and punish that crime.</p>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/rwanda-map-1996.webp" width="900" height="1171" alt="Shaded relief map of Rwanda and Burundi, two small mountainous countries between Zaire, Uganda and Tanzania. Kigali is near the center of Rwanda." loading="lazy"><figcaption><b>Rwanda and Burundi, 1996</b>Rwanda is smaller than the state of Maryland. Kigali, the capital, sits near its center. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+
+  <h3 class="sub">Count the days</h3>
+  <div class="prose"><p>Each square is one day, beginning April 7. The squares outlined in red are days when someone outside Rwanda made a decision. Press one, or step through them in order. This part of the page has no special effects on purpose.</p></div>
+  <div class="days" id="days" role="group" aria-label="One hundred days, April 7 to July 15, 1994"></div>
+  <div class="daykeys"><button type="button" id="dayPrev">Earlier decision</button><button type="button" id="dayNext">Next decision</button></div>
+  <div class="dayout" id="dayOut" aria-live="polite"><b>April 6, 1994</b>The president's plane is shot down over Kigali. The killing starts before morning.</div>
+
+  <div class="cols" style="margin-top:30px">
+   <div class="prose">
+    <p>Four years later, on March 25, 1998, President Clinton stopped at the airport in Kigali and spoke to people who had survived. The international community, he said, "must bear its share of responsibility." The United States and other countries "did not immediately call these crimes by their rightful name: genocide."</p>
+    <blockquote class="voice">We did not act quickly enough after the killing began.<footer>President Bill Clinton, Kigali, Rwanda, March 25, 1998</footer></blockquote>
+   </div>
+   <div class="lensnote" style="margin-top:0"><span class="chip dis">Disadvantage</span><span class="chip chal">New challenge</span><p>Only a superpower could have moved soldiers to central Africa in days. When it chose not to go, no one else went either. Being the one country that can act means being asked, afterward, why you did not.</p></div>
+  </div>
+
+  <div class="qbox"><h4>Report 06 · The mission not taken</h4>
+   <div class="q"><label for="q-rwanda-1">Why did the United States stay out of Rwanda in 1994? Use the hundred-day grid and what you learned about Somalia. Then respond to President Clinton's 1998 words: does a superpower have a responsibility to stop a genocide? Explain your thinking.</label><textarea id="q-rwanda-1" rows="7" data-q="Why did the United States stay out of Rwanda in 1994? Use the hundred-day grid and what you learned about Somalia. Then respond to President Clinton's 1998 words: does a superpower have a responsibility to stop a genocide? Explain your thinking."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="haiti" data-who="Haitian President Jean-Bertrand Aristide, the generals who overthrew him, President Bill Clinton, former President Jimmy Carter, Senator Sam Nunn and General Colin Powell." data-what="Operation Uphold Democracy: three years of pressure and a threatened invasion that returned Haiti's elected president to office." data-when="September 30, 1991 to March 31, 1995" data-where="Port-au-Prince, Haiti, about 700 miles from Florida; Governors Island, New York; and Washington.">
+ <div class="wrap sheet" data-sheet="Sheet 07 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>07</b></div></div><div><span class="dateline">Port-au-Prince, Haiti and Washington · 1991 to 1995</span><h2>Restore democracy</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li><li class="chip chal">New challenge</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Haiti is about 700 miles from Florida. In December 1990, Haitians chose a priest named Jean-Bertrand Aristide as president in the country's first free election. On September 30, 1991, the army overthrew him. Soldiers and armed gangs hunted his supporters, and tens of thousands of Haitians fled in small boats toward Florida.</p>
+    <p>This crisis was close to home, and the goal was a new one. It was not to stop an invasion or feed the hungry. It was to put an elected president back in his office. To do it, the United States had a whole ladder of tools, and it climbed one rung at a time.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/aristide-1993.webp" width="1100" height="731" alt="President Clinton shakes hands with Jean-Bertrand Aristide, a slight man in a dark suit and glasses, at the door of the Oval Office." loading="lazy"><figcaption><b>March 16, 1993</b>President Clinton welcomes Haiti's exiled president, Jean-Bertrand Aristide, to the Oval Office. Photograph by Bob McNeely, William J. Clinton Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="console" id="haitiC">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Pressure ladder · Haiti</div>
+   <h3>How hard do you push?</h3>
+   <p class="how">A superpower has more tools than its army. Climb the ladder from the bottom rung to the top and read what each tool did.</p>
+   <div class="split">
+    <ol class="ladder" id="ladder">
+     <li><button type="button" data-i="0" aria-pressed="true">Words<small>1991</small></button></li>
+     <li><button type="button" data-i="1" aria-pressed="false">Sanctions<small>1991 to 1993</small></button></li>
+     <li><button type="button" data-i="2" aria-pressed="false">A signed deal<small>July to October 1993</small></button></li>
+     <li><button type="button" data-i="3" aria-pressed="false">Permission to use force<small>July 31, 1994</small></button></li>
+     <li><button type="button" data-i="4" aria-pressed="false">Planes in the air<small>September 18, 1994</small></button></li>
+    </ol>
+    <p class="readout" id="ladderOut" aria-live="polite"><b>Words.</b> The United States and its neighbors in the Americas condemn the coup and refuse to recognize the generals as Haiti's government. The generals stay where they are.</p>
+   </div>
+   <p class="srcnote">Source: Office of the Historian, U.S. Department of State, "Intervention in Haiti, 1994 to 1995."</p>
+  </div>
+
+  <div class="cols" style="margin-top:30px">
+   <div class="prose">
+    <p>On October 15, 1994, Aristide flew home to the presidential palace. On March 31, 1995, the United States handed the mission to the United Nations.</p>
+    <div class="lensnote"><span class="chip adv">Advantage</span><span class="chip chal">New challenge</span><p>The threat of overwhelming force can win without a shot, but only when the other side believes it. And putting a president back took one day. Fixing the poverty, the courts and the police that made the coup possible is not a job soldiers can do. Haiti's troubles did not end in 1994.</p></div>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/haiti-map-1994.webp" width="1000" height="1022" alt="Shaded relief map of Haiti, which covers the western third of the island of Hispaniola, with the tip of Cuba to the northwest across a narrow channel." loading="lazy"><figcaption><b>Haiti, 1994</b>Haiti shares an island with the Dominican Republic. The eastern tip of Cuba is at the upper left. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="bosnia" data-who="Bosnia's Muslims, Serbs and Croats, Serbian President Slobodan Milošević, American diplomat Richard Holbrooke, President Bill Clinton, NATO, and about 20,000 American peacekeepers." data-what="The war in Bosnia, the massacre at Srebrenica, the peace agreement reached at Dayton, Ohio, and the peacekeeping mission that followed." data-when="1992 to 1995, with American peacekeepers staying until 2004" data-where="Sarajevo, Srebrenica and Tuzla in Bosnia, and Wright-Patterson Air Force Base in Dayton, Ohio.">
+ <div class="wrap sheet" data-sheet="Sheet 08 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>08</b></div></div><div><span class="dateline">Sarajevo and Srebrenica, Bosnia, and Dayton, Ohio · 1992 to 2004</span><h2>The road to Dayton</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li><li class="chip dis">Disadvantage</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Yugoslavia was a country in southeastern Europe made up of six republics. When communism collapsed, it broke apart, and the breakup turned into war. The worst of it came in Bosnia, where three peoples lived side by side: Bosniaks, who are Muslim; Serbs, who are Orthodox Christian; and Croats, who are Catholic.</p>
+    <p>When Bosnia declared independence in 1992, Bosnian Serb forces, backed by Serbia's president, Slobodan Milošević, set out to carve off a territory for Serbs only. Their method got a chilling name, <strong>ethnic cleansing</strong>: driving out or killing everyone who was not Serb. They shelled the capital, Sarajevo, for more than three years. The war drove more than two million people from their homes.</p>
+    <p>For three years the United States held back. Many Americans called it Europe's problem. UN peacekeepers were there, but they were not allowed to fight. Then, in July 1995, Bosnian Serb forces overran the town of Srebrenica, which the UN had promised to protect as a "safe area," and murdered more than 7,000 Muslim men and boys.</p>
+    <p>After Srebrenica, NATO warplanes, led by the United States, began bombing Bosnian Serb forces on August 30, 1995. Then the American diplomat Richard Holbrooke brought the presidents of Serbia, Croatia and Bosnia to Wright-Patterson Air Force Base in Dayton, Ohio. He kept them there for three weeks, from November 1 to November 21, until they had a deal.</p>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/yugoslavia-map-1996.webp" width="900" height="853" alt="Shaded relief map of the countries that came out of Yugoslavia: Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro and Macedonia, along the Adriatic Sea across from Italy." loading="lazy"><figcaption><b>The former Yugoslavia, 1996</b>One country became several. Bosnia and Herzegovina is in the middle, between Croatia and Serbia. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="console" id="dayton">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Light table · Dayton, Ohio</div>
+   <h3>Draw the line</h3>
+   <p class="how">The diplomats at Dayton argued over maps like these, town by town. Lay the three maps down in order.</p>
+   <div class="keys" id="mapKeys" role="group" aria-label="Map">
+    <button type="button" class="key" data-i="0" aria-pressed="true">Fall 1995 · The front line</button>
+    <button type="button" class="key" data-i="1" aria-pressed="false">November 1995 · The Dayton map</button>
+    <button type="button" class="key" data-i="2" aria-pressed="false">1996 · The peacekeepers</button>
+   </div>
+   <div class="split">
+    <div class="layers" id="layers">
+     <img class="on" src="/storyhub/ush9/lone-superpower/assets/dayton-ceasefire-1995.webp" width="1000" height="997" alt="Map of Bosnia and Herzegovina in fall 1995. Land held by the Muslim-Croat Federation is green and land held by Bosnian Serb forces is pink, with a thin red line showing the boundary agreed at Dayton." loading="lazy">
+     <img src="/storyhub/ush9/lone-superpower/assets/dayton-1995.webp" width="1000" height="997" alt="Map of Bosnia and Herzegovina under the Dayton agreement. The Muslim-Croat Federation is purple and the Serb area is orange." loading="lazy">
+     <img src="/storyhub/ush9/lone-superpower/assets/ifor-1996.webp" width="1000" height="997" alt="Map of Bosnia and Herzegovina divided into three peacekeeping sectors labeled UK Sector, US Sector and French Sector." loading="lazy">
+    </div>
+    <p class="readout" id="layerOut" aria-live="polite"></p>
+   </div>
+   <p class="srcnote">Central Intelligence Agency maps, 1995 and 1996, Library of Congress. The three sheets have been lined up to the same scale.</p>
+  </div>
+
+  <div class="cols" style="margin-top:30px">
+   <div class="prose">
+    <p>The Dayton Accords kept Bosnia as one country with two halves and sent in 60,000 NATO troops to keep the armies apart. About 20,000 of them were American. On November 27, 1995, President Clinton went on television to explain why he was sending them.</p>
+    <blockquote class="voice">America cannot and must not be the world's policeman. We cannot stop all war for all time, but we can stop some wars.<footer>President Bill Clinton, address to the nation, November 27, 1995</footer></blockquote>
+    <p>He also made a promise: the mission "should and will take about one year." American soldiers stayed in Bosnia for nine years, until the European Union took over at the end of 2004. The peace held the whole time.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/tuzla-1997.webp" width="1100" height="729" alt="President Clinton, in a leather flight jacket, reaches out to shake hands with a crowd of smiling soldiers in camouflage uniforms." loading="lazy"><figcaption><b>December 22, 1997</b>President Clinton greets American soldiers at Tuzla, Bosnia, two years into the "one year" mission. Photograph by Robert McNeely, William J. Clinton Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="qbox"><h4>Report 07 · Force and diplomacy</h4>
+   <div class="q"><label for="q-bosnia-1">Compare Haiti and Bosnia. In each place, how did the United States combine force, or the threat of force, with diplomacy to get an agreement? President Clinton promised the Bosnia mission would take "about one year." It took nine. Was it still worth doing? Explain.</label><textarea id="q-bosnia-1" rows="7" data-q="Compare Haiti and Bosnia. In each place, how did the United States combine force, or the threat of force, with diplomacy to get an agreement? President Clinton promised the Bosnia mission would take &quot;about one year.&quot; It took nine. Was it still worth doing? Explain."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="kosovo" data-who="Kosovo's ethnic Albanians, Serbian President Slobodan Milošević, President Bill Clinton, NATO's pilots, the new NATO members Poland, Hungary and the Czech Republic, and refugee families who came to Detroit." data-what="NATO's 78-day air war over Kosovo, fought without United Nations approval and without ground troops." data-when="March 24 to June 10, 1999" data-where="Kosovo and Serbia in Yugoslavia, NATO air bases in Italy, Fort Dix in New Jersey, and Detroit, Michigan.">
+ <div class="wrap sheet" data-sheet="Sheet 09 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>09</b></div></div><div><span class="dateline">Kosovo, Belgrade and Detroit · 1998 to 1999</span><h2>War from 15,000 feet</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li><li class="chip dis">Disadvantage</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Kosovo was a province of Serbia where most people were ethnic Albanians. In 1998 Slobodan Milošević sent his army and police against Albanian rebels there, and they burned villages as they went. By the end of that year more than 300,000 people had fled their homes. It looked like Bosnia starting over. Peace talks failed in March 1999.</p>
+    <p>On March 24, 1999, NATO began bombing Yugoslavia. Two things made this war different from the Gulf War.</p>
+    <p>First, there was no vote at the UN Security Council, because Russia and China would have blocked it. <strong>NATO</strong>, an alliance created to defend its own members, attacked a country that had not attacked any of them.</p>
+    <p>Second, President Clinton ruled out a ground war before the first bomb fell. "I do not intend to put our troops in Kosovo to fight a war," he told the country that night. He called ending the violence "a moral imperative." So this war would be fought from the sky.</p>
+    <p>The bombing lasted 78 days. NATO flew more than 38,000 missions, and not one NATO airman was killed in combat. But in the first weeks Serbian forces sped up their attacks on the ground and drove hundreds of thousands of Kosovars across the borders. In May a NATO bomb hit the Chinese embassy in Belgrade by mistake. On June 10, Milošević gave in. His forces left, NATO peacekeepers moved in, and the refugees went home.</p>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/lone-superpower/assets/kfor-1999.webp" width="900" height="938" alt="Map of Kosovo divided by heavy lines into five peacekeeping sectors labeled French, UK, Italian, German and US." loading="lazy"><figcaption><b>Kosovo, June 1999</b>After the war NATO's peacekeepers split Kosovo into five sectors. The American sector is in the southeast. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="console" id="altC">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Altimeter · Kosovo, spring 1999</div>
+   <h3>How high do you fly?</h3>
+   <p class="how">You are looking down at a 1999 map of Kosovo. Bring the plane down and then back up. At each height, try to read the names of the towns below you.</p>
+   <div class="split">
+    <div class="alt" id="alt"><img id="altImg" src="/storyhub/ush9/lone-superpower/assets/kosovo-aid-1999.webp" width="1000" height="1193" alt="A 1999 map of Kosovo and the countries around it, showing towns, roads, border crossings and bands of shading for snowfall." loading="lazy"><div class="haze" id="altHaze"></div></div>
+    <div>
+     <label class="altlab" for="altR"><span>Altitude</span><b id="altBig">15,000 ft</b></label>
+     <input type="range" id="altR" min="500" max="15000" step="500" value="15000" data-desk-skip aria-describedby="altOut">
+     <div class="scale" aria-hidden="true"><span>500 ft</span><span>15,000 ft</span></div>
+     <output id="altOut" for="altR"></output>
+    </div>
+   </div>
+   <p class="srcnote">Sources: Human Rights Watch, "Civilian Deaths in the NATO Air Campaign," February 2000; NATO, "Kosovo Air Campaign." Map: Central Intelligence Agency, 1999, Library of Congress.</p>
+  </div>
+
+  <h3 class="sub">A bigger alliance, and new neighbors in Detroit</h3>
+  <div class="prose">
+   <p>Twelve days before the bombing began, on March 12, 1999, Poland, Hungary and the Czech Republic joined NATO. All three had been on the Soviet side of the Cold War. The alliance the United States led was now larger, closer to Russia and at war. Russia's leaders objected to all of it.</p>
+   <p>Some Kosovar refugees were flown to the United States and landed at Fort Dix, an Army base in New Jersey. From there families were resettled around the country, including in the Detroit area, which already had a large Albanian American community. In June 1999 Michigan's Senator Carl Levin and his brother, Representative Sander Levin, met with refugee families who had just arrived in Detroit.</p>
+  </div>
+  <div class="lensnote"><span class="chip adv">Advantage</span><span class="chip dis">Disadvantage</span><p>No other country could have fought a war for 78 days without losing a pilot in combat. But a war fought without the UN's approval raised a question that other countries did not forget: if the superpower decides for itself when the rules apply, who checks the superpower?</p></div>
+
+  <div class="qbox"><h4>Report 08 · Air war</h4>
+   <div class="q"><label for="q-kosovo-1">NATO won the Kosovo war without losing a single airman in combat. Use the altitude instrument to explain what flying at 15,000 feet protected and what it put at risk. Then explain why fighting without United Nations approval could cause problems for a superpower later.</label><textarea id="q-kosovo-1" rows="7" data-q="NATO won the Kosovo war without losing a single airman in combat. Use the altitude instrument to explain what flying at 15,000 feet protected and what it put at risk. Then explain why fighting without United Nations approval could cause problems for a superpower later."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="threats" data-who="Terrorist networks including al-Qaeda and its leader Osama bin Laden, their victims in New York, Saudi Arabia, Kenya, Tanzania and Yemen, the FBI, and President Bill Clinton." data-what="Four attacks on Americans by groups that had no country and no army, and the trouble a superpower had answering them." data-when="February 26, 1993 to October 12, 2000" data-where="New York City; Khobar, Saudi Arabia; Nairobi, Kenya; Dar es Salaam, Tanzania; and Aden, Yemen.">
+ <div class="wrap sheet" data-sheet="Sheet 10 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>10</b></div></div><div><span class="dateline">New York, Saudi Arabia, East Africa and Yemen · 1993 to 2000</span><h2>New kinds of enemies</h2><ul class="chips" aria-label="Lenses"><li class="chip chal">New challenge</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Every crisis so far had a place on the map and a government or an army on the other side. The newest danger had neither. A terrorist network is a small group with no country, no uniform and no capital city. It cannot defeat an army, and it does not try. It attacks people who are not expecting it, in order to frighten a whole nation.</p>
+    <p>Four times in the 1990s such groups struck Americans. Step through the log.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/lone-superpower/assets/cole-2000.webp" width="921" height="684" alt="Twisted, blackened steel around a large hole in the side of a gray warship. A lift arm reaches toward the damage and a worker in a hard hat stands on a platform at the upper right." loading="lazy"><figcaption><b>Aden, Yemen · late 2000</b>The hole blown in the side of the destroyer USS <i>Cole</i>. Still from a Department of Defense film of investigators at the scene, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="console" id="threatC">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Incident log</div>
+   <h3>Four attacks, no army</h3>
+   <p class="how">For each attack, ask: who did this, and what could the most powerful military in the world do about it?</p>
+   <div class="keys" id="thKeys" role="group" aria-label="Attack">
+    <button type="button" class="key" data-i="0" aria-pressed="true">1993 · New York</button>
+    <button type="button" class="key" data-i="1" aria-pressed="false">1996 · Saudi Arabia</button>
+    <button type="button" class="key" data-i="2" aria-pressed="false">1998 · Kenya and Tanzania</button>
+    <button type="button" class="key" data-i="3" aria-pressed="false">2000 · Yemen</button>
+   </div>
+   <p class="readout" id="thOut" aria-live="polite"><b>February 26, 1993.</b> A bomb explodes in the parking garage beneath the World Trade Center in New York. Six people are killed and more than a thousand are hurt. The FBI tracks down the bombers, and they are tried in an American courtroom. The response is police work, not war.</p>
+   <p class="srcnote">Sources: Federal Bureau of Investigation, histories of the World Trade Center, Khobar Towers, East African embassy and USS Cole cases; William J. Clinton Presidential Library, "East Africa Embassy Bombings."</p>
+  </div>
+
+  <div class="prose" style="margin-top:30px">
+   <p>Osama bin Laden, who came from Saudi Arabia, said plainly what angered him. High on his list were the American troops who had stayed in his country since 1990. The Gulf War had made the United States the strongest outside power in the Middle East. It had also made it a target.</p>
+   <p>Aircraft carriers, tanks and nuclear missiles are built to stop countries. They do not frighten an enemy who has no country to lose. That was the new challenge. On the morning of September 11, 2001, it arrived in the United States, and that is where the next lesson begins.</p>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="verdict" data-who="Presidents George H. W. Bush and Bill Clinton, Congress, the American public, and you." data-what="Weighing ten years of decisions: when should the world's only superpower use its power?" data-when="1990 to 2001" data-where="Washington, and everywhere on the hero map.">
+ <div class="wrap sheet" data-sheet="Sheet 11 of 11">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>PART</span><b>11</b></div></div><div><span class="dateline">Washington · 1990 to 2001</span><h2>The world's policeman?</h2><ul class="chips" aria-label="Lenses"><li class="chip adv">Advantage</li><li class="chip dis">Disadvantage</li><li class="chip chal">New challenge</li></ul></div></div>
+  <div class="prose">
+   <p>Count it up. In ten years the United States fought one large war, sent troops on missions to Somalia, Haiti, Bosnia and Kosovo, patrolled the skies over Iraq every day, and stayed out of Rwanda. It did all of this while spending a smaller share of its wealth on defense almost every year.</p>
+   <p>President Clinton's rule was that America "cannot and must not be the world's policeman," but that it "can stop some wars." That leaves the hard part. Which ones? The ones that threaten American interests, like oil in the Persian Gulf? The ones where the most lives are at stake? The ones that are close to home, or easy to win, or on television?</p>
+  </div>
+
+  <div class="console" id="scoreC">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Memo to the President</div>
+   <h3>Your call on six crises</h3>
+   <p class="how">For each crisis, decide whether the United States made the right call. Then file your memo. There is no answer key. Historians still argue about all six.</p>
+   <div class="score" id="score">
+    <div class="srow" data-n="The Gulf War"><div><b>The Gulf War, 1991</b><span>Freed Kuwait with a coalition that paid most of the bill. Left Saddam Hussein in power.</span></div><div class="keys" role="group" aria-label="The Gulf War"><button type="button" class="key" data-v="r" aria-pressed="false">Right call</button><button type="button" class="key" data-v="m" aria-pressed="false">Mixed</button><button type="button" class="key" data-v="w" aria-pressed="false">Wrong call</button></div></div>
+    <div class="srow" data-n="Somalia"><div><b>Somalia, 1992 to 1994</b><span>Ended a famine. Then the mission grew, 18 soldiers died and the troops left.</span></div><div class="keys" role="group" aria-label="Somalia"><button type="button" class="key" data-v="r" aria-pressed="false">Right call</button><button type="button" class="key" data-v="m" aria-pressed="false">Mixed</button><button type="button" class="key" data-v="w" aria-pressed="false">Wrong call</button></div></div>
+    <div class="srow" data-n="Rwanda"><div><b>Rwanda, 1994</b><span>Sent no troops. More than a million people were killed.</span></div><div class="keys" role="group" aria-label="Rwanda"><button type="button" class="key" data-v="r" aria-pressed="false">Right call</button><button type="button" class="key" data-v="m" aria-pressed="false">Mixed</button><button type="button" class="key" data-v="w" aria-pressed="false">Wrong call</button></div></div>
+    <div class="srow" data-n="Haiti"><div><b>Haiti, 1994</b><span>Put an elected president back without a battle. Haiti stayed poor and unstable.</span></div><div class="keys" role="group" aria-label="Haiti"><button type="button" class="key" data-v="r" aria-pressed="false">Right call</button><button type="button" class="key" data-v="m" aria-pressed="false">Mixed</button><button type="button" class="key" data-v="w" aria-pressed="false">Wrong call</button></div></div>
+    <div class="srow" data-n="Bosnia"><div><b>Bosnia, 1995</b><span>Waited three years, then ended the war. The one-year mission lasted nine.</span></div><div class="keys" role="group" aria-label="Bosnia"><button type="button" class="key" data-v="r" aria-pressed="false">Right call</button><button type="button" class="key" data-v="m" aria-pressed="false">Mixed</button><button type="button" class="key" data-v="w" aria-pressed="false">Wrong call</button></div></div>
+    <div class="srow" data-n="Kosovo"><div><b>Kosovo, 1999</b><span>Stopped the expulsions with no NATO combat deaths. Acted without UN approval.</span></div><div class="keys" role="group" aria-label="Kosovo"><button type="button" class="key" data-v="r" aria-pressed="false">Right call</button><button type="button" class="key" data-v="m" aria-pressed="false">Mixed</button><button type="button" class="key" data-v="w" aria-pressed="false">Wrong call</button></div></div>
+   </div>
+   <div class="btnrow" style="margin-top:16px"><button type="button" class="btn" id="fileMemo">File the memo</button><button type="button" class="btn ghost" id="clearMemo" hidden>Start over</button></div>
+   <p class="readout" id="memoMsg" aria-live="polite" style="min-height:1.6em"></p>
+   <div class="memowrap"><div class="memo" id="memo" hidden><span class="stamp" aria-hidden="true">Filed</span><h4>Memorandum for the President</h4><div id="memoBody"></div></div></div>
+  </div>
+
+  <div class="qbox"><h4>Report 09 · Your verdict</h4>
+   <div class="q"><label for="q-verdict-1">Should the United States act as the world's policeman? Take a position and defend it with evidence from at least three of the crises in this lesson. Your answer must name one advantage of being the only superpower, one disadvantage, and one new challenge.</label><textarea id="q-verdict-1" rows="9" data-q="Should the United States act as the world's policeman? Take a position and defend it with evidence from at least three of the crises in this lesson. Your answer must name one advantage of being the only superpower, one disadvantage, and one new challenge."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="terms" data-who="Everyone you met in this lesson." data-what="Key terms, each tied to the part where it appears." data-when="1989 to 2001" data-where="Washington and seven places on the map.">
+ <div class="wrap sheet" data-sheet="Index">
+  <div class="seghead"><div class="plate" aria-hidden="true"><div><span>KEY</span><b>KT</b></div></div><div><span class="dateline">Index</span><h2>Key terms</h2></div></div>
+  <ul class="terms">
+   <li><b>Superpower</b>A country strong enough to shape events anywhere in the world. After 1991 the United States was the only one. <a href="#alone">Part 01</a></li>
+   <li><b>Peace dividend</b>Money a country saves by spending less on its military when a threat ends. <a href="#alone">Part 01</a></li>
+   <li><b>Coalition</b>A group of countries that join together for one purpose, such as the more than 30 that opposed Iraq in 1991. <a href="#line">Part 02</a></li>
+   <li><b>Sanctions</b>Cutting off a country's trade or money to pressure its government without fighting. <a href="#line">Part 02</a></li>
+   <li><b>Resolution 678</b>The United Nations Security Council vote that approved "all necessary means" to force Iraq out of Kuwait. <a href="#line">Part 02</a></li>
+   <li><b>No-fly zone</b>Airspace where a country's own aircraft are forbidden to fly, enforced by other countries' warplanes. <a href="#storm">Part 03</a></li>
+   <li><b>Refugee</b>A person forced to leave their country by war or persecution, like the Iraqis who came to Dearborn. <a href="#dearborn">Part 04</a></li>
+   <li><b>Humanitarian intervention</b>Using military force in another country mainly to save lives. <a href="#somalia">Part 05</a></li>
+   <li><b>Mission creep</b>When a military mission keeps growing past the job it was first sent to do. <a href="#somalia">Part 05</a></li>
+   <li><b>Genocide</b>The attempt to destroy a whole people because of who they are. <a href="#rwanda">Part 06</a></li>
+   <li><b>Peacekeepers</b>Soldiers sent, often by the United Nations or NATO, to keep two sides apart after they agree to stop fighting. <a href="#rwanda">Part 06</a></li>
+   <li><b>Ethnic cleansing</b>Driving out or killing the members of one ethnic group to empty an area of them. <a href="#bosnia">Part 08</a></li>
+   <li><b>Dayton Accords</b>The 1995 agreement, reached in Ohio, that ended the war in Bosnia. <a href="#bosnia">Part 08</a></li>
+   <li><b>NATO</b>The North Atlantic Treaty Organization, the military alliance led by the United States since 1949. <a href="#kosovo">Part 09</a></li>
+   <li><b>Terrorist network</b>A group with no country or army that attacks civilians to spread fear, such as al-Qaeda. <a href="#threats">Part 10</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="seg last" id="close" data-who="You." data-what="Turning in your nine reports." data-when="Now" data-where="Your desk.">
+ <div class="wrap sheet" data-sheet="Turn in">
+  <div class="prose" style="max-width:46em">
+   <h2>Turn in your reports</h2>
+   <p style="margin-top:14px">Check that each of your nine reports answers the whole question and points to evidence from its part of the lesson. Then turn in your work.</p>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+</main>
+
+<footer class="src">
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>George H. W. Bush, Address Before a Joint Session of the Congress on the Persian Gulf Crisis and the Federal Budget Deficit, September 11, 1990, and remarks to reporters on the Iraqi invasion of Kuwait, August 5, 1990, Public Papers of the Presidents.</li>
+   <li>Office of Management and Budget, Historical Tables, national defense outlays as a percentage of gross domestic product.</li>
+   <li>United Nations Security Council Resolution 678, November 29, 1990. Congressional Record, January 12, 1991, roll call votes on the Authorization for Use of Military Force Against Iraq Resolution (Public Law 102-1).</li>
+   <li>Department of Defense and Congressional Research Service figures on American forces, casualties, costs and allied contributions in the Persian Gulf War. U.S. General Accounting Office, <i>Operation Desert Storm: Evaluation of the Air Campaign</i>, GAO/NSIAD-97-134, June 1997.</li>
+   <li>U.S. Committee for Refugees, <i>World Refugee Survey 1997</i>, on Iraqi refugees admitted from Saudi Arabia. <i>Education Week</i>, March 18, 1998, on Iraqi refugee students in Dearborn Public Schools. ACCESS (Arab Community Center for Economic and Social Services) and the Arab American National Museum, Dearborn.</li>
+   <li>Office of the Historian, U.S. Department of State, Milestones 1993 to 2000: "Somalia, 1992 to 1993" and "Intervention in Haiti, 1994 to 1995," and State Department histories of Srebrenica and the Dayton Peace Accords. PBS Frontline, "Ambush in Mogadishu," chronology.</li>
+   <li>United Nations, Outreach Programme on the 1994 Genocide Against the Tutsi in Rwanda. National Security Archive, "The U.S. and the Genocide in Rwanda 1994: Evidence of Inaction," Electronic Briefing Book 53. William J. Clinton, Remarks to Genocide Survivors in Kigali, Rwanda, March 25, 1998, Public Papers of the Presidents.</li>
+   <li>William J. Clinton, Address to the Nation on Implementation of the Peace Agreement in Bosnia-Herzegovina, November 27, 1995, and Address to the Nation on Airstrikes Against Serbian Targets in the Federal Republic of Yugoslavia, March 24, 1999, Public Papers of the Presidents. Congressional Research Service, "Bosnia: Overview of Current Issues," RL32392.</li>
+   <li>North Atlantic Treaty Organization, "Kosovo Air Campaign" and records of the accession of the Czech Republic, Hungary and Poland, March 12, 1999. Human Rights Watch, "Civilian Deaths in the NATO Air Campaign," February 2000. <i>Detroit Jewish News</i>, July 30, 1999, on Kosovar refugee families in Detroit.</li>
+   <li>Federal Bureau of Investigation, case histories of the 1993 World Trade Center bombing, the Khobar Towers bombing, the East African embassy bombings and the USS Cole bombing. William J. Clinton Presidential Library, "East Africa Embassy Bombings."</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>George H. W. Bush Presidential Library, National Archives, White House Photograph Office: NAIDs 557769990, 186416, 186424, 559707751, 559707841, 545293956, 186431 and 186434, and contact sheet strips from rolls P38297 (NAID 543965547, Carol Powers) and P38880 (NAID 543966130, David Valdez).</li>
+   <li>William J. Clinton Presidential Library, National Archives, White House Photograph Office: NAIDs 187791286 and 183374026, photographs by Robert McNeely.</li>
+   <li>Department of Defense films, Record Group 330, National Archives. Stills from NAIDs 518615459, 301697535, 640883053, 555578142, 555725742 and 149281396. The Safwan film is 53 seconds cut from NAID 518615459, shown silent, with descriptive captions written for this lesson.</li>
+   <li>Central Intelligence Agency and Defense Mapping Agency maps, Geography and Map Division, Library of Congress: 95681206, 91682184, 93682579, 2002622528, 96685360, 95680500, 96684084, 95685687, 2009584228, 2009584274, 2009584236 and 2009584348.</li>
+   <li>Carol M. Highsmith Archive, Library of Congress: Arab American National Museum, Dearborn, 2019 (2020723026). No known restrictions.</li>
+   <li>The globe and hero map are drawn from Natural Earth public domain map data.</li>
+  </ul>
+  <p>Michigan standard 9.2.1, the United States in the post-Cold War world. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('button[aria-pressed]',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+var NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function T(v){return{from:v,to:v,t0:0,d:0}}
+function tval(o,now){var u=o.d?Math.min(1,((now||performance.now())-o.t0)/o.d):1;return o.from+(o.to-o.from)*ease(u)}
+function tgo(o,from,to,d){o.from=from;o.to=to;o.t0=performance.now();o.d=reduce?0:d}
+function trun(o){return performance.now()<o.t0+o.d+60}
+var A='/storyhub/ush9/lone-superpower/assets/',DEG=Math.PI/180;
+
+/* ---------------- context bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panelC=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panelC.hidden=true;return}panelC.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- hero: the situation map */
+var CT={"tanzania":"M213.9,91 217.7,93.1 217.8,93.7 219.2,94.7 218.7,95.9 218.8,96.5 219.4,96.8 219.2,98.5 219.9,100.1 220.3,100.3 219.5,100.9 216.5,101.7 215.3,101.4 214.6,101.5 214.3,100.2 213.7,99.4 212.8,99.2 210.7,98.3 210.2,97.1 209.6,96.5 209.3,94.5 209.8,94.5 210.8,93.4 210.5,92.4 210.8,92.3 210.8,91.7 210.4,91.1Z","somalia":"M221.6,91.7 221,90.9 221,87.2 222.1,85.8 222.8,85.7 223.7,85 225,85 228.9,80.5 228.9,78.6 231.1,78 231,79.4 230.6,80.8 228.6,84.7 226.6,87.1 223.1,89.7Z","kenya":"M219.2,94.7 217.8,93.7 217.7,93.1 213.9,91 213.9,89.9 215,88.1 214.5,86.4 214,85.8 215.3,84.5 215.8,84.7 215.8,85.2 216.2,85.6 216.9,85.6 218.1,86.4 219.6,86.6 219.9,86.2 220.8,85.7 221.2,86.1 221.9,86.1 221,87.2 221,90.9 221.6,91.7 220.9,92.1 220.6,92.5 220.3,92.6 219.6,94.3Z","haiti":"M108.3,70.3 108.3,71.2 108.1,71.4 108.3,71.7 108.3,72 106.5,71.8 106.1,72 105.5,71.7 105.6,71.3 107.3,71.6 107.7,71.3 107.2,70.9 107.2,70.5 106.6,70.4 106.8,70.1Z","kuwait":"M228,60 228.4,61.4 227.7,61.5 227.5,61 226.6,60.9 227.3,59.9Z","iraq":"M219.2,57.8 218.8,56.6 221,55.6 221.4,54.4 221.3,53.6 222.8,52.6 223.9,52.7 224.3,53 224.8,52.8 225.4,54 226.1,54.3 226.2,54.9 225.6,55.3 225.4,56 226.1,57 227.3,57.5 227.8,58.3 227.7,59 228,59 228,59.5 228.6,60.1 227.3,59.9 226.6,60.9 224.7,60.8 221.9,58.8 220.4,58.1Z","yemen":"M232,71 233.1,73.3 232.4,73.6 232.2,74.4 229.6,75.3 228.7,76 227.9,76 227.4,76.4 225.6,76.7 225,77.3 223.5,77.4 223.2,76.8 223.3,76.2 222.6,74.8 222.8,74.7 222.8,73.7 223.2,73.3 223.1,72.9 223.4,72.4 223.8,72.7 225.2,72.6 226.7,72.7 227,73.1 227.5,72.9 228.2,71.8 229.1,71.4Z","saudi":"M215,60.6 216.1,60.8 216.7,60.1 217.5,60 218,59.5 217,58.5 219.2,57.8 220.4,58.1 221.9,58.8 224.7,60.8 227.5,61 227.7,61.5 228.4,61.4 228.8,62.3 230.2,63.3 230.2,64.4 230.8,65.2 231.1,65.4 231.4,65.4 232,67 235,67.5 235.2,67.3 235.7,68 235,70 232,71 229.1,71.4 228.2,71.8 227.5,72.9 227,73.1 226.7,72.7 225.2,72.6 223.8,72.7 223.4,72.4 223.1,72.9 223.2,73.3 222.8,73.7 222.3,72.5 221.8,72.2 221.2,71.3 220.9,70.5 220.2,69.8 219.8,69.7 219.1,68.7 219.1,67.4 218.5,66.3 217.5,65.7 216.9,64.4 215.1,61.9 214.6,61.9Z","rwanda":"M210.4,91.1 210.8,91.7 210.8,92.3 209.9,92.3 209.6,92.9 209,92.8 209.3,91.6 209.6,91.3 209.8,91.4Z","bosnia":"M198.6,47.4 197.7,47 196.5,46 195.8,45.2 196,44.8 196.3,45 196.5,44.8 197,44.8 199.4,45.1 199.1,45.6 199.6,46 199.5,46.4 198.7,46.8Z","serbia":"M198.8,44.1 199.6,43.8 200.2,43.9 200.8,44.3 200.9,44.6 201.5,44.8 201.6,45.2 202.1,45.5 202.5,45.3 202.7,45.4 202.5,45.6 202.7,45.8 202.4,46 202.5,46.4 203,46.8 202.6,47.1 202.4,47.4 202.5,47.5 201.6,47.8 201.8,47.3 200.8,46.7 200.3,47.2 199.2,46.5 199.5,46.4 199.6,46 199.1,45.6 199.4,45.1 199,45.1 199.4,44.8Z","kosovo":"M200.6,48.1 200.5,47.8 200.1,47.4 200.6,46.8 200.8,46.7 201.8,47.3 201.6,47.8Z"};
+var world=$('#world'),globe=$('#globe'),sheet=$('#mapSheet');
+(function(){var d='',lo,la;for(lo=0;lo<=360;lo+=30)d+='M'+lo+' 0V180';for(la=30;la<180;la+=30)if(la!==90)d+='M0 '+la+'H360';el('path',{'class':'grat',d:d},$('#grat'));el('path',{'class':'eq',d:'M0 90H360'},$('#grat'))})();
+var CEL={};Object.keys(CT).forEach(function(k){CEL[k]=el('path',{'class':'c',d:CT[k]},$('#ctry'))});
+var CY={iraq:[[1990,1991,'on'],[1992,2001,'keep']],kuwait:[[1990,1991,'on']],saudi:[[1990,2001,'keep']],somalia:[[1992,1994,'on']],rwanda:[[1994,1994,'none']],haiti:[[1994,1995,'on']],bosnia:[[1995,1995,'on'],[1996,2001,'keep']],kosovo:[[1999,1999,'on'],[2000,2001,'keep']],serbia:[[1999,1999,'on']],kenya:[[1998,1998,'hit']],tanzania:[[1998,1998,'hit']],yemen:[[2000,2000,'hit']]};
+var M=[
+ {id:'gulf',n:'Persian Gulf',lon:47.5,lat:29.3,from:1990,to:2001,lx:2.4,ly:1,part:'#line',pn:'Part 02',t:'Iraq invaded Kuwait in 1990. A coalition led by the United States drove it out in 1991, and American pilots kept patrolling the skies over Iraq for twelve more years.'},
+ {id:'somalia',n:'Somalia',lon:45.3,lat:2.1,from:1992,to:1994,lx:2.4,ly:1,part:'#somalia',pn:'Part 05',t:'American troops landed in December 1992 to protect food aid during a famine. They left in March 1994, after 18 soldiers were killed in Mogadishu.'},
+ {id:'rwanda',n:'Rwanda',lon:29.9,lat:-2,from:1994,to:1994,none:true,lx:-2.4,ly:1,end:true,part:'#rwanda',pn:'Part 06',t:'In 1994 more than a million people were murdered here in about one hundred days. The United States did not send troops.'},
+ {id:'haiti',n:'Haiti',lon:-72.3,lat:18.6,from:1994,to:1995,lx:2.4,ly:1,part:'#haiti',pn:'Part 07',t:'The army overthrew Haiti\'s elected president in 1991. In 1994, with an invasion force already in the air, the generals agreed to leave.'},
+ {id:'bosnia',n:'Bosnia',lon:17.8,lat:44.2,from:1995,to:2001,lx:-2.2,ly:-.6,end:true,part:'#bosnia',pn:'Part 08',t:'A three-year war ended at a peace conference in Dayton, Ohio, in 1995. American peacekeepers stayed for nine years.'},
+ {id:'kosovo',n:'Kosovo',lon:21,lat:42.6,from:1999,to:2001,lx:2.3,ly:2.6,part:'#kosovo',pn:'Part 09',t:'NATO bombed Yugoslavia for 78 days in 1999 to stop attacks on Kosovo\'s Albanians. No NATO airman was killed in combat.'},
+ {id:'michigan',n:'Michigan',lon:-83.4,lat:42.6,home:true,from:1989,to:2001,lx:2.4,ly:1,part:'#dearborn',pn:'Part 04',t:'Michigan\'s members of Congress split over the Gulf War, and Iraqi refugees later made new homes in Dearborn and Detroit.'}
+];
+var ATK=[{lon:-74,lat:40.7,y:1993},{lon:50.2,lat:26.3,y:1996},{lon:36.8,lat:-1.3,y:1998},{lon:39.3,lat:-6.8,y:1998},{lon:45,lat:12.8,y:2000}];
+var YEAR={1989:'The Berlin Wall opens in November. The Cold War is ending.',1990:'Iraq invades Kuwait in August. The United States sends troops to defend Saudi Arabia.',1991:'A coalition led by the United States drives Iraq out of Kuwait. In December the Soviet Union breaks apart.',1992:'Yugoslavia is breaking apart in war. In December American troops land in Somalia to protect food aid.',1993:'A bomb goes off under the World Trade Center in New York. Eighteen American soldiers are killed in Mogadishu.',1994:'The last Americans leave Somalia. Genocide in Rwanda, and the United States stays out. American troops land in Haiti.',1995:'NATO bombs Bosnian Serb forces. Peace talks succeed in Dayton, Ohio, and American peacekeepers head for Bosnia.',1996:'A truck bomb kills 19 American airmen at Khobar Towers in Saudi Arabia.',1997:'American peacekeepers are still in Bosnia. American pilots are still patrolling the skies over Iraq.',1998:'Bombs destroy the American embassies in Kenya and Tanzania.',1999:'NATO bombs Yugoslavia for 78 days over Kosovo. Poland, Hungary and the Czech Republic join NATO.',2000:'A small boat full of explosives blows a hole in the USS Cole in Yemen.',2001:'American forces are still in Bosnia, in Kosovo and over Iraq. Then comes September 11.'};
+var sel=null,year=1991,globeFx=null;
+ATK.forEach(function(a){a.g=el('path',{'class':'atk',d:'M-1.1 -1.1L1.1 1.1M-1.1 1.1L1.1 -1.1',transform:'translate('+(a.lon+180)+' '+(90-a.lat)+')'},$('#atks'))});
+M.forEach(function(m){
+  var g=el('g',{'class':'pin',transform:'translate('+(m.lon+180)+' '+(90-m.lat)+')'},$('#pins'));
+  el('circle',{'class':'halo',r:1.8},g);el('circle',{'class':'dot',r:.8},g);
+  el('text',{x:m.lx,y:m.ly,'text-anchor':m.end?'end':'start'},g,m.n);
+  m.g=g;g.addEventListener('click',function(){pick(m)});
+});
+function ccls(k,y){var r=CY[k],past=false,i;if(!r)return'c';for(i=0;i<r.length;i++){if(y>=r[i][0]&&y<=r[i][1])return'c '+r[i][2];if(y>r[i][1])past=true}return past?'c past':'c'}
+function setYear(y){
+  year=y;$('#yrBig').textContent=y;if(+$('#yr').value!==y)$('#yr').value=y;
+  Object.keys(CEL).forEach(function(k){CEL[k].setAttribute('class',ccls(k,y))});
+  M.forEach(function(m){var st=m.home?'home':y<m.from?'later':y>m.to?'past':'on';m.g.setAttribute('class','pin '+st+(sel===m?' sel':''))});
+  ATK.forEach(function(a){a.g.setAttribute('class','atk'+(y===a.y?' on':y>a.y?' past':''))});
+  var act=M.filter(function(m){return!m.home&&!m.none&&y>=m.from&&y<=m.to}).map(function(m){return m.n});
+  $('#yrOut').innerHTML='<b>'+y+'.</b> '+YEAR[y]+'<br>'+(act.length?'American forces at work: '+act.join(', ')+'.':'No American military mission on this map yet.');
+  if(globeFx)globeFx.kick();
+}
+function pick(m){
+  sel=m;press($('#missions'),$('#missions [data-m="'+m.id+'"]'));
+  var fo=$('#flyOut');fo.innerHTML='<b>'+m.n+'.</b> '+m.t+' ';var go=document.createElement('a');go.setAttribute('href',m.part);go.textContent='Go to '+m.pn;fo.appendChild(go);
+  setYear(m.home||(year>=m.from&&year<=m.to)?year:m.from);
+  if(globeFx)flyTo(m.lon,m.lat);
+}
+$('#yr').addEventListener('input',function(){setYear(+this.value)});
+$$('#missions .key').forEach(function(b){b.addEventListener('click',function(){var id=b.getAttribute('data-m');pick(M.filter(function(m){return m.id===id})[0])})});
+setYear(1991);
+
+/* ---------------- 01 the peace dividend */
+var DEF=[5.6,5.2,5.4,4.9,4.5,4.1,3.7,3.5,3.3,3.1,3.0,3.0],DNOTE=['The Berlin Wall opens in November.','Iraq invades Kuwait in August.','The Gulf War. Allies cover most of its cost, and the share ticks up for one year.','The Soviet Union is gone. Bases begin to close.','Somalia. Eighteen soldiers are killed in Mogadishu.','Troops go to Haiti. No one goes to Rwanda.','Peacekeepers leave for Bosnia in December.','Khobar Towers is bombed. Peacekeepers are still in Bosnia.','Still in Bosnia, still patrolling Iraq.','Two embassies are bombed in East Africa.','The 78-day air war over Kosovo.','The USS Cole is attacked in Yemen.'];
+var bars=$('#divBars'),divKeys=$('#divKeys'),divCur=-1,divFx=null;
+DEF.forEach(function(v,i){
+  var y=1989+i,b=document.createElement('div');b.className='b';
+  b.innerHTML='<span>'+v.toFixed(1)+'</span><i style="height:'+Math.round(v*27)+'px"></i><em>’'+String(y).slice(2)+'</em>';bars.appendChild(b);
+  var k=document.createElement('button');k.type='button';k.className='key';k.setAttribute('aria-pressed','false');k.textContent=y;k.addEventListener('click',function(){setDiv(i)});divKeys.appendChild(k);
+});
+function setDiv(i){
+  if(divFx&&i!==divCur)divFx.refresh();divCur=i;
+  $$('.b',bars).forEach(function(b,j){b.className=j===i?'b on':'b'});press(divKeys,$$('.key',divKeys)[i]);
+  var v=DEF[i],drop=Math.round((1-v/5.6)*100);
+  $('#divOut').innerHTML='<b>'+(1989+i)+': '+v.toFixed(1)+' percent.</b> '+DNOTE[i]+(i>1?' Defense now takes '+drop+' percent less of the economy than it did in 1989.':'');
+}
+
+/* ---------------- 02 roll call */
+var rcDone=false,rcGuess=null,rcFx=null;
+$$('#rcGuess .key').forEach(function(b){b.addEventListener('click',function(){rcGuess=b.getAttribute('data-g');press($('#rcGuess'),b)})});
+$('#rcCall').addEventListener('click',function(){
+  if(rcDone)return;rcDone=true;this.disabled=true;
+  if(rcFx)rcFx.refresh();
+  $('#rcTally').classList.add('shown');$$('#rcTally .tbar span').forEach(function(s){s.style.width=s.getAttribute('data-w')+'%'});
+  function mark(li){var v=li.getAttribute('data-v');li.className=v;$('em',li).textContent=v==='y'?'YES':'NO'}
+  $$('#rcDeleg li').forEach(function(li,i){if(reduce)mark(li);else setTimeout(function(){mark(li)},300+i*120)});
+  var g={no:'You called it. ',split:'Close. It was nearer to even than you might expect, but the no votes won. ',yes:'Not this time. '}[rcGuess]||'';
+  $('#rcOut').innerHTML=g+'Congress as a whole said yes. <b>Michigan said no, 12 to 8.</b> All seven of the state\'s Republicans voted yes. Both senators and ten of its eleven House Democrats voted no, including Dale Kildee of Flint. The one Democrat who voted yes was John Dingell, whose district included Dearborn. Three days later the deadline passed.';
+});
+
+/* ---------------- 03 who paid */
+var paidFx=null,pg=$('#paidGuess');
+pg.addEventListener('input',function(){$('#paidBig').textContent=pg.value+'%'});
+$('#paidShow').addEventListener('click',function(){
+  if(paidFx)paidFx.refresh();
+  $$('#paidLedger .lbar').forEach(function(b){$('span',b).style.width=$('span',b).getAttribute('data-w')+'%';$('em',b).textContent=$('em',b).getAttribute('data-t')});
+  var g=+pg.value,d=g-89,f=Math.abs(d)<=10?'Close.':d<0?'Most people guess low.':'Even more than that would have been free.';
+  $('#paidOut').innerHTML='You guessed '+g+' percent. '+f+' <b>Other countries paid about $54 billion of the $61 billion, close to 89 percent.</b> Saudi Arabia and Kuwait, the countries being defended, paid the most. Germany and Japan sent no combat troops. They sent money.';
+});
+
+/* ---------------- 03 bomb camera */
+var CAM=[
+ {src:A+'convoy-1991.webp',alt:'A line of American Army trucks and Humvees drives toward the camera on a desert road under a hazy pink sky.',t:'<b>The convoy.</b> Trucks of the 82nd Airborne Division roll through Iraq on February 28, 1991. Through the sight you still see vehicles. You cannot see whose they are, or who is riding in them.'},
+ {src:A+'deck-1991.webp',alt:'A Navy A-6 Intruder bomber sits on the deck of an aircraft carrier at sea while crew members stand nearby.',t:'<b>The flight deck.</b> An A-6 Intruder waits on an aircraft carrier during the war. This is the kind of plane that shot the Safwan film. Through the sight, the sailors on deck shrink to a few bright marks.'},
+ {src:A+'mopp-1991.webp',alt:'A soldier in a helmet, gas mask and hooded chemical suit, lit from one side in the dark.',t:'<b>The soldier.</b> A military police soldier wears a gas mask and chemical suit in January 1991, when everyone feared Iraq would use poison gas. Through the sight, a person becomes a pale shape.'}
+],camI=0,camAll=false,camFx=null,camMix=T(0);
+function camText(){$('#camOut').innerHTML=CAM[camI].t+(camAll?' <b>Bomb camera view is on.</b> This is roughly what millions of Americans saw on the news: no color, no sound, no faces.':'')}
+$$('#camPick .key').forEach(function(b){b.addEventListener('click',function(){camI=+b.getAttribute('data-i');press($('#camPick'),b);var im=$('#camImg');im.src=CAM[camI].src;im.alt=CAM[camI].alt;camText();if(camFx)camFx.kick()})});
+$('#camAll').addEventListener('click',function(){camAll=!camAll;this.setAttribute('aria-pressed',String(camAll));this.textContent=camAll?'Back to the photograph':'Bomb camera view';
+  if(camFx){tgo(camMix,tval(camMix),camAll?1:0,500);camFx.kick()}else $('#camFig').classList.toggle('cam',camAll);camText()});
+camText();
+
+/* ---------------- 05 mission creep */
+var CREEP=['<b>December 1992.</b> Operation Restore Hope. About 25,000 American troops lead a force from many countries. The job is narrow: open the roads and protect the food. The famine eases.',
+ '<b>May 4, 1993.</b> The United States hands command to the United Nations, and most Americans go home. The UN has given itself a far bigger job: disarm the militias and help Somalis rebuild a government.',
+ '<b>June to August 1993.</b> On June 5, militia fighters ambush and kill 24 Pakistani peacekeepers. The UN orders the arrest of those responsible and offers a reward for the warlord Mohamed Farrah Aidid. In August, 440 elite American soldiers called Task Force Ranger arrive to catch him.',
+ '<b>October 3, 1993.</b> A raid to seize Aidid\'s lieutenants goes wrong. His fighters shoot down two Black Hawk helicopters. In a battle that lasts through the night, 18 American soldiers and hundreds of Somalis are killed. Four days later President Clinton announces that every American will be out by March 31, 1994. They are.'],
+ CPOS=[6,45,80,96],creepFx=null;
+$$('#creepKeys .key').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-i');if(creepFx)creepFx.refresh();press($('#creepKeys'),b);$('#creepNeedle').style.left=CPOS[i]+'%';$('#creepOut').innerHTML=CREEP[i]})});
+
+/* ---------------- 06 one hundred days (plain HTML on purpose) */
+var DAYS={1:['April 7','The killing spreads through Kigali. Ten Belgian peacekeepers guarding the prime minister are murdered along with her. Belgium decides to bring its soldiers home.'],
+ 9:['April 15','The State Department instructs American diplomats at the United Nations to press for pulling the whole peacekeeping force out of Rwanda.'],
+ 15:['April 21','The Security Council votes to cut the UN force from 2,165 soldiers to 270.'],
+ 27:['May 3','President Clinton signs the new rules that limit American support for peacekeeping missions. They were written with Somalia in mind.'],
+ 41:['May 17','The Security Council reverses itself and approves a new force of 5,500. Almost none of those soldiers arrive before the killing is over.'],
+ 45:['May 21','The State Department allows its officials to say that "acts of genocide" have occurred, but not yet to call it a genocide.'],
+ 65:['June 10','Secretary of State Warren Christopher says the word in public: genocide.'],
+ 89:['July 4','A rebel army led by Tutsi exiles, the Rwandan Patriotic Front, captures Kigali. The United Nations counts this as the end of the genocide.'],
+ 100:['July 15','The rebel army now holds most of the country. The killing has stopped. It stopped because one side won the war, not because the world stepped in.']},
+ DORD=[1,9,15,27,41,45,65,89,100],dayI=-1,dayBox=$('#days'),cells=[];
+(function(){for(var d=1;d<=100;d++){var c;if(DAYS[d]){c=document.createElement('button');c.type='button';c.textContent=d;c.setAttribute('aria-pressed','false');c.setAttribute('aria-label','Day '+d+', '+DAYS[d][0]);(function(d){c.addEventListener('click',function(){setDay(DORD.indexOf(d))})})(d)}else{c=document.createElement('span');c.setAttribute('aria-hidden','true')}dayBox.appendChild(c);cells.push(c)}})();
+function setDay(i){
+  dayI=clamp(i,-1,DORD.length-1);var d=dayI<0?0:DORD[dayI];
+  cells.forEach(function(c,j){c.classList.toggle('gone',j+1<=d);if(c.tagName==='BUTTON')c.setAttribute('aria-pressed',String(j+1===d))});
+  $('#dayOut').innerHTML=dayI<0?'<b>April 6, 1994</b>The president\'s plane is shot down over Kigali. The killing starts before morning.':'<b>Day '+d+' · '+DAYS[d][0]+', 1994</b>'+DAYS[d][1];
+}
+$('#dayPrev').addEventListener('click',function(){setDay(dayI-1)});
+$('#dayNext').addEventListener('click',function(){setDay(dayI>=DORD.length-1?dayI:dayI+1)});
+
+/* ---------------- 07 pressure ladder */
+var LADDER=['<b>Words.</b> The United States and its neighbors in the Americas condemn the coup and refuse to recognize the generals as Haiti\'s government. The generals stay where they are.',
+ '<b>Sanctions.</b> A trade embargo cuts off Haiti\'s oil and most of its trade. It hurts the poor far more than the generals. More Haitians flee by boat, and the Coast Guard stops them at sea.',
+ '<b>A signed deal.</b> On July 3, 1993, at Governors Island in New York, the generals sign an agreement to step down. They do not keep it. On October 11, eight days after the battle in Mogadishu, the troop ship USS Harlan County arrives to begin the handover. An armed crowd on the dock turns it away.',
+ '<b>Permission to use force.</b> The UN Security Council passes Resolution 940. It is the first time the United Nations has approved the use of force to restore democracy in a member country.',
+ '<b>Planes in the air.</b> A force of nearly 25,000 is set to invade the next day. President Clinton sends former President Jimmy Carter, Senator Sam Nunn and General Colin Powell to give the generals one last chance. With American paratroopers already on their way, the generals agree to go. The troops land the next morning without a fight.'];
+$$('#ladder button').forEach(function(b){b.addEventListener('click',function(){press($('#ladder'),b);$('#ladderOut').innerHTML=LADDER[+b.getAttribute('data-i')]})});
+
+/* ---------------- 08 the Dayton maps */
+var LAYER=['<b>The front line, fall 1995.</b> Green is land held by the Muslim-Croat Federation when the shooting stopped. Pink is land held by Bosnian Serb forces. The thin red line is the boundary the diplomats drew at Dayton. Wherever the red line and the colors disagree, somebody had to give land up.',
+ '<b>The Dayton map, November 1995.</b> Bosnia stays one country with two halves: the Muslim-Croat Federation in purple, with about 51 percent of the land, and a Serb republic in orange, with about 49 percent. The inset shows Sarajevo, the capital, reunited under the Federation.',
+ '<b>The peacekeepers, 1996.</b> Sixty thousand NATO troops moved in to keep the armies apart. Bosnia was divided into three sectors led by Britain, France and the United States. The 20,000 Americans were based in the north, around the town of Tuzla.'],
+ layerI=0;
+var setLayer=function(i){layerI=i;$$('#layers img').forEach(function(im,j){im.className=j===i?'on':''});press($('#mapKeys'),$$('#mapKeys .key')[i]);$('#layerOut').innerHTML=LAYER[i]};
+$$('#mapKeys .key').forEach(function(b){b.addEventListener('click',function(){setLayer(+b.getAttribute('data-i'))})});
+$('#layerOut').innerHTML=LAYER[0];
+
+/* ---------------- 09 altitude */
+var altR=$('#altR'),altFx=null,altT=T(1);
+function altText(ft){
+  return ft<=2500?'<b>Low and fast.</b> You can read the names of the towns and see who is on the road. So can anyone below you with a shoulder-fired missile or an anti-aircraft gun. NATO\'s commanders decided this was too dangerous for their pilots.':
+   ft<=7500?'<b>Climbing.</b> Small guns cannot reach you now. You can still find the towns. You can no longer tell who is walking on the roads between them.':
+   ft<15000?'<b>High.</b> Most missiles a soldier can carry cannot reach you. A road is a thin line. A tractor pulling a wagon and a truck pulling a cannon are the same small shape.':
+   '<b>15,000 feet.</b> For many weeks NATO pilots were ordered to stay above this height, and not one was killed in combat. But on April 14, 1999, on a road near Dakovica in western Kosovo, an American pilot bombed what he took for an army convoy. It was a column of refugees. Human Rights Watch counted 73 dead there, and about 500 civilians killed by NATO bombs in the whole war.'
+}
+function setAlt(){
+  var ft=+altR.value,a=(ft-500)/14500,z=3.1-2.1*Math.pow(a,.75);
+  $('#altBig').textContent=ft.toLocaleString('en-US')+' ft';$('#altOut').innerHTML=altText(ft);
+  $('#altImg').style.transform='scale('+z.toFixed(3)+')';
+  if(altFx){tgo(altT,tval(altT),a,300);altFx.kick()}else{$('#altImg').style.filter='blur('+(a*a*2.2).toFixed(2)+'px)';$('#altHaze').style.opacity=(a*.42).toFixed(2)}
+}
+altR.addEventListener('input',setAlt);
+
+/* ---------------- 10 incident log */
+var THREAT=['<b>February 26, 1993.</b> A bomb explodes in the parking garage beneath the World Trade Center in New York. Six people are killed and more than a thousand are hurt. The FBI tracks down the bombers, and they are tried in an American courtroom. The response is police work, not war.',
+ '<b>June 25, 1996.</b> A truck bomb explodes outside Khobar Towers, an apartment building in Saudi Arabia that houses American airmen. Nineteen of them are killed. They were there to patrol the no-fly zone over Iraq.',
+ '<b>August 7, 1998.</b> Truck bombs explode minutes apart at the American embassies in Nairobi, Kenya, and Dar es Salaam, Tanzania. They kill 224 people, 12 of them Americans, and wound thousands more. The FBI ties the attack to al-Qaeda, a network led by Osama bin Laden from camps in Afghanistan. Thirteen days later American cruise missiles hit those camps and a factory in Sudan. Bin Laden survives.',
+ '<b>October 12, 2000.</b> The destroyer USS Cole stops for fuel in the harbor at Aden, Yemen. Two men steer a small boat packed with explosives against its side. Seventeen sailors are killed. A warship built to fight other navies is crippled by a boat the size of a fishing skiff.'];
+$$('#thKeys .key').forEach(function(b){b.addEventListener('click',function(){press($('#thKeys'),b);$('#thOut').innerHTML=THREAT[+b.getAttribute('data-i')]})});
+
+/* ---------------- 11 the memo */
+var memo=$('#memo'),memoBody=$('#memoBody'),memoFx=null,memoT0=0,memoLines=[];
+$$('#score .srow').forEach(function(r){$$('.key',r).forEach(function(b){b.addEventListener('click',function(){press(r,b)})})});
+var hideMemo=function(){memo.hidden=true;$('#clearMemo').hidden=true;$('#memoMsg').textContent='';$$('#score .key').forEach(function(b){b.setAttribute('aria-pressed','false')})};
+var fileMemo=function(){
+  var by={r:[],m:[],w:[]},n=0;
+  $$('#score .srow').forEach(function(r){var b=$('.key[aria-pressed="true"]',r);if(b){by[b.getAttribute('data-v')].push(r.getAttribute('data-n'));n++}});
+  if(n<6){$('#memoMsg').textContent='Rate all six first. You have rated '+n+' of 6.';return false}
+  function line(k,v){var p=document.createElement('p');p.textContent=k+': '+(v.length?v.join(', '):'none');return p}
+  memoBody.textContent='';
+  var s=document.createElement('p');s.textContent='SUBJECT: When should the United States act?';memoBody.appendChild(s);
+  memoBody.appendChild(line('RIGHT CALL',by.r));memoBody.appendChild(line('MIXED',by.m));memoBody.appendChild(line('WRONG CALL',by.w));
+  var v=document.createElement('p');v.textContent='BOTTOM LINE: '+(by.r.length>=4?'You approve of most of what the United States did. Be ready to say what made those missions worth their cost.':by.w.length>=4?'You think the United States got most of these wrong. Be ready to say what it should have done instead.':'You see a mixed record. Be ready to explain what separates a right call from a wrong one.');memoBody.appendChild(v);
+  var x=document.createElement('p');x.textContent='NEXT: Defend this in Report 09.';memoBody.appendChild(x);
+  memo.hidden=false;$('#clearMemo').hidden=false;
+  $('#memoMsg').textContent='Memo filed. It is a thinking tool: it is not saved or turned in. Report 09 is where your argument counts.';
+  return true;
+};
+$('#fileMemo').addEventListener('click',function(){fileMemo()});
+$('#clearMemo').addEventListener('click',function(){hideMemo()});
+
+/* ---------------------------------------------------------------- HTML-in-canvas core
+   Puts one real HTML element inside a <canvas>, draws it into a WebGL texture every time
+   the browser repaints it, and runs this hub's own fragment shader over it.
+   Returns null (and leaves the page untouched) where the browser cannot do it.
+   opts: el, fs (fragment shader body using uT, uP, uRes, uTime, uPtr), label, names, uniforms(gl,u), busy(), onPtr(x,y,on), tex (texture scale) */
+function HIC(opts){
+  try{
+    var cp=HTMLCanvasElement.prototype,GP=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+    if(/[#&](flat|fallback)\b/.test(location.hash))return null;
+    if(!GP||!('requestPaint' in cp||'onpaint' in cp)||!('texElementSubImage2D' in GP||'texElementImage2D' in GP))return null;
+  }catch(e){return null}
+  var el=opts.el,home=el.parentNode,next=el.nextSibling;
+  var c=document.createElement('canvas');
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');
+  c.className='hic';c.setAttribute('aria-label',opts.label||'');
+  var gl=c.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false,preserveDrawingBuffer:false});
+  if(!gl)return null;
+  var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;out vec4 o;uniform sampler2D uT,uP;uniform vec2 uRes;uniform float uTime;uniform vec3 uPtr;\n'+opts.fs;
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}catch(e){console.warn('[hic]',e);return null}
+  var U={};['uT','uP','uRes','uTime','uPtr'].forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  (opts.names||[]).forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  var vao=gl.createVertexArray();
+  function mk(){var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t}
+  var texs=[mk(),mk()],cur=0,tex=texs[0],sizes=[[0,0],[0,0]],hasPrev=false;
+
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var api={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=sizes[0],ready=false,dirty=true,t0=performance.now(),ptr=[0,0,0],visible=true,dead=false;
+  function layout(){
+    var w=Math.max(1,(home.clientWidth||c.parentNode.clientWidth));
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight);
+    W=w;H=h;dpr=Math.min(2,window.devicePixelRatio||1);
+    c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);
+    dirty=true;geom();kick();
+  }
+  function geom(){try{if(typeof c.updateElementGeometry==='function')c.updateElementGeometry(el,{canvasTransform:new DOMMatrix()})}catch(e){}}
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size[0]=w;size[1]=h}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      if(api.sub){
+        var done=false;
+        if(api.cfg!==false){var TS=opts.tex||1,tw=Math.round(W*dpr*TS),th=Math.round(H*dpr*TS);alloc(tw,th);
+          try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el,{width:tw,height:th});done=true;if(api.cfg===null){api.cfg=gl.getError()===gl.NO_ERROR;done=api.cfg}}
+          catch(e){if(e instanceof TypeError)api.cfg=false;else throw e}}
+        if(!done){var s=c.getElementImageDefaultSize(el);alloc(Math.max(1,Math.ceil(s.width)),Math.max(1,Math.ceil(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el)}
+      }else{
+        if(api.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,el)}catch(e){if(e instanceof TypeError)api.sig=6;else throw e}}
+        if(api.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,el);
+        size[0]=size[1]=-1;
+      }
+      ready=true;dirty=false;
+    }catch(e){api.err=String(e)}
+  }
+  function draw(){
+    if(dirty)upload();
+    gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    if(!ready)return;
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,hasPrev?texs[cur^1]:tex);gl.uniform1i(U.uP,1);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uTime,(performance.now()-t0)/1000);gl.uniform3f(U.uPtr,ptr[0],ptr[1],ptr[2]);
+    if(opts.uniforms)opts.uniforms(gl,U,W,H);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  function kick(){if(!dead&&visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(ev){
+    api.paints++;
+    if(!ev.changedElements||ev.changedElements.length||!ready)dirty=true;
+    geom();draw();
+    if(opts.busy&&opts.busy())kick();
+  });
+  function pos(e){var r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+  c.addEventListener('pointermove',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],1);kick()});
+  c.addEventListener('pointerdown',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],2);kick()});
+  c.addEventListener('pointerleave',function(){ptr[2]=0;if(opts.onPtr)opts.onPtr(ptr[0],ptr[1],0);kick()});
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!api.paints||!ready)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)arm();kick()}).observe(c);else arm();
+  if('ResizeObserver' in window)new ResizeObserver(function(){if(Math.abs(el.offsetHeight-H)>1||Math.abs(home.clientWidth-W)>1)layout()}).observe(home);
+  addEventListener('resize',layout);
+  function undo(why){
+    if(dead)return;dead=true;console.info('[hic] plain version:',why,api.err||'');
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(opts.onFallback)opts.onFallback();
+  }
+  layout();
+  function snap(){if(dead||!ready)return;cur^=1;tex=texs[cur];size=sizes[cur];hasPrev=true;dirty=true;kick()}
+  return{kick:kick,dirty:function(){dirty=true;kick()},snap:snap,api:api,canvas:c,undo:undo,live:function(){return!dead},size:function(){return[W,H]}};
+}
+
+/* ================================================================ HTML in canvas
+   Every effect below draws real page HTML into a canvas and runs a shader or 2D pass over it.
+   Where the browser cannot do that, nothing here runs and the plain page above is the lesson. */
+var FLAT=/[#&](flat|fallback)\b/.test(location.hash),GLOK=false,CAN2D=false;
+try{var cpr=HTMLCanvasElement.prototype,GPR=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+  GLOK=!FLAT&&!!GPR&&('requestPaint' in cpr||'onpaint' in cpr)&&('texElementSubImage2D' in GPR||'texElementImage2D' in GPR);
+  CAN2D=!FLAT&&'requestPaint' in cpr&&'drawElementImage' in CanvasRenderingContext2D.prototype}catch(e){}
+function boxed(node){var home=document.createElement('div');home.className='hichome';node.parentNode.insertBefore(home,node);home.appendChild(node);return node}
+var GLSL=[
+'float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+'float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+vec2(1.,1.)),f.x),f.y);}',
+'float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*vn(p);p=p*2.07+vec2(1.7,9.2);a*=.5;}return s;}',
+'const float PI=3.14159265;',''].join('\n');
+
+/* ---- hero: the flat map becomes the skin of a globe you can turn */
+var GLOBE_FS=GLSL+[
+'uniform vec2 uRot,uSel;uniform float uSelOn,uAnim;',
+'void main(){',
+' vec2 px=vUv*uRes;float R=min(uRes.x,uRes.y)*.47;vec2 q=(px-uRes*.5)/R;q.y=-q.y;',
+' float d=length(q);vec3 col=vec3(0.);float a=0.;',
+' if(d<1.){',
+'  float z=sqrt(1.-d*d);vec3 n=vec3(q,z);',
+'  float cl=cos(uRot.y),sl=sin(uRot.y);',
+'  vec3 p=vec3(n.x,n.y*cl+n.z*sl,-n.y*sl+n.z*cl);',
+'  float lat=asin(clamp(p.y,-1.,1.)),lon=atan(p.x,p.z)+uRot.x;',
+'  vec2 uv=vec2(fract(lon/(2.*PI)+.5),clamp(.5-lat/PI,.002,.998));',
+'  vec4 t=texture(uT,uv);',
+'  vec3 L=normalize(uPtr.z>.5?vec3((uPtr.xy-uRes*.5)/R*vec2(1.,-1.),.85):vec3(-.5,.55,.75));',
+'  float diff=max(dot(n,L),0.);',
+'  float sea=step(t.r,.12)*step(t.g,.16);',
+'  col=t.rgb*(.46+.8*diff);',
+'  float wh=smoothstep(.62,.88,min(t.r,min(t.g,t.b)));vec3 seaC=vec3(.06,.13,.27)*(.5+.6*diff);',
+'  col=mix(seaC,col,smoothstep(.03,.3,z));col=mix(col,mix(seaC,col,.35),wh*(1.-smoothstep(.3,.62,z)));',
+'  vec3 Hh=normalize(L+vec3(0.,0.,1.));col+=pow(max(dot(n,Hh),0.),42.)*.4*sea*vec3(.55,.78,1.);',
+'  col+=vec3(.29,.57,.86)*pow(1.-z,2.6)*.9;',
+'  if(uSelOn>.5){float cd=sin(lat)*sin(uSel.y)+cos(lat)*cos(uSel.y)*cos(lon-uSel.x);float ang=acos(clamp(cd,-1.,1.));',
+'   float ph=fract(uTime*.55)*uAnim;float r=.04+.07*ph+.02*(1.-uAnim);',
+'   col+=vec3(1.,.74,.12)*exp(-pow((ang-r)/.0055,2.))*(1.-.85*ph);}',
+'  a=smoothstep(1.,1.-2.5/R,d);',
+' }',
+' float halo=d>=1.?exp(-(d-1.)*11.)*.5:0.;',
+' float sr=h21(floor(px/2.));float st=step(.9972,sr)*step(1.07,d)*(.3+.5*h21(floor(px/2.)+7.));',
+' vec3 hc=vec3(.29,.57,.86)*halo+vec3(.8,.88,1.)*st;float ha=max(halo,st);',
+' o=vec4(col*a+hc*(1.-a),a+ha*(1.-a));',
+'}'].join('\n');
+var base={lon:-20*DEG,lat:22*DEG},rt=null,drag=null,spin0=performance.now();
+function curRot(now){
+  if(rt){var u=Math.min(1,(now-rt.t0)/rt.d),e=ease(u);base.lon=rt.a[0]+(rt.b[0]-rt.a[0])*e;base.lat=rt.a[1]+(rt.b[1]-rt.a[1])*e;if(u>=1){rt=null;spin0=now}return[base.lon,base.lat]}
+  if(drag||reduce)return[base.lon,base.lat];
+  return[base.lon+.28*Math.sin((now-spin0)/1000*.2),base.lat];
+}
+function flyTo(lon,lat){
+  var now=performance.now(),c=curRot(now),dl=lon*DEG-c[0];dl=Math.atan2(Math.sin(dl),Math.cos(dl));
+  var tl=clamp(lat*DEG*.8,-.9,.9);base.lon=c[0];base.lat=c[1];
+  if(reduce){base.lon=c[0]+dl;base.lat=tl;rt=null}else rt={a:[c[0],c[1]],b:[c[0]+dl,tl],t0:now,d:1100};
+  if(globeFx)globeFx.kick();
+}
+function flatMap(){globe.classList.remove('live');world.setAttribute('viewBox','80 20 180 90');world.removeAttribute('preserveAspectRatio');globeFx=null;
+  $('#hicNote').textContent='Pick a year to see where American forces were at work. Pick a place to read what happened there.'}
+if(GLOK){
+  globe.classList.add('live');world.setAttribute('viewBox','0 0 360 180');world.setAttribute('preserveAspectRatio','none');
+  try{globeFx=HIC({el:sheet,fs:GLOBE_FS,tex:3,label:'Globe showing where American forces were sent between 1989 and 2001. Drag to turn it.',names:['uRot','uSel','uSelOn','uAnim'],
+    uniforms:function(gl,U){var c=curRot(performance.now());gl.uniform2f(U.uRot,c[0],c[1]);gl.uniform2f(U.uSel,sel?sel.lon*DEG:0,sel?sel.lat*DEG:0);gl.uniform1f(U.uSelOn,sel?1:0);gl.uniform1f(U.uAnim,reduce?0:1)},
+    busy:function(){return!reduce||!!drag||!!rt},onFallback:flatMap})}catch(e){console.warn(e)}
+  if(!globeFx)flatMap();
+  else{
+    $('#hicNote').textContent='Drag the globe to turn it. Pick a year to see where American forces were at work, or pick a place to fly there. The globe is this page’s own flat map, wrapped around a sphere with HTML in canvas.';
+    var gc=globeFx.canvas;
+    gc.addEventListener('pointerdown',function(e){var c=curRot(performance.now());base.lon=c[0];base.lat=c[1];rt=null;drag={x:e.clientX,y:e.clientY,lon:base.lon,lat:base.lat,moved:0};gc.classList.add('drag');try{gc.setPointerCapture(e.pointerId)}catch(_){}});
+    gc.addEventListener('pointermove',function(e){if(!drag)return;var s=globeFx.size(),R=Math.min(s[0],s[1])*.47,dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.moved=Math.max(drag.moved,Math.abs(dx)+Math.abs(dy));base.lon=drag.lon-dx/R;base.lat=clamp(drag.lat+dy/R,-1.2,1.2);globeFx.kick()});
+    var gend=function(e){
+      if(!drag)return;var dg=drag;drag=null;gc.classList.remove('drag');spin0=performance.now();if(dg.moved>=6||!e)return;
+      var r=gc.getBoundingClientRect(),R=Math.min(r.width,r.height)*.47,qx=(e.clientX-r.left-r.width/2)/R,qy=-(e.clientY-r.top-r.height/2)/R,d2=qx*qx+qy*qy;if(d2>=1)return;
+      var z=Math.sqrt(1-d2),cl=Math.cos(base.lat),sl=Math.sin(base.lat),lat=Math.asin(clamp(qy*cl+z*sl,-1,1)),lon=Math.atan2(qx,-qy*sl+z*cl)+base.lon,best=null,bd=.13;
+      M.forEach(function(m){var la=m.lat*DEG,cd=Math.sin(lat)*Math.sin(la)+Math.cos(lat)*Math.cos(la)*Math.cos(lon-m.lon*DEG),ang=Math.acos(clamp(cd,-1,1));if(ang<bd){bd=ang;best=m}});
+      if(best)pick(best);
+    };
+    gc.addEventListener('pointerup',gend);gc.addEventListener('pointercancel',function(){gend(null)});
+  }
+}
+
+/* ---- instrument screens: phosphor glow, scan lines and a refresh sweep whenever the readout changes */
+var CONSOLE_FS=GLSL+[
+'uniform float uMix,uAnim;',
+'void main(){',
+' vec2 px=vUv*uRes;vec4 c=texture(uT,vUv),p=texture(uP,vUv);',
+' float w=uMix*1.14-.07;float m=uMix>=1.?1.:1.-smoothstep(w-.012,w+.012,vUv.y);',
+' vec4 t=mix(p,c,m);vec3 col=t.rgb;',
+' vec3 bl=vec3(0.);',
+' for(int i=0;i<12;i++){float a=float(i)*.5236;vec2 q=vec2(cos(a),sin(a))*(i%2==0?3.5:7.5);vec4 s=mix(texture(uP,(px+q)/uRes),texture(uT,(px+q)/uRes),m);bl+=s.rgb*smoothstep(.45,.95,max(s.r,max(s.g,s.b)));}',
+' vec3 g=bl/12.*.34;col=col+g*(1.-min(col,vec3(1.)));',
+' col*=.93+.07*step(.5,fract(px.y/3.));',
+' col+=vec3(.2,.45,.9)*.05*exp(-pow(fract(vUv.y-uTime*.07)-.5,2.)*90.)*uAnim;',
+' if(uMix<1.)col+=vec3(.5,.8,1.)*exp(-pow((vUv.y-w)/.012,2.))*.85;',
+' if(uPtr.z>.5){float d=distance(px,uPtr.xy);col+=vec3(.16,.3,.5)*.3*exp(-d*d/12000.);}',
+' vec2 v=vUv-.5;col*=1.-.45*dot(v,v);',
+' o=vec4(col*t.a,t.a);',
+'}'].join('\n');
+function consoleFx(node,label){
+  if(!GLOK||!node)return null;
+  var mix=T(1),hot=false,fx=null;node.classList.add('nofade');
+  try{fx=HIC({el:boxed(node),fs:CONSOLE_FS,label:label,names:['uMix','uAnim'],
+    uniforms:function(gl,U){gl.uniform1f(U.uMix,trun(mix)?tval(mix):1);gl.uniform1f(U.uAnim,reduce?0:1)},
+    busy:function(){return trun(mix)||(hot&&!reduce)},onPtr:function(x,y,s){hot=s>0},
+    onFallback:function(){node.classList.remove('nofade');api.dead=true}})}catch(e){console.warn(e)}
+  var api={dead:!fx,refresh:function(){if(api.dead)return;fx.snap();tgo(mix,0,1,650);fx.kick()}};
+  if(!fx){node.classList.remove('nofade');return null}
+  return api;
+}
+divFx=consoleFx($('#divScreen'),'Bar chart of defense spending as a share of the economy');
+rcFx=consoleFx($('#rcScreen'),'Roll call board for the vote of January 12, 1991');
+paidFx=consoleFx($('#paidScreen'),'Bars showing who paid for the Gulf War');
+creepFx=consoleFx($('#creepScreen'),'Mission meter for Somalia');
+setDiv(2);
+
+/* ---- the bomb camera: a round infrared sight you move over a photograph */
+var FLIR_FS=GLSL+[
+'uniform float uAll,uAnim;',
+'float L1(vec2 uv){return dot(texture(uT,uv).rgb,vec3(.299,.587,.114));}',
+'vec3 therm(vec2 px){',
+' vec2 b=(floor(px/2.5)+.5)*2.5;vec2 e=vec2(3.5,0.);',
+' float l=L1(b/uRes)*.4+(L1((b+e)/uRes)+L1((b-e)/uRes)+L1((b+e.yx)/uRes)+L1((b-e.yx)/uRes))*.15;',
+' l=pow(smoothstep(.1,.85,l),.85);',
+' l+=(h21(floor(px/2.5)+floor(uTime*16.)*uAnim)-.5)*.1;',
+' l*=.88+.12*step(.5,fract(px.y/5.));',
+' return vec3(l*.9,l,l*.94);}',
+'void main(){',
+' vec2 px=vUv*uRes;vec4 t=texture(uT,vUv);',
+' vec2 c=uPtr.z>.5?uPtr.xy:uRes*vec2(.5,.52);',
+' float rad=min(uRes.x,uRes.y)*.25,d=distance(px,c);',
+' float inL=max(uAll,1.-smoothstep(rad-1.5,rad+1.5,d));',
+' vec3 col=mix(t.rgb*.8,therm(px),inL);',
+' vec2 q=px-c;float m=max(abs(q.x),abs(q.y));',
+' float ring=(1.-smoothstep(1.,2.6,abs(d-rad)))*(1.-uAll);',
+' float ch=(1.-smoothstep(.6,1.7,min(abs(q.x),abs(q.y))))*step(rad*.14,m)*step(m,rad*.6);',
+' float tk=(1.-smoothstep(.6,1.7,abs(m-rad*.6)))*step(min(abs(q.x),abs(q.y)),rad*.08);',
+' col=mix(col,vec3(.78,1.,.84),clamp(ring+max(ch,tk)*inL,0.,1.)*.85);',
+' col*=1.-.3*uAll*dot(vUv-.5,vUv-.5)*2.;',
+' o=vec4(col*t.a,t.a);',
+'}'].join('\n');
+var camHot=false;
+if(GLOK){
+  try{camFx=HIC({el:boxed($('#camFig')),fs:FLIR_FS,label:'Photograph with an infrared sight you can move across it',names:['uAll','uAnim'],
+    uniforms:function(gl,U){gl.uniform1f(U.uAll,tval(camMix));gl.uniform1f(U.uAnim,reduce?0:1)},
+    busy:function(){return trun(camMix)||(!reduce&&(camHot||camAll))},onPtr:function(x,y,s){camHot=s>0},
+    onFallback:function(){camFx=null;$('#camFig').classList.toggle('cam',camAll)}})}catch(e){console.warn(e)}
+  if(camFx)$('#camHow').textContent='Pick a picture. Then move the round sight across it to see what an infrared bomb camera would show, or press Bomb camera view to switch the whole picture. Ask yourself what the sight keeps and what it leaves out.';
+}
+
+/* ---- Dayton: each map is laid down by peeling the last one off the light table */
+var PEEL_FS=GLSL+[
+'uniform float uMix;',
+'bool inb(vec2 s){return s.x>=0.&&s.y>=0.&&s.x<=uRes.x&&s.y<=uRes.y;}',
+'vec3 back(vec2 s){return mix(vec3(.93,.95,.92),texture(uP,s/uRes).rgb,.17);}',
+'void main(){',
+' vec2 px=vUv*uRes;vec4 nw=texture(uT,vUv);',
+' if(uMix>=1.){o=vec4(nw.rgb*nw.a,nw.a);return;}',
+' float r=uRes.x*.07;vec2 n=normalize(vec2(-1.,-.55));',
+' float Ln=abs(dot(uRes,n));vec2 Ap=uRes+n*(uMix*(Ln+PI*r+2.*r)-r);',
+' float d=dot(px-Ap,n);vec3 col;',
+' if(d>0.){',
+'  vec2 s=px-n*(2.*d+PI*r);',
+'  if(inb(s))col=back(s)*(.84+.16*smoothstep(0.,r*2.,d));',
+'  else col=texture(uP,vUv).rgb*(1.-.32*exp(-d/(r*.7)));',
+' }else if(d>-r){',
+'  float th=asin(clamp(-d/r,0.,1.));',
+'  vec2 s2=px-n*(d+r*(PI-th)),s1=px-n*(d+r*th);',
+'  if(inb(s2))col=back(s2)*(.5+.5*cos(th))+vec3(.12)*pow(cos(th),8.);',
+'  else if(inb(s1))col=texture(uP,s1/uRes).rgb*(.45+.4*cos(th));',
+'  else col=nw.rgb*(.62+.38*(-d/r));',
+' }else col=nw.rgb*(1.-.38*exp((d+r)/(r*.8)));',
+' o=vec4(col*nw.a,nw.a);',
+'}'].join('\n');
+var peelMix=T(1),peelFx=null;
+if(GLOK){
+  $('#layers').classList.add('nofade');
+  try{peelFx=HIC({el:boxed($('#layers')),fs:PEEL_FS,label:'Three maps of Bosnia, laid one over another',names:['uMix'],
+    uniforms:function(gl,U){gl.uniform1f(U.uMix,trun(peelMix)?tval(peelMix):1)},busy:function(){return trun(peelMix)},
+    onFallback:function(){$('#layers').classList.remove('nofade');peelFx=null}})}catch(e){console.warn(e)}
+  if(!peelFx)$('#layers').classList.remove('nofade');
+  else{var _setLayer=setLayer;setLayer=function(i){if(peelFx&&i!==layerI){peelFx.snap();tgo(peelMix,0,1,1400)}_setLayer(i);if(peelFx)peelFx.kick()}}
+}
+
+/* ---- Kosovo: haze, drifting cloud and a bombsight over the map; the page itself does the zoom */
+var ALT_FS=GLSL+[
+'uniform float uAlt,uAnim;',
+'void main(){',
+' vec2 px=vUv*uRes;float lo=(1.-uAlt)*(1.-uAlt);',
+' vec2 p=px+(vec2(vn(vec2(uTime*7.,1.)),vn(vec2(uTime*6.,7.)))-.5)*lo*9.*uAnim;',
+' float br=uAlt*uAlt*2.6;vec3 col=texture(uT,p/uRes).rgb*.2;',
+' for(int i=0;i<8;i++){float a=float(i)*.7854;col+=texture(uT,(p+vec2(cos(a),sin(a))*br)/uRes).rgb*.1;}',
+' col=mix(col,vec3(.8,.86,.93),uAlt*.3);',
+' float cl=fbm(vUv*vec2(3.2,2.4)+vec2(uTime*.018*uAnim,0.))*.6+fbm(vUv*6.+vec2(3.-uTime*.011*uAnim,1.))*.4;',
+' float cov=smoothstep(.6-.2*uAlt,.8-.14*uAlt,cl)*smoothstep(.2,.9,uAlt);',
+' col=mix(col,vec3(.97,.98,1.),cov*.86);',
+' vec2 q=px-uRes*.5;float m=max(abs(q.x),abs(q.y)),rr=uRes.y*.13;',
+' float ret=(1.-smoothstep(.8,2.,abs(length(q)-rr)))+(1.-smoothstep(.8,2.,min(abs(q.x),abs(q.y))))*step(rr*1.25,m)*step(m,rr*1.9);',
+' col=mix(col,vec3(.04,.5,.2),clamp(ret,0.,1.)*.85);',
+' col*=1.-.4*dot(vUv-.5,vUv-.5);',
+' float al=texture(uT,vUv).a;o=vec4(col*al,al);',
+'}'].join('\n');
+if(GLOK){
+  try{altFx=HIC({el:boxed($('#alt')),fs:ALT_FS,label:'Map of Kosovo seen from the altitude you choose',names:['uAlt','uAnim'],
+    uniforms:function(gl,U){gl.uniform1f(U.uAlt,tval(altT));gl.uniform1f(U.uAnim,reduce?0:1)},busy:function(){return!reduce||trun(altT)},
+    onFallback:function(){altFx=null;setAlt()}})}catch(e){console.warn(e)}
+}
+setAlt();
+
+/* ---- 2D HTML in canvas */
+function hic2d(el,o){
+  if(!CAN2D||!el)return null;
+  var home=el.parentNode,c=document.createElement('canvas'),ctx=null;
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');c.className='hic';if(o.label)c.setAttribute('aria-label',o.label);
+  if(o.hide)c.setAttribute('aria-hidden','true');
+  try{ctx=c.getContext('2d')}catch(e){}
+  if(!ctx)return null;
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var S={c:c,ctx:ctx,el:el,W:0,H:0,dpr:1,busy:false,dead:false,visible:true,paints:0};
+  function layout(){
+    if(S.dead)return;
+    var w;if(o.fixed){el.style.width='';w=el.offsetWidth}else w=Math.max(1,home.clientWidth);
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight),d=Math.min(2,window.devicePixelRatio||1);
+    if(w!==S.W||h!==S.H||d!==S.dpr){S.W=w;S.H=h;S.dpr=d;c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*d);c.height=Math.round(h*d)}
+    kick();
+  }
+  function kick(){if(!S.dead&&S.visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(){
+    if(S.dead)return;
+    try{ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,c.width,c.height);ctx.setTransform(S.dpr,0,0,S.dpr,0,0);o.draw(S);S.paints++}
+    catch(e){undo(e);return}
+    if(S.busy)kick();
+  });
+  function undo(why){
+    if(S.dead)return;S.dead=true;try{console.info('[hic2d] plain version:',String(why&&why.message||why))}catch(e){}
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(o.off)o.off();
+  }
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!S.paints)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){S.visible=es[es.length-1].isIntersecting;if(S.visible){arm();kick()}},{rootMargin:'60px 0px'}).observe(c);else arm();
+  if('ResizeObserver' in window&&!o.fixed)new ResizeObserver(function(){requestAnimationFrame(layout)}).observe(home);
+  addEventListener('resize',function(){requestAnimationFrame(layout)});
+  S.kick=kick;S.undo=undo;S.layout=layout;layout();
+  return S;
+}
+/* part markers: a radar sweep that turns as the scope moves up the screen */
+var scopes=[];
+$$('.seghead .plate').forEach(function(p){
+  var S=hic2d(p,{fixed:true,hide:true,draw:function(S){
+    var ctx=S.ctx,W=S.W,H=S.H;ctx.drawElementImage(S.el,0,0,W,H);
+    var r=S.c.getBoundingClientRect(),f=reduce?.3:(r.top+r.height/2)/(window.innerHeight||800);
+    var ang=f*Math.PI*2.4-1.2,cx=W/2,cy=H/2,R=W/2-4,tr=.2;
+    ctx.save();ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.clip();ctx.globalCompositeOperation='lighter';
+    var g=ctx.createConicGradient(ang-tr*2*Math.PI,cx,cy);
+    g.addColorStop(0,'rgba(141,255,181,0)');g.addColorStop(tr*.6,'rgba(141,255,181,.14)');g.addColorStop(tr,'rgba(141,255,181,.6)');g.addColorStop(tr+.002,'rgba(141,255,181,0)');g.addColorStop(1,'rgba(141,255,181,0)');
+    ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+    ctx.strokeStyle='rgba(215,255,230,.95)';ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.cos(ang)*R,cy+Math.sin(ang)*R);ctx.stroke();
+    for(var i=0;i<3;i++){var ba=1.1+i*2.2,bd=((ang-ba)%(2*Math.PI)+2*Math.PI)%(2*Math.PI),al=Math.max(0,1-bd/2.6);
+      if(al>0){ctx.fillStyle='rgba(215,255,230,'+(al*.95).toFixed(3)+')';ctx.beginPath();ctx.arc(cx+Math.cos(ba)*R*(.45+i*.17),cy+Math.sin(ba)*R*(.45+i*.17),2.2,0,7);ctx.fill()}}
+    ctx.restore();
+  }});
+  if(S)scopes.push(S);
+});
+if(scopes.length&&!reduce){var sq=0;addEventListener('scroll',function(){if(sq)return;sq=requestAnimationFrame(function(){sq=0;scopes.forEach(function(S){if(S.visible)S.kick()})})},{passive:true})}
+
+/* the memo types itself onto the page and gets stamped */
+function memoDraw(S){
+  var ctx=S.ctx,EW=S.el.offsetWidth,EH=S.el.offsetHeight,t=reduce?1e6:(performance.now()-memoT0)/1000,per=.36;
+  var lines=[$('h4',memo)].concat($$('p',memoBody)),n=lines.length,i;
+  ctx.drawElementImage(S.el,0,0,EW,EH);
+  for(i=0;i<n;i++){
+    var L=lines[i],p=clamp((t-i*per)/per,0,1);if(p>=1)continue;
+    var x=L.offsetLeft+L.offsetWidth*p;ctx.fillStyle='#fbfaf4';ctx.fillRect(x-1,L.offsetTop-3,EW-x-2,L.offsetHeight+6);
+    if(p>0){ctx.fillStyle='#16202f';ctx.fillRect(x,L.offsetTop+3,9,Math.min(L.offsetHeight,24)-6)}
+  }
+  var q=reduce?1:(t-n*per-.12)/.26;
+  if(q>0){q=Math.min(1,q);var sc=1+Math.pow(1-q,2)*1.9;
+    ctx.save();ctx.translate(EW-74,38);ctx.rotate(-.16);ctx.scale(sc,sc);ctx.globalAlpha=Math.min(1,q*1.6)*.92;
+    ctx.strokeStyle='#c8102e';ctx.lineWidth=3;ctx.strokeRect(-50,-18,100,36);ctx.lineWidth=1;ctx.strokeRect(-45,-13,90,26);
+    ctx.fillStyle='#c8102e';ctx.font='900 19px Chivo, Arial, sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('FILED',0,1);
+    ctx.restore()}
+  S.busy=!reduce&&t<n*per+.6;
+}
+if(CAN2D){
+  var _fileMemo=fileMemo;fileMemo=function(){
+    if(!_fileMemo())return false;memoT0=performance.now();
+    if(!memoFx){memo.classList.add('memolive');memoFx=hic2d(memo,{label:'Your memo to the President',draw:memoDraw,off:function(){memo.classList.remove('memolive');memoFx=null}});if(!memoFx)memo.classList.remove('memolive')}
+    else{memoFx.c.style.display='';memoFx.layout()}
+    if(memoFx){memoFx.busy=true;memoFx.kick()}
+    return true};
+  var _hideMemo=hideMemo;hideMemo=function(){_hideMemo();if(memoFx)memoFx.c.style.display='none'};
+}
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

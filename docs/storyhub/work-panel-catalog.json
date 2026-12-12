@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 112,
+  "catalogueCount": 113,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -559,6 +559,11 @@
     },
     {
       "hub": "ush9-there-ought-to-be-a-law.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-lone-superpower.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
