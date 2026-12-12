@@ -150,6 +150,12 @@ table.bill{width:100%;border-collapse:collapse;font-family:"Courier Prime",monos
 .next p{font-family:"Libre Caslon Display",serif;font-size:1.9rem;max-width:36rem;margin:0 auto;line-height:1.2}
 .sources{max-width:44rem;margin:0 auto;padding:0 1.25rem 4rem;font-size:.9rem;color:var(--muted)}
 .sources button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:0}
+.freight-key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:1.25rem 0}
+.freight-key figcaption{grid-column:1/-1;color:inherit;font-weight:700;line-height:1.3}
+.freight-key div{display:grid;align-content:start;gap:.25rem;border:1px solid #918970;border-top:3px solid #e4ba67;padding:.72rem;background:#24231e;color:#fff7e4}
+.freight-key b{line-height:1.15}
+.freight-key span{font-size:.9rem;line-height:1.4}
+
 </style>
 </head>
 <body>
@@ -176,6 +182,11 @@ table.bill{width:100%;border-collapse:collapse;font-family:"Courier Prime",monos
   <div class="plain reveal" style="margin-top:2rem">
     <h3>HOW A REBATE AND A DRAWBACK WORKED</h3>
     <p>Say two kids sell candy at school, and both buy it from the same corner store for a dollar a bag. The store secretly promises one of them forty cents back on every bag that kid buys. It also promises that kid forty cents every time the rival buys a bag.</p>
+    <figure class="freight-key">
+      <figcaption>Two different 40¢ payments</figcaption>
+      <div><b>Rebate</b><span>40¢ back on your own purchase</span></div>
+      <div><b>Drawback</b><span>40¢ to you when your rival buys</span></div>
+    </figure>
     <p>The rival pays a full dollar a bag. The favored kid pays sixty cents and also collects part of the rival's money every time the rival restocks. The forty cents back is a rebate, and the forty cents taken from the rival's purchase is a drawback. A kid could walk to a different store. An oil shipper in 1872 had few other ways to move oil, and all three big railroads serving the oil region signed the same deal.</p>
   </div>
 </section>

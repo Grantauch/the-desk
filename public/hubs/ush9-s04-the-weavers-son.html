@@ -245,6 +245,15 @@ details.more .body p{margin-top:.75rem}
   .stat{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.wage-shift{max-width:36rem;margin:1.6rem 0;padding:1rem;border:1px solid #71644c;background:#f2e8cf;color:#312517}
+.wage-shift figcaption{font-weight:700;line-height:1.3}
+.wage-shift p{margin:.35rem 0 .75rem;font-size:.92rem;line-height:1.5}
+.wage-row{display:grid;grid-template-columns:auto 1fr;gap:.2rem .65rem;margin:.7rem 0}
+.wage-track{grid-column:1/-1;display:block;height:1rem;position:relative;background:#e0d4b7}
+.wage-track::after{content:"";position:absolute;inset:0 auto 0 50%;border-left:2px dotted #241e15}
+.wage-track i{display:block;width:100%;height:100%;background:#9c6833}
+.wage-track.short i{width:37.5%}
+
 </style>
 </head>
 <body>
@@ -468,7 +477,12 @@ details.more .body p{margin-top:.75rem}
         </div>
       </div>
     </div>
-    <div class="stat"><b>25% less</b><span>By 1820, handloom weavers were earning about 25 percent less than factory workers. In 1806 they had earned twice as much.</span></div>
+    <figure class="wage-shift">
+      <figcaption>Handloom pay compared with factory pay</figcaption>
+      <p>The dotted line marks factory pay in each year. The bars show the weavers’ pay relative to it.</p>
+      <div class="wage-row"><b>1806</b><span>About twice factory pay</span><span class="wage-track" aria-hidden="true"><i></i></span></div>
+      <div class="wage-row"><b>1820</b><span>About 25% less than factory pay</span><span class="wage-track short" aria-hidden="true"><i></i></span></div>
+    </figure>
     <p class="mono" style="margin-top:1.2rem;color:var(--mute-d)">Source: House of Commons debate on handloom weavers, July 28, 1835, quoting the weaver's evidence to the 1834 committee.</p>
   </div>
 </section>
