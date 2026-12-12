@@ -77,7 +77,15 @@
     @media(max-width:480px){.crumb{display:none}.bid-grid,.occupation-list{grid-template-columns:1fr}.instrument__head{display:block}.instrument__head .reset{margin-top:1rem}.identity-placeholder{grid-template-columns:1fr}.identity-placeholder__mark{min-height:6rem}.hero-ledger__row{grid-template-columns:4.2rem 1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.notes{transition:none}.point{opacity:1;transform:translate(-50%,-50%) scale(1)}}
     @media print{.topbar,.notes,.reset,.advance,.market-switch,.occupation-list{display:none!important}body{background:#fff}.chapter,.appendix{break-inside:avoid}.instrument,.hero-ledger,.plain-talk{box-shadow:none}.point{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-  </style>
+  .answers{padding:6rem 0}
+.answers .ans{background:var(--paper-light);border:1px solid var(--faded);padding:1.2rem 1.3rem;margin-top:1.2rem}
+.answers .ans-tag{display:block;text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.72rem;color:var(--faded);margin-bottom:.4rem}
+.answers label{display:block;font:1.12rem/1.5 Georgia,'Times New Roman',serif;color:var(--ink);margin-bottom:.7rem}
+.answers .ans-hint{display:block;font-family:Arial,Helvetica,sans-serif;font-size:.9rem;color:var(--faded);margin-top:.3rem}
+.answers textarea{width:100%;box-sizing:border-box;min-height:10em;border:1px solid var(--faded);background:var(--white);color:var(--ink);padding:.75rem .85rem;font:1.02rem/1.55 Georgia,'Times New Roman',serif;resize:vertical}
+.answers textarea:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.answers .desk-turnin-slot{margin-top:2rem}
+</style>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to the story</a>
@@ -105,25 +113,25 @@
 
     <section class="chapter page" id="mess">
       <span class="chapter-number" aria-hidden="true">01</span>
-      <h2>The mess was real.</h2>
+      <h2>Baseball before 1876.</h2>
       <div class="story">
-        <p class="lead">Professional baseball already existed. What it did not have was a system sturdy enough to make anybody trust next month's schedule.</p>
-        <p>Players jumped to whichever club paid more, sometimes in the middle of a season. Clubs ran out of money and disappeared with games left to play and wages still owed. Two teams could split one city's audience. Gambling rumors hung over results.</p>
-        <p>The National League did not invent professional baseball. Its narrower achievement was making club-owner control durable.</p>
+        <p class="lead">Professional baseball already existed. The National Association had run a league of paid teams since 1871, but nobody could count on next month's schedule.</p>
+        <p>Players jumped to whichever club paid more. During the 1875 season, Chicago club owner William Hulbert quietly signed Boston's star pitcher Albert Spalding to play for Chicago in 1876, then announced that Boston stars Ross Barnes, Cal McVey and Deacon White would join him, along with Philadelphia's Cap Anson. Clubs ran out of money and disappeared with games left to play and wages still owed. Two teams could split one city's audience. Gamblers bet openly on games, and fans suspected some players of losing on purpose.</p>
+        <p>The National League's achievement was narrower than inventing the sport. It put lasting control of the game in the hands of club owners.</p>
       </div>
       <figure class="player-record" id="players-record" aria-labelledby="players-record-title">
         <img src="/storyhub/bts/l03/assets/chicago-white-stockings-1876-archival.jpg" alt="1876 Chicago White Stockings composite print, with named portraits surrounding an illustrated baseball game and A. G. Spalding identified as manager" width="750" height="719" loading="lazy" decoding="async">
         <figcaption>
-          <strong id="players-record-title">The people who made the product.</strong>
-          <p>This 1876 composite print presents the Chicago White Stockings, the club Hulbert controlled. Portraits surround a game scene. A. G. Spalding appears at the top as manager. This is one club's published image, not a photograph of the owners' meeting.</p>
-          <p>Look at whose faces sell the team. Then follow who gets to write its rules.</p>
+          <strong id="players-record-title">The 1876 Chicago White Stockings.</strong>
+          <p>This 1876 composite print presents the Chicago White Stockings, the club Hulbert controlled. Portraits surround a game scene. A. G. Spalding appears at the top as manager. The print does not show the owners' meeting.</p>
+          <p>The players' faces sold the tickets, but none of these men would have a vote in the league Hulbert was about to create.</p>
           <a href="https://commons.wikimedia.org/wiki/File:1876_Chicago_White_Stockings.jpg">View the original print and U.S. public domain record</a>
         </figcaption>
       </figure>
       <aside class="plain-talk" aria-labelledby="plain-1">
         <h3 id="plain-1">Why would anybody pay to watch a league that might vanish?</h3>
-        <p>Imagine buying a season pass when you do not know whether the team will still exist next month. Imagine following a standings table when clubs use different rules, skip promised games, or lose their best players halfway through the schedule. The game can be exciting and still be a terrible product.</p>
-        <p>That distinction matters. The owners did not sit down to fix an imaginary crisis. Unpaid players and broken schedules hurt everybody. The harder question is who got to design the solution. A fair fix for instability could have included the people doing the work. This one did not. Keep both facts in your head: the problems were genuine, and the rules that solved them concentrated power.</p>
+        <p>Imagine buying a season pass when you do not know whether the team will still exist next month. Imagine following a standings table when clubs use different rules, skip promised games, or lose their best players halfway through the schedule. A fan had little reason to follow a pennant race that might fall apart in July.</p>
+        <p>The owners faced a real crisis. Unpaid wages and broken schedules hurt players and fans as well as owners. The open question in 1876 was who would write the fix. The owners wrote it alone, and the rules they chose solved real problems while putting power in their own hands.</p>
       </aside>
     </section>
 
@@ -132,8 +140,8 @@
       <h2>February 2, 1876.</h2>
       <div class="story">
         <p class="lead">William Hulbert, a Chicago coal merchant who controlled the White Stockings, called club owners to the Grand Central Hotel in New York.</p>
-        <p>The meeting and date are documented. A later story says Hulbert locked the door until the deal was finished. That detail comes from memoir, written down long after the winners had won. It may be true. The surviving record does not let us treat it like the meeting itself.</p>
-        <p>Out of the room came the National League of Professional Base Ball Clubs. Hulbert became league president in 1877 and held the job until his death in 1882.</p>
+        <p>Newspapers and league records confirm the meeting and its date. The story that Hulbert locked the door until the deal was done comes from memoirs written decades later. It may be true, but no record from 1876 confirms it.</p>
+        <p>The meeting created the National League of Professional Base Ball Clubs with eight charter clubs in Chicago, Boston, Hartford, Philadelphia, New York, St. Louis, Cincinnati and Louisville. Hartford's Morgan Bulkeley served as the first president in 1876 and later became governor of Connecticut. Hulbert took over in 1877 and held the job until his death on April 10, 1882.</p>
       </div>
       <figure class="identity-placeholder" aria-labelledby="hulbert-portrait-name">
         <img class="identity-portrait" src="/storyhub/bts/l03/assets/william-hulbert-portrait.jpg" alt="Period studio portrait of William Ambrose Hulbert, wearing a dark suit and prominent moustache" width="198" height="264" loading="lazy" decoding="async">
@@ -143,18 +151,18 @@
 
     <section class="chapter page" id="charter">
       <span class="chapter-number" aria-hidden="true">03</span>
-      <h2>Read it like an accountant.</h2>
-      <div class="story"><p class="lead">The 1876 constitution looks like housekeeping. Read every rule as a decision about money or control and it becomes a business plan.</p></div>
+      <h2>The 1876 constitution.</h2>
+      <div class="story"><p class="lead">The league's 1876 constitution set rules for who could join, where clubs could play, how the game was played and how a champion was crowned. Member cities needed at least 75,000 residents. Each rule fixed a real problem and also decided who held power.</p></div>
       <aside class="plain-talk" aria-labelledby="plain-2">
-        <h3 id="plain-2">A rule always moves something.</h3>
+        <h3 id="plain-2">Who gains from a rule that sounds neutral</h3>
         <p>A rule can sound neutral because it never names a winner. “One club per city” does not say “protect the owner already inside.” It still does exactly that. “Every club follows the same playing rules” sounds like common sense, and fans genuinely benefit from it. It also gives the league control over what counts as its official product.</p>
-        <p>That is why you read a rule twice. First ask what problem it solves. Then ask who gains the power to make the next decision. A rule can solve a real problem and still transfer control. Those are not opposite findings. The ledger below keeps both columns visible so you do not have to pick a cartoon story where every rule was either noble or evil.</p>
+        <p>Each rule can be read with two questions. What problem does it solve? Who gains the power to make the next decision? A rule can solve a real problem and also transfer control. The table below answers both questions for four clauses of the constitution.</p>
       </aside>
       <div class="instrument" id="charterAudit">
-        <div class="instrument__head"><div><h3>Four problems, four clauses</h3><p>Open a row. Watch the third column.</p></div><button class="reset" id="auditReset">close the audit</button></div>
-        <div class="audit-row"><button aria-expanded="false"><span>01</span><span>Anybody can enter the market</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>Anyone could start a club and call it major league.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>A membership gate decides who may join and on what terms.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>Existing owners decide who else may sell the product.</div></div></div>
-        <div class="audit-row"><button aria-expanded="false"><span>02</span><span>Two clubs split one city's audience</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>Competing clubs could divide a market that supported one.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>One member club per city, above a population floor.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>The owner holding that city gets protected territory.</div></div></div>
-        <div class="audit-row"><button aria-expanded="false"><span>03</span><span>Different rules make schedules meaningless</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>Different products cannot build one trusted championship.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>Common playing rules and a declared national champion.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>The league owns the standardized product and its title.</div></div></div>
+        <div class="instrument__head"><div><h3>Four clauses of the 1876 constitution</h3><p>Open each row to see what the clause fixed and who gained control.</p></div><button class="reset" id="auditReset">close all rows</button></div>
+        <div class="audit-row"><button aria-expanded="false"><span>01</span><span>Anybody can enter the market</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>Anyone could start a club and call it major league.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>Current members vote on who may join and on what terms.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>Existing owners decide who else may sell the product.</div></div></div>
+        <div class="audit-row"><button aria-expanded="false"><span>02</span><span>Two clubs split one city's audience</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>Competing clubs could divide a market that supported one.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>One member club per city, and only in cities of at least 75,000 people.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>The owner holding that city gets protected territory.</div></div></div>
+        <div class="audit-row"><button aria-expanded="false"><span>03</span><span>Different rules make schedules meaningless</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>Clubs played by different rules, so nobody could crown a fair champion.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>Common playing rules and a declared national champion.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>The league owns the standardized product and its title.</div></div></div>
         <div class="audit-row"><button aria-expanded="false"><span>04</span><span>Clubs abandon schedules</span><span aria-hidden="true">+</span></button><div class="audit-row__body"><div class="audit-cell"><b>THE PROBLEM</b>One failed club leaves every other schedule with holes.</div><div class="audit-cell"><b>THE DOCUMENT'S FIX</b>Membership duties backed by league discipline.</div><div class="audit-cell"><b>WHO GAINS CONTROL</b>League leadership, if it is willing to punish a member.</div></div></div>
         <p class="source-note">Constitution of the National League of Professional Base Ball Clubs, 1876. This is an explanatory audit, not a document facsimile.</p>
         <div class="finding" id="auditFinding" aria-live="polite">Players appear nowhere in the governance structure of this document.</div>
@@ -163,18 +171,18 @@
 
     <section class="chapter page" id="territory">
       <span class="chapter-number" aria-hidden="true">04</span>
-      <h2>Territory is the product.</h2>
-      <div class="story"><p class="lead">One club per city meant no other member could sell major-league baseball inside your market. That licensed exclusive territory is the franchise.</p><p>The word did not begin in sports. It names a granted right: a royal charter, a restaurant license, or a ball club's exclusive city. The team plays games. The franchise holds the protected market.</p><p>Common rules also standardized what spectators were buying. A game in Chicago and a game in Boston now belonged to one product and one standings table.</p></div>
+      <h2>One club per city.</h2>
+      <div class="story"><p class="lead">Under the one club per city rule, no other league member could sell baseball in a club's home market. That exclusive right to a city is what a franchise is.</p><p>The word is much older than baseball. It comes from an Old French word for a freedom or privilege, and for centuries it meant a special right granted by a ruler. Today a restaurant chain sells franchises to local owners. In the National League, the franchise was the right to be the only league club in a city, and the team on the field was what the owner sold there.</p><p>Common playing rules meant a game in Chicago and a game in Boston counted in the same standings.</p></div>
     </section>
 
     <section class="chapter chapter--dark" id="reserve">
       <span class="chapter-number" aria-hidden="true">05</span>
-      <h2>Then the bidding stopped.</h2>
-      <div class="story"><p class="lead">In September 1879, National League owners agreed that each club could keep five players on its reserve list for the 1880 season. The other clubs in the league promised not to hire players on that list.</p><p>Owners expanded the list in later years until it covered almost the whole team.</p></div>
+      <h2>The reserve rule, 1879.</h2>
+      <div class="story"><p class="lead">At a league meeting in Buffalo in September 1879, Boston owner Arthur Soden proposed a plan the other owners accepted. Each club could keep five players on its reserve list for the 1880 season. The other clubs in the league promised not to hire players on that list.</p><p>Owners expanded the list in later years until it covered almost the whole team.</p></div>
       <aside class="plain-talk" aria-labelledby="plain-3">
         <h3 id="plain-3">What the reserve rule actually did</h3>
-        <p>Your pay is not just a number your boss chooses. In an open market, another employer can offer more. Even if you stay, that outside offer changes what your current employer must pay to keep you.</p>
-        <p>The reserve rule removed that pressure without needing every owner to cut wages. Your club put your name on a list. Every other club in the league promised not to hire you. You could accept the one offer left, stop playing in the league, or hope the owner agreed to trade your contract. Notice who never gets a switch in that system: the player. This was an agreement among employers about workers who were not parties to it.</p>
+        <p>Your boss does not set your pay alone. In an open market, another employer can offer more. Even if you stay, that outside offer changes what your current employer must pay to keep you.</p>
+        <p>The reserve rule removed that pressure without needing every owner to cut wages. Your club put your name on a list. Every other club in the league promised not to hire you. You could take the one offer left or quit league baseball. Your owner could sell your contract to another club, but only if he chose to. The player had no say at any step. This was an agreement among employers about workers who were not parties to it.</p>
       </aside>
       <div class="instrument" id="biddingFloor">
         <div class="instrument__head"><div><h3>What a player was worth</h3><p>These are example offers, not recorded salaries. Move the bids, then apply the reserve list.</p></div><button class="reset" id="bidReset">clear the list</button></div>
@@ -191,39 +199,39 @@
 
     <section class="chapter page" id="enforcement">
       <span class="chapter-number" aria-hidden="true">06</span>
-      <h2>A charter nobody enforces is stationery.</h2>
-      <div class="story"><p class="lead">Under Hulbert, the league expelled clubs that broke its rules. Cincinnati was forced out after conflict over beer sales and Sunday games.</p><p>The exact year gets compressed differently in accounts, so this page does not pretend the date is cleaner than the record. The mechanism is clear. Expelling a paying member costs the league money. Doing it anyway told every remaining owner that the charter was real.</p></div>
+      <h2>Expelling paying members.</h2>
+      <div class="story"><p class="lead">In its first season the league threw out two of its biggest clubs. Philadelphia and New York both refused to make their last western road trips of 1876, and at the December 1876 meeting the other owners voted unanimously to expel them.</p><p>A year later Hulbert went after players. After the 1877 season he banned four Louisville players for life, George Hall, Jim Devlin, Bill Craver and Al Nichols, for throwing games. Devlin had been one of the best pitchers in the league.</p><p>Each expulsion cost the league money. Losing Philadelphia and New York meant giving up the two largest cities in the country. Doing it anyway showed every remaining owner that the constitution would be enforced.</p></div>
       <div class="document">RULE → MEMBER BREAKS IT → LEAGUE IMPOSES A COST<cite>Mechanism reconstructed from the documented enforcement record. Not a quotation.</cite></div>
     </section>
 
     <section class="chapter page" id="respectability">
       <span class="chapter-number" aria-hidden="true">07</span>
-      <h2>What they refused to sell.</h2>
-      <div class="story"><p class="lead">No beer. No Sunday games. Both could make money. Both were declined on purpose.</p><p>The league wanted middle-class families and city authorities to read its rules as proof that baseball was respectable. It spent possible revenue to buy legitimacy.</p><p>Rules can change an image before they change the action underneath it. That question carries into boxing next: when does a rule make violence acceptable, and when does it merely make violence easier to sell?</p></div>
+      <h2>No beer and no Sunday games.</h2>
+      <div class="story"><p class="lead">Most American workers in 1880 put in six days a week, so Sunday was the one day they could go to a game. In Cincinnati, German immigrant fans expected beer at the park. The club rented its grounds for Sunday games where beer was sold.</p><p>After the 1880 season the league barred Sunday games and beer sales at member parks. Cincinnati would not promise to obey, and the league expelled it. Hulbert also defended a 50 cent ticket price and argued that lower prices would hurt the game's reputation. The league wanted middle class families and city officials to see baseball as respectable, and it gave up money to earn that reputation.</p><p>Cincinnati answered in 1882 by helping start a rival major league, the American Association. Its tickets cost 25 cents. Its clubs sold beer and played on Sundays, and it became known as the Beer and Whiskey League.</p><p>The next lesson asks the same question about boxing: when do new rules make a violent sport acceptable, and when do they only make it easier to sell?</p></div>
     </section>
 
     <section class="chapter page" id="fan">
       <span class="chapter-number" aria-hidden="true">08</span>
-      <h2>The fan became a number.</h2>
-      <div class="story"><p class="lead">A scored program was a product. A sports weekly sold a game to readers who never entered the park. A turnstile counted each customer.</p><p>By the 1880s, baseball's audience was measured in attendance, circulation, subscriptions, and box scores. Countable audiences could be priced and sold to.</p></div>
+      <h2>Counting the crowd.</h2>
+      <div class="story"><p class="lead">Clubs sold scorecards at the gate. Turnstiles counted every paying customer. Weekly papers such as <i>Sporting Life</i>, started in Philadelphia in 1883, sold box scores to readers who never saw the game.</p><p>By the 1880s owners could report attendance and publishers could report circulation. A counted audience could be priced and sold to advertisers.</p></div>
       <aside class="plain-talk" aria-labelledby="plain-4">
         <h3 id="plain-4">Why measuring the audience changes the business</h3>
         <p>If a turnstile counts 6,200 people entering the park, the owner can compare a Tuesday crowd with a Saturday crowd and decide what to charge for tickets. That count also gives advertisers a rough idea of how many people might see a sign. A sports paper can show advertisers how many copies it sells, even far from the ballpark.</p>
-        <p>Fans didn’t stop loving the game. Businesses just had a way to count the audience and charge for ads. A view count under a highlight clip does something similar today: it tells you how many views the clip got, not why anyone watched.</p>
+        <p>Counting the crowd did not change why fans came. It gave businesses a number they could charge advertisers for. A view count under a highlight clip works the same way today. It measures how many people watched and says nothing about why they watched.</p>
       </aside>
     </section>
 
     <section class="chapter chapter--dark" id="axes-section">
       <span class="chapter-number" aria-hidden="true">09</span>
-      <h2>Higher pay. Less freedom.</h2>
+      <h2>Pay and freedom in 1880.</h2>
       <div class="story"><p class="lead">A reserved ballplayer could earn more than most industrial workers and have less freedom to change employers than a machinist across the street.</p></div>
       <aside class="plain-talk" aria-labelledby="plain-5">
-        <h3 id="plain-5">A good job can still have a bad power arrangement</h3>
-        <p>The obvious question is whether the players had it good. But that jams two different facts into one word. Pay answers how much money the job returns. Freedom answers what choices you have if the employer treats you badly.</p>
-        <p>A factory operative might be legally free to leave but too poor to miss a paycheck. A reserved ballplayer might be famous and well paid but unable to accept a rival offer at any price. Neither fact cancels the other. Put pay and freedom on different axes and the argument becomes something you can actually see.</p>
+        <h3 id="plain-5">Pay and freedom measure different things</h3>
+        <p>Asking whether players had it good mixes two separate questions. Pay tells you how much money the job returns. Freedom tells you what choices you have if the employer treats you badly.</p>
+        <p>A factory operative was legally free to quit, yet missing one paycheck could mean missing the rent. A reserved ballplayer could be famous and well paid and still unable to accept a rival offer at any price. The plot below puts pay on one axis and freedom on the other.</p>
       </aside>
       <div class="instrument" id="axesTool">
-        <div class="instrument__head"><div><h3>Pay and freedom are not the same axis</h3><p>Reveal the evidence. Watch where each job lands.</p></div><button class="reset" id="axesReset">clear the plot</button></div>
+        <div class="instrument__head"><div><h3>Five jobs on two axes</h3><p>Choose a job to place it on the plot and read the evidence for its position.</p></div><button class="reset" id="axesReset">clear the plot</button></div>
         <div class="axes">
           <div class="occupation-list">
             <button class="advance" data-point="reserved">reserved ballplayer</button><button class="advance" data-point="open">ballplayer before 1879</button><button class="advance" data-point="machinist">skilled machinist</button><button class="advance" data-point="factory">factory operative</button><button class="advance" data-point="farm">farm laborer</button>
@@ -241,25 +249,55 @@
 
     <section class="chapter page" id="verdicts">
       <span class="chapter-number" aria-hidden="true">10</span>
-      <h2>Two easy stories. Neither is enough.</h2>
-      <div class="story"><p class="lead"><b>“The owners were greedy villains.”</b> That notices the power transfer and misses the instability the rules genuinely fixed.</p><p><b>“The market naturally found its price.”</b> That misses the documents. A natural market has open entry, territorial competition, and rival bids for labor. The rule set restricted all three.</p><p>The bounded finding is stronger: between 1876 and 1880, club owners wrote rules that made franchises durable and shifted labor-market power toward themselves. That statement survives even if every man in the room believed he was saving the game.</p></div>
+      <h2>Greedy villains or a natural market?</h2>
+      <div class="story"><p class="lead"><b>“The owners were greedy villains.”</b> That notices the power transfer and misses the instability the rules genuinely fixed.</p><p><b>“The market naturally found its price.”</b> That misses the documents. A natural market has open entry, territorial competition, and rival bids for labor. The rule set restricted all three.</p><p>The record supports a narrower finding. Between 1876 and 1880, club owners wrote rules that kept their franchises alive and shifted power in the labor market toward themselves. That finding holds even if every owner believed he was saving the game.</p></div>
       <div class="five-rules" aria-label="Five-part industry stack"><div><b>01</b><strong>charter</strong></div><div><b>02</b><strong>territory</strong></div><div><b>03</b><strong>schedule</strong></div><div><b>04</b><strong>enforcement</strong></div><div><b>05</b><strong>labor control</strong></div></div>
     </section>
 
-    <section class="ending" id="ending"><div class="page"><p>It was written by owners, about owners, in rooms the players were not in. They became parties to an agreement about themselves only when they built an organization of their own.</p><div class="year" aria-label="1885">1885</div></div></section>
+    <section class="ending" id="ending"><div class="page"><p>Owners wrote every one of these rules without a single player at the table. In 1885 John Montgomery Ward, shortstop for the New York club, helped found the Brotherhood of Professional Base Ball Players to fight the reserve rule. In 1890 the Brotherhood started its own league, the Players' League, which lasted one season.</p><div class="year" aria-label="1885">1885</div></div></section>
 
     <section class="appendix page" id="terms"><h2>Nine words you already used.</h2><p>These are names for mechanisms you have already watched operate.</p><div class="table-scroll"><table><thead><tr><th>term</th><th>what it means here</th><th>where it happened</th></tr></thead><tbody>
-      <tr><td>charter</td><td>The founding document that sets who belongs and on what terms.</td><td>The 1876 constitution.</td></tr><tr><td>franchise</td><td>A licensed exclusive right. In sport, an exclusive territory.</td><td>One club per city.</td></tr><tr><td>territorial monopoly</td><td>Being the only permitted seller in a defined place.</td><td>The protected city market.</td></tr><tr><td>standardization</td><td>Making a product comparable and schedulable everywhere.</td><td>Common playing rules and one championship.</td></tr><tr><td>enforcement</td><td>Imposing a real cost on a rule breaker.</td><td>Expelling a member club.</td></tr><tr><td>reserve rule</td><td>Employers agreeing not to bid for each other's listed workers.</td><td>The post-1879 labor market.</td></tr><tr><td>cartel</td><td>Competitors agreeing not to compete on price or territory.</td><td>Owner agreements about cities and players.</td></tr><tr><td>respectability</td><td>Image treated as an asset worth giving up revenue to buy.</td><td>No beer and no Sunday games.</td></tr><tr><td>bounded verdict</td><td>Saying what evidence confirms and what it cannot establish.</td><td>The two easy stories.</td></tr>
+      <tr><td>charter</td><td>The founding document that sets who belongs and on what terms.</td><td>The 1876 constitution.</td></tr><tr><td>franchise</td><td>A licensed exclusive right. In sport, an exclusive territory.</td><td>One club per city.</td></tr><tr><td>territorial monopoly</td><td>Being the only permitted seller in a defined place.</td><td>The protected city market.</td></tr><tr><td>standardization</td><td>Making a product comparable and schedulable everywhere.</td><td>Common playing rules and one championship.</td></tr><tr><td>enforcement</td><td>Imposing a real cost on a rule breaker.</td><td>Expelling a member club.</td></tr><tr><td>reserve rule</td><td>Employers agreeing not to bid for each other's listed workers.</td><td>The post-1879 labor market.</td></tr><tr><td>cartel</td><td>Competitors agreeing not to compete on price or territory.</td><td>Owner agreements about cities and players.</td></tr><tr><td>respectability</td><td>Image treated as an asset worth giving up revenue to buy.</td><td>No beer and no Sunday games.</td></tr><tr><td>bounded verdict</td><td>Saying what evidence confirms and what it cannot establish.</td><td>Greedy villains or a natural market.</td></tr>
     </tbody></table></div></section>
 
-    <section class="appendix page" id="repair"><h2>Repair the notes before they harden.</h2><p>Each first version below is common, memorable, and wrong.</p><div class="table-scroll"><table><thead><tr><th>the quick version</th><th>the version the record supports</th><th>check</th></tr></thead><tbody>
+    <section class="appendix page" id="repair"><h2>Fix six common mistakes.</h2><p>Each statement on the left is a common mistake. The middle column gives what the record supports.</p><div class="table-scroll"><table><thead><tr><th>the quick version</th><th>the version the record supports</th><th>check</th></tr></thead><tbody>
       <tr><td>The National League invented professional baseball.</td><td>Professional baseball came first. The League made club-owner control durable.</td><td>Section 1</td></tr><tr><td>Hulbert locked the door until the deal was done.</td><td>The meeting and date are documented. The locked door comes from later memoir.</td><td>Section 2</td></tr><tr><td>The constitution was about playing rules.</td><td>It also set entry, territory, product standards, a national title, and owner governance.</td><td>Section 3</td></tr><tr><td>Players signed the reserve rule.</td><td>Owners agreed among themselves not to bid for listed players.</td><td>Section 5</td></tr><tr><td>The owners were simply villains.</td><td>The instability was real and the fixes worked. The documented finding is the direction of the power transfer.</td><td>Section 10</td></tr><tr><td>Sports leagues naturally became closed franchises.</td><td>The documents restrict entry, territory, and labor bidding. Other structures were possible.</td><td>Section 10</td></tr>
     </tbody></table></div></section>
 
-    <section class="appendix page sources" id="sources"><h2>Where the record comes from.</h2><ul><li><i>Constitution of the National League of Professional Base Ball Clubs</i>, 1876.</li><li>Society for American Baseball Research material on William Hulbert, the founding meeting, enforcement, and the reserve agreement. See also <a href="https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5655288_003/ldpd_5655288_003.pdf#page=43">the period account in the <i>New York Clipper Annual</i></a>.</li><li>National Baseball Hall of Fame material on Hulbert's presidency and league expulsions.</li><li>Period scored programs and <i>Sporting Life</i> advertising for the measured-audience section.</li><li>Library of Congress material on box scores and the sporting press.</li></ul><p class="source-note">The Hulbert portrait is a small local public-domain derivative and is not enlarged. The interactive diagrams are native HTML explanations, not archival evidence. Exact Cincinnati expulsion dating and broad salary comparisons remain deliberately bounded where accounts differ.</p></section>
+    <section class="appendix page answers" id="questions"><h2>Questions</h2><p>Answer each question in your own words, about 100 to 150 words each.</p>
+      <div class="ans">
+        <span class="ans-tag">Question 1</span>
+        <label for="nl-q1">Professional baseball already existed when William Hulbert called owners to the Grand Central Hotel on February 2, 1876. Describe the problems the owners wanted the National League to fix.<span class="ans-hint">Use one example of a club or player that hurt the schedule.</span></label>
+        <textarea id="nl-q1" name="The National League of 1876: question 1" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 2</span>
+        <label for="nl-q2">"One club per city" never names a winner. Explain who the rule protected, and what the word franchise means in baseball.<span class="ans-hint">About 100 to 150 words.</span></label>
+        <textarea id="nl-q2" name="The National League of 1876: question 2" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 3</span>
+        <label for="nl-q3">In September 1879 the owners agreed that each club could keep five players on a reserve list. Explain how that rule held down pay even though no owner had to cut anyone's wages.<span class="ans-hint">Use what happens to a player's pay when four clubs can bid for him.</span></label>
+        <textarea id="nl-q3" name="The National League of 1876: question 3" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 4</span>
+        <label for="nl-q4">Under Hulbert the league expelled Cincinnati and refused beer sales and Sunday games, even though both brought in money. Why would owners give up that money?<span class="ans-hint">Explain who the league wanted to win over.</span></label>
+        <textarea id="nl-q4" name="The National League of 1876: question 4" rows="6"></textarea>
+      </div>
+      <div class="ans">
+        <span class="ans-tag">Question 5</span>
+        <label for="nl-q5">A reserved ballplayer could earn more than a machinist and still have less freedom to change jobs. Who had the better deal? Explain your answer using both pay and freedom.<span class="ans-hint">Take a clear side.</span></label>
+        <textarea id="nl-q5" name="The National League of 1876: question 5" rows="6"></textarea>
+      </div>
+      <div data-desk-turnin class="desk-turnin-slot" aria-label="Student Turn In"></div>
+</section>
+
+    
+<section class="appendix page sources" id="sources"><h2>Where the record comes from.</h2><ul><li><i>Constitution of the National League of Professional Base Ball Clubs</i>, 1876.</li><li>Society for American Baseball Research material on William Hulbert, the founding meeting, enforcement, and the reserve agreement. See also <a href="https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5655288_003/ldpd_5655288_003.pdf#page=43">the period account in the <i>New York Clipper Annual</i></a>.</li><li>National Baseball Hall of Fame material on Hulbert's presidency and league expulsions.</li><li>Period scored programs and <i>Sporting Life</i> advertising for the measured-audience section.</li><li>Library of Congress material on box scores and the sporting press.</li></ul><p class="source-note">The Hulbert portrait is a small local public-domain derivative and is not enlarged. The interactive diagrams are native HTML explanations, not archival evidence. Exact Cincinnati expulsion dating and broad salary comparisons remain deliberately bounded where accounts differ.</p></section>
   </main>
 
-  <aside class="notes" id="notes" aria-label="Private notes saved on this device">
+  <aside class="notes" id="notes" aria-label="Private notes saved on this device" data-desk-skip>
     <button class="notes__head" id="notesToggle" aria-expanded="false"><span>your notes · saved on this device</span><span aria-hidden="true">↑</span></button>
     <textarea id="notesText" aria-label="StoryHub notes" placeholder="Write the detail you would want tomorrow..."></textarea>
     <div class="notes__actions"><button class="reset" id="copyNotes">copy notes</button><button class="reset" id="downloadNotes">download</button></div>
@@ -275,16 +313,16 @@
 
     const auditRows=$$('.audit-row');
     const auditFinding=$('#auditFinding');
-    auditRows.forEach(row=>$('button',row).addEventListener('click',()=>{row.classList.toggle('open');const open=row.classList.contains('open');$('button',row).setAttribute('aria-expanded',String(open));$('button span:last-child',row).textContent=open?'−':'+';const count=auditRows.filter(r=>r.classList.contains('open')).length;auditFinding.textContent=count===4?'Four sensible fixes. One direction: control moves toward the owners already inside.':'Players appear nowhere in the governance structure of this document.';}));
+    auditRows.forEach(row=>$('button',row).addEventListener('click',()=>{row.classList.toggle('open');const open=row.classList.contains('open');$('button',row).setAttribute('aria-expanded',String(open));$('button span:last-child',row).textContent=open?'−':'+';const count=auditRows.filter(r=>r.classList.contains('open')).length;auditFinding.textContent=count===4?'Each clause fixed a real problem and gave more control to the owners already in the league.':'Players appear nowhere in the governance structure of this document.';}));
     $('#auditReset').addEventListener('click',()=>auditRows.forEach(row=>{row.classList.remove('open');$('button',row).setAttribute('aria-expanded','false');$('button span:last-child',row).textContent='+';auditFinding.textContent='Players appear nowhere in the governance structure of this document.';}));
 
     const bidIds=['homeBid','bid2','bid3','bid4']; let reserved=false;
-    function updateMarket(){const values=bidIds.map(id=>Number($('#'+id).value));bidIds.forEach((id,i)=>$('#'+id+'Out').value=money(values[i]));$$('.rival').forEach(card=>card.classList.toggle('inert',reserved));bidIds.slice(1).forEach(id=>$('#'+id).disabled=reserved);const wage=reserved?values[0]:Math.max(...values);$('#wageOut').textContent=money(wage);$('#reserveSwitch').setAttribute('aria-pressed',String(reserved));$('#reserveSwitch').textContent=reserved?'remove the reserve list':'apply the reserve list';$('#marketState').textContent=reserved?'Reserved. Rival clubs honor the list. One employer, one offer.': 'Four clubs may bid. The wage follows the strongest offer.';}
+    function updateMarket(){const values=bidIds.map(id=>Number($('#'+id).value));bidIds.forEach((id,i)=>$('#'+id+'Out').value=money(values[i]));$$('.rival').forEach(card=>card.classList.toggle('inert',reserved));bidIds.slice(1).forEach(id=>$('#'+id).disabled=reserved);const wage=reserved?values[0]:Math.max(...values);$('#wageOut').textContent=money(wage);$('#reserveSwitch').setAttribute('aria-pressed',String(reserved));$('#reserveSwitch').textContent=reserved?'remove the reserve list':'apply the reserve list';$('#marketState').textContent=reserved?'The player is reserved. Rival clubs honor the list, so the only offer left comes from his current club.': 'Four clubs may bid. The wage follows the strongest offer.';}
     bidIds.forEach(id=>$('#'+id).addEventListener('input',updateMarket));
     $('#reserveSwitch').addEventListener('click',()=>{reserved=!reserved;updateMarket()});
     $('#bidReset').addEventListener('click',()=>{reserved=false;const defaults=[1200,1350,1500,1100];bidIds.forEach((id,i)=>$('#'+id).value=defaults[i]);updateMarket()});updateMarket();
 
-    const pointCopy={reserved:'Reserved ballplayer: high pay for the period, but no rival employer may bid without the current owner\'s consent.',open:'Ballplayer before the reserve agreement: high and rising pay with an open market used frequently.',machinist:'Skilled machinist: moderate pay and an open market. A rival shop could hire the worker.',factory:'Factory operative: low pay and legally free to leave, although missing a paycheck could make that freedom unusable.',farm:'Farm laborer: low seasonal pay, with an open but insecure labor market.'};
+    const pointCopy={reserved:'Reserved ballplayer: high pay for the period, but no rival employer may bid without the current owner\'s consent.',open:'Ballplayer before the reserve agreement: high and rising pay, and players often switched clubs for better offers.',machinist:'Skilled machinist: moderate pay and an open market. A rival shop could hire the worker.',factory:'Factory operative: low pay and legally free to leave, although missing a paycheck could make that freedom unusable.',farm:'Farm laborer: low seasonal pay, with an open but insecure labor market.'};
     $$('.occupation-list button').forEach(button=>button.addEventListener('click',()=>{const id=button.dataset.point;const point=$(`.point[data-id="${id}"]`);point.classList.add('show');$('#axisEvidence').textContent=pointCopy[id];}));
     $('#axesReset').addEventListener('click',()=>{$$('.point').forEach(p=>p.classList.remove('show'));$('#axisEvidence').textContent='Choose an occupation. Each position comes with the evidence behind it.'});
 

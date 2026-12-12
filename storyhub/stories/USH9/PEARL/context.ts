@@ -5,7 +5,7 @@ const noteRows = [
     "imperial-war",
     "Japan’s war in China",
     [
-      "Japan’s leaders sought land, power and resources. The conquest of Manchuria preceded the full-scale invasion of China in 1937. Japanese forces committed mass violence against civilians and captured soldiers in places such as Nanjing.",
+      "Japan’s leaders wanted territory and raw materials on the Asian mainland. The conquest of Manchuria preceded the full scale invasion of China in 1937. Japanese forces committed mass violence against civilians and captured soldiers in places such as Nanjing.",
       "Chinese forces kept fighting. By 1941, Japan was trying to sustain a costly war as other nations put pressure on its trade."
     ],
     {
@@ -28,7 +28,7 @@ const noteRows = [
     "Why oil and trade mattered",
     [
       "Oil powered ships, aircraft and industry. The U.S. asset freeze and export restrictions after the move into southern Indochina made it much harder for Japan to buy oil.",
-      "Japanese officials could negotiate, change imperial policy, or seek control of supplies by force. Each involved choices, risks and consequences for the people already at war in Asia."
+      "Tokyo’s choice narrowed to a deal with Washington that meant pulling troops out of China, or a war to seize the oil fields of the Dutch East Indies."
     ],
     {
       "places": [
@@ -50,7 +50,7 @@ const noteRows = [
     "Immediate and long-term goals",
     [
       "Damaging the fleet could temporarily protect Japan’s wider offensive. Getting the United States to accept Japanese domination in Asia was a longer-term political objective.",
-      "The first claim is visible in ship damage. Testing the second requires evidence from the U.S. response, ship repairs and the Pacific War."
+      "The first aim held for about six months. The second failed within a day, when Congress voted for war with a single vote against it."
     ],
     {
       "people": [
@@ -74,7 +74,7 @@ const noteRows = [
     "Puʻuloa before the naval base",
     [
       "Pearl Harbor was Puʻuloa, a place connected to Native Hawaiian food, work and relationships to the land and water. Honouliuli, beside the west loch, is one ahupuaʻa, an Indigenous land division.",
-      "The U.S. military expanded in a territory annexed after the overthrow of the Hawaiian Kingdom. The 1941 base photographs record one era in that much longer history."
+      "The U.S. military expanded in a territory annexed after the overthrow of the Hawaiian Kingdom. Congress approved a naval station at Pearl Harbor in 1908, ten years after annexation."
     ],
     {
       "people": [
@@ -96,7 +96,7 @@ const noteRows = [
   ],
   [
     "warning-logic",
-    "A warning has an audience",
+    "Who received each warning",
     [
       "The source, recipient and timing of a warning shape what action it can prompt. Navy personnel assessed a submarine report. Army personnel assessed a radar contact. Leaders in Washington saw diplomatic intercepts.",
       "Later investigators could place all three in one chronology. Those on duty in 1941 had separate channels, incomplete information and uncertain interpretations."
@@ -126,7 +126,7 @@ const noteRows = [
     "source-perspective",
     "What can a source see?",
     [
-      "A photograph freezes one angle at one moment. An action report tells you what its author could observe and what the author reconstructed shortly afterward.",
+      "A photograph records one angle at one moment. An action report tells you what its author could observe and what the author reconstructed shortly afterward.",
       "A later interview adds details and personal meaning. Its date and distance from the events matter. Use independent evidence to test where accounts agree and where their vantage points differ."
     ],
     {
@@ -146,7 +146,7 @@ const noteRows = [
     "Sunk, lost and repaired",
     [
       "Several ships settled into the shallow harbor. Some were raised, rebuilt and returned to service. Arizona remained where it sank, and Oklahoma was raised but never returned to combat.",
-      "Observe how positions, damage and salvage each answer a different question about the fleet."
+      "Utah, the old target ship on the far side of Ford Island, also stayed where it capsized. Its wreck lies off the island today."
     ],
     {
       "places": [
@@ -167,7 +167,7 @@ const noteRows = [
     "The attack across Oʻahu",
     [
       "Military aircraft and ships were spread across the island. The attack included both the harbor and airfields operated by the Army, Navy and Marines.",
-      "Multiple reports of the starting time can describe different first strikes. Compare places and look at the timing labels before drawing a conclusion."
+      "Reports give different starting times because the first strikes hit different places a few minutes apart, beginning at Kāneʻohe at about 7:53 a.m."
     ],
     {
       "places": [
@@ -239,7 +239,7 @@ const noteRows = [
     "From description to a declaration",
     [
       "Roosevelt’s address combined the shock of December 7 with reports of attacks elsewhere. His speech was a request to Congress. The votes and declarations were separate legal steps.",
-      "The printed message and the spoken recording differ in small details. Where they change, the differences help you hear the speech as a public act delivered at a particular moment."
+      "The printed message and the spoken recording differ in a few small details of wording."
     ],
     {
       "people": [

@@ -68,7 +68,7 @@
     {
       "id": "time",
       "title": "Does It Fit in Three Minutes?",
-      "claim": "The script runs about two and a half minutes at 150 words a minute.",
+      "claim": "The script runs under three minutes at 150 words a minute.",
       "namedPeople": [],
       "visualAnchorIds": [],
       "interactionIds": [

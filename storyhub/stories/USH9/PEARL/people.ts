@@ -160,7 +160,7 @@ const profiles = [
     "His command had to judge the submarine report on its own information chain. Later investigations debated both his decisions and the intelligence available to him.",
     [
       "Kimmel assumed Pacific Fleet command in February 1941. Training and the readiness of ships and crews in Hawaiian waters fell under his responsibility.",
-      "Following the attack he was relieved of command, as was General Short. Examining the evidence each commander had helps answer a more precise question than assigning blame alone."
+      "Following the attack he was relieved of command, as was General Short. Kimmel retired in 1942 at the reduced rank of rear admiral and spent the rest of his life arguing that Washington had kept vital intelligence from him."
     ],
     "kimmel",
     {
@@ -236,7 +236,7 @@ const profiles = [
     "Miller went to help on deck. He became the first Black sailor to receive the Navy Cross.",
     [
       "Miller grew up in Waco, Texas, and enlisted in 1939. The segregated Navy offered Black sailors a restricted set of roles, primarily service work. Miller was serving as a mess attendant at Pearl Harbor.",
-      "He was killed in 1943 when the escort carrier Liscome Bay sank. The Navy portrait shows him after receiving the Navy Cross."
+      "He was killed in 1943 when the escort carrier Liscome Bay sank. The Navy portrait shows him after receiving the Navy Cross. In 2020 the Navy announced that a future aircraft carrier would be named USS Doris Miller, the first carrier named for an enlisted sailor."
     ],
     "doris-miller",
     {
@@ -302,7 +302,7 @@ const profiles = [
     "They reported the detection. Lieutenant Kermit Tyler, at the information center, associated it with arriving American aircraft.",
     [
       "The two men were on an early morning radar shift. They stayed beyond the scheduled end of the shift and continued to use the set.",
-      "The original plot preserves what the equipment showed. It also shows how differently a record can look before and after an event."
+      "The original plot preserves what the equipment showed. Lockard and Elliott kept tracking the formation until about 7:40 a.m., when they lost it in interference from the surrounding mountains."
     ],
     "opana",
     {

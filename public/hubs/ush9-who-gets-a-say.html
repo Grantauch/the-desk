@@ -739,7 +739,7 @@ if(HIC){
 (function(){
   var Y=['1776','1800','1830','1855','1868','1872','1880'];
   var P=[
-   {n:'Virginia planter',d:'White, owns 600 acres and 30 enslaved people.',s:'vvvvvvv',w:['Owns land','Owns land','Owns land','White man over 21','White man over 21','White man over 21','White man over 21']},
+   {n:'Virginia planter',d:'White, owns 600 acres and 30 enslaved people.',d2:'White, owns 600 acres. The 30 people he enslaved were freed in 1865.',s:'vvvvvvv',w:['Owns land','Owns land','Owns land','White man over 21','White man over 21','White man over 21','White man over 21']},
    {n:'Boston shoemaker',d:'White, rents his shop, owns no land.',s:'nnvvvvv',w:['No property','Massachusetts requires property','Massachusetts drops property for taxpayers, 1821','White man over 21','White man over 21','White man over 21','White man over 21']},
    {n:'New Jersey widow',d:'White, owns her late husband\'s farm.',s:'vvnnnnn',w:['"All inhabitants ... worth fifty pounds"','Still voting','New Jersey: "white, male" since 1807','Women cannot vote','New Jersey law. The Fourteenth Amendment puts the word male in the Constitution','Women cannot vote','Women cannot vote until 1920']},
    {n:'Pennsylvania farmer',d:'A free Black man who pays his taxes.',s:'vvvnnvv',w:['Taxpaying freeman','Taxpaying freeman','Taxpaying freeman','Pennsylvania adds "white," 1838','Pennsylvania still says white','Fifteenth Amendment, 1870','Fifteenth Amendment']},
@@ -763,7 +763,7 @@ if(HIC){
     if(pr&&!first){pr.snapshot()}
     yi=i;$('#rollYear').textContent=Y[i];$('#rollNote').textContent=NOTE[Y[i]];
     var v=0,r=0;
-    P.forEach(function(p,k){var st=p.s.charAt(i),c=cards[k];c.className='voter '+st;$('.stamp',c).textContent=SL[st];$('.why',c).textContent=p.w[i];if(st==='v')v++;if(st==='r')r++;
+    P.forEach(function(p,k){var st=p.s.charAt(i),c=cards[k];c.className='voter '+st;if(p.d2)$('p',c).textContent=i>=4?p.d2:p.d;$('.stamp',c).textContent=SL[st];$('.why',c).textContent=p.w[i];if(st==='v')v++;if(st==='r')r++;
       if(!first&&old[k]!==c.className){
         var rect={x:c.offsetLeft,y:c.offsetTop,w:c.offsetWidth,h:c.offsetHeight},was=old[k].split(' ')[1];
         if(pr){if(st==='n'&&was!=='n')pr.shatter(rect);else if(st==='v'||st==='r')pr.slam(rect)}
