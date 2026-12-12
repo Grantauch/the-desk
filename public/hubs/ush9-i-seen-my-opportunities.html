@@ -189,6 +189,13 @@ textarea:focus{outline:0;border-color:var(--green);background:#fcf9f2}
 .saved{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--light);font-family:Oswald,sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:9px 18px;border-left:4px solid var(--flame);opacity:0;transition:opacity .3s;pointer-events:none;z-index:40}
 .saved.show{opacity:1}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.hero{position:relative}}
+.nast-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nast-gallery figure{display:flex;flex-direction:column;min-width:0}
+.nast-gallery figure.photo img{width:100%;height:clamp(12rem,43vw,25rem);object-fit:contain;object-position:center}
+.nast-gallery figcaption{padding:clamp(.55rem,2vw,1.05rem);overflow-wrap:anywhere}
+.nast-gallery .nast-date{display:block;font-size:1.08em;color:#fff;margin-bottom:.3em}
+@media(max-width:480px){.nast-gallery{grid-template-columns:minmax(0,1fr)}.nast-gallery figure.photo img{height:auto;max-height:25rem}}
+
 </style>
 </head>
 <body>
@@ -306,9 +313,9 @@ textarea:focus{outline:0;border-color:var(--green);background:#fcf9f2}
       <p>Thomas Nast, a cartoonist for <i>Harper's Weekly</i>, drew Tweed again and again. His cartoons reached voters who could not read English. Tweed is supposed to have said this about the drawings.</p>
       <blockquote><p>Stop them damned pictures. I don't care so much what the papers say about me. My constituents don't know how to read, but they can't help seeing them damned pictures!</p><cite>Attributed to William M. Tweed, 1871</cite></blockquote>
       <p>Nast later said a lawyer working for the Ring offered him $100,000 to stop drawing and take a long trip to Europe. Nast kept raising the price until the offer reached $500,000, and then he turned it down.</p>
-      <div class="pair">
-        <figure class="photo"><img src="/storyhub/ush9/opportunities/assets/m07-the-brains.jpg" alt="Cartoon of Boss Tweed with a large bag of money marked with a dollar sign in place of his head." loading="lazy" width="1000" height="1288"><figcaption>The Brains. Tweed with a moneybag for a head.<span class="credit">Thomas Nast, Harper's Weekly, October 21, 1871</span></figcaption></figure>
-        <figure class="photo"><img src="/storyhub/ush9/opportunities/assets/m09-tweedledee.jpg" alt="Harper's Weekly cover showing Tweed in prison stripes holding two small boys by the collar." loading="lazy" width="1000" height="1248"><figcaption>Tweed in prison stripes. In 1876 officials in Spain used this drawing to recognize him.<span class="credit">Thomas Nast, Harper's Weekly, July 1, 1876</span></figcaption></figure>
+      <div class="pair nast-gallery">
+        <figure class="photo"><img src="/storyhub/ush9/opportunities/assets/m07-the-brains.jpg" alt="Cartoon of Boss Tweed with a large bag of money marked with a dollar sign in place of his head." loading="lazy" width="1000" height="1288"><figcaption><strong class="nast-date">1871 · The Brains</strong>Tweed with a moneybag for a head.<span class="credit">Thomas Nast, Harper's Weekly, October 21, 1871</span></figcaption></figure>
+        <figure class="photo"><img src="/storyhub/ush9/opportunities/assets/m09-tweedledee.jpg" alt="Harper's Weekly cover showing Tweed in prison stripes holding two small boys by the collar." loading="lazy" width="1000" height="1248"><figcaption><strong class="nast-date">1876 · Tweed in Stripes</strong>In 1876 officials in Spain used this drawing to recognize him.<span class="credit">Thomas Nast, Harper's Weekly, July 1, 1876</span></figcaption></figure>
       </div>
       <p>Tweed was arrested in 1871 and convicted in 1873. In January 1875 a court cut his prison term short, and the state sued him at once to get the stolen money back. He was held in a debtors' jail, where his jailers let him take afternoon carriage rides to his mansion. On December 4, 1875, during one of those outings, he disappeared. He fled to Cuba and then Spain, and was caught when officials there recognized him from a Nast cartoon. He died in a New York jail on April 12, 1878. A city investigation later estimated the Ring stole between $25 million and $45 million. Tammany Hall kept running city politics for decades after him.</p>
       <div class="qs">
