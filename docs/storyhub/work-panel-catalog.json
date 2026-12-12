@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 108,
+  "catalogueCount": 109,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -539,6 +539,11 @@
     },
     {
       "hub": "ush9-seventy-two-years.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-the-map-moved.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
