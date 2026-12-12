@@ -53,7 +53,7 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 | 8.2.1 | Demographic changes | the map moved | covered |
 | 8.2.2 | Postwar domestic policy | there ought to be a law | covered |
 | 8.2.3 | New Deal, Great Society and Reagan compared | none | gap |
-| 8.2.4 | Domestic conflicts: the Court, Vietnam, the environment, Watergate | the living room war (Vietnam), a government of laws (Watergate) | partial: Court and environment still to build |
+| 8.2.4 | Domestic conflicts: the Court, Vietnam, the environment, Watergate | who has standing (the Court and the environment), the living room war (Vietnam), a government of laws (Watergate) | covered |
 | 8.3.1 | The civil rights movement | nobody turn me around | covered |
 | 8.3.2 | Ideals of the movement: the March on Washington speech | the reflecting pool | covered |
 | 8.3.3 | Women's rights, 1960s and 1970s | help wanted | covered |
@@ -72,7 +72,7 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 
 ## Totals
 
-39 content expectations. 25 covered, 1 partly covered (8.2.4), 13 gaps.
+39 content expectations. 26 covered, 13 gaps.
 
 ## Build order
 
@@ -96,6 +96,7 @@ The series is built in the order the class will meet it, so the next unit taught
 | 8.2.2 | there ought to be a law | https://grant-desk.com/hubs/ush9-there-ought-to-be-a-law.html |
 | 8.2.4 | the living room war | https://grant-desk.com/hubs/ush9-living-room-war.html |
 | 8.2.4 | a government of laws | https://grant-desk.com/hubs/ush9-government-of-laws.html |
+| 8.2.4 | who has standing | https://grant-desk.com/hubs/ush9-who-has-standing.html |
 | 8.3.1 | nobody turn me around | https://grant-desk.com/hubs/ush9-nobody-turn-me-around.html |
 | 8.3.2 | the reflecting pool | https://grant-desk.com/hubs/ush9-the-reflecting-pool.html |
 | 8.3.3 | help wanted | https://grant-desk.com/hubs/ush9-help-wanted.html |
