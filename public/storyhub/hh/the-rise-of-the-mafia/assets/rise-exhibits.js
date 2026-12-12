@@ -1,23 +1,23 @@
 const NEIGHBORHOODS = [
   {name:'Five Points',point:[36,69],title:'The intersection behind the name',source:'fivepoints',
-    detail:'The historic intersection involved Worth, Baxter and the former Park Street. The city’s archaeological study traces how the landscape changed. The early neighborhood’s reputation cannot identify a person in a later street scene.'},
+    detail:'Five Points took its name from the corners where Worth Street and Baxter Street met the old Park Street. Archaeologists working for the city later dug up dishes and bottles left by the families who lived there.'},
   {name:'Mulberry Street',point:[44,45],title:'A market street',source:'manhattan',photo:'mulberry',
-    detail:'Market stalls and sidewalk traffic appear in the photograph. The 1894 atlas provides street context. A map and a photograph answer different questions about how the area was used.'},
+    detail:'Vendors sold fruit and fish from pushcarts in the roadway. The 1894 atlas shows the same blocks lot by lot.'},
   {name:'Chatham Square',point:[53,72],title:'A transportation junction',source:'chatham',photo:'chatham',
-    detail:'Elevated tracks and street traffic occupy different levels of this view. They help explain how neighborhoods were linked to the larger city.'},
+    detail:'Trains on the elevated tracks carried workers uptown while wagons and pushcarts moved on the street below.'},
   {name:'97 Orchard Street',point:[71,42],title:'A tenement in the census',source:'orchard',
-    detail:'The National Archives pairs 97 Orchard Street with census pages. A street picture shows the setting. Census records can identify residents, occupations and recorded birthplaces.'}
+    detail:'Census pages list each family at 97 Orchard Street by name, with each person’s job and birthplace. The building is now the Tenement Museum.'}
 ];
 
 const MOTOR_DATES = [
   {name:'1918',title:'Michigan’s dry law takes effect',source:'michigan',
-    detail:'The Michigan law took effect on May 1. That date helps distinguish the state experience from the later federal rule.'},
+    detail:'Michigan’s own ban took effect on May 1, 1918, almost two years before national Prohibition.'},
   {name:'1920',title:'National Prohibition begins',source:'dryDetroit',photo:'detroitRiver',
-    detail:'Federal Prohibition reached Detroit after Michigan already went dry. Windsor sat across an international boundary. The two sides operated under different sets of rules.'},
+    detail:'National Prohibition began on January 17, 1920. Across the river in Ontario, distilleries could still make liquor for export.'},
   {name:'1931',title:'Collingwood Manor',source:'collingwood',
-    detail:'The Detroit Historical Society treats the killings and the ensuing legal consequences as a turning point in the Purple Gang’s decline.'},
+    detail:'Three members of the Purple Gang were sentenced to life in prison for the Collingwood Manor killings. The gang fell apart over the next few years.'},
   {name:'1933',title:'Michigan ratifies repeal first',source:'michigan',
-    detail:'Michigan was the first state to ratify the Twenty-first Amendment. National repeal required ratification by enough states and took effect in December.'}
+    detail:'Michigan was the first state to ratify the 21st Amendment. National Prohibition ended that December, when the 36th state ratified.'}
 ];
 
 function exhibitFrame(id,title,intro,...content) {
@@ -52,8 +52,8 @@ function makeNeighborhoods() {
     NEIGHBORHOODS.map((item,i)=>({...item,name:(i+1)+' · '+item.name})),
     selected=>markers.forEach((marker,i)=>marker.classList.toggle('active',i===selected)));
   return exhibitFrame('nyc-map-title','New York Before the Five Families',
-    'Four places, four ways into the evidence. Select each stop to compare the streets, photographs and records.',
-    node('div',{class:'atlas-grid'},node('div',{},map,node('p',{class:'atlas-note'},'Schematic locations in Lower Manhattan. Historical street names and layouts changed.')),
+    'Select each stop to open a photograph or record from that block.',
+    node('div',{class:'atlas-grid'},node('div',{},map,node('p',{class:'atlas-note'},'Simplified map of Lower Manhattan. Some streets have changed names or disappeared since 1900.')),
       lookup));
 }
 
@@ -84,8 +84,8 @@ function makePolicy() {
     const rows=[['Legal purchases',result.legal],['Illicit purchases',result.illicit],['Demand left unmet',result.unmet]];
     outputs.replaceChildren(node('h4',{},banned?'Under a national ban':'Under regulated sale'),
       node('dl',{class:'policy-measures'},rows.map(([label,value])=>node('div',{},node('dt',{},label),node('dd',{},String(value)+' units')))),
-      node('p',{},banned?'Some purchases still take place even as the total number falls. Compare all purchases with regulated sale.':
-        'This simplified baseline assumes regulated sales meet all demand. Real regulated markets can also have unlicensed sellers.'));
+      node('p',{},banned?'Total purchases fall under the ban, but some people keep buying from smugglers.':
+        'Before the ban, this model sends every purchase through a licensed seller.'));
   }
   switches.forEach((control,i)=>{
     control.setAttribute('aria-controls','policy-result');
@@ -95,7 +95,7 @@ function makePolicy() {
   enforcement.addEventListener('change',update);
   update();
   return exhibitFrame('policy-title','The Prohibition Effect',
-    'Test a policy question. What happens to overall purchases and illicit purchases when legal access closes?',
+    'Close the legal saloons and see how many purchases move to smugglers.',
     node('div',{class:'atlas-grid'},
       node('div',{class:'policy-controls'},
         node('div',{class:'steps',role:'group','aria-label':'Policy condition'},switches),
@@ -103,32 +103,32 @@ function makePolicy() {
         node('label',{for:'policy-enforcement'},'Effect of enforcement on purchases under a ban'),enforcement),
       outputs),
     node('details',{class:'exhibit-details'},node('summary',{},'How the model works'),
-      node('p',{},'Values are invented classroom units. Under the ban, the model removes ordinary legal beverage sales and leaves roughly 72%, 50% or 29% of starting demand as illicit purchases, depending on the selected deterrence assumption. It counts the rest as unmet demand. It excludes lawful exceptions and does not estimate actual historical prices or consumption.')),
+      node('p',{},'The numbers are made up for this model. Under the ban, about 72%, 50% or 29% of the starting purchases move to smugglers, depending on how hard police enforce the law. The rest of the buyers go without. The model leaves out church wine and doctors’ prescriptions.')),
     node('div',{class:'law-sources'},
-      node('article',{},node('h4',{},'Eighteenth Amendment'),node('p',{},'The constitutional rule applied to manufacture, sale and transportation for beverage purposes.'),
+      node('article',{},node('h4',{},'18th Amendment'),node('p',{},'Banned the making and sale of alcohol for drinking.'),
         link('Read the amendment ↗',SOURCES.amendments[2])),
-      node('article',{},node('h4',{},'Volstead Act'),node('p',{},'Congress defined intoxicating liquor and set up enforcement under the amendment.'),
+      node('article',{},node('h4',{},'Volstead Act'),node('p',{},'Set the limit at one half of one percent alcohol and created the rules for enforcing the ban.'),
         link('Read the court history ↗',SOURCES.volstead[2]),' ',
         link('View the confiscation photograph ↗',SOURCES.confiscation[2])),
-      node('article',{},node('h4',{},'Historical estimates'),node('p',{},'Researchers have used indirect evidence of drinking to estimate changes over time.'),
+      node('article',{},node('h4',{},'Historical estimates'),node('p',{},'Economists estimate drinking fell to about 30 percent of its old level at first, then rose back to 60 or 70 percent.'),
         link('Read the study ↗',SOURCES.consumption[2]))));
 }
 
 function makeChicagoRecords() {
   const types=[
-    {name:'Public relief',title:'A kitchen in a Depression-era city',source:'kitchen',
-      detail:'The Library of Congress identifies the pictured soup kitchen as financed by Capone. It can document the existence of a relief site. It cannot establish Capone’s motive or answer a legal question about another event.'},
+    {name:'Public relief',title:'A kitchen in a city during the Depression',source:'kitchen',
+      detail:'The Library of Congress catalog says Capone paid for this soup kitchen on South State Street. The photograph is dated November 1930.'},
     {name:'The court record',title:'A sentence entered in federal court',source:'conviction',photo:'caponeJudgment',
-      detail:'The federal jury returned its verdict on October 17, 1931. The sentencing record is dated October 24. These records support claims about the tax case and what the court ordered.'}
+      detail:'The jury found Capone guilty on October 17, 1931. On October 24 Judge Wilkerson sentenced him to eleven years.'}
   ];
   const result=node('p',{class:'feedback',role:'status'});
   const answers=[
-    ['The soup kitchen catalog record','This record supports a claim about Capone financing the kitchen. Use a court document for the sentence.'],
-    ['The federal judgment','Supported. The judgment identifies the court, the defendant and the sentence imposed.'],
-    ['The booking photograph','The portrait identifies the person in custody. Use the judgment for terms of the sentence.']
+    ['The soup kitchen catalog record','This record tells you Capone paid for the kitchen. It says nothing about his sentence.'],
+    ['The federal judgment','Correct. The judgment names Capone and the sentence the court gave him.'],
+    ['The booking photograph','The photograph shows Capone in prison. It does not say how long he was sentenced to serve.']
   ];
   return exhibitFrame('chicago-title','Public Image and the Court Record',
-    'Compare the records available to a historian, then decide which one supports a claim about Capone’s sentence.',
+    'Three records about Capone. Which one tells you his sentence?',
     node('div',{class:'compare-grid'},archiveFigure('caponeJudgment'),node('div',{},
       exhibitRecords('chicago-record','Type of evidence',types),
       node('fieldset',{class:'knowledge'},node('legend',{},'Which record establishes the 1931 sentence?'),
@@ -143,8 +143,8 @@ function makeDetroitTimeline() {
   const border=node('div',{class:'local-map detroit-map','aria-hidden':'true'});
   border.innerHTML='<svg viewBox="0 0 480 288" xmlns="http://www.w3.org/2000/svg"><path class="local-land" d="M0 0H480V87C372 76 325 84 259 115S130 155 0 276Z"/><path class="local-land" d="M480 152C363 136 321 147 259 171S147 243 103 288H480Z"/><path class="local-streets" d="M62 0V175M118 0V160M173 0V139M222 0V125M10 87H345M21 116H245M327 183V286M406 169V286M444 160V286M221 213H478M166 251H476"/><text x="63" y="55">DETROIT, MICHIGAN</text><text x="286" y="253">WINDSOR, ONTARIO</text><text x="103" y="220" transform="rotate(-27 103 220)">DETROIT RIVER</text></svg>';
   return exhibitFrame('detroit-title','Two Shores, Different Rules',
-    'Compare Michigan’s dates with the national dates. Use the archival skyline to separate geographical context from claims about an event.',
-    node('div',{class:'atlas-grid'},node('div',{},border,node('p',{class:'atlas-note'},'Orientation sketch. No individual crossing or vessel is identified.')),
+    'Michigan’s dates sit beside the national dates. The skyline photograph shows how close Windsor was.',
+    node('div',{class:'atlas-grid'},node('div',{},border,node('p',{class:'atlas-note'},'Simplified map of the Detroit River.')),
       exhibitRecords('detroit-record','Detroit and Prohibition chronology',MOTOR_DATES)));
 }
 

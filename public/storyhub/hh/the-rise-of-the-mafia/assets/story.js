@@ -143,8 +143,8 @@ function makeAtlas() {
   select(0);
   return node('section',{class:'exhibit','aria-labelledby':'atlas-title'},
     node('p',{class:'eyebrow'},'Migration atlas'),node('h3',{id:'atlas-title'},'Across the Atlantic'),
-    node('p',{class:'lede'},'Follow four stages of migration. New York Harbor and the Lower East Side share a map marker at this scale.'),
-    node('div',{class:'atlas-grid'}, node('div',{},map,node('p',{class:'atlas-note'},'Schematic crossing. Individual routes varied. Coastlines from ',
+    node('p',{class:'lede'},'Follow the trip from Sicily to the Lower East Side.'),
+    node('div',{class:'atlas-grid'}, node('div',{},map,node('p',{class:'atlas-note'},'Simplified route. Ships took different paths. Coastlines from ',
       link('Natural Earth','https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/'),'.')),
       node('div',{},node('div',{class:'steps',role:'group','aria-label':'Stages of migration'},controls),detail)),
     node('div',{class:'arrival-trend'},node('h4',{},'Italian arrivals to the United States'),
@@ -163,9 +163,9 @@ function makeComparison() {
     node('figcaption',{},'Detroit Times · March 13, 1909',node('small',{},'Open the full page to inspect the original scan.')));
   const response = node('p',{class:'feedback',id:'source-feedback','aria-live':'polite'});
   const answers = [
-    ['The front page proves the Black Hand was a single organization.','A headline cannot establish how many groups used the label or who was responsible in this case.'],
-    ['The paper attributed responsibility while printing a dispatch that said the killers were unknown.','Supported. This answer describes what each piece of the primary source can show.'],
-    ['The consular cable identified the individuals who killed Petrosino.','The cable reported uncertainty about their identities. Investigative records might add information.']
+    ['The front page proves the Black Hand was one organization.','Not quite. Many separate criminals signed letters with a black hand, and a headline cannot tell you who killed Petrosino.'],
+    ['The paper blamed the Black Hand while printing a cable that said the killers were unknown.','Correct. The headline and the cable say different things on the same page.'],
+    ['The consul’s cable named the men who killed Petrosino.','Not quite. The cable says the killers were unknown.']
   ];
   function select(i) {
     const passage = PRINT_EVIDENCE[i];
@@ -191,7 +191,7 @@ function makeComparison() {
   });
   return node('section',{class:'exhibit','aria-labelledby':'compare-title'},
     node('p',{class:'eyebrow'},'Read the record'),node('h3',{id:'compare-title'},'The headline and the dispatch'),
-    node('p',{class:'lede'},'Compare two statements printed on the same front page in March 1909. Use the scan to see where each appeared.'),
+    node('p',{class:'lede'},'The Detroit Times printed these two statements on the same front page. Use the scan to find each one.'),
     node('div',{class:'compare-grid'},plate,
       node('div',{}, node('div',{class:'compare-buttons',role:'group','aria-label':'Choose evidence to examine'},toggles),detail,
         node('fieldset',{class:'knowledge'},node('legend',{},'Which caption can the page support?'),options),response)));
@@ -323,7 +323,7 @@ function showPhoto(id, passage) {
 function showPerson(id) {
   const p = PEOPLE[id];
   const portrait = p.photo ? archiveFigure(p.photo) : node('p',{class:'hint'},
-    p.portraitLink ? link(p.portraitLabel,p.portraitLink) : 'A verified portrait is pending for this profile.');
+    p.portraitLink ? link(p.portraitLabel,p.portraitLink) : 'No portrait is included for this profile.');
   open(drawer,p.name,node('div',{},node('p',{class:'eyebrow'},p.role+' · '+p.dates),
     portrait,node('p',{},p.text),sourceList(p.sources)));
 }
@@ -354,22 +354,22 @@ function showChapters() {
 }
 
 const LESSON_SEQUENCE = [
-  ['5 min','Frame the inquiry','From Sicily to New York, what helped a small number of people turn fear into power? Write an initial claim.','old-country'],
-  ['10 min','Distinguish migration from crime','Use the atlas and one neighborhood photograph to identify evidence of work or community life.','coming-to-america'],
-  ['10 min','Compare conflicting evidence','Read the newspaper headline and the dispatch. Write a caption limited to what the source establishes.','black-hand'],
-  ['10 min','Trace a policy consequence','Change one assumption in the Prohibition model, then use the timeline to evaluate what the model can help explain.','great-american-experiment'],
-  ['10 min','Track institutional change','Compare the Commission model with the later appeals opinion. Identify what the diagram depends on historians inferring.','birth-of-the-commission'],
-  ['15 min','Make and support a claim','Use Carter’s exhibit and one earlier source. Explain one historical cause of the rise and one institutional response, with a limit for each source.','luckys-luck-runs-out']
+  ['5 min','Frame the inquiry','Ask students how a few men in Sicily and New York turned fear into money and power. Each student writes a first answer.','old-country'],
+  ['10 min','Immigrants and criminals','Students use the atlas and one street photograph to find signs of work and family life. Most immigrants had nothing to do with crime.','coming-to-america'],
+  ['10 min','The headline and the cable','Students read the Detroit Times headline and the consul’s cable, then write a caption the page can back up.','black-hand'],
+  ['10 min','The Prohibition model','Students change the enforcement setting in the Prohibition model and explain why smugglers still made money.','great-american-experiment'],
+  ['10 min','The Commission','Students compare the Commission diagram with the 1989 appeals opinion and decide what the opinion can prove about 1931.','birth-of-the-commission'],
+  ['15 min','Carter and the verdict','Students use the Carter exhibit and one earlier source to explain how the Mafia grew and how prosecutors finally brought Luciano to trial.','luckys-luck-runs-out']
 ];
 
 function showLesson() {
   open(drawer,'Classroom guide',node('div',{},
-    node('p',{class:'eyebrow'},'60-minute inquiry'),
-    node('p',{},'How did some criminal groups build lasting power, and how did public institutions respond?'),
+    node('p',{class:'eyebrow'},'One class period'),
+    node('p',{},'How did a few criminal groups build lasting power, and how did police and prosecutors fight back?'),
     node('ol',{class:'lesson-sequence'},LESSON_SEQUENCE.map(([duration,title,description,id])=>
       node('li',{},node('span',{class:'chronology-date'},duration),node('h3',{},title),node('p',{},description),
         link(CHAPTERS.find(chapter=>chapter.id===id).title,'#'+id,{'data-close-panel':''})))),
-    node('p',{class:'hint'},'For an extension, compare Chicago and Detroit on the Rise chronology.')));
+    node('p',{class:'hint'},'To go further, compare Chicago and Detroit on the Rise chronology.')));
 }
 
 function showArchive() {
@@ -391,7 +391,7 @@ function showGlossary() {
 function downloadNotebook() {
   const text=CHAPTERS.filter(chapter => state.notes[chapter.id]?.trim())
     .map(chapter => chapter.title+'\n'+chapter.reflection+'\n\n'+state.notes[chapter.id].trim()).join('\n\n');
-  const url=URL.createObjectURL(new Blob(['The Rise of the Mafia — Notebook\n\n'+text+'\n'],{type:'text/plain;charset=utf-8'}));
+  const url=URL.createObjectURL(new Blob(['The Rise of the Mafia notebook\n\n'+text+'\n'],{type:'text/plain;charset=utf-8'}));
   const download=link('Download',url,{download:'The_Rise_Notebook.txt'});
   download.click();
   window.setTimeout(() => URL.revokeObjectURL(url),1000);
