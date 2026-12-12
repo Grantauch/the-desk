@@ -1,0 +1,138 @@
+{
+ "schemaVersion": 1,
+ "storyId": "USH9-OVERHERE",
+ "interactions": [
+  {
+   "id": "I01",
+   "chapterId": "hero",
+   "type": "html-in-canvas three-plate poster press",
+   "teaches": "That wartime posters gave orders, and that they were printed one ink at a time.",
+   "studentAction": "Move across the poster or press it.",
+   "feedback": "The red, blue and black plates print in turn; moving the pointer slips the plates out of register; pressing runs the press again.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The poster is plain HTML with all three colors in place. Reduced motion shows every result at once.",
+   "identityFit": "The lithograph poster is the hub's visual source.",
+   "status": "implemented"
+  },
+  {
+   "id": "I02",
+   "chapterId": "draft",
+   "type": "html-in-canvas lottery bowl",
+   "teaches": "How a public lottery turned ten million registration cards into an order of call.",
+   "studentAction": "Press Draw a capsule up to six times.",
+   "feedback": "Capsules tumble in a glass bowl, one rises and opens, its slip unrolls with a real number from July 20, 1917, and the number is chalked on the board with a note on what it meant.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The capsules are a plain grid; the drawn ones are outlined and the board fills in the same way. Reduced motion shows every result at once.",
+   "identityFit": "The bowl is the object in the Baker photograph beside it.",
+   "status": "implemented"
+  },
+  {
+   "id": "I03",
+   "chapterId": "kitchen",
+   "type": "html-in-canvas tear-off calendar",
+   "teaches": "That each new agency was a first: the draft, food, railroads, fuel, the clock and speech.",
+   "studentAction": "Press Tear off the page.",
+   "feedback": "The top page peels away diagonally, the next date shows, and a list grows of what Washington now controls.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: All seven pages appear as a grid with the current one outlined. Reduced motion shows every result at once.",
+   "identityFit": "A government wall calendar, torn one order at a time.",
+   "status": "implemented"
+  },
+  {
+   "id": "I04",
+   "chapterId": "bill",
+   "type": "html-in-canvas adding machine",
+   "teaches": "The scale of the growth in federal spending and the armed forces from 1916 to 1920.",
+   "studentAction": "Pick a year.",
+   "feedback": "Digit wheels roll to that year's spending, people in uniform and dollars spent per 1916 dollar, and a readout explains the year.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The numbers change at once as plain text. Reduced motion shows every result at once.",
+   "identityFit": "An office adding machine totals the bill.",
+   "status": "implemented"
+  },
+  {
+   "id": "I05",
+   "chapterId": "detroit",
+   "type": "html-in-canvas factory line",
+   "teaches": "That the same Michigan plants and workers switched from consumer goods to war goods when the government became the customer.",
+   "studentAction": "Throw the switch between 1916 peace orders and 1918 war orders.",
+   "feedback": "Product cards ride a belt through a retooling shed; under war orders each one comes out as its war product (Model T to Eagle boat, furniture to propellers) with sparks and a lit sign.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: Peace and war products sit in two columns; the column not in force is dimmed. Reduced motion shows every result at once.",
+   "identityFit": "A sloping belt and riveted steel shed from the car plants.",
+   "status": "implemented"
+  },
+  {
+   "id": "I06",
+   "chapterId": "sell",
+   "type": "html-in-canvas turning billboards",
+   "teaches": "How to read a propaganda poster: what it shows, what it wants and how it works.",
+   "studentAction": "Press a poster.",
+   "feedback": "The billboard turns on vertical slats to an analysis of the poster's method; pressing again turns it back.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The poster is replaced by the analysis text with no motion. Reduced motion shows every result at once.",
+   "identityFit": "Three-sided roadside billboards for a lesson about advertising.",
+   "status": "implemented"
+  },
+  {
+   "id": "I07",
+   "chapterId": "speech",
+   "type": "html-in-canvas censor's blue pencil",
+   "teaches": "Which wartime statements were treated as crimes, and that every punished speaker opposed the war.",
+   "studentAction": "For each of four real statements choose Free speech or Federal crime.",
+   "feedback": "A wavy blue pencil line strikes through the words ruled criminal, a stamp shows the sentence or No charge, and the outcome is explained.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The verdict and explanation appear as text under each statement. Reduced motion shows every result at once.",
+   "identityFit": "The blue pencil was the censor's tool.",
+   "status": "implemented"
+  },
+  {
+   "id": "I08",
+   "chapterId": "names",
+   "type": "html-in-canvas sign repaint",
+   "teaches": "How anti-German feeling changed everyday names, in Michigan and elsewhere.",
+   "studentAction": "Pick one of four signs and press Paint over it.",
+   "feedback": "A paint roller crosses the sign, covering the German name with its wartime replacement; Scrape it back reverses it; a note says whether the new name lasted.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The sign text changes at once. Reduced motion shows every result at once.",
+   "identityFit": "A fresh coat of paint over a name.",
+   "status": "implemented"
+  },
+  {
+   "id": "I09",
+   "chapterId": "women",
+   "type": "html-in-canvas balance scale",
+   "teaches": "That Michigan men rejected votes for women in 1912 and 1913 and approved them in November 1918.",
+   "studentAction": "Pick one of three Michigan referendums.",
+   "feedback": "The beam swings to the heavier side with the real counts in each pan and a readout gives the margin.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The two counts appear side by side as plain numbers. Reduced motion shows every result at once.",
+   "identityFit": "A scale weighs yes against no.",
+   "status": "implemented"
+  },
+  {
+   "id": "I10",
+   "chapterId": "north",
+   "type": "html-in-canvas night rail map",
+   "teaches": "Where the Great Migration went and how much six northern cities' Black populations grew from 1910 to 1920.",
+   "studentAction": "Switch between the 1910 and 1920 census.",
+   "feedback": "Lights travel north along rail lines, city lamps grow, and each city's count rolls to the census figure.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The six city counts appear as plain cards that change with the year. Reduced motion shows every result at once.",
+   "identityFit": "Night trains north, drawn in lamp yellow on navy.",
+   "status": "implemented"
+  },
+  {
+   "id": "I11",
+   "chapterId": "knock",
+   "type": "html-in-canvas flashlight corridor",
+   "teaches": "What the Detroit detainees endured, in the words of the 1920 report.",
+   "studentAction": "Move across the darkened report, or press Turn on the lights.",
+   "feedback": "Only the circle under the flashlight can be read until the lights come on.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The full report is shown as plain readable text. Reduced motion shows every result at once.",
+   "identityFit": "The corridor had no windows.",
+   "status": "implemented"
+  },
+  {
+   "id": "I12",
+   "chapterId": "ledger",
+   "type": "html-in-canvas rubber stamps",
+   "teaches": "Which wartime changes ended and which became permanent.",
+   "studentAction": "For each of eight changes choose Ended or Stayed.",
+   "feedback": "A rubber stamp lands on the line with the correct answer and a short explanation, and a tally counts correct choices.",
+   "staticFallback": "Without HTML-in-canvas or with #fallback: The answer and explanation appear as text. Reduced motion shows every result at once.",
+   "identityFit": "A stamped government ledger closes the account.",
+   "status": "implemented"
+  }
+ ]
+}
