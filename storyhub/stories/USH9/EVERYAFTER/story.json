@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-EVERYAFTER",
+  "course": "USH9",
+  "lessonCode": "EVERYAFTER",
+  "title": "everything after",
+  "audience": "students",
+  "narrativeQuestion": "On one clear morning in September 2001, nineteen men killed 2,977 people. How did the attacks, and the choices the United States made in response, change American policy at home and abroad, and what did those choices cost?",
+  "standards": [
+    "MI USHG 9.2.2 9/11 and Responses to Terrorism: analyze how the attacks on 9/11 and the response to terrorism have altered American domestic and international policies"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "Everything After",
+      "claim": "Thousands of aircraft were over the United States at 8:30 on September 11, 2001; by 12:15 the sky was empty, and the country has not been the same since.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "tuesday",
+      "title": "A Tuesday",
+      "claim": "Nineteen al-Qaeda hijackers turned four airliners into weapons and killed 2,977 people in 102 minutes, while the president was moved from a classroom to a bomber base to a bunker.",
+      "namedPeople": [
+        {
+          "name": "George W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Andrew Card",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Dan Bartlett",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Dick Cheney",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "Condoleezza Rice",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "Osama bin Laden",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "warnings",
+      "title": "Blinking red",
+      "claim": "The 9/11 Commission found that warnings existed but sat in separate agencies, and that the deepest failure was one of imagination.",
+      "namedPeople": [
+        {
+          "name": "George Tenet",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Robert Mueller",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "united",
+      "title": "All of us",
+      "claim": "For a few weeks the country and its allies were united: the president's approval reached 90 percent and NATO invoked Article 5 for the first time.",
+      "namedPeople": [
+        {
+          "name": "George W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Bob Beckwith",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Chuck Schumer",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Rudolph Giuliani",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "George Pataki",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A15"
+        },
+        {
+          "name": "Tony Blair",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "V01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "sixty",
+      "title": "Sixty words",
+      "claim": "Three days after the attacks Congress passed a one-sentence authorization for force with no named enemy, no end date and no map, and four presidents have used it since.",
+      "namedPeople": [
+        {
+          "name": "Barbara Lee",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A17"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "longwar",
+      "title": "The longest war",
+      "claim": "The war in Afghanistan began as a strike on al-Qaeda, became a twenty-year effort to build a country, and ended in August 2021 with the Taliban back in power.",
+      "namedPeople": [
+        {
+          "name": "Hamid Karzai",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A19"
+        },
+        {
+          "name": "Sima Samar",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A19"
+        },
+        {
+          "name": "Laura Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A19"
+        },
+        {
+          "name": "Barack Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A20"
+        },
+        {
+          "name": "Osama bin Laden",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joe Biden",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A18",
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "homeland",
+      "title": "Homeland",
+      "claim": "Airport screening became a federal job, each new plot left a new rule, twenty-two agencies became the Department of Homeland Security, and a color sign told Americans how worried to be.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I06",
+        "I07"
+      ]
+    },
+    {
+      "id": "trade",
+      "title": "The trade",
+      "claim": "The Patriot Act and secret surveillance programs widened what the government could see, and the country argued for fourteen years over how much liberty to trade for safety.",
+      "namedPeople": [
+        {
+          "name": "John Ashcroft",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A22"
+        },
+        {
+          "name": "Robert Mueller",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A22"
+        },
+        {
+          "name": "Edward Snowden",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Benjamin Franklin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "David Bonior",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Conyers",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Dingell",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lynn Rivers",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A22"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "michigan",
+      "title": "The bridge and the letter",
+      "claim": "In Michigan the response stalled the auto industry at the Ambassador Bridge and put Dearborn's Arab American families under suspicion, and Detroit held the first terrorism trial and saw the 2009 airliner plot.",
+      "namedPeople": [
+        {
+          "name": "Muzammil Siddiqi",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A25"
+        },
+        {
+          "name": "Gerald Rosen",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        }
+      ],
+      "visualAnchorIds": [
+        "A23",
+        "A24",
+        "A25"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "blankcheck",
+      "title": "No blank check",
+      "claim": "Prisoners held at Guantanamo without charges took their cases to the Supreme Court, which ruled four times that a president at war still answers to a judge.",
+      "namedPeople": [
+        {
+          "name": "Yaser Hamdi",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Salim Hamdan",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Barack Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A20"
+        }
+      ],
+      "visualAnchorIds": [
+        "A26"
+      ],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "iraq",
+      "title": "The case for war",
+      "claim": "The United States invaded Iraq in 2003 on claims about weapons that investigators later found did not exist, and the unity of September 2001 was spent.",
+      "namedPeople": [
+        {
+          "name": "George W. Bush",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A29"
+        },
+        {
+          "name": "Condoleezza Rice",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A28"
+        },
+        {
+          "name": "Donald Rumsfeld",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A28"
+        },
+        {
+          "name": "Ari Fleischer",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A28"
+        },
+        {
+          "name": "Colin Powell",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Saddam Hussein",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Carl Levin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Debbie Stabenow",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Charles Duelfer",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A27",
+        "A28",
+        "A29",
+        "A30"
+      ],
+      "interactionIds": [
+        "I11",
+        "I12"
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "The ledger",
+      "claim": "Students weigh eight decisions made after September 11 and write an analysis of how the response changed American policy at home and abroad.",
+      "namedPeople": [
+        {
+          "name": "Barack Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A32"
+        },
+        {
+          "name": "Michelle Obama",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A32"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A31",
+        "A32"
+      ],
+      "interactionIds": [
+        "I13",
+        "I14"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The three lenses (at home, abroad, the trade) come from the wording of standard 9.2.2, which asks how the attacks and the response altered domestic and international policies.",
+    "Times, flights and the landing order follow chapter 1 of the 9/11 Commission Report: crashes at 8:46, 9:03, 9:37 and 10:03, a national ground stop at 9:25 and the order to land all aircraft at 9:42, when about 4,500 were aloft. The death toll of 2,977 excludes the nineteen hijackers.",
+    "The hero dots are a picture of a count, not radar: 450 dots stand for about 4,500 aircraft and their positions and landing times are generated. The page says so beside the map and gives no invented counts for the minutes in between.",
+    "The clue board follows chapter 8 of the 9/11 Commission Report. Its readout warns against hindsight: even together the clues gave no date, flight or plan.",
+    "The sixty-word sentence is section 2(a) of Public Law 107-40, quoted exactly. Votes were 98 to 0 and 420 to 1. The count of four presidents and 22 countries follows the Costs of War project at Brown University and is attributed on the page.",
+    "The September 11 address excerpts are the real recording with the cut marked in the captions. Captions follow the Public Papers of the Presidents.",
+    "Troop numbers for 2002 to 2009 are yearly averages from Congressional Research Service report R40682. Later bars use figures reported by the Voice of America and PBS NewsHour for specific dates and are labeled with those dates. Years without a reliable single number are left out and the chart says so.",
+    "Threat level dates follow the Department of Homeland Security chronology: the system began at yellow on March 12, 2002, went to orange nationwide five times, and went to red once, on August 10, 2006, for flights from Britain.",
+    "Checkpoint rules are simplified to one status per item per year. The shoe rule ended July 8, 2025; the liquids limit was still in force then.",
+    "The file is an invented person with invented records, labeled as such, used to show which kinds of records each law opened. It does not describe any real investigation.",
+    "The bridge instrument is a model with round numbers (300 trucks an hour, ten inspectors) built so that eight minutes per truck gives the 36-hour waits reported at Detroit in September 2001. The panel is labeled a model. The Gordie Howe International Bridge opened in July 2026 and the page says the Ambassador Bridge was the single truck bridge until then.",
+    "Interview project figures follow U.S. General Accounting Office report GAO-03-459. No person who received a letter is named or pictured. Hate crime counts are the FBI's for 2000 and 2001.",
+    "Detroit trial: the 2003 convictions and the Justice Department's 2004 request to dismiss them follow contemporary reporting and the court record; defendants are not named.",
+    "Supreme Court outcomes follow the opinions in Rasul, Hamdi, Hamdan and Boumediene. The Guantanamo population figures (about 780 held in all, fifteen in January 2026) follow press counts.",
+    "Iraq votes are House roll call 455 and Senate roll call 237 of the 107th Congress. The four claims quote or closely paraphrase Secretary Powell's February 5, 2003 remarks; the findings follow the Duelfer report of September 30, 2004 and the 9/11 Commission Report.",
+    "The Benjamin Franklin sentence of 1755 is quoted exactly and the caption asks whether the quotation is fair to the other side.",
+    "The ledger has no answer key. Each entry states one gain and one cost in a single sentence each.",
+    "Canvas effects are decorative or instructional over the same HTML and change no historical content."
+  ]
+}
