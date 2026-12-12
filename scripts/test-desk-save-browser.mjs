@@ -987,6 +987,39 @@ await test('the PIN card covers the page the moment it opens, before slow pictur
   }
 });
 
+for (const hub of [
+  { path: 'storyhub/curriculum-redo/the-kingfish/index.html', first: '#warm', second: '#opposition', open: (page) => page.getByRole('button', { name: 'Next chapter →' }).click(), start: async () => {}, count: 21 },
+  { path: 'storyhub/curriculum-redo/roaring-twenties-chronicle/index.html', first: '#note-0', second: '#note-1', open: (page) => page.locator('[data-ch="1"]').first().click(), start: (page) => page.locator('[data-ch]').first().click(), count: 11 },
+]) {
+  await test(`a StoryHub that shows one chapter at a time keeps every chapter's answers in a steady order (${hub.path.split('/')[2]})`, async () => {
+    const s = world();
+    const cb = await chromebook(s);
+    const page = await cb.context.newPage();
+    try {
+      await page.goto(`${BASE}/${hub.path}`, { waitUntil: 'load' });
+      await page.waitForFunction(() => window.__deskSave && window.__deskSave.ready);
+      await hub.start(page);
+      await typeInto(page, hub.first, 'First chapter answer.');
+      const before = await page.evaluate(() => window.__deskSave.answers().map((e) => e.k));
+      await hub.open(page);
+      await typeInto(page, hub.second, 'Second chapter answer.');
+      const after = await page.evaluate(() => window.__deskSave.answers());
+      assert.equal(after.length, hub.count, 'every chapter box is on the page');
+      assert.deepEqual(after.map((e) => e.k), before, 'changing chapters does not reorder the saved answers');
+      assert.equal(after.find((e) => e.k === 'id:' + hub.first.slice(1)).a, 'First chapter answer.', 'the earlier chapter is still saved');
+      await page.waitForTimeout(500);
+      await page.reload({ waitUntil: 'load' });
+      await page.waitForFunction(() => window.__deskSave && window.__deskSave.ready);
+      await hub.start(page);
+      await hub.open(page);
+      assert.equal(await page.locator(hub.second).inputValue(), 'Second chapter answer.');
+      assert.equal(await page.evaluate((id) => document.getElementById(id).value, hub.first.slice(1)), 'First chapter answer.');
+    } finally {
+      await cb.context.close();
+    }
+  });
+}
+
 await test('the gate covers an answer page until a PIN is entered, confirms the name, then saves from the first answer', async () => {
   const s = world();
   const cb = await chromebook(s, { hooks: { gate: true } });

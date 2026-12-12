@@ -194,9 +194,14 @@
 
   function fields() {
     var list = Array.prototype.slice.call(document.querySelectorAll('textarea, input[type="text"], input:not([type])'));
-    return list.filter(function (el) {
+    list = list.filter(function (el) {
       return !el.disabled && !el.closest('[data-desk-skip]') && el.type !== 'hidden';
     });
+    // Hubs that move their answer boxes between pages number them, so the saved order never changes.
+    if (document.body && document.body.hasAttribute('data-desk-ordered')) {
+      list.sort(function (x, y) { return (Number(x.getAttribute('data-desk-order')) || 0) - (Number(y.getAttribute('data-desk-order')) || 0); });
+    }
+    return list;
   }
 
   function assignKeys(list) {
@@ -231,6 +236,8 @@
   function radioGroups() {
     var groups = {};
     var order = [];
+    // Page-at-a-time hubs keep their own quiz choices, and those come and go with each chapter.
+    if (document.body && document.body.hasAttribute('data-desk-ordered')) return [];
     Array.prototype.slice.call(document.querySelectorAll('input[type="radio"][name]')).forEach(function (r) {
       if (r.disabled || r.closest('[data-desk-skip]')) return;
       if (!groups[r.name]) { groups[r.name] = { name: r.name, radios: [] }; order.push(r.name); }
