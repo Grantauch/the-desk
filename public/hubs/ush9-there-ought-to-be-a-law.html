@@ -1,0 +1,1808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>There Ought to Be a Law | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on domestic policy after World War II: the G.I. Bill, Taft-Hartley, the loyalty program and McCarthyism, the two-term amendment, the interstate highways, the National Defense Education Act, the 1952 immigration law, Medicare, the minimum wage and the Clean Air Act. Students read each problem, the law written for it, and the evidence on whether it worked.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@500;700;800&family=Courier+Prime:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#142a24;--felt:#1d3d33;--felt2:#27503f;--paper:#f3eddd;--paper2:#e8dfc8;--card:#fbf8ee;--ink:#1d1b17;--soft:#4a463c;--faint:#5d584c;
+  --rule:#d3c8ac;--rule2:#b9ac8b;--red:#a0281d;--red2:#7f1f16;--blue:#28367a;--brass:#d9a441;--brass2:#f0cf8a;--manila:#ead7a6;--green:#2f6247;--slate:#20302c;
+  --type:'Courier Prime','Courier New',monospace;--serif:'Newsreader',Georgia,serif;--head:'Besley','Clarendon','Rockwell',Georgia,serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.12rem/1.66 var(--serif);-webkit-font-smoothing:antialiased}
+main{position:relative}
+img{max-width:100%}
+a{color:var(--blue);text-underline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--card);color:var(--ink);padding:10px 14px;z-index:50}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.track :focus-visible,.close :focus-visible,footer :focus-visible{outline-color:var(--blue)}
+.wrap{width:var(--w);margin:0 auto}
+.dot{color:var(--red)}
+canvas.hic{display:block;width:100%}.hic-on .sky .haze{background:rgba(166,137,96,.3)}.hic-on .sky.clear .haze{background:rgba(166,137,96,0)}
+h1,h2,h3{font-family:var(--head);margin:0;overflow-wrap:break-word}
+
+/* ---------------- hero: the desk */
+.hero{background:radial-gradient(120% 90% at 50% 0%,var(--felt2) 0%,var(--felt) 42%,var(--desk) 100%);color:#f4eedd;padding:clamp(28px,6vw,70px) 0 clamp(30px,5vw,60px);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(90deg,#6b4a1f 0 40px,#7a5626 40px 80px)}
+.blotter{position:relative;padding:clamp(18px,3.4vw,40px);border:1px solid rgba(240,207,138,.35);outline:1px solid rgba(0,0,0,.35);outline-offset:6px}
+.kick{font:700 .8rem/1.3 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--brass2)}
+h1{font-weight:800;font-size:clamp(2.3rem,7.4vw,5.6rem);line-height:.98;letter-spacing:-.015em;margin:.25em 0 .3em;color:#fbf6e6}
+h1 .dot{color:var(--brass)}
+h1 .sub{display:block;font:400 clamp(.98rem,1.7vw,1.22rem)/1.4 var(--type);letter-spacing:.02em;color:var(--brass2);margin-top:.9em}
+.lede{max-width:46em;font-size:clamp(1.08rem,1.5vw,1.24rem);color:#efe8d4;margin:0 0 1.3em}
+.inbox{display:flex;flex-wrap:wrap;gap:10px 26px;font:400 .9rem/1.4 var(--type);color:#e6dec7;margin:0 0 1.5em}
+.inbox b{display:block;font:700 1.5rem/1.1 var(--head);color:var(--brass2)}
+.docket{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px}
+.docket a{display:block;background:var(--card);color:var(--ink);text-decoration:none;padding:10px 12px 11px;font:400 .86rem/1.3 var(--type);border-top:5px solid var(--red);box-shadow:0 6px 14px rgba(0,0,0,.35);min-height:74px}
+.docket a b{display:block;font:700 1.02rem/1.2 var(--head);margin-bottom:3px}
+.docket a small{display:block;color:var(--soft);font-size:.78rem}
+.docket a:hover{background:#fff}
+.fxnote{font:400 .82rem/1.45 var(--type);color:var(--soft);margin:10px 0 0;min-height:1.2em}
+.hero .fxnote{color:#d9d0b6}
+.fxnote:empty{display:none}
+
+/* ---------------- tracks */
+.track{padding:clamp(46px,7vw,92px) 0 clamp(30px,5vw,60px);border-top:1px solid var(--rule);position:relative}
+.track:nth-of-type(even){background:linear-gradient(180deg,var(--paper2),var(--paper) 240px)}
+.slug{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font:700 .78rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+.slug .no{background:var(--ink);color:var(--paper);padding:4px 9px 3px}
+.stampbox{margin:0 0 6px;max-width:100%}
+.stamp{display:inline-block;font:700 clamp(.8rem,2.2vw,1rem)/1.15 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--red);border:3px double var(--red);padding:7px 12px 5px;transform:rotate(-2deg);margin:6px 4px 10px;max-width:100%}
+.stamp.blue{color:var(--blue);border-color:var(--blue)}
+h2{font-weight:800;font-size:clamp(1.9rem,5vw,3.3rem);line-height:1.04;letter-spacing:-.01em;margin:0 0 .5em}
+h3{font-weight:700;font-size:1.18rem;line-height:1.25;margin:0 0 .5em}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(22px,4vw,54px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr)}
+.prose p{margin:0 0 1.05em}
+.side{display:grid;gap:22px}
+figure{margin:0}
+.plate{background:var(--card);border:1px solid var(--rule2);padding:10px;box-shadow:0 1px 0 var(--rule),0 12px 26px rgba(29,27,23,.1)}
+.plate img{display:block;width:100%;height:auto}
+.plate.doc img{border:1px solid var(--rule)}
+.plate figcaption{font:400 .84rem/1.45 var(--type);color:var(--soft);padding:10px 2px 2px}
+.plate figcaption b{font-weight:700;color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
+.plate figcaption small{display:block;color:var(--faint);font-size:.76rem;margin-top:4px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:26px}
+.wide{margin-top:28px}.narrow{max-width:760px}
+
+/* the law card */
+.law{background:var(--card);border:1px solid var(--rule2);border-left:8px solid var(--blue);padding:16px 18px 12px;margin:24px 0}
+.law .tag{font:700 .76rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.law h3{font-size:1.28rem}
+.law ul{margin:.3em 0 .7em;padding-left:1.15em}
+.law li{margin:.25em 0}
+.law .vote{font:400 .88rem/1.5 var(--type);color:var(--soft);border-top:1px dashed var(--rule2);padding-top:8px;margin:0}
+.law .vote b{color:var(--ink)}
+.mich{background:var(--felt);color:#f2ecd9;padding:16px 18px;border-left:8px solid var(--brass)}
+.mich .tag{font:700 .76rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--brass2);margin-bottom:8px}
+.mich p{margin:0 0 .7em}.mich p:last-child{margin:0}
+.verdict{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:26px 0 8px}
+.verdict>div{background:var(--card);border:1px solid var(--rule2);padding:14px 16px 8px;border-top:6px solid var(--green)}
+.verdict>div+div{border-top-color:var(--red)}
+.verdict h3{font:700 .8rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.verdict>div+div h3{color:var(--red)}
+.verdict ul{margin:.2em 0 .6em;padding-left:1.1em}
+.verdict li{margin:.3em 0}
+
+/* instruments */
+.inst{background:var(--card);border:1px solid var(--rule2);padding:clamp(14px,2.4vw,24px);margin:28px 0 6px;box-shadow:0 14px 30px rgba(29,27,23,.08)}
+.inst>.tag,.instin>.tag{font:700 .76rem/1 var(--type);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.inst .how{font:400 .92rem/1.5 var(--type);color:var(--soft);margin:0 0 14px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.key{font:700 .86rem/1.15 var(--type);letter-spacing:.04em;background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:10px 13px 8px;cursor:pointer;min-height:42px}
+.key:hover{background:#fff}
+.key[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.key:disabled{opacity:.45;cursor:default}
+.readout{font:400 1.02rem/1.55 var(--serif);border-left:4px solid var(--brass);padding:4px 0 4px 14px;margin:14px 0 0;min-height:3.2em}
+.readout b{font-family:var(--head)}
+.big{font:800 clamp(1.8rem,5vw,2.8rem)/1 var(--head)}
+
+/* 01 lecture hall */
+.hall{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px;padding:14px;background:var(--paper2);border:1px solid var(--rule)}
+.hall i{display:block;aspect-ratio:1;background:#b9ac8b;border-radius:50% 50% 30% 30%}
+.hall i.v{background:var(--green)}
+.hall i.x{background:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 .84rem/1.4 var(--type);color:var(--soft);margin:10px 0 0}
+.legend span::before{content:"";display:inline-block;width:.8em;height:.8em;margin-right:6px;background:#b9ac8b;vertical-align:-1px}
+.legend .v::before{background:var(--green)}.legend .x::before{background:var(--red)}.legend .b::before{background:var(--blue)}
+
+/* 02 veto desk */
+.bill{position:relative;background:#fffdf5;border:1px solid var(--rule2);padding:18px 20px 14px;font:400 .98rem/1.5 var(--type);max-width:560px}
+.bill h3{font:700 1.02rem/1.3 var(--type);text-transform:uppercase;letter-spacing:.08em;text-align:center;margin-bottom:.2em}
+.bill .hr{text-align:center;color:var(--soft);font-size:.86rem;margin:0 0 .8em}
+.bill ol{margin:0;padding-left:1.4em}
+.bill li{margin:.35em 0}
+.bill .mark{position:absolute;right:14px;top:14px;font:700 1.5rem/1 var(--type);letter-spacing:.14em;border:4px solid currentColor;padding:8px 12px 5px;transform:rotate(9deg);background:rgba(255,253,245,.82)}
+.bill .mark.veto{color:var(--red)}.bill .mark.sign{color:var(--blue)}.bill .mark.over{color:var(--ink);position:relative;right:auto;top:auto;display:inline-block;margin:14px 0 6px;font-size:.94rem;line-height:1.25;letter-spacing:.08em;transform:rotate(-1.5deg)}.bill .mark[hidden]{display:none}
+.tally{display:grid;gap:16px;margin:6px 0 0;padding:20px 0 6px}
+.tally .row{display:grid;grid-template-columns:5.2em minmax(0,1fr) 6.2em;gap:10px;align-items:center;font:700 .9rem/1.2 var(--type)}
+.tally .bar{position:relative;height:30px;background:var(--paper2);border:1px solid var(--rule2)}
+.tally .bar i{position:absolute;inset:0 auto 0 0;background:var(--blue);width:0}
+.tally .bar u{position:absolute;top:-5px;bottom:-5px;left:66.667%;width:2px;background:var(--red)}
+.tally .bar u::after{content:"two thirds";position:absolute;left:5px;top:-13px;font:700 .68rem/1 var(--type);color:var(--red);white-space:nowrap;text-decoration:none}
+.tally .num{text-align:right}
+
+/* 03 the list */
+.room{background:#0f1614;color:#efe9d6;padding:clamp(16px,3vw,30px);position:relative}
+.sheet{background:#f7f2e3;color:var(--ink);max-width:520px;margin:0 auto;padding:22px 24px 18px;font:400 1rem/1.55 var(--type);box-shadow:0 20px 40px rgba(0,0,0,.6);transform:rotate(-1.2deg)}
+.sheet h3{font:700 .9rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.sheet .n{font:700 clamp(2.6rem,9vw,4.4rem)/1 var(--type);text-align:center;margin:.15em 0 .1em}
+.sheet .n del{color:var(--soft);font-size:.5em;margin-right:.3em;text-decoration-thickness:3px;text-decoration-color:var(--red)}
+.sheet p{margin:.4em 0}
+.room .keys{justify-content:center;margin-top:18px}
+.room .key{background:#efe9d6}
+.room .key[aria-pressed=true]{background:var(--brass);color:#14110a;border-color:var(--brass)}
+.room .readout{color:#efe9d6;max-width:620px;margin-left:auto;margin-right:auto}
+.ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.ledger div{background:var(--paper2);border:1px solid var(--rule);padding:12px 12px 10px;font:400 .86rem/1.4 var(--type);color:var(--soft)}
+.ledger b{display:block;font:800 clamp(1.3rem,3.6vw,2rem)/1.1 var(--head);color:var(--ink)}
+
+/* 04 terms ruler */
+.ruler{display:grid;gap:7px;position:relative;padding:22px 0 6px}
+.ruler .r{display:grid;grid-template-columns:8.6em minmax(0,1fr);gap:10px;align-items:center;font:400 .86rem/1.2 var(--type)}
+.ruler .r span:first-child{text-align:right}
+.ruler .t{position:relative;height:22px;background:linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/8.3333% 100%}
+.ruler .t i{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.ruler .t i.long{background:var(--red)}
+.ruler .t em{position:absolute;right:4px;top:3px;font:700 .74rem/1.3 var(--type);font-style:normal;color:var(--ink);background:rgba(251,248,238,.86);padding:0 4px}
+.ruler .lim{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--red);pointer-events:none}
+.ruler .lim b{position:absolute;top:-2px;left:6px;font:700 .7rem/1.2 var(--type);color:var(--red);white-space:nowrap}
+
+/* 05 road */
+.windshield{aspect-ratio:16/7;background:linear-gradient(180deg,#b9d3df 0%,#e9efe6 46%,#55604f 46.5%,#3a4338 100%);border:1px solid var(--rule2);position:relative;overflow:hidden}
+.signs{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 0;padding:0}
+.signs li{background:#1c6b45;color:#fff;border:3px solid #fff;outline:2px solid #1c6b45;border-radius:10px;padding:12px 12px 10px;font:700 .86rem/1.3 var(--type);text-transform:uppercase;letter-spacing:.04em}
+.signs li b{display:block;font:800 1.7rem/1.05 var(--head);letter-spacing:0;text-transform:none}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:16px 0 0}
+.split>div{border:1px solid var(--rule2);padding:12px 14px;background:var(--paper)}
+.split .bar2{display:flex;height:34px;border:1px solid var(--ink);margin:8px 0}
+.split .bar2 i{display:block;background:var(--blue)}
+.split .bar2 s{display:block;flex:1;background:var(--brass);text-decoration:none}
+.split small{font:400 .82rem/1.4 var(--type);color:var(--soft);display:block}
+
+/* 06 chalkboard */
+.board{background:var(--slate);color:#f1efe6;border:10px solid #6a4a22;padding:clamp(14px,3vw,28px);font:400 1.02rem/1.5 var(--type)}
+.board h3{font:700 1.3rem/1.2 var(--type);color:#fff;letter-spacing:.04em}
+.board .orbit{height:86px;position:relative;border-bottom:1px dashed rgba(241,239,230,.4);margin-bottom:14px;font:400 .84rem/1.3 var(--type);color:#d6d3c6}
+.match{display:grid;gap:12px}
+.match .m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:center;border-bottom:1px dashed rgba(241,239,230,.3);padding-bottom:12px}
+.match .m p{margin:0}
+.board select{font:700 .9rem/1.2 var(--type);background:#16221f;color:#fff;border:1px solid #f1efe6;padding:9px 8px;width:100%;min-height:42px}
+.board .ok{color:#c7f0c2}.board .no2{color:#ffd2c9}
+.board .readout{color:#f1efe6}
+
+/* 07 gate */
+.gate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.gatebox{background:var(--felt);min-height:230px;position:relative;border:1px solid var(--rule2);display:flex;align-items:flex-end;justify-content:center;padding:12px}
+.gatebox .open{height:120px;background:#f3eddd;min-width:3px}
+.gatebox span{position:absolute;left:12px;top:10px;font:700 .78rem/1.3 var(--type);color:var(--brass2);letter-spacing:.1em;text-transform:uppercase}
+.quota{width:100%;border-collapse:collapse;font:400 .9rem/1.3 var(--type)}
+.quota th,.quota td{padding:6px 6px;border-bottom:1px solid var(--rule);text-align:left}
+.quota td:last-child,.quota th:last-child{text-align:right}
+.quota tr.on{background:var(--manila)}
+.quota button{font:700 .9rem/1.2 var(--type);background:none;border:0;border-bottom:2px solid var(--blue);color:var(--blue);padding:6px 0 2px;cursor:pointer;min-height:32px}
+
+/* 08 medicare */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.steps li{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:10px;align-items:baseline;border-left:6px solid var(--rule2);background:var(--paper);padding:8px 12px;font-size:.98rem;opacity:.5}
+.steps li.on{opacity:1;border-left-color:var(--red)}
+.steps li.pass.on{border-left-color:var(--green)}
+.steps li b{font:700 .96rem/1.2 var(--type)}
+.steps li em{font:700 .74rem/1.2 var(--type);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.steps li.pass em{color:var(--green)}
+.cardwrap{display:grid;place-items:center;padding:18px 0 4px}
+.mcard{width:min(430px,100%);aspect-ratio:1.62;position:relative;font:400 .82rem/1.35 var(--type);cursor:pointer;border:0;padding:0;background:none;text-align:left;color:var(--ink)}
+.mcard .face{position:absolute;inset:0;border-radius:12px;padding:14px 16px;border:2px solid var(--red);background:#fdfaf0;overflow:hidden}
+.mcard .face::before{content:"";position:absolute;inset:0 0 auto 0;height:34px;background:linear-gradient(90deg,var(--red) 0 33%,#fdfaf0 33% 66%,var(--blue) 66%)}
+.mcard .face>*{position:relative}
+.mcard h3{font:700 1rem/1.1 var(--type);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:26px 0 8px}
+.mcard .nm{font:700 1.14rem/1.2 var(--type);margin:2px 0 8px}
+.mcard small{color:var(--soft);font-size:.72rem;display:block}
+.mcard .back{display:none}
+.mcard.flip .front{display:none}.mcard.flip .back{display:block}
+.mcard ul{margin:.3em 0 0;padding-left:1.1em}
+
+/* 09 chart */
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;background:#fffdf6;border:1px solid var(--rule2)}
+.chart .gridl{stroke:#d9d2bd;stroke-width:1}
+.chart .ax{font:400 11px var(--type);fill:#4a463c}
+.chart .ln{fill:none;stroke:var(--red);stroke-width:3.5;stroke-linejoin:round}
+.chart .ln2{fill:none;stroke:var(--blue);stroke-width:3.5;stroke-dasharray:7 5}
+.chart .flag line{stroke:var(--ink);stroke-width:1.2}
+.chart .flag text{font:700 10.5px var(--type);fill:var(--ink)}
+.chart .pt{fill:var(--red)}.chart .pt2{fill:var(--blue)}
+.wages{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.wages span{background:var(--paper2);border:1px solid var(--rule);padding:6px 10px 5px;font:400 .84rem/1.3 var(--type)}
+.wages b{font-family:var(--head)}
+
+/* 10 air */
+.sky{position:relative}
+.sky img{display:block;width:100%;height:auto}
+.sky .haze{position:absolute;inset:0;background:rgba(166,137,96,.5);pointer-events:none}
+.sky.clear .haze{background:rgba(166,137,96,0)}
+.gauges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.gauges div{font:400 .82rem/1.35 var(--type);color:var(--soft)}
+.gauges .g{height:110px;border:1px solid var(--rule2);background:var(--paper2);position:relative;margin-bottom:6px}
+.gauges .g i{position:absolute;inset:auto 0 0 0;height:100%;background:#7a6648}
+.gauges b{display:block;color:var(--ink);font-family:var(--head);font-size:1.1rem}
+
+/* close: scorecard */
+.close{background:var(--felt);color:#f2ecd9;padding:clamp(46px,7vw,92px) 0 clamp(40px,6vw,70px)}
+.close h2{color:#fbf6e6}
+.close .slug{color:var(--brass2)}.close .slug .no{background:var(--brass);color:#14110a}
+.close a{color:var(--brass2)}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:24px 0}
+.score .s{background:var(--card);color:var(--ink);padding:12px 14px 12px;border-top:5px solid var(--red);position:relative;min-height:150px}
+.score .s h3{font-size:1.02rem;margin-bottom:2px}
+.score .s small{display:block;font:400 .78rem/1.3 var(--type);color:var(--soft);margin-bottom:10px}
+.score .keys{margin:0;gap:6px}
+.score .key{font-size:.74rem;padding:8px 8px 6px;min-height:38px}
+.score .r{display:inline-block;margin-top:12px;font:700 .72rem/1 var(--type);letter-spacing:.12em;text-transform:uppercase;border:2px solid currentColor;padding:5px 6px 3px;transform:rotate(-3deg);background:rgba(251,248,238,.9)}
+.score .r:empty{display:none}
+.score .r.a{color:var(--green)}.score .r.b{color:var(--blue)}.score .r.c{color:var(--red)}
+.close .readout{color:#f2ecd9}
+.close .q label{color:#fbf6e6}
+
+/* questions, terms, footer */
+.q{margin:28px 0 0;max-width:820px}
+.q label{display:block;font:600 1.08rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1px solid var(--rule2);background:#fffdf6;color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:400 .8rem/1.3 var(--type);color:var(--soft);margin-top:6px}
+.close .q small{color:#ddd5bd}
+.termsec{padding:clamp(40px,6vw,70px) 0;border-top:1px solid var(--rule)}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:18px 0 0;padding:0}
+.terms div{background:var(--card);border:1px solid var(--rule2);padding:12px 14px}
+.terms dt{font:700 1.02rem/1.25 var(--head);margin-bottom:4px}
+.terms dd{margin:0;font-size:.98rem;line-height:1.5}
+footer{background:var(--desk);color:#e8e0c9;padding:40px 0 90px;font-size:.92rem;line-height:1.55}
+footer h3{font:700 .8rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--brass2);margin:18px 0 6px}
+footer ul{margin:0;padding-left:1.1em}
+footer li{margin:.3em 0}
+footer a{color:var(--brass2)}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;pointer-events:none}
+.cast button,.castpanel,.castnow{pointer-events:auto}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .8rem/1 var(--type);letter-spacing:.06em;text-transform:uppercase;background:var(--card);color:var(--ink);border:1px solid var(--ink);padding:10px 12px 8px;cursor:pointer;box-shadow:0 4px 14px rgba(13,19,27,.3)}
+.cast button[aria-expanded=true]{background:var(--ink);color:var(--paper)}
+.castnow{font:400 .8rem/1.2 var(--type);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;background:var(--card);border:1px solid var(--rule2);padding:9px 10px 8px;box-shadow:0 4px 14px rgba(13,19,27,.2);order:-1}
+.castnow:empty{display:none}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--ink);color:var(--paper);padding:16px 18px;font:400 1rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.castpanel b{display:block;font:700 .76rem/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--brass2);margin-bottom:8px}
+
+@media (max-width:860px){
+  .cols,.cols.flip,.pair,.verdict,.gate,.split{grid-template-columns:minmax(0,1fr)}
+  .ledger{grid-template-columns:minmax(0,1fr)}
+  .gauges{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .match .m{grid-template-columns:minmax(0,1fr)}
+  .castnow{display:none}
+  .cast button{padding:9px 9px 7px;font-size:.72rem}
+}
+@media (max-width:480px){
+  .chart .ax{font-size:20px}.chart .flag text{font-size:18px}
+  body{font-size:1.04rem}
+  .hall{grid-template-columns:repeat(10,minmax(0,1fr))}
+  .ruler .r{grid-template-columns:6.2em minmax(0,1fr);font-size:.76rem}
+  .tally .row{grid-template-columns:3.6em minmax(0,1fr) 4.6em;font-size:.78rem}
+  .bill{padding:14px 12px 12px;font-size:.9rem}
+  .bill .mark{font-size:1.05rem;right:6px;top:6px}
+  .sheet{padding:16px 14px}
+  .steps li{grid-template-columns:3.4em minmax(0,1fr)}
+  .steps li em{grid-column:2}
+  .docket{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .docket a{min-height:0;font-size:.78rem;padding:8px 8px 9px}
+  .docket a b{font-size:.9rem}
+  .stamp{letter-spacing:.06em;padding:6px 8px 4px}
+  .mcard{font-size:.72rem}
+  .mcard h3{font-size:.84rem;margin-top:24px}
+  .mcard .nm{font-size:.96rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#veterans">Skip to the first problem</a>
+<main>
+<header class="hero" id="top" data-title="There Ought to Be a Law" data-who="Presidents Roosevelt, Truman, Eisenhower, Johnson and Nixon, the Congresses that worked with and against them, and the veterans, union members, teachers, immigrants, retirees and neighbors their laws landed on." data-what="Ten problems the country faced after World War II, the law or policy Washington wrote for each one, and the evidence on whether it worked." data-when="1944 to 1970" data-where="Washington, D.C., and the places the laws reached, with stops in Detroit, Ann Arbor, Lansing, Dearborn and along I-94.">
+ <div class="wrap">
+  <div class="blotter" id="heroCopy">
+   <div class="kick">U.S. History 9 · Postwar America · Michigan 8.2.2</div>
+   <h1>there ought to be a law<span class="dot">.</span><span class="sub">Ten problems that landed on Washington's desk, and what Congress did about each one · 1944 to 1970</span></h1>
+   <p class="lede">Sixteen million men and women in uniform were about to come home and need jobs. Auto workers shut down General Motors for 113 days. A senator waved a sheet of paper and said it was a list of Communists in the government. The Soviet Union put a satellite in the sky. Grandparents could not buy health insurance at any price, and a river caught fire. Each time, somebody said the same six words. Here are ten problems, the law written for each one, and the evidence. You decide which laws worked.</p>
+   <div class="inbox"><span><b>10</b>problems on the desk</span><span><b>3</b>laws passed over a veto</span><span><b>1</b>change to the Constitution</span><span><b>26</b>years, 1944 to 1970</span></div>
+   <nav class="docket" id="docket" aria-label="The ten problems in this lesson">
+    <a href="#veterans"><b>01 · Veterans</b>G.I. Bill<small>1944</small></a>
+    <a href="#labor"><b>02 · Strikes</b>Taft-Hartley Act<small>1947</small></a>
+    <a href="#loyalty"><b>03 · Loyalty</b>The Red Scare<small>1947 to 1954</small></a>
+    <a href="#twoterms"><b>04 · Four terms</b>22nd Amendment<small>1951</small></a>
+    <a href="#gates"><b>05 · The gate</b>Immigration Act<small>1952</small></a>
+    <a href="#roads"><b>06 · Roads</b>Highway Act<small>1956</small></a>
+    <a href="#sputnik"><b>07 · Sputnik</b>Defense Education Act<small>1958</small></a>
+    <a href="#floor"><b>08 · The floor</b>Wages and poverty<small>1949 to 1964</small></a>
+    <a href="#doctor"><b>09 · The doctor</b>Medicare<small>1965</small></a>
+    <a href="#air"><b>10 · The air</b>Clean Air Act<small>1970</small></a>
+    <a href="#close"><b>Your verdict</b>Score all ten<small>Turn In</small></a>
+   </nav>
+  </div>
+  <p class="fxnote" id="heroFx"></p>
+ </div>
+</header>
+
+<section class="track" id="veterans" data-who="Sixteen million World War II veterans, the American Legion, which drafted the bill, President Franklin Roosevelt, and the Black veterans that local banks and colleges turned away." data-what="The Servicemen's Readjustment Act of 1944, the G.I. Bill of Rights: money for school, loans for homes, farms and businesses, and a year of unemployment pay." data-when="Signed June 22, 1944. Most World War II veterans used it between 1945 and 1956." data-where="Every college town and new suburb in the country, including Ann Arbor, East Lansing and Willow Run.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 01</span><span>1944</span><span>Veterans</span></div>
+  <div class="stampbox"><span class="stamp blue">Public Law 346 · Approved June 22, 1944</span></div>
+  <h2>Sixteen million coming home<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The last time the United States sent an army overseas, it handed each returning soldier $60 and a train ticket. Many came home in 1919 to no job. In 1932, in the worst of the Depression, thousands of those veterans marched on Washington to ask for a bonus Congress had promised them. The Army drove them out with tear gas and burned their camp.</p>
+    <p>Nobody in Washington wanted to see that again. By 1944 about sixteen million Americans were in uniform, and the Department of Labor warned that as many as fifteen million people could be out of work once the war plants closed. The American Legion wrote a plan. Congress passed it without a single no vote in either house, and President Roosevelt signed it two weeks after D-Day.</p>
+    <p>The law bet that the best way to keep veterans out of the unemployment line was to send them somewhere else: to a classroom, or to a house of their own.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>Servicemen's Readjustment Act of 1944, the "G.I. Bill of Rights"</h3>
+     <ul>
+      <li><b>School.</b> Tuition, books and fees paid, up to $500 a year, plus a monthly check to live on, at any school or training program that admitted the veteran.</li>
+      <li><b>Loans.</b> The government promised banks it would stand behind loans to veterans for a home, a farm or a business, so banks could lend with little or no money down.</li>
+      <li><b>A cushion.</b> $20 a week for up to 52 weeks for a veteran who could not find work.</li>
+     </ul>
+     <p class="vote"><b>The vote:</b> unanimous in the House and in the Senate. <b>Signed</b> by Franklin D. Roosevelt.</p>
+    </div>
+   </div>
+   <div class="side">
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>Veterans arrived faster than colleges could house them. Michigan State College in East Lansing put up Quonset huts and barracks apartments. The University of Michigan rented apartments in Willow Run Village, built for the workers of the wartime bomber plant, and ran buses to Ann Arbor for its student veterans and their families.</p>
+    </div>
+    <div class="verdict" style="margin:0">
+     <div><h3>What it did</h3><ul><li>About 8 million veterans used it for school or job training within seven years. About 2.3 million of them went to college.</li><li>By 1955 it had backed 4.3 million home loans.</li><li>Veterans collected less than a fifth of the unemployment money set aside. Most found work or went to school.</li></ul></div>
+     <div><h3>Where it fell short</h3><ul><li>Washington paid, but local colleges and local banks decided who got in. Many Southern colleges did not admit Black students, and the Black colleges that did had no room.</li><li>A 1947 survey of 13 Mississippi cities counted 3,229 home, farm and business loans backed under the law. Two went to Black veterans.</li></ul></div>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="hallInst">
+   <div class="tag">Instrument · The lecture hall</div>
+   <p class="how">One hundred seats. Press a button to fill them three ways.</p>
+   <div class="keys" role="group" aria-label="What the hundred seats show">
+    <button type="button" class="key" data-v="0" aria-pressed="true">100 new college students, 1947</button>
+    <button type="button" class="key" data-v="1" aria-pressed="false">100 veterans of the war</button>
+    <button type="button" class="key" data-v="2" aria-pressed="false">The Mississippi loans</button>
+   </div>
+   <div id="hallStage"><div class="hall" id="hall" role="img" aria-label="One hundred seats"></div></div>
+   <div class="legend" id="hallLegend"></div>
+   <p class="readout" id="hallOut" aria-live="polite"></p>
+   <p class="fxnote" id="hallFx"></p>
+  </div>
+  <div class="q">
+   <label for="q-veterans-1">1. The G.I. Bill passed without one no vote and still left most Black veterans out. Using the evidence above, explain how a law that said nothing about race could work so differently for different veterans.</label>
+   <textarea id="q-veterans-1" name="q-veterans-1" rows="5"></textarea>
+   <small>Use at least one number from the hall.</small>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="labor" data-who="President Harry Truman, Senator Robert Taft of Ohio, Representative Fred Hartley of New Jersey, the Republican Congress elected in 1946, and union members led by men like Walter Reuther of the United Auto Workers." data-what="The strike wave of 1945 and 1946 and the Taft-Hartley Act, which limited what unions could do and became law over Truman's veto." data-when="November 1945 to June 23, 1947, with the Treaty of Detroit in 1950" data-where="Washington, D.C., and Detroit, Flint and the other General Motors towns.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 02</span><span>1947</span><span>Labor</span></div>
+  <div class="stampbox"><span class="stamp">Passed over the President's veto · June 23, 1947</span></div>
+  <h2>The year everybody walked out<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>During the war, unions promised not to strike and the government held wages down. When the war ended, prices jumped and paychecks did not. On November 21, 1945, about 320,000 members of the United Auto Workers walked out of General Motors plants and stayed out for 113 days. Steel workers, coal miners, electrical workers and railroad crews followed. In 1946 about 4.6 million Americans went on strike, more than in any year before or since.</p>
+    <p>Many voters blamed the unions for empty shelves and higher prices. In November 1946, Republicans won both houses of Congress for the first time since Herbert Hoover was president. Senator Robert Taft and Representative Fred Hartley wrote a bill to rewrite the rules that the New Deal had set for unions twelve years earlier.</p>
+    <p>President Truman vetoed it. He called it a "dangerous intrusion on free speech," and union leaders called it a "slave-labor bill." The House voted to override him the same day. Three days later the Senate did too, and the bill became law without his signature. Then, as president, Truman used its 80-day injunction himself.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>Labor Management Relations Act of 1947, the Taft-Hartley Act</h3>
+     <ul>
+      <li>Outlawed the <b>closed shop</b>, a contract that let an employer hire only union members.</li>
+      <li>Section 14(b) let any state pass a <b>"right-to-work" law</b> banning contracts that require workers to join or pay a union.</li>
+      <li>Let the president ask a court to stop a strike for <b>80 days</b> when it threatened the nation's health or safety.</li>
+      <li>Banned <b>secondary boycotts</b>, where a union pressures a company that is not part of the dispute.</li>
+      <li>Made union officers <b>swear they were not Communists</b>.</li>
+     </ul>
+     <p class="vote"><b>The vote to override:</b> House 331 to 83, Senate 68 to 25. <b>Vetoed</b> by Harry S. Truman.</p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate"><img width="800" height="642" src="/storyhub/ush9/there-ought-to-be-a-law/assets/truman-desk-1946.webp" alt="A large dark wooden desk in the Oval Office, covered with a telephone, pens, small souvenirs and framed photographs, with tall curtained windows behind it" loading="lazy"><figcaption><b>Plate 1</b>President Truman's desk in the Oval Office, November 5, 1946, the day Republicans won Congress.<small>Abbie Rowe, National Park Service. Harry S. Truman Library, National Archives, 73-2318.</small></figcaption></figure>
+    <figure class="plate doc"><img width="1400" height="2063" src="/storyhub/ush9/there-ought-to-be-a-law/assets/taft-hartley-override-1947.webp" alt="A typed one-page Senate document dated June 23, 1947, stating that the Senate reconsidered H.R. 3020, returned by the President with his objections, and that it passed with two thirds of the Senate voting yes. It is signed by the Secretary of the Senate." loading="lazy"><figcaption><b>Plate 2</b>The paper that made Taft-Hartley a law without a president's signature: the Senate's certificate that two thirds voted to pass it over the veto, June 23, 1947.<small>Records of the U.S. House of Representatives, National Archives, 112260082.</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="vetoInst">
+   <div class="tag">Instrument · The bill is on your desk</div>
+   <p class="how">It is June 20, 1947, and you are the president. Decide, then send the bill back to Congress and count the votes.</p>
+   <div class="cols" style="gap:22px">
+    <div id="vetoStage">
+     <div class="bill" id="bill">
+      <h3>H.R. 3020</h3>
+      <p class="hr">An Act to amend the National Labor Relations Act</p>
+      <ol><li>No more closed shops.</li><li>States may ban union-membership contracts.</li><li>Courts may halt a strike for 80 days.</li><li>No secondary boycotts.</li><li>Union officers must swear they are not Communists.</li></ol>
+      <span class="mark" id="billMark" hidden></span>
+      <span class="mark over" id="billOver" hidden>Passed, the objections of the President notwithstanding</span>
+     </div>
+    </div>
+    <div>
+     <div class="keys" role="group" aria-label="Your decision">
+      <button type="button" class="key" id="btnSign">Sign it</button>
+      <button type="button" class="key" id="btnVeto">Veto it</button>
+      <button type="button" class="key" id="btnSend" disabled>Send it to Congress</button>
+     </div>
+     <div class="tally" id="tally">
+      <div class="row"><span>House</span><div class="bar"><i id="barH"></i><u></u></div><span class="num" id="numH">0 yes</span></div>
+      <div class="row"><span>Senate</span><div class="bar"><i id="barS"></i><u></u></div><span class="num" id="numS">0 yes</span></div>
+     </div>
+     <p class="readout" id="vetoOut" aria-live="polite">A veto sends a bill back to Congress. It dies there unless two thirds of the members voting in each house say yes again.</p>
+    </div>
+   </div>
+   <p class="fxnote" id="vetoFx"></p>
+  </div>
+  <div class="pair">
+   <figure class="plate"><img width="800" height="774" src="/storyhub/ush9/there-ought-to-be-a-law/assets/berryman-quixote-1947.webp" alt="A newspaper cartoon. President Truman, drawn as the knight Don Quixote on a donkey with a shield marked H S T, charges with a lance at a windmill labeled Taft-Hartley Act." loading="lazy"><figcaption><b>Plate 3</b>Jim Berryman drew Truman as Don Quixote, the knight who attacked windmills, for the Washington Evening Star, July 31, 1947. What is the cartoonist saying about fighting this law?<small>Harry S. Truman Library, National Archives, 58-419-08.</small></figcaption></figure>
+   <figure class="plate"><img width="1800" height="1223" src="/storyhub/ush9/there-ought-to-be-a-law/assets/reuther-detroit-1958.webp" alt="Walter Reuther, in a dark suit, speaks at a lectern with several microphones on a dark stage" loading="lazy"><figcaption><b>Plate 4</b>Walter Reuther, president of the United Auto Workers, speaks to a union convention in Detroit, January 23, 1958.<small>Marion S. Trikosko, U.S. News &amp; World Report. Library of Congress, LC-DIG-ppmsca-77936.</small></figcaption></figure>
+  </div>
+  <div class="cols" style="margin-top:26px">
+   <div class="verdict" style="margin:0">
+    <div><h3>What it did</h3><ul><li>The giant strike wave did not come back. No later year matched 1946.</li><li>Unions survived it. By the middle 1950s about one in three American workers outside farming carried a union card.</li><li>Presidents of both parties have used the 80-day pause.</li></ul></div>
+    <div><h3>Where it fell short</h3><ul><li>Unions said it tilted the table toward employers, and they never got it repealed.</li><li>Right-to-work laws spread across the South and West, where unions stayed weak and wages stayed lower.</li><li>The oath treated every union officer as a suspect.</li></ul></div>
+   </div>
+   <div class="mich">
+    <div class="tag">Michigan</div>
+    <p>In 1950 Walter Reuther's U.A.W. and General Motors signed a five-year contract that a magazine nicknamed the <b>Treaty of Detroit</b>: raises tied to the cost of living, a $125 monthly pension and half the cost of health insurance, in exchange for five years without a strike. Unions had lost in Congress and won at the bargaining table.</p>
+    <p>Section 14(b) is still alive. Michigan passed a right-to-work law in 2012 and repealed it in 2023.</p>
+   </div>
+  </div>
+  <div class="q">
+   <label for="q-labor-1">2. Truman vetoed Taft-Hartley, Congress passed it anyway, and then Truman used it. Was this law a fair answer to the strikes of 1946? Take a side and defend it with two provisions of the law.</label>
+   <textarea id="q-labor-1" name="q-labor-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="loyalty" data-who="President Truman, Senator Joseph McCarthy of Wisconsin, Senator Pat McCarran of Nevada, Senator Margaret Chase Smith of Maine, Army lawyer Joseph Welch, Representative Kit Clardy of Michigan, and University of Michigan teachers Chandler Davis, Mark Nickerson and Clement Markert." data-what="Domestic anticommunism: Truman's loyalty program, McCarthy's charges, the Internal Security Act of 1950, and the hearings that ended McCarthy's power." data-when="March 21, 1947 to December 2, 1954" data-where="Washington, D.C.; Wheeling, West Virginia; Detroit, Lansing and Ann Arbor.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 03</span><span>1947 to 1954</span><span>Loyalty</span></div>
+  <div class="stampbox"><span class="stamp">Passed over the President's veto · Sept. 1950</span></div>
+  <h2>"I have here in my hand"<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The fear was not invented. Soviet spies really had stolen atomic secrets. In 1949 the Soviet Union tested its own bomb and Communists won the civil war in China. In June 1950 Communist North Korea invaded the South. Many Americans asked how so much could go wrong so fast, and some decided the answer was traitors at home.</p>
+    <p>Truman moved first. In March 1947 he ordered a loyalty check of every federal worker. Boards could fire an employee on "reasonable doubt," and the accused often could not learn who had accused them. Then, on February 9, 1950, Senator Joseph McCarthy told a Republican club in Wheeling, West Virginia, that he was holding a list of Communists working in the State Department.</p>
+    <p>That fall Congress passed Senator Pat McCarran's Internal Security Act. Truman vetoed it, calling it "the greatest danger to freedom of speech, press, and assembly since the Alien and Sedition Laws of 1798." Congress overrode him within a day.</p>
+    <div class="law">
+     <div class="tag">The policies</div>
+     <h3>Executive Order 9835 (1947) and the Internal Security Act (1950)</h3>
+     <ul>
+      <li><b>The loyalty program</b> checked federal workers against F.B.I. files and a list of organizations the Attorney General called subversive.</li>
+      <li><b>The 1950 act</b> made Communist organizations register with the government and set up a board to investigate them.</li>
+      <li>It also let the president <b>lock up people without trial</b> in an emergency if they were thought likely to spy or sabotage.</li>
+     </ul>
+     <p class="vote"><b>The vote to override, 1950:</b> House 286 to 48, Senate 57 to 10. <b>Vetoed</b> by Harry S. Truman.</p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate"><img width="1600" height="1630" src="/storyhub/ush9/there-ought-to-be-a-law/assets/army-mccarthy-1954.webp" alt="In a grand Senate hearing room with a chandelier and tall arched windows, a man in a suit stands on the long committee table beside a stack of paper as tall as he is. Microphones, film cameras and bright lights fill the room." loading="lazy"><figcaption><b>Plate 5</b>The Senate Caucus Room during the Army-McCarthy hearings, 1954. A man stands on the committee table beside a head-high stack of paper while cameras wait. For 36 days the hearings ran on live television.<small>Thomas J. O'Halloran, U.S. News &amp; World Report. Library of Congress, LC-DIG-ppmsca-51684.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>The House Un-American Activities Committee held hearings in Detroit in 1952. Auto workers named there were chased out of their plants. That year Michigan passed its own law ordering Communists to register; courts later threw it out.</p>
+     <p>In 1954 Representative Kit Clardy of Michigan brought the committee to Lansing and called three University of Michigan teachers. All three refused to answer. The university suspended them and fired two. Mathematician Chandler Davis, who argued that the First Amendment protected his silence, served six months in federal prison. Since 1991 the university's faculty has held a yearly lecture on freedom of thought in their names.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="listInst">
+   <div class="tag">Instrument · The list</div>
+   <p class="how">Follow the number on McCarthy's sheet of paper through 1950.</p>
+   <div class="room" id="roomStage">
+    <div class="sheet" id="sheet">
+     <h3 id="sheetHead">Wheeling, West Virginia</h3>
+     <p class="n" id="sheetN">205</p>
+     <p id="sheetP">names "made known to the Secretary of State as being members of the Communist Party."</p>
+    </div>
+    <div class="keys" role="group" aria-label="Dates in 1950">
+     <button type="button" class="key" data-s="0" aria-pressed="true">Feb. 9</button>
+     <button type="button" class="key" data-s="1" aria-pressed="false">Feb. 10</button>
+     <button type="button" class="key" data-s="2" aria-pressed="false">Feb. 20</button>
+     <button type="button" class="key" data-s="3" aria-pressed="false">July</button>
+    </div>
+    <p class="readout" id="listOut" aria-live="polite"></p>
+   </div>
+   <div class="ledger">
+    <div><b>4 million +</b>federal workers and applicants checked for loyalty by the middle of 1952</div>
+    <div><b>378</b>fired or refused a job. About 5,000 more quit while under investigation.</div>
+    <div><b>0</b>cases among those fired that uncovered a spy</div>
+   </div>
+   <p class="fxnote" id="listFx"></p>
+  </div>
+  <div class="verdict">
+   <div><h3>How it ended</h3><ul><li>On June 1, 1950, Senator Margaret Chase Smith, a Republican, told the Senate she did not want her party to win on "fear, ignorance, bigotry and smear."</li><li>In 1954 McCarthy went after the Army on live television. Army lawyer Joseph Welch asked him, "Have you no sense of decency, sir?"</li><li>On December 2, 1954, the Senate voted 67 to 22 to condemn McCarthy.</li></ul></div>
+   <div><h3>What it cost</h3><ul><li>Teachers, actors, union members and government clerks lost jobs over what they had once joined, said or read.</li><li>Parts of the 1950 act were struck down by the Supreme Court in 1965. Congress repealed the detention power in 1971.</li><li>The real spies were caught by codebreakers and the F.B.I., not by lists read out in speeches.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-loyalty-1">3. The danger of Soviet spying was real, and so was the damage done to people who were never spies. Where should the line have been? Explain which loyalty policy you would have kept, which you would have stopped, and why.</label>
+   <textarea id="q-loyalty-1" name="q-loyalty-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="twoterms" data-who="George Washington, who set the custom, Franklin D. Roosevelt, who broke it, the Republican Congress of 1947, and the state legislatures, with Maine and Michigan first in line." data-what="The Twenty-second Amendment, which limits a president to two elected terms." data-when="Sent to the states March 21, 1947. Ratified February 27, 1951." data-where="Washington, D.C., and 41 state capitols, starting with Lansing and Augusta.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 04</span><span>1951</span><span>The presidency</span></div>
+  <div class="stampbox"><span class="stamp blue">Ratified · February 27, 1951</span></div>
+  <h2>Four terms<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>George Washington went home after two terms, and for 150 years no president after him served more than two. It was a custom, not a rule. Then came the Depression and a world war. Voters elected Franklin Roosevelt in 1932, 1936, 1940 and 1944. He died in April 1945, twelve years and thirty-nine days after he first took the oath.</p>
+    <p>Was that a problem? Roosevelt's supporters said voters had simply kept the man they wanted. His opponents said twelve years of one person appointing every judge, general and agency head was too much power in one pair of hands, whoever the hands belonged to. When Republicans won Congress in 1946, a limit on presidents was one of the first things they passed.</p>
+    <p>A change to the Constitution skips the president's desk. It needs two thirds of each house of Congress and then three fourths of the states, which in 1947 meant 36 of 48. That took almost four years.</p>
+   </div>
+   <div class="side">
+    <div class="law" style="margin:0">
+     <div class="tag">The amendment</div>
+     <h3>Amendment XXII</h3>
+     <ul>
+      <li>"No person shall be elected to the office of the President more than twice."</li>
+      <li>A vice president who finishes more than two years of someone else's term can be elected only once more. The longest anyone can now serve is ten years.</li>
+      <li>It did not apply to the president in office, Harry Truman.</li>
+     </ul>
+     <p class="vote"><b>In Congress:</b> House 285 to 121, Senate 59 to 23. <b>In the states:</b> 36 needed, reached when Minnesota voted yes.</p>
+    </div>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>Congress sent the amendment to the states on March 21, 1947. Ten days later, on March 31, Michigan and Maine became the first two states to ratify it.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="rulerInst">
+   <div class="tag">Instrument · The two-term line</div>
+   <p class="how">Each bar is one president's time in office. One tick is one year.</p>
+   <div id="rulerStage">
+    <div class="ruler" id="ruler"></div>
+   </div>
+   <div class="keys" role="group" aria-label="The amendment" style="margin-top:14px">
+    <button type="button" class="key" id="btnCut" aria-pressed="false">Apply the amendment</button>
+   </div>
+   <p class="readout" id="rulerOut" aria-live="polite">Nine presidents who were elected twice or served close to eight years. Which bar does not fit?</p>
+   <p class="fxnote" id="rulerFx"></p>
+  </div>
+  <div class="verdict">
+   <div><h3>The case for it</h3><ul><li>No president can pile up power for a generation.</li><li>It turned Washington's custom into a rule that does not depend on anyone's good manners.</li></ul></div>
+   <div><h3>The case against it</h3><ul><li>Voters lose the right to keep a president they still want, even in a crisis.</li><li>A president in a second term cannot run again, so Congress has less reason to listen. Reporters call that a "lame duck."</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="gates" data-who="Senator Pat McCarran of Nevada, Representative Francis Walter of Pennsylvania, President Truman, and families in Italy, Greece, Poland, Japan, Korea and the Philippines waiting for a visa number." data-what="The Immigration and Nationality Act of 1952, the McCarran-Walter Act, which kept the national origins quotas of the 1920s, ended the ban on Asian immigrants becoming citizens, and passed over Truman's veto." data-when="June 27, 1952, in force until the Immigration Act of 1965" data-where="Washington, D.C., American consulates abroad, and immigrant neighborhoods such as Hamtramck and Detroit's Greektown.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 05</span><span>1952</span><span>Immigration</span></div>
+  <div class="stampbox"><span class="stamp">Passed over the President's veto · June 27, 1952</span></div>
+  <h2>Who gets in<span class="dot">.</span></h2>
+  <div class="cols flip">
+   <div class="side">
+    <figure class="plate"><img width="1800" height="1193" src="/storyhub/ush9/there-ought-to-be-a-law/assets/el-paso-border-1964.webp" alt="A uniformed immigration officer, seen from behind, watches a 1950s sedan with two people inside roll through a covered border inspection lane" loading="lazy"><figcaption><b>Plate 6</b>A U.S. immigration officer watches a car come into El Paso, Texas, from Ciudad Juárez, Mexico, November 13, 1964. The quotas counted people from Europe, Asia and Africa. They set no country limits for the Americas.<small>Warren K. Leffler, U.S. News &amp; World Report. Library of Congress, LC-DIG-ds-02774.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>For a Polish family in Hamtramck or a Greek family in Detroit, the quota table decided how long a brother or a grandmother in Europe would wait for a visa. The wait could be years.</p>
+     <p>The senator who helped end the quotas came from Michigan. Philip Hart put his name on the 1965 law that replaced them. The StoryHub <a href="/hubs/ush9-the-map-moved.html#arrivals">the map moved</a> picks up the story there.</p>
+    </div>
+   </div>
+   <div class="prose">
+    <p>Since 1924 the United States had handed out immigration visas by country, and the numbers were not even. The law gave each country a yearly quota based on how many Americans traced their roots there in 1920. Britain, Germany and Ireland got most of the visas. Southern and eastern Europe got a sliver, and most people from Asia could not come at all or ever become citizens.</p>
+    <p>After World War II that was hard to defend. Millions of refugees were stuck in camps. The United States was asking Japan, Korea, the Philippines and India to take its side in the Cold War while its law said their people were not fit to be Americans. In 1952 Congress rewrote the whole immigration code. It fixed one of those problems and kept the other.</p>
+    <p>Truman vetoed it. The quota idea, he wrote, was "that Americans with English or Irish names were better people and better citizens than Americans with Italian or Greek or Polish names." Congress overrode him in two days.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>Immigration and Nationality Act of 1952, the McCarran-Walter Act</h3>
+     <ul>
+      <li><b>Ended the race bar.</b> For the first time since 1790, an immigrant of any race could become a citizen. Japanese and Korean immigrants who had lived here for decades could finally apply.</li>
+      <li><b>Kept the quotas.</b> Every Asian country got a quota, but most got 100 visas a year.</li>
+      <li><b>Sorted the line.</b> Within each quota, people with needed skills and relatives of citizens went first.</li>
+      <li><b>Screened for politics.</b> The government could keep out or deport anyone it judged subversive.</li>
+     </ul>
+     <p class="vote"><b>The vote to override:</b> House 278 to 113, Senate 57 to 26. <b>Vetoed</b> by Harry S. Truman.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="gateInst">
+   <div class="tag">Instrument · The gate</div>
+   <p class="how">Pick a country. The gate opens as wide as its share of the yearly quota.</p>
+   <div class="gate">
+    <div id="gateStage"><div class="gatebox" id="gatebox"><span id="gateName">Great Britain</span><div class="open" id="gateOpen" style="width:41%"></div></div></div>
+    <table class="quota" id="quota">
+     <caption class="tag" style="text-align:left;font:700 .76rem/1.4 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)">Visas a year under the 1952 law</caption>
+     <thead><tr><th scope="col">Country</th><th scope="col">Quota</th></tr></thead>
+     <tbody></tbody>
+    </table>
+   </div>
+   <p class="readout" id="gateOut" aria-live="polite"></p>
+   <p class="fxnote" id="gateFx"></p>
+  </div>
+  <div class="verdict">
+   <div><h3>What it did</h3><ul><li>It ended 162 years of barring people from citizenship by race.</li><li>Its preference for skills and family ties is still the backbone of immigration law.</li></ul></div>
+   <div><h3>Where it fell short</h3><ul><li>The quotas lasted thirteen more years. Britain and Ireland left much of theirs unused while Italians and Greeks waited in line for years.</li><li>Its political screening kept out writers and scientists for their opinions.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-gates-1">4. One law ended the race bar to citizenship and kept the quota table. Was the McCarran-Walter Act a step forward, a step back, or both? Use the gate and Truman's veto in your answer.</label>
+   <textarea id="q-gates-1" name="q-gates-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="roads" data-who="President Dwight Eisenhower, Congress, state highway departments, drivers, truckers, and the city neighborhoods and bus and train riders the new roads did not serve." data-what="The Federal-Aid Highway Act of 1956, which built the Interstate system and paid for it with a gasoline tax." data-when="Signed June 29, 1956. The original system was declared finished in 1992." data-where="All 48 mainland states, with early miles in Michigan: the Davison, the Willow Run expressway and I-94.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 06</span><span>1956</span><span>Infrastructure</span></div>
+  <div class="stampbox"><span class="stamp blue">Public Law 627 · Approved June 29, 1956</span></div>
+  <h2>Sixty-two days to San Francisco<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>In 1919 a young Army officer named Dwight Eisenhower rode with a military truck convoy from Washington, D.C., to San Francisco. Bridges collapsed under the trucks and roads turned to mud. The trip took 62 days. In 1945, as a general in Germany, he saw what a country could do with fast four-lane highways.</p>
+    <p>By the 1950s Americans owned more cars than the roads could hold, and most highways between cities were two lanes that ran straight down every Main Street. Everybody agreed the country needed better roads. The fight was over who would pay. Under the old rule Washington and the states split the cost of a highway half and half, and many states could not afford their half.</p>
+    <p>Eisenhower, now president, also made a Cold War argument: in an atomic attack, cities would need a way out and the Army would need a way in. Congress named the result the National System of Interstate and Defense Highways.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>Federal-Aid Highway Act of 1956</h3>
+     <ul>
+      <li>Planned <b>41,000 miles</b> of highway with no stoplights and no cross traffic, built to one national standard.</li>
+      <li>Washington paid <b>90 percent</b> of the cost. States paid 10 percent.</li>
+      <li>The federal gasoline tax went from 2 cents to <b>3 cents a gallon</b>, with new taxes on tires and trucks. The money went into a Highway Trust Fund that could be spent only on roads.</li>
+     </ul>
+     <p class="vote"><b>The final vote:</b> Senate 89 to 1; the House agreed the same day. <b>Signed</b> by Dwight D. Eisenhower.</p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate doc"><img width="1400" height="2055" src="/storyhub/ush9/there-ought-to-be-a-law/assets/highway-act-1956.webp" alt="The first page of a printed act of the Eighty-fourth Congress, framed by a thin red border and bound in red, headed Title I, Federal-Aid Highway Act of 1956" loading="lazy"><figcaption><b>Plate 7</b>The signed original of the Federal-Aid Highway Act of 1956, as it is kept at the National Archives.<small>General Records of the United States Government, National Archives, 5730930.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>Michigan was ahead of the law. The Davison in Highland Park, opened in 1942, was the country's first city expressway sunk below street level. The same year the state built an expressway to carry war workers to the Willow Run bomber plant.</p>
+     <p>In 1960 Michigan became the first state to finish an Interstate from one side to the other: 205 miles of I-94.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="roadInst">
+   <div class="tag">Instrument · Who pays for a mile</div>
+   <p class="how">Say one mile of four-lane highway costs $1,000,000. Switch between the two rules.</p>
+   <div id="roadStage">
+    <div class="windshield" id="windshield" role="img" aria-label="A highway running to the horizon"></div>
+    <ul class="signs" id="signs">
+     <li><b>41,000</b>miles planned</li>
+     <li><b>90¢</b>of every dollar from Washington</li>
+     <li><b>3¢</b>a gallon gas tax</li>
+     <li><b>1992</b>the year it was finished</li>
+    </ul>
+   </div>
+   <div class="keys" role="group" aria-label="Which rule" style="margin-top:16px">
+    <button type="button" class="key" data-r="50" aria-pressed="true">Old rule: 50 / 50</button>
+    <button type="button" class="key" data-r="90" aria-pressed="false">1956 rule: 90 / 10</button>
+   </div>
+   <div class="split">
+    <div><b>Washington pays</b><div class="bar2"><i id="fedBar" style="width:50%"></i><s></s></div><small id="fedTxt">$500,000 from Washington, $500,000 from your state.</small></div>
+    <div><b>What your state's dollar buys</b><p class="big" id="buyTxt" style="margin:.2em 0">$2 of road</p><small>A new bus line or commuter train got nothing from the fund under either rule.</small></div>
+   </div>
+   <p class="readout" id="roadOut" aria-live="polite"></p>
+   <p class="fxnote" id="roadFx"></p>
+  </div>
+  <div class="pair">
+   <figure class="plate"><img width="1800" height="1310" src="/storyhub/ush9/there-ought-to-be-a-law/assets/willow-run-trilevel.webp" alt="An aerial photograph of curving divided highways meeting at a three-level bridge, surrounded by orchards and farm fields" loading="lazy"><figcaption><b>Plate 8</b>The three-level bridge on the Willow Run expressway west of Detroit, built as a "national defense access project" to reach the bomber plant. Ramps like these became the national standard.<small>Michigan State Highway Department. Records of the Bureau of Public Roads, National Archives, 30-N-45-309.</small></figcaption></figure>
+   <figure class="plate"><img width="1800" height="1197" src="/storyhub/ush9/there-ought-to-be-a-law/assets/wayne-road-interchange.webp" alt="An aerial photograph of a straight divided highway crossing flat Michigan farmland, with a crossroad passing over it and a railroad running alongside" loading="lazy"><figcaption><b>Plate 9</b>The Wayne Road interchange in Michigan: a divided highway laid across open farmland. What will be built next to these ramps in twenty years?<small>Records of the Bureau of Public Roads, National Archives, 30-N-46-217.</small></figcaption></figure>
+  </div>
+  <div class="verdict">
+   <div><h3>What it did</h3><ul><li>It built the largest public works project in American history. The Interstates are about one percent of the country's road miles and carry about a quarter of its traffic.</li><li>Trucking, suburbs, motels and family road trips grew along it.</li></ul></div>
+   <div><h3>Where it fell short</h3><ul><li>In cities, planners ran the new roads through the cheapest land, which was often a Black neighborhood. Detroit's story is in <a href="/hubs/ush9-the-map-moved.html#freeway">the map moved</a>.</li><li>With roads paid for and transit not, buses, streetcars and passenger trains lost riders and shut down lines.</li><li>It took 36 years and cost about $114 billion, more than four times the plan.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-roads-1">5. Washington offered states nine dollars for every one they spent on Interstates and nothing for buses or trains. Explain how the way a law is paid for can decide what gets built. Use the two rules from the instrument.</label>
+   <textarea id="q-roads-1" name="q-roads-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="sputnik" data-who="President Eisenhower, Congress, Soviet rocket engineers, American teachers and school boards, and college students who needed a loan." data-what="The National Defense Education Act of 1958, the first large federal program for schools and college students, passed after the Soviet Union launched Sputnik." data-when="October 4, 1957 to September 2, 1958" data-where="Low orbit over the United States, Cape Canaveral in Florida, and high school labs and college aid offices in every state.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 07</span><span>1958</span><span>Education</span></div>
+  <div class="stampbox"><span class="stamp blue">Public Law 85-864 · Approved Sept. 2, 1958</span></div>
+  <h2>A beep from orbit<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>On October 4, 1957, the Soviet Union launched a polished metal ball the size of a beach ball into orbit. Sputnik weighed 184 pounds and circled the Earth about every 96 minutes. Anyone with a shortwave radio could hear it beep as it passed over. Two months later the United States tried to launch its own satellite on live television. The rocket rose four feet and exploded.</p>
+    <p>Americans had assumed they led the world in science. Now newspapers and members of Congress asked what Soviet schools were doing that American schools were not. Too few students took physics or a foreign language, and many who could have become engineers could not pay for college.</p>
+    <p>There was a problem with fixing that from Washington. Schools had always been run by towns and states, and bills for federal school aid had died in Congress for years. Calling this one a defense law got it through in eleven months.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>National Defense Education Act of 1958</h3>
+     <ul>
+      <li><b>Loans</b> at low interest for college students, with part of the debt forgiven for graduates who taught in public schools.</li>
+      <li><b>Equipment</b> money for science, math and foreign language classrooms.</li>
+      <li><b>Fellowships</b> for graduate students training to be college teachers.</li>
+      <li><b>Testing and counselors</b> to find talented students early.</li>
+      <li>Anyone taking the money had to <b>sign a statement</b> that they did not believe in overthrowing the government. After 153 colleges protested, Congress dropped it in 1962.</li>
+     </ul>
+     <p class="vote"><b>Cost:</b> about $1 billion over four years. <b>Signed</b> by Dwight D. Eisenhower.</p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate"><img width="625" height="800" src="/storyhub/ush9/there-ought-to-be-a-law/assets/missile-test-1958.webp" alt="A rocket stage hangs nose-up from cables under a steel gantry while a dozen men in hard hats and coveralls stand in a circle below. A second white rocket stands on a pad behind them." loading="lazy"><figcaption><b>Plate 10</b>Crews join two rocket stages at the Air Force Missile Test Center in Florida, October 30, 1958, eight weeks after the education act was signed.<small>U.S. Air Force. Harry S. Truman Library, National Archives, 2013-382.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>The students this law helped through school had work waiting for them. When Apollo 15 flew to the Moon in 1971, all three astronauts on board had studied at the University of Michigan.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="boardInst">
+   <div class="tag">Instrument · The chalkboard</div>
+   <p class="how">Match each worry of 1958 to the part of the law written for it, then check your work.</p>
+   <div id="boardStage">
+    <div class="board" id="board">
+     <div class="orbit" id="orbit">Sputnik 1 · one orbit every 96 minutes</div>
+     <h3>What was each part for?</h3>
+     <div class="match" id="match"></div>
+     <div class="keys" style="margin:16px 0 0"><button type="button" class="key" id="btnCheck">Check the board</button></div>
+     <p class="readout" id="boardOut" aria-live="polite"></p>
+    </div>
+   </div>
+   <p class="fxnote" id="boardFx"></p>
+  </div>
+  <div class="verdict">
+   <div><h3>What it did</h3><ul><li>College enrollment went from 3.6 million in 1960 to 7.5 million in 1970. This law was one reason among several.</li><li>It settled an old argument. After 1958, Washington helping to pay for schools was normal.</li><li>Eleven years after the law, Americans walked on the Moon.</li></ul></div>
+   <div><h3>Where it fell short</h3><ul><li>The money followed the Cold War. Physics and Russian got labs; art, history and shop class did not.</li><li>It helped students with loans, not grants, and borrowing for college became a habit that grew.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-sputnik-1">6. Congress had refused to fund schools for years, then did it in eleven months once it was called "defense." What does that tell you about how a problem has to be described before Congress will act? Give an example from this track.</label>
+   <textarea id="q-sputnik-1" name="q-sputnik-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="floor" data-who="President Truman and his Fair Deal, the Congress that passed part of it, low-wage workers, retirees, families in public housing, writer Michael Harrington and President Lyndon Johnson." data-what="Poverty in the richest country in the world, and the laws that raised the minimum wage, widened Social Security, built public housing and then declared a War on Poverty." data-when="1949 to 1964, with the count of the poor running to 1973" data-where="Washington, D.C.; city neighborhoods and farm counties across the country; Ann Arbor, where Johnson named the Great Society.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 08</span><span>1949 to 1964</span><span>Poverty</span></div>
+  <div class="stampbox"><span class="stamp blue">Approved · 1949 · 1950 · 1964</span></div>
+  <h2>The floor<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The 1950s are remembered for new cars and new kitchens. But when the government first counted, it found that in 1959 more than one American in five lived below the poverty line: about 39 million people. Among Americans 65 and older it was more than one in three.</p>
+    <p>Truman had tried to get ahead of it. In 1949 he asked Congress for a "Fair Deal": a higher minimum wage, more public housing, a wider Social Security system, national health insurance and a civil rights law. Congress gave him the first three and refused the last two.</p>
+    <p>The idea behind those three laws was a floor. Nobody would be made rich, but there would be a level of pay, of housing and of income in old age that no working American should fall below. In 1962 a book by Michael Harrington, <i>The Other America</i>, showed how many people were still under it. Two years later President Johnson asked Congress for an "unconditional war on poverty."</p>
+    <div class="law">
+     <div class="tag">The laws</div>
+     <h3>Three pieces of the Fair Deal</h3>
+     <ul>
+      <li><b>Fair Labor Standards Amendments, 1949.</b> Raised the minimum wage from 40 cents an hour to 75 cents.</li>
+      <li><b>Housing Act of 1949.</b> Promised "a decent home and a suitable living environment for every American family" and 810,000 public apartments in six years. It also paid cities to clear "slums."</li>
+      <li><b>Social Security Amendments, 1950.</b> Brought about 10 million more workers into the system, including many farm and household workers left out in 1935, and raised the monthly check by about three fourths.</li>
+     </ul>
+     <p class="vote"><b>Signed</b> by Harry S. Truman. The War on Poverty laws of 1964 and 1965 are in the StoryHub <a href="/hubs/ush9-whose-job.html">whose job is it?</a></p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate"><img width="1800" height="1201" src="/storyhub/ush9/there-ought-to-be-a-law/assets/little-korea-1972.webp" alt="A Black man in a cap and white shirt stands in a yard with his hands at his belt. Behind him are small unpainted wooden houses, a vegetable patch and scrap lumber under a cloudy sky." loading="lazy"><figcaption><b>Plate 11</b>A resident of a Birmingham, Alabama, neighborhood that a federal photographer described in 1972 as one of the city's "poverty pockets." Twenty-three years after the Housing Act, what had the promise of a decent home reached?<small>LeRoy Woodson, DOCUMERICA. Environmental Protection Agency, National Archives, 412-DA-3033.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>On May 22, 1964, Lyndon Johnson spoke to the graduating class at the University of Michigan and gave his program a name. He told the crowd in Michigan Stadium that the country could move "upward to the Great Society."</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="chartInst">
+   <div class="tag">Instrument · Below the line</div>
+   <p class="how">The share of Americans living in poverty, 1959 to 1973. Slide through the years.</p>
+   <div id="chartStage"><div class="chart" id="chart"></div></div>
+   <div class="keys" role="group" aria-label="Year" style="margin-top:14px;align-items:center">
+    <label for="chartYear" style="font:700 .86rem/1 var(--type)">Year</label>
+    <input type="range" id="chartYear" min="1959" max="1973" value="1959" step="1" data-desk-skip style="flex:1;min-width:160px;min-height:34px">
+   </div>
+   <div class="legend"><span class="x">Everyone</span><span class="b">Age 65 and older (counted in 1959 and from 1966 on)</span></div>
+   <p class="readout" id="chartOut" aria-live="polite"></p>
+   <div class="wages" aria-label="The federal minimum wage"><span>Minimum wage:</span><span><b>40¢</b> 1945</span><span><b>75¢</b> 1950</span><span><b>$1.00</b> 1956</span><span><b>$1.25</b> 1963</span><span><b>$1.60</b> 1968</span></div>
+   <p class="fxnote" id="chartFx"></p>
+  </div>
+  <div class="verdict">
+   <div><h3>What they did</h3><ul><li>The poverty rate was cut in half in fourteen years, from 22.4 percent to 11.1 percent.</li><li>For older Americans it fell even faster once Social Security checks grew and Medicare arrived.</li><li>The minimum wage of 1968 bought more than the minimum wage has bought in any year since.</li></ul></div>
+   <div><h3>Where they fell short</h3><ul><li>The line stopped falling. Since 1973 the rate has stayed between about 10 and 15 percent.</li><li>The 810,000 apartments promised in six years took about twenty to build, and "slum clearance" often tore down more homes than it built.</li><li>A booming economy was doing part of the work. Historians still argue over how much credit the laws deserve.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-floor-1">7. The poverty rate fell by half between 1959 and 1973, then stopped falling. Choose one of the laws in this track and argue how much of that drop it can take credit for. What other cause would a skeptic point to?</label>
+   <textarea id="q-floor-1" name="q-floor-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="doctor" data-who="Presidents Truman, Kennedy and Johnson, Representative John Dingell Sr. of Detroit and his son John Dingell Jr., the American Medical Association, and Americans over 65." data-what="The twenty-two year fight over government health insurance, from a 1943 bill that never got a vote to Medicare and Medicaid in 1965." data-when="1943 to July 30, 1965" data-where="Washington, D.C.; Independence, Missouri; Detroit and Dearborn.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 09</span><span>1965</span><span>Health care</span></div>
+  <div class="stampbox"><span class="stamp blue">Public Law 89-97 · Approved July 30, 1965</span></div>
+  <h2>Twenty-two years in committee<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>In November 1945 Harry Truman became the first president to ask Congress for health insurance for every American, paid for through Social Security. The American Medical Association, the doctors' organization, called it "socialized medicine" and in 1949 spent about $1.5 million fighting it, more than any group had ever spent to stop a bill. It never came to a vote.</p>
+    <p>What grew instead was insurance through a job. Contracts like the Treaty of Detroit gave workers a health plan as part of their pay. That worked until the day a worker retired. Insurance companies did not want customers who were old and likely to get sick. By the early 1960s only about half of Americans over 65 had any hospital insurance, and one long illness could take a couple's house.</p>
+    <p>So the plan shrank to fit what Congress might pass: not everyone, only the old. It still failed for years. Then in 1964 Lyndon Johnson won the biggest landslide in a generation and Democrats took two thirds of both houses. Johnson flew to Independence, Missouri, to sign the bill at Truman's side, and handed the 81-year-old former president Medicare card number one.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>Social Security Amendments of 1965: Medicare and Medicaid</h3>
+     <ul>
+      <li><b>Medicare Part A.</b> Hospital insurance for almost everyone 65 and older, paid for by a tax on paychecks.</li>
+      <li><b>Medicare Part B.</b> Insurance for doctor bills. It was optional and cost $3 a month.</li>
+      <li><b>Medicaid.</b> Health care for poor families, with the cost shared between Washington and the states.</li>
+     </ul>
+     <p class="vote"><b>The final vote:</b> House 307 to 116, Senate 70 to 24. <b>Signed</b> by Lyndon B. Johnson.</p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate"><img width="800" height="539" src="/storyhub/ush9/there-ought-to-be-a-law/assets/medicare-signing-1965.webp" alt="President Johnson signs a bill at a small table crowded with microphones. Harry Truman sits beside him, and Lady Bird Johnson, Bess Truman, Vice President Humphrey and several senators stand behind them." loading="lazy"><figcaption><b>Plate 12</b>Lyndon Johnson signs Medicare into law at the Truman Library in Independence, Missouri, July 30, 1965. Harry Truman sits at the right with Bess Truman behind him.<small>Harry S. Truman Library, National Archives, 66-63.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>Representative John Dingell Sr. of Detroit put his name on the first national health insurance bill in 1943 and offered it again every session until he died in 1955. His son John Dingell Jr. won the seat and did the same.</p>
+     <p>In 1965 the Speaker of the House handed the younger Dingell the gavel to preside on the day Medicare passed. He kept that gavel for the rest of his 59 years in Congress.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="docInst">
+   <div class="tag">Instrument · The bill that would not die</div>
+   <p class="how">Step through seven tries. Then turn the card over.</p>
+   <div class="cols" style="gap:22px">
+    <div>
+     <ol class="steps" id="steps"></ol>
+     <div class="keys" style="margin-top:14px"><button type="button" class="key" id="btnNext">Next try</button><button type="button" class="key" id="btnReset">Start over</button></div>
+    </div>
+    <div>
+     <div class="cardwrap" id="cardStage">
+      <button type="button" class="mcard" id="mcard" aria-pressed="false" aria-label="Medicare card, re-created for this lesson. Press to turn it over." disabled>
+       <span class="face front"><h3>Health Insurance</h3><small>Social Security Act · name of beneficiary</small><span class="nm" style="display:block">HARRY S. TRUMAN</span><small>is entitled to</small><span style="display:block;font-weight:700">HOSPITAL INSURANCE · 7-1-66<br>MEDICAL INSURANCE · 7-1-66</span><small style="margin-top:8px">Card no. 1. A re-creation for this lesson, not a copy of the real card.</small></span>
+       <span class="face back"><h3>What it paid in 1966</h3><ul><li>Up to 90 days in a hospital after the first $40</li><li>80 percent of doctor bills after the first $50 a year</li><li>Part B premium: $3 a month</li></ul><small style="margin-top:8px">Not covered: medicine from the drugstore, glasses, dental care, a long stay in a nursing home.</small></span>
+      </button>
+     </div>
+     <p class="readout" id="docOut" aria-live="polite"></p>
+    </div>
+   </div>
+   <p class="fxnote" id="docFx"></p>
+  </div>
+  <figure class="plate wide"><img width="1800" height="1178" src="/storyhub/ush9/there-ought-to-be-a-law/assets/medicare-tapes-1967.webp" alt="A large computer room. In the foreground a rack holds reels of magnetic tape, one labeled Medicare Phase 1, while workers move carts of tape between rows of machines." loading="lazy"><figcaption><b>Plate 13</b>Reels of computer tape labeled "Medicare Phase 1" at the Social Security offices in Baltimore, January 16, 1967. Nineteen million people signed up in the first year.<small>Thomas J. O'Halloran, U.S. News &amp; World Report. Library of Congress, LC-DIG-ppmsca-89329.</small></figcaption></figure>
+  <div class="verdict">
+   <div><h3>What it did</h3><ul><li>Nineteen million older Americans had hospital insurance on the first day, July 1, 1966.</li><li>Hospitals had to obey the Civil Rights Act to be paid. Within months more than a thousand Southern hospitals opened their wards to Black patients.</li><li>Poverty among Americans over 65 fell from 28.5 percent in 1966 to 14.6 percent in 1974.</li></ul></div>
+   <div><h3>Where it fell short</h3><ul><li>It covered the old and some of the poor. Truman's plan for everyone was never passed.</li><li>Costs rose far faster than anyone had told Congress they would.</li><li>It left out prescription drugs until 2006, and it still leaves out most dental care and long nursing home stays.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-doctor-1">8. It took 22 years and seven tries. Using the timeline, explain what changed between the failures and 1965. Was it the problem, the plan, or who held the votes?</label>
+   <textarea id="q-doctor-1" name="q-doctor-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="air" data-who="Biologist Rachel Carson, Senators Gaylord Nelson, Edmund Muskie and Philip Hart, President Richard Nixon, students at the University of Michigan, Detroit's automakers, and people living downwind and downstream." data-what="Pollution from the postwar boom, the first Earth Day, the creation of the Environmental Protection Agency and the Clean Air Act of 1970." data-when="1962 to December 31, 1970" data-where="Cleveland's Cuyahoga River, the Rouge River near Detroit, Lake Erie, Birmingham, Los Angeles, and Crisler Arena in Ann Arbor.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Problem 10</span><span>1970</span><span>The environment</span></div>
+  <div class="stampbox"><span class="stamp blue">Public Law 91-604 · Approved Dec. 31, 1970</span></div>
+  <h2>The river caught fire<span class="dot">.</span></h2>
+  <div class="cols">
+   <div class="prose">
+    <p>Everything the boom was built on made smoke: steel mills, coal power plants, leaded gasoline, and the tailpipes of all those cars on all those new highways. In 1948 a blanket of factory smog sat on Donora, Pennsylvania, for five days and killed twenty people. In 1962 biologist Rachel Carson's book <i>Silent Spring</i> showed that the bug spray DDT was killing birds and working its way into people.</p>
+    <p>On June 22, 1969, oil and trash floating on the Cuyahoga River in Cleveland caught fire. That October the Rouge River near Detroit burned too. Scientists said Lake Erie was dying.</p>
+    <p>There had been pollution laws for years, but they left the rules to each state, and no state wanted to be the one whose factories moved next door. On April 22, 1970, about twenty million Americans turned out for the first Earth Day. By the end of that year a Republican president and a Democratic Congress had created a national agency and given it the power to set one standard for the whole country.</p>
+    <div class="law">
+     <div class="tag">The law</div>
+     <h3>The Environmental Protection Agency and the Clean Air Act of 1970</h3>
+     <ul>
+      <li>The <b>E.P.A.</b> opened on December 2, 1970, to write and enforce pollution rules for the nation.</li>
+      <li>The act told the E.P.A. to set <b>air quality standards</b> that every state had to meet, and to write limits for factories and power plants.</li>
+      <li>New cars had to cut their main pollutants by <b>90 percent</b>, with a 1975 deadline that was later pushed back.</li>
+     </ul>
+     <p class="vote"><b>The vote:</b> Senate 73 to 0, House 374 to 1. <b>Signed</b> by Richard M. Nixon.</p>
+    </div>
+   </div>
+   <div class="side">
+    <figure class="plate"><img width="1800" height="1189" src="/storyhub/ush9/there-ought-to-be-a-law/assets/buffalo-lake-erie-1973.webp" alt="An aerial color photograph of a city waterfront. A wide plume of brown water spreads from a river mouth into the blue water of a lake, with a sharp line where the two meet." loading="lazy"><figcaption><b>Plate 14</b>Brown water from the Buffalo River spreads into Lake Erie, July 1973. The new agency hired photographers to record what the country looked like before the laws took hold.<small>George Burns, DOCUMERICA. Environmental Protection Agency, National Archives, 412-DA-7043.</small></figcaption></figure>
+    <div class="mich">
+     <div class="tag">Michigan</div>
+     <p>Earth Day had a dress rehearsal in Ann Arbor. From March 11 to 14, 1970, University of Michigan students ran a four-day teach-in with more than 125 events. Opening night overflowed Crisler Arena, and the crowd in the parking lot listened on loudspeakers. Organizers of the national Earth Day used it as their model.</p>
+     <p>In 1969 Michigan became the first state to ban most uses of DDT. Detroit's automakers, meanwhile, told Congress the 1975 deadline could not be met.</p>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="airInst">
+   <div class="tag">Instrument · Clear the air</div>
+   <p class="how">Birmingham, Alabama, photographed in 1972. Switch between the year the act passed and fifty years later.</p>
+   <div id="skyStage">
+    <figure class="plate" style="box-shadow:none"><div class="sky" id="sky"><img width="1800" height="1194" src="/storyhub/ush9/there-ought-to-be-a-law/assets/birmingham-smog-1972.webp" alt="A city skyline of office towers seen across treetops, pale and blurred behind a gray-brown haze" loading="lazy"><div class="haze" id="haze"></div></div><figcaption><b>Plate 15</b>The Birmingham skyline in smog, June 1972. The haze you can add and remove is an illustration; the photograph underneath is unchanged.<small>LeRoy Woodson, DOCUMERICA. Environmental Protection Agency, National Archives, 412-DA-2942.</small></figcaption></figure>
+   </div>
+   <div class="keys" role="group" aria-label="Year" style="margin-top:14px">
+    <button type="button" class="key" data-a="0" aria-pressed="true">1970</button>
+    <button type="button" class="key" data-a="1" aria-pressed="false">Fifty years later</button>
+   </div>
+   <div class="gauges" id="gauges">
+    <div><div class="g"><i></i></div><b>100%</b>Carbon monoxide from cars and trucks</div>
+    <div><div class="g"><i></i></div><b>100%</b>Soot and fine particles from cars and trucks</div>
+    <div><div class="g"><i></i></div><b>100%</b>Smog-forming fumes from cars and trucks</div>
+    <div><div class="g"><i></i></div><b>100%</b>Nitrogen oxides from cars and trucks</div>
+   </div>
+   <p class="readout" id="airOut" aria-live="polite"></p>
+   <p class="fxnote" id="airFx"></p>
+  </div>
+  <figure class="plate wide narrow"><img width="1800" height="1175" src="/storyhub/ush9/there-ought-to-be-a-law/assets/clean-air-signing-1970.webp" alt="President Nixon, seated at a table, signs a document while two men in dark suits stand behind him in front of a large framed painting" loading="lazy"><figcaption><b>Plate 16</b>Richard Nixon signs the Clean Air Act, December 31, 1970.<small>White House Photo Office. Richard Nixon Presidential Library, National Archives, 5421-11.</small></figcaption></figure>
+  <div class="verdict">
+   <div><h3>What it did</h3><ul><li>Since 1970 the six most common air pollutants have fallen by about 78 percent, while the economy more than tripled.</li><li>Lead came out of gasoline. DDT was banned nationwide in 1972.</li><li>It was copied. Congress passed the Clean Water Act in 1972, over Nixon's veto.</li></ul></div>
+   <div><h3>Where it fell short</h3><ul><li>Cleaner air cost money. Automakers and power companies fought the deadlines and won delays.</li><li>The dirtiest air did not go away evenly. Neighborhoods beside refineries and steel mills, like Southwest Detroit, still breathe more of it.</li><li>The 1970 law was written for smog and soot. It did not plan for the carbon dioxide that warms the climate.</li></ul></div>
+  </div>
+  <div class="q">
+   <label for="q-air-1">9. The Clean Air Act passed 73 to 0 and 374 to 1. Almost nothing passes Congress that way. Using the events of 1969 and 1970, explain why this one did, and name one group that paid a cost for it.</label>
+   <textarea id="q-air-1" name="q-air-1" rows="5"></textarea>
+  </div>
+ </div>
+</section>
+
+<section class="close" id="close" data-title="Your verdict" data-who="You, with ten laws and the evidence for each." data-what="A scorecard for the ten laws in this lesson and a final written judgment." data-when="1944 to 1970, judged from today" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Your verdict</span><span>Ten laws</span><span>One scorecard</span></div>
+  <h2>Did it work<span class="dot">?</span></h2>
+  <p style="max-width:46em">Look at what these ten have in common. Somebody named a problem loudly enough that Congress had to answer. The answer always helped someone. It usually left someone out, and it sometimes made a new problem for the next Congress. Three of them became law with a president against them. Stamp each one, then write your judgment.</p>
+  <div id="scoreStage"><div class="score" id="score"></div></div>
+  <p class="readout" id="scoreOut" aria-live="polite">No laws stamped yet.</p>
+  <p class="fxnote" id="scoreFx" style="color:#d9d0b6"></p>
+  <div class="q">
+   <label for="q-close-1">10. Choose the law you scored highest and the law you scored lowest. For each one, name the problem, say what the law did, and give the evidence behind your score. Then finish this sentence in your own words: "A law works when..."</label>
+   <textarea id="q-close-1" name="q-close-1" rows="8"></textarea>
+   <small>Two laws, evidence for each, and your own rule for judging a law.</small>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+
+<section class="termsec" id="terms" data-title="Key terms" data-who="The people in this lesson" data-what="Words you need for the ten problems" data-when="1944 to 1970" data-where="The United States">
+ <div class="wrap">
+  <h2>Key terms<span class="dot">.</span></h2>
+  <dl class="terms">
+   <div><dt>G.I. Bill</dt><dd>The 1944 law that paid for veterans' schooling and backed their loans for homes, farms and businesses.</dd></div>
+   <div><dt>Veto and override</dt><dd>A president can refuse to sign a bill. It becomes law anyway if two thirds of each house of Congress vote for it again.</dd></div>
+   <div><dt>Closed shop</dt><dd>A workplace where only union members can be hired. Taft-Hartley outlawed it.</dd></div>
+   <div><dt>Right-to-work law</dt><dd>A state law that bans contracts requiring workers to join or pay a union.</dd></div>
+   <div><dt>Loyalty program</dt><dd>Truman's 1947 order to investigate federal workers for ties to groups the government called subversive.</dd></div>
+   <div><dt>McCarthyism</dt><dd>Accusing people of disloyalty without proof, named for Senator Joseph McCarthy.</dd></div>
+   <div><dt>Twenty-second Amendment</dt><dd>The 1951 change to the Constitution that limits a president to two elected terms.</dd></div>
+   <div><dt>National origins quota</dt><dd>A yearly limit on immigrants from each country, based on where Americans' ancestors came from.</dd></div>
+   <div><dt>Interstate Highway System</dt><dd>The national network of limited-access highways begun in 1956.</dd></div>
+   <div><dt>Highway Trust Fund</dt><dd>The account, filled by gasoline taxes, that paid for the Interstates and could be spent only on roads.</dd></div>
+   <div><dt>National Defense Education Act</dt><dd>The 1958 law that sent federal money to schools and college students after Sputnik.</dd></div>
+   <div><dt>Fair Deal</dt><dd>Truman's 1949 program: higher minimum wage, housing, wider Social Security, health insurance and civil rights.</dd></div>
+   <div><dt>Minimum wage</dt><dd>The lowest hourly pay the law allows, set by Congress since 1938.</dd></div>
+   <div><dt>Poverty line</dt><dd>The income the government says a family needs for basic food, housing and clothing.</dd></div>
+   <div><dt>Medicare and Medicaid</dt><dd>The 1965 programs that pay for health care for Americans over 65 and for the poor.</dd></div>
+   <div><dt>Environmental Protection Agency</dt><dd>The federal agency created in 1970 to write and enforce pollution rules.</dd></div>
+  </dl>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Votes and dates: U.S. Senate, "Vetoes by President Harry S. Truman"; Social Security Administration, "Vote Tallies for Passage of Medicare in 1965"; Congressional Record; the texts of the acts at the National Archives.</li>
+   <li>G.I. Bill: National Archives, Milestone Documents, "Servicemen's Readjustment Act (1944)"; Ira Katznelson, <i>When Affirmative Action Was White</i> (2005), for the 1947 Mississippi loan survey.</li>
+   <li>Labor: National Labor Relations Board, "1947 Taft-Hartley Substantive Provisions"; Bureau of Labor Statistics, work stoppage figures for 1946; Nelson Lichtenstein, <i>The Most Dangerous Man in Detroit</i> (1995), on the Treaty of Detroit.</li>
+   <li>Loyalty and McCarthy: Executive Order 9835; Harry S. Truman, Veto of the Internal Security Bill, September 22, 1950; U.S. Senate Historical Office on the Wheeling speech, the Declaration of Conscience, the Army-McCarthy hearings and the censure; Bentley Historical Library, "The Red Scare Comes to U-M."</li>
+   <li>Twenty-second Amendment: National Constitution Center; Library of Congress, "Ratification of the Twenty-second Amendment."</li>
+   <li>Immigration: Harry S. Truman, Veto of Bill to Revise the Laws Relating to Immigration, Naturalization, and Nationality, June 25, 1952; U.S. Department of State, Office of the Historian, "The Immigration and Nationality Act of 1952."</li>
+   <li>Highways: Federal Highway Administration, "Dwight D. Eisenhower National System of Interstate and Defense Highways"; Michigan Department of Transportation, "Transportation National Firsts."</li>
+   <li>Education: U.S. Senate Historical Office, "Sputnik Spurs Passage of the National Defense Education Act."</li>
+   <li>Poverty: U.S. Census Bureau, Historical Poverty Tables, People, Tables 2 and 3; U.S. Department of Labor, "History of Federal Minimum Wage Rates."</li>
+   <li>Medicare: Social Security Administration, History of Medicare; NPR and KFF Health News, "John Dingell: The House's Link to Health-Care History" (2009).</li>
+   <li>Environment: Environmental Protection Agency, "Our Nation's Air" and "The Origins of EPA"; University of Michigan Heritage Project, "Earth Day Eve."</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Plates 1 to 3, 7 to 12 and 14 to 16: National Archives (Truman Library, Nixon Library, Records of the U.S. House of Representatives, General Records of the U.S. Government, Bureau of Public Roads, and the Environmental Protection Agency's DOCUMERICA project), unrestricted.</li>
+   <li>Plates 4, 5, 6 and 13: Library of Congress Prints and Photographs Division, U.S. News &amp; World Report Magazine Photograph Collection, no known restrictions on publication.</li>
+   <li>The Medicare card in the instrument is a re-creation made for this lesson.</li>
+  </ul>
+  <p>the desk · U.S. History 9 · Michigan standard 8.2.2, policy concerning domestic issues</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+<script>
+(function(){
+'use strict';
+var D=document,root=D.documentElement;root.classList.add('js');
+var reduce=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+function $(s,r){return (r||D).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function press(group,btn){$$('.key',group).forEach(function(b){if(b.hasAttribute('aria-pressed'))b.setAttribute('aria-pressed',String(b===btn))})}
+function clamp(v,a,b){return v<a?a:v>b?b:v}
+function ease(t){t=clamp(t,0,1);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function eout(t){t=clamp(t,0,1);return 1-Math.pow(1-t,3)}
+function rng(seed){var s=seed>>>0;return function(){s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function tween(ms,step,done){if(reduce){step(1);if(done)done();return}var t0=performance.now();(function f(now){var k=clamp((now-t0)/ms,0,1);step(k);if(k<1)requestAnimationFrame(f);else if(done)done()})(t0)}
+var FX={};
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+D.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- 01 · the lecture hall */
+var HALL=(function(){
+ var box=$('#hall'),out=$('#hallOut'),leg=$('#hallLegend'),seats=[],order=[],r=rng(1947),i;
+ for(i=0;i<100;i++){var s=D.createElement('i');box.appendChild(s);seats.push(s);order.push(i)}
+ for(i=99;i>0;i--){var j=Math.floor(r()*(i+1)),t=order[i];order[i]=order[j];order[j]=t}
+ var V=[
+  {n:[49,0,0],leg:'<span class="v">Veteran (49)</span><span>Not a veteran (51)</span>',txt:'In 1947, <b>49 of every 100</b> students admitted to an American college were veterans. Before the war, most of them could not have paid for it.'},
+  {n:[36,14,0],leg:'<span class="b">Went to college (14)</span><span class="v">Other school or job training (36)</span><span>Did not use it (50)</span>',txt:'Of every 100 veterans of the war, about <b>50</b> used the school benefit. About 14 of them went to college. The rest finished high school, learned a trade or trained on the job.'},
+  {n:[0,0,2],leg:'<span class="x">Black veterans (2 loans)</span><span>White veterans (3,227 loans)</span>',txt:'The 1947 Mississippi survey counted <b>3,229</b> loans. You would have to fill this hall 32 times to seat them all. In all 32 halls together, Black veterans would have these <b>two seats</b>.'}
+ ];
+ var A={view:0,cls:[],onchange:null};
+ function set(v){
+  A.view=v;var n=V[v].n,k;
+  for(k=0;k<100;k++){var c=k<n[0]?'v':k<n[0]+n[1]?'c':'';if(v===2)c=k>=98?'x':'';A.cls[v===2?k:order[k]]=c}
+  seats.forEach(function(s,k){s.className=A.cls[k]||''});
+  leg.innerHTML=V[v].leg;out.innerHTML=V[v].txt;
+  box.setAttribute('aria-label',leg.textContent);
+  if(A.onchange)A.onchange();
+ }
+ $$('#hallInst .key').forEach(function(b){b.addEventListener('click',function(){press($('#hallInst'),b);set(+b.getAttribute('data-v'))})});
+ var st=D.createElement('style');st.textContent='.hall i.c{background:var(--blue)}';D.head.appendChild(st);
+ set(0);return A;
+})();
+
+/* ---------------- 02 · the veto desk */
+var VETO=(function(){
+ var mark=$('#billMark'),over=$('#billOver'),out=$('#vetoOut'),bS=$('#btnSign'),bV=$('#btnVeto'),bC=$('#btnSend');
+ var A={choice:null,sent:false,prog:0,onchange:null,onstamp:null};
+ function bars(k){A.prog=k;var h=Math.round(331*eout(k)),s=Math.round(68*eout(k));
+  $('#barH').style.width=(h/414*100)+'%';$('#barS').style.width=(s/93*100)+'%';
+  $('#numH').textContent=h+' yes';$('#numS').textContent=s+' yes';if(A.onchange)A.onchange()}
+ function choose(c){
+  A.choice=c;A.sent=false;over.hidden=true;bars(0);
+  mark.hidden=false;mark.className='mark '+c;mark.textContent=c==='veto'?'VETO':'SIGNED';
+  bS.setAttribute('aria-pressed',String(c==='sign'));bV.setAttribute('aria-pressed',String(c==='veto'));bC.disabled=false;
+  out.innerHTML=c==='veto'?'You vetoed it, as Truman did. The bill goes back to Congress with your objections. It needs <b>two thirds</b> of each house to pass without you.':'You signed it. Truman did not. Press the last button to see what happened when his veto reached Congress.';
+  if(A.onstamp)A.onstamp(c);if(A.onchange)A.onchange();
+ }
+ bS.addEventListener('click',function(){choose('sign')});bV.addEventListener('click',function(){choose('veto')});
+ bC.addEventListener('click',function(){
+  if(A.sent)return;A.sent=true;bC.disabled=true;
+  out.textContent='Calling the roll...';
+  tween(2600,bars,function(){
+   over.hidden=false;if(A.onstamp)A.onstamp('over');
+   out.innerHTML='<b>House: 331 yes, 83 no.</b> It needed 276. <b>Senate: 68 yes, 25 no.</b> It needed 62. The bill became law on June 23, 1947, without a president\'s signature. Twenty Democratic senators voted against their own president.';
+   if(A.onchange)A.onchange();
+  });
+ });
+ return A;
+})();
+
+/* ---------------- 03 · the list */
+var LIST=(function(){
+ var S=[
+  {h:'Wheeling, West Virginia · February 9',n:'205',p:'names "made known to the Secretary of State as being members of the Communist Party."',o:'No reporter in the room saw what was on the paper. McCarthy never released a list.'},
+  {h:'Salt Lake City, Utah · February 10',n:'57',p:'"card-carrying Communists" in the State Department.',o:'One day later, the number was smaller by 148.'},
+  {h:'The Senate floor · February 20',n:'81',p:'cases, read aloud late into the night. Most came from a three-year-old file that the House had already reviewed.',o:'Senators asked him for names. He gave them case numbers.'},
+  {h:'The Tydings committee · July',n:'0',p:'proven. After four months of hearings, a Senate committee called the charges "a fraud and a hoax."',o:'McCarthy said the committee was soft on Communism. He kept making charges for four more years.'}
+ ];
+ var A={s:0,onchange:null};
+ function set(i){
+  var prev=A.s;A.s=i;$('#sheetHead').textContent=S[i].h;
+  $('#sheetN').innerHTML=(i>0?'<del>'+S[i-1].n+'</del>':'')+S[i].n;
+  $('#sheetP').textContent=S[i].p;$('#listOut').textContent=S[i].o;
+  if(A.onchange)A.onchange(prev);
+ }
+ $$('#roomStage .key').forEach(function(b){b.addEventListener('click',function(){press($('#roomStage'),b);set(+b.getAttribute('data-s'))})});
+ set(0);return A;
+})();
+
+/* ---------------- 04 · the two-term line */
+var RULER=(function(){
+ var P=[['Washington',7.8],['Jefferson',8],['Jackson',8],['Grant',8],['T. Roosevelt',7.5],['Wilson',8],['F. Roosevelt',12.1],['Truman',7.8],['Eisenhower',8]];
+ var box=$('#ruler'),btn=$('#btnCut'),out=$('#rulerOut'),A={cut:false,onchange:null,bar:null};
+ var st=D.createElement('style');st.textContent='.ruler .t{background-size:8% 100%}.ruler .t::after{content:"";position:absolute;left:64%;top:-4px;bottom:-4px;border-left:2px dashed var(--red)}.ruler .cap{font:700 .72rem/1.2 var(--type);color:var(--red);position:relative;height:1.3em}.ruler .cap b{position:absolute;left:64%;transform:translateX(-50%);white-space:nowrap}';D.head.appendChild(st);
+ var cap=D.createElement('div');cap.className='r';cap.innerHTML='<span></span><div class="cap"><b>8 years: two terms</b></div>';box.appendChild(cap);
+ P.forEach(function(p){var r=D.createElement('div');r.className='r';r.innerHTML='<span>'+p[0]+'</span><div class="t"><i'+(p[1]>10?' class="long"':'')+' style="width:'+(p[1]*8)+'%"></i><em>'+p[1].toFixed(1)+' years</em></div>';box.appendChild(r);if(p[1]>10)A.bar=r.querySelector('i')});
+ box.setAttribute('role','img');box.setAttribute('aria-label','Years in office. Washington 7.8, Jefferson 8, Jackson 8, Grant 8, Theodore Roosevelt 7.5, Wilson 8, Franklin Roosevelt 12.1, Truman 7.8, Eisenhower 8.');
+ btn.addEventListener('click',function(){
+  A.cut=!A.cut;btn.setAttribute('aria-pressed',String(A.cut));btn.textContent=A.cut?'Take it off again':'Apply the amendment';
+  A.bar.style.width=(A.cut?8:12.1)*8+'%';A.bar.parentNode.querySelector('em').textContent=A.cut?'8.0 years':'12.1 years';
+  out.innerHTML=A.cut?'With the amendment in force, Roosevelt could not have run in 1940. Someone else would have been president on the day Pearl Harbor was attacked. <b>Is that an argument for the amendment or against it?</b>':'Nine presidents who were elected twice or served close to eight years. Which bar does not fit?';
+  if(A.onchange)A.onchange();
+ });
+ return A;
+})();
+
+/* ---------------- 05 · the gate */
+var GATE=(function(){
+ var C=[['Great Britain',65361],['Germany',25814],['Ireland',17756],['Poland',6488],['Italy',5666],['Greece',308],['India',100],['Philippines',100]],TOTAL=158561;
+ var tb=$('#quota tbody'),open=$('#gateOpen'),A={i:0,share:C[0][1]/TOTAL,q:C[0][1],onchange:null};
+ function feet(sh){var f=sh*100;if(f>=1)return f.toFixed(f<10?1:0)+' feet';var inch=f*12;return (inch>=1?inch.toFixed(1):inch.toFixed(2))+' inches'}
+ function set(i){
+  A.i=i;A.q=C[i][1];A.share=C[i][1]/TOTAL;
+  $$('tr',tb).forEach(function(r,k){r.className=k===i?'on':'';r.querySelector('button').setAttribute('aria-pressed',String(k===i))});
+  open.style.width=Math.max(.5,A.share*100)+'%';$('#gateName').textContent=C[i][0];
+  var pc=A.share*100;
+  $('#gateOut').innerHTML='<b>'+C[i][0]+': '+fmt(C[i][1])+' visas a year</b>, '+(pc>=1?pc.toFixed(0):pc.toFixed(2))+' percent of the '+fmt(TOTAL)+' quota visas. If the whole quota were a gate 100 feet wide, this country\'s opening would be <b>'+feet(A.share)+'</b> across.'+(i===0||i===2?' Most years this quota was not even used up.':i>=4?' The waiting list was years long.':'');
+  if(A.onchange)A.onchange();
+ }
+ C.forEach(function(c,i){var r=D.createElement('tr');r.innerHTML='<td><button type="button" aria-pressed="false">'+c[0]+'</button></td><td>'+fmt(c[1])+'</td>';tb.appendChild(r);r.querySelector('button').addEventListener('click',function(){set(i)})});
+ set(0);return A;
+})();
+
+/* ---------------- 06 · who pays for a mile */
+var ROAD=(function(){
+ var A={r:50,onchange:null};
+ function set(r){
+  A.r=r;$('#fedBar').style.width=r+'%';
+  $('#fedTxt').textContent=r===50?'$500,000 from Washington, $500,000 from your state.':'$900,000 from Washington, $100,000 from your state.';
+  $('#buyTxt').textContent=r===50?'$2 of road':'$10 of road';
+  $('#roadOut').innerHTML=r===50?'Under the old rule a state had to find half the money itself. Poorer states built slowly, and the roads did not meet at the state line.':'Under the 1956 rule every state dollar brought back nine more, but only for Interstates. <b>What would your state legislature build?</b>';
+  if(A.onchange)A.onchange();
+ }
+ $$('#roadInst .key').forEach(function(b){b.addEventListener('click',function(){press($('#roadInst'),b);set(+b.getAttribute('data-r'))})});
+ set(50);return A;
+})();
+
+/* ---------------- 07 · the chalkboard */
+var BOARD=(function(){
+ var W=[['Too few families can pay for college.',0],['High school labs have no equipment, and few schools teach Russian.',1],['Colleges will not have enough professors for all these new students.',2],['Bright students go unnoticed and never apply.',3]];
+ var O=['Student loans','Money for labs and language classes','Graduate fellowships','Testing and guidance counselors'];
+ var box=$('#match'),out=$('#boardOut'),A={score:-1,onchange:null},rows=[];
+ [2,0,3,1].forEach(function(wi,n){
+  var w=W[wi],m=D.createElement('div');m.className='m';
+  var opts='<option value="">Choose a part of the law</option>'+O.map(function(o,k){return '<option value="'+k+'">'+o+'</option>'}).join('');
+  m.innerHTML='<p id="worry'+n+'">"'+w[0]+'"</p><div><select data-desk-skip aria-labelledby="worry'+n+'">'+opts+'</select><span class="res" aria-live="polite"></span></div>';
+  box.appendChild(m);rows.push({el:m,ans:w[1]});
+ });
+ $('#btnCheck').addEventListener('click',function(){
+  var ok=0,blank=0;
+  rows.forEach(function(r){var v=r.el.querySelector('select').value,s=r.el.querySelector('.res');
+   if(v===''){blank++;s.textContent='';s.className='res';return}
+   var good=+v===r.ans;if(good)ok++;s.textContent=good?' Correct.':' Not this one. Try again.';s.className='res '+(good?'ok':'no2')});
+  A.score=ok;
+  out.textContent=blank===4?'Choose a part of the law for each worry first.':ok===4?'Four of four. Notice that every part is about finding or training people. The law bought very few rockets.':ok+' of 4 so far. Fix the ones marked and check again.';
+  if(A.onchange)A.onchange();
+ });
+ return A;
+})();
+
+/* ---------------- 08 · below the line */
+var CHART=(function(){
+ var ALL=[22.4,22.2,21.9,21.0,19.5,19.0,17.3,14.7,14.2,12.8,12.1,12.6,12.5,11.9,11.1];
+ var OLD={1959:35.2,1966:28.5,1967:29.5,1968:25.0,1969:25.3,1970:24.6,1971:21.6,1972:18.6,1973:16.3};
+ var W=720,H=350,L=46,R=16,T=26,B=34,box=$('#chart'),out=$('#chartOut'),rg=$('#chartYear');
+ function X(y){return L+(y-1959)/14*(W-L-R)}function Y(v){return T+(1-v/40)*(H-T-B)}
+ var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart. The poverty rate for all Americans falls from 22.4 percent in 1959 to 11.1 percent in 1973. For people 65 and older it falls from 35.2 percent to 16.3 percent.">',v,y;
+ for(v=0;v<=40;v+=10)s+='<line class="gridl" x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'"/><text class="ax" x="'+(L-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v+'%</text>';
+ for(y=1959;y<=1973;y+=2)s+='<text class="ax" x="'+X(y)+'" y="'+(H-12)+'" text-anchor="middle">'+y+'</text>';
+ [[1964,'1964 · War on Poverty'],[1965.55,'1965 · Medicare']].forEach(function(f,i){s+='<g class="flag"><line x1="'+X(f[0])+'" x2="'+X(f[0])+'" y1="'+(T+i*16)+'" y2="'+(H-B)+'"/><text x="'+(X(f[0])+5)+'" y="'+(T+10+i*16)+'">'+f[1]+'</text></g>'});
+ s+='<path class="ln2" id="lnOld" d="M'+X(1959)+' '+Y(35.2)+' L'+[1966,1967,1968,1969,1970,1971,1972,1973].map(function(q){return X(q)+' '+Y(OLD[q])}).join(' L')+'"/>';
+ s+='<path class="ln" id="lnAll" d="M'+ALL.map(function(q,i){return X(1959+i)+' '+Y(q)}).join(' L')+'"/>';
+ s+='<circle class="pt2" id="ptOld" r="6" cx="-20" cy="-20"/><circle class="pt" id="ptAll" r="6" cx="-20" cy="-20"/></svg>';
+ box.innerHTML=s;
+ var A={year:1959,X:X,Y:Y,W:W,H:H,ALL:ALL,OLD:OLD,onchange:null};
+ function set(yr){
+  A.year=yr;var a=ALL[yr-1959],o=OLD[yr];
+  $('#ptAll').setAttribute('cx',X(yr));$('#ptAll').setAttribute('cy',Y(a));
+  $('#ptOld').setAttribute('cx',o?X(yr):-20);$('#ptOld').setAttribute('cy',o?Y(o):-20);
+  rg.setAttribute('aria-valuetext',yr+': '+a+' percent');
+  out.innerHTML='<b>'+yr+':</b> '+a.toFixed(1)+' percent of all Americans lived below the poverty line. Age 65 and older: '+(o?o.toFixed(1)+' percent.':'not counted that year.')+(yr===1973?' It would not be that low again for more than forty years.':'');
+  if(A.onchange)A.onchange();
+ }
+ rg.addEventListener('input',function(){set(+rg.value)});
+ set(1959);return A;
+})();
+
+/* ---------------- 09 · the bill that would not die */
+var DOC=(function(){
+ var S=[['1943','Representative John Dingell Sr. and two senators offer health insurance for everyone through Social Security.','No vote'],
+  ['1945','Truman asks Congress for national health insurance, the first president to do it.','No vote'],
+  ['1949','Truman wins the election and tries again. Doctors run the costliest campaign yet against a bill.','No vote'],
+  ['1957','A smaller plan: hospital insurance only for retired people on Social Security.','Stuck in committee'],
+  ['1960','Congress passes aid to states for the "medically needy" aged. Most states do little with it.','Passed, small'],
+  ['1962','Kennedy\'s Medicare bill reaches the Senate floor.','Lost, 52 to 48'],
+  ['1965','After the 1964 landslide, Medicare and Medicaid pass both houses.','Law']];
+ var ol=$('#steps'),card=$('#mcard'),out=$('#docOut'),A={i:0,flipped:false,onchange:null,onflip:null};
+ S.forEach(function(s,k){var li=D.createElement('li');if(k===4||k===6)li.className='pass';li.innerHTML='<b>'+s[0]+'</b><span>'+s[1]+'</span><em>'+s[2]+'</em>';ol.appendChild(li)});
+ function set(i){
+  A.i=i;$$('li',ol).forEach(function(li,k){li.classList.toggle('on',k<=i);if(k===i)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current')});
+  $('#btnNext').disabled=i>=6;card.disabled=i<6;
+  if(i<6){A.flipped=false;card.classList.remove('flip');card.setAttribute('aria-pressed','false')}
+  out.innerHTML=i<6?'Try '+(i+1)+' of 7. The card stays locked until a bill becomes law.':'<b>Law, July 30, 1965.</b> Press the card to turn it over and see what it paid.';
+  if(A.onchange)A.onchange();
+ }
+ $('#btnNext').addEventListener('click',function(){if(A.i<6)set(A.i+1)});
+ $('#btnReset').addEventListener('click',function(){set(0)});
+ card.addEventListener('click',function(){
+  var go=function(){A.flipped=!A.flipped;card.classList.toggle('flip',A.flipped);card.setAttribute('aria-pressed',String(A.flipped));if(A.onchange)A.onchange()};
+  if(A.onflip)A.onflip(go);else go();
+ });
+ set(0);return A;
+})();
+
+/* ---------------- 10 · clear the air */
+var AIR=(function(){
+ var G=[[20,'Under 20%'],[10,'Under 10%'],[15,'About 15%'],[50,'Under 50%']],A={a:0,k:0,onchange:null};
+ function set(a){
+  A.a=a;$('#sky').classList.toggle('clear',a===1);
+  $$('#gauges>div').forEach(function(d,i){d.querySelector('i').style.height=(a?G[i][0]:100)+'%';d.querySelector('b').textContent=a?G[i][1]:'100%'});
+  $('#airOut').innerHTML=a?'Fifty years on, a new car puts out a small fraction of what a 1970 car did, even though Americans drive more than four times as many miles. The bars show how much of each kind of 1970 exhaust is still going into the air.':'<b>1970.</b> Each bar is the amount of one pollutant coming from cars and trucks in the year the Clean Air Act passed. Call that 100 percent.';
+  if(A.onchange)A.onchange();
+ }
+ $$('#airInst .key').forEach(function(b){b.addEventListener('click',function(){press($('#airInst'),b);set(+b.getAttribute('data-a'))})});
+ set(0);return A;
+})();
+
+/* ---------------- your verdict */
+var SCORE=(function(){
+ var L=[['G.I. Bill, 1944','Veterans coming home'],['Taft-Hartley Act, 1947','The strike wave'],['Loyalty program and Internal Security Act','Fear of spies'],['22nd Amendment, 1951','Four terms'],['Immigration Act of 1952','Who gets in'],['Highway Act, 1956','Bad roads'],['Defense Education Act, 1958','Sputnik'],['Fair Deal laws, 1949 and 1950','Poverty'],['Medicare, 1965','Health care for the old'],['Clean Air Act, 1970','Pollution']];
+ var B=[['a','Worked'],['b','Partly'],['c','Backfired']],box=$('#score'),out=$('#scoreOut'),A={r:[],onstamp:null,onchange:null};
+ L.forEach(function(l,i){
+  var d=D.createElement('div');d.className='s';
+  d.innerHTML='<h3>'+l[0]+'</h3><small>'+l[1]+'</small><div class="keys" role="group" aria-label="Your stamp for '+l[0]+'">'+B.map(function(b){return '<button type="button" class="key" data-b="'+b[0]+'" aria-pressed="false">'+b[1]+'</button>'}).join('')+'</div><span class="r"></span>';
+  box.appendChild(d);
+  $$('.key',d).forEach(function(b){b.addEventListener('click',function(){
+   var k=b.getAttribute('data-b');A.r[i]=k;press(d,b);var r=d.querySelector('.r');r.className='r '+k;r.textContent=b.textContent;
+   var n={a:0,b:0,c:0},t=0;A.r.forEach(function(x){if(x){n[x]++;t++}});
+   out.textContent=t+' of 10 stamped: '+n.a+' worked, '+n.b+' partly, '+n.c+' backfired.'+(t===10?' Now defend your highest and lowest in question 10.':'');
+   if(A.onstamp)A.onstamp(i,r);if(A.onchange)A.onchange();
+  })});
+ });
+ return A;
+})();
+
+
+/* ================= HTML-in-canvas layer =================
+   Every effect below draws the page's own live HTML into a canvas and adds to it.
+   Without the feature (or with #flat in the address) none of this runs and the plain page stays. */
+var HIC=(function(){try{if(/[#&](flat|fallback)\b/.test(location.hash))return false;var p=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;return !!p&&typeof p.drawElementImage==='function'&&typeof HTMLCanvasElement.prototype.requestPaint==='function'}catch(e){return false}})();
+function off(w,h){var x=D.createElement('canvas');x.width=Math.max(1,w|0);x.height=Math.max(1,h|0);return x}
+function copyOf(c){var x=off(c.width,c.height);x.getContext('2d').drawImage(c,0,0);return x}
+function cut(c,r,d){var x=off(Math.round(r.w*d),Math.round(r.h*d));x.getContext('2d').drawImage(c,Math.round(r.x*d),Math.round(r.y*d),x.width,x.height,0,0,x.width,x.height);return x}
+function rectIn(e,h){var a=e.getBoundingClientRect(),b=h.getBoundingClientRect();return {x:a.left-b.left,y:a.top-b.top,w:a.width,h:a.height}}
+function dev(S){S.ctx.setTransform(1,0,0,1,0,0)}
+function css(S){S.ctx.setTransform(S.dpr,0,0,S.dpr,0,0)}
+/* A last full draw at 0,0 with zero alpha leaves no ghost but keeps clicks, focus and the keyboard mapped to where things are shown. */
+function hit(S){var ctx=S.ctx;css(S);ctx.shadowBlur=0;ctx.globalCompositeOperation='source-over';ctx.globalAlpha=0;ctx.drawElementImage(S.el,0,0,S.W,S.H);ctx.globalAlpha=1}
+function hic(el,o){
+ if(!HIC||!el)return null;
+ var home=el.parentNode,c=D.createElement('canvas'),ctx=null;
+ c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');c.className='hic'+(o.cls?' '+o.cls:'');
+ try{ctx=c.getContext('2d')}catch(e){}
+ if(!ctx)return null;
+ var cs=getComputedStyle(el),mg=[cs.marginTop,cs.marginRight,cs.marginBottom,cs.marginLeft].join(' ');
+ el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);c.style.margin=mg;el.style.margin='0';if(cs.maxWidth&&cs.maxWidth!=='none'){c.style.maxWidth=cs.maxWidth;el.style.maxWidth='none'}
+ var S={c:c,ctx:ctx,el:el,W:0,H:0,dpr:1,t:0,dt:0,changed:true,busy:false,dead:false,visible:true,kick:kick,undo:undo,paints:0,seen:false};
+ var t0=performance.now(),last=t0,armed=false,errs=0,rq=0;
+ function layout(){
+  rq=0;if(S.dead)return;
+  var w=Math.max(1,Math.round(c.getBoundingClientRect().width||home.clientWidth));
+  if(w!==S.W)el.style.width=w+'px';
+  var h=Math.max(1,el.offsetHeight),d=Math.min(o.maxDpr||2,window.devicePixelRatio||1);
+  if(w!==S.W||h!==S.H||d!==S.dpr){S.W=w;S.H=h;S.dpr=d;c.style.height=h+'px';c.width=Math.round(w*d);c.height=Math.round(h*d);S.changed=true;S.sized=(S.sized||0)+1}
+  kick();
+ }
+ function later(){if(!rq)rq=requestAnimationFrame(layout)}
+ function kick(){if(!S.dead&&S.visible)try{c.requestPaint()}catch(e){}}
+ c.addEventListener('paint',function(ev){
+  if(S.dead)return;
+  var now=performance.now();S.dt=Math.min(.1,(now-last)/1000);last=now;S.t=(now-t0)/1000;
+  if(!ev.changedElements||ev.changedElements.length)S.changed=true;
+  try{
+   ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.shadowBlur=0;ctx.clearRect(0,0,c.width,c.height);
+   ctx.setTransform(S.dpr,0,0,S.dpr,0,0);
+   o.draw(S);hit(S);S.changed=false;S.paints++;errs=0;
+  }catch(e){
+   if(++errs>3){undo(e);return}
+   try{ctx.setTransform(S.dpr,0,0,S.dpr,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.drawElementImage(el,0,0,S.W,S.H)}catch(e2){}
+   S.changed=true;kick();return;
+  }
+  if(S.busy&&S.visible)kick();
+ });
+ function undo(why){
+  if(S.dead)return;S.dead=true;
+  try{console.info('[there-ought-to-be-a-law] plain version:',String(why&&why.message||why))}catch(e){}
+  el.style.width='';el.style.margin='';el.style.maxWidth='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(o.off)o.off(S);
+ }
+ function arm(){if(armed)return;armed=true;setTimeout(function(){if(!S.paints)undo('no paint event')},3500)}
+ if('IntersectionObserver' in window){
+  new IntersectionObserver(function(es){S.visible=es[es.length-1].isIntersecting;if(S.visible){arm();kick()}},{rootMargin:'80px 0px'}).observe(c);
+  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!S.seen){S.seen=true;if(o.seen)o.seen(S);kick()}})},{threshold:o.seeAt||.35}).observe(c);
+ }else{arm();S.seen=true}
+ if('ResizeObserver' in window){var ro=new ResizeObserver(later);ro.observe(c);ro.observe(el)}
+ addEventListener('resize',later);
+ if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){S.changed=true;S.fontsAt=S.t;later()});
+ layout();
+ return S;
+}
+function T(){return performance.now()/1000}
+function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.quadraticCurveTo(x+w,y,x+w,y+r);ctx.lineTo(x+w,y+h-r);ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);ctx.lineTo(x+r,y+h);ctx.quadraticCurveTo(x,y+h,x,y+h-r);ctx.lineTo(x,y+r);ctx.quadraticCurveTo(x,y,x+r,y);ctx.closePath()}
+function track(S,p){function mv(e){var b=S.c.getBoundingClientRect();p.x=e.clientX-b.left;p.y=e.clientY-b.top;p.on=true;S.kick()}S.c.addEventListener('pointermove',mv);S.c.addEventListener('pointerdown',mv);S.c.addEventListener('pointerleave',function(){p.on=false;S.kick()})}
+function say(id,txt){var n=$(id);if(n)n.textContent=txt}
+/* A rubber stamp coming down: the head drops for the first part of k, then lifts and leaves a ring and flecks of ink. */
+function slam(ctx,r,k,col,seed){
+ var cx=r.x+r.w/2,cy=r.y+r.h/2,q,i;
+ if(k<.22){q=k/.22;var s=1.9-.9*q*q;ctx.save();ctx.globalAlpha=.3+.6*q;ctx.fillStyle='#1d1b17';ctx.translate(cx,cy);ctx.scale(s,s);rr(ctx,-r.w/2-5,-r.h/2-5,r.w+10,r.h+10,5);ctx.fill();ctx.restore();return}
+ q=(k-.22)/.78;var R=rng(seed*131+7),e=eout(q);
+ ctx.save();ctx.globalAlpha=(1-q)*.5;ctx.strokeStyle=col;ctx.lineWidth=3*(1-q)+.5;ctx.strokeRect(r.x-5-18*e,r.y-5-10*e,r.w+10+36*e,r.h+10+20*e);
+ ctx.fillStyle=col;
+ for(i=0;i<26;i++){var a=R()*6.283,d=(6+R()*34)*e;ctx.globalAlpha=(1-q)*(.3+R()*.5);ctx.beginPath();ctx.arc(cx+Math.cos(a)*(r.w/2+d),cy+Math.sin(a)*(r.h/2+d*.6),.8+R()*1.8,0,6.2832);ctx.fill()}
+ ctx.restore();
+}
+
+if(HIC){
+root.classList.add('hic-on');
+
+/* ---- the desk: lamp light, dust, and the docket dealt onto the blotter */
+FX.hero=(function(){
+ var el=$('#heroCopy'),dock=$('#docket');if(!el||!dock)return null;
+ var slips=$$('a',dock),P={on:false,x:0,y:0},L={x:-1,y:0},t0=-1,dust=[],R=rng(44),i;
+ for(i=0;i<46;i++)dust.push([R(),R(),R()*6.283,.4+R()*1.2,.2+R()*.8]);
+ var S=hic(el,{seeAt:.05,draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=T();
+  if(t0<0&&S.seen&&S.c.getBoundingClientRect().top+dock.offsetTop<innerHeight*.86)t0=t;
+  var q=reduce?99:(t0<0?0:t-t0),dur=.95+slips.length*.09,dealing=q<dur;
+  var tx=P.on?P.x:W*.74+(reduce?0:Math.sin(t*.23)*W*.05),ty=P.on?P.y:H*.16+(reduce?0:Math.cos(t*.19)*H*.03);
+  if(L.x<0||reduce){L.x=tx;L.y=ty}else{L.x+=(tx-L.x)*Math.min(1,S.dt*5);L.y+=(ty-L.y)*Math.min(1,S.dt*5)}
+  if(!dealing)ctx.drawElementImage(el,0,0,W,H);
+  else{
+   var dr=rectIn(dock,el),top=Math.max(1,dr.y-4),bot=dr.y+dr.h+4,rs=slips.map(function(a){return rectIn(a,el)});
+   ctx.drawElementImage(el,0,0,W,top,0,0,W,top);
+   if(H-bot>1)ctx.drawElementImage(el,0,bot,W,H-bot,0,bot,W,H-bot);
+   slips.forEach(function(a,n){
+    var r=rs[n],k=eout((q-.3-n*.09)/.62);if(k<=0)return;
+    var sx=W+60,sy=-120,x=sx+(r.x-sx)*k,y=sy+(r.y-sy)*k-Math.sin(k*3.1416)*46,rot=(1-k)*(.5+(n%3)*.22);
+    ctx.save();ctx.translate(x+r.w/2,y+r.h/2);ctx.rotate(rot);
+    ctx.shadowColor='rgba(0,0,0,'+(.35+.25*(1-k))+')';ctx.shadowBlur=(14+22*(1-k))*S.dpr;ctx.shadowOffsetY=(6+16*(1-k))*S.dpr;
+    ctx.fillStyle='#fbf8ee';ctx.fillRect(-r.w/2,-r.h/2,r.w,r.h);ctx.shadowColor='transparent';ctx.shadowBlur=0;ctx.shadowOffsetY=0;
+    ctx.drawElementImage(el,r.x,r.y,r.w,r.h,-r.w/2,-r.h/2,r.w,r.h);ctx.restore();
+   });
+  }
+  var far=Math.max(W,H)*.95,g=ctx.createRadialGradient(L.x,L.y,0,L.x,L.y,far);
+  g.addColorStop(0,'rgba(6,14,11,0)');g.addColorStop(.3,'rgba(6,14,11,.1)');g.addColorStop(1,'rgba(6,14,11,.36)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='lighter';
+  var near=Math.max(190,W*.36);g=ctx.createRadialGradient(L.x,L.y,0,L.x,L.y,near);
+  g.addColorStop(0,'rgba(255,214,140,.2)');g.addColorStop(.5,'rgba(255,200,120,.07)');g.addColorStop(1,'rgba(255,200,120,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  if(!reduce)for(i=0;i<dust.length;i++){
+   var d=dust[i],x=d[0]*W+Math.sin(t*d[4]+d[2])*22,y=((d[1]+t*.011*d[3])%1)*H,dd=Math.sqrt((x-L.x)*(x-L.x)+(y-L.y)*(y-L.y)),a=clamp(1-dd/(near*1.15),0,1);
+   if(a<=.02)continue;ctx.fillStyle='rgba(255,232,180,'+(a*.5).toFixed(3)+')';ctx.beginPath();ctx.arc(x,y,d[3]*.9,0,6.2832);ctx.fill();
+  }
+  ctx.globalCompositeOperation='source-over';
+  S.busy=!reduce;
+ }});
+ if(S){track(S,P);say('#heroFx',reduce?'The desk is lit by one lamp. Every slip on the blotter is a link to one of the ten problems.':'The desk lamp follows your pointer. Every slip on the blotter is a link to one of the ten problems.')}
+ return S;
+})();
+
+/* ---- every law's stamp comes down as it scrolls into view, and keeps a worn, inked look */
+FX.stamps=reduce?[]:$$('.stampbox').map(function(box,n){
+ var st=$('.stamp',box);if(!st)return null;box.style.position='relative';
+ var t0=-1,col=null;
+ return hic(box,{seeAt:.85,seen:function(){if(t0<0)t0=T()},draw:function(S){
+  var ctx=S.ctx,t=T();if(t0<0){S.busy=false;return}
+  var k=(t-t0)/.8,r={x:st.offsetLeft,y:st.offsetTop,w:st.offsetWidth,h:st.offsetHeight};
+  col=col||getComputedStyle(st).color;
+  if(k<.22){slam(ctx,r,k,col,n+11);S.busy=true;return}
+  ctx.drawElementImage(box,0,0,S.W,S.H);
+  var R=rng(n*97+5),i;ctx.globalCompositeOperation='destination-out';
+  for(i=0;i<120;i++){ctx.globalAlpha=.35+R()*.5;ctx.beginPath();ctx.arc(r.x-4+R()*(r.w+8),r.y-4+R()*(r.h+8),.4+R()*1.3,0,6.2832);ctx.fill()}
+  ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+  if(k<1){slam(ctx,r,k,col,n+11);S.busy=true}else S.busy=false;
+ }});
+});
+
+/* ---- plates: photographs arrive line by line like a wirephoto, documents unfold in thirds */
+FX.plates=reduce?[]:$$('figure.plate').filter(function(f){return !f.closest('#skyStage')}).map(function(fig){
+ var img=$('img',fig);if(!img)return null;
+ var doc=fig.classList.contains('doc'),t0=-1,S;
+ img.addEventListener('load',function(){if(S)S.kick()});
+ S=hic(fig,{seeAt:doc?.15:.3,seen:function(){if(t0<0)t0=-2},draw:function(S){
+  var ctx=S.ctx,r=rectIn(img,fig),p=r.h/3,i,yy;
+  function creases(){for(i=1;i<3;i++){ctx.fillStyle='rgba(29,27,23,.13)';ctx.fillRect(r.x,r.y+p*i,r.w,1);ctx.fillStyle='rgba(255,255,255,.35)';ctx.fillRect(r.x,r.y+p*i+1,r.w,1)}}
+  ctx.drawElementImage(fig,0,0,S.W,S.H);
+  if(!(img.complete&&img.naturalWidth)){ctx.fillStyle='#ece5d4';ctx.fillRect(r.x,r.y,r.w,r.h);if(S.visible&&img.loading==='lazy')img.loading='eager';S.busy=false;return}
+  if(t0===-2)t0=T();
+  var q=t0<0?0:(T()-t0)/(doc?1.5:1.8);
+  if(q>=1){if(doc)creases();S.busy=false;return}
+  if(doc){
+   var k1=ease(q*2),k2=ease(q*2-1),h1=p*k1,h2=p*k2;
+   ctx.fillStyle='#fbf8ee';ctx.fillRect(r.x-1,r.y+p,r.w+2,r.h-p+1);
+   if(h1>.5){ctx.drawElementImage(fig,r.x,r.y+p,r.w,p,r.x,r.y+p,r.w,h1);ctx.fillStyle='rgba(29,27,23,'+(.42*(1-k1)).toFixed(3)+')';ctx.fillRect(r.x,r.y+p,r.w,h1)}
+   if(h2>.5){ctx.drawElementImage(fig,r.x,r.y+2*p,r.w,p,r.x,r.y+p+h1,r.w,h2);ctx.fillStyle='rgba(29,27,23,'+(.42*(1-k2)).toFixed(3)+')';ctx.fillRect(r.x,r.y+p+h1,r.w,h2)}
+   var e=r.y+p+h1+h2,g=ctx.createLinearGradient(0,e,0,e+16);g.addColorStop(0,'rgba(29,27,23,.28)');g.addColorStop(1,'rgba(29,27,23,0)');ctx.fillStyle=g;ctx.fillRect(r.x,e,r.w,Math.min(16,r.y+r.h-e));
+   ctx.fillStyle='rgba(29,27,23,.13)';ctx.fillRect(r.x,r.y+p,r.w,1);
+  }else{
+   var y=r.y+r.h*clamp(q,0,1);
+   ctx.fillStyle='#ece5d4';ctx.fillRect(r.x,y,r.w,r.y+r.h-y);
+   ctx.fillStyle='rgba(29,27,23,.05)';for(yy=Math.ceil(y/6)*6;yy<r.y+r.h;yy+=6)ctx.fillRect(r.x,yy,r.w,1);
+   for(i=0;i<24;i++){yy=y-i*3;if(yy<r.y)break;ctx.fillStyle='rgba(20,18,14,'+(.36*(1-i/24)).toFixed(3)+')';ctx.fillRect(r.x,yy,r.w,1)}
+   ctx.fillStyle='#a0281d';ctx.fillRect(r.x,y-1,r.w,2);
+   if(t0>=0){ctx.fillStyle='#d9a441';ctx.fillRect(r.x+r.w*((T()*1.9)%1)-6,y-4,12,8)}
+  }
+  S.busy=t0>=0;
+ }});
+ if(S&&'IntersectionObserver' in window)new IntersectionObserver(function(es){if(es[0].isIntersecting&&img.loading==='lazy')img.loading='eager'},{rootMargin:'700px 0px'}).observe(S.c);
+ return S;
+});
+
+/* ---- 01: the hundred seats set out as a lecture hall, seen from the lectern */
+FX.hall=(function(){
+ var el=$('#hall');if(!el)return null;
+ var seats=$$('i',el),prev=HALL.cls.slice(),pop=[],rects=null,i;for(i=0;i<100;i++)pop.push(-9);
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=T(),busy=false,r,c;
+  if(!rects||S.changed)rects=seats.map(function(s){return rectIn(s,el)});
+  var cw=rects[0].w,pitch=rects[1].x-rects[0].x,N=1,g=ctx.createLinearGradient(0,0,0,H);
+  while(N<100&&Math.abs(rects[N].y-rects[0].y)<1)N++;
+  var RW=Math.ceil(100/N),hf=N/2;
+  g.addColorStop(0,'#cfc4a6');g.addColorStop(.5,'#e4dcc6');g.addColorStop(1,'#efe8d6');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle='rgba(29,27,23,.3)';ctx.lineWidth=1;ctx.strokeRect(.5,.5,W-1,H-1);
+  var y0=H*.1,y1=H-12-cw*1.02;
+  function row(r){var f=r/(RW-1),sc=(RW>5?.7:.58)+(RW>5?.3:.42)*f,bow=cw*.5*sc;return {sc:sc,y:y0+(y1-bow-y0)*f,bow:bow}}
+  for(r=0;r<RW;r++){
+   var q=row(r),hw=pitch*hf*q.sc+cw*.3,yy=q.y+cw*q.sc+3*q.sc;
+   ctx.beginPath();ctx.moveTo(W/2-hw,yy+q.bow);ctx.quadraticCurveTo(W/2,yy-q.bow,W/2+hw,yy+q.bow);
+   ctx.lineTo(W/2+hw,yy+q.bow+7*q.sc);ctx.quadraticCurveTo(W/2,yy-q.bow+7*q.sc,W/2-hw,yy+q.bow+7*q.sc);ctx.closePath();
+   ctx.fillStyle='rgba(74,54,24,'+(.22+.24*r/RW).toFixed(3)+')';ctx.fill();
+   for(c=0;c<N;c++){
+    i=r*N+c;if(i>99)break;var u=(c-(N-1)/2)/hf,s=rects[i],sc=q.sc,k=(t-pop[i])/.5,lift=0;
+    if(k>0&&k<1){var b=Math.sin(k*3.1416);sc*=1+.4*b;lift=7*b*q.sc;busy=true}else if(k<=0&&pop[i]>0)busy=true;
+    var x=W/2+u*pitch*hf*q.sc,y=q.y+u*u*q.bow*2-q.bow-lift,w=cw*sc;
+    ctx.fillStyle='rgba(29,27,23,.16)';ctx.beginPath();ctx.ellipse(x,q.y+u*u*q.bow*2-q.bow+cw*q.sc,w*.46,w*.14,0,0,6.2832);ctx.fill();
+    ctx.drawElementImage(el,s.x,s.y,s.w,s.h,x-w/2,y+cw*q.sc-w,w,w);
+   }
+  }
+  S.busy=busy&&!reduce;
+ }});
+ if(S){
+  HALL.onchange=function(){var n=T();for(var i=0;i<100;i++){if(HALL.cls[i]!==prev[i]&&!reduce){var r=(i/20)|0,c=i%20;pop[i]=n+(4-r)*.05+Math.abs(c-9.5)*.018}prev[i]=HALL.cls[i]}S.changed=true;S.busy=!reduce;S.kick()};
+  say('#hallFx','The same hundred seats, set out as a lecture hall seen from the front of the room.');
+ }
+ return S;
+})();
+
+/* ---- 02: the stamp lands on the bill, and the roll call is tallied in fives */
+FX.veto=(function(){
+ var el=$('#bill'),mark=$('#billMark'),over=$('#billOver'),st=null;if(!el)return null;
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,k=st?(T()-st.t)/.8:2;
+  if(k<1&&!reduce){
+   var m=st.c==='over'?over:mark,r={x:m.offsetLeft,y:m.offsetTop,w:m.offsetWidth,h:m.offsetHeight};
+   var sh=k>.22?(1-k)*(1-k)*6:0;
+   ctx.drawElementImage(el,Math.sin(k*70)*sh,Math.cos(k*55)*sh,W,H);
+   slam(ctx,r,k,getComputedStyle(m).color,st.c==='over'?3:st.c==='veto'?2:1);
+   S.busy=true;
+  }else{ctx.drawElementImage(el,0,0,W,H);S.busy=false}
+ }});
+ if(S)VETO.onstamp=function(c){st={c:c,t:T()};S.busy=true;S.kick()};
+ var tl=$('#tally'),bars=tl?$$('.bar',tl):[],cross=[-9,-9],was=[false,false];
+ var S2=tl?hic(tl,{draw:function(S){
+  var ctx=S.ctx,t=T(),busy=false;ctx.drawElementImage(tl,0,0,S.W,S.H);
+  bars.forEach(function(b,n){
+   var f=rectIn($('i',b),tl),u=rectIn($('u',b),tl),x,j=0;
+   if(f.w>3){ctx.save();ctx.beginPath();ctx.rect(f.x,f.y,f.w,f.h);ctx.clip();ctx.strokeStyle='rgba(255,253,245,.6)';ctx.lineWidth=1.4;ctx.beginPath();
+    for(x=f.x+6;x<f.x+f.w+30;x+=6,j++){if(j%5===4){ctx.moveTo(x-27,f.y+f.h-6);ctx.lineTo(x-1,f.y+6);x+=4}else{ctx.moveTo(x,f.y+6);ctx.lineTo(x,f.y+f.h-6)}}
+    ctx.stroke();ctx.restore()}
+   var past=f.w>3&&f.x+f.w>=u.x;if(past&&!was[n])cross[n]=t;was[n]=past;
+   var k=(t-cross[n])/.7;
+   if(k>=0&&k<1&&!reduce){busy=true;ctx.save();ctx.strokeStyle='#d9a441';ctx.lineWidth=2;ctx.globalAlpha=1-k;ctx.beginPath();
+    for(j=0;j<10;j++){var a=j/10*6.2832,r0=6+18*eout(k),r1=r0+9*(1-k);ctx.moveTo(u.x+1+Math.cos(a)*r0,f.y+f.h/2+Math.sin(a)*r0);ctx.lineTo(u.x+1+Math.cos(a)*r1,f.y+f.h/2+Math.sin(a)*r1)}
+    ctx.stroke();ctx.restore()}
+  });
+  S.busy=busy;
+ }}):null;
+ if(S2)VETO.onchange=function(){S2.kick()};
+ if(S)say('#vetoFx','Your stamp lands on the bill, and the roll call is tallied in fives until it crosses the two-thirds line.');
+ return S;
+})();
+
+/* ---- 03: the hearing room: one hanging lamp over the sheet, film grain, and flashbulbs at every new number */
+FX.room=(function(){
+ var el=$('#roomStage'),sheet=$('#sheet');if(!el||!sheet)return null;
+ var P={on:false,x:0,y:0},fl=-9,grain=off(160,160),gp=null,R=rng(7),i,gc=grain.getContext('2d');
+ for(i=0;i<2600;i++){gc.fillStyle='rgba(255,255,255,'+(R()*.5).toFixed(3)+')';gc.fillRect(R()*160,R()*160,1,1)}
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=T();
+  ctx.drawElementImage(el,0,0,W,H);
+  var cx=sheet.offsetLeft+sheet.offsetWidth/2,cy=sheet.offsetTop+sheet.offsetHeight/2,sw=reduce?0:Math.sin(t*.9)*W*.028;
+  var lx=cx+sw+(P.on?(P.x-cx)*.22:0),ly=cy+(P.on?(P.y-cy)*.18:0),R0=Math.max(sheet.offsetWidth*.6,150);
+  ctx.globalCompositeOperation='multiply';
+  var g=ctx.createRadialGradient(lx,ly,R0*.5,lx,ly,R0*2);g.addColorStop(0,'#ffffff');g.addColorStop(1,'#96938c');
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='lighter';
+  var topx=cx+sw*.3;g=ctx.createLinearGradient(0,0,0,cy);g.addColorStop(0,'rgba(255,226,160,.13)');g.addColorStop(1,'rgba(255,226,160,0)');
+  ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(topx-16,0);ctx.lineTo(topx+16,0);ctx.lineTo(lx+R0*.8,cy);ctx.lineTo(lx-R0*.8,cy);ctx.closePath();ctx.fill();
+  ctx.globalCompositeOperation='source-over';
+  ctx.fillStyle='#070b0a';ctx.beginPath();ctx.moveTo(topx-30,0);ctx.lineTo(topx+30,0);ctx.lineTo(topx+17,10);ctx.lineTo(topx-17,10);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#d9a441';ctx.fillRect(topx-17,10,34,2);
+  if(!reduce){
+   if(!gp)gp=ctx.createPattern(grain,'repeat');
+   ctx.save();ctx.globalAlpha=.07;ctx.translate(-((t*977)%160),-((t*613)%160));ctx.fillStyle=gp;ctx.fillRect(0,0,W+160,H+160);ctx.restore();
+   var k=(t-fl)/.55;if(k>=0&&k<1){ctx.globalCompositeOperation='lighter';ctx.fillStyle='rgba(255,250,235,'+(Math.pow(1-k,2.4)*.6).toFixed(3)+')';ctx.fillRect(0,0,W,H);ctx.globalCompositeOperation='source-over'}
+  }
+  S.busy=!reduce;
+ }});
+ if(S){track(S,P);LIST.onchange=function(prev){if(prev!==LIST.s)fl=T();S.kick()};
+  say('#listFx',reduce?'One lamp hangs over the sheet of paper, the way it would in a hearing room.':'One lamp swings over the sheet of paper. Each new date sets off the photographers\' flashbulbs.')}
+ return S;
+})();
+
+/* ---- 04: a paper cutter takes the extra years off the long bar */
+FX.ruler=(function(){
+ var el=$('#ruler'),bar=RULER.bar;if(!el||!bar)return null;
+ var tr=bar.parentNode,a=null;
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx;ctx.drawElementImage(el,0,0,S.W,S.H);
+  if(a){
+   var k=(T()-a.t)/1.3,r=rectIn(tr,el),x0=r.x+r.w*.64,w=r.w*(.968-.64);
+   if(k>=1){a=null;S.busy=false}
+   else if(a.cut){
+    var kb=clamp(k/.18,0,1),kf=clamp((k-.18)/.82,0,1);
+    ctx.save();ctx.translate(x0+w/2+kf*kf*46,r.y+r.h/2+kf*kf*(S.H-r.y+40));ctx.rotate(kf*1.15);ctx.fillStyle='#a0281d';ctx.fillRect(-w/2,-r.h/2,w,r.h);
+    ctx.fillStyle='rgba(255,255,255,.18)';ctx.fillRect(-w/2,-r.h/2,w,3);ctx.restore();
+    if(k<.5){var by=S.H*eout(kb);ctx.globalAlpha=1-clamp((k-.25)/.25,0,1);ctx.fillStyle='#e6e6df';ctx.fillRect(x0-2,0,3,by);ctx.fillStyle='rgba(29,27,23,.55)';ctx.fillRect(x0+1,0,1,by);ctx.globalAlpha=1}
+   }else{ctx.fillStyle='rgba(255,253,245,'+(.7*(1-k)*(1-k)).toFixed(3)+')';ctx.fillRect(x0,r.y,w*eout(k*2),r.h)}
+  }
+ }});
+ if(S){RULER.onchange=function(){if(!reduce){a={t:T(),cut:RULER.cut};S.busy=true}S.kick()};say('#rulerFx',reduce?'':'Apply the amendment and a paper cutter takes the extra years off the long bar.')}
+ return S;
+})();
+
+/* ---- 05: the gate in a wall, and a line that moves only as fast as the quota allows */
+FX.gate=(function(){
+ var el=$('#gatebox'),op=$('#gateOpen');if(!el||!op)return null;
+ var ppl=[],R=rng(52),tok=0,wv=-1,i,brick=off(52,24),bc=brick.getContext('2d'),bp=null,cols=['#e8dfc8','#d9a441','#c9c2ae','#f0cf8a','#b9c7c0'];
+ bc.fillStyle='#4a2f22';bc.fillRect(0,0,52,24);bc.fillStyle='#6d4533';bc.fillRect(1,1,24,10);bc.fillRect(27,1,24,10);bc.fillRect(-12,13,24,10);bc.fillRect(14,13,24,10);bc.fillRect(40,13,24,10);
+ bc.fillStyle='rgba(255,255,255,.07)';bc.fillRect(1,1,24,2);bc.fillRect(27,1,24,2);bc.fillRect(14,13,24,2);
+ for(i=0;i<44;i++)ppl.push({s:i%2?1:-1,p:4+((i/2)|0)*9+R()*3,v:.6+R()*.4,h:.82+R()*.36,in:-1,c:cols[(R()*cols.length)|0],ph:R()*6.283});
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=T(),o=rectIn(op,el),dt=reduce?0:S.dt;
+  ctx.drawElementImage(el,0,0,W,H);
+  if(wv<0||reduce)wv=o.w;else{wv+=(o.w-wv)*Math.min(1,dt*5);if(Math.abs(o.w-wv)<.3)wv=o.w}
+  var cx=o.x+o.w/2,top=o.y,bot=o.y+o.h,gl=cx-wv/2,gr=cx+wv/2,g;
+  ctx.fillStyle='#f3eddd';ctx.fillRect(gl,top,wv,o.h);
+  g=ctx.createLinearGradient(0,top,0,bot);g.addColorStop(0,'rgba(255,240,200,.0)');g.addColorStop(1,'rgba(217,164,65,.28)');ctx.fillStyle=g;ctx.fillRect(gl,top,wv,o.h);
+  if(!bp)bp=ctx.createPattern(brick,'repeat');
+  ctx.save();ctx.translate(0,top);ctx.fillStyle=bp;ctx.fillRect(0,0,gl,o.h);ctx.fillRect(gr,0,W-gr,o.h);ctx.restore();
+  ctx.fillStyle='#2e1c14';ctx.fillRect(0,top-5,gl+3,6);ctx.fillRect(gr-3,top-5,W-gr+3,6);
+  ctx.fillStyle='rgba(0,0,0,.28)';ctx.fillRect(gl-3,top,3,o.h);ctx.fillRect(gr,top,3,o.h);
+  ctx.fillStyle='#10201b';ctx.fillRect(0,bot,W,H-bot);
+  ctx.font='700 '+(W<340?11:13)+'px "Courier Prime","Courier New",monospace';ctx.textAlign='center';ctx.fillStyle='#f0cf8a';
+  ctx.fillText(fmt(GATE.q)+' a year',clamp(cx,60,W-60),top-12);ctx.textAlign='left';
+  tok=Math.min(2,tok+dt*clamp(GATE.q/65361*3.2,.05,3.2));
+  [-1,1].forEach(function(side){
+   var q=ppl.filter(function(p){return p.s===side&&p.in<0}).sort(function(a,b){return a.p-b.p}),ahead=-9;
+   q.forEach(function(p,n){
+    var want=Math.max(n===0?2:ahead+9,0);
+    if(p.p>want)p.p=Math.max(want,p.p-p.v*46*dt);
+    if(n===0&&p.p<=2.5&&tok>=1&&!reduce){tok-=1;p.in=t}
+    ahead=p.p;
+   });
+  });
+  ppl.forEach(function(p){
+   var edge=p.s<0?gl:gr,x,a=1,hh=(W<340?21:26)*p.h,bob=0;
+   if(p.in>=0){var k=(t-p.in)/.7;if(k>=1){var far=0;ppl.forEach(function(z){if(z.s===p.s&&z.in<0&&z.p>far)far=z.p});p.in=-1;p.p=Math.max(far+9,W/2+10)+R()*40;return}
+    x=edge+(cx-edge)*eout(k)-p.s*2;a=1-k*k;hh*=1-.25*k}
+   else{x=edge+p.s*(p.p+3);if(!reduce&&p.p>3)bob=Math.abs(Math.sin(t*7*p.v+p.ph))*1.4}
+   if(x<-6||x>W+6)return;
+   ctx.globalAlpha=a;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(x,bot-hh+3.4-bob,3.4,0,6.2832);ctx.fill();ctx.fillRect(x-3,bot-hh+7.4-bob,6,hh-7.4+bob);
+  });
+  ctx.globalAlpha=1;
+  S.busy=!reduce;
+ }});
+ if(S){GATE.onchange=function(){S.kick()};say('#gateFx',reduce?'The opening in the wall is as wide as the country\'s share of the quota.':'The line moves only as fast as the quota lets it. It is a picture of the rule, not a count of real people.')}
+ return S;
+})();
+
+/* ---- 06: out the windshield: a two-lane road under the old rule, a divided Interstate under the new one */
+FX.road=(function(){
+ var el=$('#roadStage'),ws=$('#windshield');if(!el||!ws)return null;
+ var lis=$$('#signs li'),z=.35,m=ROAD.r===90?1:0;
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=T(),r=rectIn(ws,el),tgt=ROAD.r===90?1:0,i,g;
+  ctx.drawElementImage(el,0,0,W,H);
+  if(reduce)m=tgt;else{m+=(tgt-m)*Math.min(1,S.dt*2.2);if(Math.abs(tgt-m)<.003)m=tgt;z+=S.dt*(.55+m*1.15)}
+  ctx.save();ctx.beginPath();ctx.rect(r.x+1,r.y+1,r.w-2,r.h-2);ctx.clip();
+  var bobY=reduce?0:Math.sin(t*9.5)*1.6*(1-m)+Math.sin(t*23)*.7*(1-m),hx=r.x+r.w/2,hy=r.y+r.h*.44+bobY,by=r.y+r.h,RW=r.w*(.2+.24*m);
+  function py(d){return hy+(by-hy)*d}
+  function quad(u1,u2,d1,d2,col){ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(hx+u1*RW*d1,py(d1));ctx.lineTo(hx+u2*RW*d1,py(d1));ctx.lineTo(hx+u2*RW*d2,py(d2));ctx.lineTo(hx+u1*RW*d2,py(d2));ctx.closePath();ctx.fill()}
+  g=ctx.createLinearGradient(0,r.y,0,hy);g.addColorStop(0,'#8fb6c9');g.addColorStop(1,'#e9efe6');ctx.fillStyle=g;ctx.fillRect(r.x,r.y,r.w,hy-r.y+1);
+  ctx.fillStyle='#7f9483';ctx.beginPath();ctx.moveTo(r.x,hy);for(i=0;i<=24;i++)ctx.lineTo(r.x+r.w*i/24,hy-r.h*(.035+.03*Math.sin(i*1.7)+.02*Math.sin(i*.6+1)));ctx.lineTo(r.x+r.w,hy);ctx.closePath();ctx.fill();
+  g=ctx.createLinearGradient(0,hy,0,by);g.addColorStop(0,'#6c7d58');g.addColorStop(1,'#3f4d36');ctx.fillStyle=g;ctx.fillRect(r.x,hy,r.w,by-hy);
+  quad(-1.12,1.12,.004,1.6,'#8a8168');
+  quad(-1,1,.004,1.6,m>.5?'#55585a':'#4a4a46');
+  if(m>.02)quad(-.09*m,.09*m,.004,1.6,'#566a47');
+  quad(-.97,-.94,.004,1.6,'rgba(245,242,230,.85)');quad(.94,.97,.004,1.6,'rgba(245,242,230,.85)');
+  var fr=z%1;
+  for(i=14;i>=-1;i--){
+   var s0=(i+1-fr)*.55,d1=1/(1+s0+.2),d2=1/(1+Math.max(-.35,s0));
+   if(m<.98){ctx.globalAlpha=1-m;quad(-.02,.02,d1,d2,'#e3c04a')}
+   if(m>.02){ctx.globalAlpha=m;quad(-.56,-.53,d1,d2,'#f2efe4');quad(.53,.56,d1,d2,'#f2efe4')}
+  }
+  ctx.globalAlpha=1;
+  var list=lis.map(function(li,j){var s=((j*2.5-z*1.15)%10+10)%10-.55;return {lr:rectIn(li,el),s:s}}).sort(function(a,b){return b.s-a.s});
+  list.forEach(function(o){
+   var lr=o.lr,d=1/(1+o.s*.75),sc=d*Math.min(1.1,r.w*.3/lr.w),w=lr.w*sc,h=lr.h*sc,gx=hx+RW*1.16*d+w*.06,gy=py(d),post=r.h*.3*d;
+   ctx.globalAlpha=clamp((9.3-o.s)/1.6,0,1);
+   ctx.fillStyle='#7d8286';ctx.fillRect(gx+w*.14,gy-post-h*.2,Math.max(1,3*d),post+h*.2);ctx.fillRect(gx+w*.82,gy-post-h*.2,Math.max(1,3*d),post+h*.2);
+   ctx.drawElementImage(el,lr.x-4,lr.y-4,lr.w+8,lr.h+8,gx-4*sc,gy-post-h-4*sc,w+8*sc,h+8*sc);
+  });
+  ctx.globalAlpha=1;
+  ctx.fillStyle='#1f2426';ctx.beginPath();ctx.ellipse(hx,by+r.h*.2-bobY*.5,r.w*.62,r.h*.3,0,0,6.2832);ctx.fill();
+  ctx.strokeStyle='rgba(255,255,255,.2)';ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(hx,by+r.h*.2-bobY*.5,r.w*.62,r.h*.3,0,3.5,5.92);ctx.stroke();
+  ctx.fillStyle='#c9ccce';ctx.fillRect(hx-1.5,by-r.h*.135-bobY*.5,3,r.h*.045);
+  ctx.restore();
+  S.busy=!reduce;
+ }});
+ if(S){ROAD.onchange=function(){S.kick()};say('#roadFx','Out the windshield: a bumpy two-lane road under the old rule, a divided Interstate under the 1956 rule. The road signs are the four facts below.')}
+ return S;
+})();
+
+/* ---- 07: the chalkboard: dust, Sputnik crossing overhead, and chalk around every right answer */
+FX.board=(function(){
+ var el=$('#board'),orb=$('#orbit');if(!el||!orb)return null;
+ var rows=$$('#match .m'),mk=[],tex=null,tw=0,th=0;
+ function smear(W,H){var c=off(W,H),g=c.getContext('2d'),R=rng(1958),i;
+  for(i=0;i<26;i++){var x=R()*W,y=R()*H,l=80+R()*260,a=(R()-.5)*.5;g.save();g.translate(x,y);g.rotate(a);var gr=g.createLinearGradient(0,-22,0,22);gr.addColorStop(0,'rgba(255,255,255,0)');gr.addColorStop(.5,'rgba(255,255,255,'+(.025+R()*.035).toFixed(3)+')');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(-l/2,-22,l,44);g.restore()}
+  for(i=0;i<W*H/900;i++){g.fillStyle='rgba(255,255,255,'+(R()*.12).toFixed(3)+')';g.fillRect(R()*W,R()*H,1,1)}
+  return c}
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=reduce?2.2:T(),busy=false;
+  ctx.drawElementImage(el,0,0,W,H);
+  if(!tex||tw!==W||th!==H){tex=smear(W,H);tw=W;th=H}
+  ctx.drawImage(tex,0,0,W,H);
+  var o=rectIn(orb,el),cx=o.x+o.w/2,cy=o.y+o.h*.66,rx=o.w*.42,ry=o.h*.26,a=t*.5,sx=cx+Math.cos(a)*rx,sy=cy+Math.sin(a)*ry,er=o.h*.3,i;
+  function sat(){
+   ctx.strokeStyle='#f1efe6';ctx.lineWidth=1.2;ctx.beginPath();for(i=0;i<4;i++){var b=3.5+i*.28;ctx.moveTo(sx,sy);ctx.lineTo(sx+Math.cos(b)*15,sy+Math.sin(b)*15-i)}ctx.stroke();
+   ctx.fillStyle='#f1efe6';ctx.beginPath();ctx.arc(sx,sy,4,0,6.2832);ctx.fill();
+   if(!reduce)for(i=0;i<2;i++){var k=((t*1.1+i*.5)%1);ctx.globalAlpha=(1-k)*.55;ctx.beginPath();ctx.arc(sx,sy,5+k*20,0,6.2832);ctx.stroke()}
+   ctx.globalAlpha=1;
+  }
+  ctx.save();ctx.beginPath();ctx.rect(o.x,o.y,o.w,o.h);ctx.clip();
+  ctx.setLineDash([3,6]);ctx.strokeStyle='rgba(241,239,230,.45)';ctx.lineWidth=1.2;ctx.beginPath();ctx.ellipse(cx,cy,rx,ry,0,0,6.2832);ctx.stroke();ctx.setLineDash([]);
+  if(Math.sin(a)<0)sat();
+  ctx.fillStyle='#2f4a44';ctx.strokeStyle='#f1efe6';ctx.lineWidth=1.6;ctx.beginPath();ctx.arc(cx,cy+er*.25,er,0,6.2832);ctx.fill();ctx.stroke();
+  ctx.lineWidth=1;ctx.globalAlpha=.5;ctx.beginPath();for(i=-2;i<=2;i++){ctx.moveTo(cx-er*Math.cos(i*.45),cy+er*.25+er*Math.sin(i*.45));ctx.lineTo(cx+er*Math.cos(i*.45),cy+er*.25+er*Math.sin(i*.45))}ctx.stroke();ctx.globalAlpha=1;
+  if(Math.sin(a)>=0)sat();
+  ctx.restore();
+  rows.forEach(function(row,n){
+   var m=mk[n];if(!m)return;var r=rectIn(row,el),k=reduce?1:clamp((T()-m.t)/.7,0,1);if(k<1)busy=true;
+   if(m.k==='ok'){var len=2*(r.w+8+r.h-4);ctx.save();ctx.strokeStyle='#c7f0c2';ctx.lineCap='round';ctx.setLineDash([len*k,len*2]);
+    for(i=0;i<2;i++){ctx.globalAlpha=i?.35:.8;ctx.lineWidth=i?4:2;rr(ctx,r.x-5+i,r.y-7-i,r.w+10,r.h+2,10);ctx.stroke()}ctx.restore()}
+   else if(k<1){var s=rectIn($('select',row),el),g=ctx.createLinearGradient(s.x,0,s.x+s.w,0),p=eout(k);g.addColorStop(Math.max(0,p-.35),'rgba(241,239,230,0)');g.addColorStop(p,'rgba(241,239,230,'+(.5*(1-k)).toFixed(3)+')');g.addColorStop(Math.min(1,p+.02),'rgba(241,239,230,0)');ctx.fillStyle=g;ctx.fillRect(s.x-4,s.y-4,s.w+8,s.h+8)}
+  });
+  S.busy=!reduce||busy;
+ }});
+ if(S){BOARD.onchange=function(){rows.forEach(function(row,n){var res=$('.res',row),k=res.classList.contains('ok')?'ok':res.classList.contains('no2')?'no':null;if(!k)mk[n]=null;else if(!mk[n]||mk[n].k!==k||k==='no')mk[n]={k:k,t:T()}});S.kick()};
+  say('#boardFx',reduce?'Sputnik is chalked in above the board. Each right answer gets a chalk ring.':'Sputnik crosses the top of the board about every 13 seconds. The real one took 96 minutes. Each right answer gets a chalk ring.')}
+ return S;
+})();
+
+/* ---- 08: the poverty lines draw themselves, and the slider reads both lines at once */
+FX.chart=(function(){
+ var el=$('#chart');if(!el)return null;
+ var t0=-1,pulse=-9,OLDP=[[1959,35.2]],y;for(y=1966;y<=1973;y++)OLDP.push([y,CHART.OLD[y]]);
+ function at(P,yr){for(var i=1;i<P.length;i++)if(yr<=P[i][0]){var a=P[i-1],b=P[i];return a[1]+(b[1]-a[1])*(yr-a[0])/(b[0]-a[0])}return P[P.length-1][1]}
+ var ALLP=CHART.ALL.map(function(v,i){return [1959+i,v]});
+ var S=hic(el,{seeAt:.45,seen:function(){if(t0<0)t0=T()},draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,k=W/CHART.W,t=T(),v,i;
+  function X(yr){return CHART.X(yr)*k}function Y(val){return CHART.Y(val)*k}
+  function path(P){ctx.beginPath();P.forEach(function(p,i){if(i)ctx.lineTo(X(p[0]),Y(p[1]));else ctx.moveTo(X(p[0]),Y(p[1]))})}
+  ctx.drawElementImage(el,0,0,W,H);
+  var q=reduce?1:(t0<0?0:clamp((t-t0)/2.8,0,1)),yr=1959+14*q,px=X(yr);
+  if(q<1){
+   ctx.save();ctx.beginPath();ctx.rect(px,0,W-px,H);ctx.clip();
+   ctx.lineJoin='round';ctx.strokeStyle='#fffdf6';ctx.lineWidth=9*k+2;path(ALLP);ctx.stroke();path(OLDP);ctx.stroke();
+   ctx.strokeStyle='#d9d2bd';ctx.lineWidth=Math.max(1,k);ctx.beginPath();for(v=0;v<=40;v+=10){ctx.moveTo(X(1959),Y(v));ctx.lineTo(X(1973),Y(v))}ctx.stroke();
+   ctx.strokeStyle='#1d1b17';ctx.lineWidth=1.2*k;ctx.beginPath();[[1964,0],[1965.55,1]].forEach(function(f){ctx.moveTo(X(f[0]),(26+f[1]*16)*k);ctx.lineTo(X(f[0]),Y(0))});ctx.stroke();
+   ctx.restore();
+   [[ALLP,'#a0281d'],[OLDP,'#28367a']].forEach(function(p){var yy=Y(at(p[0],yr));ctx.save();ctx.translate(px,yy);ctx.rotate(-.6);ctx.fillStyle='#1d1b17';ctx.fillRect(-2.5*k,-30*k,5*k,24*k);ctx.fillStyle=p[1];ctx.beginPath();ctx.moveTo(-2.5*k,-6*k);ctx.lineTo(2.5*k,-6*k);ctx.lineTo(0,0);ctx.closePath();ctx.fill();ctx.restore()});
+   S.busy=t0>=0;
+  }else{
+   var cy=CHART.year,gx=X(cy),a=CHART.ALL[cy-1959],o=CHART.OLD[cy],kp=(t-pulse)/.6;
+   ctx.setLineDash([4,4]);ctx.strokeStyle='rgba(29,27,23,.4)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(gx,26*k);ctx.lineTo(gx,Y(0));ctx.stroke();ctx.setLineDash([]);
+   ctx.font='700 '+Math.max(11,Math.round(13*k))+'px "Courier Prime","Courier New",monospace';
+   var right=gx>W*.8;ctx.textAlign=right?'right':'left';
+   [[a,'#a0281d',16],[o,'#28367a',-9]].forEach(function(p){if(!p[0])return;var yy=Y(p[0]),tx=gx+(right?-10:10),ty=yy+p[2]*k,txt=p[0].toFixed(1)+'%',w=ctx.measureText(txt).width;
+    ctx.fillStyle='rgba(255,253,246,.9)';ctx.fillRect(right?tx-w-3:tx-3,ty-12*k,w+6,15*k);ctx.fillStyle=p[1];ctx.fillText(txt,tx,ty);
+    if(kp>=0&&kp<1&&!reduce){ctx.strokeStyle=p[1];ctx.globalAlpha=1-kp;ctx.lineWidth=2;ctx.beginPath();ctx.arc(gx,yy,(6+14*kp)*k,0,6.2832);ctx.stroke();ctx.globalAlpha=1}});
+   ctx.textAlign='left';
+   S.busy=kp>=0&&kp<1&&!reduce;
+  }
+ }});
+ if(S){CHART.onchange=function(){pulse=T();S.kick()};say('#chartFx',reduce?'Slide the year to read both lines at once.':'The lines draw themselves from 1959 to 1973. Then slide the year to read both lines at once.')}
+ return S;
+})();
+
+/* ---- 09: the card turns over like a real one once the bill is law */
+FX.card=(function(){
+ var el=$('#cardStage'),card=$('#mcard');if(!el||!card)return null;
+ var fl=null,P={on:false,x:0,y:0},tilt=0,shine=-9,was=DOC.i;
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,t=T(),r=rectIn(card,el),cx=r.x+r.w/2,cy=r.y+r.h/2,sx=1,sk=0,busy=false;
+  if(fl){var k=(t-fl.t)/.7;if(k>=1)fl=null;else{var a=k*Math.PI;sx=Math.max(.03,Math.abs(Math.cos(a)));sk=-Math.sin(a*2)*.1;busy=true}}
+  var tt=(P.on&&!card.disabled&&!fl&&!reduce)?clamp((P.x-cx)/r.w,-.6,.6):0;tilt+=(tt-tilt)*Math.min(1,S.dt*8);if(Math.abs(tt-tilt)>.003)busy=true;else tilt=tt;
+  var lock=card.disabled;
+  ctx.save();ctx.translate(cx,cy);ctx.transform(sx*(1-Math.abs(tilt)*.07),sk+tilt*.06,0,1,0,0);ctx.translate(-cx,-cy);
+  ctx.shadowColor='rgba(29,27,23,'+(lock?.14:.3)+')';ctx.shadowBlur=(lock?8:20)*S.dpr;ctx.shadowOffsetY=(lock?4:11)*S.dpr;ctx.shadowOffsetX=-tilt*14*S.dpr;
+  ctx.fillStyle='#fdfaf0';rr(ctx,r.x+2,r.y+2,r.w-4,r.h-4,12);ctx.fill();ctx.shadowColor='transparent';ctx.shadowBlur=0;ctx.shadowOffsetY=0;ctx.shadowOffsetX=0;
+  ctx.drawElementImage(el,0,0,W,H);
+  ctx.save();rr(ctx,r.x,r.y,r.w,r.h,12);ctx.clip();
+  if(fl){ctx.fillStyle='rgba(29,27,23,'+(.5*(1-sx)).toFixed(3)+')';ctx.fillRect(r.x,r.y,r.w,r.h)}
+  if(lock){ctx.fillStyle='rgba(243,237,221,.55)';ctx.fillRect(r.x,r.y,r.w,r.h);ctx.translate(cx,cy);ctx.rotate(-.2);ctx.textAlign='center';ctx.fillStyle='rgba(160,40,29,.85)';ctx.font='700 '+Math.round(r.w*.1)+'px "Courier Prime","Courier New",monospace';ctx.fillText('NOT YET LAW',0,0);ctx.font='700 '+Math.round(r.w*.05)+'px "Courier Prime","Courier New",monospace';ctx.fillText('TRY '+(DOC.i+1)+' OF 7',0,r.w*.075);ctx.textAlign='left'}
+  else{
+   var gl=ctx.createLinearGradient(r.x+r.w*(.5-tilt)-r.w*.3,r.y,r.x+r.w*(.5-tilt)+r.w*.3,r.y+r.h);gl.addColorStop(0,'rgba(255,255,255,0)');gl.addColorStop(.5,'rgba(255,255,255,'+(.1+Math.abs(tilt)*.3).toFixed(3)+')');gl.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=gl;ctx.fillRect(r.x,r.y,r.w,r.h);
+   var ks=(t-shine)/1.1;if(ks>=0&&ks<1&&!reduce){busy=true;var bx=r.x-r.w*.4+ks*r.w*1.8;gl=ctx.createLinearGradient(bx-r.w*.2,0,bx+r.w*.2,0);gl.addColorStop(0,'rgba(255,236,170,0)');gl.addColorStop(.5,'rgba(255,236,170,.7)');gl.addColorStop(1,'rgba(255,236,170,0)');ctx.fillStyle=gl;ctx.fillRect(r.x,r.y,r.w,r.h)}
+  }
+  ctx.restore();ctx.restore();
+  S.busy=busy;
+ }});
+ if(S){
+  track(S,P);
+  DOC.onflip=function(go){if(reduce||S.dead){go();return}if(fl)return;fl={t:T()};setTimeout(go,350);S.busy=true;S.kick()};
+  DOC.onchange=function(){if(DOC.i===6&&was!==6)shine=T();was=DOC.i;S.busy=true;S.kick()};
+  say('#docFx',reduce?'The card stays stamped "not yet law" until the seventh try.':'The card stays stamped "not yet law" until the seventh try. After that it tilts under your pointer and turns over like a real one.');
+ }
+ return S;
+})();
+
+/* ---- 10: haze that drifts over the photograph and thins when the act has had fifty years to work */
+FX.sky=(function(){
+ var el=$('#sky'),img=el&&$('img',el);if(!el||!img)return null;
+ var k=AIR.a?0:1,o1=0,o2=0,tex=off(512,256),g=tex.getContext('2d'),R=rng(1970),i,j;
+ for(i=0;i<80;i++){var x=R()*512,y=R()*256,r=28+R()*72,al=.1+R()*.17;for(j=-1;j<=1;j++){var gr=g.createRadialGradient(x+j*512,y,0,x+j*512,y,r);gr.addColorStop(0,'rgba(170,138,92,'+al.toFixed(3)+')');gr.addColorStop(1,'rgba(170,138,92,0)');g.fillStyle=gr;g.fillRect(x+j*512-r,y-r,r*2,r*2)}}
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,W=S.W,H=S.H,tgt=AIR.a?0:1;
+  ctx.drawElementImage(el,0,0,W,H);
+  if(!(img.complete&&img.naturalWidth)){S.busy=false;return}
+  if(reduce)k=tgt;else{k+=(tgt-k)*Math.min(1,S.dt*1.3);if(Math.abs(tgt-k)<.004)k=tgt;var sp=1+(tgt?0:k*7);o1=(o1+S.dt*14*sp)%W;o2=(o2+S.dt*8*sp)%W}
+  if(k>.004){
+   ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();
+   ctx.globalAlpha=k*.6;ctx.drawImage(tex,-o1,0,W,H);ctx.drawImage(tex,W-o1,0,W,H);
+   ctx.globalAlpha=k*.42;ctx.translate(0,H);ctx.scale(1,-1);ctx.drawImage(tex,-o2,0,W,H*1.2);ctx.drawImage(tex,W-o2,0,W,H*1.2);
+   ctx.restore();
+  }
+  S.busy=!reduce&&k>.004;
+ }});
+ if(S){img.addEventListener('load',function(){S.kick()});AIR.onchange=function(){S.busy=!reduce;S.kick()};
+  say('#airFx',reduce?'The added haze is an illustration laid over the photograph.':'The drifting haze is an illustration laid over the photograph. It blows away when you switch to fifty years later.')}
+ return S;
+})();
+
+/* ---- your verdict: each stamp lands on its card */
+FX.score=(function(){
+ var el=$('#score');if(!el)return null;var hits=[];
+ var S=hic(el,{draw:function(S){
+  var ctx=S.ctx,t=T();ctx.drawElementImage(el,0,0,S.W,S.H);
+  hits=hits.filter(function(h){return t-h.t<.8});
+  hits.forEach(function(h){var c=rectIn(h.card,el);slam(ctx,{x:c.x+h.r.offsetLeft,y:c.y+h.r.offsetTop,w:h.r.offsetWidth,h:h.r.offsetHeight},(t-h.t)/.8,h.col,h.i+3)});
+  S.busy=hits.length>0;
+ }});
+ if(S){SCORE.onstamp=function(i,r){if(!reduce)hits.push({t:T(),r:r,card:r.parentNode,i:i,col:getComputedStyle(r).color});S.busy=true;S.kick()};say('#scoreFx',reduce?'':'Each verdict is stamped on its card.')}
+ return S;
+})();
+
+}
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

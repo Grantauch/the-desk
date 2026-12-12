@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OUGHTLAW",
+  "course": "USH9",
+  "lessonCode": "OUGHTLAW",
+  "title": "there ought to be a law",
+  "audience": "students",
+  "narrativeQuestion": "From 1944 to 1970 the country handed Washington ten problems, from veterans coming home to dirty air. What law did Congress write for each one, and did it work?",
+  "standards": [
+    "MI USHG 8.2.2 Policy concerning domestic issues"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "There ought to be a law",
+      "claim": "Ten domestic problems reached Washington between 1944 and 1970, and each one got a law, an order or a constitutional amendment.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01",
+        "I02",
+        "I03"
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Sixteen million coming home",
+      "claim": "The G.I. Bill sent millions of veterans to school and into houses, and because local colleges and banks decided who got in, Black veterans received far less of it.",
+      "namedPeople": [
+        {
+          "name": "Franklin D. Roosevelt",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "labor",
+      "title": "The year everybody walked out",
+      "claim": "After the strike wave of 1946 Congress passed the Taft-Hartley Act over Truman's veto, limiting what unions could do, while the United Auto Workers won pensions and health insurance at the bargaining table.",
+      "namedPeople": [
+        {
+          "name": "Harry S. Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Robert Taft",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Fred Hartley",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Walter Reuther",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Jim Berryman",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A03",
+        "A04"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "loyalty",
+      "title": "I have here in my hand",
+      "claim": "Fear of Soviet spies produced a federal loyalty program, the Internal Security Act and Senator McCarthy's charges, which cost thousands of people their jobs and found no spies among those fired.",
+      "namedPeople": [
+        {
+          "name": "Joseph McCarthy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Pat McCarran",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Margaret Chase Smith",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joseph Welch",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Kit Clardy",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Chandler Davis",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "twoterms",
+      "title": "Four terms",
+      "claim": "After Franklin Roosevelt won four elections, Congress and the states wrote the two-term custom into the Constitution as the Twenty-second Amendment.",
+      "namedPeople": [
+        {
+          "name": "Franklin Roosevelt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George Washington",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "gates",
+      "title": "Who gets in",
+      "claim": "The Immigration and Nationality Act of 1952 ended the ban on Asian citizenship and kept national origins quotas that gave most visas to three countries.",
+      "namedPeople": [
+        {
+          "name": "Philip Hart",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "roads",
+      "title": "Sixty-two days to San Francisco",
+      "claim": "The Federal-Aid Highway Act of 1956 paid nine tenths of the cost of 41,000 miles of Interstate from a gas tax fund, and it built suburbs and cut through city neighborhoods.",
+      "namedPeople": [
+        {
+          "name": "Dwight D. Eisenhower",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08",
+        "A09"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "sputnik",
+      "title": "A beep from orbit",
+      "claim": "After Sputnik, the National Defense Education Act put federal money into college loans, science and language teaching and testing, the first large federal aid to education.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A10"
+      ],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "floor",
+      "title": "The floor",
+      "claim": "Truman's Fair Deal raised the minimum wage, widened Social Security and promised decent housing, and poverty fell by half between 1959 and 1973 while the housing promise went mostly unbuilt.",
+      "namedPeople": [
+        {
+          "name": "Michael Harrington",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I11"
+      ]
+    },
+    {
+      "id": "doctor",
+      "title": "Twenty-two years in committee",
+      "claim": "National health insurance failed in Congress from 1943 on until Medicare and Medicaid passed in 1965 for the old and the poor.",
+      "namedPeople": [
+        {
+          "name": "John Dingell Sr.",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lyndon B. Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Harry Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Bess Truman",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "A13"
+      ],
+      "interactionIds": [
+        "I12"
+      ]
+    },
+    {
+      "id": "air",
+      "title": "The river caught fire",
+      "claim": "After a decade of visible pollution and the first Earth Day, a Republican president and a Democratic Congress created the Environmental Protection Agency and passed the Clean Air Act of 1970.",
+      "namedPeople": [
+        {
+          "name": "Rachel Carson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A16"
+        },
+        {
+          "name": "LeRoy Woodson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George Burns",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A14",
+        "A15",
+        "A16"
+      ],
+      "interactionIds": [
+        "I13"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Did it work?",
+      "claim": "The student stamps each of the ten laws as worked, partly worked or backfired, and defends the highest and lowest.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I14"
+      ]
+    },
+    {
+      "id": "terms",
+      "title": "Key terms",
+      "claim": "Sixteen terms name the laws, powers and ideas in the lesson.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Override votes are from the U.S. Senate list of Truman vetoes and the Congressional Record: Taft-Hartley, House 331 to 83 and Senate 68 to 25 (June 1947); Internal Security Act, 286 to 48 and 57 to 10 (September 1950); Immigration and Nationality Act, 278 to 113 and 57 to 26 (June 1952). The veto instrument shows the House tally of 331 of 414 voting and the Senate tally of 68 of 93 voting.",
+    "G.I. Bill figures follow the National Archives milestone document page: about 8 million veterans used education or training, 2.3 million of them in college, and 4.3 million home loans by 1955. The Mississippi figure (3,229 loans in 1947, 2 to Black veterans) is from a survey reported by Ira Katznelson. The lecture hall instrument rounds every share to whole seats.",
+    "The 4.6 million strikers of 1946 is the Bureau of Labor Statistics count. The General Motors strike figures (about 320,000 workers, 113 days) and the Treaty of Detroit terms follow Nelson Lichtenstein.",
+    "Loyalty program numbers (more than 4 million checked by mid-1952, 378 dismissed or denied a job, about 5,000 resigned, no espionage found) follow the standard account of Executive Order 9835. McCarthy's numbers of 205, 57 and 81 and the Tydings committee phrase are from the U.S. Senate Historical Office. No recording of the Wheeling speech survives, and the page says nobody saw the list.",
+    "University of Michigan events of 1954 follow the Bentley Historical Library.",
+    "Presidential time in office on the two-term instrument is rounded to a tenth of a year, and the instrument shows nine presidents, not all of them.",
+    "Quota numbers are those of the 1952 act: Great Britain 65,361, Germany 25,814, Ireland 17,756, Poland 6,488, Italy 5,666, Greece 308, 100 for most Asian countries, 158,561 in all. The moving line of figures at the gate is a picture of the rule and is labeled as not a count of people.",
+    "Highway figures (41,000 miles, $25 billion authorized, 90 percent federal share, a 3 cent gas tax, finished in 1992 at about $114 billion) follow the Federal Highway Administration. The one million dollar mile is a round teaching number and the page says so. The windshield scene is drawn for the lesson.",
+    "National Defense Education Act details follow the U.S. Senate Historical Office. The matching exercise pairs four concerns with Titles II, III, IV and V.",
+    "Poverty rates are U.S. Census Bureau Historical Poverty Tables. The rate for people 65 and older was not published for 1960 to 1965, so the chart joins 1959 to 1966 with a straight dashed line and its legend names the years that were counted.",
+    "Medicare votes are from the Social Security Administration. The 1966 cost figures ($40 hospital deductible, $50 medical deductible, $3 monthly premium) are the original program amounts. The Medicare card on the page is a re-creation and is labeled as one.",
+    "Clean Air Act and Environmental Protection Agency dates follow the agency's history pages. The fifty-year pollutant reductions are rounded agency figures for cars and trucks. The moving haze over the Birmingham photograph is an illustration and the caption says so."
+  ]
+}
