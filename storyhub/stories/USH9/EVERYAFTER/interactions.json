@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-EVERYAFTER",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas sky clock",
+      "teaches": "That about 4,500 aircraft were ordered to land at 9:42 and that the national airspace emptied for the first time",
+      "studentAction": "Drags a clock from 8:00 to 12:15 or jumps to seven moments",
+      "feedback": "White dots for aircraft disappear from the map after the landing order, four flight tracks and three sites appear at their times, and a sentence says what is happening; a WebGL shader lifts the dots above the map as aircraft with shadows and parallax, sweeps the sky, pulses the three sites and brings landing aircraft down",
+      "staticFallback": "Where HTML in canvas is unavailable the same SVG map shows flat with the same slider, buttons, dots, tracks and sentences; #flat forces this version",
+      "identityFit": "A clear blue sky that empties",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "tuesday",
+      "type": "html-in-canvas timeline",
+      "teaches": "The order of events on September 11 and where the president was during each",
+      "studentAction": "Steps through eight times of day",
+      "feedback": "A photograph, the time, the place, what happened and what the president was doing all change; the picture arrives with a television roll, static and color fringing drawn by a shader over the real figure",
+      "staticFallback": "The picture and text swap at once with no effect",
+      "identityFit": "News arriving on a television that is losing its hold",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "warnings",
+      "type": "html-in-canvas clue board",
+      "teaches": "That the CIA and the FBI each held clues the other did not, and the limits of hindsight",
+      "studentAction": "Opens five clues to see which agency held each, then takes down the wall",
+      "feedback": "Each card reveals who held the clue and what happened to it; with the wall down, red strings join CIA clues to FBI clues and a sentence says what the full picture showed and what it still did not; a 2D canvas draws sagging yarn with shadows, glossy pins and a pulse moving along each string",
+      "staticFallback": "An SVG layer draws straight red lines and pins over the same HTML cards",
+      "identityFit": "An investigator's corkboard",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "sixty",
+      "type": "html-in-canvas statute",
+      "teaches": "What five phrases in the 2001 Authorization for Use of Military Force allowed, and what the sentence leaves out",
+      "studentAction": "Presses each highlighted phrase",
+      "feedback": "A note explains what those words permitted; a shader lights the page like paper under a desk lamp that follows the pointer and inks the pressed phrase with an animated highlighter stroke",
+      "staticFallback": "The phrase turns solid yellow in plain HTML and the same note appears",
+      "identityFit": "A statute read under a lamp with a highlighter",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "longwar",
+      "type": "html-in-canvas troop chart",
+      "teaches": "That the mission in Afghanistan changed seven times while troop numbers rose from 5,200 to 100,000 and fell to zero",
+      "studentAction": "Steps through seven missions",
+      "feedback": "The bars for that mission turn yellow and a paragraph explains the mission; a 2D canvas gives the bars depth and moves a sun from sunrise in 2001 to sunset in 2021",
+      "staticFallback": "Plain HTML bars with values and the same paragraph",
+      "identityFit": "A long day that ends in the dark",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "homeland",
+      "type": "html-in-canvas threat sign",
+      "teaches": "That the color-coded alert never dropped below yellow in nine years and went to red once",
+      "studentAction": "Picks one of eight dates",
+      "feedback": "The sign lights the level for that date, a line says who the alert covered and a sentence explains why; a shader renders the sign as an LED board that flickers over to the new level, blooms, and pulses at red",
+      "staticFallback": "The sign is plain HTML with the active level outlined",
+      "identityFit": "The airport and cable news threat sign",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "homeland",
+      "type": "html-in-canvas checkpoint",
+      "teaches": "How airport security rules changed in 2002, 2006, 2010 and 2025, and which rules lasted",
+      "studentAction": "Picks a year, and moves across the belt",
+      "feedback": "Six items show whether each is allowed, restricted or banned that year, with a sentence on what changed; a shader sweeps a scanner band across the belt and turns whatever it crosses into an X-ray view that follows the pointer",
+      "staticFallback": "The tray and statuses are plain HTML",
+      "identityFit": "A carry-on scanner",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "trade",
+      "type": "html-in-canvas file",
+      "teaches": "What the government could see in an ordinary person's records before the Patriot Act, after it, under secret programs, and after the USA Freedom Act",
+      "studentAction": "Picks one of four moments",
+      "feedback": "Black bars cover closed lines, yellow marks lines opened on easier terms and red marks lines collected in bulk, with an explanation; a 2D canvas draws the bars as rough marker strokes that wipe on and off and stamps collected lines",
+      "staticFallback": "CSS backgrounds show the same three states with screen reader text for each",
+      "identityFit": "A redacted file. The person and records are invented and the page says so",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "michigan",
+      "type": "html-in-canvas bridge model",
+      "teaches": "Why a few more minutes of inspection per truck stalled Michigan factories that kept only hours of parts",
+      "studentAction": "Drags a slider from two to eight minutes per truck",
+      "feedback": "Three numbers and a sentence give trucks cleared per hour, the line after twelve hours and the wait; a 2D canvas lays the page's own truck icons on a road in perspective running to a lit suspension bridge at night",
+      "staticFallback": "The truck icons wrap in a plain flex row with the same numbers",
+      "identityFit": "The Ambassador Bridge at night. Labeled as a model with round numbers",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "blankcheck",
+      "type": "html-in-canvas case cards",
+      "teaches": "That the Supreme Court ruled against the government in four detainee cases from 2004 to 2008",
+      "studentAction": "Predicts the winner of each case",
+      "feedback": "The ruling, the vote and a mark for the prediction appear, with a closing note on what the Court did not do; a 2D canvas covers each undecided card with a chain-link gate that swings open",
+      "staticFallback": "Plain HTML cards",
+      "identityFit": "A fence that opens when a court rules",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "iraq",
+      "type": "roll call",
+      "teaches": "That Michigan's delegation voted 10 to 8 against the 2002 Iraq War resolution, on party lines but for one member",
+      "studentAction": "Predicts how Michigan voted, then calls the roll",
+      "feedback": "Eighteen tiles turn yes or no one at a time and a sentence checks the prediction and explains the split",
+      "staticFallback": "Tiles show the result at once under reduced motion",
+      "identityFit": "A vote board in plain HTML",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "iraq",
+      "type": "html-in-canvas projector",
+      "teaches": "How four prewar claims about Iraq compare with what investigators found",
+      "studentAction": "Picks a claim, then switches to the finding",
+      "feedback": "The slide changes tag, headline, text and source; a shader slides the old slide out and the new one in, soft at first, then pulls focus, under a flickering lamp",
+      "staticFallback": "The slide text swaps in plain HTML",
+      "identityFit": "A slide projector in a briefing room",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "ledger",
+      "type": "ledger",
+      "teaches": "That judging the response means weighing what each decision gained against what it cost",
+      "studentAction": "Marks eight decisions worth it, not worth it or not sure",
+      "feedback": "Each entry takes a colored edge and a tally counts the marks; the marks are a thinking tool and are not saved",
+      "staticFallback": "Plain HTML at every width",
+      "identityFit": "A two-column ledger",
+      "status": "implemented"
+    },
+    {
+      "id": "I14",
+      "chapterId": "ledger",
+      "type": "html-in-canvas memorial",
+      "teaches": "The scale of 2,977 lives",
+      "studentAction": "Looks, or moves across the field",
+      "feedback": "A shader makes each of 2,977 points glow and flicker on its own and brighten near the pointer",
+      "staticFallback": "2,977 plain HTML dots",
+      "identityFit": "A field of lights",
+      "status": "implemented"
+    }
+  ]
+}

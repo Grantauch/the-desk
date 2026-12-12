@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-EVERYAFTER",
+  "title": "everything after",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a clear blue morning that turns to ash and then to night, told plainly, with the argument left open"
+    ],
+    "paletteIntent": "the saturated blue of that morning's sky at the top of the page, haze and ash gray through the middle, charcoal and night at the end, with the five colors of the Homeland Security threat sign (green, blue, yellow, orange, red) as the only accents",
+    "typographyIntent": "an extra condensed grotesque for headlines like airport signage and newspaper extras, a warm book serif for the story, and a mono for datelines, labels and records",
+    "textureLanguage": [
+      "a five-color strip that runs through every part marker",
+      "white reading sheets against a sky that darkens down the page",
+      "dark instrument panels with two indicator lamps"
+    ],
+    "shapeLanguage": "numbered sheets, framed prints with datelines, black panels with a title bar, a redacted file, a corkboard, an LED sign",
+    "motionGrammar": [
+      "aircraft come down out of a blue sky",
+      "a picture rolls like a television losing its hold",
+      "yarn is strung between pins",
+      "a highlighter inks a phrase",
+      "the sun crosses a chart",
+      "an LED sign flickers to a new color",
+      "a scanner band crosses a tray",
+      "a marker blacks out a line",
+      "a gate swings open",
+      "a slide drops into a projector",
+      "lights flicker in the dark"
+    ],
+    "interactionSignature": [
+      "move the clock",
+      "follow the day",
+      "connect the dots",
+      "read the sentence",
+      "step through the missions",
+      "check the color",
+      "go through the checkpoint",
+      "open the file",
+      "hold up the line",
+      "call the cases",
+      "call the roll",
+      "compare claim and finding",
+      "fill in the ledger"
+    ],
+    "densityRhythm": "Eleven numbered parts that alternate reading sheets with dark instruments, ten written reports, fifteen key terms, and a field of 2,977 lights before the last photographs.",
+    "archivalBehavior": "Every picture carries a dateline caption and its archive; the film is captioned and its cut is marked; every instrument names its source; models and invented records are labeled as such.",
+    "endingLanguage": "The student marks eight decisions in a ledger, writes an analysis of what changed at home and abroad, and the page ends at the memorials."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The sky in photographs of September 11, the gray of the weeks after, and the Homeland Security Advisory System's five colors",
+    "edgeTreatment": "Sheet numbers and ruled edges on reading sheets, thin white frames on prints, title bars with two lamps on instruments",
+    "controlLanguage": "Mono keys with a solid pressed state, yellow slider thumbs, yellow on blue in the hero",
+    "spacingLanguage": "Each part is a numbered sheet with a dateline over a condensed headline and lens chips for at home, abroad and the trade",
+    "transitionLanguage": "Natural scrolling, with shader and 2D canvas transitions inside instruments and no page-level animation"
+  }
+}
