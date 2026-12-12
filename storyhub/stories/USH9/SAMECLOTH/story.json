@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SAMECLOTH",
+  "course": "USH9",
+  "lessonCode": "SAMECLOTH",
+  "title": "cut from the same cloth",
+  "audience": "students",
+  "narrativeQuestion": "After 1965, farmworkers, Native nations, Americans with disabilities, gay Americans and Asian Americans borrowed the tools of the Black freedom movement. What did each group win, what did each lose, and how far had civil rights really expanded by 1990?",
+  "standards": [
+    "MI USHG 8.3.4 Civil Rights Expanded"
+  ],
+  "chapters": [
+    {
+      "id": "pattern",
+      "title": "The pattern",
+      "claim": "Between 1954 and 1965 the Black freedom movement proved five tools, the lawsuit, the boycott, the sit-in, the march and the law, and other Americans who faced discrimination picked up the same tools and even the same sentence of the Civil Rights Act.",
+      "namedPeople": [
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Cesar Chavez",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01",
+        "I02"
+      ]
+    },
+    {
+      "id": "fields",
+      "title": "The fields",
+      "claim": "Filipino and Mexican American farmworkers won union contracts in 1970 with a strike, a march and a national grape boycott, and Michigan migrant workers borrowed the march in 1967, but farmworkers stayed outside federal labor law.",
+      "namedPeople": [
+        {
+          "name": "Larry Itliong",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Cesar Chavez",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Dolores Huerta",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ruben Alfaro",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George Romney",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Walter Reuther",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "rock",
+      "title": "The rock",
+      "claim": "Native activists used occupations at Alcatraz, the Bureau of Indian Affairs and Wounded Knee to demand that the United States keep its treaties, and the termination policy gave way to self-determination in 1975.",
+      "namedPeople": [
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "water",
+      "title": "The water",
+      "claim": "In Michigan, Albert \"Big Abe\" LeBlanc of Bay Mills set up a test case, and state and federal courts ruled in 1976 and 1979 that the 1836 Treaty of Washington still protects tribal fishing in the Great Lakes.",
+      "namedPeople": [
+        {
+          "name": "Albert \"Big Abe\" LeBlanc",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Noel Fox",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "The steps",
+      "claim": "Section 504 copied the Civil Rights Act for people with disabilities, a 26-day sit-in in 1977 forced the government to enforce it, Michigan passed its own law in 1976, and the Americans with Disabilities Act widened the right in 1990.",
+      "namedPeople": [
+        {
+          "name": "Kitty Cone",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Judy Heumann",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Jesse Jackson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Justin Dart Jr.",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "George H. W. Bush",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "A13"
+      ],
+      "interactionIds": [
+        "I06",
+        "I07"
+      ]
+    },
+    {
+      "id": "ballot",
+      "title": "The ballot",
+      "claim": "Gay Americans moved from small pickets to Stonewall to local laws and elected office, with early wins in East Lansing and Ann Arbor, and met a backlash at the ballot box and in the Supreme Court.",
+      "namedPeople": [
+        {
+          "name": "Frank Kameny",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Kathy Kozachenko",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Harvey Milk",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Anita Bryant",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A14",
+        "A15"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "verdict",
+      "title": "The verdict",
+      "claim": "Asian Americans won language rights in Lau v. Nichols, and the killing of Vincent Chin in Detroit in 1982 and the probation sentence that followed brought Chinese, Japanese, Korean and Filipino Americans together as one civil rights movement.",
+      "namedPeople": [
+        {
+          "name": "Vincent Chin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lily Chin",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ronald Ebens",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Michael Nitz",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "The ledger",
+      "claim": "Evaluating a movement means counting accomplishments and setbacks together: contracts, court rulings and laws on one side, and exclusions, repeals and acquittals on the other.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Your claim",
+      "claim": "The student evaluates how far civil rights had expanded beyond the Black freedom movement by 1990, with evidence from at least two groups.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I11"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The strike flag, the rally banner, the stair signs and the quilt are drawings made for this lesson, and the page says so. The strike flag uses the red, white and black of the farmworkers' flag with the word Huelga in place of the union's eagle emblem.",
+    "The 1836 cession and treaty-waters shapes on the Michigan map are drawn by hand from the treaty description over Natural Earth public domain outlines, and the page labels them approximate. The cession is usually given as nearly 14 million acres.",
+    "The 1967 march from Saginaw to Lansing follows The Michigan Daily of April 13, 1967 and Michigan State University's account of Cesar Chavez in Michigan: Good Friday to Easter Sunday, about 70 miles, organized by Ruben Alfaro. Governor Romney's response is reported as Alfaro described it to the paper.",
+    "Walter Reuther's December 1965 pledge of $5,000 a month and the 1975 Harris poll estimate of 17 million Americans who had stopped buying grapes are taken from standard histories of the United Farm Workers and were not re-checked against the original documents.",
+    "The San Francisco sit-in is counted as 26 days, April 5 to April 30, 1977; some accounts count 25 or 28. The rules were signed on April 28.",
+    "The Section 504 sentence is the text as first passed in 1973 with one cross-reference to a definition left out, and the page says so. The Title VI sentence is exact. The braille is uncontracted letters and numbers.",
+    "East Lansing's March 7, 1972 ordinance covered city hiring and is generally credited as the first such law in the country; Ann Arbor's wider ordinance followed that year. Kathy Kozachenko won her seat on April 2, 1974 by 52 votes.",
+    "Vincent Chin's last words are given as his friend reported them. The sentence was three years of probation, a $3,000 fine and court costs for each man. The lesson has no photograph of Vincent Chin or Lily Chin because the known photographs are owned by newspapers and photographers.",
+    "Michigan unemployment passed 16 percent late in 1982, a few months after the killing in June.",
+    "Martin Luther King Jr.'s 1966 telegram to Cesar Chavez is quoted in one short phrase."
+  ]
+}

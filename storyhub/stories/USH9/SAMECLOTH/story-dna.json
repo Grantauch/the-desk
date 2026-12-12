@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SAMECLOTH",
+  "title": "cut from the same cloth",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a sewing room and a picket line at once: banners, flags and a quilt, all cut from one bolt of cloth, with plain talk about what each movement won and what it did not"
+    ],
+    "paletteIntent": "unbleached muslin and canvas for the page, indigo and madder red for type and thread, the gold of a boycott poster for emphasis, teal for open doors and treaty water, and one night-blue card for Alcatraz",
+    "typographyIntent": "a heavy slab serif for banner lettering and headings, a condensed sans for labels, dates and stitched tags, a book serif for the reading and a plain sans for controls",
+    "textureLanguage": [
+      "plain-weave cloth with visible threads and slubs",
+      "running stitches along every hem",
+      "wooden poles and a clothesline",
+      "moving lake water over a printed map",
+      "paper pressed up into braille dots",
+      "painted wooden stairs"
+    ],
+    "shapeLanguage": "rectangles of cloth with dashed stitch borders, square numbered patches, pattern-piece buttons, flags on poles and banners strung between two poles",
+    "motionGrammar": [
+      "cloth lifts, ripples and sags with the wind and with the reader's pointer",
+      "a flag flies harder as support grows",
+      "a lighthouse beam sweeps a dark card",
+      "lake water moves and rings spread from a touch",
+      "stairs fold down into a ramp",
+      "a slack banner pulls tight"
+    ],
+    "interactionSignature": [
+      "push the wind across a banner",
+      "step a strike flag through five years",
+      "steer a lighthouse beam over a list",
+      "turn map layers on and off and touch the water",
+      "fold stairs into a ramp",
+      "press the stripes of a flag and the patches of a quilt",
+      "add hands to a banner until it rises"
+    ],
+    "densityRhythm": "Nine numbered sheets, each a reading block with archival pictures, an instrument and a sheet question, with Michigan boxes or Michigan instruments in sheets 02, 04, 05, 06 and 07, then terms and a closing evaluation.",
+    "archivalBehavior": "Every picture credits its collection and catalog number. Federal law is quoted exactly; one copyrighted telegram is quoted in a short phrase. Drawings made for the lesson are labeled as drawings, and the sheet on Vincent Chin explains why it has no photographs.",
+    "endingLanguage": "The student writes the last word: a one-sentence claim about how far civil rights had expanded by 1990, backed by an accomplishment and a setback from at least two groups."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The orange and gold of the Farah boycott poster, the red, white and black of the farmworkers' strike flag, the indigo and pink inks of the Yanker AIM posters, and the grey cloth tones of John Vachon's 1941 Saginaw photographs",
+    "edgeTreatment": "Cream plates with a dashed stitch line for photographs and posters, instrument desks with a hard indigo offset, and indigo Michigan boxes stitched in cream",
+    "controlLanguage": "Square keys with ink borders that fill indigo when chosen, pattern-piece buttons with dashed cut lines, and cloth patches and stripes that are themselves buttons",
+    "spacingLanguage": "Each section is a numbered sheet with a red stitched patch for its number, a short name and its years, like pieces laid out on a cutting table",
+    "transitionLanguage": "Natural scrolling. Nine elements are live HTML redrawn through HTML in canvas: a title banner, a strike flag, a rally banner, an eight-stripe flag and a quilt on a wind-blown cloth mesh, a lighthouse beam over a night card, moving water on the treaty map, 3D stairs that fold into a ramp and a sheet of pressed braille. Each stays plain HTML where HTML in canvas is missing."
+  }
+}

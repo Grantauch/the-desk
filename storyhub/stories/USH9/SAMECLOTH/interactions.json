@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SAMECLOTH",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "pattern",
+      "type": "tool-picker",
+      "teaches": "Which five tools the Black freedom movement proved and which later movements reused each one",
+      "studentAction": "Presses one of five pattern pieces: sue, boycott, sit in, march, pass a law",
+      "feedback": "A readout names where the tool was first cut and who cut it again, with Michigan examples",
+      "staticFallback": "Plain HTML buttons and text; the first tool shows without any action",
+      "identityFit": "Paper pattern pieces with dashed cut lines",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "pattern",
+      "type": "html-in-canvas-cloth-banner",
+      "teaches": "That the lesson's five movements share one set of tools",
+      "studentAction": "Reads the title banner and moves the pointer or a finger across it",
+      "feedback": "The live HTML title is drawn on a woven cloth mesh strung between two poles; it ripples in the wind and bellies where the pointer pushes",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML styled as a stitched cloth panel. Reduced motion holds the cloth still",
+      "identityFit": "The hub's signature object: a banner cut from plain cloth",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "fields",
+      "type": "html-in-canvas-flag",
+      "teaches": "How support for the grape strike grew from a local walkout in 1965 to contracts in 1970 and a state law in 1975",
+      "studentAction": "Steps through five years",
+      "feedback": "A red strike flag drawn from live HTML hangs limp in 1965 and flies harder each year, and a readout explains what changed",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML drawn as a flat flag with the same readout. Reduced motion changes the pose without flapping",
+      "identityFit": "A strike flag in the farmworkers' colors, on the same cloth as the banner",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "rock",
+      "type": "html-in-canvas-lighthouse-beam",
+      "teaches": "How long four Native protests lasted and what each demanded",
+      "studentAction": "Steers a lighthouse beam across a dark card, stops the sweep, or turns the lights on",
+      "feedback": "The live HTML list sits in darkness; a beam with fog lights whatever it crosses, following the pointer or sweeping by itself",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a dark card with light text. Reduced motion stops the sweep and raises the light so every line can be read",
+      "identityFit": "Alcatraz at night, with its lighthouse",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "water",
+      "type": "html-in-canvas-water-map",
+      "teaches": "What the 1836 treaty ceded and where the fishing right it kept still applies",
+      "studentAction": "Turns three map layers on and off and touches the lakes",
+      "feedback": "The Great Lakes on a live SVG map of Michigan move like water with glints and caustics, a touch sends out rings, and a readout explains each layer",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a flat map with the same layers, legend and text. Reduced motion stills the water",
+      "identityFit": "A printed map whose water is alive, because the case was about the water",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "steps",
+      "type": "html-in-canvas-3d-stairs",
+      "teaches": "That a law on paper changed nothing until the Section 504 rules were signed on day 24 of the sit-in",
+      "studentAction": "Steps through five moments from before 1977 to 1990 and moves the pointer to look around",
+      "feedback": "Five steps drawn in 3D from live HTML carry the name of a place stairs kept shut; when the rules are signed the staircase folds flat into a ramp and each sign changes to a place that opened",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a stack of labeled bars that change color and wording. Reduced motion switches between stairs and ramp at once",
+      "identityFit": "Painted steps and signs, the barrier the movement named",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "steps",
+      "type": "html-in-canvas-embossed-braille",
+      "teaches": "That Section 504 copied Title VI of the Civil Rights Act almost word for word",
+      "studentAction": "Switches between the 1964 and 1973 sentences and moves the pointer to change the light",
+      "feedback": "The changed words are underlined, and the title is pressed up in braille dots that catch light and cast shadows on a paper sheet",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML with flat dots. Reduced motion keeps the light still",
+      "identityFit": "Paper pressed into braille, a medium the movement used",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "ballot",
+      "type": "html-in-canvas-stripe-flag",
+      "teaches": "Which moments from 1965 to 1986 were tactics, gains or setbacks for gay Americans, including two Michigan firsts",
+      "studentAction": "Presses any of eight stripes",
+      "feedback": "An eight-stripe flag drawn from live HTML waves on a pole; every stripe is still a real button, a hidden pass finds the stripe under the pointer on the bent cloth, and a readout tells the story",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as eight flat stripes that are the same buttons. Reduced motion holds the flag still",
+      "identityFit": "The eight stripes of the first rainbow flag, each one a year",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "verdict",
+      "type": "html-in-canvas-rally-banner",
+      "teaches": "That the Vincent Chin case brought separate communities together as one movement",
+      "studentAction": "Adds or removes each of four groups that joined American Citizens for Justice",
+      "feedback": "A Justice for Vincent Chin banner drawn from live HTML sags between its poles and pulls tighter with each group added, with a line about what changed",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a flat banner with the same buttons and text. Reduced motion changes the pose without rippling",
+      "identityFit": "A rally banner on the same cloth as the title",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "ledger",
+      "type": "gain-setback-sort",
+      "teaches": "How to weigh accomplishments against setbacks, the skill the standard asks for",
+      "studentAction": "Sorts ten outcomes as a gain or a setback",
+      "feedback": "Each card explains the outcome and where it is both; a tally counts cards sorted and first-try matches",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Ledger cards on the instrument desk",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "close",
+      "type": "html-in-canvas-quilt",
+      "teaches": "What each movement borrowed and what it added",
+      "studentAction": "Presses any of six patches",
+      "feedback": "A quilt drawn from live HTML hangs from a line and sways; each patch is a real button and a readout names the borrowed tool and the new idea",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a grid of six flat patches that are the same buttons. Reduced motion holds the quilt still",
+      "identityFit": "Six patches of different cloth held by the same thread",
+      "status": "implemented"
+    }
+  ]
+}
