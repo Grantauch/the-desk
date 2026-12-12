@@ -912,7 +912,7 @@ function Glass(sheet,o){
     var ptr=[0,0],aim=[0,0],tw={},visible=false,raf=0,t0=performance.now(),last=0;
     function layout(){
       var r=ghost.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);dpr=Math.min(1.75,window.devicePixelRatio||1);
-      canvas.style.left=(-padX)+'px';canvas.style.top=(-padY)+'px';canvas.style.width=(W+2*padX)+'px';canvas.style.height=(H+2*padY)+'px';
+      canvas.style.left=(ghost.offsetLeft-padX)+'px';canvas.style.top=(ghost.offsetTop-padY)+'px';canvas.style.width=(W+2*padX)+'px';canvas.style.height=(H+2*padY)+'px';
       canvas.width=Math.ceil((W+2*padX)*dpr);canvas.height=Math.ceil((H+2*padY)*dpr);
       sheet.style.width=W+'px';dirty=true;kick();
     }
@@ -962,7 +962,7 @@ function Glass(sheet,o){
     }
     new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)kick()}).observe(stage);
     if('ResizeObserver' in window){var lh=0,lw=0;new ResizeObserver(function(){var r=ghost.getBoundingClientRect();if(Math.abs(r.height-lh)>.5||Math.abs(r.width-lw)>.5){lh=r.height;lw=r.width;layout()}}).observe(ghost)}
-    else addEventListener('resize',layout);
+    addEventListener('resize',layout);
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){dirty=true;layout()});
     layout();api.live=true;
     setTimeout(function(){if(!paints||!ready){console.warn('[glass '+o.name+'] HTML in canvas did not paint',err);undo()}},3500);
