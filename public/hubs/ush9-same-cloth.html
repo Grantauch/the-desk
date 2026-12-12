@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cut from the Same Cloth | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on how the civil rights movement widened after 1965: farmworkers, Native nations, Americans with disabilities, gay Americans and Asian Americans, their gains and setbacks, with Michigan's farmworker march, treaty fishing case, East Lansing and Ann Arbor, and Vincent Chin.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#efe6d2;--canvas2:#e5d9be;--thread:#fbf6ea;--ink:#241b17;--soft:#5c4f45;--line:#cbbd9c;
+  --indigo:#263a6b;--indigo2:#1b2a50;--red:#b3261e;--gold:#e0a021;--goldtx:#7a5200;--teal:#17706f;
+  --disp:'Alfa Slab One','Rockwell','Georgia',serif;--cond:'Barlow Condensed','Arial Narrow',sans-serif;--ui:'Barlow','Helvetica Neue',sans-serif;--serif:'Literata',Georgia,serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 1.08rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+/* unbleached canvas weave */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;background:
+  repeating-linear-gradient(0deg,rgba(36,27,23,.035) 0 1px,transparent 1px 3px),
+  repeating-linear-gradient(90deg,rgba(36,27,23,.03) 0 1px,transparent 1px 3px)}
+main{position:relative;z-index:2}
+a{color:var(--indigo)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* HTML in canvas stages, each with a plain HTML fallback */
+.stage{position:relative}
+.stage canvas.hic{display:block;width:100%;position:relative;z-index:1}
+.hicnote{font:600 .74rem/1.45 var(--ui);letter-spacing:.04em;color:var(--soft);margin:10px 0 0;text-transform:uppercase}
+/* poles for cloth that is strung up */
+.stage.live.poles::before,.stage.live.poles::after,.stage.live.pole::before{content:"";position:absolute;top:-8px;bottom:-26px;width:11px;border-radius:6px;background:linear-gradient(90deg,#5b3d25,#a97c50 42%,#6b4a2e 70%,#4a301c);box-shadow:3px 4px 6px rgba(36,27,23,.28);z-index:0}
+.stage.live.poles::before,.stage.live.pole::before{left:calc(var(--padx,20px) - 9px)}
+.stage.live.poles::after{right:calc(var(--padx,20px) - 9px)}
+.stage.live.pole::before{bottom:-4px}
+.stage.live.poles+.hicnote{margin-top:38px;text-align:center}
+#embStage.live canvas.hic{border:1px solid var(--line);box-shadow:0 14px 22px -18px rgba(36,27,23,.6)}
+.stage.live.line::before{content:"";position:absolute;left:0;right:0;top:calc(var(--pady,16px) - 2px);height:4px;border-radius:2px;background:linear-gradient(180deg,#8a6a45,#5b3d25);box-shadow:0 3px 5px rgba(36,27,23,.25);z-index:0}
+
+/* hero */
+.hero{padding:6vh 0 5vh;position:relative;overflow:hidden}
+.kick{font:700 .8rem/1.4 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:0 0 18px;text-align:center}
+.banner{background:var(--thread);padding:clamp(18px,4vw,46px) clamp(14px,4vw,54px) clamp(20px,4vw,44px);text-align:center;position:relative}
+.banner.flat{box-shadow:0 22px 34px -22px rgba(36,27,23,.6);outline:2px dashed rgba(38,58,107,.5);outline-offset:-9px}
+.banner .b-top{font:700 clamp(.9rem,1.9vw,1.25rem)/1.2 var(--cond);letter-spacing:.3em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+h1{font:400 clamp(2.5rem,8.6vw,6.6rem)/.96 var(--disp);letter-spacing:.005em;margin:0;color:var(--indigo)}
+h1 em{font-style:normal;color:var(--red)}
+.banner .b-bot{font:600 clamp(.95rem,2vw,1.35rem)/1.3 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin:14px 0 0}
+.herotext{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,56px);align-items:start;margin-top:clamp(40px,6vh,64px)}
+.hero .lede{font-size:clamp(1.06rem,1.4vw,1.2rem);margin:0}
+.swatches{margin:0;padding:0;list-style:none;border-top:3px solid var(--indigo)}
+.swatches li{border-bottom:1px dashed var(--line)}
+.swatches a{display:flex;gap:12px;align-items:baseline;padding:8px 0;color:var(--ink);text-decoration:none;font:600 .95rem/1.25 var(--ui)}
+.swatches a b{font:400 1rem/1 var(--disp);color:var(--red);min-width:1.9em}
+.swatches a:hover{color:var(--indigo)}
+
+/* sections */
+section.sh{padding:clamp(60px,9vh,108px) 0 clamp(40px,6vh,70px);position:relative}
+section.sh:nth-of-type(even){background:rgba(229,217,190,.6)}
+.slug{display:flex;align-items:center;gap:16px;margin-bottom:24px;border-bottom:3px solid var(--indigo);padding-bottom:12px}
+.slug .no{font:400 clamp(1.5rem,3vw,2.1rem)/1 var(--disp);color:var(--thread);background:var(--red);padding:.42em .5em .36em;outline:2px dashed rgba(251,246,234,.8);outline-offset:-5px;flex:none}
+.slug .name{font:700 1.05rem/1.2 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--indigo)}
+.slug .when{margin-left:auto;font:700 1.15rem/1 var(--cond);letter-spacing:.1em;color:var(--goldtx)}
+h2{font:400 clamp(1.9rem,4.2vw,3.1rem)/1.06 var(--disp);margin:0 0 22px;color:var(--ink)}
+h3{font:700 1.15rem/1.25 var(--ui);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:26px}
+blockquote{margin:24px 0;padding:16px 20px;background:var(--indigo);color:var(--thread);font:600 1.12rem/1.5 var(--serif);outline:2px dashed rgba(251,246,234,.55);outline-offset:-6px}
+blockquote cite{display:block;font:700 .74rem/1.4 var(--ui);font-style:normal;letter-spacing:.12em;color:#f3c766;margin-top:8px;text-transform:uppercase}
+figure{margin:0}
+/* a photo sewn on like a patch */
+.plate{background:var(--thread);padding:14px 14px 6px;position:relative;box-shadow:0 14px 22px -16px rgba(36,27,23,.7)}
+.plate::before{content:"";position:absolute;inset:5px;border:2px dashed rgba(38,58,107,.5);pointer-events:none}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .88rem/1.45 var(--serif);padding:10px 2px 8px}
+.plate figcaption small{display:block;font:600 .68rem/1.4 var(--ui);letter-spacing:.06em;color:var(--soft);margin-top:4px;text-transform:uppercase}
+.plate.sm{max-width:360px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start;margin-top:30px}
+/* the Michigan patch: indigo denim with a running stitch */
+.mich{background:var(--indigo);color:var(--thread);padding:26px 26px 22px;margin:34px 0 0;position:relative;outline:2px dashed rgba(251,246,234,.6);outline-offset:-8px}
+.mich b.k{display:inline-block;font:700 .95rem/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:var(--gold);padding:7px 11px 6px;margin-bottom:12px}
+.mich .pair{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+.mich .plate{color:var(--ink)}
+.mich a{color:#f3c766}
+.mich p:last-child{margin-bottom:0}
+
+/* instruments */
+.desk{background:var(--thread);border:2px solid var(--ink);padding:clamp(18px,3vw,28px);margin:34px 0 0;box-shadow:7px 7px 0 var(--indigo)}
+.desk .lab{font:700 1rem/1.2 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:700 .86rem/1 var(--ui);letter-spacing:.02em;background:#fff;color:var(--ink);border:2px solid var(--ink);padding:10px 14px;cursor:pointer;border-radius:4px}
+.key:hover{background:var(--canvas)}
+.key[aria-pressed=true]{background:var(--indigo);color:var(--thread);border-color:var(--indigo)}
+.readout{font:400 1.02rem/1.6 var(--serif);min-height:3.2em;margin:14px 0 0}
+.readout strong{font-family:var(--ui);font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center}
+
+/* 01 pattern pieces */
+.pieces{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.piece{font:inherit;text-align:left;background:#fff;border:2px dashed var(--indigo);padding:12px 12px 10px;cursor:pointer;color:var(--ink);border-radius:0}
+.piece b{display:block;font:400 1.15rem/1.1 var(--disp);color:var(--indigo);margin-bottom:4px}
+.piece span{display:block;font:600 .8rem/1.3 var(--ui);color:var(--soft)}
+.piece[aria-pressed=true]{background:var(--indigo);border-style:solid}
+.piece[aria-pressed=true] b{color:var(--thread)}
+.piece[aria-pressed=true] span{color:#e9dfc8}
+
+/* 02 strike flag */
+.flagstage{max-width:520px;margin:0 auto}
+.flag{background:var(--red);aspect-ratio:3/2;display:grid;place-items:center;position:relative}
+.flag.flat{box-shadow:0 18px 26px -18px rgba(36,27,23,.7)}
+.flag .disc{width:62%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center}
+.flag .disc b{display:block;font:400 clamp(1.7rem,6vw,2.9rem)/1 var(--disp);color:#111;letter-spacing:.02em}
+.flag .disc span{display:block;font:700 clamp(.7rem,1.8vw,.95rem)/1.2 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:#111;margin-top:4px}
+.steps5{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px}
+
+/* 03 the rock at night */
+.night{background:#0d1626;color:#dfe6f2;padding:clamp(18px,3vw,30px);position:relative;overflow:hidden}
+.night .isle{position:relative;height:clamp(70px,14vw,120px);margin:0 0 14px}
+.night .isle i{position:absolute;display:block;background:#05090f}
+.night .isle .rock{left:8%;right:10%;bottom:0;height:42%;clip-path:polygon(0 100%,3% 62%,12% 40%,24% 34%,31% 10%,44% 6%,58% 14%,66% 0,78% 6%,86% 38%,95% 60%,100% 100%)}
+.night .isle .tower{left:27%;bottom:38%;width:2.2%;height:58%}
+.night .isle .tank{left:71%;bottom:44%;width:6%;height:26%;border-radius:3px 3px 0 0}
+.night .isle .legs{left:72.5%;bottom:30%;width:3%;height:18%;background:none;border-left:3px solid #05090f;border-right:3px solid #05090f}
+.night .isle .lamp{left:27.1%;bottom:96%;width:2%;aspect-ratio:1;border-radius:50%;background:#ffe9a8;box-shadow:0 0 14px 6px rgba(255,233,168,.55)}
+.night .sea{position:absolute;left:0;right:0;top:calc(clamp(70px,14vw,120px) + clamp(18px,3vw,30px));height:3px;background:linear-gradient(90deg,transparent,#31435f,transparent)}
+.night h3{font:400 clamp(1.3rem,3vw,1.9rem)/1.1 var(--disp);color:#ffe9a8;margin:0 0 12px}
+.holds{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.holds li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;align-items:start;border-top:1px solid #2a3a55;padding-top:10px}
+.holds b{font:700 1.5rem/1 var(--cond);letter-spacing:.04em;color:#ffe9a8}
+.holds b small{display:block;font:600 .72rem/1.2 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:#b7c4d8;margin-top:3px}
+.holds span{font:400 .98rem/1.5 var(--serif);color:#dfe6f2}
+.holds strong{font-family:var(--ui);color:#fff}
+
+/* 04 the water map */
+.mapsheet{background:#e7dcc0;position:relative}
+.mapsheet.flat{box-shadow:0 18px 28px -20px rgba(36,27,23,.7);border:1px solid var(--line)}
+.mapsheet svg{display:block;width:100%;height:auto}
+.mapsheet .l-cess,.mapsheet .l-water,.mapsheet .l-places{transition:opacity .4s}
+.mapsheet:not(.cess) .l-cess,.mapsheet:not(.water) .l-water,.mapsheet:not(.places) .l-places{opacity:0}
+.mapsheet text{font-family:var(--ui);font-weight:700}
+.maplegend{display:flex;flex-wrap:wrap;gap:8px 16px;font:600 .8rem/1.2 var(--ui);margin:12px 0 0;color:var(--soft)}
+.maplegend span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(36,27,23,.35)}
+.maplegend .lc::before{background:#dcb561}.maplegend .lw::before{background:#5fb3c4}.maplegend .lo::before{background:#b7d3da}
+
+/* 05 steps into a ramp, and the embossed sentence */
+.stairstage{max-width:560px;margin:0 auto}
+.stairs{display:grid}
+.stairs .st{display:grid;grid-template-rows:38px 34px}
+.stairs .st .tread{background:#f4ecd9;border-top:1px solid #d7c9a8}
+.stairs .st .riser{background:#c9b891;display:flex;align-items:center;justify-content:center;gap:10px;font:700 clamp(.82rem,2.4vw,1.08rem)/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:#241b17;padding:0 8px;text-align:center;border-top:1px solid #a8966c}
+.stairs.open .st .riser{background:var(--teal);color:#fff;border-top-color:#0f5453}
+.stairs.open .st .tread{background:#dff0ea}
+.stairs.flat{box-shadow:0 18px 26px -20px rgba(36,27,23,.7);border:1px solid var(--line)}
+.emboss{background:#fbf8f0;padding:clamp(18px,3vw,30px);font:400 clamp(1rem,1.6vw,1.12rem)/1.75 var(--serif);color:#2b2622}
+.emboss.flat{border:1px solid var(--line);box-shadow:0 14px 22px -18px rgba(36,27,23,.6)}
+.emboss .br{display:flex;flex-wrap:wrap;gap:7px 9px;margin:0 0 16px}
+.emboss .cell{display:grid;grid-template-columns:repeat(2,9px);grid-template-rows:repeat(3,9px);gap:3px 4px}
+.emboss .cell i{display:block;border-radius:50%;background:transparent}
+.emboss .cell i.on{background:#2c46ff}
+.emboss .cell.sp{width:10px}
+.emboss mark{background:none;color:inherit;border-bottom:3px solid var(--gold);padding:0 1px}
+.emboss.cmp mark{background:#fbe6b0}
+.emboss cite{display:block;font:700 .72rem/1.4 var(--ui);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#5c4f45;margin-top:12px}
+
+/* 06 the eight stripe flag used as a timeline */
+.stripestage{max-width:640px;margin:0 auto}
+.stripes{display:grid}
+.stripe{font:inherit;display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:10px;align-items:center;border:0;border-radius:0;padding:10px 14px;text-align:left;cursor:pointer;min-height:46px;color:#16110e}
+.stripe b{font:700 1.3rem/1 var(--cond);letter-spacing:.04em}
+.stripe span{font:600 .95rem/1.25 var(--ui)}
+.stripe i{font:700 .7rem/1 var(--ui);font-style:normal;letter-spacing:.1em;text-transform:uppercase;border:2px solid currentColor;padding:4px 6px 3px;border-radius:3px}
+.stripe[aria-pressed=true]{box-shadow:inset 0 0 0 4px #16110e}
+.stripe.s1{background:#ff8fc0}.stripe.s2{background:#f26b5e}.stripe.s3{background:#f79a3a}.stripe.s4{background:#f6d743}.stripe.s5{background:#6dbf63}.stripe.s6{background:#4fc3c8}.stripe.s7{background:#2f4a9e;color:#fff}.stripe.s8{background:#6a2c91;color:#fff}
+.stripe.s7[aria-pressed=true],.stripe.s8[aria-pressed=true]{box-shadow:inset 0 0 0 4px #fff}
+.stripes.flat{box-shadow:0 18px 26px -20px rgba(36,27,23,.7)}
+
+/* 07 the rally banner */
+.rally{background:#fdfbf5;padding:clamp(16px,3.4vw,34px) clamp(12px,3vw,30px);text-align:center}
+.rally.flat{box-shadow:0 18px 26px -20px rgba(36,27,23,.7);border:1px solid var(--line)}
+.rally b{display:block;font:400 clamp(1.6rem,6.4vw,4rem)/1 var(--disp);color:#111;letter-spacing:.01em}
+.rally span{display:block;font:700 clamp(.8rem,2vw,1.15rem)/1.2 var(--cond);letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-top:10px}
+.hands{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0 0;min-height:30px}
+.hands em{font:700 .78rem/1 var(--ui);font-style:normal;background:var(--indigo);color:var(--thread);padding:7px 10px 6px;border-radius:999px}
+.sentence{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}
+.sentence div{background:#fff;border:2px solid var(--ink);padding:12px 14px}
+.sentence b{display:block;font:400 1.5rem/1 var(--disp);color:var(--red)}
+.sentence span{font:600 .82rem/1.3 var(--ui);color:var(--soft)}
+
+/* 08 ledger sorter */
+.sort{display:grid;gap:10px}
+.arg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;background:#fff;border:1px solid var(--line)}
+.arg p{margin:0;font-size:.98rem;line-height:1.45}
+.arg .btns{display:flex;gap:6px}
+.arg .key{padding:8px 10px;font-size:.78rem}
+.arg .fb{grid-column:1/-1;font-size:.9rem;color:var(--soft);display:none}
+.arg.ok{border-color:var(--teal);box-shadow:inset 5px 0 0 var(--teal)}
+.arg.bad{border-color:#b26a52;box-shadow:inset 5px 0 0 #b26a52}
+.arg.ok .fb,.arg.bad .fb{display:block}
+.tally{font:700 1rem/1.3 var(--ui);margin:14px 0 0}
+
+/* 09 the quilt */
+.quiltstage{max-width:760px;margin:0 auto}
+.quilt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:var(--thread);padding:10px}
+.quilt.flat{box-shadow:0 18px 28px -20px rgba(36,27,23,.7)}
+.patch{font:inherit;border:0;border-radius:0;margin:4px;padding:16px 10px 14px;min-height:112px;cursor:pointer;text-align:center;color:#fff;outline:2px dashed rgba(255,255,255,.75);outline-offset:-7px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.patch b{font:400 clamp(.95rem,2.4vw,1.35rem)/1.05 var(--disp);letter-spacing:.01em}
+.patch span{font:700 clamp(.66rem,1.5vw,.8rem)/1.2 var(--cond);letter-spacing:.14em;text-transform:uppercase}
+.patch.p0{background:#241b17}.patch.p1{background:#b3261e}.patch.p2{background:#17706f}.patch.p3{background:#263a6b}.patch.p4{background:#6a2c91}.patch.p5{background:#8a5a07}
+.patch[aria-pressed=true]{outline-style:solid;outline-width:4px;outline-color:#fff}
+
+/* questions, terms, footer */
+.qbox{background:#fff;border:2px solid var(--ink);padding:clamp(18px,3vw,28px);margin:34px 0 0}
+.qbox h4{font:700 1rem/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.q label{display:block;font:600 1.04rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:2px solid var(--ink);background:var(--thread);color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:600 .74rem/1.3 var(--ui);color:var(--soft);margin-top:6px}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--thread);border:2px dashed var(--indigo);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:400 1.1rem/1.1 var(--disp);color:var(--indigo);margin-bottom:6px}
+.term i{display:block;font:600 .74rem/1.4 var(--ui);font-style:normal;color:var(--soft);margin-top:8px}
+footer{padding:60px 0 120px;border-top:3px solid var(--indigo);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:700 .8rem/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(239,230,210,.98) 62%,rgba(239,230,210,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .78rem/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;background:#fff;color:var(--ink);border:2px solid var(--ink);padding:8px 12px 7px;cursor:pointer;border-radius:4px}
+.cast button[aria-expanded=true]{background:var(--indigo);border-color:var(--indigo);color:var(--thread)}
+.castnow{font:700 1rem/1.2 var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:#fff;color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--indigo)}
+.castpanel b{display:block;font:700 .95rem/1 var(--cond);letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+@media (max-width:860px){
+  .herotext,.cols,.mich .pair,.two{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:7px 9px 6px;font-size:.72rem}
+  .slug{flex-wrap:wrap}.slug .when{margin-left:0;flex-basis:100%}
+  .arg{grid-template-columns:1fr}
+  .pieces{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trio{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){.mapsheet .l-places text,.mapsheet g.l-cess text{font-size:21px}.mapsheet g[font-style] text{font-size:19px}.pair{grid-template-columns:1fr}.trio{grid-template-columns:1fr}.quilt{grid-template-columns:repeat(2,minmax(0,1fr))}.stripe{grid-template-columns:3.4em minmax(0,1fr)}.stripe i{grid-column:2;justify-self:start}.holds li{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#pattern">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="Cut from the same cloth" data-who="Farmworkers, Native nations, Americans with disabilities, gay Americans and Asian Americans, among them Cesar Chavez, Dolores Huerta, Big Abe LeBlanc of Bay Mills, Judy Heumann, Kathy Kozachenko of Ann Arbor and Lily Chin of Detroit." data-what="How the civil rights movement widened after 1965 as other groups picked up its tools, and what they won and lost." data-when="1965 to 1990" data-where="California vineyards, Alcatraz Island, Wounded Knee, San Francisco, Washington and, in Michigan, Saginaw, Lansing, East Lansing, Ann Arbor, Bay Mills and Detroit.">
+ <div class="wrap">
+  <p class="kick">U.S. History 9 · Unit 8 · Civil Rights and the Soundtrack of a Movement</p>
+  <div class="stage poles" id="heroStage">
+   <div class="banner flat" id="heroSheet">
+    <p class="b-top">1965 to 1990 · five movements</p>
+    <h1>cut from the <em>same cloth</em></h1>
+    <p class="b-bot">Boycott · Sit in · March · Sue · Pass a law</p>
+   </div>
+  </div>
+  <p class="hicnote" id="heroNote">In browsers with HTML in canvas this banner is real cloth strung between two poles. Move across it to push the wind.</p>
+  <div class="herotext">
+   <p class="lede">By 1965 Black Americans had forced the country to outlaw segregation and protect the vote, and they had done it with a set of tools anyone could study: the boycott, the sit-in, the march, the lawsuit and the new law. Other Americans who had been shut out were watching. Over the next twenty-five years farmworkers, Native nations, people with disabilities, gay Americans and Asian Americans picked up the same tools and cut their own movements from the same cloth. This lesson follows what each one won, what each one lost, and how much of it happened in Michigan.</p>
+   <ol class="swatches" aria-label="Sheets in this lesson">
+    <li><a href="#pattern"><b>01</b>The pattern</a></li><li><a href="#fields"><b>02</b>The fields</a></li><li><a href="#rock"><b>03</b>The rock</a></li><li><a href="#water"><b>04</b>The water</a></li><li><a href="#steps"><b>05</b>The steps</a></li><li><a href="#ballot"><b>06</b>The ballot</a></li><li><a href="#verdict"><b>07</b>The verdict</a></li><li><a href="#ledger"><b>08</b>The ledger</a></li><li><a href="#close"><b>09</b>Your claim</a></li>
+   </ol>
+  </div>
+ </div>
+</header>
+
+<section class="sh" id="pattern" data-who="The Black freedom movement and the Americans who were watching it: farmworkers, Native people, people with disabilities, gay Americans and Asian Americans." data-what="The five tools the civil rights movement proved between 1954 and 1965, and the sentence in the Civil Rights Act that later laws copied." data-when="1954 to 1965" data-where="Montgomery, Greensboro, Selma, Washington and living rooms with a television.">
+ <div class="wrap">
+  <div class="slug"><span class="no">01</span><span class="name">The pattern</span><span class="when">1954 to 1965</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Five tools anyone could pick up</h2>
+    <p>The earlier lessons in this unit followed the Black freedom movement from the Montgomery bus boycott to the March on Washington and the Voting Rights Act. Along the way the movement showed the whole country what worked. Lawyers won <i>Brown v. Board of Education</i> in 1954. Bus riders in Montgomery stayed off the buses for 381 days. Four college students sat down at a Greensboro lunch counter in 1960. A quarter of a million people marched in Washington in 1963. Then Congress passed the Civil Rights Act of 1964 and the Voting Rights Act of 1965.</p>
+    <p>Millions of other Americans faced discrimination too, and many of them had marched, sat in or sent money. Mexican American and Filipino farmworkers were left out of the laws that protected other workers. Native nations were losing land and treaty rights. Children with disabilities could legally be turned away from public school. Gay men and lesbians could be fired, arrested or locked in a hospital. Asian Americans were treated as foreigners in their own country.</p>
+    <p>One sentence in the 1964 law turned out to matter for all of them. Title VI says that no person can be shut out of any program that gets federal money because of race, color or national origin. Within ten years Congress had copied that sentence, nearly word for word, for women in Title IX and for people with disabilities in Section 504. You will see it again on sheet 05.</p>
+   </div>
+   <div class="stack">
+    <blockquote>"Our separate struggles are really one."<cite>Martin Luther King Jr., telegram to Cesar Chavez, 1966</cite></blockquote>
+    <p>This lesson uses one test on every movement. Michigan's standard asks you to <strong>evaluate</strong>: to weigh the accomplishments against the setbacks and decide how far civil rights had really expanded by 1990.</p>
+   </div>
+  </div>
+  <div class="desk" id="toolDesk">
+   <p class="lab">Instrument · The pattern pieces</p>
+   <p class="how">Pick a tool. See where the Black freedom movement cut it first and who cut it again.</p>
+   <div class="pieces" role="group" aria-label="The five tools">
+    <button type="button" class="piece" data-t="sue" aria-pressed="true"><b>Sue</b><span>Take a test case to court</span></button>
+    <button type="button" class="piece" data-t="boycott" aria-pressed="false"><b>Boycott</b><span>Stop buying</span></button>
+    <button type="button" class="piece" data-t="sit" aria-pressed="false"><b>Sit in</b><span>Stay until they answer</span></button>
+    <button type="button" class="piece" data-t="march" aria-pressed="false"><b>March</b><span>Walk where everyone can see</span></button>
+    <button type="button" class="piece" data-t="law" aria-pressed="false"><b>Pass a law</b><span>Make the win permanent</span></button>
+   </div>
+   <p class="readout" id="toolOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 01</h4>
+   <div class="q"><label for="q-pattern-1">Section 504 for people with disabilities copies the words of Title VI of the Civil Rights Act almost exactly. Why would a new movement reuse the tools, and even the exact words, of an older one? Name one tool from this sheet and one group that picked it up.</label><textarea id="q-pattern-1" name="q-pattern-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="fields" data-who="Filipino and Mexican American farmworkers, Larry Itliong, Cesar Chavez, Dolores Huerta, and in Michigan Ruben Alfaro and the migrant families of the Saginaw Valley." data-what="The Delano grape strike and boycott, the march to Sacramento, and the 1967 farmworker march from Saginaw to Lansing." data-when="1965 to 1975" data-where="Delano and Sacramento, California; El Paso, Texas; grocery stores across the country; Saginaw and Lansing, Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">02</span><span class="name">The fields</span><span class="when">1965 to 1975</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Huelga means strike</h2>
+    <p>When Congress protected the right to join a union in 1935, it left farmworkers out. Thirty years later the people who picked America's fruit and vegetables still had no guaranteed minimum wage on most farms, no overtime, and often no toilets or clean drinking water in the fields.</p>
+    <p>On September 8, 1965, Filipino grape pickers led by Larry Itliong walked out of the vineyards around Delano, California. Eight days later the mostly Mexican American union led by Cesar Chavez and Dolores Huerta voted to join them. The two groups soon merged into the United Farm Workers. Their word for the strike was <i>huelga</i>.</p>
+    <p>Chavez had studied the civil rights movement closely, and the union used its tools one after another. Strikers took a pledge of nonviolence. In the spring of 1966 they marched about 300 miles from Delano to the state capitol in Sacramento and arrived on Easter Sunday. In 1968 Chavez fasted for 25 days to hold the union to nonviolence. Then they asked the whole country to help with a boycott: do not buy California grapes.</p>
+    <p>It worked the way Montgomery had. Volunteers stood outside grocery stores in Detroit, Boston, Chicago and Toronto. Millions of shoppers stopped buying grapes. On July 29, 1970, the Delano growers signed union contracts. In 1975 California passed the first law on the mainland that protected farmworkers' right to organize.</p>
+    <p>The gains had limits. Growers fought back by signing with a rival union, the United Farm Workers shrank in the 1980s, and farmworkers are still left out of the 1935 federal labor law today. The idea spread anyway. In El Paso, Texas, about 4,000 garment workers, most of them Mexican American women, struck the Farah pants company from 1972 to 1974 and won their union with a national boycott. Dolores Huerta's slogan from 1972, <i>Sí, se puede</i>, "Yes, it can be done," outlived all of it.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/same-cloth/assets/chavez-1979.webp" width="624" height="932" alt="Cesar Chavez in a sweater with a union button, speaking during an interview." loading="lazy"><figcaption>Cesar Chavez in 1979, during an interview in Washington.<small>Marion S. Trikosko, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-40915</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/grapes-1970.webp" width="953" height="655" alt="The back bumper of a 1970 car with a bumper sticker that reads Don't Eat Grapes." loading="lazy"><figcaption>A bumper sticker in Washington, March 18, 1970, four months before the growers signed.<small>Marion S. Trikosko, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-40906</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="flagDesk">
+   <p class="lab">Instrument · The strike flag</p>
+   <p class="how">Step through five years. The more Americans who joined in, the harder the wind blows.</p>
+   <div class="two">
+    <div>
+     <div class="stage pole flagstage" id="flagStage">
+      <div class="flag flat" id="flagSheet" role="img" aria-label="A red strike flag with a white circle and the word huelga"><div class="disc"><div><b>HUELGA</b><span>Delano · 1965</span></div></div></div>
+     </div>
+     <p class="hicnote" id="flagNote">In browsers with HTML in canvas this flag flies on a pole and the wind rises with each step.</p>
+    </div>
+    <div>
+     <div class="keys steps5" role="group" aria-label="Year">
+      <button type="button" class="key" data-f="0" aria-pressed="true">1965</button>
+      <button type="button" class="key" data-f="1" aria-pressed="false">1966</button>
+      <button type="button" class="key" data-f="2" aria-pressed="false">1968</button>
+      <button type="button" class="key" data-f="3" aria-pressed="false">1970</button>
+      <button type="button" class="key" data-f="4" aria-pressed="false">1975</button>
+     </div>
+     <p class="readout" id="flagOut" aria-live="polite"></p>
+    </div>
+   </div>
+  </div>
+  <div class="mich">
+   <b class="k">Michigan connection</b>
+   <div class="pair">
+    <div>
+     <h3>Saginaw to Lansing on foot, Easter 1967</h3>
+     <p>Michigan's farms depended on migrant families too. Every summer tens of thousands of workers, many of them Mexican American families from Texas, came north to thin sugar beets around Saginaw, pick cherries near Traverse City and harvest cucumbers and blueberries. The photographs here were taken for the federal government near Saginaw in August 1941.</p>
+     <p>In 1967 a Lansing barber named Ruben Alfaro, who had been a migrant worker himself, borrowed the California idea. On Good Friday a group set out from Saginaw and walked about 70 miles to the Capitol in Lansing, where they held a rally on Easter Sunday. They wanted migrant workers to have a seat on the state's new migrant labor commission, and they wanted the legislature to stop delaying workers' compensation for farm labor. When nothing changed, pickets came back to the Capitol with signs that read "Gov. Romney Take a Stand." Alfaro told reporters that Governor George Romney had shown sympathy and would not commit to either demand.</p>
+     <p>Michigan helped in California too. In December 1965 Walter Reuther of Detroit, president of the United Auto Workers, walked the picket line in Delano and pledged $5,000 a month to the strikers.</p>
+    </div>
+    <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/saginaw-worker-1941.webp" width="963" height="698" alt="A farmworker in a work shirt stands beside a sign reading Property of Mich. Sugar Co. Saginaw Plant 531." loading="lazy"><figcaption>A Mexican sugar beet worker at Saginaw Farms, August 1941.<small>John Vachon, Farm Security Administration, Library of Congress, LC-USF34-063704-D</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="trio">
+   <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/saginaw-family-1941.webp" width="690" height="896" alt="A large family of sugar beet workers stands on the wooden steps of a small house." loading="lazy"><figcaption>A family of Mexican sugar beet workers, Saginaw County, August 1941.<small>John Vachon, FSA, Library of Congress, LC-USF34-063888-D</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/saginaw-home-1941.webp" width="963" height="693" alt="A smiling mother sits with two young children on a bed inside a plain room." loading="lazy"><figcaption>The wife and children of a sugar beet worker at home, Saginaw Farms, August 1941.<small>John Vachon, FSA, Library of Congress, LC-USF34-063705-D</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/farah-poster.webp" width="679" height="996" alt="An orange and gold poster of a shouting woman with her fist raised. It reads Viva la huelga, boycott Farah pants." loading="lazy"><figcaption>A poster from the Farah strike and boycott, 1972 to 1974.<small>Yanker Poster Collection, Library of Congress, LC-USZC4 yan 1a35741</small></figcaption></figure>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 02</h4>
+   <div class="q"><label for="q-fields-1">The farmworkers used a strike, a march, a fast and a boycott. Which one do you think did the most to win the 1970 contracts, and why? Then explain what the 1967 march from Saginaw to Lansing borrowed from California.</label><textarea id="q-fields-1" name="q-fields-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="rock" data-who="Indians of All Tribes, the American Indian Movement, Oglala Lakota families at Pine Ridge, and Presidents Nixon and Ford." data-what="The occupations of Alcatraz, the Bureau of Indian Affairs and Wounded Knee, the Longest Walk, and the end of the termination policy." data-when="1968 to 1978" data-where="Minneapolis; Alcatraz Island in San Francisco Bay; Washington; Wounded Knee, South Dakota.">
+ <div class="wrap">
+  <div class="slug"><span class="no">03</span><span class="name">The rock</span><span class="when">1968 to 1978</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Twenty-four dollars in glass beads and red cloth</h2>
+    <p>In the 1950s Congress adopted a policy called termination. It ended federal recognition of more than 100 tribes, sold off reservation land and paid Native families to move to cities. By the 1960s a generation of young Native people had grown up in those cities, watched the civil rights movement on television and decided to act.</p>
+    <p>In 1968 Native activists in Minneapolis founded the American Indian Movement, or AIM. Its first project was a street patrol that followed police cars to stop beatings and false arrests. The next year, on November 20, 1969, about ninety Native people calling themselves Indians of All Tribes landed on Alcatraz, the closed federal prison in San Francisco Bay. They pointed to an 1868 treaty that promised unused federal land back to Native people. With a straight face they offered to buy the island for $24 in glass beads and red cloth, the price the Dutch were said to have paid for Manhattan. They held it for nineteen months.</p>
+    <p>More occupations followed. Each one borrowed the sit-in and made it bigger. Use the instrument to read how long each one held.</p>
+    <p>The protesters did not get Alcatraz, and several AIM leaders spent years in court. Two Native men were killed at Wounded Knee. But the government changed course. In July 1970 President Nixon told Congress that termination was wrong and should end. In January 1975 President Gerald Ford of Michigan signed the Indian Self-Determination Act, which let tribes run their own schools, clinics and programs with federal money. In 1978 the Longest Walk helped defeat eleven bills that would have cancelled treaties.</p>
+    <p>One thing set this movement apart. Black Americans had demanded the same rights as every other citizen. Native nations wanted something different: for the United States to keep the treaties it had signed and to respect their right to govern themselves. That idea is called sovereignty. It is the same cloth cut to a different pattern.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/same-cloth/assets/tipi-1978.webp" width="655" height="999" alt="A painted tipi with an American Indian Movement banner stands in front of the Washington Monument." loading="lazy"><figcaption>An American Indian Movement tipi on the grounds of the Washington Monument at the end of the Longest Walk, July 11, 1978.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ds-00753</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="rockDesk">
+   <p class="lab">Instrument · How long they held</p>
+   <p class="how">Four protests, measured in time. Steer the lighthouse beam across the list, or turn the lights on.</p>
+   <div class="stage" id="rockStage">
+    <div class="night flat" id="rockSheet">
+     <div class="isle" aria-hidden="true"><i class="rock"></i><i class="tower"></i><i class="tank"></i><i class="legs"></i><i class="lamp" id="rockLamp"></i></div>
+     <div class="sea" aria-hidden="true"></div>
+     <h3>Alcatraz, November 1969</h3>
+     <ul class="holds">
+      <li><b>19 months<small>1969 to 1971</small></b><span><strong>Alcatraz Island, California.</strong> Indians of All Tribes claim the empty prison under an 1868 treaty and hold it from November 20, 1969 to June 11, 1971.</span></li>
+      <li><b>1 week<small>1972</small></b><span><strong>Bureau of Indian Affairs, Washington.</strong> A caravan called the Trail of Broken Treaties takes over the agency's headquarters and presents a list of Twenty Points.</span></li>
+      <li><b>71 days<small>1973</small></b><span><strong>Wounded Knee, South Dakota.</strong> About 200 Oglala Lakota and AIM members hold the site of the 1890 massacre, surrounded by federal agents, from February 27 to May 8.</span></li>
+      <li><b>5 months<small>1978</small></b><span><strong>The Longest Walk.</strong> Marchers cross about 3,000 miles from San Francisco to Washington to oppose bills that would cancel treaties. None of the bills pass.</span></li>
+     </ul>
+    </div>
+   </div>
+   <div class="keys" role="group" aria-label="Light" style="margin-top:14px;margin-bottom:0">
+    <button type="button" class="key" id="rockSweep" aria-pressed="true">Sweep the beam</button>
+    <button type="button" class="key" id="rockLights" aria-pressed="false">Lights on</button>
+   </div>
+   <p class="hicnote" id="rockNote">In browsers with HTML in canvas this card is the island at night, and the lighthouse beam picks out the words.</p>
+  </div>
+  <div class="trio">
+   <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/wounded-knee-poster.webp" width="661" height="901" alt="A black and white poster. A Native woman and child stand in front of a line of soldiers with rifles. It reads We remember Wounded Knee, 1890 to 1973." loading="lazy"><figcaption>"We remember Wounded Knee, 1890–1973." The poster ties the 1973 occupation to the massacre on the same ground.<small>Yanker Poster Collection, Library of Congress, LC-USZ62-111941</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/wounded-knee-vigil.webp" width="652" height="1003" alt="A poster with a drawing of an elder's face. It reads Prevent a 2nd massacre at Wounded Knee, show your solidarity with the Indian nations, and advertises a 12 hour vigil at the United Nations on May 4." loading="lazy"><figcaption>An AIM poster calling a twelve-hour vigil at the United Nations, May 4, 1973, during the siege.<small>Yanker Poster Collection, Library of Congress, LC-DIG-ppmsca-08113</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/aim-poster.webp" width="649" height="1007" alt="A poster in pink and blue ink of a Native man with long braids. It reads Support the American Indian Movement." loading="lazy"><figcaption>"Support the American Indian Movement," printed for a New York support office in the 1970s.<small>Yanker Poster Collection, Library of Congress, LC-DIG-yan-1a38537</small></figcaption></figure>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 03</h4>
+   <div class="q"><label for="q-rock-1">Native activists used protest tools from the civil rights movement, but their main goal was different. Explain the difference between asking for equal treatment and asking for treaty rights and self-government. Use Alcatraz, Wounded Knee or the Longest Walk as evidence.</label><textarea id="q-rock-1" name="q-rock-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="water" data-who="The Odawa and Ojibwe nations of northern Michigan, Albert “Big Abe” LeBlanc of the Bay Mills Indian Community, state conservation officers, sport fishing groups and federal Judge Noel Fox." data-what="The fight over whether an 1836 treaty still protects tribal fishing in the Great Lakes, settled in court in 1976 and 1979." data-when="1836, then 1971 to 1985" data-where="Whitefish Bay on Lake Superior, the Michigan Supreme Court in Lansing and the federal court in Grand Rapids.">
+ <div class="wrap">
+  <div class="slug"><span class="no">04</span><span class="name">The water</span><span class="when">1836 · 1971 to 1985</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>A net set where the officers could see it</h2>
+    <p>In March 1836 leaders of the Odawa and Ojibwe nations signed a treaty in Washington. They gave up nearly 14 million acres, more than a third of what became the state of Michigan the next year. In return the United States made promises, and Article 13 of the treaty kept one thing back:</p>
+    <blockquote>"The Indians stipulate for the right of hunting on the lands ceded, with the other usual privileges of occupancy, until the land is required for settlement."<cite>Treaty of Washington, March 28, 1836, Article 13</cite></blockquote>
+    <p>Fishing was the most important of those "usual privileges." Odawa and Ojibwe families had netted whitefish and trout in the Great Lakes for centuries and sold their catch. By the 1960s, though, the State of Michigan treated tribal fishers like everyone else. It required state licenses, banned the gill nets they used and arrested people who fished without permission.</p>
+    <p>In 1971 Albert LeBlanc, a commercial fisherman from the Bay Mills Indian Community known as Big Abe, set a gill net in Lake Superior in plain sight of state conservation officers. He wanted the ticket. Like the NAACP lawyers who chose the cases that became <i>Brown v. Board of Education</i>, Bay Mills needed a test case to put the treaty in front of a judge.</p>
+    <p>It worked. In 1976 the Michigan Supreme Court ruled in <i>People v. LeBlanc</i> that the treaty right to fish was still alive. On May 7, 1979, federal Judge Noel Fox in Grand Rapids went further in <i>United States v. Michigan</i>. He found that the tribes had never given up the right to fish in the waters they ceded in 1836, and that the state could not regulate it away.</p>
+    <p>Many people in northern Michigan were furious. Sport fishing groups protested, and tribal fishers had their nets cut, their boats and trucks damaged and their families threatened. In 1985 the tribes, the state and the federal government signed an agreement that divided the treaty waters into zones. It has been renegotiated twice since and is still in force.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/rapids-1900.webp" width="937" height="697" alt="Several canoes with standing men holding long poles and nets work through white rapids, with a bridge in the distance." loading="lazy"><figcaption>Ojibwe fishermen netting whitefish in the rapids of the St. Marys River at Sault Ste. Marie, about 1900.<small>Detroit Publishing Company, Library of Congress, LC-DIG-det-4a08566</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="waterDesk">
+   <p class="lab">Instrument · The treaty map · Michigan</p>
+   <p class="how">Turn the layers on and off. The treaty line is drawn from the 1836 description and is approximate.</p>
+   <div class="keys" role="group" aria-label="Map layers">
+    <button type="button" class="key" data-l="cess" aria-pressed="true">Land ceded in 1836</button>
+    <button type="button" class="key" data-l="water" aria-pressed="true">Treaty waters</button>
+    <button type="button" class="key" data-l="places" aria-pressed="true">Places in this lesson</button>
+   </div>
+   <div class="two">
+    <div>
+     <div class="stage" id="waterStage">
+      <div class="mapsheet flat cess water places" id="waterSheet">
+       <svg viewBox="15 55 607 635" role="img" aria-labelledby="mapT mapD" xmlns="http://www.w3.org/2000/svg">
+        <title id="mapT">Michigan and the 1836 treaty</title>
+        <desc id="mapD">A map of Michigan and the Great Lakes. The land ceded in 1836 covers the northwestern Lower Peninsula and the eastern Upper Peninsula. The treaty waters are northern Lake Michigan, northern Lake Huron and eastern Lake Superior.</desc>
+        <defs><clipPath id="cmif"><path d="M85.0,45.2 88.0,45.4 100.9,43.0 147.7,18.6 164.2,14.7 179.6,22.5 302.0,91.0 411.8,155.0 418.6,181.3 434.0,199.3 438.3,198.8 445.4,193.4 450.0,193.1 460.2,190.0 463.2,190.7 464.9,192.3 464.7,196.6 463.1,200.5 465.6,207.9 466.1,216.1 467.5,222.3 475.3,236.5 479.9,237.7 490.5,234.1 497.1,232.7 500.9,233.3 510.5,242.6 511.3,245.5 502.6,263.3 561.4,300.2 576.2,310.3 605.4,487.9 586.3,537.7 580.7,571.0 576.6,582.5 562.6,595.7 553.8,606.5 539.3,615.0 536.7,619.9 533.9,630.8 534.4,647.4 535.9,650.0 511.6,671.1 417.5,674.9 417.4,669.0 246.0,668.9 258.9,595.7 250.7,512.3 251.6,479.2 259.3,435.9 281.8,360.4 294.4,340.9 313.6,322.3 277.6,299.8 253.5,299.8 244.3,316.0 231.9,326.6 229.1,338.2 215.4,332.8 212.5,328.9 210.8,324.9 210.7,320.7 214.8,310.5 214.7,307.9 212.4,306.7 207.3,308.6 202.1,308.9 200.4,308.2 199.8,306.5 200.9,300.5 204.0,294.4 204.0,288.7 205.4,285.4 204.1,279.3 204.4,276.4 202.2,273.2 196.4,269.0 182.7,263.4 184.1,257.2 183.5,254.5 180.2,250.5 165.8,245.8 156.1,243.6 146.4,243.6 139.5,241.9 131.7,241.3 111.8,230.1 41.1,210.8 33.2,194.0 27.0,191.3 25.4,189.2 21.8,190.1 20.3,186.5 85.0,45.2Z"/></clipPath><clipPath id="cmi"><path d="M585.7,543.3 580.7,571.0 576.6,582.5 569.6,589.2 570.6,585.5 570.4,578.9 569.2,576.3 566.6,575.3 563.4,576.0 559.5,578.5 558.3,581.1 559.8,583.7 558.9,586.1 555.7,588.2 553.7,593.1 552.7,600.8 551.4,605.6 549.7,607.5 543.3,610.3 540.0,612.7 537.1,616.4 534.4,622.2 532.1,630.4 531.1,636.7 532.0,640.1 526.4,646.4 525.7,647.9 526.0,650.4 525.2,651.5 523.5,651.5 518.9,657.0 511.6,671.1 417.5,674.9 417.4,669.0 271.3,668.9 275.9,666.1 283.4,659.7 287.6,653.9 291.7,646.2 295.6,636.8 303.5,622.6 307.4,614.1 311.2,603.2 314.0,591.9 315.9,580.0 316.8,567.7 316.7,555.0 314.8,542.1 309.1,522.6 301.6,504.3 294.0,481.3 294.1,479.3 301.2,465.6 301.4,463.7 300.6,452.6 299.1,447.0 295.5,439.5 295.6,437.6 303.0,428.1 307.4,420.8 311.4,411.9 314.0,401.6 315.2,389.9 315.2,382.0 313.9,378.1 314.0,375.1 315.6,373.0 323.4,370.2 326.1,365.6 326.7,357.4 328.3,353.4 330.9,353.4 333.4,351.7 335.7,348.3 338.7,347.4 342.4,348.8 347.6,343.8 354.3,332.2 359.5,325.7 363.0,324.3 363.7,325.4 361.5,328.9 360.8,332.7 361.7,336.8 359.3,346.3 360.3,348.0 357.4,356.8 357.3,361.3 359.0,364.6 361.1,363.4 363.5,357.7 364.2,354.7 363.3,354.3 363.6,351.9 365.3,347.4 366.8,345.3 368.1,345.6 368.5,348.0 367.9,352.6 364.1,363.5 363.3,366.9 364.2,367.8 368.8,361.0 375.5,341.7 376.1,337.2 375.4,320.6 376.5,317.3 380.5,313.6 387.3,309.4 394.0,307.2 400.7,306.9 405.4,305.7 408.0,303.7 407.1,302.1 402.6,301.0 399.2,298.3 396.8,294.3 396.1,289.7 396.8,284.5 399.7,279.4 404.6,274.3 406.2,270.7 404.4,268.3 406.5,267.5 412.5,268.1 416.8,267.5 419.2,265.5 424.9,267.6 434.0,273.8 442.5,277.4 450.7,278.4 456.6,280.6 460.4,283.9 463.1,287.6 464.7,291.8 468.6,294.1 474.7,294.6 479.5,296.4 483.0,299.4 502.5,307.1 510.6,311.1 515.1,315.1 516.4,317.6 516.0,320.2 516.5,322.9 519.8,328.1 521.1,328.6 522.1,335.7 523.1,338.8 524.8,340.3 523.7,341.0 517.8,338.3 514.4,339.1 512.8,342.5 512.5,345.8 513.6,348.9 521.3,358.1 523.3,366.5 523.7,376.7 522.7,380.6 521.9,389.4 521.1,407.5 518.6,412.0 511.7,418.5 511.6,417.3 510.0,416.9 508.2,417.9 505.8,423.5 503.6,433.7 501.1,439.2 498.0,440.0 496.2,441.5 495.6,443.6 492.3,444.9 486.4,445.7 482.3,448.7 479.3,457.5 479.4,461.6 478.0,466.8 478.1,471.2 479.7,474.9 484.5,478.6 492.5,482.3 497.2,482.9 500.5,481.4 503.9,475.3 507.3,472.9 511.3,471.9 519.5,457.1 519.5,454.4 517.1,453.3 517.4,452.6 520.6,452.1 523.3,450.5 525.6,447.7 529.7,445.6 539.6,442.5 544.9,438.9 548.2,438.3 553.1,440.2 559.5,444.6 564.5,451.1 568.3,459.6 573.0,481.6 578.7,517.0 582.6,536.9 585.7,543.3ZM218.8,334.1 215.4,332.8 212.5,328.9 210.8,324.9 210.7,320.7 214.8,310.5 215.1,308.8 214.7,307.9 212.4,306.7 207.3,308.6 202.1,308.9 200.4,308.2 199.8,306.5 199.8,303.7 200.9,300.5 204.0,294.4 204.0,288.7 205.4,285.4 204.1,279.3 204.4,276.4 202.2,273.2 196.4,269.0 182.7,263.4 184.1,257.2 183.5,254.5 180.2,250.5 165.8,245.8 156.1,243.6 146.4,243.6 139.5,241.9 131.7,241.3 111.8,230.1 41.1,210.8 33.2,194.0 27.0,191.3 25.4,189.2 21.8,190.1 20.3,186.5 20.7,185.7 25.4,184.8 38.6,179.6 50.0,173.2 59.4,165.7 71.1,161.1 85.1,159.5 95.1,156.8 101.2,153.2 109.3,146.1 113.8,144.1 119.6,143.4 123.9,140.7 126.8,135.9 132.3,130.4 140.3,124.3 144.9,121.8 146.1,123.0 146.2,128.3 148.2,130.9 152.5,132.8 154.5,135.4 154.1,138.7 155.3,141.5 158.0,143.7 158.7,148.7 157.3,161.3 159.2,164.8 162.6,160.9 163.8,157.6 175.6,149.8 177.9,149.5 181.8,151.5 199.6,154.2 206.6,156.2 216.6,162.3 225.6,176.7 229.7,182.3 232.3,183.8 233.7,186.0 234.9,191.0 236.3,192.6 249.6,193.6 255.6,192.7 259.2,190.7 263.3,192.0 267.7,196.7 272.1,198.0 276.5,195.9 280.5,196.0 286.1,199.8 287.3,199.7 294.8,192.6 303.9,186.2 316.0,179.4 323.0,176.3 324.9,177.1 336.1,174.8 346.2,174.6 359.5,175.9 371.8,174.3 383.2,169.8 393.3,167.2 402.0,166.7 405.3,167.9 403.2,171.0 402.0,176.4 401.9,183.9 401.1,188.7 399.8,190.7 399.6,192.6 400.6,194.4 409.1,195.6 413.6,198.1 418.7,198.2 424.5,195.9 428.9,196.8 431.9,200.7 436.4,201.4 443.8,195.9 446.4,194.8 448.4,194.5 450.6,195.9 455.7,204.2 457.6,208.4 459.5,216.7 459.4,220.3 456.9,222.8 456.2,224.7 457.7,226.6 466.1,227.2 469.9,229.1 471.3,231.3 470.3,233.6 470.9,236.2 472.9,238.9 479.6,242.9 481.2,244.9 480.8,246.9 478.8,248.2 475.3,248.8 442.1,244.4 440.3,246.0 436.9,245.5 435.8,244.6 434.9,242.1 432.6,240.4 429.1,239.7 426.1,241.7 422.5,249.2 423.1,250.6 422.5,255.5 423.4,256.8 423.3,257.9 422.3,258.9 420.2,258.7 417.1,257.6 405.0,246.1 395.9,240.4 384.7,236.2 375.8,234.1 369.2,234.2 363.8,237.2 359.6,243.0 353.0,246.2 344.1,247.0 339.2,248.6 338.4,250.9 335.2,250.9 329.5,248.7 323.6,248.1 317.6,249.1 313.1,251.3 308.4,258.4 307.5,261.9 304.1,264.9 295.0,269.7 294.6,271.4 289.8,276.8 288.3,279.8 288.4,282.7 286.8,282.5 283.6,279.3 283.5,274.9 286.4,269.3 289.0,266.6 291.4,266.8 292.8,264.4 293.3,259.3 292.5,256.7 288.0,257.7 285.6,259.8 282.6,260.2 279.1,259.1 275.9,261.8 273.1,268.5 269.8,272.9 266.0,275.0 263.5,272.7 262.1,266.0 262.1,260.8 263.7,254.5 262.9,253.3 261.3,255.3 258.9,260.5 255.6,272.0 253.6,275.8 250.8,277.3 246.3,284.3 240.3,296.6 233.4,308.5 225.8,320.1 221.2,326.3 219.7,327.2 218.8,334.1ZM126.5,51.4 123.4,52.4 123.0,54.1 125.6,54.5 125.1,55.4 114.4,59.9 109.1,60.9 106.4,59.8 106.1,57.8 108.3,54.8 108.3,53.3 106.1,53.3 106.6,52.1 109.8,49.7 137.5,34.6 149.3,29.2 155.6,27.4 156.6,28.3 149.8,33.9 148.7,36.3 149.0,37.8 146.7,40.8 126.5,51.4ZM205.7,103.9 189.5,105.8 189.0,106.4 192.1,108.2 192.7,109.5 189.8,112.9 175.2,123.9 173.9,127.2 174.2,129.1 165.6,137.7 162.5,143.1 159.9,143.9 157.8,140.2 157.8,137.3 162.0,131.9 162.3,127.5 161.5,125.9 158.8,129.8 160.7,131.3 160.2,132.8 150.3,130.7 147.4,127.6 147.9,123.3 151.2,117.8 163.0,106.1 168.3,102.9 183.1,97.7 191.3,96.6 199.6,96.6 205.5,98.3 209.2,101.6 205.7,103.9ZM461.8,212.6 464.1,214.4 465.3,216.5 465.2,220.4 464.2,221.0 460.7,217.1 459.9,214.7 460.5,212.7 461.8,212.6ZM328.6,329.4 332.4,330.0 333.8,331.8 334.0,334.8 333.2,336.2 331.2,336.1 329.7,334.7 328.1,330.3 328.6,329.4ZM368.2,269.0 367.6,270.0 368.2,278.7 367.1,282.6 364.0,284.7 361.6,285.2 359.8,284.1 360.1,279.4 362.5,271.2 365.0,267.5 368.2,269.0ZM507.1,242.6 508.9,243.7 509.6,245.9 507.8,249.2 502.9,250.9 492.8,250.7 486.3,249.4 483.3,247.1 482.6,245.9 482.9,243.3 484.3,243.1 486.5,244.5 489.7,243.9 493.9,241.3 496.2,239.3 496.4,238.0 495.0,235.4 496.1,234.4 501.5,235.3 503.5,237.0 507.1,242.6ZM443.4,264.3 444.3,263.6 446.9,266.2 447.3,268.5 446.2,270.3 444.6,271.4 442.6,271.6 439.3,269.6 433.9,264.6 434.4,263.0 443.4,264.3ZM464.4,210.9 462.2,210.4 460.4,209.0 458.9,206.6 457.1,200.5 454.4,196.3 458.5,191.4 461.0,190.8 463.7,191.9 464.0,194.7 462.1,199.3 462.2,204.0 464.4,208.8 464.4,210.9Z"/></clipPath><clipPath id="ctr"><path d="M314.7,539.0 355.7,548.0 398.1,547.0 463.2,350.0 514.1,339.0 622.3,339.0 622.3,1.0 234.8,1.0 234.8,195.0 244.0,230.0 257.4,270.0 251.0,315.0 261.6,425.0 247.5,539.0Z"/></clipPath></defs>
+        <rect x="15" y="55" width="607" height="635" fill="#e7dcc0"/>
+        <path d="M537.1,616.4 539.1,617.5 537.1,623.5 536.2,633.0 536.8,637.9 549.0,644.4 556.2,645.3 566.4,641.4 569.6,641.3 572.5,642.5 575.1,645.0 579.0,651.8 580.1,650.6 580.5,644.5 582.5,639.2 586.1,634.7 593.2,629.2 603.9,622.7 612.0,619.3 619.6,618.1 624.1,613.5 624.7,614.2 623.2,619.3 624.6,619.2 628.7,608.2 634.3,600.3 650.9,585.9 657.3,582.0 668.0,579.6 682.3,578.8 682.3,580.7 682.3,585.4 682.3,587.6 682.3,587.3 682.3,590.4 682.3,589.6 682.3,587.8 682.3,586.0 682.3,584.2 682.3,584.6 682.3,583.7 682.3,577.4 682.3,576.7 682.3,567.6 682.3,564.8 682.3,562.8 682.3,559.2 682.3,558.8 682.3,559.9 682.3,559.6 682.3,556.9 682.3,557.7 682.3,559.2 682.3,558.8 682.3,554.3 682.3,552.6 682.3,549.8 682.3,545.9 682.3,542.9 682.3,540.6 682.3,535.7 682.3,534.4 682.3,538.0 682.3,539.2 682.3,545.2 682.3,550.2 682.3,556.4 682.3,561.4 682.3,565.1 682.3,568.6 682.3,571.9 682.3,577.0 682.3,583.9 682.3,589.5 682.3,593.8 682.3,599.3 682.3,605.9 682.3,615.0 682.3,640.9 682.3,655.7 669.7,668.0 654.3,677.9 640.8,690.2 634.8,693.9 628.1,694.9 617.6,694.2 606.6,695.7 595.2,699.3 587.8,702.3 584.5,704.5 581.2,705.2 578.1,704.3 569.7,698.3 567.6,699.6 562.6,698.6 557.0,698.5 552.2,700.7 547.3,701.0 542.5,699.5 546.5,697.4 565.7,692.9 565.5,692.1 558.6,689.4 556.4,687.0 554.7,687.2 553.3,690.0 550.8,691.2 547.1,690.8 543.3,688.7 539.6,684.9 527.3,678.8 523.9,675.7 519.6,673.6 513.1,672.5 512.2,670.8 518.9,657.0 523.5,651.5 525.2,651.5 526.0,650.4 525.7,647.9 526.4,646.4 532.0,640.1 531.1,636.7 532.1,630.4 534.4,622.2 537.1,616.4ZM570.1,670.3 570.8,667.9 568.9,662.3 567.5,664.4 566.8,671.4 570.1,670.3ZM539.1,617.5 537.1,616.4 540.0,612.7 543.3,610.3 549.7,607.5 551.4,605.6 553.7,593.1 555.7,588.2 558.9,586.1 559.8,583.7 558.3,581.1 559.5,578.5 563.4,576.0 566.6,575.3 569.2,576.3 570.4,578.9 570.6,585.5 569.6,589.2 570.4,590.8 571.8,592.5 583.1,595.5 584.6,595.2 585.6,597.8 585.9,603.9 584.9,608.3 582.5,611.1 578.7,612.8 573.5,613.5 553.9,611.5 546.6,612.3 541.2,615.3 539.1,617.5ZM419.8,265.8 419.2,265.5 416.8,267.5 412.5,268.1 406.5,267.5 404.4,268.3 406.2,270.7 404.6,274.3 399.7,279.4 396.8,284.5 396.1,289.7 396.8,294.3 399.2,298.3 402.6,301.0 407.1,302.1 408.0,303.7 405.4,305.7 400.7,306.9 394.0,307.2 387.3,309.4 380.5,313.6 376.5,317.3 375.4,320.6 376.1,337.2 375.5,341.7 368.8,361.0 364.2,367.8 363.3,366.9 364.1,363.5 367.9,352.6 368.1,345.6 366.8,345.3 365.3,347.4 363.6,351.9 363.3,354.3 364.2,354.7 363.5,357.7 361.1,363.4 359.0,364.6 357.3,361.3 357.4,356.8 360.3,348.0 359.3,346.3 361.7,336.8 360.8,332.7 361.5,328.9 363.7,325.4 363.0,324.3 359.5,325.7 354.3,332.2 347.6,343.8 342.4,348.8 338.7,347.4 335.7,348.3 333.4,351.7 330.9,353.4 328.3,353.4 326.7,357.4 326.1,365.6 323.4,370.2 315.6,373.0 314.0,375.1 313.9,378.1 315.2,382.0 315.2,389.9 314.0,401.6 311.4,411.9 307.4,420.8 303.0,428.1 295.6,437.6 295.5,439.5 299.1,447.0 300.6,452.6 301.4,463.7 301.2,465.6 294.1,479.3 294.0,481.3 301.6,504.3 309.1,522.6 314.8,542.1 316.7,555.0 316.8,567.7 315.9,580.0 314.0,591.9 311.2,603.2 307.4,614.1 303.5,622.6 295.6,636.8 287.6,653.9 283.4,659.7 275.9,666.1 256.5,678.1 250.4,680.4 243.7,681.2 236.4,680.7 232.5,679.4 231.6,677.1 230.0,676.9 225.2,672.9 222.3,668.4 219.1,659.1 215.6,645.0 212.5,636.6 209.8,633.8 205.2,623.9 204.2,610.9 204.2,590.7 204.9,577.0 206.4,569.7 206.0,564.1 203.7,560.2 202.4,555.4 201.8,549.7 200.7,545.8 198.9,543.8 198.5,540.9 199.5,534.7 198.5,533.3 198.3,531.3 198.8,528.5 197.9,520.5 198.1,515.6 199.4,510.3 203.4,500.7 204.7,496.0 205.0,491.2 212.2,472.6 212.3,469.8 210.5,464.1 210.1,459.9 210.4,454.3 212.1,447.3 215.1,439.1 219.0,432.5 223.8,427.6 225.4,422.0 223.7,415.7 224.3,406.4 227.2,394.1 230.5,384.9 236.5,373.0 237.8,367.4 237.2,364.9 232.0,358.4 227.7,357.6 222.4,360.1 218.9,360.3 213.8,366.0 209.2,375.8 205.9,379.8 201.4,382.6 198.1,385.7 195.9,389.1 193.1,389.8 189.6,387.9 188.9,383.2 191.1,375.8 194.3,368.6 201.0,357.0 201.3,354.2 202.9,350.8 213.3,345.7 217.3,341.8 218.7,336.7 219.7,327.2 221.2,326.3 225.8,320.1 233.4,308.5 246.3,284.3 250.8,277.3 253.6,275.8 255.6,272.0 258.9,260.5 262.9,253.3 263.7,254.5 262.1,260.8 262.1,266.0 263.5,272.7 266.0,275.0 269.8,272.9 273.1,268.5 275.9,261.8 279.1,259.1 282.6,260.2 285.6,259.8 288.0,257.7 292.5,256.7 293.3,259.3 292.8,264.4 291.4,266.8 289.0,266.6 286.4,269.3 283.5,274.9 283.6,279.3 286.8,282.5 288.4,282.7 288.3,279.8 289.8,276.8 294.6,271.4 295.0,269.7 304.1,264.9 307.5,261.9 308.4,258.4 313.1,251.3 317.6,249.1 323.6,248.1 329.5,248.7 335.2,250.9 338.4,250.9 339.2,248.6 344.1,247.0 353.0,246.2 359.6,243.0 363.8,237.2 369.2,234.2 375.8,234.1 384.7,236.2 395.9,240.4 405.0,246.1 417.1,257.6 420.2,258.7 419.8,265.8ZM368.2,269.0 365.0,267.5 362.5,271.2 360.1,279.4 359.8,284.1 361.6,285.2 364.0,284.7 367.1,282.6 368.2,278.7 367.6,270.0 368.2,269.0ZM328.6,329.4 328.1,330.3 329.7,334.7 331.2,336.1 333.2,336.2 334.0,334.8 333.8,331.8 332.4,330.0 328.6,329.4ZM266.8,303.5 266.0,302.4 264.0,308.2 265.4,310.4 269.3,310.8 271.4,309.8 271.4,304.1 266.8,303.5ZM258.2,314.7 255.4,317.1 253.0,322.5 249.9,326.0 246.0,327.6 243.3,331.2 241.9,336.9 239.3,341.9 233.6,349.6 233.5,354.7 234.6,358.6 236.6,361.1 239.3,362.3 241.8,361.5 248.3,352.8 248.9,350.9 248.1,350.0 249.0,346.7 251.6,340.9 253.6,338.2 254.8,338.3 256.1,337.2 257.5,334.8 257.3,332.5 255.6,330.5 255.7,329.6 257.6,329.9 258.3,327.8 257.8,323.2 258.7,321.3 260.9,322.2 262.2,320.9 262.6,317.5 261.3,315.4 258.2,314.7ZM443.2,192.8 449.4,191.9 448.4,194.5 443.8,195.9 436.4,201.4 431.9,200.7 428.9,196.8 424.5,195.9 418.7,198.2 413.6,198.1 409.1,195.6 400.6,194.4 399.6,192.6 399.8,190.7 401.1,188.7 401.9,183.9 402.0,176.4 403.2,171.0 405.3,167.9 402.0,166.7 393.3,167.2 383.2,169.8 371.8,174.3 359.5,175.9 346.2,174.6 336.1,174.8 324.9,177.1 323.0,176.3 316.0,179.4 303.9,186.2 294.8,192.6 287.3,199.7 286.1,199.8 280.5,196.0 276.5,195.9 272.1,198.0 267.7,196.7 263.3,192.0 259.2,190.7 255.6,192.7 249.6,193.6 236.3,192.6 234.9,191.0 233.7,186.0 232.3,183.8 229.7,182.3 225.6,176.7 216.6,162.3 206.6,156.2 199.6,154.2 181.8,151.5 177.9,149.5 175.6,149.8 163.8,157.6 162.6,160.9 159.2,164.8 157.3,161.3 158.7,148.7 158.0,143.7 155.3,141.5 154.1,138.7 154.5,135.4 152.5,132.8 148.2,130.9 146.2,128.3 146.1,123.0 144.9,121.8 140.3,124.3 132.3,130.4 126.8,135.9 123.9,140.7 119.6,143.4 113.8,144.1 109.3,146.1 101.2,153.2 95.1,156.8 85.1,159.5 71.1,161.1 59.4,165.7 50.0,173.2 38.6,179.6 25.4,184.8 16.3,186.6 11.6,185.1 -2.6,176.1 -3.8,176.6 -3.4,178.8 -4.9,180.5 -15.8,184.7 -17.2,183.1 -13.2,177.3 -11.6,172.9 -11.7,168.9 -4.8,154.2 -5.8,152.1 -9.9,148.8 -13.2,148.5 -17.4,149.6 -30.2,158.2 -35.6,156.2 -36.6,156.4 -46.5,163.9 -56.5,168.4 -60.0,174.8 -60.0,175.6 -60.0,175.1 -60.0,171.4 -60.0,168.8 -60.0,166.1 -60.0,163.1 -60.0,140.0 -48.5,123.5 -18.2,92.6 -10.4,86.5 7.3,76.2 35.5,66.4 49.5,60.9 61.6,54.9 69.3,50.3 72.7,47.1 75.4,45.6 77.4,45.8 81.5,43.7 89.2,35.1 95.8,32.9 97.9,29.1 102.4,17.0 104.5,13.9 105.1,10.5 104.0,6.8 104.3,3.2 106.0,-0.1 114.1,-4.8 136.1,-13.3 136.9,-12.2 133.1,-5.6 128.9,6.9 127.5,7.2 126.2,8.7 125.0,11.5 128.1,11.3 139.0,6.6 141.0,-2.6 142.6,-6.0 144.7,-6.7 146.0,-9.6 146.7,-14.9 148.3,-18.0 150.9,-19.0 152.1,-20.8 153.1,-33.6 155.4,-38.3 158.6,-39.8 163.0,-39.5 166.0,-37.1 167.6,-32.6 168.1,-28.8 167.3,-25.9 163.1,-20.6 150.9,-7.8 149.6,-4.2 151.4,0.3 152.8,0.7 155.5,-1.7 156.7,-3.8 156.3,-5.7 157.3,-8.1 159.6,-11.0 161.4,-11.9 162.7,-10.7 164.8,-11.2 167.9,-13.4 174.4,-14.7 181.1,-23.3 183.2,-28.3 183.2,-32.6 180.5,-37.1 175.1,-41.7 172.3,-52.4 173.4,-53.6 176.7,-52.7 179.6,-53.2 181.9,-54.8 186.0,-55.1 189.3,-54.9 193.3,-50.9 207.8,-47.0 221.5,-42.1 222.6,-39.8 225.1,-38.9 228.8,-39.2 232.8,-38.5 245.8,-32.6 255.6,-32.9 261.0,-33.9 269.6,-32.2 274.4,-32.3 279.2,-35.1 283.4,-35.8 286.9,-34.5 291.3,-30.3 299.9,-31.5 301.8,-30.8 304.3,-28.1 310.1,-16.9 312.4,-14.8 314.2,-9.8 317.1,2.7 318.8,4.4 321.1,14.6 325.0,24.0 330.8,33.1 338.4,42.0 348.1,48.0 359.6,50.9 369.9,51.6 378.8,50.0 390.8,49.1 405.6,49.0 413.3,50.0 413.9,52.2 412.4,55.4 409.0,59.5 408.5,65.7 404.4,73.2 404.8,75.2 404.1,77.8 402.0,81.1 403.2,85.5 407.6,91.0 412.9,95.4 419.2,98.8 423.2,102.3 424.7,106.0 426.5,107.9 428.4,108.3 430.2,110.0 431.7,113.0 430.0,118.3 425.1,125.9 422.9,130.8 423.4,133.0 419.2,141.3 419.0,144.6 420.7,146.9 427.4,150.1 429.6,152.8 431.3,153.2 432.6,151.3 435.3,150.4 439.3,150.6 443.0,151.9 446.5,154.4 447.8,157.0 446.7,159.7 444.9,160.6 439.5,160.2 436.4,161.6 434.6,164.4 434.1,172.0 435.6,175.3 436.5,175.3 437.7,173.7 439.2,170.6 441.0,170.3 442.8,172.7 440.8,177.6 433.6,187.3 433.6,190.7 438.4,196.7 440.1,196.1 443.2,192.8ZM-3.9,148.5 -4.7,149.9 -4.3,151.3 -1.6,153.0 -0.6,152.3 -2.7,148.8 -3.9,148.5ZM3.3,162.2 7.9,159.5 7.3,158.1 5.7,158.0 -3.7,163.6 -5.8,165.9 -6.5,167.8 -4.8,168.0 -0.7,166.7 1.4,165.2 1.6,163.7 3.3,162.2ZM10.8,153.1 11.7,149.6 11.1,148.7 3.5,151.3 3.4,152.8 8.5,153.6 10.8,153.1ZM20.5,140.6 20.5,138.6 19.6,137.9 17.9,138.4 16.7,140.2 16.1,143.2 17.0,144.0 19.3,142.4 20.5,140.6ZM186.9,-38.7 184.8,-35.8 185.6,-29.1 186.9,-26.7 188.7,-26.8 191.0,-29.3 195.1,-30.7 200.9,-30.8 203.9,-31.8 204.2,-33.5 206.3,-34.5 207.2,-36.1 207.5,-39.1 204.1,-40.9 196.9,-41.5 191.2,-40.7 186.9,-38.7ZM126.5,51.4 146.7,40.8 149.0,37.8 148.7,36.3 149.8,33.9 156.6,28.3 155.6,27.4 149.3,29.2 137.5,34.6 109.8,49.7 106.6,52.1 106.1,53.3 108.3,53.3 108.3,54.8 106.1,57.8 106.4,59.8 109.1,60.9 114.4,59.9 125.1,55.4 125.6,54.5 123.0,54.1 123.4,52.4 126.5,51.4ZM205.7,103.9 209.2,101.6 205.5,98.3 199.6,96.6 191.3,96.6 183.1,97.7 168.3,102.9 163.0,106.1 151.2,117.8 147.9,123.3 147.4,127.6 150.3,130.7 160.2,132.8 160.7,131.3 158.8,129.8 161.5,125.9 162.3,127.5 162.0,131.9 157.8,137.3 157.8,140.2 159.9,143.9 162.5,143.1 165.6,137.7 174.2,129.1 173.9,127.2 175.2,123.9 189.8,112.9 192.7,109.5 192.1,108.2 189.0,106.4 189.5,105.8 205.7,103.9ZM212.8,-30.0 217.7,-30.7 217.4,-33.0 214.5,-37.1 212.0,-39.1 209.9,-39.0 208.7,-38.5 208.4,-37.4 209.9,-34.4 210.0,-32.8 209.0,-31.4 210.0,-30.5 212.8,-30.0ZM360.2,70.8 360.9,69.3 357.7,66.8 348.9,64.3 344.5,64.6 340.6,65.9 337.2,68.4 335.8,70.3 336.4,71.6 342.3,73.1 360.2,70.8ZM449.4,191.9 457.1,189.3 462.1,188.7 465.4,191.1 467.6,194.3 467.8,197.7 466.3,202.0 466.1,205.7 467.3,208.9 471.4,210.6 478.4,210.8 482.1,211.7 483.4,214.4 484.9,214.8 497.8,216.0 502.6,217.2 504.0,219.0 512.0,221.2 542.7,226.9 564.3,224.3 568.3,227.4 570.1,227.8 590.4,225.7 592.7,228.7 601.3,231.6 614.4,232.1 628.2,233.5 631.5,234.6 631.8,239.2 637.2,237.1 639.1,235.7 640.2,233.5 642.4,233.1 647.4,236.0 647.6,237.5 640.6,241.0 641.8,243.3 643.7,243.8 643.8,245.4 641.6,247.2 643.7,248.3 650.4,245.7 654.1,245.6 664.4,247.6 669.1,247.6 672.0,245.9 672.4,244.4 673.6,243.4 674.4,243.8 674.8,245.8 674.6,249.5 679.0,250.8 682.3,249.8 682.3,249.9 682.3,259.2 682.3,263.4 682.3,266.0 682.3,270.3 682.3,276.8 682.3,282.7 682.3,286.0 682.3,287.3 682.3,286.6 682.3,285.2 682.3,282.5 682.3,283.0 682.3,287.6 682.3,299.2 682.3,305.1 682.3,306.7 682.3,309.0 682.3,310.6 682.3,310.2 682.3,306.3 682.3,305.3 682.3,305.7 682.3,307.5 682.3,310.8 682.3,314.9 682.3,319.1 682.3,322.7 682.3,324.9 682.3,325.3 682.3,323.9 682.3,324.6 682.3,327.4 682.3,329.7 682.3,331.4 682.3,332.4 682.3,334.1 682.3,337.8 682.3,342.8 682.3,343.3 682.3,344.9 682.3,347.6 682.3,349.3 682.3,351.4 682.3,363.1 682.3,363.5 682.3,361.8 682.3,358.7 682.3,357.5 682.3,359.1 682.3,362.9 682.3,365.9 682.3,368.1 682.3,368.9 682.3,368.2 682.3,364.1 682.3,363.7 682.3,362.6 682.3,359.5 682.3,358.7 682.3,359.4 682.3,361.6 682.3,364.3 682.3,367.5 682.3,370.7 682.3,374.0 682.3,379.8 682.3,387.8 682.3,393.3 682.3,396.1 682.3,394.0 682.3,387.2 682.3,381.1 682.3,372.9 682.3,372.3 682.3,375.0 682.3,378.4 682.3,383.2 682.3,381.7 682.3,368.9 682.3,366.9 682.3,365.3 682.3,364.1 682.3,364.8 678.1,368.5 676.7,368.0 676.9,366.8 682.3,360.7 682.3,357.4 682.3,354.3 682.3,351.6 682.3,349.1 682.3,348.0 682.3,348.3 682.3,349.3 680.7,353.6 676.4,353.2 675.9,352.2 677.1,349.7 676.1,348.2 673.2,347.6 672.2,344.7 667.5,342.2 667.2,336.9 666.0,332.6 663.8,329.4 663.6,326.1 665.7,320.9 664.9,320.1 643.8,318.8 636.6,319.9 636.0,322.7 637.6,324.7 641.4,326.1 644.2,328.4 645.1,330.5 647.6,332.5 650.6,336.9 654.0,343.5 656.5,346.3 660.8,347.2 660.6,353.9 661.8,358.0 664.7,361.8 666.2,366.0 666.3,380.6 664.9,385.3 661.0,390.8 657.5,398.9 655.4,401.4 652.4,402.5 649.2,405.1 645.9,409.0 643.8,413.9 642.8,419.7 640.2,425.8 635.8,431.9 634.1,439.0 635.1,446.8 635.2,480.8 636.0,489.2 635.5,497.6 633.6,505.8 630.4,512.3 625.9,517.0 621.4,520.4 617.0,522.7 612.8,526.4 609.0,531.7 602.4,536.5 593.1,540.7 585.7,543.3 582.6,536.9 573.0,481.6 568.3,459.6 564.5,451.1 559.5,444.6 553.1,440.2 548.2,438.3 544.9,438.9 539.6,442.5 529.7,445.6 525.6,447.7 523.3,450.5 520.6,452.1 517.4,452.6 517.1,453.3 519.5,454.4 519.5,457.1 511.3,471.9 507.3,472.9 503.9,475.3 500.5,481.4 497.2,482.9 492.5,482.3 484.5,478.6 479.7,474.9 478.1,471.2 478.0,466.8 479.4,461.6 479.3,457.5 482.3,448.7 486.4,445.7 492.3,444.9 495.6,443.6 496.2,441.5 498.0,440.0 501.1,439.2 503.6,433.7 505.8,423.5 508.2,417.9 510.0,416.9 511.6,417.3 511.7,418.5 518.6,412.0 521.1,407.5 521.9,389.4 523.7,376.7 523.3,366.5 521.3,358.1 513.6,348.9 512.5,345.8 512.8,342.5 514.4,339.1 517.8,338.3 523.7,341.0 524.8,340.3 523.1,338.8 522.1,335.7 521.1,328.6 519.8,328.1 516.5,322.9 516.4,317.6 515.1,315.1 510.6,311.1 502.5,307.1 483.0,299.4 479.5,296.4 474.7,294.6 468.6,294.1 464.7,291.8 463.1,287.6 460.4,283.9 456.6,280.6 450.7,278.4 442.5,277.4 434.0,273.8 424.9,267.6 419.8,265.8 420.2,258.7 422.3,258.9 423.3,257.9 422.5,255.5 423.1,250.6 422.5,249.2 426.1,241.7 429.1,239.7 432.6,240.4 434.9,242.1 435.8,244.6 436.9,245.5 440.3,246.0 442.1,244.4 449.7,245.0 475.3,248.8 478.8,248.2 480.8,246.9 481.2,244.9 479.6,242.9 472.9,238.9 470.9,236.2 470.3,233.6 471.3,231.3 469.9,229.1 466.1,227.2 457.7,226.6 456.2,224.7 456.9,222.8 459.4,220.3 459.5,216.7 457.6,208.4 455.7,204.2 450.6,195.9 448.4,194.5 449.4,191.9ZM520.1,245.7 516.7,246.2 513.5,248.7 511.5,251.4 510.5,254.3 512.4,256.6 517.1,258.1 521.0,257.0 525.4,250.3 525.3,248.9 520.1,245.7ZM507.1,242.6 503.5,237.0 501.5,235.3 496.1,234.4 495.0,235.4 496.4,238.0 496.2,239.3 493.9,241.3 489.7,243.9 486.5,244.5 484.3,243.1 482.9,243.3 482.6,245.9 486.3,249.4 492.8,250.7 502.9,250.9 507.8,249.2 509.6,245.9 508.9,243.7 507.1,242.6ZM485.9,230.2 487.3,228.3 488.3,223.6 486.3,219.7 481.5,216.6 475.8,214.7 469.4,214.0 466.9,216.2 468.2,221.4 471.0,227.3 475.3,234.1 478.7,235.8 480.3,235.3 482.5,230.2 483.9,229.3 485.9,230.2ZM461.8,212.6 460.5,212.7 459.9,214.7 460.7,217.1 464.2,221.0 465.2,220.4 465.3,216.5 464.1,214.4 461.8,212.6ZM464.4,210.9 464.4,208.8 462.2,204.0 462.1,199.3 464.0,194.7 463.7,191.9 461.0,190.8 458.5,191.4 454.4,196.3 457.1,200.5 458.9,206.6 460.4,209.0 462.2,210.4 464.4,210.9ZM443.4,264.3 434.4,263.0 433.9,264.6 439.3,269.6 442.6,271.6 444.6,271.4 446.2,270.3 447.3,268.5 446.9,266.2 444.3,263.6 443.4,264.3ZM547.1,261.7 549.0,263.9 563.2,265.3 570.9,267.8 579.1,272.3 586.2,275.2 592.3,276.6 597.1,279.0 600.5,282.3 608.7,285.9 609.8,288.0 611.3,288.9 613.1,288.4 627.8,275.8 632.2,275.2 632.2,276.5 624.8,283.9 620.7,284.6 616.8,288.0 616.8,288.9 619.0,288.4 621.2,289.3 623.6,291.5 627.3,290.3 632.5,285.9 637.4,279.3 644.0,265.8 643.4,264.9 637.5,264.9 636.5,263.5 638.3,260.5 638.9,257.8 638.2,255.4 636.5,255.6 633.9,258.6 631.9,262.9 629.6,271.0 629.1,270.7 626.6,266.2 626.4,262.7 627.3,258.8 626.5,256.5 623.7,255.8 622.4,254.0 622.6,251.1 621.6,248.8 619.5,247.1 616.1,247.3 611.3,249.5 607.7,253.1 605.1,258.1 602.8,257.9 600.7,252.6 598.5,250.4 596.2,251.4 594.8,250.5 594.4,247.7 591.7,246.8 586.9,247.9 583.8,249.5 582.5,251.6 581.2,252.0 580.0,250.6 577.9,251.1 575.0,253.6 574.1,255.4 575.9,258.0 575.6,259.0 578.4,260.1 578.8,261.7 577.6,264.4 576.0,264.3 573.9,261.3 572.2,260.2 570.8,261.1 569.6,260.7 568.5,259.0 566.3,258.7 563.1,259.8 561.1,259.2 559.1,255.2 557.0,254.0 556.3,251.4 557.1,247.3 555.4,246.0 551.2,247.2 548.4,248.7 546.9,250.5 544.8,250.7 542.0,249.3 539.6,249.5 537.6,251.5 535.7,251.2 533.8,248.7 532.0,248.1 530.3,249.5 529.2,251.7 528.8,254.8 533.2,257.5 547.1,261.7ZM635.5,292.4 633.9,291.9 627.3,295.2 626.7,296.6 627.0,297.7 628.3,298.7 630.2,298.4 634.5,295.0 635.5,292.4Z" fill="#b7d3da"/>
+        <g class="l-water" clip-path="url(#cmif)"><g clip-path="url(#ctr)"><path d="M537.1,616.4 539.1,617.5 537.1,623.5 536.2,633.0 536.8,637.9 549.0,644.4 556.2,645.3 566.4,641.4 569.6,641.3 572.5,642.5 575.1,645.0 579.0,651.8 580.1,650.6 580.5,644.5 582.5,639.2 586.1,634.7 593.2,629.2 603.9,622.7 612.0,619.3 619.6,618.1 624.1,613.5 624.7,614.2 623.2,619.3 624.6,619.2 628.7,608.2 634.3,600.3 650.9,585.9 657.3,582.0 668.0,579.6 682.3,578.8 682.3,580.7 682.3,585.4 682.3,587.6 682.3,587.3 682.3,590.4 682.3,589.6 682.3,587.8 682.3,586.0 682.3,584.2 682.3,584.6 682.3,583.7 682.3,577.4 682.3,576.7 682.3,567.6 682.3,564.8 682.3,562.8 682.3,559.2 682.3,558.8 682.3,559.9 682.3,559.6 682.3,556.9 682.3,557.7 682.3,559.2 682.3,558.8 682.3,554.3 682.3,552.6 682.3,549.8 682.3,545.9 682.3,542.9 682.3,540.6 682.3,535.7 682.3,534.4 682.3,538.0 682.3,539.2 682.3,545.2 682.3,550.2 682.3,556.4 682.3,561.4 682.3,565.1 682.3,568.6 682.3,571.9 682.3,577.0 682.3,583.9 682.3,589.5 682.3,593.8 682.3,599.3 682.3,605.9 682.3,615.0 682.3,640.9 682.3,655.7 669.7,668.0 654.3,677.9 640.8,690.2 634.8,693.9 628.1,694.9 617.6,694.2 606.6,695.7 595.2,699.3 587.8,702.3 584.5,704.5 581.2,705.2 578.1,704.3 569.7,698.3 567.6,699.6 562.6,698.6 557.0,698.5 552.2,700.7 547.3,701.0 542.5,699.5 546.5,697.4 565.7,692.9 565.5,692.1 558.6,689.4 556.4,687.0 554.7,687.2 553.3,690.0 550.8,691.2 547.1,690.8 543.3,688.7 539.6,684.9 527.3,678.8 523.9,675.7 519.6,673.6 513.1,672.5 512.2,670.8 518.9,657.0 523.5,651.5 525.2,651.5 526.0,650.4 525.7,647.9 526.4,646.4 532.0,640.1 531.1,636.7 532.1,630.4 534.4,622.2 537.1,616.4ZM570.1,670.3 570.8,667.9 568.9,662.3 567.5,664.4 566.8,671.4 570.1,670.3ZM539.1,617.5 537.1,616.4 540.0,612.7 543.3,610.3 549.7,607.5 551.4,605.6 553.7,593.1 555.7,588.2 558.9,586.1 559.8,583.7 558.3,581.1 559.5,578.5 563.4,576.0 566.6,575.3 569.2,576.3 570.4,578.9 570.6,585.5 569.6,589.2 570.4,590.8 571.8,592.5 583.1,595.5 584.6,595.2 585.6,597.8 585.9,603.9 584.9,608.3 582.5,611.1 578.7,612.8 573.5,613.5 553.9,611.5 546.6,612.3 541.2,615.3 539.1,617.5ZM419.8,265.8 419.2,265.5 416.8,267.5 412.5,268.1 406.5,267.5 404.4,268.3 406.2,270.7 404.6,274.3 399.7,279.4 396.8,284.5 396.1,289.7 396.8,294.3 399.2,298.3 402.6,301.0 407.1,302.1 408.0,303.7 405.4,305.7 400.7,306.9 394.0,307.2 387.3,309.4 380.5,313.6 376.5,317.3 375.4,320.6 376.1,337.2 375.5,341.7 368.8,361.0 364.2,367.8 363.3,366.9 364.1,363.5 367.9,352.6 368.1,345.6 366.8,345.3 365.3,347.4 363.6,351.9 363.3,354.3 364.2,354.7 363.5,357.7 361.1,363.4 359.0,364.6 357.3,361.3 357.4,356.8 360.3,348.0 359.3,346.3 361.7,336.8 360.8,332.7 361.5,328.9 363.7,325.4 363.0,324.3 359.5,325.7 354.3,332.2 347.6,343.8 342.4,348.8 338.7,347.4 335.7,348.3 333.4,351.7 330.9,353.4 328.3,353.4 326.7,357.4 326.1,365.6 323.4,370.2 315.6,373.0 314.0,375.1 313.9,378.1 315.2,382.0 315.2,389.9 314.0,401.6 311.4,411.9 307.4,420.8 303.0,428.1 295.6,437.6 295.5,439.5 299.1,447.0 300.6,452.6 301.4,463.7 301.2,465.6 294.1,479.3 294.0,481.3 301.6,504.3 309.1,522.6 314.8,542.1 316.7,555.0 316.8,567.7 315.9,580.0 314.0,591.9 311.2,603.2 307.4,614.1 303.5,622.6 295.6,636.8 287.6,653.9 283.4,659.7 275.9,666.1 256.5,678.1 250.4,680.4 243.7,681.2 236.4,680.7 232.5,679.4 231.6,677.1 230.0,676.9 225.2,672.9 222.3,668.4 219.1,659.1 215.6,645.0 212.5,636.6 209.8,633.8 205.2,623.9 204.2,610.9 204.2,590.7 204.9,577.0 206.4,569.7 206.0,564.1 203.7,560.2 202.4,555.4 201.8,549.7 200.7,545.8 198.9,543.8 198.5,540.9 199.5,534.7 198.5,533.3 198.3,531.3 198.8,528.5 197.9,520.5 198.1,515.6 199.4,510.3 203.4,500.7 204.7,496.0 205.0,491.2 212.2,472.6 212.3,469.8 210.5,464.1 210.1,459.9 210.4,454.3 212.1,447.3 215.1,439.1 219.0,432.5 223.8,427.6 225.4,422.0 223.7,415.7 224.3,406.4 227.2,394.1 230.5,384.9 236.5,373.0 237.8,367.4 237.2,364.9 232.0,358.4 227.7,357.6 222.4,360.1 218.9,360.3 213.8,366.0 209.2,375.8 205.9,379.8 201.4,382.6 198.1,385.7 195.9,389.1 193.1,389.8 189.6,387.9 188.9,383.2 191.1,375.8 194.3,368.6 201.0,357.0 201.3,354.2 202.9,350.8 213.3,345.7 217.3,341.8 218.7,336.7 219.7,327.2 221.2,326.3 225.8,320.1 233.4,308.5 246.3,284.3 250.8,277.3 253.6,275.8 255.6,272.0 258.9,260.5 262.9,253.3 263.7,254.5 262.1,260.8 262.1,266.0 263.5,272.7 266.0,275.0 269.8,272.9 273.1,268.5 275.9,261.8 279.1,259.1 282.6,260.2 285.6,259.8 288.0,257.7 292.5,256.7 293.3,259.3 292.8,264.4 291.4,266.8 289.0,266.6 286.4,269.3 283.5,274.9 283.6,279.3 286.8,282.5 288.4,282.7 288.3,279.8 289.8,276.8 294.6,271.4 295.0,269.7 304.1,264.9 307.5,261.9 308.4,258.4 313.1,251.3 317.6,249.1 323.6,248.1 329.5,248.7 335.2,250.9 338.4,250.9 339.2,248.6 344.1,247.0 353.0,246.2 359.6,243.0 363.8,237.2 369.2,234.2 375.8,234.1 384.7,236.2 395.9,240.4 405.0,246.1 417.1,257.6 420.2,258.7 419.8,265.8ZM368.2,269.0 365.0,267.5 362.5,271.2 360.1,279.4 359.8,284.1 361.6,285.2 364.0,284.7 367.1,282.6 368.2,278.7 367.6,270.0 368.2,269.0ZM328.6,329.4 328.1,330.3 329.7,334.7 331.2,336.1 333.2,336.2 334.0,334.8 333.8,331.8 332.4,330.0 328.6,329.4ZM266.8,303.5 266.0,302.4 264.0,308.2 265.4,310.4 269.3,310.8 271.4,309.8 271.4,304.1 266.8,303.5ZM258.2,314.7 255.4,317.1 253.0,322.5 249.9,326.0 246.0,327.6 243.3,331.2 241.9,336.9 239.3,341.9 233.6,349.6 233.5,354.7 234.6,358.6 236.6,361.1 239.3,362.3 241.8,361.5 248.3,352.8 248.9,350.9 248.1,350.0 249.0,346.7 251.6,340.9 253.6,338.2 254.8,338.3 256.1,337.2 257.5,334.8 257.3,332.5 255.6,330.5 255.7,329.6 257.6,329.9 258.3,327.8 257.8,323.2 258.7,321.3 260.9,322.2 262.2,320.9 262.6,317.5 261.3,315.4 258.2,314.7ZM443.2,192.8 449.4,191.9 448.4,194.5 443.8,195.9 436.4,201.4 431.9,200.7 428.9,196.8 424.5,195.9 418.7,198.2 413.6,198.1 409.1,195.6 400.6,194.4 399.6,192.6 399.8,190.7 401.1,188.7 401.9,183.9 402.0,176.4 403.2,171.0 405.3,167.9 402.0,166.7 393.3,167.2 383.2,169.8 371.8,174.3 359.5,175.9 346.2,174.6 336.1,174.8 324.9,177.1 323.0,176.3 316.0,179.4 303.9,186.2 294.8,192.6 287.3,199.7 286.1,199.8 280.5,196.0 276.5,195.9 272.1,198.0 267.7,196.7 263.3,192.0 259.2,190.7 255.6,192.7 249.6,193.6 236.3,192.6 234.9,191.0 233.7,186.0 232.3,183.8 229.7,182.3 225.6,176.7 216.6,162.3 206.6,156.2 199.6,154.2 181.8,151.5 177.9,149.5 175.6,149.8 163.8,157.6 162.6,160.9 159.2,164.8 157.3,161.3 158.7,148.7 158.0,143.7 155.3,141.5 154.1,138.7 154.5,135.4 152.5,132.8 148.2,130.9 146.2,128.3 146.1,123.0 144.9,121.8 140.3,124.3 132.3,130.4 126.8,135.9 123.9,140.7 119.6,143.4 113.8,144.1 109.3,146.1 101.2,153.2 95.1,156.8 85.1,159.5 71.1,161.1 59.4,165.7 50.0,173.2 38.6,179.6 25.4,184.8 16.3,186.6 11.6,185.1 -2.6,176.1 -3.8,176.6 -3.4,178.8 -4.9,180.5 -15.8,184.7 -17.2,183.1 -13.2,177.3 -11.6,172.9 -11.7,168.9 -4.8,154.2 -5.8,152.1 -9.9,148.8 -13.2,148.5 -17.4,149.6 -30.2,158.2 -35.6,156.2 -36.6,156.4 -46.5,163.9 -56.5,168.4 -60.0,174.8 -60.0,175.6 -60.0,175.1 -60.0,171.4 -60.0,168.8 -60.0,166.1 -60.0,163.1 -60.0,140.0 -48.5,123.5 -18.2,92.6 -10.4,86.5 7.3,76.2 35.5,66.4 49.5,60.9 61.6,54.9 69.3,50.3 72.7,47.1 75.4,45.6 77.4,45.8 81.5,43.7 89.2,35.1 95.8,32.9 97.9,29.1 102.4,17.0 104.5,13.9 105.1,10.5 104.0,6.8 104.3,3.2 106.0,-0.1 114.1,-4.8 136.1,-13.3 136.9,-12.2 133.1,-5.6 128.9,6.9 127.5,7.2 126.2,8.7 125.0,11.5 128.1,11.3 139.0,6.6 141.0,-2.6 142.6,-6.0 144.7,-6.7 146.0,-9.6 146.7,-14.9 148.3,-18.0 150.9,-19.0 152.1,-20.8 153.1,-33.6 155.4,-38.3 158.6,-39.8 163.0,-39.5 166.0,-37.1 167.6,-32.6 168.1,-28.8 167.3,-25.9 163.1,-20.6 150.9,-7.8 149.6,-4.2 151.4,0.3 152.8,0.7 155.5,-1.7 156.7,-3.8 156.3,-5.7 157.3,-8.1 159.6,-11.0 161.4,-11.9 162.7,-10.7 164.8,-11.2 167.9,-13.4 174.4,-14.7 181.1,-23.3 183.2,-28.3 183.2,-32.6 180.5,-37.1 175.1,-41.7 172.3,-52.4 173.4,-53.6 176.7,-52.7 179.6,-53.2 181.9,-54.8 186.0,-55.1 189.3,-54.9 193.3,-50.9 207.8,-47.0 221.5,-42.1 222.6,-39.8 225.1,-38.9 228.8,-39.2 232.8,-38.5 245.8,-32.6 255.6,-32.9 261.0,-33.9 269.6,-32.2 274.4,-32.3 279.2,-35.1 283.4,-35.8 286.9,-34.5 291.3,-30.3 299.9,-31.5 301.8,-30.8 304.3,-28.1 310.1,-16.9 312.4,-14.8 314.2,-9.8 317.1,2.7 318.8,4.4 321.1,14.6 325.0,24.0 330.8,33.1 338.4,42.0 348.1,48.0 359.6,50.9 369.9,51.6 378.8,50.0 390.8,49.1 405.6,49.0 413.3,50.0 413.9,52.2 412.4,55.4 409.0,59.5 408.5,65.7 404.4,73.2 404.8,75.2 404.1,77.8 402.0,81.1 403.2,85.5 407.6,91.0 412.9,95.4 419.2,98.8 423.2,102.3 424.7,106.0 426.5,107.9 428.4,108.3 430.2,110.0 431.7,113.0 430.0,118.3 425.1,125.9 422.9,130.8 423.4,133.0 419.2,141.3 419.0,144.6 420.7,146.9 427.4,150.1 429.6,152.8 431.3,153.2 432.6,151.3 435.3,150.4 439.3,150.6 443.0,151.9 446.5,154.4 447.8,157.0 446.7,159.7 444.9,160.6 439.5,160.2 436.4,161.6 434.6,164.4 434.1,172.0 435.6,175.3 436.5,175.3 437.7,173.7 439.2,170.6 441.0,170.3 442.8,172.7 440.8,177.6 433.6,187.3 433.6,190.7 438.4,196.7 440.1,196.1 443.2,192.8ZM-3.9,148.5 -4.7,149.9 -4.3,151.3 -1.6,153.0 -0.6,152.3 -2.7,148.8 -3.9,148.5ZM3.3,162.2 7.9,159.5 7.3,158.1 5.7,158.0 -3.7,163.6 -5.8,165.9 -6.5,167.8 -4.8,168.0 -0.7,166.7 1.4,165.2 1.6,163.7 3.3,162.2ZM10.8,153.1 11.7,149.6 11.1,148.7 3.5,151.3 3.4,152.8 8.5,153.6 10.8,153.1ZM20.5,140.6 20.5,138.6 19.6,137.9 17.9,138.4 16.7,140.2 16.1,143.2 17.0,144.0 19.3,142.4 20.5,140.6ZM186.9,-38.7 184.8,-35.8 185.6,-29.1 186.9,-26.7 188.7,-26.8 191.0,-29.3 195.1,-30.7 200.9,-30.8 203.9,-31.8 204.2,-33.5 206.3,-34.5 207.2,-36.1 207.5,-39.1 204.1,-40.9 196.9,-41.5 191.2,-40.7 186.9,-38.7ZM126.5,51.4 146.7,40.8 149.0,37.8 148.7,36.3 149.8,33.9 156.6,28.3 155.6,27.4 149.3,29.2 137.5,34.6 109.8,49.7 106.6,52.1 106.1,53.3 108.3,53.3 108.3,54.8 106.1,57.8 106.4,59.8 109.1,60.9 114.4,59.9 125.1,55.4 125.6,54.5 123.0,54.1 123.4,52.4 126.5,51.4ZM205.7,103.9 209.2,101.6 205.5,98.3 199.6,96.6 191.3,96.6 183.1,97.7 168.3,102.9 163.0,106.1 151.2,117.8 147.9,123.3 147.4,127.6 150.3,130.7 160.2,132.8 160.7,131.3 158.8,129.8 161.5,125.9 162.3,127.5 162.0,131.9 157.8,137.3 157.8,140.2 159.9,143.9 162.5,143.1 165.6,137.7 174.2,129.1 173.9,127.2 175.2,123.9 189.8,112.9 192.7,109.5 192.1,108.2 189.0,106.4 189.5,105.8 205.7,103.9ZM212.8,-30.0 217.7,-30.7 217.4,-33.0 214.5,-37.1 212.0,-39.1 209.9,-39.0 208.7,-38.5 208.4,-37.4 209.9,-34.4 210.0,-32.8 209.0,-31.4 210.0,-30.5 212.8,-30.0ZM360.2,70.8 360.9,69.3 357.7,66.8 348.9,64.3 344.5,64.6 340.6,65.9 337.2,68.4 335.8,70.3 336.4,71.6 342.3,73.1 360.2,70.8ZM449.4,191.9 457.1,189.3 462.1,188.7 465.4,191.1 467.6,194.3 467.8,197.7 466.3,202.0 466.1,205.7 467.3,208.9 471.4,210.6 478.4,210.8 482.1,211.7 483.4,214.4 484.9,214.8 497.8,216.0 502.6,217.2 504.0,219.0 512.0,221.2 542.7,226.9 564.3,224.3 568.3,227.4 570.1,227.8 590.4,225.7 592.7,228.7 601.3,231.6 614.4,232.1 628.2,233.5 631.5,234.6 631.8,239.2 637.2,237.1 639.1,235.7 640.2,233.5 642.4,233.1 647.4,236.0 647.6,237.5 640.6,241.0 641.8,243.3 643.7,243.8 643.8,245.4 641.6,247.2 643.7,248.3 650.4,245.7 654.1,245.6 664.4,247.6 669.1,247.6 672.0,245.9 672.4,244.4 673.6,243.4 674.4,243.8 674.8,245.8 674.6,249.5 679.0,250.8 682.3,249.8 682.3,249.9 682.3,259.2 682.3,263.4 682.3,266.0 682.3,270.3 682.3,276.8 682.3,282.7 682.3,286.0 682.3,287.3 682.3,286.6 682.3,285.2 682.3,282.5 682.3,283.0 682.3,287.6 682.3,299.2 682.3,305.1 682.3,306.7 682.3,309.0 682.3,310.6 682.3,310.2 682.3,306.3 682.3,305.3 682.3,305.7 682.3,307.5 682.3,310.8 682.3,314.9 682.3,319.1 682.3,322.7 682.3,324.9 682.3,325.3 682.3,323.9 682.3,324.6 682.3,327.4 682.3,329.7 682.3,331.4 682.3,332.4 682.3,334.1 682.3,337.8 682.3,342.8 682.3,343.3 682.3,344.9 682.3,347.6 682.3,349.3 682.3,351.4 682.3,363.1 682.3,363.5 682.3,361.8 682.3,358.7 682.3,357.5 682.3,359.1 682.3,362.9 682.3,365.9 682.3,368.1 682.3,368.9 682.3,368.2 682.3,364.1 682.3,363.7 682.3,362.6 682.3,359.5 682.3,358.7 682.3,359.4 682.3,361.6 682.3,364.3 682.3,367.5 682.3,370.7 682.3,374.0 682.3,379.8 682.3,387.8 682.3,393.3 682.3,396.1 682.3,394.0 682.3,387.2 682.3,381.1 682.3,372.9 682.3,372.3 682.3,375.0 682.3,378.4 682.3,383.2 682.3,381.7 682.3,368.9 682.3,366.9 682.3,365.3 682.3,364.1 682.3,364.8 678.1,368.5 676.7,368.0 676.9,366.8 682.3,360.7 682.3,357.4 682.3,354.3 682.3,351.6 682.3,349.1 682.3,348.0 682.3,348.3 682.3,349.3 680.7,353.6 676.4,353.2 675.9,352.2 677.1,349.7 676.1,348.2 673.2,347.6 672.2,344.7 667.5,342.2 667.2,336.9 666.0,332.6 663.8,329.4 663.6,326.1 665.7,320.9 664.9,320.1 643.8,318.8 636.6,319.9 636.0,322.7 637.6,324.7 641.4,326.1 644.2,328.4 645.1,330.5 647.6,332.5 650.6,336.9 654.0,343.5 656.5,346.3 660.8,347.2 660.6,353.9 661.8,358.0 664.7,361.8 666.2,366.0 666.3,380.6 664.9,385.3 661.0,390.8 657.5,398.9 655.4,401.4 652.4,402.5 649.2,405.1 645.9,409.0 643.8,413.9 642.8,419.7 640.2,425.8 635.8,431.9 634.1,439.0 635.1,446.8 635.2,480.8 636.0,489.2 635.5,497.6 633.6,505.8 630.4,512.3 625.9,517.0 621.4,520.4 617.0,522.7 612.8,526.4 609.0,531.7 602.4,536.5 593.1,540.7 585.7,543.3 582.6,536.9 573.0,481.6 568.3,459.6 564.5,451.1 559.5,444.6 553.1,440.2 548.2,438.3 544.9,438.9 539.6,442.5 529.7,445.6 525.6,447.7 523.3,450.5 520.6,452.1 517.4,452.6 517.1,453.3 519.5,454.4 519.5,457.1 511.3,471.9 507.3,472.9 503.9,475.3 500.5,481.4 497.2,482.9 492.5,482.3 484.5,478.6 479.7,474.9 478.1,471.2 478.0,466.8 479.4,461.6 479.3,457.5 482.3,448.7 486.4,445.7 492.3,444.9 495.6,443.6 496.2,441.5 498.0,440.0 501.1,439.2 503.6,433.7 505.8,423.5 508.2,417.9 510.0,416.9 511.6,417.3 511.7,418.5 518.6,412.0 521.1,407.5 521.9,389.4 523.7,376.7 523.3,366.5 521.3,358.1 513.6,348.9 512.5,345.8 512.8,342.5 514.4,339.1 517.8,338.3 523.7,341.0 524.8,340.3 523.1,338.8 522.1,335.7 521.1,328.6 519.8,328.1 516.5,322.9 516.4,317.6 515.1,315.1 510.6,311.1 502.5,307.1 483.0,299.4 479.5,296.4 474.7,294.6 468.6,294.1 464.7,291.8 463.1,287.6 460.4,283.9 456.6,280.6 450.7,278.4 442.5,277.4 434.0,273.8 424.9,267.6 419.8,265.8 420.2,258.7 422.3,258.9 423.3,257.9 422.5,255.5 423.1,250.6 422.5,249.2 426.1,241.7 429.1,239.7 432.6,240.4 434.9,242.1 435.8,244.6 436.9,245.5 440.3,246.0 442.1,244.4 449.7,245.0 475.3,248.8 478.8,248.2 480.8,246.9 481.2,244.9 479.6,242.9 472.9,238.9 470.9,236.2 470.3,233.6 471.3,231.3 469.9,229.1 466.1,227.2 457.7,226.6 456.2,224.7 456.9,222.8 459.4,220.3 459.5,216.7 457.6,208.4 455.7,204.2 450.6,195.9 448.4,194.5 449.4,191.9ZM520.1,245.7 516.7,246.2 513.5,248.7 511.5,251.4 510.5,254.3 512.4,256.6 517.1,258.1 521.0,257.0 525.4,250.3 525.3,248.9 520.1,245.7ZM507.1,242.6 503.5,237.0 501.5,235.3 496.1,234.4 495.0,235.4 496.4,238.0 496.2,239.3 493.9,241.3 489.7,243.9 486.5,244.5 484.3,243.1 482.9,243.3 482.6,245.9 486.3,249.4 492.8,250.7 502.9,250.9 507.8,249.2 509.6,245.9 508.9,243.7 507.1,242.6ZM485.9,230.2 487.3,228.3 488.3,223.6 486.3,219.7 481.5,216.6 475.8,214.7 469.4,214.0 466.9,216.2 468.2,221.4 471.0,227.3 475.3,234.1 478.7,235.8 480.3,235.3 482.5,230.2 483.9,229.3 485.9,230.2ZM461.8,212.6 460.5,212.7 459.9,214.7 460.7,217.1 464.2,221.0 465.2,220.4 465.3,216.5 464.1,214.4 461.8,212.6ZM464.4,210.9 464.4,208.8 462.2,204.0 462.1,199.3 464.0,194.7 463.7,191.9 461.0,190.8 458.5,191.4 454.4,196.3 457.1,200.5 458.9,206.6 460.4,209.0 462.2,210.4 464.4,210.9ZM443.4,264.3 434.4,263.0 433.9,264.6 439.3,269.6 442.6,271.6 444.6,271.4 446.2,270.3 447.3,268.5 446.9,266.2 444.3,263.6 443.4,264.3ZM547.1,261.7 549.0,263.9 563.2,265.3 570.9,267.8 579.1,272.3 586.2,275.2 592.3,276.6 597.1,279.0 600.5,282.3 608.7,285.9 609.8,288.0 611.3,288.9 613.1,288.4 627.8,275.8 632.2,275.2 632.2,276.5 624.8,283.9 620.7,284.6 616.8,288.0 616.8,288.9 619.0,288.4 621.2,289.3 623.6,291.5 627.3,290.3 632.5,285.9 637.4,279.3 644.0,265.8 643.4,264.9 637.5,264.9 636.5,263.5 638.3,260.5 638.9,257.8 638.2,255.4 636.5,255.6 633.9,258.6 631.9,262.9 629.6,271.0 629.1,270.7 626.6,266.2 626.4,262.7 627.3,258.8 626.5,256.5 623.7,255.8 622.4,254.0 622.6,251.1 621.6,248.8 619.5,247.1 616.1,247.3 611.3,249.5 607.7,253.1 605.1,258.1 602.8,257.9 600.7,252.6 598.5,250.4 596.2,251.4 594.8,250.5 594.4,247.7 591.7,246.8 586.9,247.9 583.8,249.5 582.5,251.6 581.2,252.0 580.0,250.6 577.9,251.1 575.0,253.6 574.1,255.4 575.9,258.0 575.6,259.0 578.4,260.1 578.8,261.7 577.6,264.4 576.0,264.3 573.9,261.3 572.2,260.2 570.8,261.1 569.6,260.7 568.5,259.0 566.3,258.7 563.1,259.8 561.1,259.2 559.1,255.2 557.0,254.0 556.3,251.4 557.1,247.3 555.4,246.0 551.2,247.2 548.4,248.7 546.9,250.5 544.8,250.7 542.0,249.3 539.6,249.5 537.6,251.5 535.7,251.2 533.8,248.7 532.0,248.1 530.3,249.5 529.2,251.7 528.8,254.8 533.2,257.5 547.1,261.7ZM635.5,292.4 633.9,291.9 627.3,295.2 626.7,296.6 627.0,297.7 628.3,298.7 630.2,298.4 634.5,295.0 635.5,292.4Z" fill="#5fb3c4"/></g></g>
+        <path d="M585.7,543.3 580.7,571.0 576.6,582.5 569.6,589.2 570.6,585.5 570.4,578.9 569.2,576.3 566.6,575.3 563.4,576.0 559.5,578.5 558.3,581.1 559.8,583.7 558.9,586.1 555.7,588.2 553.7,593.1 552.7,600.8 551.4,605.6 549.7,607.5 543.3,610.3 540.0,612.7 537.1,616.4 534.4,622.2 532.1,630.4 531.1,636.7 532.0,640.1 526.4,646.4 525.7,647.9 526.0,650.4 525.2,651.5 523.5,651.5 518.9,657.0 511.6,671.1 417.5,674.9 417.4,669.0 271.3,668.9 275.9,666.1 283.4,659.7 287.6,653.9 291.7,646.2 295.6,636.8 303.5,622.6 307.4,614.1 311.2,603.2 314.0,591.9 315.9,580.0 316.8,567.7 316.7,555.0 314.8,542.1 309.1,522.6 301.6,504.3 294.0,481.3 294.1,479.3 301.2,465.6 301.4,463.7 300.6,452.6 299.1,447.0 295.5,439.5 295.6,437.6 303.0,428.1 307.4,420.8 311.4,411.9 314.0,401.6 315.2,389.9 315.2,382.0 313.9,378.1 314.0,375.1 315.6,373.0 323.4,370.2 326.1,365.6 326.7,357.4 328.3,353.4 330.9,353.4 333.4,351.7 335.7,348.3 338.7,347.4 342.4,348.8 347.6,343.8 354.3,332.2 359.5,325.7 363.0,324.3 363.7,325.4 361.5,328.9 360.8,332.7 361.7,336.8 359.3,346.3 360.3,348.0 357.4,356.8 357.3,361.3 359.0,364.6 361.1,363.4 363.5,357.7 364.2,354.7 363.3,354.3 363.6,351.9 365.3,347.4 366.8,345.3 368.1,345.6 368.5,348.0 367.9,352.6 364.1,363.5 363.3,366.9 364.2,367.8 368.8,361.0 375.5,341.7 376.1,337.2 375.4,320.6 376.5,317.3 380.5,313.6 387.3,309.4 394.0,307.2 400.7,306.9 405.4,305.7 408.0,303.7 407.1,302.1 402.6,301.0 399.2,298.3 396.8,294.3 396.1,289.7 396.8,284.5 399.7,279.4 404.6,274.3 406.2,270.7 404.4,268.3 406.5,267.5 412.5,268.1 416.8,267.5 419.2,265.5 424.9,267.6 434.0,273.8 442.5,277.4 450.7,278.4 456.6,280.6 460.4,283.9 463.1,287.6 464.7,291.8 468.6,294.1 474.7,294.6 479.5,296.4 483.0,299.4 502.5,307.1 510.6,311.1 515.1,315.1 516.4,317.6 516.0,320.2 516.5,322.9 519.8,328.1 521.1,328.6 522.1,335.7 523.1,338.8 524.8,340.3 523.7,341.0 517.8,338.3 514.4,339.1 512.8,342.5 512.5,345.8 513.6,348.9 521.3,358.1 523.3,366.5 523.7,376.7 522.7,380.6 521.9,389.4 521.1,407.5 518.6,412.0 511.7,418.5 511.6,417.3 510.0,416.9 508.2,417.9 505.8,423.5 503.6,433.7 501.1,439.2 498.0,440.0 496.2,441.5 495.6,443.6 492.3,444.9 486.4,445.7 482.3,448.7 479.3,457.5 479.4,461.6 478.0,466.8 478.1,471.2 479.7,474.9 484.5,478.6 492.5,482.3 497.2,482.9 500.5,481.4 503.9,475.3 507.3,472.9 511.3,471.9 519.5,457.1 519.5,454.4 517.1,453.3 517.4,452.6 520.6,452.1 523.3,450.5 525.6,447.7 529.7,445.6 539.6,442.5 544.9,438.9 548.2,438.3 553.1,440.2 559.5,444.6 564.5,451.1 568.3,459.6 573.0,481.6 578.7,517.0 582.6,536.9 585.7,543.3ZM218.8,334.1 215.4,332.8 212.5,328.9 210.8,324.9 210.7,320.7 214.8,310.5 215.1,308.8 214.7,307.9 212.4,306.7 207.3,308.6 202.1,308.9 200.4,308.2 199.8,306.5 199.8,303.7 200.9,300.5 204.0,294.4 204.0,288.7 205.4,285.4 204.1,279.3 204.4,276.4 202.2,273.2 196.4,269.0 182.7,263.4 184.1,257.2 183.5,254.5 180.2,250.5 165.8,245.8 156.1,243.6 146.4,243.6 139.5,241.9 131.7,241.3 111.8,230.1 41.1,210.8 33.2,194.0 27.0,191.3 25.4,189.2 21.8,190.1 20.3,186.5 20.7,185.7 25.4,184.8 38.6,179.6 50.0,173.2 59.4,165.7 71.1,161.1 85.1,159.5 95.1,156.8 101.2,153.2 109.3,146.1 113.8,144.1 119.6,143.4 123.9,140.7 126.8,135.9 132.3,130.4 140.3,124.3 144.9,121.8 146.1,123.0 146.2,128.3 148.2,130.9 152.5,132.8 154.5,135.4 154.1,138.7 155.3,141.5 158.0,143.7 158.7,148.7 157.3,161.3 159.2,164.8 162.6,160.9 163.8,157.6 175.6,149.8 177.9,149.5 181.8,151.5 199.6,154.2 206.6,156.2 216.6,162.3 225.6,176.7 229.7,182.3 232.3,183.8 233.7,186.0 234.9,191.0 236.3,192.6 249.6,193.6 255.6,192.7 259.2,190.7 263.3,192.0 267.7,196.7 272.1,198.0 276.5,195.9 280.5,196.0 286.1,199.8 287.3,199.7 294.8,192.6 303.9,186.2 316.0,179.4 323.0,176.3 324.9,177.1 336.1,174.8 346.2,174.6 359.5,175.9 371.8,174.3 383.2,169.8 393.3,167.2 402.0,166.7 405.3,167.9 403.2,171.0 402.0,176.4 401.9,183.9 401.1,188.7 399.8,190.7 399.6,192.6 400.6,194.4 409.1,195.6 413.6,198.1 418.7,198.2 424.5,195.9 428.9,196.8 431.9,200.7 436.4,201.4 443.8,195.9 446.4,194.8 448.4,194.5 450.6,195.9 455.7,204.2 457.6,208.4 459.5,216.7 459.4,220.3 456.9,222.8 456.2,224.7 457.7,226.6 466.1,227.2 469.9,229.1 471.3,231.3 470.3,233.6 470.9,236.2 472.9,238.9 479.6,242.9 481.2,244.9 480.8,246.9 478.8,248.2 475.3,248.8 442.1,244.4 440.3,246.0 436.9,245.5 435.8,244.6 434.9,242.1 432.6,240.4 429.1,239.7 426.1,241.7 422.5,249.2 423.1,250.6 422.5,255.5 423.4,256.8 423.3,257.9 422.3,258.9 420.2,258.7 417.1,257.6 405.0,246.1 395.9,240.4 384.7,236.2 375.8,234.1 369.2,234.2 363.8,237.2 359.6,243.0 353.0,246.2 344.1,247.0 339.2,248.6 338.4,250.9 335.2,250.9 329.5,248.7 323.6,248.1 317.6,249.1 313.1,251.3 308.4,258.4 307.5,261.9 304.1,264.9 295.0,269.7 294.6,271.4 289.8,276.8 288.3,279.8 288.4,282.7 286.8,282.5 283.6,279.3 283.5,274.9 286.4,269.3 289.0,266.6 291.4,266.8 292.8,264.4 293.3,259.3 292.5,256.7 288.0,257.7 285.6,259.8 282.6,260.2 279.1,259.1 275.9,261.8 273.1,268.5 269.8,272.9 266.0,275.0 263.5,272.7 262.1,266.0 262.1,260.8 263.7,254.5 262.9,253.3 261.3,255.3 258.9,260.5 255.6,272.0 253.6,275.8 250.8,277.3 246.3,284.3 240.3,296.6 233.4,308.5 225.8,320.1 221.2,326.3 219.7,327.2 218.8,334.1ZM126.5,51.4 123.4,52.4 123.0,54.1 125.6,54.5 125.1,55.4 114.4,59.9 109.1,60.9 106.4,59.8 106.1,57.8 108.3,54.8 108.3,53.3 106.1,53.3 106.6,52.1 109.8,49.7 137.5,34.6 149.3,29.2 155.6,27.4 156.6,28.3 149.8,33.9 148.7,36.3 149.0,37.8 146.7,40.8 126.5,51.4ZM205.7,103.9 189.5,105.8 189.0,106.4 192.1,108.2 192.7,109.5 189.8,112.9 175.2,123.9 173.9,127.2 174.2,129.1 165.6,137.7 162.5,143.1 159.9,143.9 157.8,140.2 157.8,137.3 162.0,131.9 162.3,127.5 161.5,125.9 158.8,129.8 160.7,131.3 160.2,132.8 150.3,130.7 147.4,127.6 147.9,123.3 151.2,117.8 163.0,106.1 168.3,102.9 183.1,97.7 191.3,96.6 199.6,96.6 205.5,98.3 209.2,101.6 205.7,103.9ZM461.8,212.6 464.1,214.4 465.3,216.5 465.2,220.4 464.2,221.0 460.7,217.1 459.9,214.7 460.5,212.7 461.8,212.6ZM328.6,329.4 332.4,330.0 333.8,331.8 334.0,334.8 333.2,336.2 331.2,336.1 329.7,334.7 328.1,330.3 328.6,329.4ZM368.2,269.0 367.6,270.0 368.2,278.7 367.1,282.6 364.0,284.7 361.6,285.2 359.8,284.1 360.1,279.4 362.5,271.2 365.0,267.5 368.2,269.0ZM507.1,242.6 508.9,243.7 509.6,245.9 507.8,249.2 502.9,250.9 492.8,250.7 486.3,249.4 483.3,247.1 482.6,245.9 482.9,243.3 484.3,243.1 486.5,244.5 489.7,243.9 493.9,241.3 496.2,239.3 496.4,238.0 495.0,235.4 496.1,234.4 501.5,235.3 503.5,237.0 507.1,242.6ZM443.4,264.3 444.3,263.6 446.9,266.2 447.3,268.5 446.2,270.3 444.6,271.4 442.6,271.6 439.3,269.6 433.9,264.6 434.4,263.0 443.4,264.3ZM464.4,210.9 462.2,210.4 460.4,209.0 458.9,206.6 457.1,200.5 454.4,196.3 458.5,191.4 461.0,190.8 463.7,191.9 464.0,194.7 462.1,199.3 462.2,204.0 464.4,208.8 464.4,210.9Z" fill="#f3ead2" stroke="#8a7a5a" stroke-width="1"/>
+        <g class="l-cess" clip-path="url(#cmi)"><path d="M314.7,539.0 355.7,548.0 398.1,547.0 463.2,350.0 514.1,339.0 622.3,339.0 622.3,1.0 234.8,1.0 234.8,195.0 244.0,230.0 257.4,270.0 251.0,315.0 261.6,425.0 247.5,539.0Z" fill="#dcb561"/></g>
+        <g font-size="15" font-style="italic" fill="#1f4a57" text-anchor="middle"><text x="250" y="96">Lake Superior</text><text x="258" y="470" transform="rotate(-78 258 470)">Lake Michigan</text><text x="566" y="420" transform="rotate(62 566 420)">Lake Huron</text></g>
+        <g class="l-cess" font-size="17" fill="#3d2a05" text-anchor="middle"><text x="398" y="432">Ceded</text><text x="398" y="452">1836</text></g>
+        <g class="l-places" font-size="17" fill="#241b17">
+         <circle cx="430.6" cy="200" r="6" fill="#b3261e" stroke="#fff" stroke-width="2"/><text x="421" y="188" text-anchor="end">Bay Mills</text>
+         <circle cx="449" cy="195" r="5" fill="#241b17" stroke="#fff" stroke-width="2"/><text x="459" y="187">Sault Ste. Marie</text>
+         <circle cx="355.7" cy="549" r="5" fill="#241b17" stroke="#fff" stroke-width="2"/><text x="347" y="545" text-anchor="end">Grand Rapids</text>
+         <circle cx="477.3" cy="503" r="5" fill="#241b17" stroke="#fff" stroke-width="2"/><text x="469" y="497" text-anchor="end">Saginaw</text>
+         <circle cx="434.9" cy="572" r="5" fill="#241b17" stroke="#fff" stroke-width="2"/><text x="426" y="590" text-anchor="end">Lansing, East Lansing</text>
+         <circle cx="492.1" cy="617" r="5" fill="#241b17" stroke="#fff" stroke-width="2"/><text x="484" y="640" text-anchor="end">Ann Arbor</text>
+         <circle cx="538.8" cy="607" r="5" fill="#241b17" stroke="#fff" stroke-width="2"/><text x="548" y="600">Detroit</text>
+        </g>
+       </svg>
+      </div>
+     </div>
+     <p class="maplegend"><span class="lc">Land ceded, 1836</span><span class="lw">Treaty waters</span><span class="lo">Other Great Lakes water</span></p>
+     <p class="hicnote" id="waterNote">In browsers with HTML in canvas the lakes are moving water. Touch a lake to send a ripple.</p>
+    </div>
+    <div>
+     <p class="readout" id="waterOut" aria-live="polite"></p>
+     <ul>
+      <li><strong>Bay Mills.</strong> Home of Big Abe LeBlanc, on Whitefish Bay.</li>
+      <li><strong>Grand Rapids.</strong> Judge Fox's federal court, 1979.</li>
+      <li><strong>Saginaw to Lansing.</strong> The farmworker march, 1967.</li>
+      <li><strong>East Lansing and Ann Arbor.</strong> Sheet 06.</li>
+      <li><strong>Detroit.</strong> Sheet 07.</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 04</h4>
+   <div class="q"><label for="q-water-1">Big Abe LeBlanc set his net where the officers would see it. Why would someone want to get a ticket? Explain what the courts decided in 1976 and 1979, and why some people in Michigan were angry about it.</label><textarea id="q-water-1" name="q-water-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="steps" data-who="Americans with disabilities, among them Judy Heumann, Kitty Cone and Justin Dart Jr., and the federal officials who delayed a signature for four years." data-what="Section 504 of the Rehabilitation Act, the 26-day sit-in that forced the government to enforce it, and the Americans with Disabilities Act of 1990." data-when="1973 to 1990" data-where="The federal building in San Francisco, the Capitol steps in Washington and the Michigan legislature in Lansing.">
+ <div class="wrap">
+  <div class="slug"><span class="no">05</span><span class="name">The steps</span><span class="when">1973 to 1990</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>One sentence, and four years of waiting</h2>
+    <p>For most of the twentieth century a flight of stairs could keep an American out of a school, a courthouse or a job. Buses had steps and no lifts. Sidewalks had curbs and no ramps. Many states let public schools turn away children with disabilities, and in 1975 Congress found that about one million of them were shut out of school completely.</p>
+    <p>In 1973 Congress passed the Rehabilitation Act. Near the end was Section 504, one sentence copied from the Civil Rights Act of 1964. It said that no program that takes federal money can shut people out because of a disability. For the first time a law treated the stairs as discrimination, and not as one person's bad luck.</p>
+    <p>A law like that does nothing until an agency writes the rules for it. The Department of Health, Education and Welfare, known as HEW, did not sign them. Three presidents came and went. By 1977 disabled activists, many of them veterans of civil rights and antiwar protests, had run out of patience.</p>
+    <p>On April 5, 1977, they sat in at HEW offices in about ten cities. In San Francisco more than a hundred people, many in wheelchairs, some deaf, some blind, moved into the fourth floor of the federal building and stayed for 26 days. Kitty Cone and Judy Heumann organized it. As a child Heumann had been turned away from her neighborhood school and called a fire hazard. No sit-in at a federal building has ever lasted longer. Officials shut off the phones, so deaf protesters signed messages through the windows. The Black Panther Party cooked and carried in a hot meal every day. A machinists' union paid to send a delegation to Washington. On April 28 the secretary of HEW signed the rules without changing a word.</p>
+    <p>Section 504 covered only places that took federal money. The movement kept going. On March 12, 1990, dozens of activists left their wheelchairs and crutches at the bottom of the Capitol steps and pulled themselves to the top. One was eight years old. That summer President George H. W. Bush signed the Americans with Disabilities Act, which reached private employers, stores, restaurants, buses and telephone service.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/same-cloth/assets/dart-1989.webp" width="634" height="947" alt="Jesse Jackson, standing, shakes hands with Justin Dart Jr., who is seated in a wheelchair and wearing a cowboy hat, in a crowded hearing room." loading="lazy"><figcaption>Two movements shake hands. The civil rights leader Jesse Jackson greets Justin Dart Jr., a leader of the campaign for the Americans with Disabilities Act, at a House hearing on the bill, July 17, 1989.<small>R. Michael Jenkins, CQ Roll Call collection, Library of Congress, LC-DIG-ppmsca-65015</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/same-cloth/assets/talking-book-1978.webp" width="626" height="937" alt="A man operates a portable record player built for recorded books." loading="lazy"><figcaption>Access takes more than ramps. A talking book record player from the Library of Congress service for blind and physically disabled readers, October 1978.<small>Library of Congress, LC-DIG-ds-18175</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="stepsDesk">
+   <p class="lab">Instrument · Twenty-six days</p>
+   <p class="how">Each step is a door that stairs kept shut. Step through the sit-in and watch what a signature does.</p>
+   <div class="keys" role="group" aria-label="Moment">
+    <button type="button" class="key" data-s="0" aria-pressed="true">Before 1977</button>
+    <button type="button" class="key" data-s="1" aria-pressed="false">April 5: day 1</button>
+    <button type="button" class="key" data-s="2" aria-pressed="false">Day 10</button>
+    <button type="button" class="key" data-s="3" aria-pressed="false">April 28: signed</button>
+    <button type="button" class="key" data-s="4" aria-pressed="false">1990</button>
+   </div>
+   <div class="two">
+    <div>
+     <div class="stage stairstage" id="stairStage">
+      <div class="stairs flat" id="stairSheet" role="group" aria-label="Five steps, each one a barrier">
+       <div class="st"><div class="tread"></div><div class="riser"></div></div>
+       <div class="st"><div class="tread"></div><div class="riser"></div></div>
+       <div class="st"><div class="tread"></div><div class="riser"></div></div>
+       <div class="st"><div class="tread"></div><div class="riser"></div></div>
+       <div class="st"><div class="tread"></div><div class="riser"></div></div>
+      </div>
+     </div>
+     <p class="hicnote" id="stairNote">In browsers with HTML in canvas these are stairs in 3D. When the rules are signed they fold flat into a ramp.</p>
+    </div>
+    <p class="readout" id="stepsOut" aria-live="polite"></p>
+   </div>
+  </div>
+  <div class="desk" id="embDesk">
+   <p class="lab">Instrument · The copied sentence</p>
+   <p class="how">Switch between the 1964 law and the 1973 law. The underlined words are the only ones that change. The raised dots spell the title in braille.</p>
+   <div class="keys" role="group" aria-label="Which law">
+    <button type="button" class="key" data-e="504" aria-pressed="true">1973: Section 504</button>
+    <button type="button" class="key" data-e="vi" aria-pressed="false">1964: Title VI</button>
+   </div>
+   <div class="stage" id="embStage">
+    <div class="emboss flat" id="embSheet">
+     <div class="br" id="embBraille" aria-hidden="true"></div>
+     <p id="embText" style="margin:0"></p>
+     <cite id="embCite"></cite>
+    </div>
+   </div>
+   <p class="hicnote" id="embNote">In browsers with HTML in canvas the braille is pressed into the paper. Move across it to change the light.</p>
+  </div>
+  <div class="mich">
+   <b class="k">Michigan connection</b>
+   <h3>Michigan did not wait for Washington</h3>
+   <p>In 1971 Michigan passed one of the first state laws in the country promising a public education to every child with a disability. In 1976, while the federal rules for Section 504 were still sitting unsigned, the legislature passed Public Act 220, the Michigan Handicappers' Civil Rights Act. It banned discrimination against people with disabilities in jobs, housing, schools and public places, and it reached private businesses fourteen years before the federal law did. It took effect on March 31, 1977, five days before the sit-ins began. The law is still on the books under a newer name, the Persons with Disabilities Civil Rights Act.</p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 05</h4>
+   <div class="q"><label for="q-steps-1">The San Francisco sit-in lasted 26 days. Name two kinds of help the protesters got from other movements or groups, and explain what that help tells you about how the movements of these years were connected.</label><textarea id="q-steps-1" name="q-steps-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="ballot" data-who="Gay and lesbian Americans, among them Frank Kameny, the patrons of the Stonewall Inn, Harvey Milk, and in Michigan the Gay Liberation Movement at Michigan State and Kathy Kozachenko of Ann Arbor." data-what="The first gay rights pickets, the Stonewall uprising, the first local laws against discrimination, the first openly gay candidates to win office, and the backlash." data-when="1965 to 1986" data-where="Washington, New York, Miami, San Francisco, East Lansing and Ann Arbor.">
+ <div class="wrap">
+  <div class="slug"><span class="no">06</span><span class="name">The ballot</span><span class="when">1965 to 1986</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Fifty-two votes in Ann Arbor</h2>
+    <p>In the 1950s the federal government fired thousands of workers for being gay. Gay relationships were a crime in every state, bars that served gay customers were raided, and doctors listed homosexuality as a mental illness.</p>
+    <p>Frank Kameny was an astronomer fired by the Army in 1957. He had watched the civil rights movement, and in 1965 he copied it. He led small picket lines at the White House and at Independence Hall in Philadelphia. The marchers wore suits and dresses on purpose, the way civil rights marchers had, so that no one could dismiss them. In 1968, after hearing "Black is beautiful," Kameny wrote a slogan of his own: "Gay is good."</p>
+    <p>On June 28, 1969, police raided the Stonewall Inn, a gay bar in New York City. This time the customers fought back, and the protests went on for several nights. A year later the first pride marches were held in New York, Chicago and Los Angeles. A quiet movement had become a loud one.</p>
+    <p>Some of its first victories came in Michigan, and they came at the ballot box and in city hall. Then came a backlash. Read the stripes in order.</p>
+    <p>By 1990 there was still no federal law protecting gay Americans from being fired or evicted, and the AIDS epidemic had killed more than 100,000 people in the United States. Michigan's own civil rights law did not add sexual orientation until 2023.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/march-1976.webp" width="963" height="624" alt="Marchers carrying signs walk down a New York street past storefronts. One pushes a baby stroller." loading="lazy"><figcaption>A gay rights march at the Democratic National Convention, New York City, July 11, 1976.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-09729</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/same-cloth/assets/march-1983.webp" width="953" height="628" alt="A large crowd fills a wide avenue, seen from above. A hand lettered banner reads Wes. Gays and Lesbians, Wesleyan University." loading="lazy"><figcaption>College students carry a banner in a march on Seventh Avenue, New York City, June 26, 1983, held in memory of people who had died of AIDS.<small>John T. Bledsoe, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-87490</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="stripeDesk">
+   <p class="lab">Instrument · Eight stripes · Michigan</p>
+   <p class="how">The first rainbow flag, sewn in San Francisco in 1978, had eight stripes. Each stripe here is one year. Press one to read it.</p>
+   <div class="stage pole stripestage" id="stripeStage">
+    <div class="stripes flat" id="stripeSheet" role="group" aria-label="Eight events, 1965 to 1986">
+     <button type="button" class="stripe s1" data-i="0" aria-pressed="true"><b>1965</b><span>Pickets in suits at the White House</span><i>Tactic</i></button>
+     <button type="button" class="stripe s2" data-i="1" aria-pressed="false"><b>1969</b><span>Stonewall</span><i>Tactic</i></button>
+     <button type="button" class="stripe s3" data-i="2" aria-pressed="false"><b>1972</b><span>East Lansing and Ann Arbor</span><i>Gain</i></button>
+     <button type="button" class="stripe s4" data-i="3" aria-pressed="false"><b>1973</b><span>No longer called an illness</span><i>Gain</i></button>
+     <button type="button" class="stripe s5" data-i="4" aria-pressed="false"><b>1974</b><span>Kathy Kozachenko wins</span><i>Gain</i></button>
+     <button type="button" class="stripe s6" data-i="5" aria-pressed="false"><b>1977</b><span>Miami votes to repeal</span><i>Setback</i></button>
+     <button type="button" class="stripe s7" data-i="6" aria-pressed="false"><b>1979</b><span>A march on Washington</span><i>Tactic</i></button>
+     <button type="button" class="stripe s8" data-i="7" aria-pressed="false"><b>1986</b><span>Bowers v. Hardwick</span><i>Setback</i></button>
+    </div>
+   </div>
+   <p class="hicnote" id="stripeNote">In browsers with HTML in canvas the stripes are a flag on a pole. The buttons still work while it moves.</p>
+   <p class="readout" id="stripeOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 06</h4>
+   <div class="q"><label for="q-ballot-1">Look at the eight stripes. From 1965 to 1986, was the gay rights movement mostly a story of gains or mostly a story of setbacks? Use at least one Michigan event and one setback as evidence.</label><textarea id="q-ballot-1" name="q-ballot-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="verdict" data-who="Asian Americans, among them the students who won Lau v. Nichols, Vincent Chin and his mother Lily Chin, the journalist Helen Zia and the members of American Citizens for Justice." data-what="A Supreme Court win on language rights, the killing of Vincent Chin in Detroit, the sentence that followed, and the coalition it created." data-when="1968 to 1988" data-where="San Francisco; Highland Park and Detroit, Michigan; federal courtrooms in Detroit and Cincinnati.">
+ <div class="wrap">
+  <div class="slug"><span class="no">07</span><span class="name">The verdict</span><span class="when">1968 to 1988</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>"It's not fair"</h2>
+    <p>Until the late 1960s there was no such thing as an "Asian American." There were Chinese, Japanese, Filipino and Korean Americans, with different languages and histories, who were often lumped together by other people. In 1968 students in California, inspired by the Black Power movement, chose the new name for themselves and began to organize under it.</p>
+    <p>Their first big win came from the Civil Rights Act of 1964. San Francisco schools taught about 1,800 Chinese American students only in English, a language they did not yet understand. In <i>Lau v. Nichols</i> (1974) the Supreme Court ruled unanimously that this broke Title VI. Giving every student the same books and teachers, the Court said, is not equal treatment if some students cannot understand them. Schools across the country had to start helping students who were learning English.</p>
+    <p>The hardest test came in Michigan. In 1982 the auto industry was in a deep slump, unemployment in Michigan climbed past 16 percent, and many people blamed imported Japanese cars. On June 19 a 27-year-old Chinese American draftsman named Vincent Chin went out in Highland Park with friends to celebrate his coming wedding. Two white autoworkers, Ronald Ebens and his stepson Michael Nitz, got into a fight with him. A witness said Ebens blamed him for lost auto jobs. The two men hunted Chin through the streets, and Ebens beat him with a baseball bat. He died four days later. His last words to a friend were reported as "It's not fair."</p>
+    <p>Ebens and Nitz pleaded guilty to manslaughter. On March 16, 1983, a Wayne County judge sentenced each of them to three years of probation and a fine of $3,000. Neither went to jail. "These weren't the kind of men you send to jail," the judge said.</p>
+    <p>The sentence did what decades of shared mistreatment had not. Chinese, Japanese, Korean and Filipino Americans in Detroit formed one organization, American Citizens for Justice, and Chin's mother, Lily Chin, traveled the country speaking for it. They won a federal civil rights trial, the first ever held for an Asian American victim. A Detroit jury convicted Ebens in 1984, and he was sentenced to 25 years. An appeals court threw the verdict out, and in 1987 a second jury in Cincinnati cleared him. Neither man ever went to prison.</p>
+    <p>The campaign lost in court and still changed the country. It created a national Asian American civil rights movement, pushed Michigan to give victims' families a voice at sentencing, and helped build support for federal hate crime laws. In 1988 a different Asian American campaign won outright: Congress apologized to Japanese Americans imprisoned during World War II and paid each survivor $20,000.</p>
+   </div>
+   <div class="stack">
+    <div class="sentence" aria-label="The outcome in numbers">
+     <div><b>27</b><span>Vincent Chin's age</span></div>
+     <div><b>$3,000</b><span>fine for each man, plus court costs</span></div>
+     <div><b>3 years</b><span>of probation</span></div>
+     <div><b>0 days</b><span>in prison</span></div>
+    </div>
+    <p>There are no pictures on this sheet. The best known photographs of Vincent Chin, his mother and the Detroit rallies are owned by newspapers and photographers, and this lesson uses only pictures that are free for schools to share.</p>
+   </div>
+  </div>
+  <div class="desk" id="chinDesk">
+   <p class="lab">Instrument · Who held the banner · Michigan</p>
+   <p class="how">One family could not lift this alone. Add each group that joined American Citizens for Justice in Detroit in 1983 and watch the banner rise.</p>
+   <div class="keys" role="group" aria-label="Groups that joined">
+    <button type="button" class="key" data-h="Chinese Americans" aria-pressed="false">Chinese Americans</button>
+    <button type="button" class="key" data-h="Japanese Americans" aria-pressed="false">Japanese Americans</button>
+    <button type="button" class="key" data-h="Korean and Filipino Americans" aria-pressed="false">Korean and Filipino Americans</button>
+    <button type="button" class="key" data-h="Black churches, the NAACP and other allies" aria-pressed="false">Black churches, the NAACP and other allies</button>
+   </div>
+   <div class="stage poles" id="chinStage">
+    <div class="rally flat" id="chinSheet" role="img" aria-label="A hand lettered rally banner: Justice for Vincent Chin"><b>JUSTICE FOR VINCENT CHIN</b><span>Kennedy Square · Detroit · May 9, 1983</span></div>
+   </div>
+   <div class="hands" id="chinHands" aria-hidden="true"></div>
+   <p class="hicnote" id="chinNote">In browsers with HTML in canvas the banner hangs slack until more hands take hold of it.</p>
+   <p class="readout" id="chinOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 07</h4>
+   <div class="q"><label for="q-verdict-1">Why did the sentence in the Vincent Chin case bring Chinese, Japanese, Korean and Filipino Americans together as one movement? The men who killed him never went to prison. Does that make the campaign a failure? Explain your answer.</label><textarea id="q-verdict-1" name="q-verdict-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="ledger" data-who="You, weighing the evidence from all five movements." data-what="Sorting ten outcomes into gains and setbacks, the way the Michigan standard asks." data-when="1970 to 1990" data-where="Courtrooms, legislatures, city halls and the streets.">
+ <div class="wrap">
+  <div class="slug"><span class="no">08</span><span class="name">The ledger</span><span class="when">1970 to 1990</span></div>
+  <h2>Gain or setback?</h2>
+  <p class="prose">To evaluate a movement you have to count both columns. Sort each outcome. Some of them are harder than they look, so read the note that appears.</p>
+  <div class="desk" id="sortDesk">
+   <p class="lab">Instrument · The ledger</p>
+   <p class="how">Press Gain or Setback for each card.</p>
+   <div class="sort" id="sortList"></div>
+   <p class="tally" id="sortTally" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 08</h4>
+   <div class="q"><label for="q-ledger-1">Pick the one gain and the one setback from the ledger that you think mattered most. Explain each choice in two or three sentences.</label><textarea id="q-ledger-1" name="q-ledger-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="close" data-who="You, and the six movements stitched together in this lesson." data-what="A quilt of the movements and the tools they shared, and your own evaluation of how far civil rights had expanded by 1990." data-when="1954 to 1990" data-where="The whole country, and Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">09</span><span class="name">Your claim</span><span class="when">1954 to 1990</span></div>
+  <h2>Six patches, one quilt</h2>
+  <p class="prose">A quilt is made of pieces cut from different cloth and held by the same thread. Press each patch to see the tool that movement borrowed and what it added that was its own.</p>
+  <div class="desk" id="quiltDesk">
+   <p class="lab">Instrument · The quilt</p>
+   <div class="stage line quiltstage" id="quiltStage">
+    <div class="quilt flat" id="quiltSheet" role="group" aria-label="Six movements">
+     <button type="button" class="patch p0" data-p="0" aria-pressed="true"><b>The Black freedom movement</b><span>The pattern</span></button>
+     <button type="button" class="patch p1" data-p="1" aria-pressed="false"><b>Farmworkers</b><span>The boycott</span></button>
+     <button type="button" class="patch p2" data-p="2" aria-pressed="false"><b>Native nations</b><span>The occupation and the test case</span></button>
+     <button type="button" class="patch p3" data-p="3" aria-pressed="false"><b>Americans with disabilities</b><span>The sit-in</span></button>
+     <button type="button" class="patch p4" data-p="4" aria-pressed="false"><b>Gay Americans</b><span>The march and the ballot</span></button>
+     <button type="button" class="patch p5" data-p="5" aria-pressed="false"><b>Asian Americans</b><span>The coalition</span></button>
+    </div>
+   </div>
+   <p class="hicnote" id="quiltNote">In browsers with HTML in canvas the quilt hangs on a line and sways. Each patch is still a button.</p>
+   <p class="readout" id="quiltOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Sheet 09 · Your claim</h4>
+   <div class="q"><label for="q-close-1">Evaluate: by 1990, how far had civil rights expanded beyond the Black freedom movement? Write a one-sentence claim. Then support it with evidence from at least two of the groups in this lesson, including one accomplishment and one setback.</label><textarea id="q-close-1" name="q-close-1" style="min-height:11em"></textarea><small>About 6 to 8 sentences. This is the answer your teacher will read first.</small></div>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+
+<section class="sh" id="terms" data-who="Everyone in this lesson." data-what="Words you need for the questions." data-when="1836 to 1990" data-where="This page.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Aa</span><span class="name">Words to know</span></div>
+  <div class="terms">
+   <div class="term"><b>Boycott</b>Refusing to buy a product or use a service to force a change.<i>The grape boycott, 1967 to 1970</i></div>
+   <div class="term"><b>Huelga</b>The Spanish word for a strike, when workers stop working until their demands are met.<i>Delano, 1965</i></div>
+   <div class="term"><b>Termination</b>The 1950s federal policy of ending recognition of tribes and selling their land.<i>Reversed in the 1970s</i></div>
+   <div class="term"><b>Sovereignty</b>A nation's right to govern itself. Tribes are nations that signed treaties with the United States.<i>Sheets 03 and 04</i></div>
+   <div class="term"><b>Treaty</b>A written agreement between nations. The Constitution calls treaties the supreme law of the land.<i>Treaty of Washington, 1836</i></div>
+   <div class="term"><b>Test case</b>A case brought on purpose so that a court has to rule on a law or a right.<i>People v. LeBlanc, 1976</i></div>
+   <div class="term"><b>Section 504</b>The sentence in a 1973 law that bans discrimination against people with disabilities in programs that get federal money.<i>Enforced after the 1977 sit-in</i></div>
+   <div class="term"><b>Ordinance</b>A law passed by a city or township.<i>East Lansing, 1972</i></div>
+   <div class="term"><b>Coalition</b>Different groups joining together for one goal.<i>American Citizens for Justice, 1983</i></div>
+   <div class="term"><b>Backlash</b>A strong reaction against a change, often organized to reverse it.<i>Miami, 1977</i></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Civil Rights Act of 1964, Title VI, 42 U.S.C. 2000d. Rehabilitation Act of 1973, Section 504, Public Law 93-112. Education for All Handicapped Children Act of 1975, Public Law 94-142, findings. Americans with Disabilities Act of 1990, Public Law 101-336.</li>
+   <li>National Park Service, "The Road to Sacramento: Marching for Justice in the Fields," "Mobilizing Support for La Causa," and "504 Protest: Disability, Community and Civil Rights." Walter P. Reuther Library, Wayne State University, United Farm Workers collections.</li>
+   <li><i>The Michigan Daily</i>, April 13, 1967, on the Saginaw to Lansing march and the Capitol pickets. Michigan State University, "Cesar Chavez's legacy at MSU."</li>
+   <li>Treaty of Washington, March 28, 1836, 7 Stat. 491. <i>People v. LeBlanc</i>, 399 Mich. 31 (1976). <i>United States v. Michigan</i>, 471 F. Supp. 192 (W.D. Mich. 1979). Michigan Public, "The 1970s court case that reaffirmed tribal fishing rights in Michigan" (2019).</li>
+   <li>Richard Nixon, Special Message to the Congress on Indian Affairs, July 8, 1970. Indian Self-Determination and Education Assistance Act, Public Law 93-638.</li>
+   <li>Michigan Public Act 198 of 1971 and Public Act 220 of 1976 (MCL 37.1101). University of Michigan Library, "LGBT Heritage" timeline. City of Ann Arbor and City of East Lansing records on the 1972 ordinances and the April 2, 1974 election.</li>
+   <li><i>Lau v. Nichols</i>, 414 U.S. 563 (1974). <i>United States v. Ebens</i>, 800 F.2d 1422 (6th Cir. 1986). Helen Zia, <i>Asian American Dreams</i> (2000), described. Civil Liberties Act of 1988, Public Law 100-383.</li>
+   <li><i>Bowers v. Hardwick</i>, 478 U.S. 186 (1986). Martin Luther King Jr., telegram to Cesar Chavez, September 1966, one short quotation.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress, Prints and Photographs Division. Farm Security Administration photographs by John Vachon, 1941. Detroit Publishing Company, about 1900. U.S. News &amp; World Report photographs by Marion S. Trikosko, Warren K. Leffler and John T. Bledsoe, and a CQ Roll Call photograph by R. Michael Jenkins, all listed with no known restrictions on publication. Four Yanker Poster Collection posters published without copyright notice. One Library of Congress staff photograph.</li>
+   <li>The Michigan map is drawn from Natural Earth public domain data. The 1836 treaty line is approximate.</li>
+  </ul>
+  <p>Michigan standard 8.3.4, Civil rights expanded. The strike flag, rally banner and quilt are drawings made for this lesson. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn,sel){$$(sel||'.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
+function ease(a,b,k){return a+(b-a)*k}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'Words to know');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ================================================================ HTML in canvas
+   One engine draws every effect on this page. A sheet of ordinary HTML is handed to WebGL as a texture
+   (texElementSubImage2D) and drawn either on a full rectangle or on a mesh that the vertex shader bends.
+   If any step is missing or fails, the sheet goes back into the page as plain HTML. */
+var HIC=(function(){
+ var stages={},forceFlat=/[#&]flat\b/.test(location.hash),NOOP=['refresh','wake','need'];
+ function features(){var f={markup:null,paint:false,webgl:null};try{var cp=HTMLCanvasElement.prototype,c=document.createElement('canvas');c.setAttribute('content','drawable');
+  if(c.content==='drawable')f.markup='drawable';else if('layoutSubtree' in cp)f.markup='layoutsubtree';f.paint='requestPaint' in cp||'onpaint' in cp;
+  var gp=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;f.webgl=gp?('texElementSubImage2D' in gp?'new':'texElementImage2D' in gp?'old':null):null}catch(e){}return f}
+ var feat=features();
+ var VSQ='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=p;gl_Position=vec4(p.x*2.0-1.0,1.0-p.y*2.0,0.0,1.0);}';
+ var VHEAD='#version 300 es\nprecision highp float;layout(location=0) in vec2 aUv;uniform vec2 uSize;uniform vec2 uCan;uniform vec2 uPad;uniform float uSeed;uniform float uTime;out vec2 vUv;\n';
+ var HEAD=['#version 300 es','precision highp float;',
+  'uniform sampler2D uT;uniform vec2 uSize;uniform vec2 uCan;uniform vec2 uPad;uniform float uSeed;uniform float uTime;in vec2 vUv;out vec4 o;',
+  'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7))+uSeed)*43758.5453);}',
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}',
+  'float fbm(vec2 p){float s=0.0,a=0.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}',
+  /* the uploaded element may arrive with straight or premultiplied alpha: dividing and clamping reads both the same way */
+  'vec3 unp(vec4 c){return clamp(c.rgb/max(c.a,0.004),0.0,1.0);}',
+  'vec3 tex(vec2 uv){return unp(texture(uT,uv));}'].join('\n');
+ function setNote(id,t){var n=document.getElementById(id);if(n&&t)n.textContent=t}
+ function make(name,o){
+  var stage=document.getElementById(o.stage),sheet=document.getElementById(o.sheet),S={name:name,live:false,dead:false,painted:0,visible:true,ptr:[0.5,0.5,0],W:1,H:1,CW:1,CH:1,pad:[0,0]};stages[name]=S;
+  NOOP.forEach(function(k){S[k]=function(){}});S.sptr=function(){return [0.5,0.5]};
+  if(forceFlat||!(feat.markup||feat.paint)||!feat.webgl){setNote(o.note,forceFlat?'Plain version (asked for in the address).':o.flatNote);return S}
+  var canvas=document.createElement('canvas');canvas.className='hic';canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  var gl=null;try{gl=canvas.getContext('webgl2',{alpha:!!o.alpha,antialias:!!o.mesh,premultipliedAlpha:true,depth:!!o.mesh})}catch(e){}
+  if(!gl){setNote(o.note,o.flatNote);return S}
+  S.canvas=canvas;stage.insertBefore(canvas,sheet);canvas.appendChild(sheet);sheet.setAttribute('drawable','');sheet.classList.remove('flat');stage.classList.add('live');S.live=true;
+  var raf=0,anims=[],looping=false;
+  function fail(why){if(S.dead)return;S.dead=true;S.live=false;if(raf)cancelAnimationFrame(raf);raf=0;try{console.info('[same cloth] plain '+name+': '+why)}catch(e){}
+   sheet.removeAttribute('drawable');sheet.style.width='';sheet.classList.add('flat');stage.insertBefore(sheet,canvas);canvas.remove();stage.classList.remove('live');setNote(o.note,o.flatNote)}
+  S.fail=fail;
+  function sh(t,src){var x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var prog;try{prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,o.vs?VHEAD+o.vs:VSQ));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,HEAD+'\n'+o.fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog))}catch(e){fail('shader: '+e.message);return S}
+  var U={};['uT','uSize','uSeed','uTime','uCan','uPad'].concat(o.uni||[]).forEach(function(k){U[k]=gl.getUniformLocation(prog,k)});
+  var vao=null,count=0;
+  if(o.mesh){var nx=o.mesh[0],ny=o.mesh[1],uv=new Float32Array((nx+1)*(ny+1)*2),ix=new Uint16Array(nx*ny*6),k=0,q=0,x,y;
+   for(y=0;y<=ny;y++)for(x=0;x<=nx;x++){uv[k++]=x/nx;uv[k++]=y/ny}
+   for(y=0;y<ny;y++)for(x=0;x<nx;x++){var a=y*(nx+1)+x,b=a+1,c=a+nx+1,d=c+1;ix[q++]=a;ix[q++]=c;ix[q++]=b;ix[q++]=b;ix[q++]=c;ix[q++]=d}
+   vao=gl.createVertexArray();gl.bindVertexArray(vao);var vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,uv,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+   var ib=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);gl.bindVertexArray(null);count=ix.length}
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,o.mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var fbo=gl.createFramebuffer(),texW=0,texH=0,variant=null,probeOK=false,dirty=true,W=1,H=1,CW=1,CH=1,padX=0,padY=0,dpr=1,seed=o.seed||1,T0=performance.now();
+  S.now=function(){return (performance.now()-T0)/1000};
+  canvas.addEventListener('webglcontextlost',function(e){e.preventDefault();fail('context lost')});
+  function size(){CW=Math.max(1,Math.round(stage.clientWidth));var pad=o.pad?o.pad(CW):[0,0];padX=Math.round(pad[0]);padY=Math.round(pad[1]);var padB=Math.round(pad[2]==null?pad[1]:pad[2]);
+   W=Math.max(1,CW-2*padX);if(sheet.style.width!==W+'px')sheet.style.width=W+'px';H=Math.max(1,Math.round(sheet.offsetHeight));CH=H+padY+padB;dpr=Math.min(o.dprMax||1.5,window.devicePixelRatio||1);
+   canvas.style.height=CH+'px';canvas.width=Math.round(CW*dpr);canvas.height=Math.round(CH*dpr);S.W=W;S.H=H;S.CW=CW;S.CH=CH;S.pad=[padX,padY];S.dpr=dpr;
+   stage.style.setProperty('--padx',padX+'px');stage.style.setProperty('--pady',padY+'px');
+   /* tell the browser where the sheet sits inside the canvas so clicks, focus and typing still land on it */
+   if(canvas.updateElementGeometry){try{canvas.updateElementGeometry(sheet,{canvasTransform:new DOMMatrix().translate(padX*GEO,padY*GEO)})}catch(e){}}dirty=true}
+  var GEO=o.geoUnit==='device'?Math.min(o.dprMax||1.5,window.devicePixelRatio||1):1;
+  S.sptr=function(){return [(S.ptr[0]*CW-padX)/W,(S.ptr[1]*CH-padY)/H]};
+  function uploadWith(v){gl.bindTexture(gl.TEXTURE_2D,tex);
+   if(v==='old3'){gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet);return}
+   if(v==='old6'){gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);return}
+   var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:W*dpr,height:H*dpr};
+   /* round up: a texture even a fraction of a pixel smaller than the element rejects the upload */
+   var w=Math.max(1,Math.ceil(s.width)),hh=Math.max(1,Math.ceil(s.height));
+   if(w!==texW||hh!==texH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);texW=w;texH=hh}
+   gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+  function upload(){var tries=variant?[variant]:(feat.webgl==='new'?['sub','old3','old6']:['old3','old6']),err=null;
+   for(var i=0;i<tries.length;i++){try{uploadWith(tries[i]);variant=tries[i];if(o.mip)gl.generateMipmap(gl.TEXTURE_2D);return}catch(e){err=e}}throw err||new Error('no upload')}
+  function probe(){gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);var ok=false;
+   if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE){var px=new Uint8Array(4),tw=texW||W,th=texH||H;[[.5,.3],[.5,.5],[.3,.7],[.7,.5],[.5,.8]].forEach(function(p){gl.readPixels(Math.floor(p[0]*tw),Math.floor(p[1]*th),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);if(px[3]>0)ok=true})}else ok=true;
+   gl.bindFramebuffer(gl.FRAMEBUFFER,null);return ok}
+  function prim(){if(vao)gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_SHORT,0);else gl.drawArrays(gl.TRIANGLES,0,3)}
+  function setU(){gl.viewport(0,0,canvas.width,canvas.height);gl.useProgram(prog);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+   gl.uniform2f(U.uSize,W,H);gl.uniform2f(U.uCan,CW,CH);gl.uniform2f(U.uPad,padX,padY);gl.uniform1f(U.uSeed,seed);gl.uniform1f(U.uTime,S.now());if(o.set)o.set(gl,U,S)}
+  S.draw=function(){if(!probeOK||S.dead)return;setU();
+   if(vao){gl.bindVertexArray(vao);gl.clearColor(0,0,0,0);gl.clearDepth(1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    if(o.render)o.render(gl,U,S,prim);else{gl.enable(gl.DEPTH_TEST);prim()}gl.bindVertexArray(null)}
+   else prim();
+   S.painted++};
+  /* a bent sheet no longer sits where its layout says, so a second pass draws each pixel's place on the sheet and a click is sent to the button that is really under it */
+  var pfb=null,ptex=null,pw=0,pht=0;
+  S.pick=function(cx,cy){if(!o.pickDraw||!probeOK||S.dead)return null;var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return null;
+   var x=Math.floor((cx-r.left)/r.width*canvas.width),y=Math.floor((1-(cy-r.top)/r.height)*canvas.height);if(x<0||y<0||x>=canvas.width||y>=canvas.height)return null;
+   try{if(!pfb){pfb=gl.createFramebuffer();ptex=gl.createTexture()}gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,ptex);
+    if(pw!==canvas.width||pht!==canvas.height){pw=canvas.width;pht=canvas.height;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,pw,pht,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST)}
+    gl.bindFramebuffer(gl.FRAMEBUFFER,pfb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,ptex,0);
+    setU();gl.bindVertexArray(vao);gl.disable(gl.BLEND);gl.disable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);o.pickDraw(gl,U,S,prim);
+    var px=new Uint8Array(4);gl.readPixels(x,y,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);gl.bindVertexArray(null);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE0);
+    var a=px[0]*256+px[1],b=px[2]*256+px[3];return (a&&b)?[(a-1)/65534,(b-1)/65534]:null}catch(e){try{gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE0)}catch(e2){}return null}};
+  if(o.pickSel&&o.pickDraw){canvas.addEventListener('click',function(e){if(!e.isTrusted||e.detail===0||S.dead||!probeOK)return;
+    var uv=S.pick(e.clientX,e.clientY),sr=sheet.getBoundingClientRect(),hit=null;
+    if(uv){var x=sr.left+uv[0]*sr.width,y=sr.top+uv[1]*sr.height;$$(o.pickSel,sheet).forEach(function(b){var r=b.getBoundingClientRect();if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)hit=b})}
+    var cur=e.target&&e.target.closest?e.target.closest(o.pickSel):null;if(hit===cur)return;
+    e.stopPropagation();e.preventDefault();if(hit){try{hit.focus({preventScroll:true})}catch(er){}hit.click()}},true)}
+  function frame(now){raf=0;if(S.dead)return;anims=anims.filter(function(f){return f(now)});S.draw();if(anims.length)raf=requestAnimationFrame(frame)}
+  S.anim=function(f){if(S.dead)return;anims.push(f);if(!raf)raf=requestAnimationFrame(frame)};
+  S.need=function(){if(!raf&&!S.dead&&probeOK)raf=requestAnimationFrame(frame)};
+  /* the effect's own loop runs while it is on screen and has something to move, then rests */
+  S.wake=function(){if(S.dead||looping||!o.loop||!probeOK||!S.visible)return;looping=true;S.anim(function(now){var k=o.loop(now,S);if(!k||!S.visible||S.dead){looping=false;return false}return true})};
+  var first=false;
+  canvas.addEventListener('paint',function(e){if(S.dead)return;
+   try{if(dirty||!e||!e.changedElements||e.changedElements.length){upload();
+     if(!probeOK){if(!probe()){if(S.visible){S.blankT=S.blankT||performance.now();S.blanks=(S.blanks||0)+1;if(S.blanks>20&&performance.now()-S.blankT>3500){fail('the element came back blank');return}}
+       setTimeout(function(){if(!S.dead&&S.visible)canvas.requestPaint()},150);return}probeOK=true;setNote(o.note,o.liveNote)}
+     dirty=false}
+    if(!first&&S.visible){first=true;if(o.first)o.first(S);S.wake()}
+    if(!raf)S.draw()}catch(err){fail('upload: '+(err&&err.message))}});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){S.visible=es[0].isIntersecting;if(S.visible&&!S.dead){canvas.requestPaint();S.wake()}}).observe(stage)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(function(){if(S.dead)return;size();canvas.requestPaint()});ro.observe(sheet);ro.observe(stage)}
+  ['input','focusin','focusout','keyup','click'].forEach(function(t){sheet.addEventListener(t,function(){if(!S.dead){dirty=true;canvas.requestPaint()}})});
+  S.refresh=function(){if(!S.dead){dirty=true;canvas.requestPaint();S.wake()}};
+  if(o.pointer){var pe=function(e){var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;S.ptr=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height,1];if(o.onptr)o.onptr(S,e.type);S.wake()};
+   canvas.addEventListener('pointermove',pe);canvas.addEventListener('pointerdown',pe);
+   var off=function(){S.ptr[2]=0;S.wake()};canvas.addEventListener('pointerleave',off);canvas.addEventListener('pointercancel',off);
+   canvas.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')off()})}
+  if(o.init)o.init(S);
+  size();try{canvas.requestPaint()}catch(e){fail('no requestPaint');return S}
+  setTimeout(function wd(){if(S.dead||probeOK)return;if(document.visibilityState!=='visible'||!S.visible){setTimeout(wd,1500);return}fail('no paint arrived')},4500);
+  return S}
+ function lazy(name,o){var st=document.getElementById(o.stage),ph={sptr:function(){return [0.5,0.5]}};NOOP.forEach(function(k){ph[k]=function(){}});stages[name]=ph;
+  if(!('IntersectionObserver' in window))return make(name,o);
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();make(name,o)}},{rootMargin:'400px 0px'});io.observe(st)}
+ return {make:make,lazy:lazy,stages:stages,features:feat};
+})();
+function wake(n){var s=HIC.stages[n];if(s)s.wake()}
+function refresh(n){var s=HIC.stages[n];if(s)s.refresh()}
+
+/* ---------------------------------------------------------------- cloth: a sheet of HTML on a mesh that the wind moves
+   mode 0 is strung between two poles, mode 1 flies from a pole on the left, mode 2 hangs from a line along the top */
+var VS_CLOTH=['uniform vec4 uCloth;uniform vec4 uPtr;uniform float uPh;uniform float uShadow;uniform vec2 uObl;out vec3 vN;',
+'const float PI=3.14159265;',
+'vec3 pos(vec2 uv){float w=uSize.x,hh=uSize.y,mode=uCloth.x,wind=uCloth.y,sag=uCloth.z,amp=uCloth.w,t=uPh;',
+' vec3 p=vec3(uv.x*w,uv.y*hh,0.0);float env;',
+' if(mode<0.5){env=pow(max(sin(PI*uv.x),0.0),0.75);float f=0.6+0.4*uv.y;',
+'  p.z+=amp*env*f*wind*(0.62*sin(uv.x*6.5-t*1.6+uv.y*1.4+uSeed)+0.30*sin(uv.x*12.0-t*2.7+uv.y*3.3+1.7)+0.16*sin(uv.x*21.0+uv.y*6.0-t*4.1));',
+'  p.z+=amp*0.8*env*wind*(0.45+0.2*sin(t*0.5));',
+'  p.y+=sag*hh*sin(PI*clamp(uv.x,0.0,1.0))*(1.0+0.25*uv.y);p.z-=sag*amp*2.0*env*(0.4+0.6*uv.y);}',
+' else if(mode<1.5){env=pow(max(uv.x,0.0),1.2);float droop=clamp(1.0-wind,0.0,1.0);',
+'  p.z+=amp*env*(0.35+0.65*wind)*(0.60*sin(uv.x*8.0-t*3.0+uv.y*1.6+uSeed)+0.30*sin(uv.x*15.0-t*4.9+uv.y*4.2)+0.16*sin(uv.x*27.0-t*7.1-uv.y*3.0));',
+'  p.x-=w*env*(0.03*wind+0.14*droop*uv.x);',
+'  p.y+=min(hh,w*0.75)*droop*0.26*uv.x*uv.x+amp*0.22*env*sin(uv.x*5.0-t*2.2)*wind;}',
+' else{env=max(uv.y,0.0);',
+'  p.z+=amp*env*wind*(0.6*sin(uv.y*2.6-t*1.1+uv.x*2.2+uSeed)+0.3*sin(uv.x*6.0+t*0.8+uv.y*4.0)+0.14*sin(uv.x*13.0-t*1.9));',
+'  p.x+=amp*0.4*env*wind*sin(t*0.6+uSeed);}',
+' vec2 d=(uv-uPtr.xy)*vec2(w,hh);float r=0.17*w;float g=uPtr.z*exp(-dot(d,d)/(r*r));',
+' p.z-=g*env*amp*(1.5+0.5*sin(length(d)*0.07-uPtr.w*7.0));',
+' return p;}',
+'void main(){vec2 e=vec2(1.0/48.0,0.0);vec3 p=pos(aUv);',
+' vec3 dx=pos(aUv+e.xy)-pos(aUv-e.xy),dy=pos(aUv+e.yx)-pos(aUv-e.yx);',
+' vN=normalize(cross(dx,dy));vUv=aUv;',
+' vec2 c=uPad+p.xy,ctr=uPad+uSize*0.5;float z=p.z;',
+' if(uShadow>0.5&&uShadow<1.5){float wall=uCloth.w*1.2+16.0;c+=vec2(0.10,0.17)*(z+wall);z=-wall;}else c+=uObl*z;',
+' float f=1500.0;c=ctr+(c-ctr)*(f/(f-z));',
+' gl_Position=vec4(c.x/uCan.x*2.0-1.0,1.0-c.y/uCan.y*2.0,(uShadow>0.5&&uShadow<1.5)?0.9:clamp(-z/4000.0,-0.9,0.9),1.0);}'].join('\n');
+var FS_CLOTH=['in vec3 vN;uniform float uShadow;uniform vec4 uWeave;',
+'void main(){',
+' if(uShadow>1.5){vec2 q=floor(clamp(vUv,0.0,1.0)*65534.0)+1.0;o=vec4(floor(q.x/256.0),mod(q.x,256.0),floor(q.y/256.0),mod(q.y,256.0))/255.0;return;}',
+' if(uShadow>0.5){float e=min(min(vUv.x,1.0-vUv.x),min(vUv.y,1.0-vUv.y));float a=0.16*smoothstep(0.0,0.05,e);o=vec4(0.0,0.0,0.0,a);return;}',
+' vec4 t4=texture(uT,vUv);float a=t4.a;if(a<0.03)discard;vec3 c=unp(t4);',
+' vec2 px=vUv*uSize;vec2 cell=px/uWeave.x;float over=mod(floor(cell.x)+floor(cell.y),2.0);',
+' float thread=mix(sin(fract(cell.x)*3.14159),sin(fract(cell.y)*3.14159),over);',
+' float slub=n(px*vec2(0.015,0.5))*0.5+n(px*vec2(0.5,0.015))*0.5;',
+' c*=1.0-uWeave.y*(0.5*(1.0-thread)+0.5*(slub-0.5));',
+' vec3 N=normalize(vN);if(N.z<0.0)N=-N;',
+' vec3 L=normalize(vec3(-0.42,-0.50,0.76));float d=dot(N,L);',
+' float shade=0.50+0.66*clamp(d,0.0,1.0);',
+' float sp=pow(max(dot(N,normalize(L+vec3(0.0,0.0,1.0))),0.0),18.0)*uWeave.z;',
+' c=c*shade+sp;',
+' if(uWeave.w>0.5){float ex=min(px.x,uSize.x-px.x),ey=min(px.y,uSize.y-px.y),e=min(ex,ey);',
+'  c*=1.0-0.07*smoothstep(11.0,9.0,e);float along=(ex<ey)?px.y:px.x;',
+'  float st=smoothstep(1.4,0.5,abs(e-7.0))*step(0.42,fract(along/9.0));float lum=dot(c,vec3(0.299,0.587,0.114));',
+'  c=mix(c,lum>0.5?c*0.45:mix(c,vec3(0.97,0.94,0.86),0.85),st*0.9);}',
+' o=vec4(c*a,a);}'].join('\n');
+function cloth(o){var st=o.state,wind=st.wind,sag=st.sag||0,ph=o.pose||0.8,last=0,g=0,gp=[0.5,0.5];
+ o.vs=VS_CLOTH;o.fs=FS_CLOTH;o.uni=['uCloth','uPtr','uPh','uShadow','uWeave','uObl'];o.alpha=true;o.mesh=o.mesh||[56,30];o.mip=true;o.pointer=true;o.dprMax=1.5;
+ if(!o.pad)o.pad=function(w){return [Math.round(clamp(w*0.035,12,34)),Math.round(clamp(w*0.035,12,30))]};
+ o.set=function(gl,U,S){gl.uniform4f(U.uCloth,o.mode||0,wind,sag,(o.amp||0.045)*S.W);gl.uniform4f(U.uPtr,gp[0],gp[1],g,ph);gl.uniform1f(U.uPh,ph);gl.uniform4f(U.uWeave,o.thread||2.6,o.weave==null?0.2:o.weave,o.sheen||0,o.stitch?1:0);var ob=o.obl||[0.05,-0.30];gl.uniform2f(U.uObl,ob[0],ob[1])};
+ o.pickDraw=function(gl,U,S,draw){gl.uniform1f(U.uShadow,2);draw()};
+ o.render=function(gl,U,S,draw){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.disable(gl.DEPTH_TEST);gl.uniform1f(U.uShadow,1);draw();gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.uniform1f(U.uShadow,0);draw()};
+ o.loop=function(now,S){var dt=last?Math.min(0.05,(now-last)/1000):0.016;last=now;
+  var tw=st.wind,ts=st.sag||0,want=S.ptr[2]?1:0,sp=S.sptr();
+  wind=ease(wind,tw,0.05);sag=ease(sag,ts,0.06);g=ease(g,want,0.12);if(want){gp[0]=ease(gp[0],sp[0],0.3);gp[1]=ease(gp[1],sp[1],0.3)}
+  if(reduce){if(Math.abs(wind-tw)<0.004&&Math.abs(sag-ts)<0.002&&Math.abs(g-want)<0.01){last=0;return false}return true}
+  ph+=dt*(0.55+0.75*wind)*(o.speed||1);return true};
+ return o}
+
+/* ---------------------------------------------------------------- water: only the blue parts of the map move */
+var FS_WATER=['uniform vec3 uRip[6];uniform float uCalm;',
+'float wm(vec2 uv){vec3 c=unp(textureLod(uT,uv,2.0));return smoothstep(0.04,0.11,c.b-c.r);}',
+'float hgt(vec2 p){float t=uTime*uCalm+3.0;',
+' float s=0.5*sin(dot(p,vec2(0.050,0.023))+t*1.2)+0.35*sin(dot(p,vec2(-0.031,0.058))-t*1.5)+0.22*sin(dot(p,vec2(0.090,-0.071))+t*2.1);',
+' s+=(fbm(p*0.022+vec2(t*0.13,-t*0.10))-0.5)*1.6;',
+' for(int i=0;i<6;i++){vec3 r=uRip[i];float age=uTime-r.z;if(r.z>0.0&&age>0.0&&age<5.0){float d=length(p-r.xy*uSize);float fr=age*110.0;s+=3.4*exp(-pow((d-fr)/22.0,2.0))*sin((d-fr)*0.25)*exp(-age*0.8);}}',
+' return s;}',
+'void main(){vec2 p=vUv*uSize;vec3 base=tex(vUv);float m=wm(vUv);',
+' if(m<0.01){o=vec4(base,1.0);return;}',
+' float e=1.5,h0=hgt(p);vec2 g=vec2(hgt(p+vec2(e,0.0))-h0,hgt(p+vec2(0.0,e))-h0)/e;',
+' vec2 uv2=vUv+g*5.0*m/uSize;vec3 c=mix(base,tex(uv2),step(0.5,wm(uv2)));',
+' float t=uTime*uCalm;vec2 q=p*0.045+g*3.0;',
+' float c1=sin(q.x+sin(q.y*1.3+t*0.7))+sin(q.y*1.1+sin(q.x*0.9-t*0.6));float ca=pow(1.0-abs(c1)*0.5,5.0);',
+' vec3 N=normalize(vec3(-g*0.9,1.0)),L=normalize(vec3(-0.4,-0.6,0.7));',
+' float sp=pow(max(dot(reflect(-L,N),vec3(0.0,0.0,1.0)),0.0),40.0);',
+' vec3 w=c*(0.92+0.5*(dot(N,L)-0.7))+vec3(0.9,1.0,1.0)*ca*0.10+vec3(1.0)*sp*0.5;',
+' o=vec4(mix(base,w,m),1.0);}'].join('\n');
+function water(o){var rip=new Float32Array(18),ri=0,lastRip=0;
+ o.fs=FS_WATER;o.uni=['uRip','uCalm'];o.mip=true;o.pointer=!reduce;o.dprMax=1.25;
+ o.set=function(gl,U,S){gl.uniform3fv(U.uRip,rip);gl.uniform1f(U.uCalm,reduce?0:1)};
+ o.onptr=function(S,type){var now=performance.now();if(type!=='pointerdown'&&now-lastRip<260)return;lastRip=now;rip[ri*3]=S.ptr[0];rip[ri*3+1]=S.ptr[1];rip[ri*3+2]=S.now();ri=(ri+1)%6};
+ o.loop=function(){return !reduce};
+ return o}
+
+/* ---------------------------------------------------------------- lighthouse beam over a night card */
+var FS_BEAM=['uniform vec3 uBeam;uniform float uAmb;',
+'void main(){vec3 c=tex(vUv);vec2 p=vUv*uSize,d=p-uBeam.xy*uSize;float dist=length(d);',
+' float da=abs(mod(atan(d.y,d.x)-uBeam.z+3.14159265,6.2831853)-3.14159265);',
+' float cone=smoothstep(0.30,0.13,da)*smoothstep(4.0,40.0,dist);',
+' float fog=0.75+0.25*fbm(p*0.012+vec2(uTime*0.06,uTime*0.02));',
+' float lit=clamp(uAmb+(1.0-uAmb)*cone*fog,0.0,1.0);',
+' vec3 night=c*vec3(0.30,0.36,0.52)*0.66;',
+' vec3 day=c*mix(vec3(1.16,1.10,0.96),vec3(1.0),uAmb);',
+' vec3 col=mix(night,day,lit);',
+' col+=vec3(1.0,0.93,0.72)*cone*0.06*fog*(1.0-uAmb);',
+' col+=vec3(1.0,0.95,0.80)*exp(-dist*dist/700.0)*0.8*(1.0-0.6*uAmb);',
+' o=vec4(col,1.0);}'].join('\n');
+function beam(o){var st=o.state,ang=1.1,amb=st.amb,org=[0.3,0.1],t0=0;
+ o.fs=FS_BEAM;o.uni=['uBeam','uAmb'];o.pointer=true;o.dprMax=1.25;
+ function origin(S){var l=document.getElementById(o.lamp),sh=document.getElementById(o.sheet);if(!l||!sh)return;var a=l.getBoundingClientRect(),b=sh.getBoundingClientRect();if(b.width&&b.height)org=[(a.left+a.width/2-b.left)/b.width,(a.top+a.height/2-b.top)/b.height]}
+ o.set=function(gl,U,S){gl.uniform3f(U.uBeam,org[0],org[1],ang);gl.uniform1f(U.uAmb,amb)};
+ o.first=function(S){origin(S)};
+ o.loop=function(now,S){origin(S);if(!t0)t0=now;var want;
+  if(S.ptr[2]){want=Math.atan2((S.ptr[1]-org[1])*S.H,(S.ptr[0]-org[0])*S.W)}
+  else if(st.sweep&&!reduce){want=Math.PI*0.5+Math.sin((now-t0)/2600)*1.05}
+  else want=Math.PI*0.42;
+  var da=want-ang;while(da>Math.PI)da-=2*Math.PI;while(da<-Math.PI)da+=2*Math.PI;ang+=da*0.10;amb=ease(amb,st.amb,0.08);
+  if(reduce||!st.sweep){return Math.abs(da)>0.003||Math.abs(amb-st.amb)>0.004||!!S.ptr[2]}
+  return true};
+ return o}
+
+/* ---------------------------------------------------------------- embossed paper: the blue dots are pressed up out of the sheet */
+var FS_EMB=['uniform vec2 uLight;',
+'float hb(vec2 uv){vec3 c=unp(textureLod(uT,uv,1.0));return smoothstep(0.08,0.42,c.b-max(c.r,c.g));}',
+'void main(){vec2 px=1.0/uSize,p=vUv*uSize;vec3 c=tex(vUv);',
+' float dotk=smoothstep(0.08,0.40,c.b-max(c.r,c.g));',
+' float fib=fbm(p*vec2(0.9,0.25))*0.5+n(p*0.35)*0.5;',
+' vec3 paper=vec3(0.985,0.972,0.94)*(0.962+0.055*fib);',
+' vec3 col=mix(c*(0.962+0.055*fib),paper,dotk);',
+' float e=1.6,h0=hb(vUv),hx=hb(vUv+vec2(e,0.0)*px)-hb(vUv-vec2(e,0.0)*px),hy=hb(vUv+vec2(0.0,e)*px)-hb(vUv-vec2(0.0,e)*px);',
+' vec3 L=normalize(vec3(uLight,0.55)),N=normalize(vec3(-hx*2.4,-hy*2.4,1.0));',
+' float dif=dot(N,L)-L.z;',
+' float shd=hb(vUv+uLight*px*5.5)*(1.0-h0);',
+' col*=1.0+dif*0.62;col*=1.0-0.24*shd;col+=h0*0.025;',
+' o=vec4(col,1.0);}'].join('\n');
+function emboss(o){var li=[-0.6,-0.55];
+ o.fs=FS_EMB;o.uni=['uLight'];o.mip=true;o.pointer=true;o.dprMax=1.5;
+ o.set=function(gl,U){gl.uniform2f(U.uLight,li[0],li[1])};
+ o.loop=function(now,S){var tx=-0.6,ty=-0.55;if(S.ptr[2]){var dx=S.ptr[0]-0.5,dy=(S.ptr[1]-0.5)*S.H/S.W,l=Math.sqrt(dx*dx+dy*dy)||1;tx=dx/l*0.8;ty=dy/l*0.8}
+  var a=li[0],b=li[1];li[0]=ease(a,tx,0.12);li[1]=ease(b,ty,0.12);return Math.abs(li[0]-tx)>0.004||Math.abs(li[1]-ty)>0.004};
+ return o}
+
+/* ---------------------------------------------------------------- stairs that fold into a ramp: the sheet is wrapped over five steps in 3D */
+var VS_STAIR=['uniform mat4 uMVP;uniform float uK;uniform vec4 uGeom;uniform float uNx;out vec3 vP;out float vSide;',
+'void main(){float n=uGeom.x,rho=uGeom.y,r=uGeom.z,d=uGeom.w;',
+' float col=floor(aUv.x*uNx+0.5);float side=(col<0.5||col>uNx-0.5)?1.0:0.0;float uu=clamp((col-1.0)/(uNx-2.0),0.0,1.0);',
+' float si=(1.0-aUv.y)*n;float i=min(floor(si),n-1.0);float t=si-i;',
+' float f=t<0.5?t*2.0*rho:rho+(t-0.5)*2.0*(1.0-rho);',
+' float y1=(i+min(f/rho,1.0))*r,z1=(i+max(0.0,(f-rho)/(1.0-rho)))*d;',
+' float sf=(i+f)/n;float y2=sf*n*r,z2=sf*n*d;',
+' vec3 P=vec3((0.5-uu)*uGeom.x*1.05,mix(y1,y2,uK),mix(z1,z2,uK));',
+' if(side>0.5)P.y=-0.02;',
+' vP=P;vSide=side;vUv=vec2(uu,1.0-sf);gl_Position=uMVP*vec4(P,1.0);}'].join('\n');
+var FS_STAIR=['in vec3 vP;in float vSide;uniform vec3 uEye;',
+'void main(){vec3 c=tex(vUv);',
+' vec3 N=normalize(cross(dFdx(vP),dFdy(vP)));if(dot(N,uEye-vP)<0.0)N=-N;',
+' vec3 L=normalize(vec3(0.45,0.80,-0.42));',
+' float shade=0.42+0.70*clamp(dot(N,L),0.0,1.0);',
+' c=mix(c,vec3(0.66,0.58,0.44),smoothstep(0.0,0.06,vSide));',
+' o=vec4(c*shade,1.0);}'].join('\n');
+function mat4mul(a,b){var o=new Float32Array(16),i,j,k;for(i=0;i<4;i++)for(j=0;j<4;j++){var s=0;for(k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];o[i*4+j]=s}return o}
+function persp(fovy,asp,nr,fr){var f=1/Math.tan(fovy/2),o=new Float32Array(16);o[0]=f/asp;o[5]=f;o[10]=(fr+nr)/(nr-fr);o[11]=-1;o[14]=2*fr*nr/(nr-fr);return o}
+function lookAt(e,c,u){var z=[e[0]-c[0],e[1]-c[1],e[2]-c[2]],l=Math.hypot(z[0],z[1],z[2]);z=[z[0]/l,z[1]/l,z[2]/l];
+ var x=[u[1]*z[2]-u[2]*z[1],u[2]*z[0]-u[0]*z[2],u[0]*z[1]-u[1]*z[0]];l=Math.hypot(x[0],x[1],x[2]);x=[x[0]/l,x[1]/l,x[2]/l];
+ var y=[z[1]*x[2]-z[2]*x[1],z[2]*x[0]-z[0]*x[2],z[0]*x[1]-z[1]*x[0]],o=new Float32Array(16);
+ o[0]=x[0];o[1]=y[0];o[2]=z[0];o[4]=x[1];o[5]=y[1];o[6]=z[1];o[8]=x[2];o[9]=y[2];o[10]=z[2];
+ o[12]=-(x[0]*e[0]+x[1]*e[1]+x[2]*e[2]);o[13]=-(y[0]*e[0]+y[1]*e[1]+y[2]*e[2]);o[14]=-(z[0]*e[0]+z[1]*e[1]+z[2]*e[2]);o[15]=1;return o}
+function stairs(o){var st=o.state,k=st.k,ex=3.4,n=5,rho=38/72,r=1,d=34/38;
+ o.vs=VS_STAIR;o.fs=FS_STAIR;o.uni=['uMVP','uK','uGeom','uNx','uEye'];o.alpha=true;o.mesh=[3,n*8];o.pointer=true;o.dprMax=1.5;
+ o.pad=function(){return [0,6,6]};
+ o.set=function(gl,U,S){var eye=[ex,5.0+1.3*k,-6.4],ctr=[0,1.95,2.0];
+  var m=mat4mul(persp(0.70,S.CW/S.CH,0.5,60),lookAt(eye,ctr,[0,1,0]));
+  gl.uniformMatrix4fv(U.uMVP,false,m);gl.uniform1f(U.uK,k);gl.uniform4f(U.uGeom,n,rho,r,d);gl.uniform1f(U.uNx,3);gl.uniform3f(U.uEye,eye[0],eye[1],eye[2])};
+ o.render=function(gl,U,S,draw){gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);draw()};
+ o.loop=function(now,S){var tx=S.ptr[2]?(0.5-S.ptr[0])*-9:3.4,ok=Math.abs(k-st.k)<0.002;
+  k=reduce?st.k:ease(k,st.k,0.07);ex=ease(ex,tx,0.08);if(ok)k=st.k;return !ok||Math.abs(ex-tx)>0.01};
+ return o}
+
+/* ================================================================ instruments */
+
+/* 01 the pattern pieces */
+var TOOLS={
+ sue:'<strong>Sue.</strong> First cut: NAACP lawyers chose test cases for years and won <i>Brown v. Board of Education</i> in 1954. Cut again: Chinese American families won <i>Lau v. Nichols</i> in 1974, and Big Abe LeBlanc of Bay Mills won <i>People v. LeBlanc</i> in Michigan in 1976.',
+ boycott:'<strong>Boycott.</strong> First cut: Black riders stayed off Montgomery\'s buses for 381 days in 1955 and 1956. Cut again: millions of Americans stopped buying California grapes between 1967 and 1970, and Farah pants from 1972 to 1974.',
+ sit:'<strong>Sit in.</strong> First cut: four students sat at a Greensboro lunch counter on February 1, 1960, and would not leave. Cut again: Indians of All Tribes held Alcatraz for nineteen months, and disabled protesters held a federal office for 26 days in 1977.',
+ march:'<strong>March.</strong> First cut: Washington in 1963 and Selma to Montgomery in 1965. Cut again: Delano to Sacramento in 1966, Saginaw to Lansing in 1967, the Longest Walk in 1978 and the first national march for lesbian and gay rights in 1979.',
+ law:'<strong>Pass a law.</strong> First cut: the Civil Rights Act of 1964 and the Voting Rights Act of 1965. Cut again: Section 504 in 1973, the Indian Self-Determination Act in 1975, Michigan\'s disability rights act in 1976 and the Americans with Disabilities Act in 1990.'};
+$$('#toolDesk .piece').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b,'.piece');$('#toolOut').innerHTML=TOOLS[b.getAttribute('data-t')]})});
+$('#toolOut').innerHTML=TOOLS.sue;
+
+/* 02 the strike flag */
+var FLAG={wind:0.2},FLAGS=[
+ [0.2,'<strong>September 1965: the walkout.</strong> A few thousand Filipino and Mexican American grape pickers around Delano stop work. Almost no one outside the valley has heard of them. The flag barely moves.'],
+ [0.45,'<strong>Spring 1966: the march.</strong> Strikers walk about 300 miles to Sacramento. Television follows them, and they arrive on Easter Sunday with a crowd of thousands. Their first grower signs a contract.'],
+ [0.72,'<strong>1968: the fast and the boycott.</strong> Chavez fasts for 25 days and Senator Robert Kennedy comes to sit beside him when it ends. The union asks the whole country to stop buying California table grapes.'],
+ [1.05,'<strong>July 29, 1970: the contracts.</strong> With grapes rotting unsold and shoppers from Detroit to Boston refusing them, the Delano growers sign with the union. Five years of pressure paid off.'],
+ [0.85,'<strong>1975: the law.</strong> California passes the first law on the mainland protecting farmworkers\' right to organize. A national poll that year estimates that 17 million Americans have stopped buying grapes.']];
+function setFlag(i){FLAG.wind=FLAGS[i][0];$('#flagOut').innerHTML=FLAGS[i][1];wake('flag')}
+$$('#flagDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);setFlag(+b.getAttribute('data-f'))})});
+setFlag(0);
+
+/* 03 the rock */
+var ROCK={amb:reduce?0.5:0,sweep:true};
+$('#rockSweep').addEventListener('click',function(){ROCK.sweep=!ROCK.sweep;this.setAttribute('aria-pressed',String(ROCK.sweep));wake('rock')});
+$('#rockLights').addEventListener('click',function(){var on=this.getAttribute('aria-pressed')!=='true';this.setAttribute('aria-pressed',String(on));ROCK.amb=on?1:(reduce?0.5:0);wake('rock')});
+
+/* 04 the treaty map */
+var MAPT={cess:'<strong>Land ceded in 1836.</strong> The gold area is what the Odawa and Ojibwe signed over: the northwestern Lower Peninsula and the eastern Upper Peninsula, nearly 14 million acres. Michigan became a state ten months later.',
+ water:'<strong>Treaty waters.</strong> The bright blue water is where the courts found the fishing right still stands: northern Lake Michigan, northern Lake Huron and eastern Lake Superior.',
+ places:'<strong>Places in this lesson.</strong> The red dot is Bay Mills, where Big Abe LeBlanc set his net in 1971. The other dots are Michigan places from the rest of this lesson.'};
+var mapSheet=$('#waterSheet');
+$$('#waterDesk .key').forEach(function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-l'),on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));mapSheet.classList.toggle(l,on);
+ $('#waterOut').innerHTML=on?MAPT[l]:'Layer off. Turn it back on to compare the land that was ceded with the water where the right to fish was kept.';refresh('water');setTimeout(function(){refresh('water')},450)})});
+$('#waterOut').innerHTML=MAPT.cess;
+
+/* 05 twenty-six days */
+var STAIR={k:0};
+var SHUT=['No interpreter in the courtroom','No lift on the city bus','No way into the voting booth','No ramp at the college','No seat in the classroom'],
+ OPEN504=['Courthouses','City buses','Polling places','Colleges','Public schools'],
+ OPENADA=['Jobs at private companies','Stores and restaurants','Trains and buses','Telephone service','State and city offices'];
+var STEPS=[
+ [SHUT,false,0,'<strong>Before 1977.</strong> Section 504 has been law since 1973, but no one has signed the rules that would enforce it. Every step is still a wall.'],
+ [SHUT,false,0,'<strong>April 5, 1977: day 1.</strong> Protesters enter federal offices in about ten cities. In San Francisco more than a hundred people go up to the fourth floor and refuse to leave. Nothing has changed yet.'],
+ [SHUT,false,0,'<strong>Day 10.</strong> The other sit-ins have ended. In San Francisco the phones are cut off and people sleep on the floor. The Black Panthers bring dinner every night, and a church and a union send help. Still nothing has changed.'],
+ [OPEN504,true,1,'<strong>April 28: day 24.</strong> The secretary signs the rules, unchanged. Any place that takes federal money now has to let people in. The protesters go home two days later, after 26 days.'],
+ [OPENADA,true,1,'<strong>1990.</strong> The Americans with Disabilities Act carries the same idea past federal money to private employers, stores, restaurants, transit and phone companies.']];
+var stairSheet=$('#stairSheet'),risers=$$('.riser',stairSheet);
+function setSteps(i){var s=STEPS[i];risers.forEach(function(r,j){r.textContent=s[0][j]});stairSheet.classList.toggle('open',s[1]);STAIR.k=s[2];$('#stepsOut').innerHTML=s[3];refresh('stair')}
+$$('#stepsDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);setSteps(+b.getAttribute('data-s'))})});
+setSteps(0);
+
+/* 05 the copied sentence, with its title in braille */
+var BR={a:'1',b:'12',c:'14',d:'145',e:'15',f:'124',g:'1245',h:'125',i:'24',j:'245',k:'13',l:'123',m:'134',n:'1345',o:'135',p:'1234',q:'12345',r:'1235',s:'234',t:'2345',u:'136',v:'1236',w:'2456',x:'1346',y:'13456',z:'1356','#':'3456'};
+var DIG='jabcdefghi';
+function braille(text){var out=[],num=false;text.toLowerCase().split('').forEach(function(ch){
+  if(ch===' '){out.push(null);num=false;return}
+  if(ch>='0'&&ch<='9'){if(!num){out.push(BR['#']);num=true}out.push(BR[DIG.charAt(+ch)]);return}
+  num=false;if(BR[ch])out.push(BR[ch])});
+ return out.map(function(d){if(d===null)return '<span class="cell sp"></span>';var s='<span class="cell">';[1,4,2,5,3,6].forEach(function(k){s+='<i'+(d.indexOf(String(k))>=0?' class="on"':'')+'></i>'});return s+'</span>'}).join('')}
+var EMB={
+ '504':['section 504','No <mark>otherwise qualified handicapped individual</mark> in the United States shall, <mark>solely by reason of his handicap</mark>, be excluded from the participation in, be denied the benefits of, or be subjected to discrimination under any program or activity receiving Federal financial assistance.','Rehabilitation Act of 1973, Section 504, as first passed (a cross-reference to a definition is left out)'],
+ vi:['title six','No <mark>person</mark> in the United States shall, <mark>on the ground of race, color, or national origin</mark>, be excluded from participation in, be denied the benefits of, or be subjected to discrimination under any program or activity receiving Federal financial assistance.','Civil Rights Act of 1964, Title VI']};
+function setEmb(k){var e=EMB[k];$('#embBraille').innerHTML=braille(e[0]);$('#embText').innerHTML=e[1];$('#embCite').textContent=e[2];$('#embSheet').classList.toggle('cmp',k==='vi');refresh('emb')}
+$$('#embDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);setEmb(b.getAttribute('data-e'))})});
+setEmb('504');
+
+/* 06 eight stripes */
+var STRIPES=[
+ '<strong>1965: pickets in suits.</strong> Frank Kameny leads the first gay rights picket at the White House on April 17. Men wear suits and women wear dresses, a rule borrowed from the civil rights marches. About ten people come.',
+ '<strong>1969: Stonewall.</strong> On June 28 police raid the Stonewall Inn in New York City and the customers fight back for several nights. One year later the first pride marches fill streets in New York, Chicago and Los Angeles.',
+ '<strong>1972: East Lansing and Ann Arbor.</strong> On March 7 the East Lansing city council bans discrimination against gay people in city hiring, the first such rule in the country. Students in Michigan State\'s Gay Liberation Movement pushed for it. Ann Arbor passes a wider law the same year, covering jobs, housing and public places.',
+ '<strong>1973: no longer called an illness.</strong> After years of protests at its meetings, the American Psychiatric Association votes to take homosexuality off its list of mental disorders.',
+ '<strong>1974: Kathy Kozachenko wins.</strong> On April 2 a 21-year-old University of Michigan student wins a seat on the Ann Arbor city council by 52 votes. She is the first openly gay candidate elected to public office in the United States, three years before Harvey Milk in San Francisco.',
+ '<strong>1977: Miami votes to repeal.</strong> Dade County, Florida, passes a gay rights law. The singer Anita Bryant leads a campaign against it, and on June 7 voters repeal it by more than two to one. Other cities follow. The next year Harvey Milk is murdered in San Francisco.',
+ '<strong>1979: a march on Washington.</strong> On October 14 tens of thousands of people hold the first National March on Washington for Lesbian and Gay Rights. The organizers model it on the March on Washington of 1963.',
+ '<strong>1986: Bowers v. Hardwick.</strong> The Supreme Court rules 5 to 4 that states may make gay relationships a crime. The decision stands for seventeen years.'];
+$$('#stripeSheet .stripe').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b,'.stripe');$('#stripeOut').innerHTML=STRIPES[+b.getAttribute('data-i')];refresh('stripe')})});
+$('#stripeOut').innerHTML=STRIPES[0];
+
+/* 07 who held the banner */
+var CHIN={wind:0.12,sag:0.2},CHINT=[
+ 'The banner hangs slack. After the sentence, Lily Chin asked how this could happen in America. One family could not answer that alone.',
+ 'One group has hold of it. Vincent Chin\'s killers had taken him for Japanese. Many people saw that the hatred did not check which country a family came from.',
+ 'Two groups. People whose grandparents had been rivals, and whose home countries had fought wars, are standing on the same side.',
+ 'Three groups. For the first time Asian Americans from many backgrounds are working as one movement.',
+ 'Everyone has hold of it. American Citizens for Justice fills Kennedy Square in Detroit on May 9, 1983, and gets the federal government to put the case on trial. The coalition outlasts the case.'];
+function setChin(){var on=$$('#chinDesk .key[aria-pressed=true]'),n=on.length;CHIN.sag=0.2-0.05*n;CHIN.wind=0.12+0.14*n;
+ $('#chinHands').innerHTML=on.map(function(b){return '<em>'+b.getAttribute('data-h')+'</em>'}).join('');$('#chinOut').textContent=CHINT[n];wake('chin')}
+$$('#chinDesk .key').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));setChin()})});
+setChin();
+
+/* 08 the ledger */
+var LEDGER=[
+ ['1970: Delano grape growers sign union contracts after five years of strike and boycott.','g','Gain. Some of the poorest workers in the country won a contract by borrowing the boycott.'],
+ ['Farmworkers are still left out of the 1935 federal law that protects the right to join a union.','s','Setback. The contracts did not change federal law, and many were lost again in the 1970s.'],
+ ['1971: federal marshals remove the last occupiers from Alcatraz. The island is not returned.','s','Setback on the island itself. But the occupation helped end the termination policy, so the larger result was a gain.'],
+ ['1975: the Indian Self-Determination Act lets tribes run their own schools, clinics and programs.','g','Gain. It reversed twenty years of termination policy.'],
+ ['1979: a federal judge rules that the 1836 treaty still protects tribal fishing in the Great Lakes.','g','Gain for the tribes. It also set off years of angry backlash in northern Michigan.'],
+ ['1977: the Section 504 rules are signed after a 26-day sit-in.','g','Gain. The stairs became a civil rights question for the first time.'],
+ ['1974: in Lau v. Nichols the Supreme Court says schools must help students who are learning English.','g','Gain. The Court applied the Civil Rights Act of 1964 to language.'],
+ ['1986: the Supreme Court upholds state laws that make gay relationships a crime.','s','Setback. The ruling stood until 2003.'],
+ ['1987: a second jury clears the man who killed Vincent Chin. No one goes to prison.','s','Setback in court. The coalition the case created is still at work, which is a gain of a different kind.'],
+ ['1990: the Americans with Disabilities Act becomes law.','g','Gain. It reached private businesses that Section 504 could not.']];
+var sortList=$('#sortList'),sorted=0,right=0;
+LEDGER.forEach(function(it,i){var d=document.createElement('div');d.className='arg';
+ d.innerHTML='<p>'+it[0]+'</p><div class="btns" role="group" aria-label="Sort outcome '+(i+1)+'"><button type="button" class="key" data-a="g">Gain</button><button type="button" class="key" data-a="s">Setback</button></div><p class="fb" role="status"></p>';
+ $$('.key',d).forEach(function(b){b.addEventListener('click',function(){var first=!d.classList.contains('ok')&&!d.classList.contains('bad'),ok=b.getAttribute('data-a')===it[1];
+  if(first){sorted++;if(ok)right++}$$('.key',d).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});d.classList.toggle('ok',ok);d.classList.toggle('bad',!ok);
+  $('.fb',d).textContent=(ok?'':'Look again. ')+it[2];$('#sortTally').textContent=sorted+' of 10 sorted. '+right+' matched on the first try. The record is mixed: six gains and four setbacks, and some cards are both.'})});
+ sortList.appendChild(d)});
+
+/* 09 the quilt */
+var QUILT=[
+ '<strong>The Black freedom movement.</strong> The pattern everyone else cut from: the lawsuit, the boycott, the sit-in, the march and the law, tested between 1954 and 1965.',
+ '<strong>Farmworkers.</strong> Borrowed the boycott and the march, in California and from Saginaw to Lansing. Added the idea that shoppers a thousand miles away could win a strike.',
+ '<strong>Native nations.</strong> Borrowed the sit-in and the test case, at Alcatraz and at Bay Mills. Added a different goal: treaty rights and self-government, on top of equal treatment.',
+ '<strong>Americans with disabilities.</strong> Borrowed the sit-in and the exact words of the Civil Rights Act. Added the idea that a building itself can discriminate.',
+ '<strong>Gay Americans.</strong> Borrowed the picket line and the march on Washington. Added victories at the ballot box, some of the first of them in East Lansing and Ann Arbor.',
+ '<strong>Asian Americans.</strong> Borrowed the lawsuit and the mass rally. Added a coalition: many groups choosing one name after the killing of Vincent Chin in Detroit.'];
+$$('#quiltSheet .patch').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b,'.patch');$('#quiltOut').innerHTML=QUILT[+b.getAttribute('data-p')];refresh('quilt')})});
+$('#quiltOut').innerHTML=QUILT[0];
+
+/* ================================================================ the nine effects */
+var PLAIN='This browser does not have HTML in canvas yet, so this is the plain version. Everything still works.';
+HIC.make('hero',cloth({stage:'heroStage',sheet:'heroSheet',note:'heroNote',state:{wind:0.7,sag:0.03},mode:0,amp:0.036,stitch:true,weave:0.2,thread:2.8,seed:2,
+ liveNote:'Drawn with HTML in canvas: the title is real text on cloth, strung between two poles. Move across it to push the wind.',flatNote:PLAIN}));
+HIC.lazy('flag',cloth({stage:'flagStage',sheet:'flagSheet',note:'flagNote',state:FLAG,mode:1,amp:0.11,weave:0.16,thread:2.2,sheen:0.10,seed:5,
+ pad:function(w){return [Math.round(clamp(w*0.05,14,26)),Math.round(clamp(w*0.07,16,34)),Math.round(clamp(w*0.2,40,90))]},
+ liveNote:'Drawn with HTML in canvas: the flag flies harder as more of the country joins the boycott.',flatNote:PLAIN}));
+HIC.lazy('rock',beam({stage:'rockStage',sheet:'rockSheet',note:'rockNote',state:ROCK,lamp:'rockLamp',seed:3,
+ liveNote:'Drawn with HTML in canvas: the island at night. Move across the card to steer the lighthouse beam.',flatNote:PLAIN}));
+HIC.lazy('water',water({stage:'waterStage',sheet:'waterSheet',note:'waterNote',seed:7,
+ liveNote:'Drawn with HTML in canvas: the lakes are moving water. Touch a lake to send a ripple.',flatNote:PLAIN}));
+HIC.lazy('stair',stairs({stage:'stairStage',sheet:'stairSheet',note:'stairNote',state:STAIR,
+ liveNote:'Drawn with HTML in canvas: stairs in 3D. When the rules are signed they fold flat into a ramp. Move across to look around.',flatNote:PLAIN}));
+HIC.lazy('emb',emboss({stage:'embStage',sheet:'embSheet',note:'embNote',seed:4,
+ liveNote:'Drawn with HTML in canvas: the braille is pressed into the paper. Move across it to change the light.',flatNote:PLAIN}));
+HIC.lazy('stripe',cloth({stage:'stripeStage',sheet:'stripeSheet',note:'stripeNote',pickSel:'.stripe',state:{wind:0.5,sag:0},mode:1,amp:0.05,weave:0.14,thread:2.2,sheen:0.08,seed:9,speed:0.8,
+ pad:function(w){return [Math.round(clamp(w*0.04,14,24)),Math.round(clamp(w*0.035,12,22)),Math.round(clamp(w*0.1,30,60))]},
+ liveNote:'Drawn with HTML in canvas: the stripes are a flag on a pole, and every stripe is still a button.',flatNote:PLAIN}));
+HIC.lazy('chin',cloth({stage:'chinStage',sheet:'chinSheet',note:'chinNote',state:CHIN,mode:0,amp:0.04,stitch:true,weave:0.2,thread:2.8,seed:11,
+ pad:function(w){return [Math.round(clamp(w*0.035,12,30)),Math.round(clamp(w*0.03,12,24)),Math.round(clamp(w*0.09,34,80))]},
+ liveNote:'Drawn with HTML in canvas: the banner hangs slack until more hands take hold of it.',flatNote:PLAIN}));
+HIC.lazy('quilt',cloth({stage:'quiltStage',sheet:'quiltSheet',note:'quiltNote',pickSel:'.patch',state:{wind:0.6,sag:0},mode:2,amp:0.04,weave:0.24,thread:3,seed:13,speed:0.8,
+ pad:function(w){return [Math.round(clamp(w*0.03,10,22)),16,Math.round(clamp(w*0.05,18,34))]},
+ liveNote:'Drawn with HTML in canvas: the quilt hangs on a line and sways. Each patch is still a button.',flatNote:PLAIN}));
+window.__storyhub={hic:HIC};
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
