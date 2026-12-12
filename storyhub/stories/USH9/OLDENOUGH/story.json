@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OLDENOUGH",
+  "course": "USH9",
+  "lessonCode": "OLDENOUGH",
+  "title": "old enough",
+  "audience": "students",
+  "narrativeQuestion": "Should Michigan let 16-year-olds vote?",
+  "standards": [
+    "MI USHG 9.3.1 Public Policy Argument: make a persuasive argument on a public policy issue, and justify the position with evidence from historical antecedents and precedents, and Core Democratic Values or Constitutional Principles"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "Old Enough",
+      "claim": "Michigan law draws sixteen age lines, from driving with an adult at 14 years 9 months to governor at 30, and voting at 18 is one line among them that has already moved once.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Sort the evidence",
+      "claim": "A persuasive argument on public policy stands on three kinds of evidence: antecedents that explain how we got here, precedents people point to, and Core Democratic Values or constitutional principles.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "mivotes",
+      "title": "Michigan says no",
+      "claim": "Michigan voters were asked eight times to widen or lower the vote between 1850 and 1970 and said no far more often than yes, usually before saying yes later.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "fight",
+      "title": "Old enough to fight",
+      "claim": "From 1942 the draft at 18 drove the case for voting at 18, from Vandenberg and Randolph to Eisenhower, but Congress held back for nearly thirty years while states moved on their own.",
+      "namedPeople": [
+        {
+          "name": "Arthur Vandenberg",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Jennings Randolph",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Dwight D. Eisenhower",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Emanuel Celler",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Alexander Pirnie",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "twoballots",
+      "title": "Two ballots",
+      "claim": "Congress set 18 for every election in 1970, the Supreme Court in Oregon v. Mitchell let it stand only for federal elections, and the two-sentence 26th Amendment fixed the split in 1971.",
+      "namedPeople": [
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Hugo Black",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        }
+      ],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I05",
+        "I06"
+      ]
+    },
+    {
+      "id": "race",
+      "title": "A hundred days",
+      "claim": "Michigan's legislature ratified the amendment on April 7, 1971, five months after Michigan's voters rejected 18, and the states finished in about a hundred days.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "turnout",
+      "title": "Did they vote?",
+      "claim": "The newest voters have voted at lower rates than older Americans in every presidential election since 1972, which each side of the question reads differently.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "sixteen",
+      "title": "Sixteen",
+      "claim": "Takoma Park, Maryland, let 16-year-olds vote in city elections in 2013, about a dozen American places have followed for local elections, and several countries let 16-year-olds vote in some or all elections.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A13",
+        "A14"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Michigan's own rules",
+      "claim": "Michigan's constitution still says 21, the 26th Amendment and the Supremacy Clause set the floor at 18, and going lower would take a Michigan constitutional amendment by one of two roads.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I10",
+        "I11"
+      ]
+    },
+    {
+      "id": "weigh",
+      "title": "Weigh it",
+      "claim": "Twelve pieces of evidence from the lesson can be placed on either side or set aside, and counting cards is not the same as weighing them.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I12"
+      ]
+    },
+    {
+      "id": "case",
+      "title": "Make your case",
+      "claim": "The student plans a claim with an antecedent, a precedent, a value or principle and a counterargument, then writes the argument.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I13"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The three kinds of evidence (antecedents, precedents, and Core Democratic Values or constitutional principles) are the three the standard names. The lesson does not take a side; the scale and the argument planner leave the conclusion to the student.",
+    "Michigan age lines follow the Michigan Constitution (Article II, Section 1; Article IV, Section 7; Article V, Section 22), the Secretary of State on graduated licensing and preregistration, the Age of Majority Act (1971), the Raise the Age laws signed in 2019 and effective in 2021, the 2023 law ending child marriage, Michigan's 1978 drinking-age proposal and the federal tobacco age of 21 (2019).",
+    "Michigan ballot results for 1850, 1870, 1874, 1912, 1913, 1918, 1966 and 1970 follow Ballotpedia and the Michigan Secretary of State. 1966 and 1970 are described as wide defeats; 1970 as 61 to 39.",
+    "Vandenberg's and Randolph's 1942 proposals follow the National Constitution Center and Smithsonian Magazine. The 1954 Senate vote of 34 to 24 follows the Senate record; Eisenhower is quoted from his January 7, 1954 State of the Union message. Celler's opposition is paraphrased.",
+    "Oregon v. Mitchell, 400 U.S. 112 (1970), is summarized as Justice Black casting the deciding vote that Congress could set the age for federal but not state and local elections. The 1971 votes were 94 to 0 in the Senate on March 10 and 401 to 19 in the House on March 23.",
+    "Ratification dates follow the National Archives and the Constitution Annotated. Michigan ratified on April 7, 1971. North Carolina and Oklahoma on July 1 are counted as completing ratification.",
+    "Turnout by age for 1972 to 1996 is reported voting from the Census Bureau's Current Population Survey as published by the U.S. Election Assistance Commission; 2012 is from the Census Bureau and 2024 from USAFacts, which counts citizens only. Youth turnout estimates for 2020 and 2024 and Michigan's 2024 figure are from CIRCLE at Tufts University. Reported voting runs higher than actual voting.",
+    "Places that let 16-year-olds vote follow FairVote and city records; the year is when the change was approved, and some places took years to put it in place. The British bill is described only as introduced in February 2026.",
+    "The Austrian research is Wagner, Johann and Kritzinger (2012), summarized as lower turnout at 16 but choices of similar quality. The 2019 House vote of 305 to 126 against an amendment to lower the voting age follows the Clerk. YouGov, March 2025, is described as a national survey.",
+    "Michigan's two roads to a constitutional amendment follow Article XII, Sections 1 and 2. The 446,198-signature figure is 10 percent of the 2022 vote for governor, which set the requirement for 2026 petitions. 2018 HJR KK and SJR T and 2022 SJR L are named as joint resolutions that proposed lowering the age; neither came to a vote.",
+    "The chalkboard, dealt cards, flying cards, tallies and stamp, newsreel, torn ballot, typewriter, lamp map, falling ballots, split-flap board, page curl, highlighter, scale and spotlight are canvas effects over the same HTML and change no historical content. The sample ballot is a model made for the lesson.",
+    "State outlines are drawn from U.S. Census Bureau boundary files as prepared in the us-atlas project (ISC license), credited in the page source."
+  ]
+}

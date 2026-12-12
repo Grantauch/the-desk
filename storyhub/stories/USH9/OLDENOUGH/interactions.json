@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OLDENOUGH",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas chalkboard age board",
+      "teaches": "That Michigan sets sixteen different age lines in its constitution, its laws and federal law, and that 18 for voting is one of them",
+      "studentAction": "Drags an age slider from 14 to 30 or presses one of six ages",
+      "feedback": "Rows switch between crossed and not yet, the count and a sentence naming the next lines change; a WebGL shader draws the board in chalk and wipes it with a felt eraser before writing the new state, with chalk dust under the pointer",
+      "staticFallback": "Plain HTML rows show the same crossed and not yet marks, counts and sentences",
+      "identityFit": "A classroom chalkboard is the lesson's home surface, and ages written in chalk can be erased and rewritten",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "evidence",
+      "type": "html-in-canvas card sorter",
+      "teaches": "How to tell an antecedent, a precedent and a Core Democratic Value or constitutional principle apart, using nine real pieces of evidence from later in the lesson",
+      "studentAction": "Files each of nine cards into one of three trays",
+      "feedback": "A right answer moves the card to its tray with a note on why; a wrong answer shows a hint; a 2D canvas flies the filed card across the panel on an arc and fades it into the tray",
+      "staticFallback": "The card moves to its tray in plain HTML with the same notes and hints",
+      "identityFit": "Index cards filed into trays match the lesson's index-card evidence",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "mivotes",
+      "type": "html-in-canvas tally ledger",
+      "teaches": "That Michigan's voters said no to Black suffrage in 1850, to women's suffrage in 1874, 1912 and 1913, and to voting at 18 in 1966 and 1970, and when they said yes",
+      "studentAction": "Picks one of eight votes and predicts whether it passed",
+      "feedback": "The question, the yes and no totals, a verdict and a running score appear; a 2D canvas chalks the counts as tally marks and slams down a PASSED or DEFEATED rubber stamp with a puff of dust",
+      "staticFallback": "The same totals, verdict and stamp appear in plain HTML",
+      "identityFit": "Tally marks and a rubber stamp are how a ballot count is recorded and decided",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "fight",
+      "type": "html-in-canvas newsreel",
+      "teaches": "How the gap between the draft age and the voting age built the case for 18 from 1942 to 1970, and how many states moved below 21 on their own",
+      "studentAction": "Runs seven reels from 1942 to 1970",
+      "feedback": "The year, title, text, state count and a gauge of draft age against voting age change; a WebGL shader rolls each reel through a projector with sepia grain, flicker, scratches and sprocket holes",
+      "staticFallback": "The reels change in plain HTML with the same text, counts and gauge",
+      "identityFit": "Newsreels are how Americans of the period saw the war and the draft",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "twoballots",
+      "type": "html-in-canvas torn ballot",
+      "teaches": "That Oregon v. Mitchell split one ballot in two in December 1970, with 18-year-olds voting for federal offices only, until the 26th Amendment joined it again",
+      "studentAction": "Steps through June 1970, December 1970 and July 1971",
+      "feedback": "The sample Michigan ballot's age labels and footnote change and a sentence explains each step; a 2D canvas tears the ballot along a jagged edge into two drifting pieces and later tapes it back together",
+      "staticFallback": "The ballot sections and labels change in plain HTML with the same sentences",
+      "identityFit": "A sample ballot is the object the ruling actually changed",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "twoballots",
+      "type": "html-in-canvas typewriter",
+      "teaches": "The exact two-sentence wording of the 26th Amendment, and that it sets a floor without forbidding a lower age",
+      "studentAction": "Reads the amendment as it types out, and can type it again",
+      "feedback": "The text appears letter by letter with a moving carriage caret, then a sentence on what it does not say; a 2D canvas reveals the live HTML text character by character",
+      "staticFallback": "The full amendment text is shown at once in plain HTML",
+      "identityFit": "A joint resolution typed out letter by letter fits the plain wording students must quote",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "race",
+      "type": "html-in-canvas lamp map",
+      "teaches": "How 38 states ratified the 26th Amendment between March 23 and July 1, 1971, and where Michigan fell on April 7",
+      "studentAction": "Drags through 24 ratification dates or presses play",
+      "feedback": "States fill on the SVG map, the date, day count and states needed change, and a sentence names who ratified; a WebGL shader lights each state like a lamp with a glow and pulse and outlines Michigan",
+      "staticFallback": "The SVG map, counts and sentences change in plain HTML",
+      "identityFit": "Lights coming on across the country show a ratification race",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "turnout",
+      "type": "html-in-canvas ballot boxes",
+      "teaches": "That 18-to-20-year-olds voted at lower rates than older groups in every presidential election from 1972 to 2024",
+      "studentAction": "Picks one of seven elections",
+      "feedback": "Four boxes show turnout for four age groups and a sentence compares them; a 2D canvas drops twenty ballots per box, with voted ballots stacking inside and the rest drifting away",
+      "staticFallback": "Plain HTML fill levels show the same percentages and sentences",
+      "identityFit": "Ballots falling into or missing a box show turnout directly",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "sixteen",
+      "type": "html-in-canvas split-flap board",
+      "teaches": "Which American places and which countries already let 16-year-olds vote, since when, and in which elections",
+      "studentAction": "Switches between American places and other countries",
+      "feedback": "Every row changes place, year and elections, and a sentence explains the pattern; a 2D canvas flips each changed letter tile like a railway departure board",
+      "staticFallback": "The rows change in plain HTML with the same text, read whole by screen readers",
+      "identityFit": "A departure board lists places, which is what this part compares",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "rules",
+      "type": "html-in-canvas page curl",
+      "teaches": "That Michigan's constitution still says 21, and that the 26th Amendment and the Supremacy Clause decide the age instead",
+      "studentAction": "Turns the page, or moves over the corner to peek under it",
+      "feedback": "The page shows Michigan's Article II, Section 1, then what actually decides the age, and a sentence explains; a WebGL shader curls the page back with a lit underside and shadow to reveal the real page beneath",
+      "staticFallback": "Both pages are shown one above the other in plain HTML",
+      "identityFit": "A page of the state constitution is the actual document in question",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "rules",
+      "type": "html-in-canvas marker path",
+      "teaches": "The two ways Michigan can amend its constitution, through the legislature or by petition, and the votes or signatures each step needs",
+      "studentAction": "Chooses road 1 or road 2",
+      "feedback": "Each step on the chosen road lights in order and a sentence compares the roads; a 2D canvas draws a highlighter line through the steps to the final vote",
+      "staticFallback": "The chosen road's steps highlight in plain HTML",
+      "identityFit": "A highlighter on a printed procedure is how students mark a path",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "weigh",
+      "type": "html-in-canvas swinging scale",
+      "teaches": "That an argument weighs evidence for both sides, and that more cards is not the same as stronger evidence",
+      "studentAction": "Places each of twelve evidence cards on the lower-it side, the keep-18 side or aside",
+      "feedback": "Card labels move into the pans, the tilt and a sentence change; a 2D canvas swings the beam with damped physics and hangs the pans on chains",
+      "staticFallback": "The beam tilts in plain HTML with the same labels and sentence",
+      "identityFit": "A balance scale is the classic picture of weighing an argument",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "case",
+      "type": "html-in-canvas spotlight podium",
+      "teaches": "How a persuasive argument joins a claim, an antecedent, a precedent, a value or principle and a counterargument",
+      "studentAction": "Chooses one option for each of five parts",
+      "feedback": "The argument card on the podium fills in and a sentence names what is still needed; a WebGL shader aims a stage spotlight with dust in the beam that warms as the plan fills in",
+      "staticFallback": "The podium card fills in plain HTML",
+      "identityFit": "A podium is where a persuasive argument is delivered",
+      "status": "implemented"
+    }
+  ]
+}

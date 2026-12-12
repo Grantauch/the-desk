@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 117,
+  "catalogueCount": 118,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -584,6 +584,11 @@
     },
     {
       "hub": "ush9-choosing-sides.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-old-enough.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }

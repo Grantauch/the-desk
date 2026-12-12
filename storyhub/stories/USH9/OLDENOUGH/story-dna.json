@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OLDENOUGH",
+  "title": "old enough",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a civics classroom at the end of the school day: plain, fair to both sides, a little dry, and serious about the vote"
+    ],
+    "paletteIntent": "chalkboard green in an oak frame, chalk white, index-card cream with a red header rule and blue lines, kraft-paper desk brown, and highlighter yellow as the only accent",
+    "typographyIntent": "a tall condensed poster face for headlines like letters on a board, a readable book serif for the story, and a plain mono for labels, keys, ballots and datelines",
+    "textureLanguage": [
+      "chalk grain, dust and eraser smears",
+      "ruled index cards with a red header line",
+      "ballot paper with printed rules",
+      "a kraft-paper desk under dealt cards"
+    ],
+    "shapeLanguage": "index cards, wood-framed chalkboard panels, ballot sheets, tally marks, rubber stamps, ballot boxes, split-flap tiles, a constitution page, a balance scale and a podium",
+    "motionGrammar": [
+      "an eraser wipes the board",
+      "cards are dealt onto the desk",
+      "filed cards fly to their trays",
+      "chalk tallies are counted and stamped",
+      "a newsreel rolls",
+      "a ballot tears and is taped",
+      "a typewriter types",
+      "states light like lamps",
+      "ballots fall into boxes",
+      "letters flip on a departure board",
+      "a page curls back",
+      "a highlighter follows a road",
+      "a scale swings",
+      "a spotlight warms"
+    ],
+    "interactionSignature": [
+      "move the age",
+      "file the card",
+      "call the vote",
+      "run the reel",
+      "tear the ballot",
+      "type the words",
+      "light the map",
+      "fill the boxes",
+      "flip the board",
+      "turn the page",
+      "choose the road",
+      "weigh the cards",
+      "build the case"
+    ],
+    "densityRhythm": "Ten numbered index cards, each with one or two chalkboard instruments, ten written reports, eighteen key terms and a close at the Turn In card.",
+    "archivalBehavior": "Every picture carries a dateline caption and its Library of Congress collection; every instrument names its source; numbers are dated; the page says where a source is a survey or an estimate.",
+    "endingLanguage": "The student plans an argument at a podium under a spotlight, then writes it as Report 10 with a claim, an antecedent, a precedent, a value or principle and an answer to the other side."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Classroom chalkboards, ruled index cards, kraft paper, sample ballots and a yellow highlighter",
+    "edgeTreatment": "Oak frames around chalkboard panels, a chalk stick and dashed rule on every panel header, index cards with a red header rule",
+    "controlLanguage": "Mono keys with a chalk outline and a highlighter-yellow pressed state, yellow slider thumbs, select menus on white",
+    "spacingLanguage": "Each part is a numbered index card with a round card plate, a dateline and a poster headline over two columns of prose and pictures",
+    "transitionLanguage": "Natural scrolling, with shader and 2D canvas transitions inside instruments and no page-level animation"
+  }
+}
