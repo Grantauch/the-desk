@@ -78,6 +78,50 @@
       "staticFallback": "The bulletins are decorative and hidden from screen readers; without HTML in canvas a CSS scale animation warms the set up, and reduced motion shows one still bulletin",
       "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
       "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "gap",
+      "type": "html-in-canvas-copier",
+      "teaches": "How large the secret Pentagon Papers study was and how a single analyst copied all of it by hand",
+      "studentAction": "Presses Copy this volume to run each of the 47 volumes through the machine",
+      "feedback": "A green light bar scans the cover on the copier glass and leaves a grainy toner copy behind it; a counter tracks volumes and pages toward 7,000",
+      "staticFallback": "Without HTML in canvas the cover is a plain paper card and the counter still runs; reduced motion skips the scan",
+      "identityFit": "Paper, glass and stone objects from the war years, lit and bent in 3D the way the hub's television sets are, against the same walnut living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "draft",
+      "type": "html-in-canvas-capsule-slip",
+      "teaches": "That a birthday drawn from a capsule decided a young man's draft number",
+      "studentAction": "Picks a birthday",
+      "feedback": "A paper slip with the date and draft number unrolls out of its capsule in 3D and tilts with the pointer",
+      "staticFallback": "Without HTML in canvas the slip is a flat paper card with the same date and number; reduced motion shows it already unrolled",
+      "identityFit": "Paper, glass and stone objects from the war years, lit and bent in 3D the way the hub's television sets are, against the same walnut living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "campus",
+      "type": "html-in-canvas-opinion-page",
+      "teaches": "The exact words of the Tinker rule, including its limit, as the Court printed them",
+      "studentAction": "Scrolls the page into view and moves the pointer across it",
+      "feedback": "The page turns down into place like a book page and a raking light catches the pressed type",
+      "staticFallback": "Without HTML in canvas it is a plain printed page; reduced motion shows it flat",
+      "identityFit": "Paper, glass and stone objects from the war years, lit and bent in 3D the way the hub's television sets are, against the same walnut living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "finished",
+      "type": "html-in-canvas-granite-wall",
+      "teaches": "How the Vietnam Veterans Memorial is built: names in the order of death meeting at the center, and a polished surface that reflects the visitor behind the names",
+      "studentAction": "Moves the pointer across the granite",
+      "feedback": "Two wings of black granite meet at an angle; sky and trees reflect in the stone and a figure standing for the student moves behind the carved words",
+      "staticFallback": "Without HTML in canvas the inscription sits on a flat dark granite panel; reduced motion holds the reflection still",
+      "identityFit": "Paper, glass and stone objects from the war years, lit and bent in 3D the way the hub's television sets are, against the same walnut living room at night",
+      "status": "implemented"
     }
   ]
 }

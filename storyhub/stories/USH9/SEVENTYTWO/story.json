@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SEVENTYTWO",
+  "course": "US History 9",
+  "lessonCode": "SEVENTYTWO",
+  "title": "seventy-two years",
+  "audience": "Ninth grade U.S. History students in Michigan",
+  "narrativeQuestion": "Why did it take seventy-two years, and who was still left waiting when it was done?",
+  "standards": [
+    "MI USHG 6.3.4 Women's Suffrage: successes and failures of efforts to expand women's rights, including leaders and the ratification of the Nineteenth Amendment"
+  ],
+  "chapters": [
+    {
+      "id": "hero",
+      "title": "seventy-two years",
+      "claim": "From the Seneca Falls convention in July 1848 to ratification in August 1920 took seventy-two years, and the amendment still left many women waiting.",
+      "namedPeople": [
+        {
+          "name": "Charlotte Woodward",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01",
+        "I14"
+      ]
+    },
+    {
+      "id": "seneca",
+      "title": "All men and women are created equal",
+      "claim": "The Declaration of Sentiments borrowed the Declaration of Independence word for word so that its demand for the vote would sound like a promise already made.",
+      "namedPeople": [
+        {
+          "name": "Elizabeth Cady Stanton",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Lucretia Mott",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Frederick Douglass",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Susan B. Anthony",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "depart",
+      "title": "I shall never pay a dollar",
+      "claim": "Women who tried to register or vote between 1871 and 1872, including Nannette Gardner in Detroit and Sojourner Truth in Battle Creek, tested the Fourteenth Amendment, and Minor v. Happersett (1875) closed that door.",
+      "namedPeople": [
+        {
+          "name": "Nannette Gardner",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Catharine Stebbins",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Sojourner Truth",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Susan B. Anthony",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Virginia Minor",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "michigan",
+      "title": "The men of Michigan vote on it four times",
+      "claim": "Michigan men voted on women's suffrage in 1874, 1912, 1913 and 1918; the 1912 measure lost by 760 votes out of almost half a million, and the 1918 measure passed.",
+      "namedPeople": [
+        {
+          "name": "Anna Howard Shaw",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Chase Osborn",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "west",
+      "title": "The West went first",
+      "claim": "Every state with full suffrage before 1910 was in the West, and western women voters gave suffragists leverage on Congress.",
+      "namedPeople": [
+        {
+          "name": "Carrie Chapman Catt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "parade",
+      "title": "Parade struggles to victory",
+      "claim": "The March 3, 1913 procession was attacked by a crowd the police did not stop, the outrage brought national attention, and its organizers tried to push Black marchers to the back.",
+      "namedPeople": [
+        {
+          "name": "Inez Milholland",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Alice Paul",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Ida B. Wells",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04",
+        "A05"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "antis",
+      "title": "Opposed to woman suffrage",
+      "claim": "Many women and men opposed suffrage, with arguments about separate spheres, family, states' rights and race that a student can read and answer.",
+      "namedPeople": [
+        {
+          "name": "Josephine Dodge",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "roads",
+      "title": "Two roads to one amendment",
+      "claim": "NAWSA's state by state lobbying and the National Woman's Party's protests disagreed about tactics but pushed toward the same amendment.",
+      "namedPeople": [
+        {
+          "name": "Carrie Chapman Catt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Anna Howard Shaw",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A02"
+        },
+        {
+          "name": "Alice Paul",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Lucy Burns",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Maud Wood Park",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "sentinels",
+      "title": "How long must women wait for liberty",
+      "claim": "The Silent Sentinels picketed the White House during a war for democracy, were attacked and jailed, and turned their treatment into a national argument.",
+      "namedPeople": [
+        {
+          "name": "Alice Paul",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Lucy Burns",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Woodrow Wilson",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09",
+        "A10",
+        "A11"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "twothirds",
+      "title": "Two-thirds",
+      "claim": "An amendment needed two-thirds of each house, so the Senate failed in 1918 and February 1919 with more yes votes than no, before passing on June 4, 1919; Michigan ratified six days later.",
+      "namedPeople": [
+        {
+          "name": "Woodrow Wilson",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A14"
+      ],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "burn",
+      "title": "Don't keep them in doubt",
+      "claim": "Tennessee became the thirty-sixth state on August 18, 1920 when 24-year-old Harry Burn changed his vote after a letter from his mother.",
+      "namedPeople": [
+        {
+          "name": "Harry Burn",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Febb Burn",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Carrie Chapman Catt",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Alice Paul",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Bainbridge Colby",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A12",
+        "A13"
+      ],
+      "interactionIds": [
+        "I11",
+        "I12"
+      ]
+    },
+    {
+      "id": "after",
+      "title": "Who still waited",
+      "claim": "The Nineteenth Amendment barred sex discrimination in voting, but poll taxes, citizenship laws and violence kept many Black, Native American and Asian immigrant women from voting for decades.",
+      "namedPeople": [
+        {
+          "name": "Mary McLeod Bethune",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Eva McCall Hamilton",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Cora Reynolds Anderson",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I13"
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Seventy-two years",
+      "claim": "Answering the opening question means weighing what the movement won against who it left out.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Michigan referendum counts are the official returns as listed by Ballotpedia; the 1912 count was contested and is shown as certified.",
+    "The tally board's switch counts are arithmetic on those returns: in 1912, 381 men changing from no to yes would have passed the measure.",
+    "Congressional votes come from the Senate Historical Office and CRS report R45805. Two-thirds is figured from members voting, as the Constitution requires; seats not voting include vacancies.",
+    "The rising map counts full suffrage only. Utah women voted from 1870 until Congress took the vote away in 1887 and again from statehood in 1896. Wyoming and Utah are marked as territories before statehood. Partial suffrage, such as Michigan's 1881 school vote and the 1917 presidential elector law, is described in the text, not drawn on the map.",
+    "Ratification dates and order follow the National Park Service list. Rejections are listed by the date of the first formal rejection.",
+    "Febb Burn's letter is quoted in the wording used by History.com and the National Constitution Center; spelling varies between transcriptions, and the page marks it as excerpts.",
+    "The picket banner texts are real banner wordings from January, August and the fall of 1917; the banner on screen is a recreation, not a photograph.",
+    "The five voter cards in After Year 72 are composites built from documented conditions in 1920, and the page says they are invented while the rules they faced were real.",
+    "A 1917 Kaiser Wilson photograph at the National Archives was left out because its rights are marked as possibly restricted; the 1864 Sojourner Truth portrait was left out because another StoryHub already uses it."
+  ]
+}

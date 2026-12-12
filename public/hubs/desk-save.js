@@ -1203,7 +1203,7 @@
     '.pop p{margin:0 0 12px}',
     '.pop .actions{margin-top:10px}',
     '.link{border:none;padding:6px 0;min-height:auto;text-decoration:underline;font-weight:600}',
-    '.gate{position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto;background:color-mix(in srgb, var(--ds-bg) 90%, transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}',
+    '.gate{position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto;background:var(--ds-bg)}',
     '.gate[hidden]{display:none}',
     '.gate .panel{margin:auto;width:100%;max-width:480px;border-color:var(--ds-line-strong);box-shadow:0 24px 70px rgba(0,0,0,.35)}',
     '.kicker{margin:0 0 12px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}',
@@ -1432,12 +1432,19 @@
     }
 
     function openGate() {
-      if (!gateOn || state.token) return;
+      if (!gateOn || state.token) { dropVeil(); return; }
       showStep('pin');
       gatePin.value = '';
       busy(gateStart, false, LP ? 'Try again' : 'Start');
       setStatus(gateStatus, message, messageGood);
+      // The early card goes first, so the gate's cover holds every part of the page.
+      var earlyPin = dropVeil();
       if (gate.hidden) { gate.hidden = false; coverPage(true); }
+      if (earlyPin && !LP) {
+        gatePin.value = earlyPin;
+        setTimeout(function () { if (!state.token && !gate.hidden) { if (gateActions.requestSubmit) gateActions.requestSubmit(); else gateStart.click(); } }, 0);
+        return;
+      }
       lpGate(Boolean(LP && LP.ticket));
       // A class page ticket signs this tab in without typing anything.
       if (LP && LP.ticket) {
@@ -2098,6 +2105,7 @@
     card.appendChild(print); root.appendChild(card);
     var main = document.querySelector('main') || document.body; main.appendChild(h);
     window.__deskSave.mode = 'reading'; window.__deskSave.ready = true;
+    dropVeil();
   }
 
   function boot() {
@@ -2202,11 +2210,97 @@
     }
   }
 
+  /* --------------------------------------------------------- early lock -- */
+  // The gate is built after the page's load event (see start), and big pictures
+  // or videos can hold that event back for seconds. So the moment this script
+  // runs, a matching PIN card covers the page. A PIN typed on it passes to the
+  // gate, which checks it as soon as the page has finished loading.
+  var veil = null;
+  function dropVeil() {
+    if (!veil) return '';
+    var v = veil;
+    veil = null;
+    v.inerted.forEach(function (el) { el.inert = false; });
+    document.documentElement.style.overflow = '';
+    if (v.host.parentNode) v.host.parentNode.removeChild(v.host);
+    return v.pin;
+  }
+  function raiseVeil() {
+    if (veil || !gateOn || !document.body || window.__deskSave.ready) return;
+    if (document.querySelector('#desk-save-gate, #desk-save-panel, #desk-save-reader')) return;
+    var saved = readJson('sessionStorage', STORE_KEY);
+    if (saved && saved.token) return;
+    // Reading pages have nothing to save, so they never get a gate.
+    if (!fields().length && !radioGroups().length) return;
+    var colors = pageColors();
+    var h = make('div', { id: 'desk-save-veil', 'data-desk-skip': '' });
+    h.style.setProperty('--ds-fg', colors.fg);
+    h.style.setProperty('--ds-bg', colors.bg);
+    h.style.setProperty('--ds-line', 'color-mix(in srgb, ' + colors.fg + ' 22%, transparent)');
+    h.style.setProperty('--ds-line-strong', 'color-mix(in srgb, ' + colors.fg + ' 45%, transparent)');
+    var root = h.attachShadow({ mode: 'open' });
+    root.appendChild(make('style', {}, CSS));
+    var wrap = make('div', { class: 'gate' });
+    var card = make('section', { class: 'panel', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'ds-veil-title' });
+    var name = clean((document.querySelector('h1') || {}).textContent || document.title || '').slice(0, 120);
+    if (name) card.appendChild(make('p', { class: 'kicker' }, name));
+    var v = { host: h, pin: '', inerted: [] };
+    var status = make('p', { class: 'status', role: 'status', 'aria-live': 'polite' });
+    var input = null;
+    if (LP) {
+      card.appendChild(make('h2', { id: 'ds-veil-title' }, 'Signing you in'));
+      card.appendChild(make('p', { class: 'sub' }, 'One moment while your lesson opens.'));
+    } else {
+      card.appendChild(make('h2', { id: 'ds-veil-title' }, 'Enter your PIN to start'));
+      card.appendChild(make('p', { class: 'sub' }, 'Your answers save to your account while you work. Open this page on any Chromebook later and your work comes back.'));
+      var form = make('form', { class: 'actions', method: 'post', autocomplete: 'off' });
+      var label = make('label', {}, PIN_LABEL);
+      input = make('input', { name: 'pin', type: 'password', inputmode: 'numeric', autocomplete: 'off', required: '', maxlength: '6', minlength: '5', pattern: '[0-9]{5,6}', enterkeyhint: 'go', 'aria-describedby': 'ds-veil-help' });
+      label.appendChild(input);
+      var go = make('button', { class: 'primary', type: 'submit' }, 'Start');
+      form.appendChild(label);
+      form.appendChild(go);
+      card.appendChild(form);
+      input.addEventListener('input', function () { input.value = String(input.value || '').replace(/\D/g, '').slice(0, 6); });
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var code = String(input.value || '').replace(/\D/g, '');
+        if (badPin(code)) { status.textContent = 'Enter your five or six digit hall pass PIN.'; status.className = 'status bad'; input.focus(); return; }
+        v.pin = code;
+        input.disabled = true;
+        go.disabled = true;
+        go.textContent = 'Checking…';
+        status.textContent = 'The page is still loading. Your PIN is checked as soon as it finishes.';
+        status.className = 'status';
+      });
+      card.appendChild(status);
+      card.appendChild(make('p', { class: 'help', id: 'ds-veil-help' }, CURRENT_PIN_HELP + ' Need help? Ask your teacher.'));
+    }
+    if (LP) card.appendChild(status);
+    wrap.appendChild(card);
+    root.appendChild(wrap);
+    Array.prototype.slice.call(document.body.children).forEach(function (el) {
+      if (el.inert || el.tagName === 'SCRIPT') return;
+      el.inert = true; v.inerted.push(el);
+    });
+    document.body.appendChild(h);
+    document.documentElement.style.overflow = 'hidden';
+    veil = v;
+    if (input) setTimeout(function () { if (veil === v && !v.pin) input.focus({ preventScroll: true }); }, 0);
+  }
+
   function start() {
     // Hubs restore their own saved answers on load. Running after them lets this
     // script overwrite anything a previous student left in the browser.
-    setTimeout(boot, 60);
+    setTimeout(function () {
+      try { boot(); } finally { dropVeil(); }
+    }, 60);
   }
+  // Cover the page now. Answer boxes a hub builds from its own scripts count once the page is parsed.
+  try {
+    raiseVeil();
+    if (!veil && document.readyState !== 'complete') document.addEventListener('DOMContentLoaded', function () { setTimeout(raiseVeil, 0); });
+  } catch (error) { dropVeil(); }
   window.__deskSave.start = start;
   if (document.readyState === 'complete') start();
   else window.addEventListener('load', start);

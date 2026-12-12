@@ -200,6 +200,33 @@ footer li{margin-bottom:4px}
   .q,.qbox h4{padding-left:0}.qbox::before{display:none}
   .hero .sheet .said{font-size:1.3rem}
 }
+
+/* glass: sheets drawn through WebGL with HTML in canvas */
+.glass{position:relative}
+.seg{overflow-x:clip}
+.glass .ghost{visibility:hidden}
+.glass-c{position:absolute;display:block;pointer-events:none;z-index:1}
+.letwrap{max-width:560px;margin:8px auto 0}
+.letter{background:#fbfaf5;color:#1d1d1b;padding:44px clamp(22px,6vw,58px) 40px;font:400 1rem/1.5 'Courier New',var(--mono);position:relative;aspect-ratio:8.5/11;display:flex;flex-direction:column}
+.letter p{margin:0 0 14px}
+.letter .lh{text-align:center;font:400 .86rem/1.4 var(--head);letter-spacing:.32em;margin-bottom:34px}
+.letter .lh span{font-size:.72rem;letter-spacing:.28em}
+.letter .ld{text-align:right;margin-bottom:26px}
+.letter .la{margin-bottom:22px}
+.letter .lt{margin:8px 0 34px;text-indent:3em}
+.letter .lc{margin-left:55%}
+.letter .ls{margin-left:55%;font:600 1.9rem/1 var(--hand);color:#1f3a8a;transform:rotate(-4deg);margin-top:4px}
+.letter .lk{position:absolute;top:18px;left:22px;font:600 1.25rem/1.1 var(--hand);color:#1f3a8a;transform:rotate(-6deg);opacity:0}
+.letter.signed .lk{opacity:1}
+.glass.flat .letter{box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.procwrap{max-width:640px;margin:8px auto 0}
+.proc{background:#f7f4ea;color:#1d1c19;padding:40px clamp(20px,6vw,56px) 34px;font:400 1rem/1.62 var(--head);text-align:justify}
+.proc p{margin:0 0 14px}
+.proc .pt{text-align:center;font:700 1.35rem/1.2 var(--head);letter-spacing:.02em}
+.proc .pb{text-align:center;font:400 .82rem/1.5 var(--head);letter-spacing:.2em;text-transform:uppercase}
+.proc .pe{text-align:center;letter-spacing:.6em}
+.proc .psig{text-align:right;font:600 2.1rem/1 var(--hand);color:#1f3a8a;margin-top:18px}
+.glass.flat .proc{box-shadow:0 12px 26px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
@@ -276,7 +303,7 @@ footer li{margin-bottom:4px}
    <p class="lab">Instrument · Two records</p>
    <p class="how">Move through the months. The left page is what the public was told at the time. The right page is what the secret record shows was happening. Watch the gap.</p>
    <input type="range" id="tl" min="0" max="7" step="1" value="0" aria-label="Month" data-desk-skip>
-   <div class="tracks">
+   <div class="tracks" id="tracks">
     <div class="track"><h4>The public record</h4><p class="when" id="tlWhen"></p><p id="tlPub" aria-live="polite"></p></div>
     <div class="track secret"><h4>The secret record</h4><p class="when" id="tlWhen2"></p><p id="tlSec" aria-live="polite"></p></div>
    </div>
@@ -457,6 +484,21 @@ footer li{margin-bottom:4px}
     <figure class="plate sm"><img src="/storyhub/ush9/government-of-laws/assets/ford-oath-1974.webp" width="1100" height="736" alt="Gerald Ford raises his right hand at a lectern with the presidential seal as Chief Justice Warren Burger administers the oath and Betty Ford holds a Bible." loading="lazy"><figcaption>Chief Justice Burger swears in Ford as the 38th President, East Room, August 9, 1974.<small>Gerald R. Ford White House Photographs, National Archives A0004-10</small></figcaption></figure>
    </div>
   </div>
+  <div class="desk">
+   <p class="lab">Document · One sentence</p>
+   <p class="how">A law Congress passed in 1792 says a President who resigns must put it in writing to the Secretary of State. Scroll the letter open. It took effect when Secretary Henry Kissinger initialed it at 11:35 a.m.</p>
+   <div class="letwrap"><div class="letter" id="letter">
+    <p class="lk" aria-hidden="true">11:35 AM</p>
+    <p class="lh">THE WHITE HOUSE<br><span>WASHINGTON</span></p>
+    <p class="ld">August 9, 1974</p>
+    <p class="la">The Honorable Henry A. Kissinger<br>The Secretary of State<br>Washington, D.C. 20520</p>
+    <p>Dear Mr. Secretary:</p>
+    <p class="lt">I hereby resign the Office of President of the United States.</p>
+    <p class="lc">Sincerely,</p>
+    <p class="ls">Richard Nixon</p>
+   </div></div>
+   <p class="how" style="margin-top:14px">The letter is reset in type, with the signature and Kissinger's time written in by hand. The original is in the National Archives.</p>
+  </div>
   <div class="qbox"><h4>Brief for the court</h4>
    <div class="q"><label for="q-resign-1">Ford said, "Our Constitution works." Name three different parts of the system, from this lesson, that had to work for Nixon to leave office. Which one do you think mattered most?</label><textarea id="q-resign-1" rows="6" data-q="Ford said, &quot;Our Constitution works.&quot; Name three different parts of the system, from this lesson, that had to work for Nixon to leave office. Which one do you think mattered most?"></textarea><small>About 120 to 150 words.</small></div>
   </div>
@@ -479,6 +521,17 @@ footer li{margin-bottom:4px}
     <p>On October 17, 1974, Ford became the first sitting President since Abraham Lincoln to testify before a committee of Congress. Asked about a deal, he answered: "There was no deal, period, under no circumstances."</p>
     <p>Many historians believe the pardon cost Ford the 1976 election, which he lost narrowly to Jimmy Carter. In 2001 the John F. Kennedy Library gave Ford its Profile in Courage Award for the pardon. Senator Ted Kennedy, who had criticized it in 1974, said he had come to think Ford was right.</p>
    </div>
+  </div>
+  <div class="desk">
+   <p class="lab">Document · Proclamation 4311</p>
+   <p class="how">The heart of the pardon, reset in type. Ford signed it in the Oval Office on Sunday, September 8, 1974. Watch the ink go down as the page arrives, and move across it to catch the light.</p>
+   <div class="procwrap"><div class="proc" id="proc">
+    <p class="pt">Granting Pardon to Richard Nixon</p>
+    <p class="pb">By the President of the United States of America<br>A Proclamation</p>
+    <p class="pe">* * *</p>
+    <p>Now, Therefore, I, Gerald R. Ford, President of the United States, pursuant to the pardon power conferred upon me by Article II, Section 2, of the Constitution, have granted and by these presents do grant a full, free, and absolute pardon unto Richard Nixon for all offenses against the United States which he, Richard Nixon, has committed or may have committed or taken part in during the period from January 20, 1969 through August 9, 1974.</p>
+    <p class="psig">Gerald R. Ford</p>
+   </div></div>
   </div>
   <div class="desk">
    <p class="lab">Instrument · Your verdict, then the country's</p>
@@ -782,6 +835,208 @@ function openEx(i){
 }
 EX.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.className='tagbtn';b.setAttribute('aria-pressed','false');b.innerHTML=e.t+'<small>'+e.s+'</small>';b.addEventListener('click',function(){press(lk,b);openEx(i)});lk.appendChild(b)});
 
+/* ---------------------------------------------------------------- glass
+   Glass draws an ordinary HTML sheet through WebGL on a bendable plane (HTML in canvas), so the
+   sheet can roll, fold, tilt and catch light in 3D while it stays real, selectable text in the page.
+   A hidden twin keeps the sheet's space so the layout never jumps. Where the browser has no HTML in
+   canvas, or #flat is in the address, the sheet simply stays plain HTML with a CSS finish (.glass.flat).
+   Each effect supplies bend(uv), which places a point of the sheet in 3D (pixels, y down, z toward
+   you), and shade(), which colours it. A surface only starts when it nears the screen and only
+   redraws while something moves. */
+var GL_VS='#version 300 es\nprecision highp float;\nin vec2 aP;\nuniform vec2 uRes,uCan,uPtr;uniform float uTime,uT1,uT2,uT3,uMotion;\nout vec2 vUv;out vec3 vN,vP;\n'+
+  'vec3 tilt(vec3 p,vec2 a){float c=cos(a.x),s=sin(a.x);p=vec3(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);c=cos(a.y);s=sin(a.y);return vec3(p.x,c*p.y-s*p.z,s*p.y+c*p.z);}\n';
+var GL_VS_MAIN='void main(){vUv=aP;vec3 p=bend(aP);vec3 a=bend(aP+vec2(0.0015,0.0)),b=bend(aP+vec2(0.0,0.0015));vN=normalize(cross(a-p,b-p));vP=p;'+
+  'float D=max(uCan.x,uCan.y)*1.6;float w=max(0.05,(D-p.z)/D);gl_Position=vec4(p.x*2.0/uCan.x,-p.y*2.0/uCan.y,-p.z/(D*4.0)*w,w);}';
+var GL_FS='#version 300 es\nprecision highp float;\nin vec2 vUv;in vec3 vN,vP;\nuniform sampler2D uT;uniform vec2 uRes,uCan,uPtr,uTex;uniform float uTime,uT1,uT2,uT3,uMotion,uReady;\nout vec4 o;\n'+
+  'float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}\n'+
+  'float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}\n'+
+  'float lum(vec3 c){return dot(c,vec3(0.299,0.587,0.114));}\n'+
+  'vec4 tex(vec2 uv){return uReady>0.5?texture(uT,uv):vec4(0.5,0.5,0.5,1.0);}\n';
+var GL_FS_MAIN='void main(){o=shade();}';
+
+function Glass(sheet,o){
+  var stage=sheet.parentNode,api={live:false,t1:o.t1||0,t2:o.t2||0,t3:o.t3||0,kick:function(){},changed:function(){},to:function(k,v){api[k]=v}};
+  stage.classList.add('glass','flat');
+  if(!HIC)return api;
+  var go=function(){go=null;begin()};
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&go){io.disconnect();go()}},{rootMargin:'900px 0px'});io.observe(stage)}
+  else go();
+  return api;
+
+  function begin(){
+    var canvas=document.createElement('canvas');canvas.className='glass-c';
+    canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+    var gl=canvas.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:true,depth:true});
+    if(!gl)return;
+    var ghost=sheet.cloneNode(true);
+    function scrub(n){n.removeAttribute('id');n.removeAttribute('aria-live');$$('[id]',n).forEach(function(x){x.removeAttribute('id')})}
+    scrub(ghost);ghost.setAttribute('aria-hidden','true');ghost.classList.add('ghost');
+    sheet.setAttribute('drawable','');stage.insertBefore(ghost,sheet);stage.appendChild(canvas);canvas.appendChild(sheet);
+    stage.classList.remove('flat');stage.classList.add('live');
+    function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+    var P,U={};
+    try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,GL_VS+o.bend+'\n'+GL_VS_MAIN));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,GL_FS+o.shade+'\n'+GL_FS_MAIN));
+      gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}
+    catch(e){console.warn('[glass '+o.name+']',e);undo();return}
+    ['uT','uRes','uCan','uPtr','uTex','uTime','uT1','uT2','uT3','uMotion','uReady'].forEach(function(k){U[k]=gl.getUniformLocation(P,k)});
+    /* the plane: a grid of points from 0 to 1 */
+    var nx=o.grid?o.grid[0]:48,ny=o.grid?o.grid[1]:24,pts=[],idx=[];
+    for(var j=0;j<=ny;j++)for(var i=0;i<=nx;i++)pts.push(i/nx,j/ny);
+    for(j=0;j<ny;j++)for(i=0;i<nx;i++){var a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;idx.push(a,c,b,b,c,d)}
+    var vao=gl.createVertexArray();gl.bindVertexArray(vao);
+    var vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(pts),gl.STATIC_DRAW);
+    var loc=gl.getAttribLocation(P,'aP');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+    var ib=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(idx),gl.STATIC_DRAW);
+    gl.bindVertexArray(null);
+    var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+    var padX=o.pad?o.pad[0]:40,padY=o.pad?o.pad[1]:40,W=1,H=1,dpr=1,size=[0,0],TW=1,TH=1,ready=false,dirty=true,paints=0,err=null,cfg=null,mip=true;
+    var ptr=[0,0],aim=[0,0],tw={},visible=false,raf=0,t0=performance.now(),last=0;
+    function layout(){
+      var r=ghost.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);dpr=Math.min(1.75,window.devicePixelRatio||1);
+      canvas.style.left=(ghost.offsetLeft-padX)+'px';canvas.style.top=(ghost.offsetTop-padY)+'px';canvas.style.width=(W+2*padX)+'px';canvas.style.height=(H+2*padY)+'px';
+      canvas.width=Math.ceil((W+2*padX)*dpr);canvas.height=Math.ceil((H+2*padY)*dpr);
+      sheet.style.width=W+'px';dirty=true;kick();
+    }
+    function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size=[w,h]}
+    function upload(){
+      gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+      try{
+        if(typeof gl.texElementSubImage2D==='function'){
+          var done=false;TW=Math.ceil(W*dpr);TH=Math.ceil(H*dpr);
+          if(cfg!==false){alloc(TW,TH);try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet,{width:TW,height:TH});done=gl.getError()===gl.NO_ERROR;if(cfg===null)cfg=done}catch(e){if(e instanceof TypeError)cfg=false;else throw e}}
+          if(!done){var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:TW,height:TH};TW=Math.max(1,Math.ceil(s.width));TH=Math.max(1,Math.ceil(s.height));alloc(TW,TH);gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+        }else{
+          try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet)}catch(e){if(e instanceof TypeError)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);else throw e}
+          TW=Math.ceil(W*dpr);TH=Math.ceil(H*dpr);size=[-1,-1];
+        }
+        if(mip){try{gl.generateMipmap(gl.TEXTURE_2D)}catch(e){mip=false;gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR)}}
+        ready=true;dirty=false;
+      }catch(e){err=String(e)}
+    }
+    function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+    api.to=function(k,v,ms){if(reduce||!ms){delete tw[k];api[k]=v;kick();return}tw[k]={a:api[k],b:v,s:performance.now(),d:ms};kick()};
+    function step(now){
+      var moving=false;
+      for(var k in tw){var t=tw[k],x=Math.min(1,(now-t.s)/t.d);api[k]=t.a+(t.b-t.a)*ease(x);if(x>=1)delete tw[k];else moving=true}
+      var dt=Math.min(.05,(now-(last||now))/1000);last=now;
+      for(var i=0;i<2;i++){var d=aim[i]-ptr[i];ptr[i]+=d*Math.min(1,dt*6);if(Math.abs(d)>.002)moving=true}
+      return moving;
+    }
+    function draw(now){
+      if(dirty)upload();
+      gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+      gl.enable(gl.DEPTH_TEST);gl.useProgram(P);gl.bindVertexArray(vao);
+      gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+      gl.uniform2f(U.uRes,W,H);gl.uniform2f(U.uCan,W+2*padX,H+2*padY);gl.uniform2f(U.uPtr,ptr[0],ptr[1]);gl.uniform2f(U.uTex,TW,TH);
+      gl.uniform1f(U.uTime,(now-t0)/1000);gl.uniform1f(U.uT1,api.t1);gl.uniform1f(U.uT2,api.t2);gl.uniform1f(U.uT3,api.t3);
+      gl.uniform1f(U.uMotion,reduce?0:1);gl.uniform1f(U.uReady,ready?1:0);
+      gl.drawElements(gl.TRIANGLES,idx.length,gl.UNSIGNED_SHORT,0);
+    }
+    canvas.addEventListener('paint',function(ev){paints++;if(!ev||!ev.changedElements||ev.changedElements.length||!ready)dirty=true;draw(performance.now())});
+    function loop(now){raf=0;if(!canvas.isConnected)return;var m=step(now);try{canvas.requestPaint()}catch(e){}if(visible&&(m||(o.idle&&!reduce)))raf=requestAnimationFrame(loop)}
+    function kick(){if(!raf)raf=requestAnimationFrame(loop)}
+    api.kick=kick;
+    api.changed=function(){ghost.innerHTML=sheet.innerHTML;$$('[id]',ghost).forEach(function(x){x.removeAttribute('id')});$$('[aria-live]',ghost).forEach(function(x){x.removeAttribute('aria-live')});dirty=true;kick()};
+    if(o.follow!==false&&!reduce){
+      stage.addEventListener('pointermove',function(e){var r=ghost.getBoundingClientRect();aim=[Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width)*2-1)),Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height)*2-1))];kick()});
+      stage.addEventListener('pointerleave',function(){aim=[0,0];kick()});
+    }
+    new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)kick()}).observe(stage);
+    if('ResizeObserver' in window){var lh=0,lw=0;new ResizeObserver(function(){var r=ghost.getBoundingClientRect();if(Math.abs(r.height-lh)>.5||Math.abs(r.width-lw)>.5){lh=r.height;lw=r.width;layout()}}).observe(ghost)}
+    addEventListener('resize',layout);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){dirty=true;layout()});
+    layout();api.live=true;
+    setTimeout(function(){if(!paints||!ready){console.warn('[glass '+o.name+'] HTML in canvas did not paint',err);undo()}},3500);
+    function undo(){
+      api.live=false;api.kick=function(){};api.changed=function(){};
+      sheet.style.width='';sheet.removeAttribute('drawable');
+      if(ghost.parentNode)ghost.parentNode.replaceChild(sheet,ghost);else stage.appendChild(sheet);
+      if(canvas.parentNode)canvas.parentNode.removeChild(canvas);
+      stage.classList.remove('live');stage.classList.add('flat');
+    }
+  }
+}
+
+/* ---------------------------------------------------------------- four more sheets of glass */
+var FX={};
+/* two records: an open case folder. The secret page is a carbon copy, and the wider the gap
+   between the two records, the further the two pages pull apart at the spine */
+FX.rec=Glass($('#tracks'),{name:'records',grid:[64,48],pad:[50,70],t2:0.5,
+  bend:'vec3 bend(vec2 uv){float W=uRes.x,H=uRes.y,v=uT3,sp=uT2,q=mix(uv.x,uv.y,v),L=mix(W,H,v),s=q-sp,side=sign(s+1e-5),a=(0.05+0.42*uT1)*mix(1.0,0.55,v),d=abs(s)*L;'+
+    'float along=side*(d*cos(a)+uT1*L*0.02),z=-d*sin(a)+L*0.05*uT1;'+
+    'vec3 p=v<0.5?vec3(sp*W-W*0.5+along,(uv.y-0.5)*H,z):vec3((uv.x-0.5)*W,sp*H-H*0.5+along,z);'+
+    'return tilt(p,vec2(uPtr.x*0.14,0.12+uPtr.y*0.08));}',
+  shade:'vec4 shade(){vec4 t=tex(vUv);if(t.a<0.5)discard;vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;'+
+    'float d=0.62+0.42*max(dot(n,normalize(vec3(-0.3+uPtr.x*0.5,-0.5,0.8))),0.0);float q=mix(vUv.x,vUv.y,uT3);'+
+    'vec3 c=t.rgb;if(q>uT2){c*=0.9+0.14*noise(vUv*uRes*vec2(0.03,0.12))+0.06*noise(vUv*uRes*0.9);}else{c*=0.97+0.04*noise(vUv*uRes*0.5);}'+
+    'return vec4(c*d,1.0);}'});
+/* where the two pages meet: side by side on wide screens, one above the other on phones */
+function recSplit(){
+  var tr=$('#tracks'),a=tr.children[0].getBoundingClientRect(),b=tr.children[1].getBoundingClientRect(),r=tr.getBoundingClientRect();
+  if(!r.width||!r.height)return;
+  if(b.left>a.right-1){FX.rec.t3=0;FX.rec.t2=((a.right+b.left)/2-r.left)/r.width}else{FX.rec.t3=1;FX.rec.t2=((a.bottom+b.top)/2-r.top)/r.height}
+  FX.rec.kick();
+}
+addEventListener('resize',recSplit);
+
+/* the tape: a ribbon of brown oxide that runs off around two reels; the gap buzzes under the head */
+FX.tape=Glass($('#strip'),{name:'tape',grid:[160,4],pad:[40,60],idle:true,
+  bend:'vec3 bend(vec2 uv){float W=uRes.x,H=uRes.y,x=uv.x*W,R=max(18.0,W*0.05),e=W*0.08;vec3 p=vec3(x,uv.y*H,0.0);'+
+    'if(x<e){float a=(e-x)/R;p.x=e-R*sin(a);p.z=-R*(1.0-cos(a));}'+
+    'if(x>W-e){float a=(x-W+e)/R;p.x=W-e+R*sin(a);p.z=-R*(1.0-cos(a));}'+
+    'p.xy-=vec2(W,H)*0.5;p.z+=sin(uv.x*40.0-uTime*uMotion*2.0)*0.6*uT2;return tilt(p,vec2(uPtr.x*0.12,0.3+uPtr.y*0.1));}',
+  shade:'vec4 shade(){vec4 t=tex(vUv);vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;'+
+    'float grain=noise(vec2(vUv.x*uRes.x*0.05,vUv.y*uRes.y*0.9));'+
+    'vec3 c=t.rgb*(0.86+0.22*grain);'+
+    'float hum=step(0.42,lum(t.rgb))*step(t.r-t.g,0.2);'+
+    'float buzz=hum*uT2*(0.5+0.5*sin(vUv.x*uRes.x*1.3+uTime*38.0*uMotion))*hash(vec2(floor(vUv.y*20.0),floor(uTime*24.0)));'+
+    'c=mix(c,vec3(0.96,0.9,0.72),buzz*0.55);'+
+    'vec3 L=normalize(vec3(uT1*2.0-1.0,-0.4,0.7));float sp=pow(max(dot(reflect(-L,n),vec3(0,0,1)),0.0),18.0);'+
+    'float band=exp(-pow((vUv.x-uT1)*8.0,2.0));c+=vec3(0.55,0.42,0.28)*sp*0.35+vec3(0.35,0.25,0.15)*band*0.25;'+
+    'c*=0.75+0.3*max(dot(n,normalize(vec3(0.0,-0.4,0.9))),0.0);return vec4(c,1.0);}'});
+
+/* the letter: folded in thirds; it opens as it comes up the page */
+FX.letter=Glass($('#letter'),{name:'letter',grid:[20,90],pad:[50,110],
+  bend:'vec3 bend(vec2 uv){float W=uRes.x,H=uRes.y,y=uv.y*H,k1=H/3.0,k2=H*2.0/3.0,f=1.0-uT1;vec3 p=vec3(uv.x*W,y,0.0);'+
+    'float a1=f*3.08,a2=f*3.08;'+
+    'if(y<k1){float d=k1-y;p.y=k1-d*cos(a1);p.z=d*sin(a1)+f*2.5;}'+
+    'if(y>k2){float d=y-k2;p.y=k2+d*cos(a2);p.z=-d*sin(a2)-f*2.5;}'+
+    'p.xy-=vec2(W,H)*0.5;p.y+=f*H*0.0;return tilt(p,vec2(-0.08+uPtr.x*0.16,0.22+uPtr.y*0.08));}',
+  shade:'vec4 shade(){vec3 n=normalize(vN);bool back=!gl_FrontFacing;if(back)n=-n;'+
+    'vec3 paper=vec3(0.97,0.96,0.92)*(0.97+0.03*noise(vUv*uRes*0.5));vec3 c=back?paper*0.93:tex(vUv).rgb;'+
+    'float fold=max(smoothstep(0.006,0.0,abs(vUv.y-1.0/3.0)),smoothstep(0.006,0.0,abs(vUv.y-2.0/3.0)));c*=1.0-fold*0.18*(0.4+0.6*uT1);'+
+    'vec3 L=normalize(vec3(-0.4+uPtr.x*0.6,-0.6,0.7));float d=0.6+0.45*max(dot(n,L),0.0);'+
+    'float sp=pow(max(dot(reflect(-L,n),vec3(0,0,1)),0.0),40.0)*0.08;return vec4(c*d+sp,1.0);}'});
+
+/* the proclamation: the pardon lies on Ford's desk; the signature is written in wet ink as it arrives,
+   and the ink keeps a sheen under the light */
+FX.proc=Glass($('#proc'),{name:'proclamation',grid:[40,40],pad:[50,80],
+  bend:'vec3 bend(vec2 uv){vec3 p=vec3((uv-0.5)*uRes,0.0);p.z+=sin(uv.x*3.14159)*sin(uv.y*3.14159)*5.0;return tilt(p,vec2(0.05+uPtr.x*0.16,0.38+uPtr.y*0.1));}',
+  shade:'vec4 shade(){vec2 e=1.0/uTex;vec4 t=tex(vUv);float l=lum(t.rgb);vec3 n=normalize(vN);'+
+    'float sig=step(0.58,t.b-t.r+0.5)*step(l,0.7);'+
+    'float wrote=smoothstep(uT2*1.15-0.08,uT2*1.15,vUv.x);vec3 paper=vec3(0.96,0.94,0.88)*(0.96+0.05*noise(vUv*uRes*0.3));'+
+    'vec3 c=mix(t.rgb,paper,sig*wrote);'+
+    'float hx=lum(tex(vUv+vec2(e.x,0.0)).rgb)-lum(tex(vUv-vec2(e.x,0.0)).rgb),hy=lum(tex(vUv+vec2(0.0,e.y)).rgb)-lum(tex(vUv-vec2(0.0,e.y)).rgb);'+
+    'vec3 bn=normalize(n-vec3(hx,hy,0.0)*sig*2.5);vec3 L=normalize(vec3(-0.5+uPtr.x*0.9,-0.6+uPtr.y*0.5,0.6));'+
+    'float wet=sig*(1.0-wrote)*pow(max(dot(reflect(-L,bn),vec3(0,0,1)),0.0),24.0)*0.9;'+
+    'float d=0.86+0.2*max(dot(n,L),0.0);return vec4(c*d+wet*vec3(0.8,0.85,1.0),1.0);}'});
+
+/* the letter and the proclamation follow the scroll */
+(function(){
+  var L=$('#letter').parentNode,P=$('#proc').parentNode,signed=false;
+  function prog(el){var r=el.getBoundingClientRect(),v=innerHeight||800;return Math.max(0,Math.min(1,(v*0.92-r.top)/(v*0.55)))}
+  function stamp(){if(signed)return;signed=true;$('#letter').classList.add('signed');FX.letter.changed()}
+  if(reduce||!HIC){FX.letter.t1=1;FX.proc.t2=1;stamp();return}
+  FX.letter.t1=0;FX.proc.t2=0;
+  function on(){
+    var a=prog(L);if(Math.abs(a-FX.letter.t1)>.001){FX.letter.t1=a;FX.letter.kick()}if(a>=1)stamp();
+    var b=prog(P);if(Math.abs(b-FX.proc.t2)>.001){FX.proc.t2=b;FX.proc.kick()}
+  }
+  addEventListener('scroll',on,{passive:true});on();
+})();
+
 /* ---------------------------------------------------------------- two records */
 var TL=[
  {w:'June 1972',pub:'Five men arrested at the Democratic offices. The White House press secretary calls it "a third-rate burglary attempt."',sec:'June 23: Nixon approves Haldeman\'s plan to have the CIA tell the FBI to "stay the hell out of this." Money is raised to pay the burglars.',g:3},
@@ -797,6 +1052,7 @@ function drawTL(){
   var i=+$('#tl').value,t=TL[i];
   $('#tlWhen').textContent=t.w;$('#tlWhen2').textContent=t.w;$('#tlPub').textContent=t.pub;$('#tlSec').textContent=t.sec;
   $('#gapI').style.width=(t.g*20)+'%';
+  FX.rec.changed();recSplit();FX.rec.to('t1',t.g/5,700);
   $('#gapLab').textContent=t.g?'Distance between the two records: '+['none','small','growing','wide','wide','widest'][t.g]+'.':'Distance between the two records: closed. The public finally knows what the tapes say.';
 }
 $('#tl').addEventListener('input',drawTL);drawTL();
@@ -807,7 +1063,7 @@ var tpTexts=[
  [38,68,'[ buzz ]\n\n18 and a half minutes of a steady hum where Nixon and Haldeman discussed Watergate. Haldeman\'s notes of the meeting mention it.\n\nRose Mary Woods, Nixon\'s secretary, testified that she may have erased about five minutes by mistake while reaching for a phone. A panel of experts appointed by the court found in January 1974 that the gap was made by at least five separate erasures done by hand.'],
  [68,101,'The conversation continues on other topics. No one has ever recovered what was erased, or proved who did it.']
 ];
-function drawTP(){var v=+$('#tp').value;$('#tphead').style.left=v+'%';for(var i=0;i<tpTexts.length;i++)if(v>=tpTexts[i][0]&&v<tpTexts[i][1]){$('#tpout').textContent=tpTexts[i][2];break}}
+function drawTP(){var v=+$('#tp').value;$('#tphead').style.left=v+'%';FX.tape.t1=v/100;FX.tape.to('t2',v>=38&&v<68?1:0,250);FX.tape.kick();for(var i=0;i<tpTexts.length;i++)if(v>=tpTexts[i][0]&&v<tpTexts[i][1]){$('#tpout').textContent=tpTexts[i][2];break}}
 $('#tp').addEventListener('input',drawTP);drawTP();
 
 /* ---------------------------------------------------------------- who checked the President */

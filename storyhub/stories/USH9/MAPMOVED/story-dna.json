@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-MAPMOVED",
+  "title": "the map moved",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a census atlas come to life: a dark map room for the title, then cream plates, dot maps and instruments where every dot is a person who moved"
+    ],
+    "paletteIntent": "atlas paper and ink, a surveyor's red for the period after each title and for warnings, map blue for loss and Sunbelt orange for gain, the four colors of the 1939 security map, and a navy night ground for the opening and the arrivals board",
+    "typographyIntent": "a geometric sans in the spirit of mid-century atlas lettering for titles and figures, a typewriter-like monospace for every label, caption and number, and a book serif for the narrative",
+    "textureLanguage": [
+      "graph paper ruled faintly across the whole page",
+      "dot-density maps and halftone dots",
+      "framed, numbered atlas plates",
+      "the worn folds and hand color of the 1939 security map",
+      "a split-flap arrivals board"
+    ],
+    "shapeLanguage": "dots for people, straight mile-road and plat lines for the decisions that sorted them, and arcs for the moves between",
+    "motionGrammar": [
+      "gather: dots fly in to form a title or a photograph",
+      "register: color plates slide into place",
+      "raise: a flat map tilts and populations become height",
+      "cut: a freeway opens through a grid",
+      "arc: dots and streams travel from one place to another"
+    ],
+    "interactionSignature": [
+      "follow a birth year",
+      "build a tract",
+      "filter and magnify a map",
+      "color a census map and raise it",
+      "step a neighborhood through the years",
+      "read an arrivals board",
+      "turn a promise over",
+      "run the census years"
+    ],
+    "densityRhythm": "Ten numbered tracks, each with a dateline slug, a short narrative, one or two numbered plates, an instrument and a written report, then twelve terms and a closing comparison.",
+    "archivalBehavior": "Every plate is numbered and credited to its collection. Every chart names its source table. Simplified maps and representative diagrams say that they are.",
+    "endingLanguage": "The student compares two of the moves and judges which was shaped more by government."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The cream paper, black line work and red, yellow, blue and green hand color of the 1939 Detroit security map, and the black and white of Farm Security Administration photographs",
+    "edgeTreatment": "Thin ruled borders, a heavy rule over each instrument, and plates with a paper margin and a caption strip",
+    "controlLanguage": "Square monospace keys that turn ink black when chosen, map areas that are themselves buttons, and sliders in surveyor's red",
+    "spacingLanguage": "Each section is a numbered track with a slug naming its place, years and subject",
+    "transitionLanguage": "Natural scrolling. Headings print, photographs develop from dots and instruments animate when used, and everything stays still with reduced motion"
+  }
+}

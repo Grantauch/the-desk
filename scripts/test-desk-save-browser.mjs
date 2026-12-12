@@ -953,6 +953,40 @@ await test('BS High restores complete investigations and clears shared-device wo
   }
 });
 
+await test('the PIN card covers the page the moment it opens, before slow pictures finish loading', async () => {
+  const s = world();
+  const cb = await chromebook(s, { hooks: { gate: true } });
+  const page = await cb.context.newPage();
+  let release;
+  const held = new Promise((resolve) => { release = resolve; });
+  const html = await readFile(join(ROOT, 'hubs/bts-the-bargain.html'), 'utf8');
+  await page.route('**/hubs/bts-the-bargain.html', (route) => route.fulfill({ status: 200, headers: { 'content-type': 'text/html; charset=utf-8' }, body: html.replace('</body>', '<img src="/slow-picture.png" alt=""></body>') }));
+  await page.route('**/slow-picture.png', async (route) => { await held; await route.fulfill({ status: 404, body: '' }); });
+  try {
+    await page.goto(`${BASE}/hubs/bts-the-bargain.html`, { waitUntil: 'domcontentloaded' });
+    const veil = page.locator('#desk-save-veil');
+    await veil.locator('input[type="password"]').waitFor({ timeout: 5000 });
+    assert.notEqual(await page.evaluate(() => document.readyState), 'complete', 'the page is still loading its pictures');
+    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#q1').closest('[inert]'))), true, 'answers cannot be reached while pictures load');
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).overflow), 'hidden');
+    await veil.locator('input[type="password"]').fill(s.pin(PEOPLE.ada));
+    await veil.getByRole('button', { name: 'Start', exact: true }).click();
+    assert.match(await veil.locator('.status').textContent(), /still loading/);
+    release();
+    await waitFor(() => gate(page).getByRole('button', { name: 'Yes, that is me' }).isVisible(), 10000);
+    assert.equal(await veil.count(), 0, 'the early card hands over to the gate');
+    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#q1').closest('[inert]'))), true, 'still covered until the name is confirmed');
+    await gate(page).getByRole('button', { name: 'Yes, that is me' }).click();
+    assert.equal(await gateOpen(page), false);
+    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#q1').closest('[inert]'))), false);
+    await typeInto(page, '#q1', 'Saved from the first answer.');
+    await waitFor(() => s.rows('Progress').some((r) => /Saved from the first answer/.test(r.Answers)));
+  } finally {
+    release();
+    await cb.context.close();
+  }
+});
+
 await test('the gate covers an answer page until a PIN is entered, confirms the name, then saves from the first answer', async () => {
   const s = world();
   const cb = await chromebook(s, { hooks: { gate: true } });

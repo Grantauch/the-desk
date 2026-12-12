@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-MAPMOVED",
+  "course": "USH9",
+  "lessonCode": "MAPMOVED",
+  "title": "the map moved",
+  "audience": "students",
+  "narrativeQuestion": "Between 1945 and 1980 Americans moved to suburbs, out of cleared neighborhoods, across oceans, off reservations and toward the Sunbelt. Who moved, why, and how much of it did government decide?",
+  "standards": [
+    "MI USHG 8.2.1 Demographic changes"
+  ],
+  "chapters": [
+    {
+      "id": "top",
+      "title": "The map moved",
+      "claim": "The country gained 75 million people from 1950 to 1980 and almost all of them moved, so the census map of 1980 looks different from the map of 1950.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01",
+        "I02",
+        "I03"
+      ]
+    },
+    {
+      "id": "boom",
+      "title": "The boom",
+      "claim": "About 76 million children were born from 1946 through 1964, and that wave moved through schools, colleges and the housing market one birthday at a time.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "tract",
+      "title": "The tract",
+      "claim": "Federal mortgage insurance and the GI Bill paid for mass-produced suburbs like Levittown, and leases and lenders kept them white.",
+      "namedPeople": [
+        {
+          "name": "William Levitt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "William Myers",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Daisy Myers",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "George Leader",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02",
+        "A03"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "line",
+      "title": "The line",
+      "claim": "In Detroit a federal security map, a concrete wall and a fight over the Sojourner Truth Homes drew lines around where Black families could live.",
+      "namedPeople": [
+        {
+          "name": "John Vachon",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Horace White",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "metro",
+      "title": "City and suburb",
+      "claim": "Detroit lost a third of its people from 1950 to 1980 while suburbs past Eight Mile Road doubled and more, and the move was easier for white families than Black families.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A07"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "freeway",
+      "title": "The freeway",
+      "claim": "Urban renewal and the Chrysler Freeway cleared Black Bottom and Paradise Valley, and the people who lived there gained the least from what replaced them.",
+      "namedPeople": [
+        {
+          "name": "Edward Jeffries",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ludwig Mies van der Rohe",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09"
+      ],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "arrivals",
+      "title": "New arrivals",
+      "claim": "The Immigration and Nationality Act of 1965 ended national origins quotas, and its family rule changed who came far more than its supporters expected.",
+      "namedPeople": [
+        {
+          "name": "Lyndon B. Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10"
+      ],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "relocation",
+      "title": "Relocation",
+      "claim": "The Bureau of Indian Affairs paid Native Americans to leave reservations for cities, as part of a policy that aimed to end reservations, and its promises ran ahead of its record.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A11"
+      ],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "return",
+      "title": "The return",
+      "claim": "After 1970 the Great Migration reversed, and by the late 1990s the South gained more Black residents than any other region while Detroit lost them.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I11"
+      ]
+    },
+    {
+      "id": "sunbelt",
+      "title": "The Sunbelt",
+      "claim": "The South and West grew much faster than the country, so states like Michigan grew and still lost their share of the people and of seats in Congress.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A12"
+      ],
+      "interactionIds": [
+        "I12"
+      ]
+    },
+    {
+      "id": "terms",
+      "title": "Words to use",
+      "claim": "Twelve terms name the laws, agencies and ideas behind the moves.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "close",
+      "title": "Still moving",
+      "claim": "The student compares two moves and judges how much each was shaped by government.",
+      "namedPeople": [],
+      "visualAnchorIds": [
+        "A13"
+      ],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "Annual births are National Center for Health Statistics figures as tabulated in PMC10162794, Table 1. The 1946 to 1964 total is 75,863,048, described as about 76 million.",
+    "State populations and House apportionment are U.S. Census Bureau counts for 1950, 1960, 1970 and 1980. The state rows sum exactly to the national totals of 151,325,798 and 226,545,805.",
+    "Detroit and suburban counts are decennial census figures. Counts for places that were townships in 1950 or 1960 are the township counts, and the page says so. Southfield has no 1950 count.",
+    "The metro Detroit map is a schematic drawn on mile-road coordinates. It is labeled simplified and approximate and is not a survey map.",
+    "The Hastings Street diagram uses representative blocks and businesses, and the page says they are not real addresses. Dates in its year notes follow the Detroit Historical Society (condemnation began 1946; the neighborhood was gone by 1954; Paradise Valley lasted a few years longer) and the National Endowment for the Humanities article by Ken Coleman.",
+    "The 1942 Siegel photograph is captioned by the Farm Security Administration only as a typical Negro business district in Detroit. The page does not claim it shows Hastings Street.",
+    "The Levittown lease clause is quoted as given by Martha Biondi. The Myers family account follows the Pennsylvania Historical and Museum Commission.",
+    "Johnson is quoted from his remarks at Liberty Island, October 3, 1965, with the sentences checked against a published transcript. Immigration figures are from the DHS Yearbook of Immigration Statistics 2019, Table 2, by decade and region of last residence. The board folds Oceania and the not-specified group into one row.",
+    "Relocation figures and the phrase about unemployment, low-end jobs, discrimination and homesickness come from the National Archives summaries of Bureau of Indian Affairs relocation records. The two card notes on the one-way trip and on termination state what the records say and one plain consequence of each.",
+    "Net Black migration by region and for metro Detroit and Atlanta is from William H. Frey, The New Great Migration, Brookings Institution, 2004, Appendix A. The arrows on the region map show which regions gained and lost on net, not measured flows between pairs of regions.",
+    "On the Sunbelt dot map each dot is one two-thousandth of the national population in the chosen census year, placed at random inside its state. Dots show state totals, not where people lived within a state.",
+    "Dearborn figures and settlement history follow The Conversation, citing the 2023 American Community Survey."
+  ]
+}
