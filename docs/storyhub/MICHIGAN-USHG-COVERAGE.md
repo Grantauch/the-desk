@@ -53,7 +53,7 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 | 8.2.1 | Demographic changes | none | gap |
 | 8.2.2 | Postwar domestic policy | none | gap |
 | 8.2.3 | New Deal, Great Society and Reagan compared | none | gap |
-| 8.2.4 | Domestic conflicts: the Court, Vietnam, the environment, Watergate | none | gap |
+| 8.2.4 | Domestic conflicts: the Court, Vietnam, the environment, Watergate | the living room war (Vietnam), a government of laws (Watergate) | partial: Court and environment still to build |
 | 8.3.1 | The civil rights movement | nobody turn me around | covered |
 | 8.3.2 | Ideals of the movement: the March on Washington speech | none | gap |
 | 8.3.3 | Women's rights, 1960s and 1970s | none | gap |
@@ -93,3 +93,5 @@ The series is built in the order the class will meet it, so the next unit taught
 | 8.1.1 | after the handshake | https://grant-desk.com/hubs/ush9-after-the-handshake.html |
 | 8.1.2 | hold the line | https://grant-desk.com/hubs/ush9-hold-the-line.html |
 | 8.3.1 | nobody turn me around | https://grant-desk.com/hubs/ush9-nobody-turn-me-around.html |
+| 8.2.4 | the living room war | https://grant-desk.com/hubs/ush9-living-room-war.html |
+| 8.2.4 | a government of laws | https://grant-desk.com/hubs/ush9-government-of-laws.html |
