@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WALLDOWN",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas breakable wall",
+      "teaches": "That the Cold War was cracked by many pressures over a decade, not a single blow, and what was waiting behind the wall",
+      "studentAction": "Clicks or taps the painted wall, or presses Strike the wall, up to eleven times",
+      "feedback": "The live HTML wall face is drawn through a WebGL shader that cracks it into Voronoi chunks at each strike; broken chunks fall away to reveal a November 1989 photograph behind, and a dated pressure appears in the list below for each strike",
+      "staticFallback": "Where HTML in canvas is unavailable the wall stays ordinary HTML and each strike widens a circular opening with a CSS mask; the pressure list works the same, and #flat forces this version",
+      "identityFit": "A spray painted concrete wall segment native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "freeze",
+      "type": "line-chart-year-scrubber",
+      "teaches": "How large the two arsenals were, when each peaked, and how they fell after the INF Treaty and START",
+      "studentAction": "Drags a year slider or presses a key year",
+      "feedback": "A marker moves along both lines and a sentence gives each side's estimate, the total and that year's event",
+      "staticFallback": "Both peaks are stated in the chart title and the readout states every value in words",
+      "identityFit": "Sodium light on the night strip, blue and red lines",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "reykjavik",
+      "type": "card-flip-negotiation-table",
+      "teaches": "What was offered at Reykjavik, who offered it, why it collapsed, and which offers came true later",
+      "studentAction": "Turns over four offer cards",
+      "feedback": "Each card shows who put it on the table, what happened that weekend and what became of it; the deal breaker is outlined in red",
+      "staticFallback": "Every card is a button whose text is fully readable when expanded",
+      "identityFit": "Plain paper cards on the dark strip",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "verify",
+      "type": "unit-grid-counter",
+      "teaches": "The scale and verification of the INF Treaty, and that the Soviets destroyed more than twice as many missiles",
+      "studentAction": "Presses Carry out the treaty",
+      "feedback": "2,692 squares are crossed out over the treaty period while counters and a date run to June 1, 1991",
+      "staticFallback": "Reduced motion jumps to the final count, and all numbers are in text",
+      "identityFit": "Inspector's tally on the night strip",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "autumn",
+      "type": "month-by-month-timeline",
+      "teaches": "The sequence of the 1989 revolutions and that only Romania's was violent",
+      "studentAction": "Presses Play 1989, Show all, or any dated dot",
+      "feedback": "Dots light as the year runs, each country's chip turns Free or In blood, and the event is described in text",
+      "staticFallback": "Show all and every dot work without animation, and reduced motion skips the playback",
+      "identityFit": "Road marking dots and status chips",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "why",
+      "type": "weighted-cause-builder",
+      "teaches": "That historians weigh the causes of the end of the Cold War differently, and where the student stands",
+      "studentAction": "Places 12 bricks across six causes",
+      "feedback": "A brick wall builds in each cause's color and the instrument names the school of historians the weighting matches",
+      "staticFallback": "Steppers are buttons with text counts and the verdict is text",
+      "identityFit": "Bricks in the hub's wall language",
+      "status": "implemented"
+    }
+  ]
+}

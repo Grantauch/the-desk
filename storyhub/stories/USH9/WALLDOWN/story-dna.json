@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-WALLDOWN",
+  "title": "the wall comes down",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "the west face of the Berlin Wall: spray paint over gray concrete, with the night death strip behind it where the evidence is measured"
+    ],
+    "paletteIntent": "light concrete gray for reading, a sodium lamp orange and night black for instruments, spray paint yellow, pink and green for the wall, a Soviet red and an American blue for the two sides",
+    "typographyIntent": "a condensed stencil face like border signage for headings and segment numbers, a newspaper serif for the story, a plain mono for datelines and instrument labels, and a spray paint face for the wall tags",
+    "textureLanguage": [
+      "fractal noise concrete with segment seams",
+      "warning stripe tops on the instrument strips",
+      "rubble rims and cracks in the canvas effect"
+    ],
+    "shapeLanguage": "numbered wall segments, outlined stencil numerals, dark strips with hazard stripes, hard shadowed report cards",
+    "motionGrammar": [
+      "cracks race out from each strike and chunks fall away",
+      "a playhead runs through 1989",
+      "the INF tally crosses squares out"
+    ],
+    "interactionSignature": [
+      "break the wall",
+      "scrub the arsenals",
+      "turn over the Reykjavik offers",
+      "carry out the INF Treaty",
+      "run 1989",
+      "build a wall of causes"
+    ],
+    "densityRhythm": "Twelve numbered segments alternating light concrete reading blocks with dark strip instruments, nine short reports, key terms and a final verdict.",
+    "archivalBehavior": "Every photograph carries a dateline caption and National Archives identifier; every quotation names speaker, place and date; arsenal figures are labeled estimates.",
+    "endingLanguage": "The student builds their own wall of causes and defends which pressure brought it down."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The concrete, graffiti and sodium lights of the Berlin Wall and its death strip",
+    "edgeTreatment": "Concrete segment seams, a rounded pipe cap on the hero wall, hazard striped strip tops",
+    "controlLanguage": "Sodium orange keys on night black, stencil headed cards, square stepper buttons",
+    "spacingLanguage": "Each section is a numbered wall segment with a dateline label above a stencil heading",
+    "transitionLanguage": "Natural scrolling, with breaking concrete in the hero and in-place redraws in the instruments"
+  }
+}

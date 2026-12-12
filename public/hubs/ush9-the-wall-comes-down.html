@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Wall Comes Down | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the end of the Cold War, 1979 to 1991: détente's collapse, Reagan and Gorbachev, Reykjavik, the INF Treaty, the revolutions of 1989, the fall of the Berlin Wall and the end of the Soviet Union, with Michigan's part in it.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+<style>
+:root{
+  --con:#e3e0d9;--con2:#d3cfc6;--con3:#b9b5ab;--night:#15171b;--night2:#1f2328;--night3:#2c3138;
+  --ink:#1a1c20;--soft:#464a51;--faint:#62666e;--red:#b8312a;--red2:#ff7466;--blue:#2453a0;--blue2:#8fb4ff;
+  --sodium:#f2a33a;--pink:#e8457f;--green:#1f8a57;--yellow:#f5cf3b;--paper:#fffdf8;
+  --stencil:'Big Shoulders Stencil Display',Impact,'Arial Narrow',sans-serif;--serif:'Newsreader',Georgia,serif;
+  --mono:'IBM Plex Mono','Courier New',monospace;--spray:'Rubik Spray Paint','Big Shoulders Stencil Display',Impact,sans-serif;
+  --w:min(1120px,92vw);--wallh:clamp(440px,66vh,640px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--con);color:var(--ink);font:400 1.18rem/1.62 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .34 0 0 0 0 .32 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+main{position:relative;z-index:2}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--sodium);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--night);color:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.mono{font-family:var(--mono)}
+
+/* ---------- hero: the wall */
+.hero{background:var(--night);color:#ece9e2;padding:0 0 10px}
+.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#b9b5ab;padding:14px 0}
+.topline a{color:var(--sodium);text-decoration:underline;text-underline-offset:3px}
+.breach{position:relative;height:var(--wallh);overflow:hidden;background:#111;cursor:crosshair;touch-action:manipulation}
+.breach .behind{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.breach canvas.hic{position:relative;z-index:1;display:block}
+.wallface{position:relative;z-index:1;height:var(--wallh);overflow:hidden;color:#16171a;
+  --seg:clamp(84px,11vw,124px);
+  background:
+   radial-gradient(ellipse 22% 30% at 16% 74%,rgba(232,69,127,.55),transparent 70%),
+   radial-gradient(ellipse 16% 24% at 86% 26%,rgba(31,138,87,.5),transparent 70%),
+   radial-gradient(ellipse 18% 22% at 66% 86%,rgba(36,83,160,.42),transparent 70%),
+   radial-gradient(ellipse 10% 14% at 40% 12%,rgba(245,207,59,.45),transparent 70%),
+   repeating-linear-gradient(90deg,transparent 0 calc(var(--seg) - 4px),rgba(0,0,0,.26) calc(var(--seg) - 4px) calc(var(--seg) - 1px),rgba(255,255,255,.38) calc(var(--seg) - 1px) var(--seg)),
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .19 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23c)'/%3E%3C/svg%3E"),
+   linear-gradient(180deg,#dcd9d2,#c8c4bb 62%,#aeaaa0)}
+.wf-pipe{position:absolute;left:0;right:0;top:0;height:34px;background:linear-gradient(180deg,#f3f1ec,#d2cec5 45%,#8f8b82);box-shadow:0 6px 10px rgba(0,0,0,.25)}
+.wf-seg{position:absolute;left:5.6%;top:52px;margin:0;font:700 .78rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:#2b2d31;opacity:.8}
+.wf-title{position:absolute;left:5%;top:19%;margin:0;font:900 clamp(3.6rem,11.5vw,9.6rem)/.82 var(--stencil);text-transform:uppercase;letter-spacing:.005em}
+.wf-title span{display:block}
+.wf-title .t1{color:var(--yellow);text-shadow:-2px -2px 0 #16171a,2px -2px 0 #16171a,-2px 2px 0 #16171a,2px 2px 0 #16171a,0 0 26px rgba(245,207,59,.5),0 8px 16px rgba(0,0,0,.35)}
+.wf-title .t2{color:#fbfaf6;text-shadow:-2px -2px 0 #16171a,2px -2px 0 #16171a,-2px 2px 0 #16171a,2px 2px 0 #16171a,0 0 26px rgba(255,255,255,.45),0 8px 16px rgba(0,0,0,.35)}
+.wf-sub{position:absolute;left:5.4%;bottom:12%;margin:0;max-width:30em;font:500 clamp(.82rem,1.5vw,1rem)/1.35 var(--mono);background:#16171a;color:#f2efe8;padding:8px 12px;letter-spacing:.04em;transform:rotate(-1deg)}
+.tag{position:absolute;margin:0;font:400 clamp(1.5rem,3.8vw,3rem)/1 var(--spray);transform:rotate(-7deg);white-space:nowrap}
+.tag1{right:6%;top:15%;color:var(--red)}
+.tag2{right:9%;bottom:24%;color:var(--green);transform:rotate(5deg)}
+.tag3{right:5%;top:46%;font-size:clamp(1rem,2.1vw,1.6rem);color:#16171a;transform:rotate(-3deg)}
+.breach.fallback .wallface{-webkit-mask-image:radial-gradient(circle at 52% 56%,transparent var(--hole,0%),#000 calc(var(--hole,0%) + 2px));mask-image:radial-gradient(circle at 52% 56%,transparent var(--hole,0%),#000 calc(var(--hole,0%) + 2px));transition:-webkit-mask-image .4s,mask-image .4s}
+.breach.fallback.jolt .wallface{animation:jolt .28s}
+@keyframes jolt{25%{transform:translate(-5px,2px)}50%{transform:translate(4px,-3px)}75%{transform:translate(-2px,1px)}}
+.strikebar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:16px 0 6px}
+.btn{font:600 .84rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--sodium);background:var(--sodium);color:#16171a;padding:12px 16px 11px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--sodium)}
+.btn:disabled{opacity:.45;cursor:default}
+.count{font:500 .86rem/1.2 var(--mono);color:#ece9e2}
+.hicnote{flex-basis:100%;margin:0;font:400 .96rem/1.45 var(--serif);color:#c9c5bc}
+.pressures{list-style:none;margin:0 auto;padding:6px 0 0;counter-reset:p}
+.pressures li{counter-increment:p;display:grid;grid-template-columns:7.6em 1fr;gap:12px;padding:8px 0;border-top:1px dashed #3a3f47;font:400 1rem/1.45 var(--serif);color:#e6e2da;animation:in .5s ease-out}
+.pressures li b{font:600 .78rem/1.6 var(--mono);letter-spacing:.06em;color:var(--sodium);text-transform:uppercase}
+.pressures li.final{color:#fff}.pressures li.final b{color:var(--yellow)}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.heroText{padding:30px 0 34px}
+.heroText .lede{font:400 clamp(1.2rem,2.2vw,1.45rem)/1.55 var(--serif);max-width:42em;color:#f0ede6}
+.bigq{font:600 clamp(1.3rem,2.6vw,1.8rem)/1.3 var(--serif);font-style:italic;color:var(--yellow);max-width:34em;border-left:6px solid var(--yellow);padding-left:18px;margin:22px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.meta span{font:500 .74rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;border:1px solid #4a5059;padding:7px 9px;color:#c9c5bc}
+.toc{columns:2 18em;column-gap:28px;margin:26px 0 0;padding:0;list-style:none}
+.toc li{break-inside:avoid;border-top:1px solid #343941;padding:8px 0}
+.toc a{color:#ece9e2;text-decoration:none;display:grid;grid-template-columns:2.6em 1fr;font:400 1rem/1.35 var(--serif)}
+.toc a b{font:900 1.2rem/1 var(--stencil);color:var(--sodium)}
+.toc a:hover span{text-decoration:underline}
+
+/* ---------- segments */
+.seg{padding:clamp(54px,8vw,96px) 0 clamp(30px,5vw,60px);position:relative}
+.seg+.seg{border-top:10px solid var(--con2);box-shadow:inset 0 2px 0 rgba(255,255,255,.6)}
+.seghead{display:grid;grid-template-columns:auto 1fr;gap:clamp(12px,2.5vw,26px);align-items:end;margin-bottom:26px}
+.segno{font:900 clamp(4.4rem,11vw,7.6rem)/.78 var(--stencil);color:transparent;-webkit-text-stroke:2px var(--con3);letter-spacing:-.02em}
+.seglabel{display:block;font:500 .76rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+h2{font:900 clamp(2.2rem,5.2vw,3.6rem)/.95 var(--stencil);margin:0;letter-spacing:.005em;text-transform:uppercase}
+h3{font:700 1.5rem/1.1 var(--stencil);text-transform:uppercase;letter-spacing:.02em;margin:0 0 10px}
+.prose{max-width:44em}
+.prose p:first-child{font-size:1.28rem;line-height:1.55}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media (max-width:820px){.cols{grid-template-columns:1fr}}
+.ph{margin:0 0 22px;background:var(--paper);padding:10px 10px 12px;box-shadow:0 1px 0 rgba(0,0,0,.18),0 14px 30px rgba(26,28,32,.14)}
+.ph img,.ph video{display:block;width:100%;height:auto;background:#222}
+.ph figcaption{font:400 .92rem/1.45 var(--serif);color:var(--soft);padding:10px 2px 0}
+.ph figcaption b{font:600 .72rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:5px}
+.ph .credit{display:block;font:400 .72rem/1.35 var(--mono);color:var(--faint);margin-top:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
+.say{margin:26px 0;padding:6px 0 6px 20px;border-left:6px solid var(--red);font:italic 400 clamp(1.25rem,2.4vw,1.55rem)/1.4 var(--serif);max-width:38em}
+.say cite{display:block;font:500 .74rem/1.4 var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-top:10px}
+.say.blue{border-color:var(--blue)}
+.fact{background:var(--night);color:#ece9e2;padding:16px 18px;margin:22px 0;font:400 1.02rem/1.5 var(--serif);border-left:6px solid var(--sodium)}
+.fact b{font:600 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sodium);display:block;margin-bottom:8px}
+.mi{display:inline-block;background:var(--blue);color:#fff;font:600 .7rem/1 var(--mono);padding:6px 8px 5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+
+/* ---------- instruments on the strip */
+.strip{background:var(--night);color:#ece9e2;margin:34px 0;padding:clamp(18px,3vw,30px);position:relative;background-image:radial-gradient(ellipse 60% 120px at 50% 0,rgba(242,163,58,.2),transparent)}
+.strip::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px;background:repeating-linear-gradient(135deg,var(--sodium) 0 14px,#16171a 14px 28px)}
+.striphead{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin-bottom:12px}
+.striphead span{font:500 .72rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--sodium)}
+.strip h3{color:#fff;margin:0}
+.strip p.how{font:400 1rem/1.5 var(--serif);color:#c9c5bc;margin:0 0 14px;max-width:44em}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.key{font:500 .8rem/1 var(--mono);letter-spacing:.05em;background:transparent;color:#ece9e2;border:1px solid #59606a;padding:9px 11px 8px;cursor:pointer}
+.key[aria-pressed=true]{background:var(--sodium);border-color:var(--sodium);color:#16171a}
+.readout{font:400 1.04rem/1.5 var(--serif);color:#f0ede6;min-height:3.2em;margin-top:10px}
+.readout b{font-family:var(--mono);font-weight:500;color:var(--sodium)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font:400 .8rem/1 var(--mono);color:#c9c5bc;margin:4px 0 8px}
+.legend i{display:inline-block;width:22px;height:4px;vertical-align:middle;margin-right:6px}
+svg text{font-family:var(--mono)}
+input[type=range]{width:100%;accent-color:var(--sodium)}
+
+/* Reykjavik table */
+.table{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.table{grid-template-columns:1fr}}
+.card{background:#f6f2e8;color:var(--ink);border:0;text-align:left;padding:16px 16px 14px;font:inherit;cursor:pointer;position:relative;min-height:9.5em;box-shadow:0 2px 0 #0006}
+.card .front{font:700 1.25rem/1.15 var(--stencil);text-transform:uppercase;letter-spacing:.02em}
+.card .who{display:block;font:500 .7rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-top:10px}
+.card .back{display:none;font:400 .98rem/1.45 var(--serif);margin-top:10px}
+.card[aria-expanded=true] .back{display:block}
+.card[aria-expanded=true]{background:#fffdf8}
+.card .back em{display:block;font-style:normal;font:600 .7rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:10px 0 4px}
+.card.breaker{outline:3px solid var(--red2);outline-offset:-3px}
+.card .back .fate-yes{color:var(--green)}.card .back .fate-no{color:var(--red)}
+
+/* INF counter */
+#infCanvas{display:block;width:100%;height:auto;background:#0f1114}
+.infnums{display:flex;flex-wrap:wrap;gap:8px 26px;font:500 .9rem/1.3 var(--mono);margin:12px 0 0;color:#e6e2da}
+.infnums b{color:var(--sodium)}
+
+/* 1989 timeline */
+.tl{position:relative;margin-top:8px}
+.tlrow{display:grid;grid-template-columns:9.5em 1fr 6.8em;gap:10px;align-items:center;min-height:42px;border-top:1px solid #31363e}
+.tlrow .nm{font:600 .82rem/1.2 var(--mono);color:#e6e2da}
+.track{position:relative;height:28px}
+.track::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:#3a3f47}
+.dot{position:absolute;top:2px;width:24px;height:24px;margin-left:-12px;border-radius:50%;border:2px solid #8d929a;background:#15171b;cursor:pointer;padding:0}
+.dot.on{background:var(--sodium);border-color:var(--sodium)}
+.dot.v.on{background:var(--red2);border-color:var(--red2)}
+.dot[aria-pressed=true]{box-shadow:0 0 0 4px rgba(242,163,58,.45)}
+.chip{font:600 .66rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 6px 5px;border:1px solid #59606a;color:#9da2aa;text-align:center}
+.chip.free{background:var(--green);border-color:var(--green);color:#fff}
+.chip.blood{background:var(--red);border-color:var(--red);color:#fff}
+.months{display:grid;grid-template-columns:9.5em 1fr 6.8em;gap:10px;font:400 .68rem/1 var(--mono);color:#8d929a}
+.months div{display:flex;justify-content:space-between}
+.playhead{position:absolute;top:0;bottom:0;width:2px;background:var(--yellow);pointer-events:none;display:none}
+.tldetail{background:#f6f2e8;color:var(--ink);padding:14px 16px;margin-top:14px;font:400 1.02rem/1.5 var(--serif);min-height:4.6em}
+.tldetail b{font:600 .74rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}
+@media (max-width:640px){.tlrow,.months{grid-template-columns:6.4em 1fr 5em}.tlrow .nm{font-size:.72rem}.chip{font-size:.58rem}}
+
+/* bricks */
+.causes{display:grid;gap:10px}
+.cause{display:grid;grid-template-columns:1fr auto;gap:10px 14px;align-items:center;border-top:1px solid #31363e;padding-top:10px}
+.cause h4{margin:0;font:700 1.12rem/1.1 var(--stencil);text-transform:uppercase;letter-spacing:.03em}
+.cause p{margin:4px 0 0;font:400 .96rem/1.4 var(--serif);color:#c9c5bc}
+.stepper{display:flex;align-items:center;gap:6px}
+.stepper button{width:38px;height:38px;font:600 1.2rem/1 var(--mono);background:transparent;color:#ece9e2;border:1px solid #59606a;cursor:pointer}
+.stepper output{min-width:2.4em;text-align:center;font:600 1rem/1 var(--mono);color:var(--sodium)}
+.mywall{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:420px;margin:18px 0 6px}
+.mywall i{display:block;height:26px;background:#2c3138;border:1px solid #3a3f47}
+.mywall i:nth-child(12n+7),.mywall i:nth-child(12n+8),.mywall i:nth-child(12n+9),.mywall i:nth-child(12n+10),.mywall i:nth-child(12n+11),.mywall i:nth-child(12n+12){transform:translateX(12px)}
+
+/* questions */
+.qbox{background:var(--paper);border:2px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:clamp(18px,3vw,28px);margin:38px 0 10px;max-width:50em}
+.qbox h4{font:900 1.1rem/1 var(--stencil);letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+.q label{display:block;font:600 1.1rem/1.45 var(--serif);margin-bottom:10px}
+.q textarea{width:100%;font:400 1.06rem/28px var(--serif);padding:10px 12px;border:1px solid var(--con3);background:repeating-linear-gradient(0deg,#fffdf8 0 27px,#e4e1da 27px 28px);color:var(--ink);resize:vertical;min-height:8em}
+.q small{display:block;font:400 .74rem/1 var(--mono);color:var(--faint);margin-top:6px}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.terms li{background:var(--paper);padding:14px 16px;border-top:5px solid var(--ink);font:400 1rem/1.45 var(--serif)}
+.terms b{display:block;font:800 1.15rem/1.1 var(--stencil);text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px}
+.terms a{font:500 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.transcript{font:400 1rem/1.55 var(--serif);background:var(--paper);padding:14px 16px;border-left:6px solid var(--blue);margin:0 0 22px}
+.transcript b{font:600 .72rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--blue);display:block;margin-bottom:6px}
+
+footer{background:var(--night);color:#c9c5bc;padding:48px 0 120px;font:400 .94rem/1.55 var(--serif)}
+footer h3{color:#fff;margin-top:20px}
+footer ul{padding-left:1.1em}
+footer li{margin-bottom:6px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(21,23,27,.96) 62%,rgba(21,23,27,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:600 .76rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:#15171b;color:var(--sodium);border:1px solid var(--sodium);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--sodium);color:#16171a}
+.castnow{font:400 .78rem/1.2 var(--mono);color:#b9b5ab;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:16px 18px;font:400 1.06rem/1.5 var(--serif);box-shadow:7px 7px 0 var(--sodium)}
+.castpanel b{display:block;font:600 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+@media (max-width:900px){.castnow{padding-left:0}}
+@media (max-width:560px){.castnow{display:none}.cast button{padding:8px 9px 7px;font-size:.7rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#segments">Skip to the lesson</a>
+<main>
+<header class="hero" id="top" data-title="The Wall Comes Down" data-who="Americans and Soviets, Germans and Poles, and the leaders who governed them: Ronald Reagan, Mikhail Gorbachev, George H. W. Bush and Helmut Kohl." data-what="The end of the Cold War, from the collapse of détente to the end of the Soviet Union." data-when="December 1979 to December 1991" data-where="Berlin, Moscow, Washington, Reykjavik and Warsaw, and Hamtramck, Oscoda and Gwinn in Michigan.">
+ <div class="wrap topline"><span><a href="/storyhubs/">StoryHubs</a> · U.S. History 9 · Reagan to right now</span><span>Michigan 8.1.3 · End of the Cold War</span></div>
+ <div class="breach" id="breach">
+  <img class="behind" id="behind" src="/storyhub/ush9/wall-comes-down/assets/children-1989.webp" alt="West German children cheer as East German cars drive through Checkpoint Charlie in November 1989, days after the wall opened." width="1100" height="727">
+  <div class="wallface" id="wallface">
+   <div class="wf-pipe"></div>
+   <p class="wf-seg" aria-hidden="true">Berlin · segment 00 · west face</p>
+   <h1 class="wf-title"><span class="t1">The Wall</span> <span class="t2">Comes Down</span></h1>
+   <p class="wf-sub">The end of the Cold War, 1979 to 1991</p>
+   <p class="tag tag1" aria-hidden="true">13.8.61</p>
+   <p class="tag tag2" aria-hidden="true">9.11.89</p>
+   <p class="tag tag3" aria-hidden="true">who brought it down?</p>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="strikebar">
+   <button type="button" class="btn" id="strike">Strike the wall</button>
+   <button type="button" class="btn ghost" id="rebuild">Rebuild it</button>
+   <span class="count" id="strikeCount" aria-live="polite">0 of 11 pressures</span>
+   <p class="hicnote" id="hicNote">Click or tap the wall to strike it, or use the button. Each strike adds one of the pressures that cracked the Cold War. Eleven of them open it.</p>
+  </div>
+  <ol class="pressures" id="pressures"></ol>
+ </div>
+ <div class="wrap heroText">
+  <p class="lede">In the fall of 1983 the United States and the Soviet Union were as afraid of each other as they had been at any time since the Cuban Missile Crisis. Eight years later the Soviet Union did not exist. No American and Soviet soldier fired at each other in between. This is the story of how a wall that seemed permanent came down, and who brought it down.</p>
+  <p class="bigq">The Cold War ended without a war. Was it pushed, pulled, or did it fall?</p>
+  <div class="meta"><span>Michigan USHG 8.1.3</span><span>12 segments</span><span>5 instruments</span><span>9 written responses</span><span>About 70 minutes</span></div>
+  <ol class="toc" aria-label="Segments in this lesson">
+   <li><a href="#wall"><b>01</b><span>A wall through a city</span></a></li>
+   <li><a href="#freeze"><b>02</b><span>The freeze, 1979 to 1983</span></a></li>
+   <li><a href="#gorbachev"><b>03</b><span>A new kind of Soviet leader</span></a></li>
+   <li><a href="#reykjavik"><b>04</b><span>So close at Reykjavik</span></a></li>
+   <li><a href="#berlin"><b>05</b><span>Tear down this wall</span></a></li>
+   <li><a href="#verify"><b>06</b><span>Trust, but verify</span></a></li>
+   <li><a href="#hamtramck"><b>07</b><span>Michigan: Hamtramck, April 1989</span></a></li>
+   <li><a href="#autumn"><b>08</b><span>1989, the year it fell</span></a></li>
+   <li><a href="#malta"><b>09</b><span>Not dancing on the wall</span></a></li>
+   <li><a href="#last"><b>10</b><span>The last red flag</span></a></li>
+   <li><a href="#dividend"><b>11</b><span>Michigan: the peace dividend</span></a></li>
+   <li><a href="#why"><b>12</b><span>Who brought it down?</span></a></li>
+  </ol>
+ </div>
+</header>
+
+<div id="segments"></div>
+
+<section class="seg" id="wall" data-who="East German workers, soldiers and border police, and the people of Berlin on both sides of the line." data-what="The Berlin Wall, built by East Germany's Communist government to stop its own people from leaving for the West." data-when="August 13, 1961, and the 28 years after." data-where="Berlin, Germany, including Bernauer Strasse and the Brandenburg Gate.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">01</span><div><span class="seglabel">Segment 01 · Berlin · 1961</span><h2>A wall through a city</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>After World War II the Allies split Germany into a democratic West and a Communist East, and split the old capital, Berlin, the same way, even though the whole city sat deep inside East Germany. Through the 1950s, millions of East Germans simply walked or took the subway into West Berlin and never came back. By 1961 more than two and a half million had gone, many of them young and skilled.</p>
+    <p>On the night of August 13, 1961, East German soldiers and workers strung barbed wire across the streets. Within days it was concrete. On Bernauer Strasse the border ran along the fronts of apartment buildings, and people jumped from their windows into West Berlin until the windows were bricked shut. Families on the two sides climbed ladders to wave to each other.</p>
+    <p>The wall grew into a ring about 96 miles long around West Berlin, with a second inner wall, watchtowers, dogs and a raked sand "death strip" lit all night. At least 140 people were killed at it. To Americans it became the Cold War made visible: a government that had to wall its own people in.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/ladders-1961.webp" alt="Three women stand on ladders at the corner of Bernauer Strasse, waving over the wall to people on the eastern side, while a man watches from the street." width="913" height="1204" loading="lazy"><figcaption><b>Bernauer Strasse, September 16, 1961</b>West Berliners stand on ladders to greet friends and family on the eastern side, one month after the border closed.<span class="credit">U.S. Information Agency, National Archives NAID 6037831</span></figcaption></figure>
+   </div>
+  </div>
+  <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/wall-1961.webp" alt="A long concrete wall curves toward the Brandenburg Gate while cranes and work crews reinforce it, with East German police watching." width="1016" height="617" loading="lazy"><figcaption><b>The Brandenburg Gate, October 1961</b>Under the eye of Communist police, East German workers make the wall thicker near the Brandenburg Gate. Twenty six years later an American president would stand on the other side of this gate.<span class="credit">U.S. Information Agency, National Archives NAID 6003284</span></figcaption></figure>
+ </div>
+</section>
+
+<section class="seg" id="freeze" data-who="President Jimmy Carter, President Ronald Reagan, Soviet leaders Leonid Brezhnev and Yuri Andropov, and the passengers of Korean Air Lines Flight 007." data-what="The collapse of détente and the most dangerous years of the late Cold War: Afghanistan, an arms buildup, the 'evil empire' speech, the Strategic Defense Initiative and the war scare of 1983." data-when="December 1979 to November 1983" data-where="Afghanistan, Washington, Orlando, the Sea of Japan and NATO headquarters in Europe.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">02</span><div><span class="seglabel">Segment 02 · Washington and Moscow · 1979 to 1983</span><h2>The freeze</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In the 1970s the superpowers had tried détente, an easing of tension. Nixon and Brezhnev signed the first limits on nuclear weapons in 1972. Then, at Christmas 1979, the Soviet army invaded Afghanistan to prop up a Communist government there. President Carter cut grain sales to the Soviet Union, asked the Senate to shelve a new arms treaty and kept American athletes home from the 1980 Moscow Olympics. Détente was over.</p>
+    <p>Ronald Reagan won the presidency in 1980 promising to rebuild American strength. Spending on national defense nearly doubled in dollars between 1980 and 1985. In March 1983 he told a convention of evangelical ministers in Orlando that the Soviet Union was "the focus of evil in the modern world." Two weeks later he asked scientists to build a shield that could shoot down Soviet missiles in flight, the Strategic Defense Initiative. Critics called it "Star Wars." Soviet leaders called it a plan to win a nuclear war.</p>
+    <p>Then came the fall of 1983. On September 1 a Soviet fighter shot down Korean Air Lines Flight 007, a passenger jet that had strayed into Soviet airspace, killing all 269 people aboard, including a congressman from Georgia. In November a NATO command exercise called Able Archer rehearsed the release of nuclear weapons, and some Soviet officials feared it was cover for a real attack. On November 20 about 100 million Americans watched <i>The Day After</i>, a television movie about a nuclear war that destroys Lawrence, Kansas. Reagan had seen it in advance. It left him, he wrote in his diary, "greatly depressed."</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/evil-empire-1983.webp" alt="Ronald Reagan speaks at a lectern with the presidential seal before a banner reading 41st Annual Convention, National Association of Evangelicals." width="1100" height="731" loading="lazy"><figcaption><b>Orlando, Florida, March 8, 1983</b>The "evil empire" speech. Reagan warned the ministers not to "ignore the facts of history and the aggressive impulses of an evil empire."<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75852693</span></figcaption></figure>
+    <blockquote class="say blue">"What if free people could live secure in the knowledge that their security did not rest upon the threat of instant U.S. retaliation?"<cite>Reagan, address to the nation announcing SDI, March 23, 1983</cite></blockquote>
+   </div>
+  </div>
+
+  <div class="strip" id="arsenal">
+   <div class="striphead"><span>Instrument 01</span><h3>Count the warheads</h3></div>
+   <p class="how">Estimated nuclear warheads held by each superpower, 1945 to 2000. Drag the year or press a key year. Watch what happens to the two lines after 1986.</p>
+   <div class="legend"><span><i style="background:var(--blue2)"></i>United States</span><span><i style="background:var(--red2)"></i>Soviet Union, then Russia</span></div>
+   <svg id="arsChart" viewBox="0 0 720 290" role="img" aria-labelledby="arsTitle"><title id="arsTitle">Line chart of estimated nuclear warhead stockpiles. The United States peaks at about 31,255 in 1967. The Soviet Union peaks at about 40,159 in 1986. Both fall steeply after 1987.</title></svg>
+   <label class="mono" for="arsYear" style="font-size:.8rem;color:#c9c5bc">Year</label>
+   <input type="range" id="arsYear" min="1945" max="2000" step="1" value="1983" data-desk-skip>
+   <div class="keys" id="arsKeys"><button type="button" class="key" data-y="1962" aria-pressed="false">1962</button><button type="button" class="key" data-y="1972" aria-pressed="false">1972</button><button type="button" class="key" data-y="1983" aria-pressed="true">1983</button><button type="button" class="key" data-y="1986" aria-pressed="false">1986</button><button type="button" class="key" data-y="1991" aria-pressed="false">1991</button><button type="button" class="key" data-y="2000" aria-pressed="false">2000</button></div>
+   <p class="readout" id="arsOut" aria-live="polite"></p>
+   <p class="how" style="font-size:.85rem;margin:6px 0 0">Estimates from the Federation of American Scientists and the Bulletin of the Atomic Scientists. Years between survey points are drawn as straight lines.</p>
+  </div>
+
+  <div class="qbox"><h4>Report 01</h4>
+   <div class="q"><label for="q-freeze-1">Détente collapsed between 1979 and 1983. Choose two events from this segment and explain how each one made the superpowers more afraid of each other. Then use the instrument: about how many warheads did the two sides hold together in 1983?</label><textarea id="q-freeze-1" rows="6" data-q="Détente collapsed between 1979 and 1983. Choose two events from this segment and explain how each one made the superpowers more afraid of each other. Then use the instrument: about how many warheads did the two sides hold together in 1983?"></textarea><small>About 120 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="gorbachev" data-who="Mikhail Gorbachev, the Soviet Communist Party's Politburo, the workers and firefighters at Chernobyl, and President Reagan." data-what="The rise of Gorbachev and his reforms, glasnost (openness) and perestroika (restructuring), the first Reagan and Gorbachev summit, and the Chernobyl disaster." data-when="March 1985 to April 1986" data-where="Moscow, Geneva, and Chernobyl in Soviet Ukraine.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">03</span><div><span class="seglabel">Segment 03 · Moscow, Geneva, Chernobyl · 1985 to 1986</span><h2>A new kind of Soviet leader</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Between November 1982 and March 1985 three old Soviet leaders died in office: Brezhnev, Andropov and Chernenko. Reagan joked that he kept trying to meet with the Soviet leaders, "but they keep dying on me." The Politburo then chose Mikhail Gorbachev, who at 54 was the youngest leader since Stalin took over.</p>
+    <p>Gorbachev inherited an economy in trouble. Stores ran out of meat and soap. The war in Afghanistan was killing Soviet soldiers and draining money, and the arms race took a huge share of everything the country produced. In 1986 the price of oil, the Soviet Union's most valuable export, fell by more than half. Gorbachev was a loyal Communist. He wanted to save the system, and he decided it could only be saved by changing it.</p>
+    <p>His two big words were <b>perestroika</b>, restructuring, which let factories make some of their own decisions and allowed small private businesses, and <b>glasnost</b>, openness, which let people criticize the government and read what had been banned. In November 1985 he met Reagan in Geneva. They did not agree on much, but they signed a statement that "a nuclear war cannot be won and must never be fought," and they liked each other.</p>
+   </div>
+   <div>
+    <div class="fact"><b>April 26, 1986 · Chernobyl, Soviet Ukraine</b>Reactor number 4 at the Chernobyl nuclear power plant exploded and burned, spreading radioactive fallout across Europe. Soviet officials said nothing in public until Swedish scientists detected the radiation two days later and asked where it came from. Gorbachev did not speak to the nation about it for more than two weeks. Twenty years later he wrote that Chernobyl, more than perestroika itself, "was perhaps the real cause of the collapse of the Soviet Union five years later."</div>
+    <blockquote class="say">"A nuclear war cannot be won and must never be fought."<cite>Joint Soviet and United States statement, Geneva summit, November 21, 1985</cite></blockquote>
+   </div>
+  </div>
+  <div class="qbox"><h4>Report 02</h4>
+   <div class="q"><label for="q-gorb-1">Gorbachev wanted to save the Soviet system, not end it. What were glasnost and perestroika supposed to fix? Then explain how telling the truth, after Chernobyl, could weaken a government that had always controlled the truth.</label><textarea id="q-gorb-1" rows="6" data-q="Gorbachev wanted to save the Soviet system, not end it. What were glasnost and perestroika supposed to fix? Then explain how telling the truth, after Chernobyl, could weaken a government that had always controlled the truth."></textarea><small>About 120 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="reykjavik" data-who="President Ronald Reagan, General Secretary Mikhail Gorbachev, Secretary of State George Shultz and Foreign Minister Eduard Shevardnadze." data-what="A hastily called summit where the two leaders talked about eliminating nuclear weapons altogether, and broke up over the Strategic Defense Initiative." data-when="October 11 and 12, 1986" data-where="Höfði House, Reykjavik, Iceland.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">04</span><div><span class="seglabel">Segment 04 · Reykjavik, Iceland · October 1986</span><h2>So close at Reykjavik</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>In October 1986 Reagan and Gorbachev met for a weekend in Höfði House, a white wooden house on the shore at Reykjavik. It was supposed to be a planning session. Instead it became the most astonishing negotiation of the Cold War. Over two days the two leaders talked about cutting their long-range weapons in half, removing missiles from Europe, and then getting rid of nuclear weapons altogether.</p>
+    <p>It all hung on one thing. Gorbachev insisted that for ten years SDI research stay inside the laboratory. Reagan believed SDI was the insurance that would make a world without nuclear weapons safe, and he would not give it up. Late on Sunday the meeting broke up with nothing signed.</p>
+    <p>The pictures of the two men walking out to their cars are some of the grimmest of the decade. But each now knew how far the other would go, and the offers made in that house did not go away.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/reykjavik-1986.webp" alt="Reagan and Gorbachev sit across a small table with interpreters and aides in a room with a painting on the wall." width="1100" height="724" loading="lazy"><figcaption><b>Höfði House, October 11, 1986</b>The first meeting.<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75855083</span></figcaption></figure>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/reykjavik-goodbye-1986.webp" alt="Reagan in a light overcoat and Gorbachev in a dark coat and hat walk out of Höfði House at dusk, unsmiling, surrounded by aides." width="1100" height="728" loading="lazy"><figcaption><b>Höfði House, October 12, 1986</b>Walking out after the last meeting, with no agreement.<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75855103</span></figcaption></figure>
+   </div>
+  </div>
+  <div class="strip" id="table">
+   <div class="striphead"><span>Instrument 02</span><h3>What was on the table</h3></div>
+   <p class="how">Four offers were on the table at Höfði House. Turn each one over to see who put it there, what happened that weekend, and what became of it.</p>
+   <div class="table" id="tableCards"></div>
+   <p class="readout" id="tableOut" aria-live="polite">0 of 4 turned over.</p>
+  </div>
+  <div class="qbox"><h4>Report 03</h4>
+   <div class="q"><label for="q-reyk-1">Reykjavik ended with no agreement and two angry leaders. Make the case that it was not a failure, using what happened to the offers on the table in the years after 1986.</label><textarea id="q-reyk-1" rows="6" data-q="Reykjavik ended with no agreement and two angry leaders. Make the case that it was not a failure, using what happened to the offers on the table in the years after 1986."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="berlin" data-who="President Ronald Reagan, his speechwriter Peter Robinson, Chancellor Helmut Kohl, and a crowd of West Berliners." data-what="Reagan's speech at the Brandenburg Gate challenging Gorbachev to tear down the Berlin Wall." data-when="June 12, 1987" data-where="The Brandenburg Gate, on the western side of the Berlin Wall.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">05</span><div><span class="seglabel">Segment 05 · West Berlin · June 12, 1987</span><h2>Tear down this wall</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Eight months after Reykjavik, Reagan spoke in West Berlin to mark the city's 750th anniversary. He stood behind bulletproof glass with the Brandenburg Gate and the wall behind him. On the other side, East German police kept people well away from the wall so they could not hear.</p>
+    <p>His speechwriter, Peter Robinson, had written a line that alarmed the State Department and the National Security Council. Draft after draft, advisers tried to soften it or cut it, warning that it was needlessly provocative and could embarrass Gorbachev. Reagan read it and decided to keep it.</p>
+    <p>At the time the speech got modest attention. The wall was still standing, and most experts expected it to stand for years. The line became famous later, when the people of Berlin did what Reagan had asked Gorbachev to do.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/brandenburg-1987.webp" alt="The Brandenburg Gate seen across the wall, which carries a warning sign and graffiti reading Welcome Reagan 87." width="1100" height="741" loading="lazy"><figcaption><b>The Brandenburg Gate, June 1987</b>Someone had painted a welcome on the western face of the wall. Look closely at the sign in front of it.<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75855529</span></figcaption></figure>
+   </div>
+  </div>
+  <figure class="ph" style="max-width:760px"><video controls preload="none" playsinline poster="/storyhub/ush9/wall-comes-down/assets/berlin-still.webp" width="480" height="360"><source src="/storyhub/ush9/wall-comes-down/media/berlin-1987.mp4" type="video/mp4">Your browser cannot play this film. Read the passage below instead.</video><figcaption><b>Film · Remarks at the Brandenburg Gate, June 12, 1987 · 2 minutes 45 seconds</b>The build up and the famous line, which comes about a minute and a half in, then the crowd's answer.<span class="credit">U.S. Information Agency film, National Archives NAID 54682, excerpt from 32:30</span></figcaption></figure>
+  <div class="transcript"><b>From the speech</b>"General Secretary Gorbachev, if you seek peace, if you seek prosperity for the Soviet Union and Eastern Europe, if you seek liberalization: Come here to this gate! Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!"</div>
+  <figure class="ph" style="max-width:760px"><img src="/storyhub/ush9/wall-comes-down/assets/reagan-wall-1987.webp" alt="Reagan waves to the crowd from the platform at the Brandenburg Gate, with West German Chancellor Helmut Kohl at left and other officials beside him." width="1100" height="723" loading="lazy"><figcaption><b>June 12, 1987</b>Reagan waves to the crowd with Chancellor Helmut Kohl at left.<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75855525</span></figcaption></figure>
+  <div class="qbox"><h4>Report 04</h4>
+   <div class="q"><label for="q-berlin-1">Reagan's own advisers tried to cut "tear down this wall." Who was Reagan really talking to that day? Name at least two audiences and what he wanted each of them to hear.</label><textarea id="q-berlin-1" rows="6" data-q="Reagan's own advisers tried to cut 'tear down this wall.' Who was Reagan really talking to that day? Name at least two audiences and what he wanted each of them to hear."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="verify" data-who="Reagan and Gorbachev, American and Soviet weapons inspectors, and Soviet soldiers coming home from Afghanistan." data-what="The INF Treaty, the Moscow summit and Gorbachev's announcement at the United Nations that he would cut his army and let Eastern Europe choose." data-when="December 1987 to February 1989" data-where="The East Room of the White House, Red Square in Moscow, and the United Nations in New York.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">06</span><div><span class="seglabel">Segment 06 · Washington, Moscow, New York · 1987 to 1989</span><h2>Trust, but verify</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>On December 8, 1987, Reagan and Gorbachev signed the Intermediate-Range Nuclear Forces Treaty in the East Room of the White House. For the first time, the two sides agreed to destroy an entire kind of nuclear weapon: every land-based missile that could fly between about 300 and 3,400 miles. That meant the Soviet SS-20s aimed at Western Europe and the American Pershing II and cruise missiles aimed back.</p>
+    <p>What made it different from earlier treaties was inspection. Soviet officers would watch American missiles destroyed in Texas and Arizona, and American officers would watch Soviet missiles destroyed inside the Soviet Union. Reagan liked to quote a Russian proverb, <i>doveryai, no proveryai</i>: trust, but verify. At the signing he said it again. "You repeat that at every meeting," Gorbachev said, and the room laughed.</p>
+    <p>In May 1988 Reagan walked through Red Square in Moscow with Gorbachev. A reporter asked whether he still thought this was an evil empire. "No," Reagan answered. "I was talking about another time, another era." That December Gorbachev told the United Nations that he would cut the Soviet armed forces by 500,000 men, and that "freedom of choice is a universal principle and there should be no exceptions." In February 1989 the last Soviet soldiers left Afghanistan.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/inf-1987.webp" alt="Gorbachev and Reagan sit side by side at a long desk signing documents, with American and Soviet flags behind them." width="1100" height="731" loading="lazy"><figcaption><b>The East Room, December 8, 1987</b>Signing the INF Treaty.<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75855867</span></figcaption></figure>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/red-square-1988.webp" alt="Reagan and Gorbachev stand together in Red Square with the domes of St. Basil's Cathedral behind them." width="1100" height="1652" loading="lazy"><figcaption><b>Red Square, Moscow, May 31, 1988</b>"Another time, another era."<span class="credit">White House Photographic Office, Ronald Reagan Library, National Archives NAID 75856125</span></figcaption></figure>
+   </div>
+  </div>
+  <div class="strip" id="inf">
+   <div class="striphead"><span>Instrument 03</span><h3>The INF count</h3></div>
+   <p class="how">Each square is one missile covered by the treaty: 846 American in blue, 1,846 Soviet in red. Carry out the treaty and watch the inspectors' count.</p>
+   <canvas id="infCanvas" width="960" height="300" role="img" aria-label="A grid of 2,692 squares, 846 blue for American missiles and 1,846 red for Soviet missiles, which are crossed out as the treaty is carried out."></canvas>
+   <div class="keys"><button type="button" class="key" id="infGo" aria-pressed="false">Carry out the treaty</button><button type="button" class="key" id="infReset" aria-pressed="false">Reset</button></div>
+   <div class="infnums" aria-live="polite"><span>Date <b id="infDate">December 1987</b></span><span>Destroyed <b id="infDone">0</b> of 2,692</span><span>American <b id="infUS">0</b> of 846</span><span>Soviet <b id="infSU">0</b> of 1,846</span></div>
+   <p class="readout" id="infOut"></p>
+  </div>
+  <div class="qbox"><h4>Report 05</h4>
+   <div class="q"><label for="q-inf-1">The missiles destroyed under the INF Treaty were only a small part of the two arsenals in the warhead chart. Why did the treaty still matter so much? Explain "trust, but verify" in your answer.</label><textarea id="q-inf-1" rows="6" data-q="The missiles destroyed under the INF Treaty were only a small part of the two arsenals in the warhead chart. Why did the treaty still matter so much? Explain 'trust, but verify' in your answer."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="hamtramck" data-who="President George H. W. Bush, Polish American leaders, and the people of Hamtramck, Michigan." data-what="Bush's announcement of American support for Poland on the day Solidarity became legal again." data-when="April 17, 1989" data-where="Hamtramck, Michigan, a Polish American city surrounded by Detroit.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">07</span><div><span class="seglabel">Segment 07 · Hamtramck, Michigan · April 17, 1989</span><h2>A touch of Europe in America</h2></div></div>
+  <span class="mi">Michigan connection</span>
+  <div class="cols">
+   <div class="prose">
+    <p>Hamtramck is a small city completely surrounded by Detroit. For most of the twentieth century it was often called the most Polish city in America, built by immigrants who came to work at the Dodge Main plant and filled its streets with Polish churches, bakeries and newspapers. Its families followed every turn of the news from Poland.</p>
+    <p>In 1980 Polish shipyard workers had formed Solidarity, the first free trade union in the Soviet bloc. The Communist government outlawed it in 1981 and jailed its leaders. Now, in the spring of 1989, the government had given in. Round table talks ended on April 5 with an agreement to legalize Solidarity and hold partly free elections in June.</p>
+    <p>Twelve days later, President George H. W. Bush flew to Hamtramck to answer. Standing under a banner that read "Hamtramck, a touch of Europe in America," he told the crowd that Solidarity had been "formally restored" that very day, and he laid out four kinds of American help for a Poland that reformed: lower tariffs on Polish goods, new schedules for Poland's debts, insurance for American companies that invested there, and swaps of Polish debt for investment. It was his first big offer of American help to a changing Eastern Europe, and he chose to make it in Michigan.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/hamtramck-1989.webp" alt="President Bush speaks at a podium under a large banner reading Hamtramck, a touch of Europe in America, with a crowd waving small American flags." width="570" height="378" loading="lazy"><figcaption><b>Hamtramck, Michigan, April 17, 1989</b>One frame from the White House photographer's contact sheet of the visit.<span class="credit">White House Photo Office, George Bush Library, National Archives NAID 493197127 (roll P02184)</span></figcaption></figure>
+    <blockquote class="say blue">"The true source of tension is the imposed and unnatural division of Europe."<cite>George H. W. Bush, remarks to citizens in Hamtramck, Michigan, April 17, 1989</cite></blockquote>
+   </div>
+  </div>
+  <div class="qbox"><h4>Report 06</h4>
+   <div class="q"><label for="q-mi-1">Why would a president announce help for Poland in Hamtramck, Michigan, instead of at the White House? What did the choice tell Polish Americans, and what did it tell the Communist government in Warsaw?</label><textarea id="q-mi-1" rows="6" data-q="Why would a president announce help for Poland in Hamtramck, Michigan, instead of at the White House? What did the choice tell Polish Americans, and what did it tell the Communist government in Warsaw?"></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="autumn" data-who="Solidarity in Poland, reformers in Hungary, the crowds of Leipzig, Berlin, Prague, Sofia and Timișoara, and East German spokesman Günter Schabowski." data-what="The revolutions of 1989, in which one Communist government after another in Eastern Europe gave up power, and the opening of the Berlin Wall." data-when="February to December 1989" data-where="Poland, Hungary, East Germany, Bulgaria, Czechoslovakia and Romania.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">08</span><div><span class="seglabel">Segment 08 · Eastern Europe · 1989</span><h2>1989, the year it fell</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>For forty years, whenever people in Eastern Europe rose up, Soviet tanks came: East Germany in 1953, Hungary in 1956, Czechoslovakia in 1968. Brezhnev had said the Soviet Union had the right to step in wherever socialism was threatened. In 1989 the tanks did not come. A Soviet spokesman joked that Moscow now followed the "Sinatra Doctrine," after the song "My Way": each country could go its own way.</p>
+    <p>On the evening of November 9, an East German party official named Günter Schabowski held a long, dull press conference about new travel rules. He had not been told the rules were supposed to start the next day. When a reporter asked when they took effect, he shuffled his papers and said, "immediately, without delay." Within hours, thousands of East Berliners were at the checkpoints. The guards had no orders. Near midnight they opened the gates.</p>
+    <p>Berliners climbed onto the wall at the Brandenburg Gate and began to chip at it with hammers. In the days that followed, East Germans drove their small Trabant and Wartburg cars through Checkpoint Charlie while West Berliners cheered and handed them flowers.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/checkpoint-1989.webp" alt="A line of small East German cars drives past the Allied Checkpoint Charlie guard house in Berlin." width="1100" height="722" loading="lazy"><figcaption><b>Checkpoint Charlie, November 14, 1989</b>East Germans drive into West Berlin under the new travel rules.<span class="credit">Department of Defense, National Archives NAID 6460131</span></figcaption></figure>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/guards-1989.webp" alt="Two East German border guards on a concrete watch post at the Berlin Wall, one scattering food for birds." width="1100" height="1671" loading="lazy"><figcaption><b>Near Checkpoint Charlie, November 14, 1989</b>East German border guards feed the birds from their post on the wall. Five days earlier they had orders to stop anyone who tried to cross.<span class="credit">Department of Defense, National Archives NAID 6460200</span></figcaption></figure>
+   </div>
+  </div>
+  <div class="strip" id="dominoes">
+   <div class="striphead"><span>Instrument 04</span><h3>The year 1989, month by month</h3></div>
+   <p class="how">Press Play to run 1989, or press any dot. Each row turns when that country's Communist government gives up power. Watch for the one that turned in blood.</p>
+   <div class="keys"><button type="button" class="key" id="tlPlay" aria-pressed="false">Play 1989</button><button type="button" class="key" id="tlAll" aria-pressed="false">Show all</button></div>
+   <div class="months" aria-hidden="true"><span></span><div><span>Jan</span><span>Mar</span><span>May</span><span>Jul</span><span>Sep</span><span>Nov</span><span>Dec</span></div><span></span></div>
+   <div class="tl" id="tl"></div>
+   <div class="tldetail" id="tlOut" aria-live="polite"><b>1989</b>Choose a dot, or press Play.</div>
+  </div>
+  <div class="qbox"><h4>Report 07</h4>
+   <div class="q"><label for="q-1989-1">Use the timeline. Five of the six revolutions of 1989 ended without mass bloodshed. What made the difference: the crowds, the local Communist leaders, or Moscow's decision not to send tanks? Use at least two dates from the instrument.</label><textarea id="q-1989-1" rows="6" data-q="Use the timeline. Five of the six revolutions of 1989 ended without mass bloodshed. What made the difference: the crowds, the local Communist leaders, or Moscow's decision not to send tanks? Use at least two dates from the instrument."></textarea><small>About 120 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="malta" data-who="President George H. W. Bush, President Mikhail Gorbachev, Chancellor Helmut Kohl, and the people of both Germanys." data-what="The Malta summit and the reunification of Germany as a member of NATO." data-when="December 1989 to October 3, 1990" data-where="Aboard the Soviet cruise ship Maxim Gorky off Malta, and Berlin.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">09</span><div><span class="seglabel">Segment 09 · Malta and Berlin · 1989 to 1990</span><h2>Not dancing on the wall</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>George H. W. Bush had been Reagan's vice president, and he was more cautious than Reagan. When the wall opened, reporters asked why he did not seem more excited. He told congressional leaders he was not going to "dance on the wall." Bush knew that hardliners in Moscow were furious, and that gloating could push them to remove Gorbachev or send in troops.</p>
+    <p>In December 1989 Bush and Gorbachev met off the island of Malta, in a storm so rough that some meetings had to be canceled. They held their talks aboard a Soviet cruise ship. Gorbachev told Bush that the Soviet Union would not start a war, and both men talked as if the Cold War were ending.</p>
+    <p>The hardest question was Germany. Many Europeans, and many Soviets, feared a reunited Germany. West German Chancellor Helmut Kohl pushed hard and fast, and Bush backed him. In the summer of 1990 Gorbachev agreed that a united Germany could choose to stay in NATO. On October 3, 1990, East Germany ceased to exist, less than a year after the wall opened.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/malta-1989.webp" alt="Bush and Gorbachev sit at a long lunch table with their delegations aboard a ship, with a bowl of fruit and flowers in the middle." width="1100" height="745" loading="lazy"><figcaption><b>Aboard the Maxim Gorky, December 2, 1989</b>Bush and Gorbachev at lunch during the Malta summit.<span class="credit">White House Photo Office, George Bush Library, National Archives NAID 186405</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="last" data-who="Gorbachev, Boris Yeltsin of Russia, the leaders of the August coup, the leaders of Ukraine and Belarus, and President Bush." data-what="START I, the failed coup against Gorbachev, the independence of the Soviet republics and Gorbachev's resignation." data-when="July 31 to December 25, 1991" data-where="Moscow, Crimea, the Baltic states and Ukraine.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">10</span><div><span class="seglabel">Segment 10 · Moscow · 1991</span><h2>The last red flag</h2></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>On July 31, 1991, Bush and Gorbachev signed START I in the Kremlin, the first treaty to actually cut the number of long-range nuclear weapons. It capped each side at 6,000 counted warheads. It was the deal Reykjavik had pointed to five years earlier.</p>
+    <p>Three weeks later, on August 19, hardline Communists put Gorbachev under house arrest at his vacation home in Crimea and sent tanks into Moscow. Boris Yeltsin, the newly elected president of the Russian republic, climbed onto a tank outside the Russian parliament and called on people to resist. Crowds surrounded the building, and the army would not storm it. In three days the coup collapsed.</p>
+    <p>Gorbachev came back to Moscow, but power had moved to Yeltsin and to the republics. Lithuania, Latvia and Estonia had already declared independence. Ukraine voted for independence on December 1. A week later the leaders of Russia, Ukraine and Belarus announced that the Soviet Union no longer existed. On December 25, 1991, Gorbachev resigned on television, and that evening the red flag over the Kremlin came down. Fifteen countries took its place.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/start-1991.webp" alt="Bush and Gorbachev seated at a signing table in an ornate Kremlin hall, Gorbachev gesturing as he speaks." width="565" height="378" loading="lazy"><figcaption><b>The Kremlin, July 31, 1991</b>One frame from the White House photographer's contact sheet of the START signing in St. Vladimir's Hall.<span class="credit">White House Photo Office, George Bush Library, National Archives NAID 489433498 (roll P24017)</span></figcaption></figure>
+    <blockquote class="say">"We live in a new world. The Cold War has ended, the arms race has stopped."<cite>Mikhail Gorbachev, resignation address, December 25, 1991, in English translation</cite></blockquote>
+    <blockquote class="say blue">"The Soviet Union itself is no more. This is a victory for democracy and freedom."<cite>George H. W. Bush, address to the nation, December 25, 1991</cite></blockquote>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="dividend" data-who="The airmen, families and neighbors of Wurtsmith Air Force Base near Oscoda and K.I. Sawyer Air Force Base near Gwinn and Marquette." data-what="The peace dividend: the end of bomber alerts and the closing of Michigan's two Strategic Air Command bomber bases after the Cold War ended." data-when="September 1991 to September 1995" data-where="Oscoda on Lake Huron and Gwinn in Marquette County, Michigan.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">11</span><div><span class="seglabel">Segment 11 · Oscoda and Gwinn, Michigan · 1991 to 1995</span><h2>The peace dividend</h2></div></div>
+  <span class="mi">Michigan connection</span>
+  <div class="cols">
+   <div class="prose">
+    <p>For decades, two of the bases that would have fought a nuclear war with the Soviet Union were in Michigan. Wurtsmith Air Force Base, near Oscoda on Lake Huron, and K.I. Sawyer Air Force Base, near Gwinn in the Upper Peninsula, flew B-52 bombers for the Strategic Air Command. Their position in the far north put them on the short route over the Arctic to the Soviet Union. Crews stood alert around the clock, ready to take off within minutes.</p>
+    <p>On September 27, 1991, President Bush ordered the bombers taken off alert. With the Soviet threat gone, Congress looked for a "peace dividend," money saved on the military that could go to other things. A national commission chose bases to close. Wurtsmith was named in 1991 and closed on June 30, 1993. K.I. Sawyer was named in 1993; its last B-52s left early in 1995 and the base closed that September.</p>
+    <p>For towns built around the bases, peace came with a price. Thousands of airmen and their families moved away, and businesses and schools lost the people who filled them. In Gwinn, the school district laid off nearly a third of its teachers. The towns spent years turning runways and barracks into airports, factories and homes. More than 4,000 acres of Wurtsmith went to Oscoda Township, and today the site holds more than 1,300 jobs.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/wall-comes-down/assets/wurtsmith-alcm-1986.webp" alt="A rack of air-launched cruise missiles on a loading cart beneath the wing of a B-52 bomber on a concrete apron." width="1100" height="726" loading="lazy"><figcaption><b>Wurtsmith Air Force Base, Michigan, 1986</b>Cruise missiles on a pylon wait to be loaded under the wing of a 379th Bombardment Wing B-52.<span class="credit">Department of Defense, National Archives NAID 6413036</span></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Report 08</h4>
+   <div class="q"><label for="q-dividend-1">The end of the Cold War closed Wurtsmith and K.I. Sawyer. Was the peace dividend a win or a loss for northern Michigan? Argue one side, and admit one thing the other side gets right.</label><textarea id="q-dividend-1" rows="6" data-q="The end of the Cold War closed Wurtsmith and K.I. Sawyer. Was the peace dividend a win or a loss for northern Michigan? Argue one side, and admit one thing the other side gets right."></textarea><small>About 100 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="why" data-who="You, and the historians who still argue about it." data-what="Weighing the causes of the end of the Cold War." data-when="1979 to 1991" data-where="Washington, Moscow, Eastern Europe and the Soviet republics.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">12</span><div><span class="seglabel">Segment 12 · The verdict</span><h2>Who brought it down?</h2></div></div>
+  <div class="prose">
+   <p>Historians still argue about why the Cold War ended when it did and the way it did. Some give most of the credit to Reagan's pressure. Some say Gorbachev made the decisive choices. Some say the Soviet economy was already broken, and some say the people of Eastern Europe did it themselves. Most give some weight to all of these. Now it is your turn.</p>
+  </div>
+  <div class="strip" id="bricks">
+   <div class="striphead"><span>Instrument 05</span><h3>Build your wall of causes</h3></div>
+   <p class="how">You have 12 bricks. Put more bricks on the causes you think mattered most. When all 12 are placed, the instrument tells you which school of historians you sound like.</p>
+   <div class="causes" id="causes"></div>
+   <div class="mywall" id="mywall" aria-hidden="true"></div>
+   <p class="readout" id="brickOut" aria-live="polite">12 bricks left to place.</p>
+  </div>
+  <div class="qbox"><h4>Report 09 · Final</h4>
+   <div class="q"><label for="q-why-1">Who or what deserves the most credit for ending the Cold War? Name your top cause from the instrument and defend it with two pieces of evidence from this lesson. Then answer one argument from a historian who weighted it differently.</label><textarea id="q-why-1" rows="9" data-q="Who or what deserves the most credit for ending the Cold War? Name your top cause from the instrument and defend it with two pieces of evidence from this lesson. Then answer one argument from a historian who weighted it differently."></textarea><small>About 180 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="terms" data-who="Everyone you met in this lesson." data-what="Key terms, each tied to the segment where it appears." data-when="1961 to 1995" data-where="Berlin, Moscow, Washington and Michigan.">
+ <div class="wrap">
+  <div class="seghead"><span class="segno" aria-hidden="true">KT</span><div><span class="seglabel">Index</span><h2>Key terms</h2></div></div>
+  <ul class="terms">
+   <li><b>Détente</b>The easing of Cold War tension in the 1970s, with arms limits and trade. It ended after the invasion of Afghanistan. <a href="#freeze">Segment 02</a></li>
+   <li><b>Strategic Defense Initiative</b>Reagan's 1983 plan for a shield against Soviet missiles, nicknamed "Star Wars." It broke up the Reykjavik summit. <a href="#freeze">Segment 02</a></li>
+   <li><b>Glasnost</b>"Openness." Gorbachev's policy of letting Soviet citizens speak, publish and criticize. <a href="#gorbachev">Segment 03</a></li>
+   <li><b>Perestroika</b>"Restructuring." Gorbachev's attempt to fix the Soviet economy with limited markets. <a href="#gorbachev">Segment 03</a></li>
+   <li><b>INF Treaty</b>The 1987 treaty that destroyed every American and Soviet land-based missile with a range of about 300 to 3,400 miles, 2,692 in all. <a href="#verify">Segment 06</a></li>
+   <li><b>Trust, but verify</b>A Russian proverb Reagan used for arms control backed by inspections. <a href="#verify">Segment 06</a></li>
+   <li><b>Solidarity</b>Poland's independent trade union, formed in 1980, banned in 1981, legal again in April 1989. <a href="#hamtramck">Segment 07</a></li>
+   <li><b>Brezhnev Doctrine</b>The Soviet claim of a right to send troops wherever socialism was threatened, as in Czechoslovakia in 1968. <a href="#autumn">Segment 08</a></li>
+   <li><b>Velvet Revolution</b>Czechoslovakia's peaceful revolution of November and December 1989. <a href="#autumn">Segment 08</a></li>
+   <li><b>Reunification</b>The joining of East and West Germany into one country on October 3, 1990. <a href="#malta">Segment 09</a></li>
+   <li><b>START I</b>The 1991 treaty that cut long-range nuclear weapons, capping each side at 6,000 counted warheads. <a href="#last">Segment 10</a></li>
+   <li><b>Peace dividend</b>Money saved on the military after the Cold War, and the base closings that came with it. <a href="#dividend">Segment 11</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="seg" id="close" data-who="You." data-what="Turning in your nine reports." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="prose" style="max-width:46em">
+   <h2>Turn in your reports</h2>
+   <p style="margin-top:14px">Check that each of your nine reports answers the whole question and uses evidence from the segment it belongs to. Then turn in your work.</p>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Ronald Reagan: remarks at the annual convention of the National Association of Evangelicals, March 8, 1983; address to the nation on defense and national security, March 23, 1983; remarks on East-West relations at the Brandenburg Gate, June 12, 1987; remarks on signing the INF Treaty, December 8, 1987; Moscow summit remarks, May 31, 1988. Ronald Reagan Presidential Library. Reagan diary entry of October 10, 1983, in <i>The Reagan Diaries</i>, 2007.</li>
+   <li>Joint Soviet-United States statement on the summit meeting in Geneva, November 21, 1985.</li>
+   <li>Mikhail Gorbachev, address to the 43rd United Nations General Assembly, December 7, 1988; resignation address, December 25, 1991, English translations; "Turning Point at Chernobyl," Project Syndicate, April 2006.</li>
+   <li>George H. W. Bush, remarks to citizens in Hamtramck, Michigan, April 17, 1989; address to the nation on the Commonwealth of Independent States, December 25, 1991. The American Presidency Project and George H. W. Bush Presidential Library.</li>
+   <li>Hans M. Kristensen and Robert S. Norris, "Global nuclear weapons inventories, 1945 to 2013," Bulletin of the Atomic Scientists, 2013, and Federation of American Scientists estimates of nuclear warhead stockpiles as published by Our World in Data.</li>
+   <li>U.S. Department of State, Treaty between the United States and the Union of Soviet Socialist Republics on the elimination of their intermediate-range and shorter-range missiles, with its record of 2,692 missiles eliminated by June 1, 1991.</li>
+   <li>Office of Management and Budget, Historical Tables, national defense outlays, 1980 and 1985.</li>
+   <li>Berlin Wall Memorial (Stiftung Berliner Mauer), research on the victims of the wall.</li>
+   <li>Air Force Civil Engineer Center fact sheets on the former Wurtsmith Air Force Base (BRAC 1991) and the former K.I. Sawyer Air Force Base (BRAC 1993). Federal Reserve Bank of Minneapolis, fedgazette, 1994 and 1995, on the K.I. Sawyer closing.</li>
+   <li>National Security Archive briefing books on Reykjavik, Able Archer 83 and the Malta summit.</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>National Archives: White House Photographic Office (Ronald Reagan Library) for Orlando, Reykjavik, the Brandenburg Gate, the INF signing and Red Square; White House Photo Office (George Bush Library) for Hamtramck, Malta and the START signing; U.S. Information Agency for Berlin in 1961; Department of Defense for Checkpoint Charlie in 1989 and Wurtsmith Air Force Base.</li>
+   <li>Film of the Brandenburg Gate address, U.S. Information Agency, National Archives NAID 54682. Public domain.</li>
+   <li>Hamtramck and START pictures are single frames from White House contact sheets, cropped from the sheet.</li>
+  </ul>
+  <p>Michigan standard 8.1.3, the end of the Cold War. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+var NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- I02 arsenal chart */
+var YR=[1945,1950,1955,1960,1965,1967,1970,1975,1980,1985,1986,1987,1990,1991,1995,2000],
+ US=[2,299,2422,18638,31139,31255,26008,27519,24104,23368,23317,23575,21392,19008,10904,10577],
+ SU=[0,5,200,1627,6144,8400,11736,19235,30665,38582,40159,38107,32980,29154,18179,12188],
+ MARK={1949:'The Soviet Union tests its first atomic bomb.',1962:'The Cuban Missile Crisis.',1967:'The American stockpile reaches its peak.',1972:'Nixon and Brezhnev sign SALT I, the first limit on nuclear weapons. Détente.',1979:'The Soviet Union invades Afghanistan, and détente ends.',1983:'The "evil empire" speech, SDI, KAL 007, Able Archer and The Day After.',1985:'Gorbachev takes power and meets Reagan in Geneva.',1986:'The Soviet stockpile reaches its peak. Reykjavik.',1987:'The INF Treaty is signed.',1991:'START I is signed, and the Soviet Union ends.',1993:'START II is signed.'};
+function at(a,y){for(var i=0;i<YR.length-1;i++){if(y<=YR[i+1]){var f=(y-YR[i])/(YR[i+1]-YR[i]);return a[i]+(a[i+1]-a[i])*f}}return a[a.length-1]}
+var aL=58,aR=704,aT=14,aB=252,ax=function(y){return aL+(y-1945)/55*(aR-aL)},ay=function(v){return aB-v/45000*(aB-aT)};
+function drawArs(y){
+  var s=$('#arsChart');$$('g,line,path,text,circle,rect',s).forEach(function(n){n.remove()});
+  [0,10000,20000,30000,40000].forEach(function(v){el('line',{x1:aL,x2:aR,y1:ay(v),y2:ay(v),stroke:'#2f343b'},s);el('text',{x:aL-8,y:ay(v)+4,'text-anchor':'end','font-size':11,fill:'#9da2aa'},s,v?(v/1000)+'k':'0')});
+  for(var t=1945;t<=2000;t+=5){el('text',{x:ax(t),y:aB+18,'text-anchor':'middle','font-size':11,fill:'#9da2aa'},s,t%10===5&&window.innerWidth<560?'':t)}
+  el('rect',{x:ax(1979),y:aT,width:ax(1991)-ax(1979),height:aB-aT,fill:'#f2a33a',opacity:.08},s);
+  el('text',{x:ax(1979)+4,y:aT+12,'font-size':10,fill:'#f2a33a'},s,'this lesson');
+  [[US,'#8fb4ff'],[SU,'#ff7466']].forEach(function(p){
+    var d=YR.map(function(yy,i){return(i?'L':'M')+ax(yy).toFixed(1)+' '+ay(p[0][i]).toFixed(1)}).join(' ');
+    el('path',{d:d+' L'+ax(2000)+' '+aB+' L'+aL+' '+aB+' Z',fill:p[1],opacity:.08},s);
+    el('path',{d:d,fill:'none',stroke:p[1],'stroke-width':3,'stroke-linejoin':'round'},s);
+  });
+  el('line',{x1:ax(y),x2:ax(y),y1:aT,y2:aB,stroke:'#f5cf3b','stroke-width':2},s);
+  el('circle',{cx:ax(y),cy:ay(at(US,y)),r:5,fill:'#8fb4ff',stroke:'#15171b','stroke-width':2},s);
+  el('circle',{cx:ax(y),cy:ay(at(SU,y)),r:5,fill:'#ff7466',stroke:'#15171b','stroke-width':2},s);
+  var u=at(US,y),v=at(SU,y),exact=YR.indexOf(y)>=0,r=function(n){return exact?fmt(n):fmt(Math.round(n/100)*100)};
+  $('#arsOut').innerHTML='<b>'+y+'</b> United States about '+r(u)+' · Soviet Union about '+r(v)+' · together about '+r(u+v)+'.'+(MARK[y]?' '+MARK[y]:'');
+}
+var arsY=$('#arsYear');
+arsY.addEventListener('input',function(){var y=+arsY.value;$$('#arsKeys .key').forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-y')===y))});drawArs(y)});
+$$('#arsKeys .key').forEach(function(b){b.addEventListener('click',function(){press($('#arsKeys'),b);arsY.value=b.getAttribute('data-y');drawArs(+arsY.value)})});
+drawArs(1983);
+
+/* ---------------- I03 Reykjavik table */
+var TBL=[
+ ['Cut long-range nuclear weapons in half','Both sides','Agreed in principle on the first day.','Came true in part. START I, signed in Moscow on July 31, 1991, capped each side at 6,000 counted long-range warheads.',true],
+ ['Remove the medium-range missiles from Europe','Both sides','Agreed in principle: none in Europe, 100 warheads each elsewhere.','Came true and went further. The INF Treaty of December 1987 banned the whole class of missile everywhere.',true],
+ ['Eliminate all ballistic missiles in ten years','Reagan','Gorbachev answered with all strategic weapons. Reagan said it would be fine with him to get rid of all nuclear weapons.','Never happened. Both countries still have thousands of nuclear weapons.',false],
+ ['Keep SDI testing in the laboratory for ten years','Gorbachev','Gorbachev made this the condition for everything else. Reagan would not accept it, and the summit ended with nothing signed.','The deal broke here. But fourteen months later the INF Treaty was signed anyway, without any limit on SDI.',false,true]];
+var turned=0;
+TBL.forEach(function(c,i){
+  var b=document.createElement('button');b.type='button';b.className='card'+(c[5]?' breaker':'');b.setAttribute('aria-expanded','false');
+  b.innerHTML='<span class="front">'+c[0]+'</span><span class="who">Turn over</span><span class="back"><em>Put on the table by</em>'+c[1]+'<em>That weekend</em>'+c[2]+'<em class="'+(c[4]?'fate-yes':'fate-no')+'">What became of it</em>'+c[3]+'</span>';
+  b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));if(!open&&!b.getAttribute('data-seen')){b.setAttribute('data-seen','1');turned++}
+    $('.who',b).textContent=open?'Turn over':'Turned over';
+    $('#tableOut').textContent=turned+' of 4 turned over.'+(turned===4?' Two of the four offers came true within five years. The deal breaker was the card outlined in red.':'')});
+  $('#tableCards').appendChild(b);
+});
+
+/* ---------------- I04 INF count */
+var infC=$('#infCanvas'),ix=infC.getContext('2d'),INF_US=846,INF_SU=1846,INF_N=INF_US+INF_SU,infK=0,infRaf=0;
+var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function infDraw(k){
+  var W=infC.width,H=infC.height,cols=Math.floor(W/10),rows=Math.ceil(INF_N/cols);
+  if(infC.height!==rows*10+4){infC.height=rows*10+4;H=infC.height}
+  ix.fillStyle='#0f1114';ix.fillRect(0,0,W,H);
+  var dUS=Math.round(k*INF_US),dSU=Math.round(k*INF_SU);
+  for(var i=0;i<INF_N;i++){
+    var x=(i%cols)*10+2,y=Math.floor(i/cols)*10+2,us=i<INF_US,gone=us?(i<dUS):(i-INF_US<dSU);
+    ix.fillStyle=gone?(us?'#252c3a':'#3a2725'):(us?'#8fb4ff':'#ff7466');ix.fillRect(x,y,8,8);
+    if(gone){ix.strokeStyle='#5d636c';ix.lineWidth=1;ix.beginPath();ix.moveTo(x,y);ix.lineTo(x+8,y+8);ix.stroke()}
+  }
+  var m=Math.round(k*42),mo=(11+m)%12,yr=1987+Math.floor((11+m)/12);
+  $('#infDate').textContent=k>=1?'June 1, 1991':MONTHS[mo]+' '+yr;
+  $('#infDone').textContent=fmt(dUS+dSU);$('#infUS').textContent=fmt(dUS);$('#infSU').textContent=fmt(dSU);
+  $('#infOut').textContent=k>=1?'All 2,692 gone by the treaty deadline, with inspectors from the other side watching. The Soviet Union destroyed more than twice as many missiles as the United States, because it had built more of them.':'';
+}
+function infRun(){cancelAnimationFrame(infRaf);if(reduce){infK=1;infDraw(1);return}var t0=performance.now();(function f(t){infK=Math.min(1,(t-t0)/4800);infDraw(infK);if(infK<1)infRaf=requestAnimationFrame(f)})(t0)}
+$('#infGo').addEventListener('click',function(){press(infC.parentNode,this);infRun()});
+$('#infReset').addEventListener('click',function(){cancelAnimationFrame(infRaf);$('#infGo').setAttribute('aria-pressed','false');infK=0;infDraw(0)});
+infDraw(0);
+
+/* ---------------- I05 1989 timeline */
+var TL=[
+ ['Poland',[['02-06','Round Table talks begin between the Communist government and Solidarity.'],['04-05','The Round Table agreement legalizes Solidarity and calls for partly free elections.'],['04-17','A Warsaw court registers Solidarity again. The same day, President Bush speaks in Hamtramck, Michigan.'],['06-04','Solidarity sweeps the elections, winning every seat it was allowed to contest in the lower house and 99 of 100 in the new Senate after the runoff.'],['08-24','Tadeusz Mazowiecki of Solidarity becomes prime minister, the first non-Communist head of government in the Soviet bloc since the 1940s.',1]]],
+ ['Hungary',[['05-02','Hungarian border guards begin tearing down the electric fence along the border with Austria.'],['06-16','A huge crowd in Budapest attends the reburial of Imre Nagy, the leader of the 1956 revolution, executed in 1958.'],['08-19','During a "Pan-European Picnic" at the border, about 600 East Germans run through a gate into Austria.'],['09-11','Hungary opens its border to East Germans. Tens of thousands leave for the West.'],['10-23','Hungary declares itself a republic, no longer a "people\'s republic."',1]]],
+ ['East Germany',[['10-09','About 70,000 people march in Leipzig chanting "We are the people." The security forces hold their fire.'],['10-18','Erich Honecker, East Germany\'s leader since 1971, is forced out by his own party.'],['11-04','Hundreds of thousands rally for free speech and free elections in East Berlin.'],['11-09','Günter Schabowski says the new travel rules take effect "immediately, without delay." The wall opens before midnight.',1]]],
+ ['Bulgaria',[['11-10','Todor Zhivkov, in power since 1954, is pushed out by his own party the day after the wall opens.',1]]],
+ ['Czechoslovakia',[['11-17','Riot police beat students marching in Prague. The Velvet Revolution begins.'],['11-27','A two hour general strike spreads across the whole country.'],['12-10','President Gustáv Husák swears in a government without a Communist majority, then resigns.'],['12-29','Václav Havel, a playwright jailed by the regime, is elected president.',1]]],
+ ['Romania',[['12-17','Protests in Timișoara over the eviction of a pastor turn deadly when security forces fire on the crowds.',0,1],['12-22','A day after his speech in Bucharest is drowned out by a booing crowd, Nicolae Ceaușescu flees the capital by helicopter as the army changes sides.',1,1],['12-25','Ceaușescu and his wife Elena are executed after a short military trial. More than 1,000 people died in Romania\'s revolution, the only violent one of 1989.',0,1]]],
+ ['Soviet Union',[['02-15','The last Soviet soldiers leave Afghanistan.'],['10-25','Soviet spokesman Gennadi Gerasimov says the Brezhnev Doctrine has given way to the "Sinatra Doctrine": each country can do it its way.'],['12-02','Bush and Gorbachev meet at Malta.']]]];
+var DOY=function(md){var p=md.split('-'),d=new Date(Date.UTC(1989,+p[0]-1,+p[1]));return(d-Date.UTC(1989,0,1))/864e5},DAYS=364;
+var tlBox=$('#tl'),dots=[];
+TL.forEach(function(r,ri){
+  var row=document.createElement('div');row.className='tlrow';
+  row.innerHTML='<span class="nm">'+r[0]+'</span><div class="track"></div><span class="chip" id="chip'+ri+'">'+(ri===6?'Moscow':'Communist')+'</span>';
+  var tr=$('.track',row);
+  r[1].forEach(function(e){var b=document.createElement('button');b.type='button';b.className='dot'+(e[3]?' v':'');b.style.left=(DOY(e[0])/DAYS*100)+'%';
+    var d=new Date(Date.UTC(1989,+e[0].slice(0,2)-1,+e[0].slice(3)));var when=MONTHS[d.getUTCMonth()]+' '+d.getUTCDate()+', 1989';
+    b.setAttribute('aria-label',r[0]+', '+when);b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',function(){stopTl();showEv(b)});
+    b._e={row:ri,when:when,text:e[1],turn:e[2],v:!!e[3],doy:DOY(e[0]),name:r[0]};tr.appendChild(b);dots.push(b)});
+  tlBox.appendChild(row);
+});
+function spaceDots(){$$('.track',tlBox).forEach(function(tr){var w=tr.clientWidth||600,gap=27/w*100,ds=$$('.dot',tr),p=ds.map(function(d){return d._e.doy/DAYS*100});
+  for(var i=1;i<p.length;i++)p[i]=Math.max(p[i],p[i-1]+gap);
+  for(var j=p.length-1;j>=0;j--)p[j]=Math.min(p[j],j===p.length-1?100-gap/2:p[j+1]-gap);
+  ds.forEach(function(d,i){d.style.left=Math.max(gap/2,p[i])+'%'})})}
+spaceDots();addEventListener('resize',spaceDots);
+function turnRow(e){if(!e.turn)return;var c=$('#chip'+e.row);if(e.row===5){c.textContent='In blood';c.className='chip blood'}else{c.textContent='Free';c.className='chip free'}}
+function showEv(b){dots.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});b.classList.add('on');var e=b._e;
+  dots.forEach(function(x){if(x._e.row===e.row&&x._e.doy<=e.doy){x.classList.add('on');turnRow(x._e)}});
+  $('#tlOut').innerHTML='<b>'+e.name+' · '+e.when+'</b>'+e.text}
+var tlRaf=0;
+function stopTl(){cancelAnimationFrame(tlRaf);$('#tlPlay').setAttribute('aria-pressed','false')}
+function resetTl(){dots.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});TL.forEach(function(r,ri){var c=$('#chip'+ri);c.className='chip';c.textContent=ri===6?'Moscow':'Communist'})}
+function allTl(){stopTl();dots.forEach(function(x){x.classList.add('on');turnRow(x._e)});$('#tlOut').innerHTML='<b>December 31, 1989</b>Six Communist governments in Eastern Europe have given up power in one year. Five fell without mass bloodshed. In Romania more than 1,000 people died.'}
+$('#tlPlay').addEventListener('click',function(){
+  var btn=this;if(btn.getAttribute('aria-pressed')==='true'){stopTl();return}
+  if(reduce){allTl();return}
+  resetTl();btn.setAttribute('aria-pressed','true');var t0=performance.now(),last=-1,order=dots.slice().sort(function(a,b){return a._e.doy-b._e.doy});
+  (function f(t){var day=Math.min(DAYS,(t-t0)/15000*DAYS);
+    order.forEach(function(x){if(x._e.doy<=day&&!x.classList.contains('on')){x.classList.add('on');turnRow(x._e);last=x}});
+    if(last&&last._e)$('#tlOut').innerHTML='<b>'+last._e.name+' · '+last._e.when+'</b>'+last._e.text;
+    if(day<DAYS)tlRaf=requestAnimationFrame(f);else{btn.setAttribute('aria-pressed','false')}})(t0);
+});
+$('#tlAll').addEventListener('click',allTl);
+
+/* ---------------- I06 bricks */
+var CAUSES=[
+ ['pressure','American pressure','Reagan\'s military buildup, SDI and the "evil empire" speech raised a price the Soviets could not pay.','#8fb4ff','Historians who stress American pressure argue that the Soviet Union could not keep up with Reagan\'s spending and SDI, and gave up the contest.'],
+ ['gorby','Gorbachev\'s choices','Glasnost, perestroika and, above all, his refusal to send tanks into Eastern Europe in 1989.','#ff7466','Historians who stress Gorbachev argue that a different Soviet leader could have held the empire together by force for years, as Brezhnev did in 1968.'],
+ ['economy','A broken economy','Shortages, falling oil prices after 1986 and the cost of Afghanistan left the Soviet system broke.','#c9a66b','Historians who stress the economy argue that the Soviet system was failing on its own, and that any leader would have had to retreat.'],
+ ['people','People power','Solidarity, Hungarian reformers and the crowds of Leipzig, Prague and Berlin who would not go home.','#ff8fb8','Historians who stress people power argue that ordinary Eastern Europeans brought down their own governments, and that Washington and Moscow mostly reacted.'],
+ ['talks','Diplomacy','Geneva, Reykjavik, the INF Treaty and the trust built between Reagan, Bush and Gorbachev.','#6fd6a0','Historians who stress diplomacy argue that the trust built at the summits let both sides take risks that were unthinkable in 1983.'],
+ ['nations','Nations inside the USSR','Lithuanians, Ukrainians and others who wanted their own countries, and Yeltsin\'s Russia.','#f2a33a','Historians who stress nationalism argue that the Soviet Union was an empire of nations, and it broke apart along those lines once people could speak freely.']];
+var BR={},LEFT=12;CAUSES.forEach(function(c){BR[c[0]]=0});
+CAUSES.forEach(function(c){
+  var d=document.createElement('div');d.className='cause';
+  d.innerHTML='<div><h4 style="color:'+c[3]+'">'+c[1]+'</h4><p>'+c[2]+'</p></div><div class="stepper"><button type="button" aria-label="Take a brick from '+c[1]+'">−</button><output aria-live="off">0</output><button type="button" aria-label="Add a brick to '+c[1]+'">+</button></div>';
+  var bs=$$('button',d),out=$('output',d);
+  bs[0].addEventListener('click',function(){if(BR[c[0]]>0){BR[c[0]]--;LEFT++;out.textContent=BR[c[0]];drawBricks()}});
+  bs[1].addEventListener('click',function(){if(LEFT>0){BR[c[0]]++;LEFT--;out.textContent=BR[c[0]];drawBricks()}});
+  $('#causes').appendChild(d);
+});
+function drawBricks(){
+  var w=$('#mywall');w.innerHTML='';CAUSES.forEach(function(c){for(var i=0;i<BR[c[0]];i++){var b=document.createElement('i');b.style.background=c[3];w.appendChild(b)}});
+  for(var j=0;j<LEFT;j++)w.appendChild(document.createElement('i'));
+  if(LEFT>0){$('#brickOut').textContent=LEFT+' brick'+(LEFT===1?'':'s')+' left to place.';return}
+  var max=Math.max.apply(null,CAUSES.map(function(c){return BR[c[0]]})),top=CAUSES.filter(function(c){return BR[c[0]]===max});
+  $('#brickOut').innerHTML=top.length>2?'<b>No single cause</b> You spread the credit widely. Many historians agree: the Cold War ended because several pressures hit at once.':'<b>'+top.map(function(c){return c[1]}).join(' and ')+'</b> '+top.map(function(c){return c[4]}).join(' ');
+}
+drawBricks();
+
+/* ---------------- I01 the wall, drawn through HTML in canvas */
+/* ---------------------------------------------------------------- HTML-in-canvas core
+   Puts one real HTML element inside a <canvas>, draws it into a WebGL texture every time
+   the browser repaints it, and runs this hub's own fragment shader over it.
+   Returns null (and leaves the page untouched) where the browser cannot do it.
+   opts: el, fs (fragment shader body using uT, uRes, uTime, uPtr), label, uniforms(gl,u), busy(), onPtr(x,y,on) */
+function HIC(opts){
+  try{
+    var cp=HTMLCanvasElement.prototype,GP=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+    if(/[#&](flat|fallback)\b/.test(location.hash))return null;
+    if(!GP||!('requestPaint' in cp||'onpaint' in cp)||!('texElementSubImage2D' in GP||'texElementImage2D' in GP))return null;
+  }catch(e){return null}
+  var el=opts.el,home=el.parentNode,next=el.nextSibling;
+  var c=document.createElement('canvas');
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');
+  c.className='hic';c.setAttribute('aria-label',opts.label||'');
+  var gl=c.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false,preserveDrawingBuffer:false});
+  if(!gl)return null;
+  var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;out vec4 o;uniform sampler2D uT;uniform vec2 uRes;uniform float uTime;uniform vec3 uPtr;\n'+opts.fs;
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}catch(e){console.warn('[hic]',e);return null}
+  var U={};['uT','uRes','uTime','uPtr'].forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  (opts.names||[]).forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  var vao=gl.createVertexArray();
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var api={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=[0,0],ready=false,dirty=true,t0=performance.now(),ptr=[0,0,0],visible=true,dead=false;
+  function layout(){
+    var w=Math.max(1,(home.clientWidth||c.parentNode.clientWidth));
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight);
+    W=w;H=h;dpr=Math.min(2,window.devicePixelRatio||1);
+    c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);
+    dirty=true;geom();kick();
+  }
+  function geom(){try{if(typeof c.updateElementGeometry==='function')c.updateElementGeometry(el,{canvasTransform:new DOMMatrix()})}catch(e){}}
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size=[w,h]}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      if(api.sub){
+        var done=false;
+        if(api.cfg!==false){var tw=Math.round(W*dpr),th=Math.round(H*dpr);alloc(tw,th);
+          try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el,{width:tw,height:th});done=true;if(api.cfg===null){api.cfg=gl.getError()===gl.NO_ERROR;done=api.cfg}}
+          catch(e){if(e instanceof TypeError)api.cfg=false;else throw e}}
+        if(!done){var s=c.getElementImageDefaultSize(el);alloc(Math.max(1,Math.round(s.width)),Math.max(1,Math.round(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el)}
+      }else{
+        if(api.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,el)}catch(e){if(e instanceof TypeError)api.sig=6;else throw e}}
+        if(api.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,el);
+        size=[-1,-1];
+      }
+      ready=true;dirty=false;
+    }catch(e){api.err=String(e)}
+  }
+  function draw(){
+    if(dirty)upload();
+    gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    if(!ready)return;
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uTime,(performance.now()-t0)/1000);gl.uniform3f(U.uPtr,ptr[0],ptr[1],ptr[2]);
+    if(opts.uniforms)opts.uniforms(gl,U,W,H);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  function kick(){if(!dead&&visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(ev){
+    api.paints++;
+    if(!ev.changedElements||ev.changedElements.length||!ready)dirty=true;
+    geom();draw();
+    if(opts.busy&&opts.busy())kick();
+  });
+  function pos(e){var r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+  c.addEventListener('pointermove',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],1);kick()});
+  c.addEventListener('pointerdown',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],2);kick()});
+  c.addEventListener('pointerleave',function(){ptr[2]=0;if(opts.onPtr)opts.onPtr(ptr[0],ptr[1],0);kick()});
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!api.paints||!ready)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)arm();kick()}).observe(c);else arm();
+  if('ResizeObserver' in window)new ResizeObserver(function(){if(Math.abs(el.offsetHeight-H)>1||Math.abs(home.clientWidth-W)>1)layout()}).observe(home);
+  addEventListener('resize',layout);
+  function undo(why){
+    if(dead)return;dead=true;console.info('[hic] plain version:',why,api.err||'');
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(opts.onFallback)opts.onFallback();
+  }
+  layout();
+  return{kick:kick,dirty:function(){dirty=true;kick()},api:api,canvas:c,undo:undo,live:function(){return!dead}};
+}
+
+var PRESS=[
+ ['Dec 1979','The Soviet army invades Afghanistan. The war will last more than nine years and kill about 15,000 Soviet soldiers.'],
+ ['Aug 1980','Shipyard workers in Gdańsk, Poland, win the right to form Solidarity, the first free trade union in the Soviet bloc.'],
+ ['1981 to 1986','Reagan\'s military buildup and his Strategic Defense Initiative raise the price of the arms race.'],
+ ['Mar 1985','Mikhail Gorbachev, 54, takes power in Moscow after three old leaders die in less than three years.'],
+ ['1986','World oil prices collapse, and with them the money the Soviet Union earns by selling oil abroad.'],
+ ['Apr 1986','Reactor 4 at Chernobyl explodes. The cover-up that follows makes glasnost, openness, a necessity.'],
+ ['Dec 1987','Reagan and Gorbachev sign the INF Treaty, the first to destroy an entire class of nuclear weapons.'],
+ ['Dec 1988','At the United Nations, Gorbachev announces 500,000 troops will come home and says freedom of choice allows "no exceptions."'],
+ ['Sep 1989','Hungary opens its border with Austria, and East Germans pour through to the West.'],
+ ['Oct 1989','Seventy thousand people march in Leipzig, and the police do not shoot.'],
+ ['Nov 9, 1989','A party spokesman tells reporters East Germans may cross "immediately, without delay." The crowds go to the gates, and the gates open.']];
+var AIM=[[.5,.56],[.34,.44],[.66,.6],[.44,.74],[.6,.34],[.26,.68],[.74,.4],[.38,.28],[.62,.8],[.2,.42],[.5,.54]];
+var breach=$('#breach'),wallface=$('#wallface'),behind=$('#behind'),hits=[],struck=0,lastHit=-9,live=null,ptex=null,ptexReady=false;
+function strikeAt(x,y){
+  var n=struck;
+  if(n<PRESS.length){
+    var li=document.createElement('li');if(n===PRESS.length-1)li.className='final';
+    li.innerHTML='<b>'+PRESS[n][0]+'</b><span>'+PRESS[n][1]+'</span>';$('#pressures').appendChild(li);
+    struck++;
+    $('#strikeCount').textContent=struck+' of '+PRESS.length+' pressures'+(struck===PRESS.length?'. The wall is open.':'');
+  }
+  if(live){
+    var t=(performance.now()-live.t0)/1000,big=(n===PRESS.length-1);
+    hits.push([x,y,t,big?4.2:1.6]);if(hits.length>12)hits.shift();
+    lastHit=performance.now();live.hic.kick();
+  }else{
+    breach.style.setProperty('--hole',Math.min(76,struck/PRESS.length*76)+'%');
+    if(!reduce){breach.classList.remove('jolt');void breach.offsetWidth;breach.classList.add('jolt')}
+  }
+}
+function aimStrike(){var a=AIM[Math.min(struck,AIM.length-1)],r=breach.getBoundingClientRect();
+  if(struck>=PRESS.length)a=[.15+Math.random()*.7,.15+Math.random()*.7];
+  strikeAt(a[0]*r.width,a[1]*r.height)}
+$('#strike').addEventListener('click',aimStrike);
+$('#rebuild').addEventListener('click',function(){hits=[];struck=0;$('#pressures').innerHTML='';$('#strikeCount').textContent='0 of '+PRESS.length+' pressures';breach.style.setProperty('--hole','0%');if(live)live.hic.kick()});
+
+var WALL_FS=[
+'uniform sampler2D uPhoto;uniform vec2 uPhotoRes;uniform vec4 uHit[12];uniform int uN;uniform float uCell;uniform float uReduce;uniform float uShake;uniform float uHasPhoto;',
+'float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}',
+'vec2 h2(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}',
+'vec2 dmg(vec2 s){float d=0.0,tb=-1.0;for(int i=0;i<12;i++){if(i>=uN)break;vec4 h=uHit[i];if(h.z>uTime)continue;float R=uCell*(1.15+0.42*h.w);vec2 q=s-h.xy;float b=d;d+=h.w*exp(-dot(q,q)/(R*R));if(b<1.0&&d>=1.0)tb=h.z;}return vec2(d,tb);}',
+'vec2 cover(vec2 uv){float ca=uRes.x/uRes.y,pa=uPhotoRes.x/max(uPhotoRes.y,1.0);vec2 s=vec2(1.0);if(ca>pa)s.y=pa/ca;else s.x=ca/pa;return (uv-0.5)*s+0.5;}',
+'void main(){',
+' vec2 px=vUv*uRes+vec2(sin(uTime*97.0),cos(uTime*83.0))*uShake;',
+' vec2 g=floor(px/uCell);float F1=1e9,F2=1e9;vec2 s1=vec2(0.0),s2=vec2(0.0);',
+' for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 c=g+vec2(float(i),float(j));vec2 s=(c+0.12+0.76*h2(c))*uCell;float d=distance(px,s);if(d<F1){F2=F1;s2=s1;F1=d;s1=s;}else if(d<F2){F2=d;s2=s;}}',
+' float edge=abs(dot(px-(s1+s2)*0.5,normalize(s2-s1)));',
+' vec2 D1=dmg(s1),D2=dmg(s2);',
+' vec3 photo=uHasPhoto>0.5?texture(uPhoto,cover(px/uRes)).rgb:vec3(0.08);',
+' vec4 t=texture(uT,px/uRes);vec3 col=t.rgb+(1.0-t.a)*vec3(0.78);',
+' bool broken=D1.x>=1.0;',
+' if(broken){',
+'  float tb=uReduce>0.5?9.0:max(0.0,uTime-D1.y);',
+'  vec3 base=photo*0.96;',
+'  if(D2.x<1.0){float jag=(h1(floor(px/3.0))-0.5)*7.0;float rim=smoothstep(11.0,3.0,edge+jag);vec3 conc=vec3(0.46,0.45,0.42)*(0.75+0.5*h1(floor(px/2.0)));base=mix(base*(1.0-0.45*smoothstep(30.0,0.0,edge)),conc,rim);}',
+'  col=base;',
+'  float alive=1.0-smoothstep(0.2,0.8,tb);',
+'  if(alive>0.0){float fall=700.0*tb*tb;float sc=1.0+0.4*tb;vec2 q=s1+(px-s1-vec2(0.0,fall))/sc;',
+'   if(distance(q,s1)<=distance(q,s2)+0.5){vec4 tc=texture(uT,q/uRes);vec3 cc=(tc.rgb+(1.0-tc.a)*vec3(0.78))*(0.9-0.35*tb);col=mix(col,cc,alive);}}',
+' }else{',
+'  float cr=smoothstep(0.16,0.85,D1.x);',
+'  float line=smoothstep(1.7,0.2,edge+(h1(floor(px/2.0))-0.5)*0.9);',
+'  col=mix(col,vec3(0.07),line*cr*0.9);',
+'  col*=1.0-0.12*cr*h1(s1);',
+'  for(int i=0;i<12;i++){if(i>=uN)break;vec4 h=uHit[i];if(h.z>uTime)continue;vec2 q=px-h.xy;float r=length(q);',
+'   float L=uCell*(1.0+0.55*h.w)*min(1.0,(uTime-h.z)*8.0+uReduce*9.0);if(r>L||r<1.5)continue;',
+'   float n=7.0;float ang=atan(q.y,q.x)+(h1(vec2(floor(r/8.0),float(i)))-0.5)*0.16;float k=ang/6.2831853*n+h1(h.xy)*n;float f=fract(k);',
+'   float dp=r*sin(min(f,1.0-f)*6.2831853/n);float w=mix(1.7,0.35,r/L);col=mix(col,vec3(0.06),smoothstep(w,0.0,dp)*(1.0-r/L)*0.95);}',
+' }',
+' if(uReduce<0.5){for(int i=0;i<12;i++){if(i>=uN)break;vec4 h=uHit[i];float tt=uTime-h.z;if(tt<0.0||tt>1.3)continue;',
+'  for(int k=0;k<14;k++){vec2 rnd=h2(vec2(float(k)*1.7,float(i)+h.x*0.013));vec2 v=vec2((rnd.x-0.5)*560.0,-rnd.y*420.0-40.0);vec2 p=h.xy+v*tt+vec2(0.0,760.0*tt*tt);',
+'   float sz=1.2+3.0*h1(rnd);float m=smoothstep(sz+1.0,sz-0.6,distance(px,p))*(1.0-tt/1.3);col=mix(col,vec3(0.74,0.72,0.68),m);}',
+'  float fr=smoothstep(9.0,0.0,abs(distance(px,h.xy)-tt*900.0))*(1.0-smoothstep(0.0,0.2,tt));col+=vec3(1.0,0.82,0.5)*fr*0.55;}}',
+' if(uPtr.z>0.5){float d=distance(px,uPtr.xy);float ring=smoothstep(1.6,0.0,abs(d-17.0));vec2 a=abs(px-uPtr.xy);',
+'  float cx=(a.x<0.9&&a.y>7.0&&a.y<27.0)||(a.y<0.9&&a.x>7.0&&a.x<27.0)?1.0:0.0;col=mix(col,vec3(0.95,0.64,0.23),max(ring,cx)*0.95);}',
+' o=vec4(col,1.0);',
+'}'].join('\n');
+
+function bindPhoto(gl){
+  if(!ptex){ptex=gl.createTexture();gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,ptex);
+    [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(function(p){gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR)});
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)}
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,ptex);
+  if(!ptexReady&&behind.complete&&behind.naturalWidth){try{gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,behind);ptexReady=true}catch(e){console.warn('[hic] photo',e)}}
+  gl.activeTexture(gl.TEXTURE0);
+}
+var t0=performance.now();
+var hic=HIC({el:wallface,fs:WALL_FS,names:['uPhoto','uPhotoRes','uHit','uN','uCell','uReduce','uShake','uHasPhoto'],label:'The Berlin Wall, painted with this lesson\'s title. Strike it to break it open.',
+  uniforms:function(gl,U,W,H){
+    bindPhoto(gl);
+    gl.uniform1i(U.uPhoto,1);gl.uniform2f(U.uPhotoRes,behind.naturalWidth||1100,behind.naturalHeight||727);gl.uniform1f(U.uHasPhoto,ptexReady?1:0);
+    var a=new Float32Array(48),now=(performance.now()-t0)/1000;hits.forEach(function(h,i){a[i*4]=h[0];a[i*4+1]=h[1];a[i*4+2]=h[2];a[i*4+3]=h[3]});
+    gl.uniform4fv(U.uHit,a);gl.uniform1i(U.uN,hits.length);
+    gl.uniform1f(U.uCell,Math.max(46,Math.min(92,W/13)));gl.uniform1f(U.uReduce,reduce?1:0);
+    gl.uniform1f(U.uShake,reduce?0:5*Math.exp(-(performance.now()-lastHit)/60));
+  },
+  busy:function(){return performance.now()-lastHit<1500||!ptexReady},
+  onPtr:function(x,y,on){if(on===2)strikeAt(x,y)},
+  onFallback:function(){live=null;breach.classList.add('fallback')}
+});
+if(hic){
+  /* the core's clock starts when HIC() runs; keep ours in step with uTime */
+  live={hic:hic,t0:t0};
+  if(!behind.complete)behind.addEventListener('load',function(){hic.kick()});
+  $('#hicNote').textContent='Click or tap the wall to strike it, or use the button. Each strike adds one of the pressures that cracked the Cold War. Eleven of them break it open.';
+}else{
+  breach.classList.add('fallback');
+  wallface.addEventListener('click',aimStrike);
+}
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
