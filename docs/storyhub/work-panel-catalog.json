@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 113,
+  "catalogueCount": 114,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -564,6 +564,11 @@
     },
     {
       "hub": "ush9-lone-superpower.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-two-societies.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }

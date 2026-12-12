@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-TWOSOCIETIES",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "questions",
+      "type": "spark-cause-sort",
+      "teaches": "The difference between the spark that sets off a crisis and the causes that built up to it",
+      "studentAction": "Sorts eight facts from Newark and Detroit as a spark or a cause",
+      "feedback": "Each card explains the answer, and a tally ends by noting three sparks and five older causes",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Typed cards on the instrument panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "questions",
+      "type": "html-in-canvas-title-card",
+      "teaches": "That the page is about two cities at night and a federal report's most famous sentence",
+      "studentAction": "Reads the title and moves the pointer through it",
+      "feedback": "The live HTML heading is redrawn with heat shimmer, drifting smoke, rising embers and a glow behind the rooftops; the pointer brightens what it passes",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a still title card with the same text. Reduced motion holds the smoke and embers still",
+      "identityFit": "The hub's opening image: a city skyline with fire behind it",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "wall",
+      "type": "html-in-canvas-3d-wall",
+      "teaches": "Five ways the color line was drawn in Detroit between 1939 and the 1960s",
+      "studentAction": "Chooses a year to walk to and points a flashlight at the wall",
+      "feedback": "Five slabs of live HTML text stand as one concrete wall in 3D under a street lamp; the camera walks to the chosen slab and the pointer becomes a flashlight on the concrete",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as five stacked slabs in order. Reduced motion moves the camera at once",
+      "identityFit": "The Eight Mile wall itself, used as the timeline",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "cities",
+      "type": "predict-the-ranking",
+      "teaches": "Which grievances residents ranked highest, and that police practices came first",
+      "studentAction": "Picks three of twelve grievances, then shows the commission's ranking",
+      "feedback": "Every grievance is tagged with its level, the first level is highlighted, and a readout counts matches and names what came first",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Keys on the instrument panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "week",
+      "type": "html-in-canvas-night-maps",
+      "teaches": "That both cities moved through the same five steps, and where each step happened",
+      "studentAction": "Steps through five moments; moves the pointer as a searchlight",
+      "feedback": "Two live SVG maps are redrawn at night: the spark pulses, orange marks burn, flicker and smoke as the disorder spreads, then go to ash; day cards and dates change with each step",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as two flat maps with the same marks, legends and day cards. Reduced motion shows the fires without flicker or smoke movement",
+      "identityFit": "Night maps lit by fire and a searchlight",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "week",
+      "type": "html-in-canvas-teletype",
+      "teaches": "How the week sounded as it was reported, one bulletin at a time",
+      "studentAction": "Changes the step and reads the bulletin",
+      "feedback": "A strip of live HTML is drawn as teletype paper curling over a roller; on each step the paper feeds and the bulletin types itself line by line",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a flat paper strip with the same bulletins. Reduced motion shows the finished bulletin at once",
+      "identityFit": "Teletype paper, the medium that carried the first reports",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "checked",
+      "type": "html-in-canvas-light-table",
+      "teaches": "That four first reports were corrected by the commission's investigation",
+      "studentAction": "Slides a lamp under any of four rows, or lights the whole table with a button",
+      "feedback": "The first reports are drawn dim on top; under the lamp the paper turns bright and the finding for that row shows through. A button lights every row for keyboard users",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML with the first reports and the findings as two sheets, one after the other. Reduced motion switches rows without sliding",
+      "identityFit": "Two sheets of paper on a light table",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "checked",
+      "type": "html-in-canvas-lights",
+      "teaches": "Who died, and that police and Guard gunfire caused most of the Detroit deaths",
+      "studentAction": "Chooses among three ways to count sixty-nine lights",
+      "feedback": "Sixty-nine live HTML dots glow and flicker; they recolor by race or by whose gunfire, with a text key giving every count",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as flat colored dots with the same text key. Reduced motion stops the flicker",
+      "identityFit": "One street light for each person",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "report",
+      "type": "three-choices",
+      "teaches": "The three policy choices the commission laid out and which it recommended",
+      "studentAction": "Picks one of three choices",
+      "feedback": "A readout gives the commission's forecast for that choice",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Three paper tabs",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "after",
+      "type": "html-in-canvas-3d-skyline",
+      "teaches": "That both cities were shrinking before 1967 and shrank faster after, and that Newark has grown again",
+      "studentAction": "Chooses a census year and moves the pointer to walk around the towers",
+      "feedback": "Sixteen census counts stand as towers in 3D with their live HTML labels on the faces; tower height is population, lit windows show the share of the 1950 count, the chosen year is outlined and a readout compares the two cities",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a grid of sixteen labeled counts with the same readout. Reduced motion holds the camera still",
+      "identityFit": "A night skyline whose windows go dark",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "word",
+      "type": "word-chooser",
+      "teaches": "That riot, rebellion, uprising and civil disorder each carry an argument",
+      "studentAction": "Tries four words on the same headline",
+      "feedback": "The headline changes and a readout says who used the word and what it claims",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "A newspaper headline on typing paper",
+      "status": "implemented"
+    }
+  ]
+}

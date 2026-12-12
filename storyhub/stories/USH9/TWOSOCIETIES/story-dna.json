@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-TWOSOCIETIES",
+  "title": "two societies",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a commission case file read at night: plain, exact, unhurried, with the city still glowing outside the window"
+    ],
+    "paletteIntent": "night blue for the page, sodium street-lamp amber for headings and controls, ember orange only where something is burning, and cream typing paper for documents, exhibits and the student's own writing",
+    "typographyIntent": "a tall industrial condensed face for headings and a stencil cut of it for the wall, typewriter type for documents, labels and bulletins, a book serif for the reading and a plain sans for controls",
+    "textureLanguage": [
+      "poured concrete with form-board lines",
+      "typing paper and teletype paper with fibers and punched edges",
+      "street-lamp light pools and flashlight spots",
+      "smoke, embers and heat shimmer",
+      "lit and unlit windows"
+    ],
+    "shapeLanguage": "numbered exhibit plates clipped to the page, paper memos with an amber top edge, dark instrument panels, and maps and towers drawn as plain blocks of light on dark",
+    "motionGrammar": [
+      "heat, smoke and embers rise",
+      "a camera walks along a wall",
+      "fires flare and die to ash step by step",
+      "paper feeds over a roller and types",
+      "a lamp slides under a sheet of paper",
+      "windows go dark as a city empties"
+    ],
+    "interactionSignature": [
+      "walk a wall with a flashlight",
+      "step two cities through the same five moments",
+      "slide a lamp under a first report to read the finding",
+      "count sixty-nine lights three ways",
+      "walk around a skyline of census counts",
+      "try four words on one headline"
+    ],
+    "densityRhythm": "Nine numbered parts that follow the president's three questions out of order: the assignment, why (two parts), what happened (two parts), what can be done, consequences, the word, and the student's finding. Each part has a reading block, exhibits, one or two instruments and a written question, with Michigan boxes in parts 02, 04 and 06.",
+    "archivalBehavior": "Every photograph is a numbered exhibit with its collection credited and its Library of Congress record linked. Federal documents are quoted exactly. Anything drawn or written for the lesson, the maps, the wire and the diagrams, is labeled as such, and the page explains why it shows no photographs of the fires.",
+    "endingLanguage": "The student takes the twelfth chair on the commission and writes a finding that compares causes and consequences in the two cities and names what should have been done first."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The grey concrete and summer sky of John Vachon's 1941 wall photographs, the black-and-white of the U.S. News photographs, and the glow of a 1967 television screen in the photograph of Johnson's address",
+    "edgeTreatment": "Photographs sit on cream mats with a typed amber exhibit tag; documents are cream sheets with an amber rule; instruments are dark panels with an amber top edge",
+    "controlLanguage": "Outlined keys that fill amber when chosen, typed paper cards with ink buttons for sorting, and concrete slabs, paper rows and towers that respond to the pointer",
+    "spacingLanguage": "Each part opens with an amber number block, a typed label naming which of the three questions it answers, and its dates, like the tabs of a case file",
+    "transitionLanguage": "Natural scrolling. Seven elements are live HTML redrawn through HTML in canvas: a title card with heat, smoke and embers; five slabs of text standing as one concrete wall in 3D; two night maps whose marks burn, smoke and go to ash; a teletype strip that feeds over a roller; a light table where a lamp shows the finding under each first report; sixty-nine glowing lights; and a 3D skyline of census counts. Each stays plain HTML where HTML in canvas is missing."
+  }
+}
