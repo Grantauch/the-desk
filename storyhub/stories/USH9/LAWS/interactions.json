@@ -89,6 +89,50 @@
       "staticFallback": "Decorative and hidden from screen readers; plain card without HTML in canvas",
       "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
       "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "coverup",
+      "type": "html-in-canvas-case-folder",
+      "teaches": "That the public record and the secret record drifted apart during the cover-up and closed only when the tapes came out",
+      "studentAction": "Moves the month slider",
+      "feedback": "The two pages of an open case folder pull apart at the spine as the gap widens and lie flat again in August 1974",
+      "staticFallback": "Without HTML in canvas the two records are plain side by side cards and the red gap bar still shows the distance; reduced motion moves without easing",
+      "identityFit": "Paper evidence from the case, bent and lit in 3D on the same graphite and paper desk as the sketch artist's pads",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "massacre",
+      "type": "html-in-canvas-magnetic-tape",
+      "teaches": "Where the 18 and a half minute gap sits on the June 20, 1972 tape",
+      "studentAction": "Drags the playhead along the tape",
+      "feedback": "The tape is drawn as a ribbon of brown oxide running off around two reels; a highlight follows the playhead and the erased stretch buzzes under it",
+      "staticFallback": "Without HTML in canvas the flat strip shows the pale gap and the red playhead; reduced motion holds the buzz still",
+      "identityFit": "Paper evidence from the case, bent and lit in 3D on the same graphite and paper desk as the sketch artist's pads",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "resign",
+      "type": "html-in-canvas-folded-letter",
+      "teaches": "That a resignation is legally a one sentence letter to the Secretary of State, effective when received",
+      "studentAction": "Scrolls the letter up the page",
+      "feedback": "The letter opens from its three folds and Kissinger's 11:35 AM appears once it lies flat",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the letter is already open with the time written in",
+      "identityFit": "Paper evidence from the case, bent and lit in 3D on the same graphite and paper desk as the sketch artist's pads",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "pardon",
+      "type": "html-in-canvas-signed-proclamation",
+      "teaches": "The operative words of Proclamation 4311 and the scope of a full, free and absolute pardon",
+      "studentAction": "Scrolls the proclamation into view and moves the pointer across it",
+      "feedback": "Ford's signature is written in as the page arrives and the wet ink catches the light",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the proclamation shows signed on plain paper",
+      "identityFit": "Paper evidence from the case, bent and lit in 3D on the same graphite and paper desk as the sketch artist's pads",
+      "status": "implemented"
     }
   ]
 }
