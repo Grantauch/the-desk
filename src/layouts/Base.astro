@@ -11,9 +11,11 @@ interface Props {
   description?: string;
   wide?: boolean;
   atlas?: boolean;
+  /** Course showcase pages: full width main and a dark site frame. */
+  stage?: 'history' | 'classified' | 'scoreboard';
 }
 
-const { title, description = 'the desk — home base for us history, hidden history, and beyond the scoreboard.', wide = false, atlas = false } = Astro.props;
+const { title, description = 'the desk — home base for us history, hidden history, and beyond the scoreboard.', wide = false, atlas = false, stage } = Astro.props;
 const fullTitle = title ? `${title} · the desk` : 'the desk';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Limit analytics to reviewed public landing pages. Everything else defaults off.
@@ -86,10 +88,10 @@ const ogImage = new URL(isLearningHub ? '/og-learning-hubs.png' : (ogMap[Astro.u
       }
     </script>
   </head>
-  <body class="min-h-screen flex flex-col" data-atlas-home={atlas || undefined}>
+  <body class="min-h-screen flex flex-col" data-atlas-home={atlas || undefined} data-course-stage={stage}>
     <a href="#main" class="skip-link">skip to content</a>
     <Nav wide={wide} />
-    <main id="main" class:list={['flex-1 w-full mx-auto px-5 py-8 sm:py-10', wide ? 'max-w-6xl' : 'max-w-4xl']}>
+    <main id="main" class:list={stage ? ['flex-1 w-full'] : ['flex-1 w-full mx-auto px-5 py-8 sm:py-10', wide ? 'max-w-6xl' : 'max-w-4xl']}>
       <slot />
     </main>
     <Footer wide={wide} />

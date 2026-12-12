@@ -1,11 +1,9 @@
 ---
-// beyond-the-scoreboard.astro — edit the data below; the layout comes from CoursePage.
-// Mark exactly one unit `current: true` to feature it in the "right now" box.
-import CoursePage from '../components/CoursePage.astro';
-import QuickTake from '../components/QuickTake.astro';
+// beyond-the-scoreboard.astro — edit the data below; the layout comes from CourseStage.
+// The current unit comes from src/data/classroom-state.ts. StoryHubs reach their unit through src/data/courseShelves.ts.
+import CourseStage from '../components/CourseStage.astro';
 import TodayCard from '../components/TodayCard.astro';
 import DailyCard from '../components/DailyCard.astro';
-import DailyDesk from '../components/DailyDesk.astro';
 import siteContent from '../data/site-content.json';
 
 // ---- argue this: one bellringer a day ----
@@ -225,32 +223,18 @@ const resources = [
 
 ---
 
-<CoursePage
+<CourseStage
   title="beyond the scoreboard"
   libraryCourse="Beyond the Scoreboard"
   theme="scoreboard"
-  identityLabel="film room // history in play"
+  identityLabel="film room · history in play"
   tagline={siteContent.courses.beyondTheScoreboard.tagline}
   intro={siteContent.courses.beyondTheScoreboard.intro}
   units={units}
   resources={resources}
 >
-  <QuickTake
-    slot="hook"
-    id="scoreboard-opening-take"
-    eyebrow="make the call before the replay."
-    question="What moves American sports history fastest?"
-    options={[
-      { label: 'the athletes', response: 'Talent gets attention. Protest and star power can turn that attention into pressure.' },
-      { label: 'money + media', response: 'Follow the rights fees, sponsors, and cameras. They explain more of the modern game than most box scores do.' },
-      { label: 'law + rules', response: 'A few lines in a law or rulebook can redraw the entire field. Title IX’s 37-word opening prohibition is one example.' },
-    ]}
-  />
-
-  <DailyDesk note="history, but with a scoreboard.">
-    <TodayCard label="this day in sports" events={sportsEvents} featured />
-    <DailyCard label="the stat that tells a story" entries={stats} />
-    <DailyCard label="the rulebook remembers" entries={rules} />
-    <DailyCard label="argue this" entries={argueThis} />
-  </DailyDesk>
-</CoursePage>
+  <TodayCard slot="today" label="this day in sports" events={sportsEvents} featured />
+  <DailyCard slot="today" label="the stat that tells a story" entries={stats} />
+  <DailyCard slot="today" label="the rulebook remembers" entries={rules} />
+  <DailyCard slot="today" label="argue this" entries={argueThis} />
+</CourseStage>

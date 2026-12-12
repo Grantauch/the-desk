@@ -1,10 +1,8 @@
 ---
-// hidden-history.astro — edit the data below; the layout comes from CoursePage.
-// Mark exactly one unit `current: true` to feature it in the "right now" box.
-import CoursePage from '../components/CoursePage.astro';
-import QuickTake from '../components/QuickTake.astro';
+// hidden-history.astro — edit the data below; the layout comes from CourseStage.
+// The current unit comes from src/data/classroom-state.ts. StoryHubs reach their unit through src/data/courseShelves.ts.
+import CourseStage from '../components/CourseStage.astro';
 import DailyCard from '../components/DailyCard.astro';
-import DailyDesk from '../components/DailyDesk.astro';
 import siteContent from '../data/site-content.json';
 
 // ---- argue this: one bellringer a day ----
@@ -206,32 +204,18 @@ const resources = [
 
 ---
 
-<CoursePage
+<CourseStage
   title="hidden history"
   libraryCourse="Hidden History"
   theme="classified"
-  identityLabel="evidence desk // clearance required"
+  identityLabel="evidence desk · clearance required"
   tagline={siteContent.courses.hiddenHistory.tagline}
   intro={siteContent.courses.hiddenHistory.intro}
   units={units}
   resources={resources}
 >
-  <QuickTake
-    slot="hook"
-    id="hidden-history-opening-take"
-    eyebrow="make the first call. then test it."
-    question="A secret file contradicts the official story. What earns your belief first?"
-    options={[
-      { label: 'the document', response: 'Start with provenance: who made it, when, for whom, and whether the document is authentic. Real paper can still contain bad information.' },
-      { label: 'a witness', response: 'A witness gives detail and perspective—not automatic truth. Check timing, incentives, memory, and independent corroboration.' },
-      { label: 'the pattern', response: 'Patterns can reveal a system or expose our own pattern-hungry brains. Name what evidence would prove your pattern wrong before you trust it.' },
-    ]}
-  />
-
-  <DailyDesk note="a claim, a file, and one way your brain may be messing with you.">
-    <DailyCard label="verdict of the day" entries={verdicts} featured />
-    <DailyCard label="declassified file of the day" entries={files} />
-    <DailyCard label="trick of the week" entries={tricks} />
-    <DailyCard label="argue this" entries={argueThis} />
-  </DailyDesk>
-</CoursePage>
+  <DailyCard slot="today" label="verdict of the day" entries={verdicts} featured />
+  <DailyCard slot="today" label="declassified file of the day" entries={files} />
+  <DailyCard slot="today" label="trick of the week" entries={tricks} />
+  <DailyCard slot="today" label="argue this" entries={argueThis} />
+</CourseStage>
