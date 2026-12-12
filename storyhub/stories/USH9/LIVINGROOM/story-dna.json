@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LIVINGROOM",
+  "title": "the living room war",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a family room at suppertime in 1968: the war glowing on a walnut console set while the family argues about it"
+    ],
+    "paletteIntent": "dark walnut and brown shag for the room, a cool phosphor blue for everything on the screen, harvest orange for chyrons and markers, olive and mustard from the period's appliances, and cream file cards for what officials wrote in private",
+    "typographyIntent": "a geometric sans like 1960s network graphics for headings and the screen, a space age monospace for slugs, chyrons and data, and a warm book serif for the narrative",
+    "textureLanguage": [
+      "horizontal scanlines",
+      "walnut grain on the cabinet",
+      "cream file cards stamped private",
+      "cream print borders on photographs like a family album"
+    ],
+    "shapeLanguage": "the rounded rectangle of a picture tube, pill shaped dial keys, round capsules for the lottery",
+    "motionGrammar": [
+      "warm up: the set's picture expands from a bright line when it scrolls into view and collapses when it leaves",
+      "static: snow and rolling between channels",
+      "broadcast: the hero set cycles through bulletins"
+    ],
+    "interactionSignature": [
+      "drag through the years",
+      "guess what they said in private",
+      "find your birthday capsule",
+      "change the channel",
+      "name the value",
+      "count the votes"
+    ],
+    "densityRhythm": "Ten numbered segments, each a reading block with a primary quotation, most with an instrument and a note to the newsroom, then an index of terms and a sign off judgment.",
+    "archivalBehavior": "Every quotation carries its speaker, place and date. Photographs credit collection and catalog number. Uncertain quotations are labeled as such.",
+    "endingLanguage": "The student picks two Americans who disagreed, names their values and judges which one events proved more right."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The blue gray of a black and white picture tube, the walnut of 1960s console sets, and the harvest orange and olive of period living rooms",
+    "edgeTreatment": "Rounded tube corners and a vignette on screens, cream print borders slightly tilted on photographs, thin rules around each segment slug",
+    "controlLanguage": "Pill shaped dial keys that light phosphor blue when chosen, orange range sliders and selects",
+    "spacingLanguage": "Each section is a numbered broadcast segment with a slug naming place and date",
+    "transitionLanguage": "Television transitions: warm up, static and channel changes drawn with HTML in canvas, with ordinary scrolling between segments"
+  }
+}

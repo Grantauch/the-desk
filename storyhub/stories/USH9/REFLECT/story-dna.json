@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-REFLECT",
+  "title": "the reflecting pool",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a memorial at dusk: carved inscriptions, original printings and quiet water, where each American promise is read against the one before it"
+    ],
+    "paletteIntent": "Lincoln Memorial marble whites and stone greys, granite for rules, the dusk gold of the 1963 afternoon in the hero sky, Reflecting Pool teal for the water and every chosen control, and gilt for words that answer one another",
+    "typographyIntent": "a carved Roman capital face for headings and inscriptions, a Garamond for the original documents, a book serif for the narrative, and a plain sans for controls and credits",
+    "textureLanguage": [
+      "veined marble with letters cut into it and a lit lower edge",
+      "original printings shown as flat scans on marble plates",
+      "still teal water with glints"
+    ],
+    "shapeLanguage": "numbered stones in Roman numerals, tall rectangular tablets, a granite ledge at the waterline, square keys and plain chips",
+    "motionGrammar": [
+      "the pool moves slowly under every carved inscription",
+      "a ripple spreads from under the words a student presses",
+      "gilt words light up across the four tablets when an idea is chosen"
+    ],
+    "interactionSignature": [
+      "drop a stone in the pool under a carved line",
+      "track the ten demands by year",
+      "match King's borrowed words to their sources",
+      "light one idea across four documents on the echo wall",
+      "check who could vote in four years"
+    ],
+    "densityRhythm": "Nine stones, each a reading block with a primary document carved or scanned, most with an instrument and an inscription question, then terms and a closing comparison.",
+    "archivalBehavior": "Every exact quotation names its document and date. Every picture credits its collection and catalog number. King's words are paraphrased and the page says why.",
+    "endingLanguage": "The student writes an inscription of their own: how King's ideals match each older document and what he asked for that none of them did."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The Lincoln Memorial's Colorado Yule marble and Indiana limestone, the gilded lettering style of carved inscriptions, the teal of the Reflecting Pool in the 1963 aerial photographs and the late afternoon light of August 28",
+    "edgeTreatment": "Thin granite rules over every stone slug, white plates with a soft drop shadow for scans and photographs, and a granite ledge where marble meets the water",
+    "controlLanguage": "Square white keys with granite borders that turn pool teal when chosen, and carved capital idea buttons on the echo wall that turn gilt",
+    "spacingLanguage": "Each section is a numbered stone with a Roman numeral, a short name and a date, like the panels of a memorial",
+    "transitionLanguage": "Natural scrolling. The hero inscription and the echo wall are live HTML carved into marble and reflected in moving water through HTML in canvas; every other change is driven by the instruments."
+  }
+}

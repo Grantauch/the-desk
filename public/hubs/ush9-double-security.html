@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Double Security | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on federalism from 1791 to 1877: how a changing political society changed what the states and the national government were responsible for, from the Tenth Amendment and McCulloch to nullification, the Crosswhite rescue in Marshall, Michigan, the Soo lock, the Civil War government and the Fourteenth Amendment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#eeece0;--paper2:#e2dfcd;--note:#f6f4ea;--ink:#1c221f;--ink2:#38403b;--soft:#5f665f;--rule:#b8b7a2;
+  --green:#2c5a43;--green2:#1f4331;--brown:#8e3a24;--brown2:#6e2a18;--gold:#9a7a2a;--right:#2c5a43;--wrong:#8e3a24;
+  --disp:'Cinzel',Georgia,serif;--body:'Old Standard TT',Georgia,serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.08rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  repeating-radial-gradient(circle at 0 0,rgba(44,90,67,.035) 0 1px,transparent 1px 9px),
+  repeating-radial-gradient(circle at 100% 100%,rgba(142,58,36,.03) 0 1px,transparent 1px 11px)}
+main{position:relative;z-index:2}
+a{color:var(--green2)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* notes: every document is printed like a bank note */
+.note{position:relative;background:var(--note);color:var(--ink);border:2px solid var(--green2);padding:clamp(20px,3vw,34px) clamp(20px,3.4vw,40px);outline:1px solid var(--green2);outline-offset:-9px;
+  background-image:repeating-linear-gradient(115deg,rgba(44,90,67,.05) 0 1px,transparent 1px 7px),repeating-linear-gradient(65deg,rgba(44,90,67,.04) 0 1px,transparent 1px 9px)}
+.note .serial{position:absolute;top:16px;right:22px;font:500 .72rem/1 var(--mono);letter-spacing:.12em;color:var(--brown)}
+.note .head{display:block;font:700 .78rem/1.3 var(--disp);letter-spacing:.18em;color:var(--green2);text-transform:uppercase;margin:0 0 12px;padding-right:110px}
+.note .words{display:block;font:italic 400 clamp(1.08rem,1.7vw,1.3rem)/1.55 var(--body);margin:0}
+.note .by{display:block;font:500 .74rem/1.4 var(--mono);letter-spacing:.06em;color:var(--soft);margin-top:14px}
+.note.big{text-align:center;padding:clamp(28px,4vw,50px)}
+.note.big .head{padding:0;margin-bottom:18px}
+.note.big .words{font-size:clamp(1.2rem,2.1vw,1.55rem)}
+canvas.engrave{display:block;width:100%;touch-action:pan-y}
+canvas.tugcv{display:block;width:100%;touch-action:pan-y}
+
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:center;padding:7vh 0 6vh}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center}
+.kick{font:500 .78rem/1.4 var(--mono);letter-spacing:.14em;color:var(--soft);text-transform:uppercase;margin-bottom:16px}
+h1{font:700 clamp(2.8rem,7vw,5.6rem)/.98 var(--disp);margin:0 0 22px;letter-spacing:.02em}
+h1 span{display:block;color:var(--green)}
+.lede{font-size:clamp(1.1rem,1.5vw,1.24rem);max-width:33em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.toc a{font:500 .78rem/1 var(--mono);letter-spacing:.08em;color:var(--ink);text-decoration:none;border:1px solid var(--green2);padding:9px 11px;background:var(--note)}
+.toc a:hover{background:var(--green2);color:var(--note)}
+
+/* sections */
+section.sheet{padding:clamp(60px,9vh,110px) 0 clamp(40px,6vh,70px);position:relative;border-top:1px solid var(--rule)}
+section.sheet::before{content:"";position:absolute;left:0;right:0;top:5px;border-top:1px solid var(--rule)}
+.slug{display:flex;flex-wrap:wrap;gap:4px 18px;font:500 .76rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:20px}
+.slug .no{background:var(--green2);color:var(--note);padding:3px 9px}
+h2{font:700 clamp(2rem,4.6vw,3.4rem)/1.05 var(--disp);margin:0 0 22px;letter-spacing:.01em}
+h3{font:700 1.2rem/1.2 var(--disp);margin:0 0 10px;color:var(--green2);letter-spacing:.04em}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,54px);align-items:start}
+.prose{max-width:40em}
+.pull{font:italic 400 1.18rem/1.55 var(--body);border-left:4px double var(--green);padding:4px 0 4px 18px;margin:22px 0}
+.pull small{display:block;font:500 .74rem/1.4 var(--mono);font-style:normal;letter-spacing:.06em;color:var(--soft);margin-top:6px}
+.mi{background:var(--note);border:1px solid var(--brown);border-left:8px solid var(--brown);padding:16px 20px;margin:22px 0}
+.mi b.tag{display:block;font:700 .76rem/1 var(--disp);letter-spacing:.2em;color:var(--brown);margin-bottom:8px}
+figure.plate{margin:0 0 20px;background:var(--note);padding:10px;border:1px solid var(--green2);outline:1px solid var(--rule);outline-offset:3px}
+figure.plate img{display:block;width:100%;height:auto;filter:sepia(.18) saturate(.85)}
+figure.plate figcaption{font:400 .84rem/1.45 var(--body);color:var(--ink2);padding:10px 2px 0}
+figure.plate figcaption b{font:700 .8rem/1.2 var(--disp);letter-spacing:.06em}
+
+/* instruments */
+.inst{background:var(--note);border:2px solid var(--green2);padding:clamp(16px,2.6vw,28px);margin:30px 0 0;position:relative}
+.inst::before{content:"";position:absolute;inset:6px;border:1px dashed var(--rule);pointer-events:none}
+.inst h4{margin:0 0 4px;font:700 1rem/1.2 var(--disp);color:var(--green2);letter-spacing:.08em;text-transform:uppercase}
+.inst .how{font:400 .98rem/1.5 var(--body);color:var(--ink2);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;position:relative}
+.key{font:500 .84rem/1 var(--mono);letter-spacing:.04em;background:var(--paper);color:var(--ink);border:1px solid var(--green2);padding:10px 13px;cursor:pointer;border-radius:2px}
+.key:hover{background:var(--paper2)}
+.key[aria-pressed=true]{background:var(--green2);color:var(--note)}
+.readout{font:400 1rem/1.55 var(--body);background:var(--paper);border-left:5px solid var(--green);padding:12px 16px;margin-top:14px;min-height:3em;position:relative}
+.readout b{color:var(--brown2)}
+
+/* sorting cards */
+.sort{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.card{border:1px solid var(--rule);background:var(--paper);padding:12px}
+.card p{font:700 .98rem/1.35 var(--body);margin:0 0 10px}
+.card .keys{margin:0;gap:6px}
+.card .key{font-size:.74rem;padding:7px 9px}
+.card .ans{display:none;font:400 .88rem/1.45 var(--body);border-top:1px dashed var(--rule);margin-top:10px;padding-top:8px;color:var(--ink2)}
+.card.done .ans{display:block}
+.card.right{box-shadow:inset 5px 0 0 var(--right)}.card.wrong{box-shadow:inset 5px 0 0 var(--wrong)}
+
+/* who said it */
+.quotes{display:grid;gap:10px}
+.quote{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:10px 16px;align-items:center}
+.quote q{font:italic 400 1.02rem/1.45 var(--body)}
+.quote .keys{margin:0;gap:6px}
+.quote .key{font-size:.72rem;padding:7px 8px}
+.quote .ans{grid-column:1/-1;display:none;font:400 .88rem/1.45 var(--body);color:var(--ink2)}
+.quote.done .ans{display:block}
+.quote.right{box-shadow:inset 5px 0 0 var(--right)}.quote.wrong{box-shadow:inset 5px 0 0 var(--wrong)}
+
+/* flip */
+.flip{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side{border:1px solid var(--rule);background:var(--paper);padding:14px 16px}
+.side h5{margin:0 0 6px;font:700 .8rem/1.2 var(--disp);letter-spacing:.14em;text-transform:uppercase}
+.side.st h5{color:var(--brown)}.side.na h5{color:var(--green)}
+.side b{display:block;font:700 1.15rem/1.25 var(--body);margin-bottom:6px}
+.side p{margin:0;font-size:.96rem;line-height:1.5}
+
+/* the tug */
+.tugwrap{position:relative}
+.tugsheet{background:var(--note);border:2px solid var(--green2);outline:1px solid var(--green2);outline-offset:-9px;padding:18px clamp(14px,2.4vw,28px) 22px}
+.tughead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;min-height:76px;border-bottom:1px solid var(--rule);margin-bottom:8px;padding:0 70px}
+.tughead .lab{font:700 .84rem/1.2 var(--disp);letter-spacing:.18em;text-transform:uppercase}
+.tughead .lab.s{color:var(--brown);text-align:left}.tughead .lab.n{color:var(--green);text-align:right}
+.tughead b{font:700 clamp(1.8rem,4vw,2.6rem)/1 var(--disp);color:var(--ink);text-align:center}
+.trow{padding:10px 0 12px;border-bottom:1px dotted var(--rule);text-align:center}
+.trow .rname{display:block;font:700 .82rem/1.2 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.lane{position:relative;height:34px;margin:4px 0 2px}
+.lane::before{content:"";position:absolute;left:4%;right:4%;top:50%;border-top:1px solid var(--rule)}
+.lane::after{content:"";position:absolute;left:50%;top:6px;bottom:6px;border-left:1px dashed var(--rule)}
+.coin{position:absolute;top:2px;width:30px;height:30px;margin-left:-15px;border-radius:50%;border:2px solid currentColor;background:var(--note);display:grid;place-items:center;font:700 .7rem/1 var(--disp);transition:left .7s cubic-bezier(.3,1.5,.5,1),color .4s;z-index:1}
+.coin.s{color:var(--brown)}.coin.b{color:var(--gold)}.coin.n{color:var(--green)}
+.trow .rnote{display:block;font:400 .9rem/1.35 var(--body);color:var(--ink2);min-height:1.35em}
+.beam{display:none;height:10px;background:var(--paper2);border:1px solid var(--green2);margin:10px 0 0;position:relative}
+.beam i{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;background:var(--ink);transition:left .7s}
+.no-hic .beam{display:block}
+
+/* questions */
+.qbox{background:var(--note);border:2px solid var(--green2);padding:clamp(18px,3vw,30px);margin:34px 0 0;position:relative}
+.qbox::after{content:"";position:absolute;right:16px;top:16px;width:34px;height:34px;border-radius:50%;border:2px solid var(--brown);opacity:.55;background:repeating-radial-gradient(circle,transparent 0 3px,rgba(142,58,36,.35) 3px 4px)}
+.qbox h4{font:700 .9rem/1 var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--green2);margin:0 0 14px}
+.qbox .q label{display:block;font:700 1rem/1.45 var(--body);margin-bottom:8px;padding-right:44px}
+.qbox .q textarea{width:100%;font:400 1rem/1.55 var(--body);padding:12px;border:1px solid var(--green2);background:#fffef8;color:var(--ink);resize:vertical;min-height:7.5em}
+.qbox .q small{display:block;font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;color:var(--soft);margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--note);border:1px solid var(--green2);border-top:6px double var(--green2);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:700 1rem/1.2 var(--disp);letter-spacing:.06em;margin-bottom:6px}
+.term i{display:block;font:500 .72rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+
+footer{padding:60px 0 120px;border-top:1px solid var(--rule);margin-top:40px;font-size:.92rem;color:var(--ink2)}
+footer h3{font:500 .8rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(238,236,224,.97) 60%,rgba(238,236,224,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:500 .78rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--note);color:var(--ink);border:1px solid var(--green2);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--green2);color:var(--note)}
+.castnow{font:500 .76rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34%;order:-1;margin-right:auto;padding-left:210px}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--note);color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--body);border:2px solid var(--green2);box-shadow:0 10px 30px rgba(28,34,31,.25)}
+.castpanel b{display:block;font:700 .78rem/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:var(--brown);margin-bottom:8px}
+
+@media (max-width:900px){
+  .hero .wrap,.two,.flip{grid-template-columns:1fr}
+  .quote{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .tughead{padding:0 58px;gap:4px}
+  .tughead .lab{font-size:.62rem;letter-spacing:.1em}
+  .note .head{padding-right:0;margin-top:14px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#few">Skip to the first note</a>
+<main>
+
+<header class="hero" id="top" data-who="The states, the national government, and the people who pushed each of them to do more or less." data-what="How a changing political society changed what each government was responsible for." data-when="1791 to 1877" data-where="From the first Congress to Lansing, Sault Ste. Marie and the Reconstruction South" data-title="Double security">
+ <div class="wrap">
+  <div>
+   <div class="kick">U.S. History 9 · Foundations · Michigan F1.3</div>
+   <h1>Double <span>security</span></h1>
+   <p class="lede">The Constitution split power between two governments, the states and the nation, and promised each would guard the people against the other. It never said exactly where the line between them ran. For the next 86 years, Americans fought over it in courtrooms, legislatures, newspapers and finally on battlefields.</p>
+   <p class="lede">Follow the line from 1791 to 1877. Watch who wanted it moved, and why they kept switching sides.</p>
+   <nav class="toc" aria-label="Notes in this lesson">
+    <a href="#few">1791</a><a href="#resist">1798</a><a href="#tax">1819</a><a href="#build">Michigan builds</a><a href="#nullify">1832</a><a href="#north">Marshall, Mich.</a><a href="#war">1861</a><a href="#shall">1868</a><a href="#tug">The tug</a>
+   </nav>
+  </div>
+  <div>
+   <div class="note big" id="heroNote" data-engrave>
+    <span class="serial">No. 51 · 1788</span>
+    <span class="head">James Madison · The Federalist No. 51</span>
+    <span class="words">In the compound republic of America, the power surrendered by the people is first divided between two distinct governments ... Hence a double security arises to the rights of the people. The different governments will control each other, at the same time that each will be controlled by itself.</span>
+    <span class="by">Published in New York, February 1788</span>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="sheet" id="few" data-who="James Madison, the first Congress, and the governments of thirteen, then fourteen, states." data-what="The Tenth Amendment and what each government actually did in 1791." data-when="1788 to 1791" data-where="New York, Philadelphia and the state capitals" data-title="Few and defined">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 01</span><span>1791</span><span>The Bill of Rights</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Few and defined</h2>
+    <p>Opponents of the Constitution feared the new national government would swallow the states. Madison promised it would not. The national government would handle war, treaties, trade, money and the mail. Almost everything else in daily life, from schools and roads to crime, marriage, property and who could vote, would stay with the states.</p>
+    <p>When the Bill of Rights was ratified on December 15, 1791, its last amendment wrote that promise down.</p>
+    <div class="note" data-engrave>
+     <span class="serial">No. X · 1791</span>
+     <span class="head">The Tenth Amendment</span>
+     <span class="words">The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.</span>
+    </div>
+   </div>
+   <div>
+    <blockquote class="pull">The powers delegated by the proposed Constitution to the federal government are few and defined. Those which are to remain in the State governments are numerous and indefinite.<small>James Madison, The Federalist No. 45, January 1788</small></blockquote>
+    <p>The Bill of Rights itself limited only the national government. "Congress shall make no law" said nothing about what a state could do. Each state had its own constitution and its own list of rights, and in 1833 the Supreme Court confirmed in Barron v. Baltimore that the federal Bill of Rights did not apply to the states.</p>
+   </div>
+  </div>
+  <div class="inst" id="sortInst">
+   <h4>Instrument 01 · Whose job in 1791?</h4>
+   <p class="how">For each task, choose the government that handled it in 1791.</p>
+   <div class="sort" id="sort"></div>
+   <div class="readout" id="sortRead" aria-live="polite">Ten tasks. Choose State or Nation for each.</div>
+  </div>
+  <div class="qbox"><h4>Note on 01</h4>
+   <div class="q"><label for="q-few-1">Madison said the national government's powers were "few and defined" and the states' were "numerous and indefinite." Using the instrument, explain why an ordinary person in 1791 dealt with the state government far more than with the national one.</label><textarea id="q-few-1" rows="5" data-q="Madison said the national government's powers were &quot;few and defined&quot; and the states' were &quot;numerous and indefinite.&quot; Using the instrument, explain why an ordinary person in 1791 dealt with the state government far more than with the national one."></textarea><small>About 100 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="resist" data-who="President John Adams and the Federalist Congress, Representative Matthew Lyon of Vermont, Thomas Jefferson and James Madison." data-what="The Alien and Sedition Acts and the first claim that a state can judge a federal law." data-when="1798 to 1799" data-where="Philadelphia, Kentucky and Virginia" data-title="A state says no">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 02</span><span>1798 to 1799</span><span>The first test</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>A state says no</h2>
+    <p>By 1798 the country had split into two parties, and they despised each other. In February a Republican congressman from Vermont, Matthew Lyon, spat in the face of a Federalist from Connecticut, Roger Griswold, who then attacked him with a cane on the floor of Congress. That summer the Federalist majority passed the Sedition Act, which made it a crime to publish "false, scandalous and malicious" writing against the government.</p>
+    <p>Lyon became the first person tried under it. He had written that President Adams had "an unbounded thirst for ridiculous pomp." He got four months in jail and a $1,000 fine, and his Vermont voters re-elected him while he sat in his cell.</p>
+    <p>Vice President Thomas Jefferson and James Madison answered in secret, by writing resolutions for two state legislatures. Kentucky and Virginia declared that the states had made the Constitution, so a state could judge when the national government broke it.</p>
+    <div class="note" data-engrave>
+     <span class="serial">No. 1 · 1798</span>
+     <span class="head">Kentucky Resolutions · drafted by Thomas Jefferson</span>
+     <span class="words">Whensoever the general government assumes undelegated powers, its acts are unauthoritative, void, and of no force.</span>
+     <span class="by">A year later Kentucky added the word: "a nullification ... is the rightful remedy."</span>
+    </div>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/pugilists-1798.webp" width="809" height="584" alt="A crude cartoon of two men fighting with a cane and fire tongs in the hall of Congress while other members watch and laugh." loading="lazy"><figcaption><b>Congressional pugilists</b>, 1798. Griswold attacks Lyon with a cane, and Lyon fights back with fire tongs, in Congress Hall, Philadelphia. Library of Congress, LC-DIG-ppmsca-31832.</figcaption></figure>
+    <p>No other state agreed with Kentucky and Virginia, and several Northern legislatures said only federal courts could decide what was constitutional. The Sedition Act expired in 1801. But the idea that a state could declare a federal law void did not go away.</p>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on 02</h4>
+   <div class="q"><label for="q-resist-1">If a state can declare a federal law void, what happens to the Union? If it cannot, who protects people like Matthew Lyon from a national law like the Sedition Act? Take a side.</label><textarea id="q-resist-1" rows="5" data-q="If a state can declare a federal law void, what happens to the Union? If it cannot, who protects people like Matthew Lyon from a national law like the Sedition Act? Take a side."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="tax" data-who="Chief Justice John Marshall, the State of Maryland, and James McCulloch, cashier of the Baltimore branch of the Second Bank of the United States." data-what="McCulloch v. Maryland, the case that said the national government has implied powers and states cannot tax it." data-when="1818 to 1819" data-where="Baltimore and the Supreme Court in Washington" data-title="The power to destroy">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 03</span><span>1819</span><span>McCulloch v. Maryland</span></div>
+  <div class="two">
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/marshall-1895.webp" width="446" height="640" alt="An etched portrait of an older man with gray hair and a white cravat, looking straight ahead." loading="lazy"><figcaption><b>John Marshall</b>, Chief Justice from 1801 to 1835. James Fagan's etching, 1895, after an earlier portrait. Library of Congress, LC-DIG-ppmsca-46631.</figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>The power to destroy</h2>
+    <p>Congress chartered a national bank in 1791 and a second one in 1816. Nothing in the Constitution says Congress can create a bank. In 1818 Maryland, like several states that resented the bank, put a heavy tax on its Baltimore branch. The cashier, James McCulloch, refused to pay.</p>
+    <p>In March 1819 the Supreme Court ruled against Maryland, unanimously. Chief Justice John Marshall wrote that the Constitution gives Congress the power to make all laws "necessary and proper" for its listed powers, and that this includes powers the text implies. And a state could not tax a lawful arm of the national government, because a tax can be used to kill what it touches.</p>
+    <div class="note" data-engrave>
+     <span class="serial">No. 4 Wheaton 316 · 1819</span>
+     <span class="head">Chief Justice John Marshall · McCulloch v. Maryland</span>
+     <span class="words">Let the end be legitimate, let it be within the scope of the constitution, and all means which are appropriate, which are plainly adapted to that end, which are not prohibited ... are constitutional.</span>
+     <span class="by">And: "the power to tax involves the power to destroy."</span>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on 03</h4>
+   <div class="q"><label for="q-tax-1">Explain in your own words what Marshall meant by "the power to tax involves the power to destroy." How did McCulloch v. Maryland move the line between the states and the nation?</label><textarea id="q-tax-1" rows="5" data-q="Explain in your own words what Marshall meant by &quot;the power to tax involves the power to destroy.&quot; How did McCulloch v. Maryland move the line between the states and the nation?"></textarea><small>About 100 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="build" data-who="New York's canal builders, President Andrew Jackson, the Michigan legislature, and the Fairbanks company that built the first lock at Sault Ste. Marie." data-what="Who should pay for roads, canals and railroads, and Michigan's expensive answer." data-when="1817 to 1881" data-where="The Erie Canal, the National Road, Detroit, Lansing and Sault Ste. Marie" data-title="Who builds the roads?">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 04</span><span>1817 to 1855</span><span>Roads, canals and Michigan</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Who builds the roads?</h2>
+    <p>Americans moving west needed roads and canals, and the Constitution did not say who should build them. Congress paid for one great highway, the National Road, which started at Cumberland, Maryland, in 1811 and reached Wheeling on the Ohio River in 1818. New York did not wait for Washington. The state built the 363 mile Erie Canal itself between 1817 and 1825, paid for it with tolls, and made New York City the country's greatest port. The canal also filled Michigan with settlers from New York and New England.</p>
+    <p>In 1830 President Andrew Jackson vetoed a federal road that ran entirely inside Kentucky, arguing that local projects were the states' job. So the states built. Many borrowed far more than they could repay.</p>
+    <div class="mi"><b class="tag">Michigan</b>
+     <p>In 1837, the year it became a state, Michigan planned three railroads across the Lower Peninsula plus canals, all paid for with a $5 million state loan. The Panic of 1837 struck the same year. Banks failed, land sales collapsed and the money came slowly. By 1845 Michigan had spent about $4 million and finished parts of two lines. In 1846 it sold both railroads to private companies at a loss. Michigan's paper money failed too: under a loose 1837 banking law, dozens of "wildcat" banks printed notes with little gold or silver behind them, and most had collapsed by 1839.</p>
+     <p style="margin:0">When Michigan wrote its 1850 constitution, voters made sure it could not happen again.</p>
+    </div>
+    <div class="note" data-engrave>
+     <span class="serial">No. XIV · 1850</span>
+     <span class="head">Constitution of Michigan · 1850 · Article XIV</span>
+     <span class="words">The State shall not be a party to, or interested in, any work of internal improvement, nor engaged in carrying on any such work, except in the expenditure of grants to the State of land or other property.</span>
+    </div>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/erie-1825.webp" width="631" height="407" alt="A drawing of a canal boat passing through a deep cut with steep stone walls on both sides." loading="lazy"><figcaption><b>Deep cutting, Lockport</b>, on the Erie Canal, from a drawing made about 1825. Library of Congress, cph 3a28950.</figcaption></figure>
+    <p>That last phrase mattered. In 1852 Congress gave Michigan 750,000 acres of federal land to pay for a canal around the rapids of the St. Marys River. The state could not spend its own money on the project, but it could spend land. The Fairbanks Scale Company built two locks in exchange for the land, and the State Lock at Sault Ste. Marie opened in June 1855. Iron ore and copper from the Upper Peninsula could now float to the lower lakes. Michigan charged tolls until 1881, when it handed the locks to the national government, which has run them toll free ever since.</p>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/soo-locks.webp" width="963" height="740" alt="A long straight canal leading to a lock gate and a large stone building with a tower, with ships beyond." loading="lazy"><figcaption><b>The locks at Sault Ste. Marie</b>, photographed between 1900 and 1910, after the federal government had rebuilt them. Detroit Publishing Company, Library of Congress, det 4a19071.</figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on 04</h4>
+   <div class="q"><label for="q-build-1">Michigan tried to build railroads on its own in 1837, banned itself from doing that again in 1850, and then built the Soo lock with federal land. What does Michigan's experience show about which government should pay for big projects, and why?</label><textarea id="q-build-1" rows="5" data-q="Michigan tried to build railroads on its own in 1837, banned itself from doing that again in 1850, and then built the Soo lock with federal land. What does Michigan's experience show about which government should pay for big projects, and why?"></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="nullify" data-who="President Andrew Jackson, Vice President John C. Calhoun, the South Carolina nullification convention, Chief Justice John Marshall, and Cherokee Principal Chief John Ross." data-what="South Carolina tries to cancel a federal tariff, and Georgia ignores the Supreme Court on Cherokee land." data-when="1830 to 1838" data-where="Washington, Columbia, South Carolina, and the Cherokee Nation in Georgia" data-title="Our Union">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 05</span><span>1830 to 1838</span><span>Nullification and removal</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>Our Union</h2>
+    <p>South Carolina's cotton planters hated the high tariffs that protected Northern factories. Vice President John C. Calhoun, a South Carolinian, worked out a theory from Jefferson's resolutions: a state convention could nullify a federal law inside its borders. At a dinner on April 13, 1830, President Jackson looked at Calhoun and raised his glass: "Our Union: it must be preserved." Calhoun answered with his own toast: "The Union: next to our liberty, the most dear."</p>
+    <p>In November 1832 a South Carolina convention declared the tariffs "null, void, and no law" in the state. Jackson called nullification treason, asked Congress for power to use the army to collect the tariff, and at the same time supported a lower tariff. South Carolina backed down in March 1833. The Union had won, and so, partly, had the tariff's opponents.</p>
+    <div class="note" data-engrave>
+     <span class="serial">No. 1832 · Dec. 10</span>
+     <span class="head">Andrew Jackson · Proclamation to the people of South Carolina</span>
+     <span class="words">I consider, then, the power to annul a law of the United States, assumed by one State, incompatible with the existence of the Union.</span>
+    </div>
+    <p style="margin-top:22px">Jackson did not defend federal power everywhere. In 1832, in Worcester v. Georgia, Marshall's Court ruled that the Cherokee Nation was "a distinct community, occupying its own territory," where "the laws of Georgia can have no force." Georgia ignored the ruling and Jackson did nothing to enforce it. Under the Indian Removal Act of 1830 and a treaty the Cherokee government never approved, the army forced about 16,000 Cherokee west in 1838. Thousands died on what the Cherokee called the Trail Where They Cried.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/king-andrew-1833.webp" width="405" height="626" alt="A cartoon of Andrew Jackson in royal robes and a crown, holding a scepter and a paper labeled veto, standing on a torn Constitution." loading="lazy"><figcaption><b>King Andrew the First</b>, 1833. Jackson's enemies drew him as a king trampling the Constitution after he vetoed the national bank's charter. Jackson killed the bank, and for thirty years Americans used paper money printed by state banks. Library of Congress, cph 3a05351.</figcaption></figure>
+    <div class="plates" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+     <figure class="plate"><img src="/storyhub/ush9/double-security/assets/calhoun.webp" width="301" height="422" alt="An oval photographic portrait of an older man with wild gray hair and deep-set eyes." loading="lazy"><figcaption><b>John C. Calhoun</b>, from a Mathew Brady portrait made before his death in 1850. Library of Congress, cph 3a12977.</figcaption></figure>
+     <figure class="plate"><img src="/storyhub/ush9/double-security/assets/ross-1843.webp" width="840" height="855" alt="A colored portrait of a man in a dark coat seated at a table with his hand on a document." loading="lazy"><figcaption><b>John Ross</b>, Principal Chief of the Cherokee Nation, with the Cherokee protest of 1836. Lithograph about 1843. Library of Congress, LC-DIG-pga-07513.</figcaption></figure>
+    </div>
+   </div>
+  </div>
+  <div class="inst" id="saidInst">
+   <h4>Instrument 02 · Who said it?</h4>
+   <p class="how">Each line comes from this lesson. Choose who said or wrote it.</p>
+   <div class="quotes" id="quotes"></div>
+   <div class="readout" id="saidRead" aria-live="polite">Six lines. Four speakers.</div>
+  </div>
+  <div class="qbox"><h4>Note on 05</h4>
+   <div class="q"><label for="q-nullify-1">Jackson threatened force when South Carolina defied a federal law, but did nothing when Georgia defied the Supreme Court. Why might the same president act so differently? What did each choice mean for the people involved?</label><textarea id="q-nullify-1" rows="5" data-q="Jackson threatened force when South Carolina defied a federal law, but did nothing when Georgia defied the Supreme Court. Why might the same president act so differently? What did each choice mean for the people involved?"></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="north" data-who="Adam and Sarah Crosswhite and their children, the people of Marshall, Michigan, the Kentucky slaveholder Francis Giltner, Congress, Chief Justice Roger Taney, and Dred and Harriet Scott." data-what="The Fugitive Slave Act makes the national government enforce slavery in free states, and the North answers with states' rights." data-when="1847 to 1859" data-where="Marshall and Detroit, Michigan, Washington, and Wisconsin" data-title="States' rights, reversed">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 06</span><span>1847 to 1859</span><span>Marshall, Michigan</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>States' rights, reversed</h2>
+    <div class="mi"><b class="tag">Michigan</b>
+     <p>Adam and Sarah Crosswhite had escaped slavery in Kentucky with their children and settled in Marshall, Michigan. Before dawn on January 26, 1847, four men from Kentucky, led by Francis Troutman, broke in to take them back. Crosswhite fired a warning shot and a neighbor rang a bell. More than a hundred people of Marshall, Black and white, surrounded the house. They told the Kentuckians to leave, and a local court fined them for breaking in. That night the Crosswhites were hidden, put on a train to Detroit and taken across the river to Canada.</p>
+     <p style="margin:0">The slaveholder, Francis Giltner, sued the Marshall rescuers in federal court in Michigan. In 1848 a federal jury ordered them to pay $1,925. Southern leaders pointed to Marshall as proof that free states would not return fugitives on their own.</p>
+    </div>
+    <p>The Constitution's fugitive slave clause promised that escaped slaves "shall be delivered up," and in 1842 the Supreme Court had ruled in Prigg v. Pennsylvania that states could not be forced to help. So slaveholders asked for national power. The Fugitive Slave Act of 1850 created federal commissioners to hear claims, denied the accused the right to testify or have a jury, ordered citizens to help, and paid commissioners $10 for sending a person south and $5 for setting one free.</p>
+    <p>Now Northern states reached for states' rights. In 1855 Michigan passed a personal liberty law. It promised anyone claimed as a fugitive the protection of habeas corpus and a jury trial, ordered county prosecutors to defend them, and barred the use of Michigan jails to hold them. Wisconsin's highest court declared the federal law void, until the U.S. Supreme Court overruled it in Ableman v. Booth in 1859.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/fugitive-1850.webp" width="963" height="597" alt="A print of four Black men in a cornfield being shot at by a group of armed white men; two have fallen." loading="lazy"><figcaption><b>Effects of the Fugitive-Slave-Law</b>, 1850. An antislavery print attacking the new federal law. Library of Congress, LC-DIG-ds-14484.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/scott-1857.webp" width="680" height="1000" alt="The front page of Frank Leslie's Illustrated Newspaper with engraved portraits of Dred Scott, his wife Harriet and their daughters Eliza and Lizzie." loading="lazy"><figcaption><b>Dred Scott and his family</b>, Frank Leslie's Illustrated Newspaper, June 27, 1857. That March, Chief Justice Roger Taney ruled that Black Americans could not be citizens and that Congress could not ban slavery in the territories. Library of Congress, LC-DIG-ds-12470.</figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="flipInst">
+   <h4>Instrument 03 · Switch sides</h4>
+   <p class="how">Choose a decade. See who argued for states' rights and who wanted national power.</p>
+   <div class="keys" role="group" aria-label="Choose a decade">
+    <button type="button" class="key" data-f="1830" aria-pressed="true">1830s: the tariff</button>
+    <button type="button" class="key" data-f="1850" aria-pressed="false">1850s: fugitive slaves</button>
+   </div>
+   <div class="flip" id="flip"></div>
+   <div class="readout" id="flipRead" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Note on 06</h4>
+   <div class="q"><label for="q-north-1">In 1832 South Carolina used states' rights to protect the interests of slaveholders. In 1855 Michigan used states' rights to protect people escaping slavery. Was "states' rights" a principle or a tool? Use the Crosswhite case in your answer.</label><textarea id="q-north-1" rows="5" data-q="In 1832 South Carolina used states' rights to protect the interests of slaveholders. In 1855 Michigan used states' rights to protect people escaping slavery. Was &quot;states' rights&quot; a principle or a tool? Use the Crosswhite case in your answer."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="war" data-who="President Lincoln, the wartime Congress, Representative Justin Morrill of Vermont, and the founders of Michigan's Agricultural College." data-what="The Civil War builds a national government that taxes, prints money, gives away land and pays for colleges." data-when="1861 to 1865" data-where="Washington, the Western territories and East Lansing" data-title="The war builds a government">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 07</span><span>1861 to 1865</span><span>The Civil War</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>The war builds a government</h2>
+    <p>Secession was the last and largest claim of states' rights, and the war to defeat it made the national government bigger than ever. Federal spending went from about $63 million in 1860 to almost $1.3 billion in 1865. With Southern members gone, Congress also passed laws they had blocked for years.</p>
+    <ul>
+     <li><b>1861 and 1862:</b> the first federal income tax, collected by a new Bureau of Internal Revenue.</li>
+     <li><b>1862:</b> paper "greenbacks," the first national paper money. In 1863 came national banks, and a tax soon drove state bank notes out of use.</li>
+     <li><b>1862:</b> the Homestead Act, 160 acres of federal land free to settlers who farmed it for five years.</li>
+     <li><b>1862:</b> the Pacific Railway Act, land and loans to build a railroad to California.</li>
+     <li><b>1862:</b> the Morrill Act, 30,000 acres of federal land for each member of Congress a state had, to pay for colleges of agriculture and engineering.</li>
+     <li><b>1863:</b> the first national draft.</li>
+    </ul>
+    <div class="mi"><b class="tag">Michigan</b>
+     <p style="margin:0">Michigan was ahead of the national government. On February 12, 1855, Governor Kinsley Bingham signed the law creating the Agricultural College of the State of Michigan, the first college of its kind. It opened in 1857 near Lansing with 63 students. When the Morrill Act passed, the college became one of the first two land-grant colleges, a state school paid for in part with national land. Today it is Michigan State University.</p>
+    </div>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/morrill-1859.webp" width="569" height="635" alt="A photograph of a man with thick wavy hair and a dark coat and bow tie." loading="lazy"><figcaption><b>Justin Morrill</b> of Vermont, author of the land-grant college act, in 1859. Photograph by Julian Vannerson. Library of Congress, LC-DIG-ppmsca-26557.</figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/mac.webp" width="953" height="712" alt="A wide lawn with flower beds and a drive leading to brick college buildings among trees." loading="lazy"><figcaption><b>Michigan Agricultural College</b>, East Lansing, photographed between 1900 and 1910. Detroit Publishing Company, Library of Congress, det 4a23421.</figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on 07</h4>
+   <div class="q"><label for="q-war-1">Pick the Civil War law that you think changed the most about what the national government was responsible for. Explain why, and connect it to Michigan if you can.</label><textarea id="q-war-1" rows="5" data-q="Pick the Civil War law that you think changed the most about what the national government was responsible for. Explain why, and connect it to Michigan if you can."></textarea><small>About 100 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="shall" data-who="Congress, the Freedmen's Bureau and its agents, freedpeople across the South, and the Supreme Court of the 1870s." data-what="The Fourteenth Amendment makes the national government responsible for protecting rights against the states, and then the Court and the country pull back." data-when="1865 to 1877" data-where="The former Confederate states and Washington" data-title="No state shall">
+ <div class="wrap">
+  <div class="slug"><span class="no">Note 08</span><span>1865 to 1877</span><span>Reconstruction</span></div>
+  <div class="two">
+   <div class="prose">
+    <h2>No state shall</h2>
+    <p>In March 1865 Congress created the Bureau of Refugees, Freedmen, and Abandoned Lands. The Freedmen's Bureau handed out food to Black and white Southerners, ran hospitals, wrote and enforced labor contracts, held courts and helped start hundreds of schools. Nothing like it had existed. Helping people in need had always been the job of towns, churches and states.</p>
+    <p>Southern states answered emancipation with Black Codes that tried to force freedpeople back to plantation work. So Congress wrote the Fourteenth Amendment, ratified in 1868. The Bill of Rights had said "Congress shall make no law." The new amendment spoke to the states.</p>
+    <div class="note" data-engrave>
+     <span class="serial">No. XIV · 1868</span>
+     <span class="head">The Fourteenth Amendment · Section 1</span>
+     <span class="words">No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.</span>
+     <span class="by">Section 5: "The Congress shall have power to enforce, by appropriate legislation, the provisions of this article."</span>
+    </div>
+    <p style="margin-top:22px">For the first time, the national government was responsible for protecting Americans from their own states. It did not last. The Freedmen's Bureau closed in 1872. In the Slaughter-House Cases of 1873 the Supreme Court read the new amendment narrowly, and in United States v. Cruikshank in 1876 it said the national government could not punish private attacks on Black citizens. In 1877 federal troops stopped protecting the last Reconstruction governments. The amendment stayed on paper. The responsibility went back to the states.</p>
+   </div>
+   <div>
+    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/freedmens-1868.webp" width="860" height="701" alt="An engraving of a man in a Union officer's uniform standing between an angry crowd of armed white men on one side and armed Black men on the other." loading="lazy"><figcaption><b>The Freedmen's Bureau</b>, drawn by Alfred Waud for Harper's Weekly, July 25, 1868. A Bureau officer stands between armed white and Black Southerners. Library of Congress, cph 3c05555.</figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox"><h4>Note on 08</h4>
+   <div class="q"><label for="q-shall-1">Explain how the words "No State shall" changed the relationship between Americans, their states and the national government. Then explain why 1877 shows that a power on paper is not the same as a responsibility carried out.</label><textarea id="q-shall-1" rows="5" data-q="Explain how the words &quot;No State shall&quot; changed the relationship between Americans, their states and the national government. Then explain why 1877 shows that a power on paper is not the same as a responsibility carried out."></textarea><small>About 100 to 150 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="tug" data-who="Both governments, pulling." data-what="Eight responsibilities, seven years, one line between the states and the nation." data-when="1791 to 1877" data-where="Every state and Washington" data-title="The tug">
+ <div class="wrap">
+  <div class="slug"><span class="no">The ledger</span><span>1791 to 1877</span><span>Eight responsibilities</span></div>
+  <h2>The tug</h2>
+  <p class="prose">Eight jobs, and the government that mostly held each one in seven different years. Coins on the left belong to the states, coins on the right to the nation, and coins in the middle were shared. Watch the sheet itself get pulled toward whichever side holds more.</p>
+  <div class="inst" id="tugInst" style="margin-top:20px">
+   <h4>Instrument 04 · The tug</h4>
+   <div class="keys" role="group" aria-label="Choose a year" id="tugKeys"></div>
+   <div class="tugwrap">
+    <div class="tugsheet" id="tugSheet">
+     <div class="tughead"><span class="lab s">The states</span><b id="tugYear">1791</b><span class="lab n">The nation</span></div>
+     <div id="tugRows"></div>
+    </div>
+   </div>
+   <div class="beam" aria-hidden="true"><i id="beam" style="left:50%"></i></div>
+   <div class="readout" id="tugRead" aria-live="polite"></div>
+  </div>
+  <div class="qbox"><h4>Note on the tug</h4>
+   <div class="q"><label for="q-tug-1">Between which two years did the line move the most? Name the jobs that moved and the events that moved them. Then name one job that moved toward the nation and came back.</label><textarea id="q-tug-1" rows="5" data-q="Between which two years did the line move the most? Name the jobs that moved and the events that moved them. Then name one job that moved toward the nation and came back."></textarea><small>About 100 words</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="terms" data-who="Everyone on these notes." data-what="Key terms, each tied to something you already read." data-when="1791 to 1877" data-where="From the first Congress to Sault Ste. Marie" data-title="Terms">
+ <div class="wrap">
+  <div class="slug"><span class="no">Index</span><span>Terms you earned</span></div>
+  <div class="terms">
+   <div class="term"><b>Federalism</b>Dividing power between a national government and state governments, each with its own job. <i>Madison, Federalist 51. Every note.</i></div>
+   <div class="term"><b>Reserved powers</b>Powers the Constitution leaves to the states or the people. <i>The Tenth Amendment. Note 01.</i></div>
+   <div class="term"><b>Implied powers</b>Powers Congress has because they are "necessary and proper" for its listed powers. <i>McCulloch v. Maryland. Note 03.</i></div>
+   <div class="term"><b>Nullification</b>The claim that a state can declare a federal law void inside its borders. <i>Kentucky 1799, South Carolina 1832. Notes 02 and 05.</i></div>
+   <div class="term"><b>Internal improvements</b>Roads, canals and railroads built with public money. <i>The Erie Canal, Michigan 1837, the Soo lock. Note 04.</i></div>
+   <div class="term"><b>Personal liberty laws</b>Northern state laws that protected people claimed as fugitive slaves. <i>Michigan, 1855. Note 06.</i></div>
+   <div class="term"><b>Land grant</b>Federal land given to a state or company to pay for a public project. <i>The Soo lock, the Morrill Act. Notes 04 and 07.</i></div>
+   <div class="term"><b>Freedmen's Bureau</b>The first federal agency to give direct aid to people in need. <i>1865 to 1872. Note 08.</i></div>
+   <div class="term"><b>Due process and equal protection</b>Fourteenth Amendment limits on what a state may do to any person. <i>1868. Note 08.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet" id="close" data-who="You." data-what="Your argument about how a changing political society changed the responsibilities of governments." data-when="Now" data-where="Your desk." data-title="Your argument">
+ <div class="wrap">
+  <div class="slug"><span class="no">Last note</span><span>Your argument</span></div>
+  <div class="prose" style="max-width:46em">
+   <h2>Who holds the line?</h2>
+   <p>In 1791 the national government delivered the mail, collected tariffs and defended the borders, and the states did nearly everything else. By 1877 the national government had fought a war against eleven states, printed the country's money, given away millions of acres of land, paid for colleges, fed the hungry and written into the Constitution that no state could deny equal protection of the laws. Then it stepped back. Every shift on these notes came from a change in who Americans were and what they demanded: new settlers who wanted roads, planters who wanted slavery protected, freedpeople who wanted their rights enforced.</p>
+  </div>
+  <div class="qbox"><h4>Final note</h4>
+   <div class="q"><label for="q-close-1">How did the changing character of American political society between 1791 and 1877 change what the state and national governments were responsible for? Make an argument. Use evidence from at least three notes, including one Michigan example, and explain one time a group argued for states' rights or national power because it served their interests.</label><textarea id="q-close-1" rows="7" data-q="How did the changing character of American political society between 1791 and 1877 change what the state and national governments were responsible for? Make an argument. Use evidence from at least three notes, including one Michigan example, and explain one time a group argued for states' rights or national power because it served their interests."></textarea><small>About 200 words</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;border:0;padding:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>The Federalist Nos. 45 and 51. The Tenth Amendment and the Bill of Rights, National Archives. Barron v. Baltimore (1833).</li>
+   <li>The Sedition Act of 1798 and the trial of Matthew Lyon. The Kentucky Resolutions of 1798 and 1799 and the Virginia Resolutions of 1798, Founders Online.</li>
+   <li>McCulloch v. Maryland, 17 U.S. (4 Wheaton) 316 (1819). Worcester v. Georgia (1832). Prigg v. Pennsylvania (1842). Ableman v. Booth (1859). Dred Scott v. Sandford (1857).</li>
+   <li>Andrew Jackson, Maysville Road veto (1830) and Proclamation to the People of South Carolina (December 10, 1832). South Carolina Ordinance of Nullification (1832).</li>
+   <li>Michigan's 1837 internal improvement and banking laws and the Constitution of 1850, Article XIV. Willis F. Dunbar and George S. May, Michigan: A History of the Wolverine State. Michigan State University geography project on the Soo Locks.</li>
+   <li>The Crosswhite rescue and Giltner v. Gorham (1848): House Divided Project, Dickinson College, and Michigan history accounts. Fugitive Slave Act of 1850. Michigan's personal liberty law of 1855.</li>
+   <li>Civil War legislation: Revenue Acts of 1861 and 1862, Legal Tender Act, National Banking Act, Homestead Act, Pacific Railway Act, Morrill Act, Enrollment Act. Federal spending from the Historical Statistics of the United States. Michigan State University archives on the 1855 founding of the Agricultural College.</li>
+   <li>The Freedmen's Bureau, National Archives. The Fourteenth Amendment. The Slaughter-House Cases (1873) and United States v. Cruikshank (1876). Eric Foner, Reconstruction (1988).</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress Prints and Photographs Division, all with no known restrictions on publication: Congressional pugilists (ppmsca-31832), John Marshall by James Fagan (ppmsca-46631), Deep cutting at Lockport (cph 3a28950), the locks at Sault Ste. Marie (det 4a19071), King Andrew the First (cph 3a05351), John C. Calhoun (cph 3a12977), John Ross (pga-07513), Effects of the Fugitive-Slave-Law (ds-14484), Dred Scott and his family (ds-12470), Justin Morrill (ppmsca-26557), Michigan Agricultural College (det 4a23421) and The Freedmen's Bureau (cph 3c05555).</li>
+  </ul>
+  <p>Michigan standard F1.3, how the changing character of American political society from 1791 to 1877 changed the responsibilities of governments under federalism. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ------------------------------------------------ cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ================================================================
+   HTML-in-canvas: the engraver and the tug.
+   Every note ([data-engrave]) is real HTML. Where the browser supports
+   HTML-in-canvas, it moves inside a <canvas>. The first time a note
+   scrolls into view, it is engraved: the text shows through a plate of
+   wavy guilloche lines that thicken until the note is solid, and a
+   bank note rosette turns into place in its corner. On the tug, the
+   whole ledger sheet is pulled sideways: the half that holds more
+   responsibility stretches, the other half squeezes, and a cord at the
+   seam snaps taut each time the year changes. The text stays real text.
+   Elsewhere, or with #flat in the address, the page is plain HTML.
+   ================================================================ */
+var HIC=(function(){
+  if(/[#&]flat\b/.test(location.hash))return null;
+  try{
+    var cp=HTMLCanvasElement.prototype,c2=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;
+    if(!c2)return null;
+    var draw='drawElementImage' in c2?'drawElementImage':('drawElement' in c2?'drawElement':null);
+    var paint='requestPaint' in cp||'onpaint' in cp;
+    var c=document.createElement('canvas');c.setAttribute('content','drawable');
+    var markup=c.content==='drawable'||('layoutSubtree' in cp);
+    return draw&&paint&&markup?{draw:draw}:null;
+  }catch(e){return null}
+})();
+if(!HIC)document.documentElement.classList.add('no-hic');
+function ease(t){return 1-Math.pow(1-t,3)}
+var ROS=null;
+function rosette(){ // a bank note rosette, drawn once
+  if(ROS)return ROS;var c=document.createElement('canvas');c.width=c.height=240;var x=c.getContext('2d');x.translate(120,120);
+  x.strokeStyle='rgba(31,67,49,.85)';x.lineWidth=.7;
+  for(var i=0;i<36;i++){x.rotate(Math.PI/18);x.beginPath();x.ellipse(0,0,108,40,0,0,Math.PI*2);x.stroke()}
+  x.strokeStyle='rgba(142,58,36,.7)';
+  for(i=0;i<24;i++){x.rotate(Math.PI/12);x.beginPath();x.ellipse(0,0,64,22,0,0,Math.PI*2);x.stroke()}
+  x.beginPath();x.arc(0,0,112,0,Math.PI*2);x.strokeStyle='rgba(31,67,49,.9)';x.lineWidth=1.4;x.stroke();
+  return ROS=c;
+}
+var cards=[];
+function Canvas(el,mode){
+  var self=this,home=el.parentNode;
+  var cv=document.createElement('canvas');cv.className=mode==='tug'?'tugcv':'engrave';
+  cv.setAttribute('content','drawable');cv.setAttribute('layoutsubtree','');
+  var ctx=cv.getContext('2d');
+  if(!ctx||typeof ctx[HIC.draw]!=='function')throw new Error('no 2d draw');
+  home.insertBefore(cv,el);cv.appendChild(el);el.setAttribute('drawable','');
+  var W=1,H=1,dpr=1,painted=0,dead=false,visible=false,waves=null;
+  var rev=(mode==='engrave'&&!reduce)?{started:false,t0:0,done:false}:{done:true};
+  var mask=document.createElement('canvas'),mctx=mask.getContext('2d');
+  self.el=el;self.dirty=true;self.p=.5;self.v=0;self.target=.5;self.kick=0;
+  function size(){
+    if(dead)return;
+    W=Math.max(1,cv.clientWidth);el.style.width=W+'px';
+    H=Math.max(1,el.offsetHeight);cv.style.height=H+'px';
+    dpr=Math.min(2,window.devicePixelRatio||1);
+    var pw=Math.round(W*dpr),ph=Math.round(H*dpr);
+    if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph;mask.width=pw;mask.height=ph}
+    waves=null;self.dirty=true;ask();
+  }
+  function ask(){if(!dead&&cv.requestPaint)try{cv.requestPaint()}catch(e){}}
+  self.ask=ask;
+  if('ResizeObserver' in window){var ro=new ResizeObserver(size);ro.observe(cv);ro.observe(el)}else addEventListener('resize',size);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible){if(!rev.done&&!rev.started){rev.started=true;rev.t0=performance.now()}ask()}},{threshold:.2}).observe(cv);else visible=true;
+  function wavePath(){ // the engraver's plate: interfering wavy lines
+    if(waves)return waves;var p=new Path2D(),S=7;
+    for(var y0=-S;y0<H+S;y0+=S){p.moveTo(0,y0+2.4*Math.sin(y0/31));for(var x=6;x<=W+6;x+=6)p.lineTo(x,y0+2.4*Math.sin(x/17+y0/31)+1.3*Math.sin(x/53-y0/13))}
+    return waves=p;
+  }
+  function engrave(t){
+    ctx[HIC.draw](el,0,0);
+    if(!rev.done){
+      var e=rev.started?Math.min(1,(t-rev.t0)/1500):0,q=ease(e);
+      mctx.setTransform(dpr,0,0,dpr,0,0);mctx.clearRect(0,0,W,H);
+      if(q>0){mctx.lineWidth=.25+q*9;mctx.strokeStyle='#000';mctx.stroke(wavePath())}
+      ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.globalCompositeOperation='destination-in';ctx.drawImage(mask,0,0);ctx.restore();
+      ctx.save();ctx.globalAlpha=.55*(1-q)+.08;ctx.strokeStyle='#2c5a43';ctx.lineWidth=.6;ctx.stroke(wavePath());ctx.restore();
+      if(e>=1)rev.done=true;
+    }
+    var k=rev.done?1:ease(Math.min(1,rev.started?(t-rev.t0)/1500:0)),r=Math.min(46,W*.09);
+    if(k>0){ctx.save();ctx.globalAlpha=.32*k;ctx.globalCompositeOperation='multiply';ctx.translate(W-r-14,H-r-12);ctx.rotate((1-k)*2.4);ctx.drawImage(rosette(),-r,-r,r*2,r*2);ctx.restore()}
+  }
+  function tug(){
+    var v=self.v,p=self.p;
+    self.v=(v+(self.target-p)*.07)*.84;self.p=p+self.v;
+    var px=W*self.p,ls=px/(W/2),rs=(W-px)/(W/2);
+    ctx.save();ctx.beginPath();ctx.rect(0,0,px,H);ctx.clip();ctx.scale(ls,1);ctx[HIC.draw](el,0,0);ctx.restore();
+    ctx.save();ctx.beginPath();ctx.rect(px,0,W-px,H);ctx.clip();ctx.translate(px,0);ctx.scale(rs,1);ctx[HIC.draw](el,-W/2,0);ctx.restore();
+    // creases on the squeezed half, a sheen on the stretched half
+    var sq=self.p>.5?'r':'l',amt=Math.abs(self.p-.5)*2;
+    ctx.save();ctx.globalCompositeOperation='multiply';
+    var g=sq==='r'?ctx.createLinearGradient(px,0,W,0):ctx.createLinearGradient(px,0,0,0);
+    g.addColorStop(0,'rgba(80,70,40,'+(.10+amt*.5)+')');g.addColorStop(1,'rgba(80,70,40,0)');ctx.fillStyle=g;
+    if(sq==='r')ctx.fillRect(px,0,W-px,H);else ctx.fillRect(0,0,px,H);
+    for(var i=0;i<14;i++){var fx=sq==='r'?px+(W-px)*(i+.5)/14:px*(i+.5)/14;ctx.fillStyle='rgba(60,50,30,'+(amt*.12)+')';ctx.fillRect(fx,0,1,H)}
+    ctx.restore();
+    // the cord at the seam
+    var sway=Math.max(-16,Math.min(16,self.v*W*2.2))+self.kick;self.kick*=.9;
+    for(var s=0;s<2;s++){ctx.beginPath();for(var y=0;y<=H;y+=6){var b=Math.sin(Math.PI*y/H)*sway,tw=(s?-1:1)*2.2*Math.sin(y/5);if(y===0)ctx.moveTo(px+b+tw,y);else ctx.lineTo(px+b+tw,y)}
+      ctx.strokeStyle=s?'#7a6236':'#4b3a1e';ctx.lineWidth=2.2;ctx.stroke()}
+    // the two seals pull
+    function seal(x,y,r,col,txt){ctx.save();ctx.translate(x,y);ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.fillStyle='#f6f4ea';ctx.fill();ctx.lineWidth=2.5;ctx.strokeStyle=col;ctx.stroke();
+      ctx.beginPath();ctx.arc(0,0,r-5,0,Math.PI*2);ctx.lineWidth=1;ctx.stroke();ctx.globalAlpha=.5;ctx.drawImage(rosette(),-r+7,-r+7,(r-7)*2,(r-7)*2);ctx.globalAlpha=1;
+      ctx.fillStyle=col;ctx.font='700 '+Math.round(r*.36)+'px Cinzel, Georgia, serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,0,1);ctx.restore()}
+    var dom=(.5-self.p)/.13,sb=Math.min(24,W*.05),sg=Math.min(16,W*.035),ls2=sb+sg*Math.max(0,-dom),rs2=sb+sg*Math.max(0,dom);
+    seal(10+ls2,18+ls2*.6,ls2,'#8e3a24','STATE');seal(W-10-rs2,18+rs2*.6,rs2,'#2c5a43','UNION');
+  }
+  cv.onpaint=function(){
+    if(dead)return;
+    try{
+      var t=performance.now();
+      ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+      if(mode==='tug')tug();else engrave(t);
+      if(mode!=='tug'){ctx.globalAlpha=.003;ctx[HIC.draw](el,0,0);ctx.globalAlpha=1} // keep the hit area where the note is drawn (the tug sheet has no controls inside)
+      painted++;self.dirty=false;
+    }catch(err){self.undo(err)}
+  };
+  self.busy=function(){return self.dirty||(!rev.done&&rev.started)||(mode==='tug'&&(Math.abs(self.v)>.0004||Math.abs(self.target-self.p)>.001||Math.abs(self.kick)>.2))};
+  self.loop=function(){if(!dead&&visible&&self.busy())ask()};
+  self.undo=function(err){
+    if(dead)return;dead=true;
+    try{if(err)console.info('[double security] plain page for this note:',err&&err.message||err)}catch(e){}
+    el.removeAttribute('drawable');el.style.width='';home.insertBefore(el,cv);cv.remove();
+    if(mode==='tug')document.documentElement.classList.add('no-hic');
+  };
+  size();
+  setTimeout(function(){if(!painted)self.undo('no paint event')},3500);
+}
+if(HIC){
+  $$('[data-engrave]').forEach(function(el){try{cards.push(new Canvas(el,'engrave'))}catch(e){}});
+  (function tick(){cards.forEach(function(c){c.loop()});requestAnimationFrame(tick)})();
+}
+
+/* ------------------------------------------------ Instrument 01: whose job in 1791 */
+(function(){
+  var T=[['Deliver the mail','n','The Constitution gave Congress the post office. By 1800 there were about 900 post offices.'],
+   ['Coin money','n','Only Congress could coin money. But state-chartered banks printed most of the paper money people used.'],
+   ['Run schools','s','Towns and states ran schools. The national government had nothing to do with them.'],
+   ['Decide who may vote','s','Each state set its own voting rules, even for Congress.'],
+   ['Write marriage and divorce laws','s','Family law belonged to the states, and still mostly does.'],
+   ['Collect taxes on imported goods','n','Tariffs paid for nearly the whole national government.'],
+   ['Decide whether slavery is legal','s','Each state decided. Northern states were ending slavery one by one; Southern states protected it.'],
+   ['Help the poor','s','Towns, counties and churches cared for the poor. Washington gave no aid.'],
+   ['Make treaties with Native nations','n','Only the national government could make treaties, though states kept pushing onto Native land.'],
+   ['Punish most crimes','s','Theft, assault and murder were state crimes, tried in state courts.']];
+  var box=$('#sort'),read=$('#sortRead'),done=0,got=0;
+  T.forEach(function(t){
+    var d=document.createElement('div');d.className='card';
+    d.innerHTML='<p>'+t[0]+'</p><div class="keys" role="group" aria-label="'+t[0]+': whose job?"><button type="button" class="key" data-o="s" aria-pressed="false">State</button><button type="button" class="key" data-o="n" aria-pressed="false">Nation</button></div><div class="ans">'+t[2]+'</div>';
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){if(d.classList.contains('done'))return;press(d,b);var ok=b.getAttribute('data-o')===t[1];d.classList.add('done',ok?'right':'wrong');done++;if(ok)got++;
+      read.innerHTML=done<T.length?(done+' of '+T.length+' sorted.'):('<b>'+got+' of '+T.length+'.</b> In 1791 the states held six of these ten jobs, and the jobs they held were the ones that touched daily life.')})});
+    box.appendChild(d);
+  });
+})();
+
+/* ------------------------------------------------ Instrument 02: who said it */
+(function(){
+  var S=['Jefferson','Marshall','Jackson','Calhoun'];
+  var Q=[['Whensoever the general government assumes undelegated powers, its acts are unauthoritative, void, and of no force.','Jefferson','Thomas Jefferson, in the Kentucky Resolutions he drafted in secret, 1798.'],
+   ['The power to tax involves the power to destroy.','Marshall','John Marshall, McCulloch v. Maryland, 1819.'],
+   ['Our Union: it must be preserved.','Jackson','Andrew Jackson, toast at the Jefferson Day dinner, April 13, 1830.'],
+   ['The Union: next to our liberty, the most dear.','Calhoun','John C. Calhoun, answering Jackson\'s toast the same night.'],
+   ['The laws of Georgia can have no force.','Marshall','John Marshall, Worcester v. Georgia, 1832, on the Cherokee Nation. Georgia ignored him.'],
+   ['The power to annul a law of the United States, assumed by one State, [is] incompatible with the existence of the Union.','Jackson','Andrew Jackson, Proclamation to the people of South Carolina, December 10, 1832.']];
+  var box=$('#quotes'),read=$('#saidRead'),done=0,got=0;
+  Q.forEach(function(q){
+    var d=document.createElement('div');d.className='quote';
+    d.innerHTML='<q>'+q[0]+'</q><div class="keys" role="group" aria-label="Who said it?">'+S.map(function(s){return '<button type="button" class="key" data-o="'+s+'" aria-pressed="false">'+s+'</button>'}).join('')+'</div><div class="ans">'+q[2]+'</div>';
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){if(d.classList.contains('done'))return;press(d,b);var ok=b.getAttribute('data-o')===q[1];d.classList.add('done',ok?'right':'wrong');done++;if(ok)got++;
+      read.innerHTML=done<Q.length?(done+' of '+Q.length+' answered.'):('<b>'+got+' of '+Q.length+'.</b> Notice that Jackson appears on both sides of the line: he defended the Union against South Carolina but let Georgia defy Marshall\'s Court.')})});
+    box.appendChild(d);
+  });
+})();
+
+/* ------------------------------------------------ Instrument 03: switch sides */
+(function(){
+  var box=$('#flipInst'),flip=$('#flip'),read=$('#flipRead');
+  var F={'1830':{s:['South Carolina','Nullify the tariff. A state can cancel a federal law it judges unconstitutional.'],n:['President Jackson and Congress','The Union is supreme. The Force Bill lets the army collect federal taxes.'],r:'In the 1830s, slaveholding South Carolina argued for <b>states\' rights</b> to block a national law it said hurt its economy.'},
+         '1850':{s:['Michigan, Wisconsin and other free states','Personal liberty laws, jury trials and state courts that refuse to cooperate with federal slave catchers.'],n:['Slaveholders and their allies in Congress','The Fugitive Slave Act of 1850 sends federal commissioners and marshals into free states.'],r:'In the 1850s the sides flipped. Slaveholders demanded <b>national power</b> to reach into free states, and free states, Michigan among them, used <b>states\' rights</b> to resist.'}};
+  function show(k){var f=F[k];flip.innerHTML='<div class="side st"><h5>Argued for states\' rights</h5><b>'+f.s[0]+'</b><p>'+f.s[1]+'</p></div><div class="side na"><h5>Argued for national power</h5><b>'+f.n[0]+'</b><p>'+f.n[1]+'</p></div>';read.innerHTML=f.r}
+  $$('.key',box).forEach(function(b){b.addEventListener('click',function(){press(box,b);show(b.getAttribute('data-f'))})});
+  show('1830');
+})();
+
+/* ------------------------------------------------ Instrument 04: the tug */
+(function(){
+  var Y=['1791','1819','1833','1850','1862','1868','1877'];
+  var HEAD={'1791':'The Tenth Amendment. Washington does little.','1819':'McCulloch: a national bank and implied powers.','1833':'Jackson kills the bank, beats nullification and lets Georgia ignore the Court.','1850':'The Fugitive Slave Act sends federal power north.','1862':'The war government: taxes, greenbacks, land and colleges.','1868':'The Fourteenth Amendment and the Freedmen\'s Bureau.','1877':'Reconstruction ends. Much of it goes back to the states.'};
+  // s = mostly the states, b = shared, n = mostly the nation
+  var R=[
+   ['Money','$','bbssnnn',['Congress coins money; state banks print the paper','The Second Bank of the U.S. and state banks share','Jackson kills the national bank; state notes rule','State bank notes, thousands of kinds','Greenbacks and national banks','A federal tax drives out state notes','National money stays']],
+   ['Roads and canals','R','sbsbnnb',['States and private companies build','The National Road, the Erie Canal','Jackson\'s veto: build your own','Federal land grants: the Soo lock','Pacific Railway Act','Land and loans for railroads','States and railroads, with old federal grants']],
+   ['Schools and colleges','S','ssssbbs',['Towns and states','Towns and states','Towns and states','Michigan builds public schools and a university','Morrill Act colleges, still run by states','Freedmen\'s Bureau schools','The Bureau is gone; states again']],
+   ['Who is a citizen','C','bbbbbnn',['States, plus a federal naturalization law','States, plus naturalization','States, plus naturalization','States decide; Dred Scott (1857) shuts out Black Americans','Still unsettled in wartime','14th Amendment: born here, a citizen','National citizenship stays on the books']],
+   ['Protecting rights','P','sssssnb',['The Bill of Rights binds only Congress','State constitutions','Barron v. Baltimore: states only','State laws, for and against','State laws','"No State shall": the 14th Amendment','On paper; the Court and troops pull back']],
+   ['Slavery','X','sssnnnn',['Each state decides','Missouri Compromise, but states decide','Each state decides','The Fugitive Slave Act: federal enforcement','Emancipation','Thirteenth Amendment ends it everywhere','Abolished nationally']],
+   ['Help for people in need','H','ssssbbb',['Towns and churches','Towns and counties','Towns and counties','Towns, counties and states','Federal pensions for Union soldiers','The Freedmen\'s Bureau feeds the hungry','Bureau closed; federal pensions grow']],
+   ['Taxes people pay directly','T','bsssnns',['States tax property; Congress, imports and whiskey','States tax; Congress lives on tariffs','States tax; Congress lives on tariffs','States tax; Congress lives on tariffs','The first federal income tax','The income tax continues','Income tax ended in 1872']]
+  ];
+  var POS={s:'14%',b:'50%',n:'86%'};
+  var rows=$('#tugRows'),keys=$('#tugKeys'),read=$('#tugRead'),coins=[],notes=[],yi=-1,cv=null;
+  R.forEach(function(r){var d=document.createElement('div');d.className='trow';d.innerHTML='<span class="rname">'+r[0]+'</span><div class="lane"><i class="coin s" aria-hidden="true">'+r[1]+'</i></div><span class="rnote"></span>';rows.appendChild(d);coins.push($('.coin',d));notes.push($('.rnote',d))});
+  function set(i){
+    if(i===yi)return;yi=i;$('#tugYear').textContent=Y[i];
+    var sc=0,nc=0,moved=0;
+    R.forEach(function(r,k){var st=r[2].charAt(i),c=coins[k];if(c.className.indexOf(' '+st)<0)moved++;c.className='coin '+st;c.style.left=POS[st];notes[k].textContent=r[3][i];if(st==='s')sc++;if(st==='n')nc++});
+    var tilt=(nc-sc)/R.length,target=.5-tilt*.13;
+    $('#beam').style.left=(50+tilt*40)+'%';
+    read.innerHTML='<b>'+Y[i]+'.</b> '+HEAD[Y[i]]+' The states hold '+sc+', the nation holds '+nc+', and '+(R.length-sc-nc)+' are shared.';
+    if(!cv&&HIC){for(var j=0;j<cards.length;j++)if(cards[j].el===$('#tugSheet'))cv=cards[j]}
+    if(cv){cv.target=target;cv.kick=reduce?0:(moved?(target>cv.p?-1:1)*Math.min(14,4+moved*2):0);cv.dirty=true;if(reduce){cv.p=target;cv.v=0}cv.ask()}
+  }
+  Y.forEach(function(y,i){var b=document.createElement('button');b.type='button';b.className='key';b.textContent=y;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){press(keys,b);set(i)});keys.appendChild(b)});
+  press(keys,$$('.key',keys)[0]);set(0);
+  if(HIC){try{var t=new Canvas($('#tugSheet'),'tug');cards.push(t);cv=t;t.p=t.target=.5-((R.filter(function(r){return r[2][0]==='n'}).length-R.filter(function(r){return r[2][0]==='s'}).length)/R.length)*.13;t.ask()}catch(e){document.documentElement.classList.add('no-hic')}}
+  // keep coin motion in sync with the canvas while coins slide
+  coins.forEach(function(c){c.addEventListener('transitionrun',function(){if(cv){cv.dirty=true}})});
+  setInterval(function(){if(cv&&$$('.coin',rows).some(function(c){return c.getAnimations&&c.getAnimations().length})){cv.dirty=true}},60);
+})();
+
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
