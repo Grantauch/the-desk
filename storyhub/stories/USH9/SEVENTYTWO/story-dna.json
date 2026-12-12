@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SEVENTYTWO",
+  "identity": {
+    "tone": [
+      "pageant",
+      "impatient",
+      "defiant",
+      "counting the years"
+    ],
+    "paletteIntent": "The National Woman's Party purple, white and gold, taken from the picket sashes and the ratification banner, on parchment cream, with a deep rose for police and crowds and a leaf green for right answers.",
+    "typographyIntent": "Abril Fatface for banner lettering and headings, the poster face of a picket line; Crimson Pro for reading; Oswald for counters, ballots and labels; Caveat only for Febb Burn's handwriting.",
+    "textureLanguage": [
+      "woven banner cloth",
+      "striped sashes",
+      "split-flap tally tiles",
+      "newsprint halftone",
+      "ruled letter paper"
+    ],
+    "shapeLanguage": "Hanging banners on brass poles, diagonal sash stripes, a seventy-two tick ribbon that fills one tick per year, square state tiles that rise into columns, and a half-circle chamber of seats.",
+    "motionGrammar": [
+      "cloth that moves in the wind and unrolls a new banner from the top",
+      "tally tiles that flap to new numbers",
+      "a roll call that lights seats from left to right",
+      "a letter that unfolds panel by panel",
+      "a banner torn into strips that fall",
+      "no motion when reduced motion is set: banners hang still and every result appears at once"
+    ],
+    "interactionSignature": [
+      "carry a banner",
+      "switch the votes",
+      "raise the map year by year",
+      "call the roll",
+      "sew the stars"
+    ],
+    "densityRhythm": "Each year opens with a sash and a short dated scene, then a single instrument, then a written question; the long middle (Years 65 to 72) speeds up with photographs in pairs.",
+    "archivalBehavior": "Photographs are framed plates with Library of Congress and National Archives credits. Documents students must read closely, such as the declarations, the Kaiser Wilson banner and Febb Burn's letter, are retyped as live text so they can be read aloud, wiped, torn and unfolded.",
+    "endingLanguage": "The page ends on the opening question again and asks the student to weigh what the movement won against who it left waiting."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Purple, white and gold are sampled from the tricolor sashes in the College Day and picket photographs (A08, A09) and the striped banner in A12.",
+    "edgeTreatment": "Square paper plates with thin gold rules; banners hang with soft cloth edges; the tally board and chamber are the only dark panels.",
+    "controlLanguage": "Controls are ballot keys in Oswald capitals that fill with purple when pressed, and purple range sliders that act like counting levers.",
+    "spacingLanguage": "Wide parade spacing between years, with a sash ribbon across the top of each and generous margins around the instruments.",
+    "transitionLanguage": "Years change with a new sash and a ribbon that has filled one more tick; motion lives inside the HTML-in-canvas instruments, not in page transitions."
+  },
+  "referenceImplementation": false
+}

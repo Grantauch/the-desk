@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 107,
+  "catalogueCount": 108,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -534,6 +534,11 @@
     },
     {
       "hub": "ush9-help-wanted.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-seventy-two-years.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }

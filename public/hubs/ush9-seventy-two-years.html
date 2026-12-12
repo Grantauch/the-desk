@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seventy-Two Years | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on women's suffrage from Seneca Falls in 1848 to the Nineteenth Amendment in 1920: the strategies, the setbacks, Michigan's four votes, and the women the amendment still left out.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Caveat:wght@500;600&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2ece0;--bg2:#e8dfcd;--card:#fbf8f1;--rule:#cbbfa9;--ink:#1c1226;--soft:#4b4055;--faint:#62576c;
+  --pur:#4a1d6b;--pur2:#2c1040;--pur3:#6d3c94;--gold:#c99528;--gold2:#e8bd55;--white:#fbf8f1;--rose:#982839;--leaf:#2f5d3a;
+  --disp:'Abril Fatface','Playfair Display',Georgia,serif;--serif:'Crimson Pro',Georgia,'Times New Roman',serif;--cond:'Oswald','Arial Narrow',Arial,sans-serif;--hand:'Caveat','Segoe Print','Comic Sans MS',cursive;
+  --w:min(1140px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.16rem/1.62 var(--serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  repeating-linear-gradient(45deg,rgba(74,29,107,.028) 0 2px,transparent 2px 7px),
+  repeating-linear-gradient(-45deg,rgba(74,29,107,.022) 0 2px,transparent 2px 7px)}
+main{position:relative;z-index:2}
+a{color:var(--pur);text-decoration:underline;text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+h1,h2,h3{overflow-wrap:break-word}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--white);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(ellipse at 72% 10%,#4a2163 0,#2c1040 46%,#1a0826 100%);color:var(--white);padding:40px 0 0;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:150px;pointer-events:none;background:
+  linear-gradient(0deg,#12051b 0 8px,transparent 8px),
+  linear-gradient(0deg,transparent 0 124px,#12051b 124px 131px,transparent 131px),
+  repeating-linear-gradient(90deg,#12051b 0 5px,transparent 5px 30px);opacity:.92}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:34px;align-items:end}
+.kick{font:400 .82rem/1.3 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin:0 0 14px}
+.kick a{color:var(--gold2)}
+h1{font:400 clamp(3rem,8.4vw,6.6rem)/.92 var(--disp);margin:0 0 18px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--gold2)}
+h1 .sub{display:block;font:400 clamp(1.08rem,2.1vw,1.42rem)/1.3 var(--serif);font-style:italic;color:#e9dff2;margin-top:16px;letter-spacing:0}
+.lede{font-size:1.2rem;color:#efe8f5;max-width:34em}
+.qq{border-left:4px solid var(--gold);padding:4px 0 4px 16px;font:600 1.24rem/1.4 var(--serif);color:#fff;margin:22px 0}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 180px}
+.toc a{font:400 .78rem/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;color:#fff;text-decoration:none;border:1px solid rgba(232,189,85,.55);padding:8px 10px 7px;background:rgba(255,255,255,.04)}
+.toc a:hover{background:var(--gold);color:var(--pur2)}
+.pickets{position:relative;padding-bottom:120px}
+.bstage{position:relative;max-width:470px;margin:0 auto}
+.bstage canvas.hic{display:block}
+.pole{height:10px;margin:0 -16px 0;border-radius:6px;background:linear-gradient(#a57b45,#6e4b22);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.bstage.live .pole{display:none}
+.bset{position:relative;display:flex;gap:6%;align-items:stretch;container-type:inline-size;width:100%;aspect-ratio:1/1.28}
+.flag{flex:0 0 34%;display:flex;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#5b2585}.flag i:nth-child(2){background:#f8f3e7}.flag i:nth-child(3){background:#d6a334}
+.ban{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6% 5%;background:
+  repeating-linear-gradient(0deg,rgba(80,60,30,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(80,60,30,.05) 0 1px,transparent 1px 3px),#f6f1e4;
+  color:#1c1226;box-shadow:0 8px 18px rgba(0,0,0,.35);border-top:6px solid #e9e1cf}
+.bt{font:400 8.4cqw/1.08 var(--disp);text-transform:uppercase;margin:0;letter-spacing:.01em}
+.bt small{display:block;font:600 3.5cqw/1.25 var(--serif);text-transform:none;margin-top:4%}
+.bt.k{font-size:6.6cqw}
+.bpick{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.bpick .key{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(232,189,85,.6)}
+.bpick .key[aria-pressed=true]{background:var(--gold2);color:var(--pur2);border-color:var(--gold2)}
+.bcap{font:400 .95rem/1.45 var(--serif);color:#e6dcef;text-align:center;margin:10px auto 0;max-width:30em}
+
+/* sections */
+.yr{position:relative;padding:64px 0 38px}
+.yr+.yr{border-top:1px solid var(--rule)}
+.sstage{position:relative;margin:0 0 6px}
+.sstage canvas.hic{display:block}
+.sash{position:relative;display:flex;align-items:center;gap:14px;min-height:50px;padding:0 16px;color:#fff;overflow:hidden;background:
+  repeating-linear-gradient(115deg,#4a1d6b 0 34px,#f4efe3 34px 44px,#d29e31 44px 58px,#f4efe3 58px 68px)}
+.sash span{position:relative;z-index:1;background:var(--pur2);padding:7px 12px 6px;font:400 .86rem/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.sash .yno{background:var(--gold2);color:var(--pur2);font-weight:600}
+.sash .pl{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.rib{height:8px;margin:0 0 30px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/72 - 1px),var(--bg) calc(100%/72 - 1px) calc(100%/72)),linear-gradient(90deg,var(--pur) 0 calc(var(--n)/72*100%),var(--gold) calc(var(--n)/72*100%) calc((var(--n) + 1)/72*100%),#d9cfbd calc((var(--n) + 1)/72*100%))}
+.yr h2{font:400 clamp(2.1rem,5vw,3.5rem)/1.02 var(--disp);margin:0 0 20px;color:var(--pur2);max-width:18em}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:44px;align-items:start}
+.prose{max-width:40em}
+.stack{display:grid;gap:22px}
+blockquote{margin:22px 0;padding:6px 0 6px 22px;border-left:3px solid var(--gold);font:italic 400 1.24rem/1.5 var(--serif);color:var(--ink)}
+blockquote cite{display:block;font:400 .78rem/1.4 var(--cond);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-top:8px}
+.plate{margin:0;background:var(--card);border:1px solid var(--rule);padding:10px 10px 8px;box-shadow:0 12px 26px rgba(44,16,64,.14);position:relative}
+.plate::before{content:"";position:absolute;left:-1px;top:-1px;width:56px;height:6px;background:linear-gradient(90deg,var(--pur) 0 33%,#fff 33% 66%,var(--gold) 66%)}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .95rem/1.45 var(--serif);padding:10px 2px 2px}
+.plate figcaption small{display:block;font:400 .74rem/1.4 var(--cond);letter-spacing:.04em;color:var(--faint);margin-top:6px}
+.plate.sm{max-width:360px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:30px}
+.wide{margin-top:30px}
+
+/* instruments */
+.inst{margin:30px 0 8px;background:var(--card);border:1px solid var(--rule);box-shadow:0 14px 30px rgba(44,16,64,.12);padding:0 20px 20px;position:relative}
+.inst>.lab{margin:0 -20px 16px;padding:10px 20px 9px;background:var(--pur2);color:#fff;font:400 .8rem/1.2 var(--cond);letter-spacing:.16em;text-transform:uppercase}
+.inst>.lab b{color:var(--gold2);font-weight:600}
+.how{font-size:1.04rem;color:var(--soft);margin:0 0 14px}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.key{font:400 .84rem/1.2 var(--cond);letter-spacing:.06em;text-transform:uppercase;background:var(--white);color:var(--pur2);border:1px solid var(--pur3);padding:9px 12px 8px;cursor:pointer;border-radius:2px}
+.key:hover{background:#efe6f6}
+.key[aria-pressed=true]{background:var(--pur);color:#fff;border-color:var(--pur)}
+.readout{font:400 1.04rem/1.55 var(--serif);min-height:3.2em;margin:12px 0 0}
+.readout b{font-family:var(--cond);font-weight:600;letter-spacing:.03em}
+.stage{position:relative}
+.stage canvas.hic{display:block;touch-action:pan-y}
+input[type=range]{width:100%;accent-color:var(--pur)}
+.rlab{display:flex;justify-content:space-between;gap:12px;font:400 .86rem/1.3 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:12px}
+.rlab output{font-weight:600;color:var(--pur2)}
+
+/* declaration wipe */
+.docs{position:relative}
+.doc{background:#fbf7ec;border:1px solid #d8ccb4;padding:22px 24px 18px;font:400 1.04rem/1.55 var(--serif);color:#231a14}
+.doc h4{font:400 1.25rem/1.15 var(--disp);margin:0 0 4px}
+.doc .yrlab{font:400 .74rem/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 12px}
+.doc p{margin:0 0 .7em}
+.doc mark{background:linear-gradient(transparent 58%,rgba(232,189,85,.75) 58%);color:inherit;padding:0 1px}
+.doc.old mark{background:linear-gradient(transparent 58%,rgba(109,60,148,.25) 58%)}
+.doc.new{background:#fffaf0;border-color:var(--gold)}
+.stage:not(.live) .docs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.stage:not(.live) .wipectl{display:none}
+.wipectl{margin-top:10px}
+
+/* docket */
+.deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.card{display:block;width:100%;min-height:15.5em;text-align:left;font:inherit;color:var(--ink);background:#fffdf7;border:1px solid #cdbfa6;padding:14px 14px 12px;cursor:pointer;border-radius:3px;box-shadow:0 4px 10px rgba(44,16,64,.08);position:relative}
+.card .front,.card .back{display:block}
+.card .back{display:none}
+.card.flipped .front{display:none}
+.card.flipped .back{display:block}
+.card b{display:block;font:400 1.22rem/1.1 var(--disp);color:var(--pur2);margin-bottom:6px}
+.card i{display:block;font:400 .74rem/1.3 var(--cond);letter-spacing:.1em;text-transform:uppercase;font-style:normal;color:var(--faint);margin-bottom:10px}
+.card em{display:block;font:400 .98rem/1.45 var(--serif);font-style:normal}
+.card u{display:inline-block;margin-top:12px;font:400 .74rem/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:3px;color:var(--pur)}
+.card .stamp{display:inline-block;font:600 1rem/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;border:3px double currentColor;padding:6px 9px 5px;transform:rotate(-4deg);margin:2px 0 12px}
+.card .back em{font-size:.95rem}
+.st-yes{color:var(--leaf)}.st-no{color:var(--rose)}.st-mid{color:#7a5a12}
+.card.flipped{background:#fbf3e3}
+
+/* flap board */
+.board{position:relative;background:#140a1c;color:#f4ecd8;padding:16px 16px 14px;border-radius:6px;box-shadow:inset 0 0 0 2px #3a2350,0 12px 24px rgba(20,6,30,.35);container-type:inline-size;width:100%;max-width:640px}
+.brow{display:flex;align-items:center;gap:1.2cqw;margin:0 0 2cqw}
+.brow:last-child{margin-bottom:0}
+.brow .bl{flex:0 0 17cqw;font:600 3.4cqw/1 var(--cond);letter-spacing:.14em;text-transform:uppercase}
+.brow.y .bl{color:var(--gold2)}.brow.n .bl{color:#c9b6dd}
+.d{display:inline-block;width:8.6cqw;height:11.5cqw;text-align:center;font:400 8.2cqw/11.5cqw var(--disp);background:linear-gradient(#2a1838 0 49.4%,#05010a 49.4% 50.6%,#241431 50.6%);border-radius:.8cqw;box-shadow:inset 0 0 0 1px #3d2752}
+.d.c{width:3cqw;background:none;box-shadow:none}
+.brow .note{font:400 2.6cqw/1.2 var(--cond);letter-spacing:.08em;text-transform:uppercase;color:#b9a8cb;margin-left:auto}
+.bar{position:relative;height:30px;background:#d9cfe3;border:1px solid #8a7a9a;overflow:hidden;margin-top:14px}
+.bar .y,.bar .sw{position:absolute;top:0;bottom:0;left:0}
+.bar .y{background:var(--gold)}
+.bar .sw{background:repeating-linear-gradient(45deg,var(--gold2) 0 4px,#f6dc95 4px 8px)}
+.bar .half{position:absolute;top:-4px;bottom:-4px;left:50%;width:2px;background:var(--pur2)}
+.bar.z{height:22px}
+.zl{display:flex;justify-content:space-between;font:400 .74rem/1.3 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+
+/* map */
+.mapgrid{position:relative;width:calc(var(--s,40px)*11);height:calc(var(--s,40px)*7);max-width:100%}
+.tile{position:absolute;width:var(--s,40px);height:var(--s,40px);border:1px solid #f4efe3;background:#ddd3c1;color:#5a4f62;display:flex;flex-direction:column;align-items:center;justify-content:center;font:600 calc(var(--s,40px)*.3)/1 var(--cond);letter-spacing:.04em}
+.tile small{font:400 calc(var(--s,40px)*.2)/1.1 var(--cond);opacity:.9;margin-top:2px}
+.tile.on{background:var(--pur);color:#fff}
+.tile.terr{background:var(--pur3)}
+.tile.south{background:repeating-linear-gradient(45deg,var(--pur) 0 5px,#b18a3a 5px 8px)}
+.maplegend{display:flex;flex-wrap:wrap;gap:14px;font:400 .8rem/1.3 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:10px}
+.maplegend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px;background:var(--pur)}
+.maplegend i.o{background:#ddd3c1}.maplegend i.s{background:repeating-linear-gradient(45deg,var(--pur) 0 3px,#b18a3a 3px 5px)}
+
+/* press */
+.press{background:#f6f0e2;padding:10px;border:1px solid #cbbd9f}
+.press img{display:block;width:100%;height:auto}
+.press p{font:400 .78rem/1.3 var(--cond);letter-spacing:.08em;text-transform:uppercase;color:#3c3346;margin:8px 0 0;text-align:center}
+
+/* antis */
+.args{display:grid;gap:10px}
+.arg{background:#fffdf7;border:1px solid #cdbfa6;border-left:5px solid var(--rose)}
+.arg summary{cursor:pointer;padding:12px 14px;font:600 1.05rem/1.4 var(--serif);list-style:none}
+.arg summary::-webkit-details-marker{display:none}
+.arg summary::before{content:"Anti";display:inline-block;font:600 .7rem/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;background:var(--rose);color:#fff;padding:4px 6px 3px;margin-right:10px;vertical-align:2px}
+.arg[open] summary{border-bottom:1px dashed #cdbfa6}
+.arg div{padding:12px 14px 14px;font-size:1.02rem}
+.arg div::before{content:"Answer";display:inline-block;font:600 .7rem/1 var(--cond);letter-spacing:.12em;text-transform:uppercase;background:var(--pur);color:#fff;padding:4px 6px 3px;margin-right:10px;vertical-align:2px}
+
+/* sorter */
+.tactics{display:grid;gap:10px}
+.tac{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;background:#fffdf7;border:1px solid #cdbfa6;padding:12px 14px}
+.tac p{margin:0;font-size:1.02rem}
+.tac .keys{margin:0;flex-wrap:nowrap}
+.tac .why{grid-column:1/-1;font-size:.98rem;color:var(--soft);border-top:1px dashed #cdbfa6;padding-top:8px}
+.tac .why:empty{display:none}
+.tac.right{border-color:var(--leaf);box-shadow:inset 4px 0 0 var(--leaf)}
+.tac.wrong{box-shadow:inset 4px 0 0 var(--rose)}
+
+/* kaiser */
+.kaiser{background:#f6f1e4;color:#1c1226;padding:22px 20px 20px;text-align:center;border-top:6px solid #e9e1cf;box-shadow:0 8px 18px rgba(0,0,0,.2);container-type:inline-size}
+.kaiser .kw{font:400 11cqw/1 var(--disp);text-transform:uppercase;margin:0 0 10px}
+.kaiser p{font:600 4.1cqw/1.35 var(--serif);margin:0 0 .5em}
+.kaiser p.big{font:400 5.6cqw/1.15 var(--disp);text-transform:uppercase;margin-top:.6em}
+.stage:not(.live) .tearctl{display:none}
+
+/* chamber */
+.chamber{width:100%;max-width:640px;margin:0 auto}
+.chamber svg{display:block;width:100%;height:auto}
+.ttbar{position:relative;height:28px;background:#e6dfd2;border:1px solid #9c8fa8;margin-top:14px}
+.ttbar .y{position:absolute;left:0;top:0;bottom:0;background:var(--gold)}
+.ttbar .n{position:absolute;right:0;top:0;bottom:0;background:var(--pur3)}
+.ttbar .line{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--pur2)}
+.ttbar .line::after{content:attr(data-l);position:absolute;top:-18px;left:50%;transform:translateX(-50%);font:600 .7rem/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;color:var(--pur2)}
+
+/* letter */
+.letterbox{max-width:600px}
+.letter{background:#fbf6e8;color:#2a1d14;padding:30px 30px 26px;border:1px solid #d9cba9;box-shadow:0 10px 24px rgba(44,16,64,.14);background-image:repeating-linear-gradient(0deg,transparent 0 33px,rgba(60,90,140,.14) 33px 34px)}
+.letter p{font:500 1.42rem/34px var(--hand);margin:0 0 34px}
+.letter .sig{text-align:right;margin:0}
+.letter .lh{font:400 .72rem/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#7a6650;margin:0 0 34px;line-height:34px}
+.foldctl{display:none;margin-top:10px}
+.stage.live .foldctl{display:flex}
+
+/* stars */
+.sban{position:relative;width:100%;background:#4a1d6b;color:#fff;padding:5% 6% 0;container-type:inline-size;box-shadow:0 10px 20px rgba(0,0,0,.3)}
+.sban h4{font:400 7cqw/1 var(--disp);margin:0 0 1cqw;text-align:center;color:#f6e4ad}
+.sban .cnt{text-align:center;font:400 3.2cqw/1 var(--cond);letter-spacing:.16em;text-transform:uppercase;margin:0 0 3cqw;color:#e5d6f1}
+.stars{display:grid;grid-template-columns:repeat(6,1fr);gap:1.6cqw 1cqw;padding-bottom:4cqw}
+.stars span{display:flex;flex-direction:column;align-items:center;font:400 2.4cqw/1 var(--cond);letter-spacing:.08em;color:rgba(255,255,255,.38)}
+.stars span::before{content:"\2605";font-size:7.4cqw;line-height:1;color:rgba(255,255,255,.14)}
+.stars span.lit{color:#fff}
+.stars span.lit::before{color:#f2c94c}
+.stars span.new::before{color:#fff6cf}
+.sban .stripes{display:flex;height:9cqw;margin:0 -6.4%}
+.sban .stripes i{flex:1}
+.sban .stripes i:nth-child(1){background:#f8f3e7}.sban .stripes i:nth-child(2){background:#d6a334}.sban .stripes i:nth-child(3){background:#f8f3e7}
+.sstage2{position:relative;max-width:460px;margin:0 auto}
+.sstage2.live .pole{display:none}
+
+/* who waited */
+.vdeck{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.vdeck .card{min-height:16.5em}
+
+/* questions, terms, footer */
+.q{margin:28px 0 6px;background:#fffdf7;border:1px solid #cdbfa6;border-left:6px solid var(--pur);padding:16px 18px}
+.q label{display:block;font:700 1.08rem/1.45 var(--serif);margin-bottom:10px}
+.q label::before{content:"Write";display:inline-block;font:600 .7rem/1 var(--cond);letter-spacing:.14em;text-transform:uppercase;background:var(--gold2);color:var(--pur2);padding:4px 7px 3px;margin-right:10px;vertical-align:2px}
+.q textarea{width:100%;font:400 1.06rem/1.6 var(--serif);padding:12px;border:1px solid #ab9e86;background:#fff;color:var(--ink);resize:vertical;min-height:7.5em;border-radius:2px}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.term{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--pur);padding:14px 16px;font-size:1.02rem;line-height:1.5}
+.term b{display:block;font:400 1.3rem/1.1 var(--disp);color:var(--pur2);margin-bottom:6px}
+.term i{display:block;font:400 .76rem/1.4 var(--cond);letter-spacing:.06em;font-style:normal;color:var(--soft);margin-top:8px}
+.close{background:var(--pur2);color:#f4ecf8;padding:70px 0 50px}
+.close h2{color:#fff}
+.close .q{color:var(--ink)}
+.close p{max-width:42em}
+footer{padding:56px 0 130px;font-size:.98rem;color:var(--soft)}
+footer h3{font:600 .8rem/1.3 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+footer li{margin-bottom:5px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(242,236,224,.98) 62%,rgba(242,236,224,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:400 .82rem/1 var(--cond);letter-spacing:.1em;text-transform:uppercase;background:var(--card);color:var(--pur2);border:1px solid var(--pur3);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--pur2);color:#fff;border-color:var(--pur2)}
+.castnow{font:400 .8rem/1.2 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--pur2);color:#fff;padding:16px 18px;font:400 1.04rem/1.5 var(--serif);box-shadow:0 14px 34px rgba(20,6,30,.35);border-top:4px solid var(--gold2)}
+.castpanel b{display:block;font:600 .74rem/1 var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .toc{margin-bottom:24px}
+  .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+  .stack{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+}
+@media (max-width:560px){
+  body{font-size:1.1rem}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.74rem}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .tac{grid-template-columns:minmax(0,1fr)}
+  .tac .keys{flex-wrap:wrap}
+  .inst{padding:0 14px 16px}
+  .inst>.lab{margin:0 -14px 14px;padding-left:14px}
+  .sash span{font-size:.74rem;letter-spacing:.1em;padding:6px 8px 5px}
+  .sash .pl{display:none}
+  .doc{padding:16px}
+  .letter{padding:22px 18px}
+  .letter p{font-size:1.28rem}
+}
+@media (max-width:400px){.yr h2{font-size:1.9rem}h1{font-size:2.7rem}}
+main>[data-desk-resume]{padding:0 clamp(14px,4vw,40px)}
+@media (max-width:400px){#desk-read-aloud{--ds-lift:66px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#seneca">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="Seventy-Two Years" data-who="The women who demanded the vote from 1848 to 1920, the men who voted on whether to let them, and the Michigan women who were part of it." data-what="The long fight for women's suffrage, from the Seneca Falls Convention to the Nineteenth Amendment, and the women it still left out." data-when="July 1848 to August 1920, and after." data-where="Seneca Falls, Rochester, Detroit, Battle Creek, Lansing, the western states, Washington, D.C., and Nashville.">
+ <div class="wrap">
+  <div>
+   <p class="kick">U.S. History 9 · Unit 3 · The Progressive Era · Michigan 6.3.4</p>
+   <h1>seventy-two <em>years</em><span class="sub">The fight for women's votes, from Seneca Falls to the Nineteenth Amendment, 1848 to 1920</span></h1>
+   <p class="lede">In July 1848 a meeting in Seneca Falls, New York, demanded the vote for women. Newspapers mocked it. In August 1920 the Nineteenth Amendment made it law. Of the hundred people who signed that first declaration, only one, Charlotte Woodward, is known to have lived to see the day.</p>
+   <p class="qq">Why did it take seventy-two years, and who was still left waiting when it was done?</p>
+   <nav class="toc" aria-label="Years in this lesson">
+    <a href="#seneca">Year 0</a><a href="#depart">Year 23</a><a href="#michigan">Michigan</a><a href="#west">The West</a><a href="#parade">Year 65</a><a href="#antis">The antis</a><a href="#roads">Two roads</a><a href="#sentinels">Year 69</a><a href="#twothirds">Two-thirds</a><a href="#burn">Year 72</a><a href="#after">After</a><a href="#close">Write</a>
+   </nav>
+  </div>
+  <div class="pickets">
+   <div class="bstage" id="heroStage">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="bset" id="heroSet">
+     <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+     <div class="ban"><p class="bt" id="heroText">Mr. President how long must women wait for liberty</p></div>
+    </div>
+   </div>
+   <div class="bpick keys" role="group" aria-label="Choose a banner the pickets carried">
+    <button type="button" class="key" data-b="0" aria-pressed="true">January 1917</button>
+    <button type="button" class="key" data-b="1" aria-pressed="false">Also January</button>
+    <button type="button" class="key" data-b="2" aria-pressed="false">August 1917</button>
+    <button type="button" class="key" data-b="3" aria-pressed="false">After jail</button>
+   </div>
+   <p class="bcap" id="heroCap" aria-live="polite">The words of a real banner carried at the White House gates in January 1917, beside the purple, white and gold flag of the National Woman's Party.</p>
+  </div>
+ </div>
+</header>
+
+<section class="yr" id="seneca" data-title="Year 0 · Seneca Falls" data-who="Elizabeth Cady Stanton, Lucretia Mott, Frederick Douglass and about three hundred women and men at a two-day meeting." data-what="The Seneca Falls Convention and its Declaration of Sentiments, the first organized demand in the United States for women's right to vote." data-when="July 19 and 20, 1848." data-where="The Wesleyan Chapel in Seneca Falls, New York.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 0</span><span>1848</span><span class="pl">Seneca Falls, New York</span></div></div>
+  <div class="rib" style="--n:0" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>All men and women are created equal</h2>
+    <p>In the summer of 1848, Elizabeth Cady Stanton was a mother of three living in Seneca Falls, a mill town in upstate New York. Over tea with Lucretia Mott, a Quaker minister who had fought slavery for years, she agreed to call a public meeting about "the social, civil, and religious condition and rights of woman." About three hundred people came.</p>
+    <p>Stanton wrote the meeting's statement herself, and she borrowed on purpose. Her Declaration of Sentiments copied the Declaration of Independence almost word for word, then changed who the tyrant was. Instead of the king, it was man. Instead of a list of the king's crimes, it listed what men and the law had done to women.</p>
+    <blockquote>"He has never permitted her to exercise her inalienable right to the elective franchise. He has compelled her to submit to laws, in the formation of which she had no voice."<cite>Declaration of Sentiments, Seneca Falls, July 1848</cite></blockquote>
+    <p>The meeting voted on twelve resolutions. Eleven passed with no one against them. The ninth, which demanded the vote, almost failed. Even some of Stanton's allies thought it would make the whole cause look ridiculous. Frederick Douglass, who had escaped slavery and published an antislavery newspaper in nearby Rochester, stood up and argued for it. It passed. One hundred people signed the declaration, 68 women and 32 men.</p>
+    <p>Newspapers mocked it. Some signers asked to have their names taken off. But the demand had been made in public, in the language of the nation's founding, and it could not be taken back.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/seventy-two-years/assets/stanton-anthony.webp" width="900" height="1338" alt="Two older women in a studio portrait. Elizabeth Cady Stanton, seated, with white curled hair and a white shawl, looks down at a paper held by Susan B. Anthony, who stands beside her in a dark dress and spectacles." loading="lazy"><figcaption>Elizabeth Cady Stanton, seated, and Susan B. Anthony. Anthony was not at Seneca Falls. The two met in 1851 and worked together for the next fifty years, Stanton writing and Anthony organizing.<small>Library of Congress, Prints and Photographs Division</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="declInst">
+   <p class="lab"><b>Instrument</b> · Two declarations</p>
+   <p class="how">Drag the line across the page, or use the slider. Left of the line is Stanton's 1848 declaration. Right of it is Thomas Jefferson's from 1776. The marked words are the ones she changed.</p>
+   <div class="stage" id="declStage">
+    <div class="docs" id="declDocs">
+     <div class="doc old" id="docOld">
+      <h4>The Declaration of Independence</h4>
+      <p class="yrlab">Philadelphia · July 4, 1776</p>
+      <p>We hold these truths to be self-evident, that <mark>all men</mark> are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.</p>
+      <p>The history of <mark>the present King of Great Britain</mark> is a history of repeated injuries and usurpations, all having in direct object the establishment of an absolute Tyranny <mark>over these States</mark>. To prove this, let Facts be submitted to a candid world.</p>
+      <p>He has refused his Assent to Laws, the most wholesome and necessary for the public good.</p>
+     </div>
+     <div class="doc new" id="docNew">
+      <h4>The Declaration of Sentiments</h4>
+      <p class="yrlab">Seneca Falls · July 1848</p>
+      <p>We hold these truths to be self-evident: that <mark>all men and women</mark> are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness.</p>
+      <p>The history of <mark>mankind is a history of repeated injuries and usurpations on the part of man toward woman</mark>, having in direct object the establishment of an absolute tyranny <mark>over her</mark>. To prove this, let facts be submitted to a candid world.</p>
+      <p><mark>He has never permitted her to exercise her inalienable right to the elective franchise.</mark></p>
+     </div>
+    </div>
+   </div>
+   <div class="wipectl"><label class="rlab" for="declRange"><span>1848</span><output id="declOut">Halfway</output><span>1776</span></label><input type="range" id="declRange" min="0" max="100" value="50" data-desk-skip></div>
+  </div>
+  <div class="q"><label for="q-seneca-1">Stanton copied the Declaration of Independence on purpose. Why would borrowing those famous words make her demand harder to dismiss? Use one change she made from the instrument above.</label><textarea id="q-seneca-1" data-q="Seneca Falls: why borrow the Declaration of Independence?" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="depart" data-title="Year 23 · Women try the polls" data-who="Nannette Gardner and Catharine Stebbins in Detroit, Sojourner Truth in Battle Creek, Susan B. Anthony in Rochester, and Virginia Minor in St. Louis." data-what="Women argued the Fourteenth Amendment already made them voters, and went to the polls to prove it. The Supreme Court said no." data-when="1871 to 1875." data-where="Detroit and Battle Creek, Michigan; Rochester, New York; St. Louis, Missouri; the Supreme Court in Washington.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 23</span><span>1871 to 1875</span><span class="pl">Detroit · Battle Creek · Rochester · St. Louis</span></div></div>
+  <div class="rib" style="--n:23" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>I shall never pay a dollar</h2>
+    <p>After the Civil War, the Fourteenth Amendment of 1868 said that everyone born in the United States was a citizen. Its second section also used the word "male," the first time the Constitution ever had. The Fifteenth Amendment of 1870 said no one could be kept from voting because of race. It said nothing about sex. The women's movement split in two over whether to support it, a story told in <a href="/hubs/ush9-self-evident.html#ballot">Self Evident</a>.</p>
+    <p>Then some suffragists tried a bold new idea. If women were citizens, they argued, and citizens could vote, then women already had the right. They only had to use it. Across the country, women walked into polling places.</p>
+    <p>Two of the first tries were in Detroit. In the spring of 1871, Nannette Gardner, a widow who paid taxes, asked to register. Catharine Stebbins, who had signed the Seneca Falls declaration twenty-three years earlier, asked too. They got different answers. In November 1872, Sojourner Truth, who had escaped slavery and made her home in Battle Creek, went to the polls there.</p>
+    <p>That same month, Susan B. Anthony and fifteen other women voted in Rochester, New York. Anthony was arrested and tried in June 1873. The judge, Ward Hunt, ordered the all-male jury to find her guilty and fined her $100.</p>
+    <blockquote>"May it please your honor, I shall never pay a dollar of your unjust penalty."<cite>Susan B. Anthony at her sentencing, June 1873</cite></blockquote>
+    <p>She never did, and the government never tried to collect. But in 1875 the Supreme Court closed the door. Virginia Minor of St. Louis had sued when she was refused registration. All nine justices ruled against her: being a citizen did not include a right to vote, because "the Constitution of the United States does not confer the right of suffrage upon any one." From then on, the only way forward was a new amendment. In 1878 Senator Aaron Sargent of California introduced one, in words Anthony helped write. Congress would not pass those same words for forty-one years.</p>
+   </div>
+   <div class="stack">
+    <div class="inst" id="docketInst" style="margin-top:0">
+     <p class="lab"><b>Instrument</b> · The docket</p>
+     <p class="how">Five women, five tries at the ballot box. Turn over each case file to see what happened.</p>
+     <div class="stage" id="docketStage">
+      <div class="deck" id="docket">
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>Nannette Gardner</b><i>Detroit · April 1871</i><em>A widow who owns property and pays taxes in the Ninth Ward asks to be registered.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-yes">Voted</strong><em>The ward's board of registration voted 12 to 6 to keep her name on the list. She cast her ballot on April 3, 1871, one of the first women in Michigan to vote.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>Catharine Stebbins</b><i>Detroit · 1871</i><em>A married woman, and a signer of the Seneca Falls declaration in 1848, asks to be registered.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-no">Struck off</strong><em>Her name was removed from the list. Officials reasoned that her husband could vote, so the household already had its say.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>Sojourner Truth</b><i>Battle Creek · November 1872</i><em>The famous speaker, who escaped slavery in New York, goes to the polls in her Michigan hometown.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-no">Turned away</strong><em>She was refused a ballot. She kept speaking for the vote for Black Americans and for women until her death in Battle Creek in 1883.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>Susan B. Anthony</b><i>Rochester · November 1872</i><em>She persuades the inspectors to register her, and votes in the presidential election.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-mid">Arrested</strong><em>Charged with a federal crime and found guilty on the judge's order. Fined $100, which she never paid.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>Virginia Minor</b><i>St. Louis · 1872</i><em>Refused registration, she sues the registrar. Married women could not sue alone, so her husband files with her.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-no">Denied</strong><em>Minor v. Happersett, 1875. The Supreme Court, 9 to 0: citizenship does not bring the right to vote. The courts are closed to the argument.</em></span></button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="q"><label for="q-depart-1">The Supreme Court said in 1875 that being a citizen did not include a right to vote. Why did that ruling push women toward amending the Constitution instead of going to court or to the polls? Use one of the five case files.</label><textarea id="q-depart-1" data-q="Why did Minor v. Happersett push women toward an amendment?" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="michigan" data-title="Michigan · Four votes" data-who="Michigan's voters, all of them men; Michigan suffragists; and Anna Howard Shaw, who grew up near Big Rapids and led the national movement." data-what="Four statewide votes on letting Michigan women vote. Three failed. The fourth passed." data-when="1874, 1912, 1913 and 1918." data-where="Every county in Michigan, and the State Capitol in Lansing.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Years 26 to 70</span><span>1874 to 1918</span><span class="pl">Lansing · every county in Michigan</span></div></div>
+  <div class="rib" style="--n:26" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The men of Michigan vote on it four times</h2>
+    <p>Michigan women first sent the legislature a petition for the vote in 1855. They sent more at almost every session after that. Changing the state constitution took a statewide vote, and the only people allowed to cast it were men.</p>
+    <p>The first try came in 1874. It lost by more than three to one. Women won small pieces over the next thirty years: a vote on school matters for those who paid school taxes in 1881, a city election law in 1893 that the Michigan Supreme Court threw out the same year, and in 1908 a vote on local tax and bond questions for women who owned taxed property.</p>
+    <p>In 1912 Governor Chase Osborn called the legislature into special session, and it put full suffrage on the November ballot. Nearly half a million men voted. The amendment lost by 760 votes. Suffragists charged that some precincts had miscounted or held back ballots, but the official count stood. Supporters rushed it back onto the ballot in the spring of 1913, and it lost by almost a hundred thousand.</p>
+    <p>In 1917 the legislature gave Michigan women the right to vote for president and sent the amendment to the voters again. On November 5, 1918, six days before the end of World War I, it passed.</p>
+    <p>One of the movement's national leaders grew up in Michigan. Anna Howard Shaw was born in England in 1847. In 1859 her family moved to a wilderness claim north of Big Rapids, where she helped clear the land and, as a teenager, taught school. She studied at Albion College, became the first woman ordained a minister by the Methodist Protestant Church, earned a medical degree, and led the National American Woman Suffrage Association from 1904 to 1915.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/seventy-two-years/assets/shaw-1918.webp" width="1024" height="826" alt="Anna Howard Shaw, an older woman with white hair, seated at a large desk with an inkstand, in a dark wood-paneled office." loading="lazy"><figcaption>Anna Howard Shaw at her desk around 1918, when she led the Woman's Committee of the Council of National Defense during World War I.<small>National Photo Company Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="miInst">
+   <p class="lab"><b>Instrument</b> · Change their minds</p>
+   <p class="how">Pick a year to bring up the official count. Then slide to see how many men would have had to switch sides to change the result.</p>
+   <div class="keys" role="group" aria-label="Choose a Michigan vote">
+    <button type="button" class="key" data-y="1874" aria-pressed="false">1874</button>
+    <button type="button" class="key" data-y="1912" aria-pressed="true">1912</button>
+    <button type="button" class="key" data-y="1913" aria-pressed="false">1913</button>
+    <button type="button" class="key" data-y="1918" aria-pressed="false">1918</button>
+   </div>
+   <div class="stage" id="boardStage">
+    <div class="board" id="board" aria-hidden="true">
+     <div class="brow y"><span class="bl">Yes</span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d c"></span><span class="d"></span><span class="d"></span><span class="d"></span></div>
+     <div class="brow n"><span class="bl">No</span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d c"></span><span class="d"></span><span class="d"></span><span class="d"></span></div>
+     <div class="brow"><span class="bl" id="boardYear">1912</span><span class="note" id="boardNote">Men only</span></div>
+    </div>
+   </div>
+   <div class="bar" id="miBar" aria-hidden="true"><span class="y"></span><span class="sw"></span><i class="half"></i></div>
+   <div class="zl"><span>Yes</span><span>Half</span><span>No</span></div>
+   <div class="bar z" id="miZoom" aria-hidden="true"><span class="y"></span><span class="sw"></span><i class="half"></i></div>
+   <div class="zl"><span>49 percent</span><span>The middle of the bar, magnified 50 times</span><span>51 percent</span></div>
+   <label class="rlab" for="miRange"><span id="miRangeLab">Men who switch from no to yes</span><output id="miN">0</output></label>
+   <input type="range" id="miRange" min="0" max="1000" value="0" step="1" data-desk-skip>
+   <p class="readout" id="miOut" aria-live="polite"></p>
+  </div>
+  <div class="q"><label for="q-mich-1">Use the instrument. In 1912, how many men would have had to change their votes for Michigan women to win? What do that number and the 1913 result tell you about how hard it was to win the vote one state at a time?</label><textarea id="q-mich-1" data-q="Michigan's 1912 and 1913 votes" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="west" data-title="The West went first" data-who="Lawmakers and voters in the western territories and states, and the women who campaigned there." data-what="State by state, women won full voting rights in the West decades before the national amendment." data-when="1869 to 1918." data-where="Wyoming, Utah, Colorado and Idaho first, then the Pacific coast, then the rest of the country.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Years 21 to 70</span><span>1869 to 1918</span><span class="pl">Wyoming · Utah · Colorado · Idaho · the Pacific coast</span></div></div>
+  <div class="rib" style="--n:21" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The West went first</h2>
+    <p>The first place in the United States to give women full voting rights was not a big eastern state. It was the Wyoming Territory, in 1869. The Utah Territory followed in 1870. When Wyoming asked to become a state in 1890, some members of Congress wanted it to drop women's suffrage first. Wyoming's lawmakers answered that they would rather stay out of the Union than come in without women's votes. Congress let Wyoming in.</p>
+    <p>Utah's story ran backward and forward. Congress took the vote away from Utah women in 1887, in a law aimed at the Mormon church's practice of polygamy. Utah women won it back when Utah became a state in 1896. Colorado voters approved suffrage in 1893 and Idaho in 1896. Then nothing for fourteen years, until Washington in 1910 and California in 1911 started a second wave.</p>
+    <p>Historians give several reasons the West moved first. New territories wanted settlers, and families. Western politics were newer and easier to change. Farmers' and workers' movements there backed suffrage. And in a few places, men who already held power expected women's votes to help them keep it.</p>
+    <p>By 1918, women in fifteen states could vote in every election. That changed the math in Washington. Senators and representatives from those states now had women voters at home, and every presidential candidate had to think about them too.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/seventy-two-years/assets/catt-1909.webp" width="756" height="968" alt="Carrie Chapman Catt, a woman with curly gray hair in an embroidered dark jacket, in a formal half-length portrait." loading="lazy"><figcaption>Carrie Chapman Catt grew up in Iowa and organized in the western campaigns of the 1890s, including Colorado's win in 1893.<small>National Photo Company Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="mapInst">
+   <p class="lab"><b>Instrument</b> · The rising map</p>
+   <p class="how">Move through the years. A state turns purple when women there win full voting rights. The taller it stands, the longer women there had already been voting.</p>
+   <div class="stage" id="mapStage">
+    <div class="mapgrid" id="mapGrid" aria-hidden="true"></div>
+   </div>
+   <label class="rlab" for="mapRange"><span>1868</span><output id="mapYear">1912</output><span>1920</span></label>
+   <input type="range" id="mapRange" min="1868" max="1920" value="1912" step="1" data-desk-skip>
+   <div class="maplegend"><span><i></i>Full voting rights</span><span><i class="o"></i>Not yet</span><span><i class="s"></i>1920: most Black women still kept out</span></div>
+   <p class="readout" id="mapOut" aria-live="polite"></p>
+  </div>
+  <div class="q"><label for="q-west-1">Look at the map in 1896, 1914 and 1918. Describe the pattern you see. Then explain why it would matter in Washington, D.C., that women already voted in so many western states.</label><textarea id="q-west-1" data-q="The West went first: pattern and why it mattered" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="parade" data-title="Year 65 · The parade" data-who="About 5,000 marchers led by Inez Milholland and organized by Alice Paul; Ida B. Wells; the founders of Delta Sigma Theta from Howard University; and a hostile crowd." data-what="The Woman Suffrage Procession, held the day before Woodrow Wilson became president." data-when="March 3, 1913." data-where="Pennsylvania Avenue, Washington, D.C.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 65</span><span>1913</span><span class="pl">Pennsylvania Avenue, Washington, D.C.</span></div></div>
+  <div class="rib" style="--n:65" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Parade struggles to victory</h2>
+    <p>Alice Paul was 28 in 1913. She had just come home from England, where she had been jailed with British suffragettes who broke windows and went on hunger strikes. She had no patience for the old ways. The National American Woman Suffrage Association put her in charge of its work in Washington, and she planned a parade for March 3, 1913, the day before Woodrow Wilson's inauguration, when the city would be full of visitors.</p>
+    <p>About five thousand women marched. Inez Milholland, a young lawyer, led them on a white horse. Behind her came floats, bands, nurses, farmers, college women, and delegations from the states.</p>
+    <p>The crowd was mostly men in town for the inauguration, and it closed in. Men shoved, grabbed and spat at the marchers while police stood by. More than a hundred marchers went to the hospital. Army cavalry finally had to clear the street. Congress held hearings, and the story ran on front pages across the country. The violence did more for the cause than a peaceful parade could have.</p>
+    <p>The parade also showed the movement's ugliest limit. To keep white Southern marchers happy, organizers asked Black women to walk together at the back. Ida B. Wells, the anti-lynching journalist from Chicago, refused. She waited in the crowd and stepped into the Illinois delegation as it passed. Twenty-two Howard University students, who had founded the sorority Delta Sigma Theta that January, marched with the college women. Mary Church Terrell marched too.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/seventy-two-years/assets/milholland-1913.webp" width="1024" height="748" alt="Inez Milholland in a long white cape and a crown, seated on a white horse, surrounded by a crowd of people in dark coats and hats." loading="lazy"><figcaption>Inez Milholland on her white horse at the head of the parade, March 3, 1913. She died three years later, at thirty, after collapsing during a speaking tour for the vote.<small>Library of Congress, Prints and Photographs Division</small></figcaption></figure>
+    <div class="inst" id="pressInst" style="margin-top:0">
+     <p class="lab"><b>Instrument</b> · Stop the presses</p>
+     <div class="stage" id="pressStage">
+      <div class="press" id="press"><img src="/storyhub/ush9/seventy-two-years/assets/womans-journal-1913.webp" width="729" height="1024" alt="The front page of the Woman's Journal and Suffrage News for March 8, 1913, under the headline Parade Struggles to Victory Despite Disgraceful Scenes, with photographs of the marchers and the crowd." loading="eager"><p>Woman's Journal and Suffrage News · Boston · March 8, 1913</p></div>
+     </div>
+     <div class="keys" style="margin:10px 0 0"><button type="button" class="key" id="pressGo">Run it again</button></div>
+    </div>
+   </div>
+  </div>
+  <div class="q"><label for="q-parade-1">The parade was attacked, and the attack made front pages everywhere. Was the violence a defeat or a gift for the movement? Then explain what Ida B. Wells's choice shows about who the movement did and did not make room for.</label><textarea id="q-parade-1" data-q="The 1913 parade and Ida B. Wells" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="antis" data-title="Year 66 · The antis" data-who="The National Association Opposed to Woman Suffrage, led by Josephine Dodge; many women and men who agreed with it; and Southern lawmakers." data-what="The organized campaign against votes for women." data-when="1911 to 1920." data-where="Washington, D.C., New York, and state campaigns across the country.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 66</span><span>1914</span><span class="pl">Washington, D.C.</span></div></div>
+  <div class="rib" style="--n:66" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Opposed to woman suffrage</h2>
+    <p>Not everyone wanted women to vote, and many of the people who said so loudest were women. In 1911 Josephine Dodge of New York founded the National Association Opposed to Woman Suffrage. Its members argued that women already did their most important work at home, in churches and in charities, and that politics would only drag them down.</p>
+    <p>Other opponents had money at stake. Liquor sellers feared women would vote for prohibition, and many suffragists did support it. Factory owners worried women would vote for laws against child labor. In the South, many white lawmakers opposed any federal amendment about voting at all. They said it was about states' rights. Many of them also said openly what they feared: that it would open a door for Black women, and then for Black men, whom their states had already pushed out with poll taxes and literacy tests.</p>
+    <p>Read the arguments and the answers suffragists gave. Some of those answers were not much better than the arguments.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/anti-hq-1914.webp" width="998" height="806" alt="Men in long coats and hats look into the window of a storefront office under a large sign reading Headquarters, National Association Opposed to Woman Suffrage." loading="lazy"><figcaption>Men read the posters in the window of the anti-suffrage headquarters in Washington, D.C., about 1914.<small>Harris and Ewing Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="argInst">
+   <p class="lab"><b>Instrument</b> · Argue it back</p>
+   <p class="how">Open each argument against suffrage to read how suffragists answered it.</p>
+   <div class="args">
+    <details class="arg"><summary>Women already shape the country through their homes, churches and clubs. They do not need the ballot.</summary><div>Laws decide what goes on in every home: whether the milk is clean, whether children work in mills, whether schools are open. Women who must obey those laws should help make them.</div></details>
+    <details class="arg"><summary>Most women do not want the vote. It would be forced on them.</summary><div>Nobody would be forced to vote. Plenty of men did not vote either. The question was whether the women who did want it should be allowed.</div></details>
+    <details class="arg"><summary>Politics is a dirty business. It would pull women away from their families and split husbands and wives.</summary><div>Women in Wyoming had been voting for decades. Homes there had not fallen apart. If politics was dirty, suffragists said, it needed women more, not less.</div></details>
+    <details class="arg"><summary>Voting rules belong to the states. A federal amendment would let Washington decide who votes in Mississippi.</summary><div>Some white suffrage leaders answered with an ugly argument of their own: that in the South, white women's votes would outnumber Black votes. Black suffragists such as Mary Church Terrell and Ida B. Wells kept working for every woman's vote, inside the movement and outside it.</div></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="yr" id="roads" data-title="Year 68 · Two roads" data-who="Carrie Chapman Catt and Anna Howard Shaw of the National American Woman Suffrage Association; Alice Paul and Lucy Burns of the Congressional Union, which became the National Woman's Party." data-what="Two suffrage organizations with the same goal and opposite strategies." data-when="1913 to 1919." data-where="Washington, D.C., state capitols across the country, and Atlantic City, where Catt laid out her plan in 1916.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 68</span><span>1916</span><span class="pl">Atlantic City · Washington, D.C.</span></div></div>
+  <div class="rib" style="--n:68" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Two roads to one amendment</h2>
+    <p>By 1916 the movement had two main organizations, and they did not like each other much.</p>
+    <p>The National American Woman Suffrage Association was huge, with about two million members by 1917 and chapters in every state. Carrie Chapman Catt became its president again in 1915. At a convention in Atlantic City in September 1916, she laid out what she called the Winning Plan. Every state chapter would push at the same time for the federal amendment and for state wins where victory was possible, so that more and more members of Congress would answer to women voters back home. Her lobbyists kept a card file on every member of Congress.</p>
+    <p>Alice Paul and Lucy Burns broke away in 1914 and built the Congressional Union, which became the National Woman's Party. They had learned a British idea: hold the party in power responsible. The Democrats controlled Congress and the White House, so in the elections of 1914 and 1916 Paul's group campaigned against Democrats in the states where women voted, even Democrats who supported suffrage.</p>
+    <p>Lucy Burns, a teacher from Brooklyn, had been jailed in Britain alongside Paul. By most counts she spent more time in jail than any other American suffragist.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/seventy-two-years/assets/burns-1917.webp" width="800" height="1149" alt="Lucy Burns, a young woman with her hair piled up, seated in a carved chair in a light dress with dark fur trim, holding a flower at her chest." loading="lazy"><figcaption>Lucy Burns of the Congressional Union in a studio portrait copied in 1917.<small>Harris and Ewing Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="roadInst">
+   <p class="lab"><b>Instrument</b> · Whose tactic?</p>
+   <p class="how">For each tactic, decide which organization used it: Catt's National American Woman Suffrage Association, Paul's National Woman's Party, or both.</p>
+   <div class="tactics" id="tactics"></div>
+   <p class="readout" id="roadOut" aria-live="polite">0 of 8 sorted.</p>
+  </div>
+  <div class="q"><label for="q-roads-1">Catt's association and Paul's party wanted the same amendment. Choose one tactic from each. Explain who each tactic was meant to pressure, and why it might work.</label><textarea id="q-roads-1" data-q="Two roads: compare a NAWSA tactic and a National Woman's Party tactic" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="sentinels" data-title="Year 69 · The Silent Sentinels" data-who="Hundreds of women who picketed the White House, including Alice Paul and Lucy Burns, and the many who went to jail for it." data-what="The first group ever to picket the White House, and the arrests, hunger strikes and beatings that followed." data-when="January 1917 to 1919." data-where="The White House gates in Washington; the District Jail; the Occoquan Workhouse in Virginia.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 69</span><span>1917</span><span class="pl">The White House gates · Occoquan Workhouse</span></div></div>
+  <div class="rib" style="--n:69" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>How long must women wait for liberty</h2>
+    <p>On January 10, 1917, a dozen women walked to the White House gates and stood there holding banners. They did not shout. They came back the next day, and the next, six days a week, in snow and rain. Nobody had ever picketed the White House before. Newspapers called them the Silent Sentinels.</p>
+    <p>In April 1917 the United States entered World War I. President Wilson told Congress the nation would fight "for democracy, for the right of those who submit to authority to have a voice in their own governments." Catt's association set its own campaign aside to help the war effort. Paul's pickets stayed at the gates and put the president's own words on their banners.</p>
+    <p>Crowds turned on them. In August 1917, after a banner called the president "Kaiser Wilson," men tore the banners from the women's hands and knocked some of them down. Since June, police had been arresting the pickets, not their attackers, for "obstructing traffic." Judges sentenced them to jail or to the Occoquan Workhouse in Virginia.</p>
+    <p>Alice Paul was sentenced to seven months in October 1917. She and others refused to eat, demanding to be treated as political prisoners. Guards held them down and forced food through tubes into their stomachs. On the night of November 14, 1917, at Occoquan, guards beat the newest prisoners and threw them into cells. Lucy Burns was left with her wrists chained to the bars above her head all night.</p>
+    <p>When the stories got out, public opinion turned. The prisoners were released at the end of November, and a court later threw out the convictions. On January 9, 1918, President Wilson announced that he supported the amendment.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/college-day-1917.webp" width="1024" height="771" alt="A line of women in dark coats and sashes stands along the White House fence holding tall banners reading Mr. President, how long must women wait for liberty, and Mr. President, what will you do for woman suffrage. A handwritten note above reads The first picket line, College Day in the picket line, Feb. 1917." loading="lazy"><figcaption>College Day on the picket line, February 1917. The banners at each end are the ones in this lesson's opening.<small>National Woman's Party records, Library of Congress</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/pickets-banners-1917.webp" width="1024" height="757" alt="Three women in long coats with sashes across their chests stand in front of the White House fence beside large hanging banners." loading="lazy"><figcaption>Pickets at the White House fence, 1917.<small>Harris and Ewing Collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="tearInst">
+   <p class="lab"><b>Instrument</b> · August 1917</p>
+   <p class="how">This was the banner that set off the worst attacks. Read it, then see what the crowd did.</p>
+   <div class="stage" id="tearStage">
+    <div class="kaiser" id="kaiser"><p class="kw">Kaiser Wilson</p><p>Have you forgotten your sympathy with the poor Germans because they were not self-governed?</p><p class="big">20,000,000 American women are not self-governed.</p><p>Take the beam out of your own eye.</p></div>
+   </div>
+   <div class="keys tearctl" style="margin:12px 0 0"><button type="button" class="key" id="tearGo">The crowd</button><button type="button" class="key" id="tearBack">Hang it again</button></div>
+   <p class="readout" id="tearOut" aria-live="polite">The banner compared Wilson to Germany's emperor, the enemy in the war. Many Americans saw that as close to treason.</p>
+  </div>
+  <div class="pair">
+   <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/pickets-gate-1917.webp" width="1024" height="760" alt="A wide view of the White House gates in winter, with bare trees and lamp posts, and a line of women holding banners along the fence." loading="lazy"><figcaption>The picket line at the White House gates, 1917.<small>Harris and Ewing Collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/prisoners-banner-1917.webp" width="1024" height="756" alt="A group of women standing on a sidewalk hold two banners. One reads We demand that the American government give Alice Paul, a political offender, the privileges Russia gave Miyukoff. The other reads To ask freedom for women is not a crime. Suffrage prisoners should not be treated as criminals." loading="lazy"><figcaption>Pickets demand political-prisoner status for Alice Paul, fall 1917.<small>Harris and Ewing Collection, Library of Congress</small></figcaption></figure>
+  </div>
+  <div class="q"><label for="q-pickets-1">The pickets quoted President Wilson's own words about democracy while the country fought a war for democracy. Why was that so hard for him to answer? Were the pickets helping the cause or hurting it? Take a side and use evidence.</label><textarea id="q-pickets-1" data-q="The Silent Sentinels: helping or hurting?" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="twothirds" data-title="Years 70 and 71 · Two-thirds" data-who="Members of the House and Senate, President Woodrow Wilson, and the Michigan Legislature." data-what="Congress passes the Nineteenth Amendment and sends it to the states. Michigan ratifies it." data-when="January 1918 to June 1919." data-where="The United States Capitol, and the Michigan Capitol in Lansing.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Years 70 and 71</span><span>1918 to 1919</span><span class="pl">The U.S. Capitol · Lansing</span></div></div>
+  <div class="rib" style="--n:70" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Two-thirds</h2>
+    <p>Article V of the Constitution makes amendments hard on purpose. Two-thirds of the members voting in the House and in the Senate must approve. Then three-fourths of the states must ratify. In 1919 there were 48 states, so 36 had to say yes.</p>
+    <p>The Senate first voted on women's suffrage in 1887 and crushed it. In 1914 more senators voted for it than against it, and it still failed, because a simple majority is not two-thirds.</p>
+    <p>On January 10, 1918, the day after President Wilson came out for it, the House passed the amendment with not one vote to spare. In September, Wilson went to the Senate himself and called suffrage "vitally essential to the successful prosecution of the great war of humanity in which we are engaged." The Senate voted it down the next day. It failed again in February 1919. After new senators took office, the House passed it on May 21, 1919, and the Senate on June 4.</p>
+    <p>Michigan moved fast. Its legislature met in a special session on June 10, 1919, and ratified the amendment without a single vote against it. Michigan, Wisconsin and Illinois all ratified that day, the first three states in the country.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate sm"><img src="/storyhub/ush9/seventy-two-years/assets/michigan-ratification-1919.webp" width="1000" height="1363" alt="A typed certificate on Michigan Legislature letterhead, Extra Session of 1919, Lansing, June 10, 1919, certifying a joint resolution ratifying the amendment extending the right of suffrage to women, signed by the lieutenant governor, the secretary of the Senate, the speaker and the clerk of the House." loading="lazy"><figcaption>Michigan's certificate of ratification, Lansing, June 10, 1919, signed by the lieutenant governor, the speaker of the House and the clerks. Governor Albert Sleeper sent it to Washington two days later.<small>National Archives, General Records of the United States Government</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="inst" id="ttInst">
+   <p class="lab"><b>Instrument</b> · Call the roll</p>
+   <p class="how">Choose a vote. Gold seats voted yes, purple voted no, and pale seats did not vote. The gold line marks two-thirds of the members voting.</p>
+   <div class="keys" role="group" aria-label="Choose a vote in Congress" id="ttKeys"></div>
+   <div class="stage" id="chamberStage"><div class="chamber" id="chamber" aria-hidden="true"></div></div>
+   <div class="ttbar" id="ttBar" aria-hidden="true"><span class="y"></span><span class="n"></span><i class="line" data-l="two-thirds"></i></div>
+   <p class="readout" id="ttOut" aria-live="polite"></p>
+  </div>
+  <div class="q"><label for="q-twothirds-1">In 1914 and in October 1918, more senators voted yes than no, and the amendment still lost. Explain why, using numbers from the instrument. Why might the writers of the Constitution have made amendments this hard to pass?</label><textarea id="q-twothirds-1" data-q="Two-thirds: why a majority was not enough" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="burn" data-title="Year 72 · Tennessee" data-who="Harry Burn, the youngest member of the Tennessee House; his mother, Febb Burn; Carrie Chapman Catt, who went to Nashville; and Alice Paul, waiting in Washington." data-what="Tennessee becomes the 36th state to ratify, and the Nineteenth Amendment becomes part of the Constitution." data-when="August 1920." data-where="The Tennessee State Capitol in Nashville, and Niota, Tennessee, where Febb Burn lived.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">Year 72</span><span>1920</span><span class="pl">Nashville, Tennessee</span></div></div>
+  <div class="rib" style="--n:71" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Don't keep them in doubt</h2>
+    <p>By the summer of 1920, 35 states had ratified and eight had rejected the amendment. One more was needed, and most of the states left were in the South. Tennessee's governor called a special session in August, and Carrie Chapman Catt moved to Nashville to lead the fight. Supporters wore yellow roses. Opponents wore red.</p>
+    <p>The Tennessee Senate approved. The House was split almost exactly in half. On August 18, opponents moved to table the amendment, which would have killed it for the year. The vote was 48 to 48, a tie, so the motion failed. Then the House voted on ratification itself.</p>
+    <p>Harry Burn was 24, the youngest member of the House, and he wore a red rose. Everyone expected him to vote no. In his pocket was a letter from his mother, Febb Burn, a widow who ran the family farm in Niota.</p>
+   </div>
+   <div class="stack">
+    <div class="stage letterbox" id="letterStage">
+     <div class="letter" id="letter">
+      <p class="lh">Niota, Tennessee · August 1920 · excerpts</p>
+      <p>Dear Son,</p>
+      <p>Hurrah, and vote for suffrage! Don't keep them in doubt.</p>
+      <p>I notice some of the speeches against. They were bitter. I have been watching to see how you stood, but have not noticed anything yet.</p>
+      <p>… be a good boy and help Mrs. Catt put the "rat" in ratification.</p>
+      <p class="sig">Your Mother</p>
+     </div>
+     <div class="keys foldctl"><button type="button" class="key" id="foldGo">Fold it up</button></div>
+    </div>
+   </div>
+  </div>
+  <div class="prose" style="margin-top:26px">
+   <p>When the clerk called his name, Harry Burn said "aye." The amendment passed. The next day he explained his vote to the House.</p>
+   <blockquote>"I know that a mother's advice is always safest for her boy to follow, and my mother wanted me to vote for ratification."<cite>Harry Burn, August 19, 1920</cite></blockquote>
+   <p>On August 26, 1920, Secretary of State Bainbridge Colby signed the certificate in Washington, at home, with no ceremony and no suffragists in the room. The Nineteenth Amendment was law. In Washington, Alice Paul sewed the thirty-sixth star onto the National Woman's Party's ratification banner and hung it from the balcony of the party's headquarters.</p>
+  </div>
+  <div class="inst" id="starInst">
+   <p class="lab"><b>Instrument</b> · Thirty-six stars</p>
+   <p class="how">Move from June 10, 1919 to August 18, 1920. Each state that ratifies sews a star onto the banner.</p>
+   <div class="sstage2" id="starStage">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="sban" id="sban"><h4>Ratified</h4><p class="cnt" id="starCnt">0 of 36 states</p><div class="stars" id="stars"></div><div class="stripes"><i></i><i></i><i></i></div></div>
+   </div>
+   <label class="rlab" for="starRange"><span>June 1919</span><output id="starOut">0</output><span>August 1920</span></label>
+   <input type="range" id="starRange" min="0" max="36" value="0" step="1" data-desk-skip>
+   <div class="keys" style="margin:10px 0 0"><button type="button" class="key" id="starPlay">Sew them all</button></div>
+   <p class="readout" id="starRead" aria-live="polite">No state has ratified yet.</p>
+  </div>
+  <div class="pair">
+   <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/paul-sewing-star-1920.webp" width="968" height="775" alt="Alice Paul, seated in a wicker chair in a doorway, sews a star onto a large striped banner spread across her lap." loading="lazy"><figcaption>Alice Paul sews a star onto the ratification banner. A star was added each time a state ratified.<small>National Photo Company Collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/seventy-two-years/assets/paul-ratification-1920.webp" width="1024" height="738" alt="A crowd of women in white dresses below a brick building raise their arms toward a balcony where Alice Paul unfurls a long banner beside an American flag." loading="lazy"><figcaption>Alice Paul unfurls the finished banner from the balcony of the National Woman's Party headquarters after Tennessee ratified, August 1920.<small>Harris and Ewing Collection, Library of Congress</small></figcaption></figure>
+  </div>
+  <div class="q"><label for="q-burn-1">Harry Burn's vote is often told as the moment women won the vote. Using this section and the rest of the lesson, explain why the seventy-two years before it mattered more than one man's "aye."</label><textarea id="q-burn-1" data-q="Tennessee: one vote or seventy-two years?" rows="5"></textarea></div>
+ </div>
+</section>
+
+<section class="yr" id="after" data-title="After Year 72 · Who still waited" data-who="Black women in the South, Native American women, Asian immigrant women, and the Michigan women who took office in the 1920s." data-what="The limits of the Nineteenth Amendment: it barred denying the vote because of sex, and nothing else." data-when="1920 to 1965." data-where="Across the United States, and the Michigan Capitol in Lansing.">
+ <div class="wrap">
+  <div class="sstage"><div class="sash"><span class="yno">After year 72</span><span>1920 and after</span><span class="pl">The South · reservations · the West coast · Lansing</span></div></div>
+  <div class="rib" style="--n:72" aria-hidden="true"></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Who still waited</h2>
+    <p>The heart of the Nineteenth Amendment is one sentence. "The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex." It stopped states from turning a woman away because she was a woman. It did not stop them from turning her away for any other reason.</p>
+    <p>Across the South, the same poll taxes, literacy tests and white-only primaries that had pushed out Black men since the 1890s were used against Black women. That fine print is the story of <a href="/hubs/ush9-the-fine-print.html">The Fine Print</a>. Most Black women in the Deep South could not vote until after the Voting Rights Act of 1965.</p>
+    <p>Many Native American women were not citizens at all until Congress passed the Indian Citizenship Act in 1924, and some states kept Native people from voting until 1948 and later. Immigrant women from Asia were barred by law from becoming citizens, and so from voting, until the 1940s and 1952.</p>
+    <p>In Michigan, the new voters went to work fast. In 1920 Eva McCall Hamilton of Grand Rapids was elected the first woman in the Michigan Senate. In 1925 Cora Reynolds Anderson of L'Anse, an Ojibwe woman, took her seat as the first woman in the Michigan House of Representatives, and the first Native American woman in the legislature.</p>
+   </div>
+   <div class="stack">
+    <div class="inst" id="voterInst" style="margin-top:0">
+     <p class="lab"><b>Instrument</b> · November 1920</p>
+     <p class="how">The first presidential election after the amendment. These five women are invented, but the rules each one faced were real. Turn over each card: could she vote?</p>
+     <div class="stage" id="voterStage">
+      <div class="vdeck deck" id="vdeck">
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>A schoolteacher</b><i>Grand Rapids, Michigan</i><em>White, 30, born in Michigan.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-yes">Votes</strong><em>Yes. Michigan women had won the vote for president in 1917 and full voting rights in 1918.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>A hairdresser</b><i>Detroit, Michigan</i><em>Black, 26, moved north from Alabama during the war.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-yes">Votes</strong><em>Yes. Michigan had no poll tax or literacy test. In Alabama, where she was born, she would almost certainly have been turned away.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>A teacher</b><i>Daytona, Florida</i><em>Black, a graduate of Mary McLeod Bethune's school.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-mid">Under threat</strong><em>Some did. Bethune led Black women in Daytona to register in 1920, and the Ku Klux Klan marched on her school the night before the election. Poll taxes and white primaries kept most Black women in Florida from voting for decades.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>An Ojibwe woman</b><i>L'Anse, Michigan</i><em>Lives near the Keweenaw Bay reservation.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-mid">It depends</strong><em>Some Native people were citizens through land allotments or by meeting state rules. Many others were not citizens until 1924, and the amendment did not help a woman who was not a citizen.</em></span></button>
+       <button type="button" class="card" aria-pressed="false"><span class="front"><b>A farmer's wife</b><i>Sacramento, California</i><em>Born in Japan, living in California since 1910.</em><u>Turn over</u></span><span class="back"><strong class="stamp st-no">Cannot vote</strong><em>No. Federal law barred immigrants from Japan from becoming citizens. Japanese immigrants could not be naturalized until 1952.</em></span></button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="yr" id="terms" data-title="Terms" data-who="Everyone in this lesson." data-what="The words to know." data-when="1848 to 1920." data-where="All over the country.">
+ <div class="wrap">
+  <h2>Words to keep</h2>
+  <div class="terms">
+   <div class="term"><b>Suffrage</b>The right to vote. A suffragist works to win it. <i>Every year in this lesson.</i></div>
+   <div class="term"><b>Declaration of Sentiments</b>The 1848 Seneca Falls statement that copied the Declaration of Independence to demand women's rights. <i>Year 0.</i></div>
+   <div class="term"><b>Minor v. Happersett</b>The 1875 Supreme Court ruling that citizenship did not include a right to vote. <i>Year 23.</i></div>
+   <div class="term"><b>Referendum</b>A question put directly to the voters, like Michigan's four suffrage votes. <i>Michigan.</i></div>
+   <div class="term"><b>NAWSA</b>The National American Woman Suffrage Association: Shaw, then Catt, and the Winning Plan. <i>Two roads.</i></div>
+   <div class="term"><b>National Woman's Party</b>Alice Paul and Lucy Burns's group: parades, pickets and pressure on the party in power. <i>Two roads, Year 69.</i></div>
+   <div class="term"><b>Silent Sentinels</b>The women who picketed the White House in 1917, and went to jail for it. <i>Year 69.</i></div>
+   <div class="term"><b>Ratify</b>To formally approve. An amendment needs three-fourths of the states. <i>Two-thirds, Year 72.</i></div>
+   <div class="term"><b>Nineteenth Amendment</b>No denying the vote "on account of sex." Ratified August 18, 1920. Certified August 26. <i>Year 72, After.</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="close" id="close" data-title="Write" data-who="You." data-what="Your judgment on the successes and the limits of the suffrage movement." data-when="Now." data-where="Here.">
+ <div class="wrap">
+  <h2>Seventy-two years</h2>
+  <p>Women won the vote by petitioning for decades, by losing referendum after referendum and coming back, by marching and picketing and going to jail, by lobbying one member of Congress at a time, and by turning a war for democracy into an argument they could not lose. They also won it, in part, by leaving some women out. Both of those things are the history.</p>
+  <div class="q"><label for="q-close-1">Name the strategy or moment from this lesson that you think did the most to win the vote, and explain why. Then name one group of women the Nineteenth Amendment did not reach in 1920, and explain what kept them out.</label><textarea id="q-close-1" data-q="Successes and limits of the suffrage movement" rows="6"></textarea></div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Declaration of Sentiments and Resolutions, Seneca Falls Convention, July 19 and 20, 1848. Declaration of Independence, July 4, 1776. National Park Service, Women's Rights National Historical Park.</li>
+   <li>Bentley Historical Library, University of Michigan, on Nannette Gardner and Catharine Stebbins in Detroit, 1871. Sojourner Truth Memorial Committee and the Stanton and Anthony Papers project, Rutgers University, on Sojourner Truth in Battle Creek, 1872.</li>
+   <li>An Account of the Proceedings on the Trial of Susan B. Anthony (1874). Minor v. Happersett, 88 U.S. 162 (1875).</li>
+   <li>Library of Michigan, "Woman's Suffrage in Michigan: A Timeline of the Movement." Ballotpedia, Michigan suffrage ballot measures of 1874, 1912, 1913 and 1918, for the official counts. National Park Service, "Michigan and the 19th Amendment."</li>
+   <li>Anna Howard Shaw, The Story of a Pioneer (1915). National Park Service biographies of Anna Howard Shaw, Carrie Chapman Catt, Alice Paul and Lucy Burns.</li>
+   <li>Library of Congress, "Women of Protest: Photographs from the Records of the National Woman's Party" and "Shall Not Be Denied: Women Fight for the Vote." National Park Service, "The Silent Sentinels" and the 1913 Woman Suffrage Procession.</li>
+   <li>Smithsonian National Museum of American History, fragment of the "Kaiser Wilson" banner, August 1917. Woodrow Wilson, address to Congress, April 2, 1917, and address to the Senate, September 30, 1918.</li>
+   <li>United States Senate Historical Office, Nineteenth Amendment timeline. Congressional Research Service, "Women's Suffrage: Fact Sheet" (R45805), for House and Senate votes. National Park Service, "State-by-State Race to Ratification of the 19th Amendment," for ratification dates.</li>
+   <li>National Archives, "Putting the 'Rat' in Ratification." National Park Service, Harry T. Burn. History.com and the National Constitution Center for Febb Burn's letter and Harry Burn's statement, August 19, 1920.</li>
+   <li>Indian Citizenship Act of 1924. Voting Rights Act of 1965. Mary McLeod Bethune Council House National Historic Site, National Park Service.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Library of Congress, Prints and Photographs Division: Stanton and Anthony; Inez Milholland, 1913; the Woman's Journal front page, March 8, 1913; National Anti-Suffrage Association headquarters; Carrie Chapman Catt and Anna Howard Shaw (National Photo Company); Lucy Burns, the pickets and the prisoners' banner (Harris and Ewing); College Day in the picket line (National Woman's Party records); Alice Paul sewing the star (National Photo Company) and unfurling the banner (Harris and Ewing). All no known restrictions on publication.</li>
+   <li>National Archives, Record Group 11: Amendment XIX ratification file, State of Michigan, certificate of June 10, 1919.</li>
+  </ul>
+  <p>Michigan standard 6.3.4, Women's Suffrage. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+'use strict';
+document.documentElement.classList.add('js');
+var reduce=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function clamp(v,a,b){return v<a?a:v>b?b:v}
+function ease(t){t=clamp(t,0,1);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+function now(){return (window.performance&&performance.now)?performance.now():Date.now()}
+var T0=now();
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;castNow.textContent=s.getAttribute('data-title')||'';showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(secs[0]);
+
+/* ---------------- HTML-in-Canvas, when this browser has it */
+var HIC=(function(){
+  var ok=false;
+  try{ok=typeof CanvasRenderingContext2D!=='undefined'&&typeof CanvasRenderingContext2D.prototype.drawElementImage==='function'&&('requestPaint' in HTMLCanvasElement.prototype)}catch(e){}
+  if(/fallback/.test(location.hash))ok=false;
+  return ok;
+})();
+/* drawElementImage paints an element at the canvas's own pixel ratio, so undo that ratio and work in CSS pixels */
+function DE(c,el,x,y){var cv=c.canvas,rx=cv._rx||1,ry=cv._ry||1;if(rx===1&&ry===1){c.drawElementImage(el,x,y);return}c.save();c.translate(x,y);c.scale(1/rx,1/ry);c.drawElementImage(el,0,0);c.restore()}
+function mk(label){
+  var cv=document.createElement('canvas'),ctx=null;
+  try{cv.setAttribute('content','drawable');cv.setAttribute('layoutsubtree','');ctx=cv.getContext('2d')}catch(e){return null}
+  if(!ctx)return null;
+  cv.className='hic';if(label)cv.setAttribute('aria-label',label);
+  return {cv:cv,ctx:ctx};
+}
+function warn(w){try{console.warn('HTML-in-Canvas fell back',w||'')}catch(e){}}
+function watchSeen(stage,api,cb){
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){api.visible=es[0].isIntersecting;if(api.visible)cb()},{rootMargin:'120px 0px'}).observe(stage);
+  else{api.visible=true;cb()}
+}
+
+/* Direct drawing: the canvas redraws its live HTML children on every paint. */
+function hic(stage,kids,o){
+  if(!HIC)return null;
+  var m=mk(o.label);if(!m)return null;
+  var cv=m.cv,ctx=m.ctx,home=kids.map(function(k){return [k.parentNode,k.nextSibling]});
+  kids.forEach(function(k){k.setAttribute('drawable','');cv.appendChild(k)});
+  stage.insertBefore(cv,stage.firstChild);stage.classList.add('live');
+  var api={cv:cv,ctx:ctx,W:0,H:0,ew:0,dpr:1,visible:false},painted=false,dead=false,ro=null,timed=false;
+  function size(){
+    var W=stage.clientWidth;if(!W||dead)return;
+    var ew=o.elWidth?o.elWidth(W):W;kids.forEach(function(k){k.style.width=ew+'px'});
+    var H=Math.ceil(o.height(W,ew));
+    api.W=W;api.H=H;api.ew=ew;api.dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.style.width=W+'px';cv.style.height=H+'px';cv.width=Math.round(W*api.dpr);cv.height=Math.round(H*api.dpr);
+    cv._rx=cv.width/W;cv._ry=cv.height/H;
+    if(o.resized)o.resized(api);
+    api.kick();
+  }
+  function undo(why){
+    if(dead)return;dead=true;warn(why);if(ro)ro.disconnect();
+    kids.forEach(function(k,i){k.removeAttribute('drawable');k.style.width='';var h=home[i];h[0].insertBefore(k,h[1]&&h[1].parentNode===h[0]?h[1]:null)});
+    if(cv.parentNode)cv.parentNode.removeChild(cv);stage.classList.remove('live');
+    if(o.fail)o.fail();
+  }
+  cv.addEventListener('paint',function(){
+    if(dead||!api.W)return;var more=false;
+    try{
+      ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,cv.width,cv.height);
+      ctx.setTransform(api.dpr,0,0,api.dpr,0,0);
+      more=!!o.draw(ctx,api,now());
+      if(o.hit){ctx.setTransform(api.dpr,0,0,api.dpr,0,0);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=.004;kids.forEach(function(k){DE(ctx,k,0,0)})}
+      ctx.globalAlpha=1;painted=true;
+    }catch(e){undo(e);return}
+    if(more&&api.visible)try{cv.requestPaint()}catch(e){}
+  });
+  api.kick=function(){if(!dead&&api.W)try{cv.requestPaint()}catch(e){undo(e)}};
+  api.size=size;api.dead=function(){return dead};
+  if('ResizeObserver' in window){ro=new ResizeObserver(function(){size()});ro.observe(stage);if(o.watch)ro.observe(o.watch)}else window.addEventListener('resize',size);
+  watchSeen(stage,api,function(){
+    api.kick();if(o.onVisible)o.onVisible(api);
+    if(!timed){timed=true;setTimeout(function(){if(!painted)undo('no paint event')},3500)}
+  });
+  size();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
+  return api;
+}
+
+/* Snapshot drawing: the live HTML is drawn once per change, then animated from a copy. */
+function snapCanvas(stage,el,o){
+  if(!HIC)return null;
+  var m=mk(o.label);if(!m)return null;
+  var cv=m.cv,ctx=m.ctx,parent=el.parentNode,next=el.nextSibling;
+  el.setAttribute('drawable','');cv.appendChild(el);stage.insertBefore(cv,stage.firstChild);stage.classList.add('live');
+  var api={cv:cv,ctx:ctx,W:0,H:0,dpr:1,visible:false,snap:document.createElement('canvas'),prev:null,keep:false,d:null},
+      sx=api.snap.getContext('2d'),painted=false,dead=false,raf=0,last=0,ro=null,timed=false;
+  function size(){
+    var W=stage.clientWidth;if(!W||dead)return;
+    var d=o.size(W);el.style.width=d.ew+'px';
+    api.W=W;api.H=Math.ceil(d.H);api.d=d;api.dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.style.width=W+'px';cv.style.height=api.H+'px';cv.width=Math.round(W*api.dpr);cv.height=Math.round(api.H*api.dpr);
+    cv._rx=cv.width/W;cv._ry=cv.height/api.H;
+    api.snap.width=cv.width;api.snap.height=cv.height;
+    if(api.prev){api.prev.width=cv.width;api.prev.height=cv.height}
+    req();
+  }
+  function req(){if(!dead&&api.W)try{cv.requestPaint()}catch(e){undo(e)}}
+  function undo(why){
+    if(dead)return;dead=true;warn(why);if(ro)ro.disconnect();if(raf)cancelAnimationFrame(raf);
+    el.removeAttribute('drawable');el.style.width='';parent.insertBefore(el,next&&next.parentNode===parent?next:null);
+    if(cv.parentNode)cv.parentNode.removeChild(cv);stage.classList.remove('live');
+    if(o.fail)o.fail();
+  }
+  cv.addEventListener('paint',function(){
+    if(dead||!api.W)return;
+    try{
+      if(api.keep){if(!api.prev)api.prev=document.createElement('canvas');api.prev.width=cv.width;api.prev.height=cv.height;api.prev.getContext('2d').drawImage(api.snap,0,0)}
+      ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,cv.width,cv.height);
+      ctx.setTransform(api.dpr,0,0,api.dpr,0,0);
+      DE(ctx,el,0,0);
+      sx.setTransform(1,0,0,1,0,0);sx.clearRect(0,0,cv.width,cv.height);sx.drawImage(cv,0,0);
+      var swapped=api.keep;api.keep=false;painted=true;
+      if(o.onSnap)o.onSnap(api,swapped,now());
+    }catch(e){undo(e);return}
+    frame(now());
+  });
+  function frame(t){
+    if(dead)return;var more=false;
+    try{ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';more=o.frame(api,t)}catch(e){undo(e);return}
+    if(more&&api.visible&&!raf)raf=requestAnimationFrame(tick);
+  }
+  function tick(t){
+    raf=0;if(dead||!api.visible)return;
+    var gap=1000/(o.fps||30);
+    if(t-last<gap-4){raf=requestAnimationFrame(tick);return}
+    last=t;frame(t);
+  }
+  api.kick=function(){if(painted)frame(now())};
+  api.req=req;api.dead=function(){return dead};
+  if('ResizeObserver' in window){ro=new ResizeObserver(function(){size()});ro.observe(stage)}else window.addEventListener('resize',size);
+  watchSeen(stage,api,function(){
+    req();
+    if(!timed){timed=true;setTimeout(function(){if(!painted)undo('no paint event')},3500)}
+  });
+  size();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
+  return api;
+}
+
+/* ---------------- cloth: a grid of small pieces of the snapshot, each bent by the wind */
+var CX=[],CY=[],CZ=[];
+function clothPanel(c,api,p,t,rev){
+  var dpr=api.dpr,src=api.snap,prv=api.prev,cols=Math.max(3,Math.round(p.w/p.qx)),rows=Math.max(1,Math.round(p.h/p.qy)),
+      cw=p.w/cols,ch=p.h/rows,n=cols+1,i,j,k,X=CX,Y=CY,Z=CZ;
+  for(j=0;j<=rows;j++){
+    var v=j/rows,g=p.hang?Math.pow(v,1.15):1,top=p.hang?Math.min(1,v*5):1,sw=p.hang?p.sway*Math.pow(v,1.5)*Math.sin(.55*t+p.ph):0;
+    for(i=0;i<=cols;i++){
+      var u=i/cols,z=p.amp*top*(p.hang?(.3+.7*g):1)*(.62*Math.sin(6.2832*p.f1*u+1.15*t+p.ph)+.38*Math.sin(6.2832*p.f2*u-.8*t+1.9+p.ph));
+      k=j*n+i;Z[k]=z;
+      X[k]=p.ox+p.x+u*p.w+sw+z*(p.hang?.36:.16);
+      Y[k]=p.oy+p.y+v*p.h+(p.hang?-Math.abs(z)*.12*g:z*.55);
+    }
+  }
+  for(j=0;j<rows;j++)for(i=0;i<cols;i++){
+    k=j*n+i;var x0=X[k],y0=Y[k];
+    c.setTransform(dpr*(X[k+1]-x0)/cw,dpr*(Y[k+1]-y0)/cw,dpr*(X[k+n]-x0)/ch,dpr*(Y[k+n]-y0)/ch,dpr*x0,dpr*y0);
+    var s=(prv&&rev<1&&(j+1)/rows>rev)?prv:src;
+    c.drawImage(s,(p.x+i*cw)*dpr,(p.y+j*ch)*dpr,cw*dpr,ch*dpr,0,0,cw+.7,ch+.7);
+  }
+  var sc=p.sc,sx=sc.getContext('2d');
+  if(sc.width!==n||sc.height!==rows+1){sc.width=n;sc.height=rows+1;p.img=null}
+  var img=sx.createImageData(n,rows+1),D=img.data;
+  for(j=0;j<=rows;j++)for(i=0;i<=cols;i++){
+    k=j*n+i;var a0=Z[i>0?k-1:k],a1=Z[i<cols?k+1:k],sl=clamp((a1-a0)/((i>0&&i<cols?2:1)*cw)*p.shade,-1,1),o=k*4;
+    if(sl>=0){D[o]=18;D[o+1]=4;D[o+2]=28;D[o+3]=Math.round(sl*.5*255)}else{D[o]=255;D[o+1]=248;D[o+2]=230;D[o+3]=Math.round(-sl*.32*255)}
+  }
+  sx.putImageData(img,0,0);
+  c.globalCompositeOperation='source-atop';c.imageSmoothingEnabled=true;
+  var swb=p.hang?p.sway*Math.sin(.55*t+p.ph):0;
+  c.setTransform(dpr*p.w,0,dpr*swb,dpr*p.h,dpr*(p.ox+p.x),dpr*(p.oy+p.y));
+  c.drawImage(sc,.5,.5,cols,rows,0,0,1,1);
+  c.globalCompositeOperation='source-over';
+}
+function drawPole(c,dpr,x,y,w){
+  c.setTransform(dpr,0,0,dpr,0,0);
+  var g=c.createLinearGradient(0,y,0,y+9);g.addColorStop(0,'#c39457');g.addColorStop(1,'#5b3c19');
+  c.fillStyle='rgba(0,0,0,.35)';c.fillRect(x+2,y+5,w,6);
+  c.fillStyle=g;c.fillRect(x,y,w,9);
+  c.fillStyle='#e8bd55';[x,x+w].forEach(function(px){c.beginPath();c.arc(px,y+4.5,6.5,0,Math.PI*2);c.fill()});
+}
+function cloth(o){
+  return function(api,t){
+    var c=api.ctx,d=api.d,tt=reduce?(o.still||2.3):(t-T0)/1000,rev=o.rev?o.rev(t):1;
+    c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,api.cv.width,api.cv.height);
+    if(o.pole)drawPole(c,api.dpr,d.ox-16,d.oy-11,d.ew+32);
+    var ps=o.panels(api);
+    if(!api.sc)api.sc=[];
+    for(var i=0;i<ps.length;i++){if(!api.sc[i])api.sc[i]=document.createElement('canvas');ps[i].sc=api.sc[i];clothPanel(c,api,ps[i],tt,rev)}
+    c.setTransform(1,0,0,1,0,0);
+    if(o.after)o.after(c,api,t);
+    return !reduce||rev<1||(o.busy&&o.busy(t));
+  };
+}
+
+/* ---------------- hero: the picket banners */
+(function(){
+  var stage=$('#heroStage'),set=$('#heroSet'),txt=$('#heroText'),cap=$('#heroCap'),pick=$('.bpick');
+  var B=[
+    {h:'Mr. President how long must women wait for liberty',c:'The words of a real banner carried at the White House gates in January 1917, beside the purple, white and gold flag of the National Woman\'s Party.'},
+    {h:'Mr. President what will you do for woman suffrage',c:'Another banner from the first weeks of the picket line in 1917. You can see it in the College Day photograph later in this lesson.'},
+    {h:'Kaiser Wilson<small>Have you forgotten your sympathy with the poor Germans because they were not self-governed? 20,000,000 American women are not self-governed.</small>',k:1,c:'August 1917. Calling the president "Kaiser" while the country was at war with Germany set off the worst attacks on the pickets.'},
+    {h:'To ask freedom for women is not a crime<small>Suffrage prisoners should not be treated as criminals.</small>',k:1,c:'Carried in the fall of 1917, while Alice Paul and other pickets were on hunger strike in jail.'}
+  ];
+  var api=null,r0=-1e9;
+  $$('.key',pick).forEach(function(b){b.addEventListener('click',function(){
+    var i=+b.getAttribute('data-b');
+    if(api&&!api.dead())api.keep=true;
+    txt.className='bt'+(B[i].k?' k':'');txt.innerHTML=B[i].h;cap.textContent=B[i].c;press(pick,b);
+    if(api&&!api.dead()){r0=now();api.req()}
+  })});
+  api=snapCanvas(stage,set,{
+    label:'Two banners hanging from a pole and moving in the wind: the purple, white and gold flag of the National Woman\'s Party and a lettered picket banner',
+    size:function(W){var ew=Math.max(200,Math.min(W-36,430)),eh=Math.round(ew*1.28);return {ew:ew,eh:eh,H:eh+46,ox:Math.round((W-ew)/2),oy:20}},
+    frame:cloth({pole:1,
+      rev:function(t){return reduce?1:clamp((t-r0)/750,0,1)},
+      panels:function(api){var d=api.d,f=set.children[0],b=set.children[1],h=set.offsetHeight||d.eh;return [
+        {ox:d.ox,oy:d.oy,x:f.offsetLeft,y:0,w:f.offsetWidth,h:h,amp:8,sway:6,ph:0,f1:1.1,f2:2.1,hang:1,qx:12,qy:36,shade:1.8},
+        {ox:d.ox,oy:d.oy,x:b.offsetLeft,y:0,w:b.offsetWidth,h:h,amp:10,sway:8,ph:1.9,f1:1.3,f2:2.5,hang:1,qx:12,qy:36,shade:1.6}]}})
+  });
+})();
+
+/* ---------------- the sashes at the top of each year */
+$$('.sstage').forEach(function(st,ix){
+  var el=st.querySelector('.sash'),ph=ix*1.7;
+  snapCanvas(st,el,{
+    label:'Ribbon: '+el.textContent.replace(/\s+/g,' ').trim(),fps:24,
+    size:function(W){return {ew:W,H:(el.offsetHeight||50)+14,ox:0,oy:7}},
+    frame:cloth({panels:function(api){return [{ox:0,oy:7,x:0,y:0,w:api.d.ew,h:el.offsetHeight||50,amp:3.2,sway:0,ph:ph,f1:1.5,f2:3.1,hang:0,qx:22,qy:80,shade:2.4}]}})
+  });
+});
+
+/* ---------------- two declarations */
+(function(){
+  var stage=$('#declStage'),A=$('#docOld'),B=$('#docNew'),rng=$('#declRange'),out=$('#declOut');
+  var pos=.5,tour=[],seg=null,api;
+  function say(){out.textContent=pos<.06?'1776':pos>.94?'1848':'Both'}
+  function next(t){seg=tour.length?tour.shift():null;if(seg){seg.from=pos;seg.t0=t}}
+  api=hic(stage,[A,B],{
+    label:'The Declaration of Independence of 1776 and the Declaration of Sentiments of 1848, divided by a line you can move',
+    height:function(){A.style.minHeight=B.style.minHeight='';var h=Math.max(A.offsetHeight,B.offsetHeight);A.style.minHeight=B.style.minHeight=h+'px';return h},
+    watch:B,
+    draw:function(c,api,t){
+      var W=api.W,H=api.H;
+      if(seg){var k=(t-seg.t0)/seg.d;if(k>=1){pos=seg.to;next(t)}else pos=seg.from+(seg.to-seg.from)*ease(k);rng.value=Math.round(pos*100);say()}
+      var x=Math.round(W*pos);
+      DE(c,A,0,0);
+      c.save();c.beginPath();c.rect(0,0,x,H);c.clip();DE(c,B,0,0);c.restore();
+      var g=c.createLinearGradient(x-18,0,x+18,0);g.addColorStop(0,'rgba(232,189,85,0)');g.addColorStop(.5,'rgba(232,189,85,.5)');g.addColorStop(1,'rgba(232,189,85,0)');
+      c.fillStyle=g;c.fillRect(x-18,0,36,H);c.fillStyle='#4a1d6b';c.fillRect(x-1.5,0,3,H);
+      var cy=Math.min(H-24,Math.max(24,H*.55));
+      c.beginPath();c.arc(x,cy,16,0,Math.PI*2);c.fillStyle='#2c1040';c.fill();c.lineWidth=2;c.strokeStyle='#e8bd55';c.stroke();
+      c.fillStyle='#e8bd55';c.beginPath();c.moveTo(x-10,cy);c.lineTo(x-3,cy-6);c.lineTo(x-3,cy+6);c.fill();c.beginPath();c.moveTo(x+10,cy);c.lineTo(x+3,cy-6);c.lineTo(x+3,cy+6);c.fill();
+      c.font='600 11px Oswald, "Arial Narrow", Arial, sans-serif';c.textBaseline='middle';
+      if(x>58){c.fillStyle='#2c1040';c.fillRect(x-56,8,46,20);c.fillStyle='#fff';c.textAlign='center';c.fillText('1848',x-33,18.5)}
+      if(x<W-58){c.fillStyle='#e8dfcd';c.fillRect(x+10,8,46,20);c.fillStyle='#2c1040';c.textAlign='center';c.fillText('1776',x+33,18.5)}
+      return !!seg;
+    },
+    onVisible:function(api){if(api.toured||reduce)return;api.toured=1;tour=[{to:.94,d:1500},{to:.06,d:1900},{to:.5,d:1100}];next(now());api.kick()}
+  });
+  if(!api)return;
+  function setFrom(e){var r=stage.getBoundingClientRect();pos=clamp((e.clientX-r.left)/r.width,0,1);tour=[];seg=null;rng.value=Math.round(pos*100);say();api.kick()}
+  var drag=false;
+  stage.addEventListener('pointerdown',function(e){drag=true;try{stage.setPointerCapture(e.pointerId)}catch(_){}setFrom(e)});
+  stage.addEventListener('pointermove',function(e){if(drag)setFrom(e)});
+  ['pointerup','pointercancel'].forEach(function(n){stage.addEventListener(n,function(){drag=false})});
+  rng.addEventListener('input',function(){pos=rng.value/100;tour=[];seg=null;say();api.kick()});
+})();
+
+/* ---------------- flip cards in 3D */
+function flipDeck(stage,deck,label){
+  var cards=$$('.card',deck),anim=[],api=null;
+  function face(c,f){c.classList.toggle('flipped',f);c.setAttribute('aria-pressed',String(f))}
+  cards.forEach(function(c,i){c.addEventListener('click',function(){
+    var to=!c.classList.contains('flipped');
+    if(!api||api.dead()||reduce||anim[i]){if(!anim[i])face(c,to);return}
+    anim[i]={t0:now(),to:to,done:false};api.kick();
+  })});
+  api=hic(stage,[deck],{
+    label:label,hit:true,watch:deck,
+    height:function(){return deck.offsetHeight+6},
+    draw:function(c,api,t){
+      var dpr=api.dpr,more=false;
+      DE(c,deck,0,0);
+      cards.forEach(function(card,i){
+        var a=anim[i];if(!a)return;
+        var k=(t-a.t0)/620;
+        if(k>=.5&&!a.done){a.done=true;face(card,a.to)}
+        if(k>=1){anim[i]=null;return}
+        more=true;k=Math.max(0,k);
+        var x=card.offsetLeft,y=card.offsetTop,w=card.offsetWidth,h=card.offsetHeight,cx=x+w/2,cy=y+h/2;
+        var ang=k*Math.PI,sx=Math.max(.02,Math.abs(Math.cos(ang))),tilt=Math.sin(ang),dir=k<.5?1:-1,N=12;
+        c.clearRect(x-4,y-4,w+8,h+8);
+        c.fillStyle='rgba(44,16,64,'+(.16*tilt).toFixed(3)+')';c.fillRect(cx-w*sx/2+8,y+10,w*sx,h);
+        for(var s=0;s<N;s++){
+          var u0=s/N,side=((s+.5)/N-.5)*2,ys=1+.13*tilt*side*dir;
+          var dx0=cx+(x+u0*w-cx)*sx,dw=w/N*sx;
+          c.save();c.beginPath();c.rect(dx0-.4,cy-h*ys/2-2,dw+.8,h*ys+4);c.clip();
+          c.setTransform(dpr*sx,0,0,dpr*ys,dpr*(cx-cx*sx),dpr*(cy-cy*ys));
+          DE(c,deck,0,0);c.restore();
+        }
+        c.save();c.globalCompositeOperation='source-atop';c.fillStyle='rgba(28,10,40,'+(.38*tilt).toFixed(3)+')';c.fillRect(cx-w*sx/2-2,y-h*.1,w*sx+4,h*1.2);c.restore();
+      });
+      return more;
+    }
+  });
+}
+flipDeck($('#docketStage'),$('#docket'),'Five case files that turn over in three dimensions when chosen');
+flipDeck($('#voterStage'),$('#vdeck'),'Five voter cards that turn over in three dimensions when chosen');
+
+/* ---------------- Michigan: the tally board */
+(function(){
+  var MI={'1874':[40077,135957],'1912':[247375,248135],'1913':[168738,264882],'1918':[229790,195284]};
+  var MAX={'1874':60000,'1912':1000,'1913':60000,'1918':20000};
+  var stage=$('#boardStage'),board=$('#board'),rows=$$('.brow',board),yD=$$('.d',rows[0]),nD=$$('.d',rows[1]),keys=$('#miInst .keys');
+  var rng=$('#miRange'),nOut=$('#miN'),out=$('#miOut'),lab=$('#miRangeLab'),bar=$('#miBar'),zoom=$('#miZoom');
+  var year='1912',api=null,flaps=[],pending=[];
+  function str(n){var s=fmt(n);while(s.length<7)s=' '+s;return s}
+  function setDigits(ds,s,acc){for(var i=0;i<7;i++){var ch=s.charAt(i);if(ch===' ')ch='';if(ds[i].textContent!==ch){ds[i].textContent=ch;if(!ds[i].classList.contains('c'))acc.push(ds[i])}}}
+  function zx(p){return clamp((p-.49)/.02,0,1)*100}
+  function setBar(b,a,c,z){var y=b.querySelector('.y'),w=b.querySelector('.sw');
+    if(z){y.style.width=zx(a)+'%';w.style.left=zx(Math.min(a,c))+'%';w.style.width=(zx(Math.max(a,c))-zx(Math.min(a,c)))+'%'}
+    else{y.style.width=(a*100)+'%';w.style.left=(Math.min(a,c)*100)+'%';w.style.width=(Math.abs(c-a)*100)+'%'}}
+  function render(){
+    var v=MI[year],y=v[0],n=v[1],s=+rng.value,pass=y>n,total=y+n,Y=pass?y-s:y+s,N=pass?n+s:n-s,acc=[];
+    setDigits(yD,str(Y),acc);setDigits(nD,str(N),acc);
+    $('#boardYear').textContent=year;$('#boardNote').textContent=Y>N?'Passes':(Y===N?'A tie loses':'Fails');
+    nOut.textContent=fmt(s);
+    var base=y/total,now2=Y/total;
+    setBar(bar,now2,base,false);setBar(zoom,now2,base,true);
+    var txt,need;
+    if(!pass){
+      need=Math.floor((n-y)/2)+1;
+      txt='<b>'+year+', official count:</b> '+fmt(y)+' yes, '+fmt(n)+' no. It lost by '+fmt(n-y)+' votes out of '+fmt(total)+'. ';
+      if(s===0)txt+='Slide to switch men from no to yes.';
+      else if(Y<N)txt+='With '+fmt(s)+' men switched, it still fails by '+fmt(N-Y)+'.';
+      else if(Y===N)txt+='With '+fmt(s)+' switched, it ties. A tie loses.';
+      else txt+='<b>'+fmt(need)+' men</b> switching would have passed it. That is about one voter in every '+fmt(Math.round(total/need))+'.';
+    }else{
+      need=Math.ceil((y-n)/2);
+      txt='<b>1918, official count:</b> '+fmt(y)+' yes, '+fmt(n)+' no. It passed by '+fmt(y-n)+'. ';
+      if(s===0)txt+='Slide to see how many yes voters it would have taken to defeat it.';
+      else if(Y>N)txt+='With '+fmt(s)+' men switched to no, it still passes by '+fmt(Y-N)+'.';
+      else txt+='<b>'+fmt(need)+' men</b> switching to no would have tied it, and a tie loses.';
+    }
+    out.innerHTML=txt;
+    if(api&&!api.dead()&&acc.length){api.keep=true;pending=acc;api.req()}
+  }
+  function pick(y,b){year=y;press(keys,b);rng.max=MAX[y];rng.value=0;lab.textContent=MI[y][0]>MI[y][1]?'Men who switch from yes to no':'Men who switch from no to yes';render()}
+  $$('.key',keys).forEach(function(b){b.addEventListener('click',function(){pick(b.getAttribute('data-y'),b)})});
+  rng.addEventListener('input',render);
+  api=snapCanvas(stage,board,{
+    label:'A split-flap tally board showing the yes and no votes',fps:60,
+    size:function(W){var ew=Math.min(W,640);board.style.width=ew+'px';return {ew:ew,H:board.offsetHeight+2}},
+    onSnap:function(api,swapped,t){if(swapped&&pending.length){pending.forEach(function(d,i){flaps.push({d:d,t0:t+i*30})});pending=[]}},
+    frame:function(api,t){
+      var c=api.ctx,dpr=api.dpr,P=api.prev,live=[];
+      c.clearRect(0,0,api.cv.width,api.cv.height);c.drawImage(api.snap,0,0);
+      flaps.forEach(function(f){
+        var k=reduce?1:(t-f.t0)/320;if(k>=1||!P)return;live.push(f);
+        var d=f.d,x=d.offsetLeft*dpr,y=d.offsetTop*dpr,w=d.offsetWidth*dpr,h=d.offsetHeight*dpr,hh=h/2,mid=y+hh;
+        if(k<=0){c.drawImage(P,x,y,w,h,x,y,w,h);return}
+        c.drawImage(P,x,mid,w,hh,x,mid,w,hh);
+        if(k<.5){var s=Math.cos(k*Math.PI);c.drawImage(P,x,y,w,hh,x,mid-hh*s,w,hh*s);c.fillStyle='rgba(0,0,0,'+((1-s)*.6).toFixed(3)+')';c.fillRect(x,mid-hh*s,w,hh*s)}
+        else{var s2=-Math.cos(k*Math.PI);c.drawImage(api.snap,x,mid,w,hh,x,mid,w,hh*s2);c.fillStyle='rgba(0,0,0,'+((1-s2)*.5).toFixed(3)+')';c.fillRect(x,mid,w,hh*s2)}
+      });
+      flaps=live;return live.length>0;
+    }
+  });
+  pick('1912',$('[data-y="1912"]',keys));
+})();
+
+/* ---------------- the rising map */
+(function(){
+  var L=[['WA',0,0],['ID',1,0],['MT',2,0],['ND',3,0],['MN',4,0],['WI',5,0],['MI',6,0],['VT',9,0],['ME',10,0],
+    ['OR',0,1],['NV',1,1],['WY',2,1],['SD',3,1],['IA',4,1],['IL',5,1],['IN',6,1],['OH',7,1],['NY',8,1],['NH',9,1],['MA',10,1],
+    ['CA',0,2],['UT',1,2],['CO',2,2],['NE',3,2],['MO',4,2],['KY',5,2],['WV',6,2],['PA',7,2],['NJ',8,2],['CT',9,2],['RI',10,2],
+    ['AZ',1,3],['NM',2,3],['KS',3,3],['AR',4,3],['TN',5,3],['VA',6,3],['MD',7,3],['DE',8,3],
+    ['OK',3,4],['LA',4,4],['MS',5,4],['NC',6,4],['SC',7,4],['TX',3,5],['AL',5,5],['GA',6,5],['FL',6,6]];
+  var NM={WA:'Washington',ID:'Idaho',MT:'Montana',ND:'North Dakota',MN:'Minnesota',WI:'Wisconsin',MI:'Michigan',VT:'Vermont',ME:'Maine',OR:'Oregon',NV:'Nevada',WY:'Wyoming',SD:'South Dakota',IA:'Iowa',IL:'Illinois',IN:'Indiana',OH:'Ohio',NY:'New York',NH:'New Hampshire',MA:'Massachusetts',CA:'California',UT:'Utah',CO:'Colorado',NE:'Nebraska',MO:'Missouri',KY:'Kentucky',WV:'West Virginia',PA:'Pennsylvania',NJ:'New Jersey',CT:'Connecticut',RI:'Rhode Island',AZ:'Arizona',NM:'New Mexico',KS:'Kansas',AR:'Arkansas',TN:'Tennessee',VA:'Virginia',MD:'Maryland',DE:'Delaware',OK:'Oklahoma',LA:'Louisiana',MS:'Mississippi',NC:'North Carolina',SC:'South Carolina',TX:'Texas',AL:'Alabama',GA:'Georgia',FL:'Florida'};
+  var SUF={WY:[[1869,9999]],UT:[[1870,1886],[1896,9999]],CO:[[1893,9999]],ID:[[1896,9999]],WA:[[1910,9999]],CA:[[1911,9999]],OR:[[1912,9999]],KS:[[1912,9999]],AZ:[[1912,9999]],MT:[[1914,9999]],NV:[[1914,9999]],NY:[[1917,9999]],MI:[[1918,9999]],OK:[[1918,9999]],SD:[[1918,9999]]};
+  var TERR={WY:1890,UT:1896},SOUTH={AL:1,AR:1,FL:1,GA:1,LA:1,MS:1,NC:1,SC:1,TN:1,TX:1,VA:1};
+  var ORDER=L.slice().sort(function(a,b){return a[2]-b[2]||b[1]-a[1]});
+  var stage=$('#mapStage'),grid=$('#mapGrid'),rng=$('#mapRange'),yOut=$('#mapYear'),out=$('#mapOut');
+  var tiles={},cur={},tgt={},S=40,K=.34,M=.7,api=null,yr=1912;
+  L.forEach(function(r){var d=document.createElement('div');d.className='tile';d.innerHTML=r[0]+'<small></small>';d.style.left=(r[1]*100/11)+'%';d.style.top=(r[2]*100/7)+'%';grid.appendChild(d);tiles[r[0]]=d;cur[r[0]]=0;tgt[r[0]]=0});
+  function has(st,y){if(y>=1920)return true;return (SUF[st]||[]).some(function(r){return y>=r[0]&&y<=r[1]})}
+  function yrs(st,y){var n=0;(SUF[st]||[]).forEach(function(r){n+=Math.max(0,Math.min(y,r[1]+1)-r[0])});return n}
+  function sizeS(W,live){S=Math.max(18,Math.floor(Math.min(live?54:50,(W-(live?24:2))/(live?13.6:11))));grid.style.setProperty('--s',S+'px')}
+  function setYear(y){
+    yr=y;yOut.textContent=y===1920?'August 1920':String(y);
+    var list=[];
+    L.forEach(function(r){var st=r[0],t=tiles[st],on=has(st,y),first=SUF[st]?(st==='UT'&&y>=1887&&y<1896?1870:SUF[st][0][0]):0;
+      t.classList.toggle('on',on);t.classList.toggle('terr',on&&TERR[st]&&y<TERR[st]);t.classList.toggle('south',y>=1920&&!!SOUTH[st]);
+      t.querySelector('small').textContent=on?(SUF[st]?String(SUF[st][0][0]):'1920'):'';
+      var n=yrs(st,Math.min(y,1920));tgt[st]=on?S*.12+n*S*1.2/51:0;
+      if(on&&y<1920)list.push(NM[st]+(TERR[st]&&y<TERR[st]?' (territory)':'')+' since '+(st==='UT'?(y>=1896?'1896, and 1870 to 1887 before that':'1870'):first));
+    });
+    var txt;
+    if(y<1869)txt='<b>'+y+':</b> no state or territory lets women vote in every election.';
+    else if(y>=1920)txt='<b>August 26, 1920:</b> the Nineteenth Amendment covers every state. In eleven Southern states, poll taxes, literacy tests and white-only primaries still kept most Black women, like most Black men, from voting.';
+    else{txt='<b>'+y+':</b> women have full voting rights in '+list.length+(list.length===1?' place: ':' states and territories: ')+list.join('; ')+'.';
+      if(y>=1887&&y<1896)txt+=' Congress took the vote away from Utah women in 1887.'}
+    out.innerHTML=txt;
+    if(api&&!api.dead())api.kick();else L.forEach(function(r){cur[r[0]]=tgt[r[0]]});
+  }
+  rng.addEventListener('input',function(){setYear(+rng.value)});
+  api=hic(stage,[grid],{
+    label:'A three-dimensional map of the 48 states. States where women could vote rise up. The taller the state, the longer women there had been voting.',
+    elWidth:function(W){sizeS(W,true);return S*11},
+    height:function(){return Math.ceil(S*7*M+S*1.4+26)},
+    resized:function(){setYear(yr)},
+    draw:function(c,api,t){
+      var more=false,dpr=api.dpr,ox=Math.round((api.W-(S*11+S*7*K))/2),oy=Math.ceil(S*1.4)+14;
+      function P(x,y,z){return [ox+x+y*K,oy+y*M-z]}
+      function quad(a,b,d,e,f){c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.lineTo(d[0],d[1]);c.lineTo(e[0],e[1]);c.closePath();c.fillStyle=f;c.fill()}
+      var f0=P(0,0,0),f1=P(S*11,0,0),f2=P(S*11,S*7,0),f3=P(0,S*7,0);quad(f0,f1,f2,f3,'rgba(44,16,64,.07)');
+      ORDER.forEach(function(r){
+        var st=r[0],tx=r[1]*S,ty=r[2]*S,h=cur[st],g=tgt[st];
+        if(Math.abs(g-h)>.4&&!reduce){h+=(g-h)*.16;cur[st]=h;more=true}else cur[st]=h=g;
+        var on=tiles[st].classList.contains('on');
+        if(h>.5){
+          quad(P(tx,ty,h),P(tx,ty+S,h),P(tx,ty+S,0),P(tx,ty,0),on?'#22092f':'#b9ad95');
+          quad(P(tx,ty+S,h),P(tx+S,ty+S,h),P(tx+S,ty+S,0),P(tx,ty+S,0),on?'#36124d':'#cbbfa8');
+        }
+        c.save();c.setTransform(dpr,0,dpr*K,dpr*M,dpr*ox,dpr*(oy-h));c.beginPath();c.rect(tx,ty,S,S);c.clip();DE(c,grid,0,0);c.restore();
+      });
+      return more;
+    }
+  });
+  if(!api){var fit=function(){sizeS(stage.clientWidth,false)};fit();window.addEventListener('resize',fit)}
+  setYear(1912);
+})();
+
+/* ---------------- the newspaper */
+(function(){
+  var stage=$('#pressStage'),P=$('#press'),go=$('#pressGo'),t0=0,api;
+  api=hic(stage,[P],{
+    label:'The Woman\'s Journal front page spinning onto the screen, newsreel style',
+    height:function(){return P.offsetHeight+4},watch:P,
+    draw:function(c,api,t){
+      var W=api.W,H=P.offsetHeight,k=(t0&&!reduce)?clamp((t-t0)/1500,0,1):1,dpr=api.dpr;
+      function at(q){var e=ease(q),ang=(1-e)*-4.2*Math.PI,sc=.06+.94*e,cs=Math.cos(ang)*sc,sn=Math.sin(ang)*sc;
+        c.setTransform(dpr*cs,dpr*sn,-dpr*sn,dpr*cs,dpr*W/2,dpr*H/2);DE(c,P,-W/2,-H/2)}
+      if(k<1){for(var g=5;g>=1;g--){c.globalAlpha=.09;at(Math.max(0,k-g*.035))}c.globalAlpha=1}
+      at(k);c.setTransform(dpr,0,0,dpr,0,0);
+      return k<1;
+    },
+    onVisible:function(api){if(!api.spun&&!reduce){api.spun=1;t0=now();api.kick()}}
+  });
+  if(!api||reduce){go.parentNode.style.display='none';return}
+  go.addEventListener('click',function(){t0=now();api.kick()});
+})();
+
+/* ---------------- two roads sorter */
+(function(){
+  var TAC=[
+    {t:'March five thousand women down Pennsylvania Avenue the day before the president\'s inauguration.',a:'both',w:'Both, in a way. Alice Paul planned the 1913 parade while she still worked for the National American Woman Suffrage Association. Her group split off the next year.'},
+    {t:'Push for the federal amendment and for state wins at the same time, choosing only states where victory looks possible.',a:'nawsa',w:'NAWSA. This was Catt\'s Winning Plan of 1916.'},
+    {t:'Stand at the White House gates every day with banners quoting the president\'s own words.',a:'nwp',w:'The National Woman\'s Party. The Silent Sentinels began in January 1917.'},
+    {t:'Campaign against every Democrat in states where women vote, because Democrats are the party in power.',a:'nwp',w:'The National Woman\'s Party. Paul and Burns borrowed the British idea of holding the party in power responsible, in 1914 and 1916.'},
+    {t:'Keep a card file on every member of Congress: family, friends, beliefs, and what might change his mind.',a:'nawsa',w:'NAWSA. Its lobbyists in Washington, led by Maud Wood Park, kept the file and visited members one by one.'},
+    {t:'Support the war: sell Liberty Bonds, roll bandages, and lead a women\'s committee for the government.',a:'nawsa',w:'NAWSA. Catt and Shaw backed the war effort, and Shaw led the government\'s Woman\'s Committee. They argued women\'s service had earned them the vote.'},
+    {t:'Refuse to eat in jail until treated as political prisoners.',a:'nwp',w:'The National Woman\'s Party. Alice Paul and others went on hunger strike in the fall of 1917.'},
+    {t:'Burn copies of the president\'s speeches in fires outside the White House.',a:'nwp',w:'The National Woman\'s Party. Its "watchfires" of early 1919 burned Wilson\'s words about democracy.'}];
+  var box=$('#tactics'),out=$('#roadOut'),done={},right=0;
+  TAC.forEach(function(x,i){
+    var d=document.createElement('div');d.className='tac';
+    d.innerHTML='<p>'+x.t+'</p><div class="keys" role="group" aria-label="Who used this tactic?"><button type="button" class="key" data-a="nawsa" aria-pressed="false">Catt\'s NAWSA</button><button type="button" class="key" data-a="nwp" aria-pressed="false">Paul\'s party</button><button type="button" class="key" data-a="both" aria-pressed="false">Both</button></div><p class="why" aria-live="polite"></p>';
+    box.appendChild(d);
+    $$('.key',d).forEach(function(b){b.addEventListener('click',function(){
+      var g=b.parentNode,ok=b.getAttribute('data-a')===x.a;press(g,b);
+      d.classList.toggle('right',ok);d.classList.toggle('wrong',!ok);
+      $('.why',d).textContent=(ok?'Yes. ':'Not quite. ')+x.w;
+      if(!(i in done)){done[i]=ok;if(ok)right++}
+      out.textContent=Object.keys(done).length+' of 8 sorted. '+right+' right on the first try.';
+    })});
+  });
+})();
+
+/* ---------------- August 1917: the crowd */
+(function(){
+  var stage=$('#tearStage'),K=$('#kaiser'),go=$('#tearGo'),back=$('#tearBack'),out=$('#tearOut'),t0=0,dir=0,strips=null,api;
+  var calm=out.textContent;
+  function rnd(i){var x=Math.sin(i*91.7+13.1)*43758.5453;return x-Math.floor(x)}
+  function make(W,H){
+    var n=7,xs=[0],i,j;for(i=1;i<n;i++)xs.push(W*i/n+(rnd(i)-.5)*W*.06);xs.push(W);
+    var edges=[];for(i=0;i<=n;i++){var pts=[];for(j=0;j<=14;j++)pts.push([xs[i]+((i===0||i===n)?0:(rnd(i*31+j)-.5)*16),H*j/14]);edges.push(pts)}
+    var S=[];for(i=0;i<n;i++)S.push({L:edges[i],R:edges[i+1],cx:(xs[i]+xs[i+1])/2,dx:(rnd(i+7)-.5)*90,rot:(rnd(i+19)-.5)*.55,delay:rnd(i+3)*.35,dy:H*(.56+rnd(i+11)*.14)});
+    return S;
+  }
+  api=hic(stage,[K],{
+    label:'The Kaiser Wilson banner, which the crowd tears to pieces',
+    height:function(){return K.offsetHeight+80},watch:K,
+    resized:function(){strips=null},
+    draw:function(c,api,t){
+      var W=api.W,H=K.offsetHeight,dpr=api.dpr;if(!strips)strips=make(W,H);
+      var k=dir?(reduce?1:clamp((t-t0)/1900,0,1)):1,torn=dir===1?k:(dir===-1?1-k:0);
+      if(torn<=0){DE(c,K,0,0);return dir!==0&&k<1}
+      strips.forEach(function(s){
+        var q=clamp((torn-s.delay)/(1-s.delay),0,1),f=q<.8?Math.pow(q/.8,2):1-Math.sin((q-.8)/.2*Math.PI)*.06;
+        var lift=q>0&&q<.25?Math.sin(q/.25*Math.PI)*10:0;
+        c.save();c.setTransform(dpr,0,0,dpr,0,0);
+        c.translate(s.cx+s.dx*ease(q),s.dy*f-lift);c.rotate(s.rot*ease(q));c.translate(-s.cx,0);
+        c.beginPath();s.L.forEach(function(p,j){if(j)c.lineTo(p[0],p[1]);else c.moveTo(p[0],p[1])});for(var j=s.R.length-1;j>=0;j--)c.lineTo(s.R[j][0],s.R[j][1]);c.closePath();
+        if(q>0){c.shadowColor='rgba(44,16,64,.28)';c.shadowBlur=14;c.shadowOffsetY=6;c.fillStyle='#fbf6e8';c.fill();c.shadowColor='transparent'}
+        c.clip();DE(c,K,0,0);
+        if(q>0){c.fillStyle='rgba(60,40,20,'+(.1*q).toFixed(3)+')';c.fillRect(0,0,W,H)}
+        c.restore();
+      });
+      return k<1;
+    }
+  });
+  if(!api){go.parentNode.style.display='none';return}
+  go.addEventListener('click',function(){dir=1;t0=now();out.textContent='In August 1917 men in the crowd ripped the banners from the pickets\' hands and tore them apart, and some knocked the women down. The police arrested the pickets. The pickets kept coming back with new banners.';api.kick()});
+  back.addEventListener('click',function(){if(dir!==1)return;dir=-1;t0=now();out.textContent=calm;api.kick()});
+})();
+
+/* ---------------- call the roll */
+(function(){
+  var V=[
+    {k:'Senate 1887',d:'January 25, 1887',ch:'Senate',seats:76,y:16,n:34},
+    {k:'Senate 1914',d:'March 19, 1914',ch:'Senate',seats:96,y:35,n:34},
+    {k:'House 1918',d:'January 10, 1918',ch:'House',seats:435,y:274,n:136},
+    {k:'Senate Oct. 1918',d:'October 1, 1918',ch:'Senate',seats:96,y:53,n:31},
+    {k:'Senate Feb. 1919',d:'February 10, 1919',ch:'Senate',seats:96,y:55,n:29},
+    {k:'House May 1919',d:'May 21, 1919',ch:'House',seats:435,y:304,n:89},
+    {k:'Senate June 1919',d:'June 4, 1919',ch:'Senate',seats:96,y:56,n:25}];
+  var keys=$('#ttKeys'),ch=$('#chamber'),stage=$('#chamberStage'),bar=$('#ttBar'),out=$('#ttOut'),api=null,sw0=-1e9,cache={},off=null;
+  function layout(N){
+    if(cache[N])return cache[N];
+    var rows=N>200?11:6,r0=.36,radii=[],sum=0,i,pts=[],left=N;
+    for(i=0;i<rows;i++){var r=r0+(1-r0)*i/(rows-1);radii.push(r);sum+=r}
+    for(i=0;i<rows;i++){var n=i===rows-1?left:Math.round(N*radii[i]/sum);left-=n;
+      for(var s=0;s<n;s++){var a=n===1?Math.PI/2:Math.PI*(1-s/(n-1));pts.push({a:a,x:200+188*radii[i]*Math.cos(a),y:204-188*radii[i]*Math.sin(a)})}}
+    pts.sort(function(p,q){return q.a-p.a});
+    return cache[N]=pts;
+  }
+  function show(v,b){
+    press(keys,b);
+    var pts=layout(v.seats),nv=v.seats-v.y-v.n,need=Math.ceil(2*(v.y+v.n)/3-1e-9),rad=v.seats>200?3.3:(v.seats>80?6.4:7.2),svg=[];
+    svg.push('<svg viewBox="0 0 400 214" xmlns="http://www.w3.org/2000/svg" role="presentation"><rect width="400" height="214" fill="#f7f1e4"/><path d="M12 204 A188 188 0 0 1 388 204" fill="none" stroke="#d8ccb6" stroke-width="1.5"/>');
+    pts.forEach(function(p,i){var col=i<v.y?'#c99528':(i>=v.seats-v.n?'#6d3c94':'#ddd3c4');svg.push('<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+rad+'" fill="'+col+'"/>')});
+    var idx=Math.min(need-1,pts.length-1),a=(pts[idx].a+pts[Math.min(idx+1,pts.length-1)].a)/2,x1=200+50*Math.cos(a),y1=204-50*Math.sin(a),x2=200+204*Math.cos(a),y2=204-204*Math.sin(a);
+    svg.push('<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="#2c1040" stroke-width="5" stroke-linecap="round"/><line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="#e8bd55" stroke-width="2.5" stroke-linecap="round"/>');
+    svg.push('<text x="200" y="196" text-anchor="middle" font-family="Oswald, Arial Narrow, Arial, sans-serif" font-size="15" letter-spacing="1.5" fill="#2c1040">'+v.ch.toUpperCase()+' · '+v.d.toUpperCase()+'</text></svg>');
+    ch.innerHTML=svg.join('');
+    var tot=v.y+v.n;$('.y',bar).style.width=(v.y/tot*100)+'%';$('.n',bar).style.width=(v.n/tot*100)+'%';
+    var ln=$('.line',bar);ln.style.left='calc('+(need/tot*100)+'% - 1.5px)';ln.setAttribute('data-l','two-thirds: '+need);
+    var pass=v.y>=need,txt='<b>'+v.ch+', '+v.d+':</b> '+v.y+' yes, '+v.n+' no, '+nv+' not voting or empty seats. Two-thirds of the '+tot+' members voting is '+need+'. ';
+    txt+=pass?('It <b>passed</b>'+(v.y===need?', with not one vote to spare.':' with '+(v.y-need)+' to spare.')):('It <b>failed</b>. It needed '+need+' yes votes and had '+v.y+(v.y>v.n?', even though more members voted yes than no.':'.'));
+    out.innerHTML=txt;
+    sw0=now();if(api&&!api.dead())api.kick();
+  }
+  V.forEach(function(v,i){var b=document.createElement('button');b.type='button';b.className='key';b.textContent=v.k;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){show(v,b)});keys.appendChild(b)});
+  api=hic(stage,[ch],{
+    label:'The chamber seen from the gallery, its seats lighting up from left to right as the roll is called',
+    elWidth:function(W){return Math.min(W,640)},
+    height:function(W,ew){return Math.ceil(ew*214/400*.74)+12},
+    draw:function(c,api,t){
+      var ew=api.ew,eh=ch.offsetHeight||ew*214/400,dpr=api.dpr,cx=api.W/2,sq=.74,top=4,s;
+      var k=reduce?1:clamp((t-sw0)/1700,0,1),ang=Math.PI+Math.PI*ease(k),ccx=ew/2,ccy=eh*204/214;
+      if(!off){off=document.createElement('canvas')}
+      var w2=Math.ceil(ew*dpr),h2=Math.ceil(eh*sq*dpr);if(off.width!==w2||off.height!==h2){off.width=w2;off.height=h2}
+      c.setTransform(dpr,0,0,dpr*sq,0,0);
+      var o=off.getContext('2d');o.setTransform(1,0,0,1,0,0);o.clearRect(0,0,w2,h2);
+      /* the flat chamber: faded seats everywhere, the roll call lit up to the sweep */
+      if(k<1){c.globalAlpha=.28;DE(c,ch,0,0);c.globalAlpha=1;
+        c.save();c.beginPath();c.moveTo(ccx,ccy);c.arc(ccx,ccy,ew,Math.PI,ang);c.closePath();c.clip();DE(c,ch,0,0);c.restore();}
+      else DE(c,ch,0,0);
+      o.drawImage(api.cv,0,0,w2,h2,0,0,w2,h2);
+      c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,api.cv.width,api.cv.height);
+      /* tilt it away from the viewer, one thin row at a time */
+      for(s=0;s<h2;s++){
+        var sx=.78+.22*s/h2,dw=w2*sx;
+        c.drawImage(off,0,s,w2,1,cx*dpr-dw/2,top*dpr+s,dw,1);
+      }
+      if(k<1){
+        c.setTransform(dpr,0,0,dpr,0,0);
+        var lx=ccx+Math.cos(ang)*ew*.46,ly=ccy+Math.sin(ang)*ew*.46,vv=ly/eh,ex=cx+(lx-ew/2)*(.78+.22*vv),ey=top+ly*sq;
+        var g=c.createRadialGradient(ex,ey,0,ex,ey,70);g.addColorStop(0,'rgba(255,236,170,.55)');g.addColorStop(1,'rgba(255,236,170,0)');
+        c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(ex-70,ey-70,140,140);c.globalCompositeOperation='source-over';
+      }
+      return k<1;
+    }
+  });
+  var first=keys.children[1];show(V[1],first);
+})();
+
+/* ---------------- Febb Burn's letter */
+(function(){
+  var stage=$('#letterStage'),L=$('#letter'),btn=$('#foldGo'),p=0,target=0,last=0,api;
+  function panel(c,api,srcTop,destTop,proj,h3){
+    if(proj<=.004)return destTop;
+    var N=12,W=api.W,dpr=api.dpr,depth=Math.sqrt(Math.max(0,1-proj*proj)),s;
+    for(s=0;s<N;s++){
+      var sy=srcTop+h3*s/N,dy=destTop+h3*proj*s/N,dh=h3*proj/N,xs=1+.06*depth*((s+.5)/N);
+      c.save();c.setTransform(dpr,0,0,dpr,0,0);c.beginPath();c.rect(W/2-W*xs/2-1,dy-.4,W*xs+2,dh+.9);c.clip();
+      c.setTransform(dpr*xs,0,0,dpr*proj,dpr*(W/2-xs*W/2),dpr*(dy-sy*proj));
+      DE(c,L,0,0);c.restore();
+    }
+    c.save();c.setTransform(dpr,0,0,dpr,0,0);c.globalCompositeOperation='source-atop';
+    var g=c.createLinearGradient(0,destTop,0,destTop+h3*proj+1);
+    g.addColorStop(0,'rgba(60,30,10,'+(.38*depth+.1).toFixed(3)+')');g.addColorStop(.25,'rgba(60,30,10,'+(.2*depth).toFixed(3)+')');g.addColorStop(1,'rgba(60,30,10,'+(.1*depth).toFixed(3)+')');
+    c.fillStyle=g;c.fillRect(0,destTop,W,h3*proj+1);c.restore();
+    return destTop+h3*proj;
+  }
+  api=hic(stage,[L],{
+    label:'Febb Burn\'s letter to her son, unfolding panel by panel',
+    height:function(){return L.offsetHeight+8},watch:L,
+    draw:function(c,api,t){
+      var dt=last?Math.min(64,t-last):16;last=t;
+      if(p!==target){var st=dt/850;p=target>p?Math.min(target,p+st):Math.max(target,p-st)}
+      var done=p===target;if(done)last=0;
+      var W=api.W,h=L.offsetHeight,h3=h/3,dpr=api.dpr;
+      var e2=ease(clamp(p,0,1)),e3=ease(clamp(p-1,0,1)),pr2=Math.sin(e2*Math.PI/2),pr3=Math.sin(e3*Math.PI/2);
+      c.fillStyle='rgba(44,16,64,.14)';c.fillRect(6,h3*(1+pr2+pr3*pr2)-2,W-8,7);
+      c.save();c.beginPath();c.rect(0,0,W,h3+.5);c.clip();DE(c,L,0,0);c.restore();
+      var b=panel(c,api,h3,h3,pr2,h3);
+      if(pr2>.98)panel(c,api,h3*2,b,pr3,h3);
+      c.fillStyle='rgba(60,30,10,.16)';c.fillRect(0,h3-.5,W,1);if(pr2>.98&&pr3>.02)c.fillRect(0,b-.5,W,1);
+      return !done;
+    },
+    onVisible:function(api){if(api.opened)return;api.opened=1;if(reduce){p=target=2;api.kick();return}setTimeout(function(){target=2;btn.textContent='Fold it up';api.kick()},350)}
+  });
+  if(!api)return;
+  if(reduce){p=target=2}
+  btn.addEventListener('click',function(){target=target===2?0:2;btn.textContent=target===2?'Fold it up':'Unfold the letter';if(reduce)p=target;api.kick()});
+})();
+
+/* ---------------- thirty-six stars */
+(function(){
+  var R=[['WI','Wisconsin','June 10, 1919'],['IL','Illinois','June 10, 1919'],['MI','Michigan','June 10, 1919'],['KS','Kansas','June 16, 1919'],['OH','Ohio','June 16, 1919'],['NY','New York','June 16, 1919'],['PA','Pennsylvania','June 24, 1919'],['MA','Massachusetts','June 25, 1919'],['TX','Texas','June 28, 1919'],['IA','Iowa','July 2, 1919'],['MO','Missouri','July 3, 1919'],['AR','Arkansas','July 28, 1919'],['MT','Montana','July 30, 1919'],['NE','Nebraska','August 2, 1919'],['MN','Minnesota','September 8, 1919'],['NH','New Hampshire','September 10, 1919'],['UT','Utah','September 30, 1919'],['CA','California','November 1, 1919'],['ME','Maine','November 5, 1919'],['ND','North Dakota','December 1, 1919'],['SD','South Dakota','December 4, 1919'],['CO','Colorado','December 1919'],['RI','Rhode Island','January 6, 1920'],['KY','Kentucky','January 6, 1920'],['OR','Oregon','January 13, 1920'],['IN','Indiana','January 16, 1920'],['WY','Wyoming','January 27, 1920'],['NV','Nevada','February 7, 1920'],['NJ','New Jersey','February 9, 1920'],['ID','Idaho','February 11, 1920'],['AZ','Arizona','February 12, 1920'],['NM','New Mexico','February 21, 1920'],['OK','Oklahoma','February 28, 1920'],['WV','West Virginia','March 10, 1920'],['WA','Washington','March 22, 1920'],['TN','Tennessee','August 18, 1920']];
+  var NO=[['Georgia','July 24, 1919',11],['Alabama','September 22, 1919',14],['South Carolina','January 28, 1920',27],['Virginia','February 12, 1920',30],['Maryland','February 24, 1920',32],['Mississippi','March 31, 1920',35],['Delaware','June 2, 1920',35],['Louisiana','July 1920',35]];
+  var stage=$('#starStage'),ban=$('#sban'),box=$('#stars'),cnt=$('#starCnt'),rng=$('#starRange'),out=$('#starOut'),read=$('#starRead'),play=$('#starPlay'),api=null,k=0,glow=-1e9,timer=0;
+  R.forEach(function(r){var s=document.createElement('span');s.textContent=r[0];box.appendChild(s)});
+  var spans=$$('span',box);
+  function set(n){
+    k=n;rng.value=n;out.textContent=n;cnt.textContent=n+' of 36 states';
+    spans.forEach(function(s,i){s.classList.toggle('lit',i<n);s.classList.toggle('new',i===n-1)});
+    var txt;
+    if(!n)txt='No state has ratified yet.';
+    else{var r=R[n-1];txt='<b>No. '+n+': '+r[1]+', '+r[2]+'.</b> ';
+      if(n<=3)txt+='Michigan, Wisconsin and Illinois all ratified on June 10, 1919, the first three states. ';
+      if(n===36)txt+='Three-fourths of the 48 states. The Nineteenth Amendment is ratified. ';
+      else if(n===35)txt+='One more needed. Five months pass with no new state. ';
+      var rej=NO.filter(function(x){return x[2]<n||(n===36)}).map(function(x){return x[0]+' ('+x[1]+')'});
+      if(rej.length)txt+='Rejected by then: '+rej.join(', ')+'.';}
+    read.innerHTML=txt;
+    glow=now();if(api&&!api.dead())api.req();
+  }
+  rng.addEventListener('input',function(){clearInterval(timer);set(+rng.value)});
+  play.addEventListener('click',function(){clearInterval(timer);if(reduce){set(36);return}var n=k>=36?0:k;set(n);timer=setInterval(function(){if(k>=36){clearInterval(timer);return}set(k+1)},240)});
+  api=snapCanvas(stage,ban,{
+    label:'The ratification banner on a pole, moving in the wind, gaining a star for each state',
+    size:function(W){var ew=Math.max(220,Math.min(W-34,440));ban.style.width=ew+'px';return {ew:ew,ph:ban.offsetHeight,H:ban.offsetHeight+44,ox:Math.round((W-ew)/2),oy:18}},
+    frame:cloth({pole:1,
+      busy:function(t){return !reduce&&t-glow<900},
+      panels:function(api){var d=api.d;return [{ox:d.ox,oy:d.oy,x:0,y:0,w:d.ew,h:ban.offsetHeight||d.ph,amp:9,sway:7,ph:.7,f1:1.2,f2:2.4,hang:1,qx:14,qy:34,shade:1.7}]},
+      after:function(c,api,t){
+        var q=(t-glow)/900;if(reduce||q>=1||k<1)return;var s=spans[k-1],d=api.d;if(!s)return;
+        var x=d.ox+s.offsetLeft+s.offsetWidth/2,y=d.oy+s.offsetTop+s.offsetWidth*.3,r=14+q*50;
+        c.setTransform(api.dpr,0,0,api.dpr,0,0);c.globalCompositeOperation='lighter';
+        var g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,'rgba(255,240,180,'+(.8*(1-q)).toFixed(3)+')');g.addColorStop(1,'rgba(255,240,180,0)');
+        c.fillStyle=g;c.fillRect(x-r,y-r,r*2,r*2);c.globalCompositeOperation='source-over';c.setTransform(1,0,0,1,0,0);
+      }})
+  });
+  set(0);
+})();
+
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
