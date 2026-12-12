@@ -57,8 +57,8 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 | 8.3.1 | The civil rights movement | nobody turn me around | covered |
 | 8.3.2 | Ideals of the movement: the March on Washington speech | the reflecting pool | covered |
 | 8.3.3 | Women's rights, 1960s and 1970s | help wanted | covered |
-| 8.3.4 | Civil rights expanded to other groups | none | gap |
-| 8.3.5 | Detroit 1967 compared with another city | none | gap |
+| 8.3.4 | Civil rights expanded to other groups | cut from the same cloth | covered |
+| 8.3.5 | Detroit 1967 compared with another city | two societies | covered |
 
 ## Era 9: America in a new global age, 1980s to the present
 
@@ -72,7 +72,7 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 
 ## Totals
 
-39 content expectations. 23 covered, 1 partly covered (8.2.4), 15 gaps.
+39 content expectations. 25 covered, 1 partly covered (8.2.4), 13 gaps.
 
 ## Build order
 
@@ -99,3 +99,5 @@ The series is built in the order the class will meet it, so the next unit taught
 | 8.3.1 | nobody turn me around | https://grant-desk.com/hubs/ush9-nobody-turn-me-around.html |
 | 8.3.2 | the reflecting pool | https://grant-desk.com/hubs/ush9-the-reflecting-pool.html |
 | 8.3.3 | help wanted | https://grant-desk.com/hubs/ush9-help-wanted.html |
+| 8.3.4 | cut from the same cloth | https://grant-desk.com/hubs/ush9-same-cloth.html |
+| 8.3.5 | two societies | https://grant-desk.com/hubs/ush9-two-societies.html |
