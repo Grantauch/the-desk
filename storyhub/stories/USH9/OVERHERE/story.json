@@ -1,0 +1,259 @@
+{
+ "schemaVersion": 1,
+ "storyId": "USH9-OVERHERE",
+ "course": "US History 9",
+ "lessonCode": "OVERHERE",
+ "title": "over here",
+ "audience": "Ninth grade U.S. History students in Michigan",
+ "narrativeQuestion": "The fighting was \"over there.\" How did the war change what the government could do, what Americans made, what they could say, who could vote and where they lived?",
+ "standards": [
+  "MI USHG 6.2.3 Domestic Impact of World War I: the domestic impact of the war on the growth of the government, the expansion of the economy, the restrictions on civil liberties, the expansion of women's suffrage, and on internal migration"
+ ],
+ "chapters": [
+  {
+   "id": "hero",
+   "title": "over here",
+   "claim": "Not one battle of the war was fought on American soil, yet between 1917 and 1920 it reached every kitchen, factory, classroom and jail cell in the country.",
+   "namedPeople": [],
+   "visualAnchorIds": [],
+   "interactionIds": [
+    "I01"
+   ]
+  },
+  {
+   "id": "draft",
+   "title": "The bowl",
+   "claim": "With the Selective Service Act the federal government claimed the power to order men into uniform, and a lottery drawn from a glass bowl on July 20, 1917, set the order.",
+   "namedPeople": [
+    {
+     "name": "Newton Baker",
+     "anchorStatus": "anchored",
+     "visualAnchorId": "A01"
+    }
+   ],
+   "visualAnchorIds": [
+    "A01",
+    "A02",
+    "A03",
+    "A04"
+   ],
+   "interactionIds": [
+    "I02"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "title": "The government in your kitchen",
+   "claim": "New wartime agencies reached into food, fuel, railroads and even the clock, mostly through pledges and pressure instead of rationing.",
+   "namedPeople": [
+    {
+     "name": "Herbert Hoover",
+     "anchorStatus": "anchored",
+     "visualAnchorId": "A05"
+    },
+    {
+     "name": "Harry Garfield",
+     "anchorStatus": "not-needed"
+    }
+   ],
+   "visualAnchorIds": [
+    "A05",
+    "A06"
+   ],
+   "interactionIds": [
+    "I03"
+   ]
+  },
+  {
+   "id": "bill",
+   "title": "The bill",
+   "claim": "Federal spending rose from about 713 million dollars in 1916 to about 18.5 billion in 1919, paid for with new income taxes and Liberty Bonds.",
+   "namedPeople": [
+    {
+     "name": "Bernard Baruch",
+     "anchorStatus": "anchored",
+     "visualAnchorId": "A07"
+    }
+   ],
+   "visualAnchorIds": [
+    "A07"
+   ],
+   "interactionIds": [
+    "I04"
+   ]
+  },
+  {
+   "id": "detroit",
+   "title": "Detroit retools",
+   "claim": "Michigan's car and furniture factories turned to Liberty engines, Eagle boats, warplanes and propellers, with the federal government as the one big customer.",
+   "namedPeople": [
+    {
+     "name": "Jesse Vincent",
+     "anchorStatus": "not-available"
+    },
+    {
+     "name": "Henry Leland",
+     "anchorStatus": "not-available"
+    },
+    {
+     "name": "Henry Ford",
+     "anchorStatus": "not-needed"
+    }
+   ],
+   "visualAnchorIds": [
+    "A08"
+   ],
+   "interactionIds": [
+    "I05"
+   ]
+  },
+  {
+   "id": "sell",
+   "title": "Selling the war",
+   "claim": "The Committee on Public Information sold the war with posters, films and 75,000 volunteer speakers, using fear, duty and belonging.",
+   "namedPeople": [
+    {
+     "name": "George Creel",
+     "anchorStatus": "not-available"
+    }
+   ],
+   "visualAnchorIds": [
+    "A09",
+    "A10",
+    "A11"
+   ],
+   "interactionIds": [
+    "I06"
+   ]
+  },
+  {
+   "id": "speech",
+   "title": "What you could not say",
+   "claim": "The Espionage and Sedition Acts made speech against the war effort a federal crime, and the Supreme Court upheld the convictions in 1919.",
+   "namedPeople": [
+    {
+     "name": "Eugene V. Debs",
+     "anchorStatus": "anchored",
+     "visualAnchorId": "A12"
+    },
+    {
+     "name": "Rose Pastor Stokes",
+     "anchorStatus": "not-available"
+    },
+    {
+     "name": "Charles Schenck",
+     "anchorStatus": "not-available"
+    },
+    {
+     "name": "Oliver Wendell Holmes",
+     "anchorStatus": "not-needed"
+    }
+   ],
+   "visualAnchorIds": [
+    "A12"
+   ],
+   "interactionIds": [
+    "I07"
+   ]
+  },
+  {
+   "id": "names",
+   "title": "The name on the sign",
+   "claim": "Suspicion of German Americans changed names on signs, menus and school schedules, and in April 1918 it killed Robert Prager.",
+   "namedPeople": [
+    {
+     "name": "Robert Prager",
+     "anchorStatus": "not-available"
+    }
+   ],
+   "visualAnchorIds": [
+    "A13"
+   ],
+   "interactionIds": [
+    "I08"
+   ]
+  },
+  {
+   "id": "women",
+   "title": "Partners",
+   "claim": "Women's war work gave suffragists their strongest argument; Michigan men voted yes in November 1918 after voting no twice, and the Nineteenth Amendment followed in 1920.",
+   "namedPeople": [
+    {
+     "name": "Woodrow Wilson",
+     "anchorStatus": "not-needed"
+    }
+   ],
+   "visualAnchorIds": [
+    "A14",
+    "A15"
+   ],
+   "interactionIds": [
+    "I09"
+   ]
+  },
+  {
+   "id": "north",
+   "title": "North",
+   "claim": "War jobs and the end of European immigration drew hundreds of thousands of Black southerners north; Detroit's Black population grew about sevenfold between 1910 and 1920.",
+   "namedPeople": [],
+   "visualAnchorIds": [
+    "A16"
+   ],
+   "interactionIds": [
+    "I10"
+   ]
+  },
+  {
+   "id": "knock",
+   "title": "The knock at the door",
+   "claim": "After the armistice the wartime habit of fear turned on radicals and immigrants in the Palmer raids, including 800 men held in a windowless corridor in Detroit.",
+   "namedPeople": [
+    {
+     "name": "A. Mitchell Palmer",
+     "anchorStatus": "anchored",
+     "visualAnchorId": "A17"
+    },
+    {
+     "name": "Frederick R. Barkley",
+     "anchorStatus": "not-available"
+    },
+    {
+     "name": "Louis F. Post",
+     "anchorStatus": "not-needed"
+    }
+   ],
+   "visualAnchorIds": [
+    "A17"
+   ],
+   "interactionIds": [
+    "I11"
+   ]
+  },
+  {
+   "id": "ledger",
+   "title": "What stayed",
+   "claim": "Some wartime changes ended with the war and others, such as the Espionage Act, a large federal budget, votes for women and Black communities in northern cities, stayed.",
+   "namedPeople": [],
+   "visualAnchorIds": [],
+   "interactionIds": [
+    "I12"
+   ]
+  },
+  {
+   "id": "close",
+   "title": "Write",
+   "claim": "The page returns to its opening question and asks for an answer built from the lesson's evidence.",
+   "namedPeople": [],
+   "visualAnchorIds": [],
+   "interactionIds": []
+  }
+ ],
+ "accuracyNotes": [
+  "Draft lottery numbers shown are the first, third, fourth, fifth, sixth and seventh drawn on July 20, 1917. Records print the second number two different ways, so the board leaves it off and says so.",
+  "Federal spending figures are fiscal year net outlays from the Federal Reserve Bank of St. Louis series FYONET. Americans in uniform are rounded from Hugh Rockoff's tables.",
+  "Liberty engine production is given as more than 20,000 because sources print 20,478 and 20,748.",
+  "Michigan suffrage referendum counts are the official returns as listed by Ballotpedia.",
+  "City populations are from the 1910 and 1920 United States Census.",
+  "The blue pencil, the painted signs, the poster on the opening screen and the factory line are drawn teaching models, not archival objects. The quotations inside them are real."
+ ]
+}
