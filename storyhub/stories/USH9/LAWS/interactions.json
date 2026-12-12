@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LAWS",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "breakin",
+      "type": "evidence-locker",
+      "teaches": "How evidence found on the burglars led investigators to the campaign and the White House",
+      "studentAction": "Opens five evidence tags",
+      "feedback": "Each tag opens the exhibit photograph or description and a line saying what it points to",
+      "staticFallback": "All exhibits are plain HTML text after any press; two have photographs with alt text",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "coverup",
+      "type": "two-record-timeline",
+      "teaches": "The difference between what the public was told and what the secret record shows, month by month",
+      "studentAction": "Moves a slider through eight moments from June 1972 to August 1974",
+      "feedback": "Public and secret pages update side by side and a red bar shows how wide the gap is",
+      "staticFallback": "The first moment is shown at load; every step is text",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "hearings",
+      "type": "html-in-canvas-sketch-artist",
+      "teaches": "What each key witness said and why it mattered",
+      "studentAction": "Calls one of six witnesses",
+      "feedback": "A WebGL shader draws the card as a courtroom sketch, pencil edges and cross hatching first and then ink, using HTML in canvas",
+      "staticFallback": "Without HTML in canvas or with #flat the card shows as plain paper with a short fade; reduced motion skips straight to ink",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "massacre",
+      "type": "tape-gap-scrubber",
+      "teaches": "What the 18 and a half minute gap was and what experts found",
+      "studentAction": "Drags a playhead along the June 20, 1972 tape",
+      "feedback": "Typed text changes before, inside and after the gap",
+      "staticFallback": "The first passage is shown at load; all three are text",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "court",
+      "type": "checks-sorter",
+      "teaches": "Which institution checked the President at each step",
+      "studentAction": "Assigns eight actions to Congress, the courts, the press and people, or the executive branch",
+      "feedback": "An explanation appears for each with a running tally",
+      "staticFallback": "Every explanation appears on any choice",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "impeach",
+      "type": "committee-seat-board",
+      "teaches": "How the committee voted on each article, by party, with Michigan's two members marked",
+      "studentAction": "Reads three seat boards",
+      "feedback": "Filled and outlined circles show yes and no votes, with totals in text",
+      "staticFallback": "Totals and the Michigan votes are written in each heading and label",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "pardon",
+      "type": "verdict-then-poll",
+      "teaches": "How Americans reacted to the pardon",
+      "studentAction": "Chooses pardon or trial",
+      "feedback": "A readout compares the choice with Gallup and a line chart shows Ford's approval falling",
+      "staticFallback": "The chart has a text label with every value",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "hearings",
+      "type": "html-in-canvas-hero-sketch",
+      "teaches": "That the hearings reached Americans through television and courtroom artists",
+      "studentAction": "Scrolls the hero into view",
+      "feedback": "The hero card is sketched and inked by the same shader",
+      "staticFallback": "Decorative and hidden from screen readers; plain card without HTML in canvas",
+      "identityFit": "Manila evidence tags, square typewriter keys and a sketch pad with spiral holes, native to this hub's courtroom",
+      "status": "implemented"
+    }
+  ]
+}

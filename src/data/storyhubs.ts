@@ -59,7 +59,26 @@ export const storyHubs: StoryHub[] = [
       'A draft comparison of the Declaration, a clause finder for the Constitution, a Gettysburg count back, the 1865 House roll call, a who can take your rights diagram, three Michigan suffrage votes and a ledger that burns or gilds the Declaration.',
       'Ten written responses with GrantDesk Turn In.',
     ],
+  },  {
+    slug: 'ush9-government-of-laws',
+    href: '/hubs/ush9-government-of-laws.html',
+    title: 'a government of laws',
+    course: 'us history 9',
+    unit: 'vietnam to watergate',
+    period: '1972–1974',
+    status: 'interactive lesson · michigan 8.2.4',
+    question: 'A burglary in June 1972 ended with the first resignation of a President. How did Congress, the courts, the press and ordinary citizens hold a President to the law?',
+    blurb: 'Open the case file on Watergate: the break-in evidence, the cover-up tape, the Senate hearings, the Saturday Night Massacre, Gerald Ford of Grand Rapids and the 25th Amendment, United States v. Nixon, Barbara Jordan and Michigan\'s two votes on impeachment, the resignation, the pardon and the reforms that followed.',
+    cover: '/storyhub/ush9/government-of-laws/assets/helicopter-view-1974.webp',
+    coverAlt: 'The view from inside the presidential helicopter of Richard and Pat Nixon saying goodbye to Gerald and Betty Ford on the White House lawn, August 9, 1974',
+    topics: ['watergate', 'richard nixon', 'cover-up', 'senate watergate committee', 'saturday night massacre', 'executive privilege', 'united states v. nixon', 'impeachment', 'barbara jordan', '25th amendment', 'gerald ford', 'nixon pardon', 'separation of powers', 'rule of law'],
+    inside: [
+      'Ten parts of a case file with 15 archival photographs, trial exhibits, courtroom sketches and Barbara Jordan\'s corrected transcript.',
+      'A witness table drawn live by a WebGL sketch artist with HTML in canvas, an evidence locker, a public and secret record timeline, the 18 and a half minute gap, a checks and balances sorter, the committee seat board and a pardon verdict.',
+      'Eleven written responses with GrantDesk Turn In.',
+    ],
   },
+
   {
     slug: 'ush9-who-gets-a-say',
     href: '/hubs/ush9-who-gets-a-say.html',
