@@ -236,6 +236,8 @@
   function radioGroups() {
     var groups = {};
     var order = [];
+    // Page-at-a-time hubs keep their own quiz choices, and those come and go with each chapter.
+    if (document.body && document.body.hasAttribute('data-desk-ordered')) return [];
     Array.prototype.slice.call(document.querySelectorAll('input[type="radio"][name]')).forEach(function (r) {
       if (r.disabled || r.closest('[data-desk-skip]')) return;
       if (!groups[r.name]) { groups[r.name] = { name: r.name, radios: [] }; order.push(r.name); }
