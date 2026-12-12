@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-SEVENTYTWO",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "hero",
+      "type": "html-in-canvas cloth banners",
+      "teaches": "That the pickets of 1917 turned Wilson's own words about democracy into protest signs.",
+      "studentAction": "Choose one of four real banner wordings.",
+      "feedback": "The banner unrolls the new words from the top as it moves in the wind, and a caption dates the banner.",
+      "staticFallback": "Without HTML-in-canvas or with #fallback, the flag and banner are plain HTML that change text instantly; reduced motion hangs them still.",
+      "identityFit": "The banner is the hub's signature object.",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "seneca",
+      "type": "html-in-canvas document wipe",
+      "teaches": "How the 1848 declaration borrowed and changed the 1776 text.",
+      "studentAction": "Drag a line across the page or use the slider.",
+      "feedback": "Left of the line is the 1848 text with changed words marked; right is the 1776 text; a readout names which document is showing.",
+      "staticFallback": "Both declarations appear side by side as plain HTML.",
+      "identityFit": "A gold seam between two documents, like a banner fold.",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "depart",
+      "type": "html-in-canvas flip cards",
+      "teaches": "What happened to each woman who tried to register or vote from 1871 to 1875, and why the Supreme Court's answer mattered.",
+      "studentAction": "Turn over five case cards.",
+      "feedback": "Each card turns in three dimensions to show a stamped outcome: voted, struck off, turned away, arrested or denied.",
+      "staticFallback": "Cards toggle instantly as plain HTML buttons.",
+      "identityFit": "Case files stamped like a registrar's docket.",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "michigan",
+      "type": "html-in-canvas split-flap tally board",
+      "teaches": "How close Michigan's votes were, and how few men would have had to change their minds.",
+      "studentAction": "Choose a year and slide how many men switch sides.",
+      "feedback": "Tiles flap to the new counts, the bars and a 49 to 51 percent magnifier move, and a readout says whether it passes, ties or fails.",
+      "staticFallback": "The board updates as plain HTML text with the same readout.",
+      "identityFit": "An election night board in the hub's purple and gold.",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "west",
+      "type": "html-in-canvas 3D map",
+      "teaches": "That full suffrage began in the West and spread east, and how long women in each state had been voting.",
+      "studentAction": "Slide from 1868 to 1920.",
+      "feedback": "States where women vote rise; taller means longer; the readout lists them, and the 1920 view marks the Southern states where most Black women still could not vote.",
+      "staticFallback": "A flat tile map with the same colors and readout.",
+      "identityFit": "Square state tiles in banner purple.",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "parade",
+      "type": "html-in-canvas newspaper spin",
+      "teaches": "That the attack on the 1913 parade became national news.",
+      "studentAction": "Watch the front page spin in, or run it again.",
+      "feedback": "The Woman's Journal front page spins onto the screen with a motion trail, then can be read.",
+      "staticFallback": "The front page appears as a still image.",
+      "identityFit": "A newsreel headline moment for the parade.",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "antis",
+      "type": "argument and answer cards",
+      "teaches": "The main anti-suffrage arguments and how suffragists answered them.",
+      "studentAction": "Open each argument.",
+      "feedback": "Each card opens to the suffragist answer.",
+      "staticFallback": "Native details elements work without script.",
+      "identityFit": "Printed broadside cards in the antis' own words.",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "roads",
+      "type": "tactic sorter",
+      "teaches": "How NAWSA and the National Woman's Party worked differently toward one amendment.",
+      "studentAction": "Sort eight tactics into Catt's NAWSA, Paul's party or both.",
+      "feedback": "Right and wrong marks with an explanation, and a running count.",
+      "staticFallback": "Plain HTML buttons.",
+      "identityFit": "Ballot keys in the two organizations' names.",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "sentinels",
+      "type": "html-in-canvas torn banner",
+      "teaches": "What the August 1917 crowds did to the Kaiser Wilson banner and what came next.",
+      "studentAction": "Read the banner, then press The crowd; Hang it again restores it.",
+      "feedback": "The banner tears into jagged strips that fall to the ground, and the readout tells what happened to the pickets.",
+      "staticFallback": "The banner stays whole and readable; the tear controls are hidden.",
+      "identityFit": "A banner, the hub's central object, destroyed and rehung.",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "twothirds",
+      "type": "html-in-canvas roll call chamber",
+      "teaches": "Why a majority was not enough for an amendment, using seven real votes.",
+      "studentAction": "Choose a House or Senate vote.",
+      "feedback": "Seats light from left to right in a tilted chamber; a gold line marks two-thirds; the readout says passed or failed and by how much.",
+      "staticFallback": "A flat chamber diagram with the same readout.",
+      "identityFit": "Gold yes and purple no seats in the suffrage colors.",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "burn",
+      "type": "html-in-canvas letter unfold",
+      "teaches": "What Febb Burn told her son and how one vote finished the ratification.",
+      "studentAction": "Unfold or fold the letter.",
+      "feedback": "The letter opens panel by panel with fold shadows.",
+      "staticFallback": "The letter is shown open as plain HTML.",
+      "identityFit": "Handwriting is the only cursive on the page, so the letter feels personal.",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "burn",
+      "type": "html-in-canvas ratification banner",
+      "teaches": "The order and pace of the thirty-six ratifications, Michigan among the first three, and the eight states that rejected it.",
+      "studentAction": "Slide or press Sew them all.",
+      "feedback": "Each state sews a gold star onto a moving banner with a glow, and the readout names the state, date and rejections so far.",
+      "staticFallback": "Stars light on a still HTML banner.",
+      "identityFit": "Echoes Alice Paul's real ratification banner (A12).",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "after",
+      "type": "html-in-canvas flip cards",
+      "teaches": "Who could and could not vote in November 1920 and why.",
+      "studentAction": "Turn over five voter cards.",
+      "feedback": "Cards turn in three dimensions to show what stood in each woman's way.",
+      "staticFallback": "Cards toggle instantly.",
+      "identityFit": "Same card language as the 1871 docket, so the ending answers the beginning.",
+      "status": "implemented"
+    },
+    {
+      "id": "I14",
+      "chapterId": "hero",
+      "type": "html-in-canvas year sashes",
+      "teaches": "How long the fight had lasted at each step.",
+      "studentAction": "Scroll through the years.",
+      "feedback": "Each year opens on a striped sash moving in the wind and a ribbon that has filled one tick per year.",
+      "staticFallback": "Sashes and ribbons are still HTML.",
+      "identityFit": "The sash the marchers wore becomes the chapter marker.",
+      "status": "implemented"
+    }
+  ]
+}
