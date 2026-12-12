@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LAWS",
+  "course": "USH9",
+  "lessonCode": "LAWS",
+  "title": "a government of laws",
+  "audience": "students",
+  "narrativeQuestion": "A burglary in June 1972 ended with the first resignation of a President. How did Congress, the courts, the press and ordinary citizens hold a President to the law, and did the system work?",
+  "standards": [
+    "MI USHG 8.2.4 Domestic conflicts and tensions: Watergate and the constitutional crisis"
+  ],
+  "chapters": [
+    {
+      "id": "breakin",
+      "title": "The break-in",
+      "claim": "Five men caught inside the Democratic offices carried evidence that led to the President's campaign and the White House.",
+      "namedPeople": [
+        {
+          "name": "Frank Wills",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "James McCord",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "E. Howard Hunt",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Ron Ziegler",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "coverup",
+      "title": "The cover-up",
+      "claim": "Six days after the break-in Nixon approved using the CIA to block the FBI, while the public was told the White House was not involved.",
+      "namedPeople": [
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "H. R. Haldeman",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "John Dean",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Bob Woodward",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Carl Bernstein",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Mark Felt",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "John Sirica",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A02"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "hearings",
+      "title": "The witness table",
+      "claim": "The televised Senate hearings, Dean's testimony and Butterfield's revelation of the tapes made the President's own records the decisive evidence.",
+      "namedPeople": [
+        {
+          "name": "Sam Ervin",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Howard Baker",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "John Dean",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Alexander Butterfield",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Fred Thompson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04",
+        "A05"
+      ],
+      "interactionIds": [
+        "I03",
+        "I08"
+      ]
+    },
+    {
+      "id": "massacre",
+      "title": "The Saturday Night Massacre",
+      "claim": "Firing the special prosecutor backfired and the June 20, 1972 tape turned out to have an erased gap.",
+      "namedPeople": [
+        {
+          "name": "Archibald Cox",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "Elliot Richardson",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "William Ruckelshaus",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Robert Bork",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Rose Mary Woods",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        }
+      ],
+      "visualAnchorIds": [
+        "A07"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "ford",
+      "title": "The congressman from Grand Rapids",
+      "claim": "Gerald Ford of Grand Rapids became the first Vice President chosen under the 25th Amendment, and his old district elected a Democrat.",
+      "namedPeople": [
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "Spiro Agnew",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Richard Vander Veen",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A08"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "court",
+      "title": "United States v. Nixon",
+      "claim": "A unanimous Supreme Court held that executive privilege could not block evidence needed for a criminal trial.",
+      "namedPeople": [
+        {
+          "name": "Warren Burger",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Leon Jaworski",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "William Rehnquist",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A06"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "impeach",
+      "title": "Articles of impeachment",
+      "claim": "The House Judiciary Committee, including Michigan's Conyers and Hutchinson, approved three articles with some Republican votes.",
+      "namedPeople": [
+        {
+          "name": "Barbara Jordan",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "John Conyers",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Edward Hutchinson",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A09"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "resign",
+      "title": "I have never been a quitter",
+      "claim": "The smoking gun tape ended Nixon's support and he resigned; Ford said the Constitution worked.",
+      "namedPeople": [
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A11"
+        },
+        {
+          "name": "Barry Goldwater",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "pardon",
+      "title": "The pardon",
+      "claim": "Ford's pardon of Nixon divided the country and Ford testified that there was no deal.",
+      "namedPeople": [
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Jerald terHorst",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A13",
+        "A14"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "after",
+      "title": "After Watergate",
+      "claim": "Congress passed reform laws, voters elected the Watergate babies, and the argument over presidential power continued.",
+      "namedPeople": [
+        {
+          "name": "David Frost",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-available",
+          "note": "Introduced by quotation or testimony; no public domain image of this moment was used."
+        }
+      ],
+      "visualAnchorIds": [
+        "A15",
+        "A03"
+      ],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "The June 23, 1972 exchange is quoted from the transcript released August 5, 1974, as reproduced by the Nixon Library and watergate.info; ellipses mark omitted words.",
+    "Baker's question is dated only to June 1973 because sources differ on the day.",
+    "The CEI receiver is described only as a trial exhibit, not as the lookout's own receiver.",
+    "Committee vote breakdowns follow the Judiciary Committee report: Article I 27 to 11 (21 D, 6 R), Article II 28 to 10 (21 D, 7 R), Article III 21 to 17 (19 D, 2 R). Hutchinson voted no on all three and Conyers yes on all three.",
+    "The 18 and a half minute gap uses the court appointed panel's finding of at least five separate manual erasures.",
+    "Ford approval figures and the September 6 to 9, 1974 pardon question are from Gallup Vault.",
+    "This hub is distinct from the Hidden History lesson Who Pressed Record, which centers on the taping system itself."
+  ]
+}
