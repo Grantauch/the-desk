@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-CHOOSING",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas flip-disc election board",
+      "teaches": "How the electoral map moved from Johnson's 44-state landslide in 1964 through Reagan's 49 states in 1984 to the near-even splits after 2000, and which way Michigan went each time",
+      "studentAction": "Drags a year slider through sixteen elections, presses seven key years, or plays them all",
+      "feedback": "Every state on the SVG map takes the winner's color, the winner, the loser, the electoral votes and the popular-vote margin change, and a sentence explains the year; a WebGL shader turns the map into a stadium flip-disc board whose discs flip to the new colors in a wave from east to west, ripple under the pointer and outline Michigan in white",
+      "staticFallback": "Where HTML in canvas is unavailable the same SVG map shows flat colors with the same slider, keys, numbers and sentences; #flat forces this version",
+      "identityFit": "An election-night results board",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "choice",
+      "type": "html-in-canvas sorting braid",
+      "teaches": "That the conservative movement joined three separate groups, free-market conservatives, religious traditionalists and anticommunist hawks, around shared opponents",
+      "studentAction": "Sorts six beliefs into the three wings",
+      "feedback": "Each belief shows whether it was sorted right and why; when both beliefs of a wing are right its strand joins the movement; a 2D canvas draws three colored ropes that braid and tighten into one as wings join",
+      "staticFallback": "Three colored bars light up in plain HTML as each wing is completed, with the same notes",
+      "identityFit": "Three strands braided into one rope",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "short",
+      "type": "html-in-canvas ratification stamps",
+      "teaches": "That the Equal Rights Amendment reached 35 of the 38 states it needed, that five states voted to take their approval back, and that the deadline passed",
+      "studentAction": "Steps through the years 1972 to 1982",
+      "feedback": "State slots fill and the count and a sentence change; a 2D canvas stamps each approval onto the sheet like a rubber stamp with ink specks and strikes red lines through states that voted to take it back",
+      "staticFallback": "The same slots color in plain HTML with the same count and sentences",
+      "identityFit": "A clerk stamping a ratification ledger",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "detroit",
+      "type": "html-in-canvas trust tank",
+      "teaches": "That trust in the federal government fell from 77 percent in 1964 to 25 percent in 1980 and has stayed low, which helps explain why the same message lost in 1964 and won in 1980",
+      "studentAction": "Steps through ten survey years",
+      "feedback": "The level, the percentage and a sentence on that year change; a WebGL shader draws the tank as a glass of liquid that sloshes, bubbles and bends the scale behind it when the level changes",
+      "staticFallback": "A plain CSS fill rises and falls against the same scale with the same numbers and sentences",
+      "identityFit": "A measuring tank of public trust",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "macomb",
+      "type": "html-in-canvas swing needle",
+      "teaches": "That Macomb County swung from Kennedy by 26 points in 1960 to Reagan by 33 points in 1984 and has leaned Republican in recent elections",
+      "studentAction": "Drags or steps through seventeen elections from 1960 to 2024",
+      "feedback": "The needle moves to the margin, the vote shares and a sentence change; a 2D canvas draws a brass needle with a damped swing, a shadow and a shaded sector toward the leading party",
+      "staticFallback": "The SVG needle turns to the same margin with no motion and the same numbers",
+      "identityFit": "A swing meter on an election-night set",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "religion",
+      "type": "html-in-canvas stained glass window",
+      "teaches": "That the share of white evangelical Protestant voters choosing the Republican for president rose from about half in 1976 to more than eight in ten",
+      "studentAction": "Steps through eight elections and moves the pointer across the window",
+      "feedback": "The lit panes (each 5 percent), the percentage and a sentence change; a WebGL shader turns the panes into leaded glass that fills from the bottom up and throws colored light into the church, with the sun following the pointer",
+      "staticFallback": "The same twenty panes color in plain HTML with the same numbers and sentences",
+      "identityFit": "A church window filling with light",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "problem",
+      "type": "html-in-canvas dollar",
+      "teaches": "How the top federal income tax rate fell from 91 percent in 1963 to 28 percent in 1988 and has moved with party control since",
+      "studentAction": "Picks one of eight tax laws",
+      "feedback": "The taxed and kept parts of one dollar resize and the rate and a sentence change; a 2D canvas engraves the bill with guilloche lines and a moving sheen",
+      "staticFallback": "Plain HTML bars show the same split and sentences",
+      "identityFit": "A dollar bill",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "sorted",
+      "type": "html-in-canvas punch card",
+      "teaches": "That House districts voting one party for president and the other for Congress fell from 192 in 1972 to 16 in 2020 and 2024",
+      "studentAction": "Picks one of eleven elections",
+      "feedback": "Holes are punched for the number of split districts and the count, share and a sentence change; a WebGL shader backlights the card with a lamp so the holes glow and flash as they are punched",
+      "staticFallback": "The punched holes show as dark squares on the plain HTML card with the same count",
+      "identityFit": "A punch card held up to the light",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "florida",
+      "type": "html-in-canvas counting loupe",
+      "teaches": "That in 2000 the same twelve ballots could give 5, 8, 9 or 11 votes depending on the rule used to read a chad",
+      "studentAction": "Chooses one of four counting rules and moves the magnifying glass over the ballots",
+      "feedback": "Ballots that count are marked, the total and a sentence change; a 2D canvas magnifier enlarges the live ballots and jumps to the ballot each rule decides",
+      "staticFallback": "The same ballots and totals in plain HTML with no magnifier",
+      "identityFit": "A counting board's magnifying glass",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "whose",
+      "type": "html-in-canvas chamber",
+      "teaches": "That the House vote on Medicare in 1965 drew both parties while the votes on the laws of 1993, 2010 and 2017 came from one party",
+      "studentAction": "Picks one of five laws",
+      "feedback": "The 431 to 435 seats fill or empty by party and the four counts and a sentence change; a 2D canvas sweeps a beam across the chamber that lights the yes votes as it passes",
+      "staticFallback": "The SVG chamber shows the same filled and hollow seats and the same counts",
+      "identityFit": "A roll call lighting up a chamber",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "whose",
+      "type": "html-in-canvas closed sign",
+      "teaches": "How long each of six shutdowns from 1995 to 2026 lasted and what the two sides were fighting over",
+      "studentAction": "Picks a shutdown",
+      "feedback": "The sign shows the days and dates and a sentence explains the fight; a WebGL shader spins the sign in 3D on its string and lets it settle with a damped swing",
+      "staticFallback": "The sign changes in plain HTML with the same days, dates and sentences",
+      "identityFit": "A shop sign on a closed office door",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "regions",
+      "type": "html-in-canvas election quilt",
+      "teaches": "That the South, Northeast and West changed sides between 1964 and 2024 and that most states have stopped changing since 2000",
+      "studentAction": "Filters by Census region and points at patches",
+      "feedback": "Rows outside the region fade, a sentence describes the region, and a tooltip names the state, year and winner; a 2D canvas weaves each patch with stitches and draws a crosshair along the row and column under the pointer",
+      "staticFallback": "The same colored grid in plain HTML with the same filters and sentences",
+      "identityFit": "A quilt of state rows and election columns",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "michigan",
+      "type": "html-in-canvas watercolor county map",
+      "teaches": "That most of Michigan's 83 counties vote Republican while the state is decided by a few points because so many voters live in a few counties",
+      "studentAction": "Picks 2016, 2020 or 2024",
+      "feedback": "Counties take the winner's color and the county count, statewide margin, Macomb share and a sentence change; a WebGL shader paints the map in watercolor that soaks outward from Detroit with granulation and an embossed paper edge",
+      "staticFallback": "The SVG county map shows flat colors with the same numbers and sentences",
+      "identityFit": "A watercolor map on paper",
+      "status": "implemented"
+    },
+    {
+      "id": "I14",
+      "chapterId": "michigan",
+      "type": "html-in-canvas district lines",
+      "teaches": "How drawing district lines differently turns the same fifty votes into 3 to 2, 5 to 0 or 2 to 3 results, and why Michigan voters gave the job to a commission",
+      "studentAction": "Chooses no lines or one of three maps",
+      "feedback": "District borders, seat results and a sentence change; a 2D canvas draws each border with a marker pen segment by segment",
+      "staticFallback": "The same borders appear at once in plain HTML with the same seats and sentences",
+      "identityFit": "A marker drawing lines on a town plan",
+      "status": "implemented"
+    }
+  ]
+}

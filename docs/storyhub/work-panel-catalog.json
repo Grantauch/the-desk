@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 116,
+  "catalogueCount": 117,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -579,6 +579,11 @@
     },
     {
       "hub": "ush9-who-has-standing.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-choosing-sides.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
