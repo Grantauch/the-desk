@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LIVINGROOM",
+  "course": "USH9",
+  "lessonCode": "LIVINGROOM",
+  "title": "the living room war",
+  "audience": "students",
+  "narrativeQuestion": "The Vietnam War came into American living rooms every night from 1964 to 1975. How did Americans argue about it, and what did the argument do to their trust in the government that ran it?",
+  "standards": [
+    "MI USHG 8.2.4 Domestic conflicts and tensions: the Vietnam War"
+  ],
+  "chapters": [
+    {
+      "id": "tonkin",
+      "title": "No wider war",
+      "claim": "Congress gave the President power to use force in Vietnam without declaring war, partly on a report of an attack that never happened.",
+      "namedPeople": [
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Wayne Morse",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Ernest Gruening",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Richard Russell",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "teachin",
+      "title": "All night in Angell Hall",
+      "claim": "The first teach-in against the war was held at the University of Michigan in March 1965, the month the first combat troops landed.",
+      "namedPeople": [
+        {
+          "name": "Tom Hayden",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Marshall Sahlins",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Arnold Kaufman",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "George Romney",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02",
+        "A03"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "buildup",
+      "title": "Why Vietnam?",
+      "claim": "The government explained the war as containment and the lesson of Munich while troops, deaths and public doubt all rose.",
+      "namedPeople": [
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "William Westmoreland",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04",
+        "A14",
+        "A15"
+      ],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "gap",
+      "title": "The credibility gap",
+      "claim": "What officials said in public about the war differed from what they said in private, and a Michigan governor's campaign ended over it.",
+      "namedPeople": [
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "John McNaughton",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Robert McNamara",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "William Westmoreland",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "George Romney",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Daniel Ellsberg",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [
+        "A05"
+      ],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "draft",
+      "title": "Who goes",
+      "claim": "Deferments let the better off avoid the draft, and the 1969 lottery meant to fix that was itself not random.",
+      "namedPeople": [
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Alexander Pirnie",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        }
+      ],
+      "visualAnchorIds": [
+        "A06"
+      ],
+      "interactionIds": [
+        "I03"
+      ]
+    },
+    {
+      "id": "tet",
+      "title": "The evening news",
+      "claim": "Tet was a battlefield defeat for North Vietnam and a turning point in American opinion, framed by three broadcasts.",
+      "namedPeople": [
+        {
+          "name": "William Westmoreland",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Walter Cronkite",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Lyndon Johnson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Eugene McCarthy",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [
+        "A07",
+        "A08"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "Hawks and doves",
+      "claim": "Both supporters and opponents of the war appealed to core democratic values.",
+      "namedPeople": [
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Martin Luther King Jr.",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "John Kerry",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Abe Fortas",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [
+        "A09"
+      ],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "campus",
+      "title": "The schoolhouse gate",
+      "claim": "Tinker protected students' silent protest, while Kent State and Jackson State showed protest meeting deadly force.",
+      "namedPeople": [
+        {
+          "name": "Mary Beth Tinker",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "John Tinker",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Christopher Eckhardt",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Abe Fortas",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [
+        "A10"
+      ],
+      "interactionIds": []
+    },
+    {
+      "id": "power",
+      "title": "Taking power back",
+      "claim": "The 26th Amendment, the Pentagon Papers ruling and the War Powers Resolution shifted power back from the presidency.",
+      "namedPeople": [
+        {
+          "name": "John Kerry",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Daniel Ellsberg",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "finished",
+      "title": "A war that is finished",
+      "claim": "Gerald Ford of Grand Rapids presided over the end of the war, and the country remembered it with Maya Lin's wall.",
+      "namedPeople": [
+        {
+          "name": "Gerald Ford",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A12"
+        },
+        {
+          "name": "Maya Lin",
+          "anchorStatus": "not-available",
+          "note": "No public domain photograph of this person in this moment was used; the person is introduced by quotation."
+        }
+      ],
+      "visualAnchorIds": [
+        "A11",
+        "A12",
+        "A13"
+      ],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "The second Gulf of Tonkin attack of August 4, 1964 is treated as not having happened, following the National Security Agency's declassified history (Hanyok, 2005).",
+    "The teach-in attendance of about 3,000 follows Michigan in the World (University of Michigan). The Sahlins idea is paraphrased, not quoted.",
+    "Romney's words are quoted from the September 4, 1967 broadcast as reported by the Michigan Advance and contemporary press.",
+    "McNamara's October 1966 public remark is paraphrased because the exact wording varies across press reports; his private memo is quoted from FRUS.",
+    "Johnson's supposed remark about losing Cronkite is labeled as unverified.",
+    "Draft lottery numbers are the official December 1, 1969 results; the January 31 value (211) was corrected against a second copy because one data set duplicates 221.",
+    "Gallup mistake figures are point readings; 1969 and 1970 share the average reading of 55 percent and 1972 has no reading shown.",
+    "Troop figures are year-end and rounded; 1973 shows zero because the last combat troops left on March 29, 1973.",
+    "Michigan deaths (2,657) and deaths by year are from the National Archives Combat Area Casualty File statistics."
+  ]
+}

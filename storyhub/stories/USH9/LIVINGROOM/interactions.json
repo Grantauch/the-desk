@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-LIVINGROOM",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "buildup",
+      "type": "year-scrubber-chart",
+      "teaches": "How the size of the war, its cost in American lives and public opinion moved together from 1964 to 1973",
+      "studentAction": "Drags a year slider",
+      "feedback": "Bars and dots light up to that year and a readout gives troops, deaths and the Gallup reading, noting the first majority in 1968",
+      "staticFallback": "All three data series are drawn in the SVG at load and the readout states the 1964 values; the source note lists every series",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "gap",
+      "type": "public-private-reveal",
+      "teaches": "The credibility gap, by comparing official public statements with private records",
+      "studentAction": "Guesses what the government said in private for each of four public statements",
+      "feedback": "The private record opens on a cream file card stamped private, with a line saying whether the guess matched",
+      "staticFallback": "Every private record is plain HTML revealed by any button press; the public statements are readable without action",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "draft",
+      "type": "birthday-lottery-lookup",
+      "teaches": "How the 1969 draft lottery decided who was called, and why it was not truly random",
+      "studentAction": "Chooses a birth month and day, and toggles month averages",
+      "feedback": "A capsule shows the number, the calendar highlights the day, and the readout says whether that number was called in 1970; the average view shows December far lower than January",
+      "staticFallback": "The calendar is colored at load with a text label, and September 14 is preselected with its readout",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "tet",
+      "type": "html-in-canvas-television",
+      "teaches": "How three broadcasts framed Tet for American viewers",
+      "studentAction": "Turns the dial between three channels",
+      "feedback": "The broadcast changes on a curved picture tube drawn with HTML in canvas, with static between channels, and a readout gives context",
+      "staticFallback": "Where HTML in canvas is unavailable or the #flat hash is used, the same broadcast HTML shows behind CSS glass with a 2D snow burst; reduced motion removes the static and warm up",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "voices",
+      "type": "value-sorter",
+      "teaches": "That hawks and doves both appealed to core democratic values",
+      "studentAction": "Chooses a value for each of six voices",
+      "feedback": "One historian's reading appears with a note on whether the choice matched and what other values fit",
+      "staticFallback": "Quotations and sources are plain HTML; readings appear on any choice",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "power",
+      "type": "vote-dot-grid",
+      "teaches": "How lopsided the votes for the 26th Amendment and the War Powers override were",
+      "studentAction": "Reads four dot grids",
+      "feedback": "Each member of Congress is a dot colored yes, no or not voting, with a text total",
+      "staticFallback": "Totals are written in each heading and in the grid's label",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "tonkin",
+      "type": "html-in-canvas-hero-set",
+      "teaches": "That this war arrived as television bulletins",
+      "studentAction": "Scrolls the set into and out of view",
+      "feedback": "The hero set warms up and switches off like a tube set and cycles through five bulletins with static",
+      "staticFallback": "The bulletins are decorative and hidden from screen readers; without HTML in canvas a CSS scale animation warms the set up, and reduced motion shows one still bulletin",
+      "identityFit": "Pill keys, cream file cards and a walnut television cabinet native to this hub's living room at night",
+      "status": "implemented"
+    }
+  ]
+}
