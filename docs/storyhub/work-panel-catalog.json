@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 109,
+  "catalogueCount": 112,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -544,6 +544,21 @@
     },
     {
       "hub": "ush9-the-map-moved.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-same-cloth.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-over-here.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-there-ought-to-be-a-law.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OVERHERE",
+  "identity": {
+    "tone": [
+      "official",
+      "urgent",
+      "printed in a hurry",
+      "watchful"
+    ],
+    "paletteIntent": "Three-color lithograph poster ink on newsprint: a flat poster red, a navy blue and a near-black, with a mustard yellow for lamps and numbers and an olive drab for correct answers, all taken from the Liberty Loan and Food Administration posters.",
+    "typographyIntent": "Alfa Slab One for poster commands and headings; Barlow Condensed capitals for bulletin strips, labels and keys; Source Serif 4 for reading; Special Elite typewriter for orders, questions and readouts.",
+    "textureLanguage": [
+      "lithograph plates slightly out of register",
+      "dashed tear-off rules",
+      "typewritten government forms",
+      "factory steel and rivets",
+      "lamp light in the dark"
+    ],
+    "shapeLanguage": "Square bulletin strips numbered like government orders, pinned paper plates, a round glass bowl, a wall calendar pad, a banked adding machine, a sloping factory belt and rubber stamps set at an angle.",
+    "motionGrammar": [
+      "plates that print one color at a time",
+      "a page that peels off a pad",
+      "digit wheels that roll",
+      "a belt that carries goods through a shed",
+      "slats that turn a billboard",
+      "a blue pencil that strikes a line",
+      "a paint roller that covers a name",
+      "lights that travel north along rail lines",
+      "a flashlight in a dark corridor",
+      "no motion when reduced motion is set: every result appears at once"
+    ],
+    "interactionSignature": [
+      "draw a capsule",
+      "tear off the page",
+      "throw the switch",
+      "strike it out",
+      "stamp it"
+    ],
+    "densityRhythm": "Each numbered order opens with a bulletin strip and a one-line typewritten summary, then two columns of reading with a pinned photograph, then one instrument, then one written question.",
+    "archivalBehavior": "Photographs and posters are pinned paper plates with Library of Congress credits and are never drawn over. Documents meant for close reading, such as the Barkley report and the four statements, are retyped as live text so they can be read aloud and marked.",
+    "endingLanguage": "A balance sheet of what ended and what stayed, then the opening question again as a final written answer."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Red, navy and black are sampled from the Halt the Hun and Hun or Home posters (A09, A13); the mustard comes from the Food Will Win the War poster (A10); the cream paper from the Hoover card stock (A05).",
+    "edgeTreatment": "Hard square edges with two-pixel navy rules, like a printed form; plates sit slightly rotated as if pinned; dark panels are kept for the factory, the migration map and the corridor.",
+    "controlLanguage": "Controls are condensed-capital keys that fill with poster red when pressed, like a stamped order.",
+    "spacingLanguage": "Dashed tear lines between orders with wide margins; instruments run full width under their navy label strip.",
+    "transitionLanguage": "Motion stays inside the HTML-in-canvas instruments. Sections do not animate as they scroll in."
+  },
+  "referenceImplementation": false
+}

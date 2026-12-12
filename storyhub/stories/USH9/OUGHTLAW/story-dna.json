@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OUGHTLAW",
+  "title": "there ought to be a law",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a president's desk after hours: green felt, one lamp, an in-box of ten problems, and the paper each one turned into"
+    ],
+    "paletteIntent": "desk-blotter green and lamp brass for the opening and the verdict, typing paper and carbon black for the tracks, a veto red and a signing blue for stamps and votes, slate for the chalkboard and highway-sign green for the roads",
+    "typographyIntent": "a sturdy slab-like serif for titles in the spirit of printed public laws, a typewriter face for every label, stamp, tally and caption, and a newspaper serif for the narrative",
+    "textureLanguage": [
+      "green felt and a leather-edged blotter",
+      "typing paper, carbon copies and manila slips",
+      "rubber-stamp ink that is never quite even",
+      "brick, chalk and asphalt inside the instruments",
+      "film grain in the hearing room"
+    ],
+    "shapeLanguage": "rectangles of paper laid slightly askew on a desk, double-ruled stamp boxes, tally marks in fives, and one dashed line for every limit a law set",
+    "motionGrammar": [
+      "deal: slips land on the desk",
+      "stamp: a head comes down and leaves ink",
+      "unfold: a document opens in thirds",
+      "count: a roll call fills toward a line",
+      "cut: a blade takes off what a law forbids",
+      "pass: a line moves through a gate or down a road"
+    ],
+    "interactionSignature": [
+      "fill a lecture hall",
+      "sign or veto a bill",
+      "follow a number across four dates",
+      "apply an amendment",
+      "open a gate",
+      "switch a funding rule",
+      "match the board",
+      "slide through a chart",
+      "turn a card over",
+      "clear the air",
+      "stamp a verdict"
+    ],
+    "densityRhythm": "Ten numbered tracks, each with a slug, a stamp, a short narrative, a box naming the law and its vote, a Michigan note, what it did and where it fell short, one or more plates, an instrument and one written question, then a verdict board and sixteen terms.",
+    "archivalBehavior": "Every plate is numbered and credited to its collection and record number. Every instrument names what is counted and says when something is rounded, simplified, re-created or an illustration.",
+    "endingLanguage": "The student stamps all ten laws and defends the one that worked best and the one that worked worst."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Abbie Rowe's photograph of Truman's desk, the cream paper and black type of the signed acts, and the greens and browns of the DOCUMERICA color slides",
+    "edgeTreatment": "Thin ruled borders, a heavy colored rule over each card, paper plates with a caption strip, and stamps set two degrees off level",
+    "controlLanguage": "Square typewriter keys that turn ink black when chosen, rows of a table that are themselves buttons, and one slider",
+    "spacingLanguage": "Each section is a numbered problem with a dateline slug and a stamp before its heading",
+    "transitionLanguage": "Natural scrolling. Stamps land, photographs scan in and documents unfold as they are reached, instruments animate when used, and everything stays still with reduced motion"
+  }
+}
