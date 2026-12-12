@@ -158,7 +158,7 @@ const rows = [
     "November 26, 1941 · Japan date",
     "The carrier force sails",
     "Nagumo’s force leaves Japan for the North Pacific while diplomacy continues.",
-    "The approach is shown as a broad historical region. A single line would imply greater certainty about positions than this lesson’s sources support.",
+    "The force crossed the North Pacific in radio silence, so its route is shown as a broad region.",
     [
       "months",
       "days"
@@ -679,7 +679,7 @@ const rows = [
     "December 7 · later that day",
     "The territory goes under martial law",
     "The territorial governor declares martial law. Military authority extends into civilian life.",
-    "This entry uses a date rather than a claimed exact hour. Martial law continued until October 1944.",
+    "Governor Joseph Poindexter signed the proclamation that afternoon. Martial law continued until October 1944.",
     [
       "days"
     ],
@@ -743,7 +743,7 @@ const rows = [
     "December 11, 1941",
     "Germany and Italy declare war",
     "Germany and Italy declare war on the United States. Congress responds with declarations of war on both.",
-    "Pearl Harbor changed U.S. politics. The December 11 declarations were separate steps in the war’s expansion.",
+    "The Tripartite Pact did not require Germany to join a war that Japan had started. Hitler chose to declare war on the United States anyway.",
     [
       "days"
     ],
@@ -800,7 +800,7 @@ const rows = [
     "June 4–7, 1942",
     "The Battle of Midway",
     "U.S. carrier forces defeat Japan’s carrier force. Japan loses four fleet carriers.",
-    "Midway connects to Pearl Harbor through surviving ships and aircrews, and through intelligence used in a different way.",
+    "Navy code breakers at Pearl Harbor had learned the Japanese plan in advance. All four Japanese carriers sunk at Midway had taken part in the Pearl Harbor raid.",
     [
       "years",
       "months"
@@ -851,7 +851,7 @@ const rows = [
     "May 30, 1962",
     "The Arizona Memorial is dedicated",
     "The memorial spans the sunken battleship alongside Ford Island.",
-    "The structure and the wreck belong to two different moments. Compare the archival harbor and the memorial view.",
+    "The memorial was built over the wreck 21 years after the attack.",
     [
       "years"
     ],

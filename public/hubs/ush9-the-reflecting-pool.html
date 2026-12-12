@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Reflecting Pool | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub comparing the ideals of the 1963 March on Washington and Martin Luther King Jr.'s speech with the Declaration of Independence, the Seneca Falls Declaration of Sentiments and the Gettysburg Address.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Spectral:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --marble:#ece8df;--marble2:#e1dbcf;--marble3:#f6f3ec;--stone:#5d5a54;--granite:#2c2e30;--ink:#1e2022;--soft:#56534d;--faint:#87827a;--line:#cbc4b5;
+  --pool:#17363b;--pool2:#235259;--pool3:#3b7680;--gilt:#a87414;--gilt2:#d9a63a;--dusk:#c9b48f;
+  --carve:'Cinzel','Trajan Pro',Georgia,serif;--doc:'EB Garamond',Garamond,Georgia,serif;--serif:'Spectral',Georgia,serif;--ui:'Work Sans','Helvetica Neue',sans-serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--marble);color:var(--ink);font:400 1.1rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;background:
+  radial-gradient(ellipse at 80% -10%,rgba(255,255,255,.7),transparent 50%),
+  repeating-linear-gradient(115deg,rgba(120,110,95,.035) 0 2px,transparent 2px 38px)}
+main{position:relative;z-index:2}
+a{color:var(--pool2)}
+:focus-visible{outline:3px solid var(--gilt);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+
+/* hero */
+.hero{position:relative;padding:9vh 0 7vh;background:linear-gradient(180deg,#bba985 0%,#d8c9a7 38%,var(--marble) 100%);overflow:hidden}
+.kick{font:600 .78rem/1.4 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:#4d4a43;margin:0 0 16px}
+h1{font:500 clamp(2.8rem,8vw,6.6rem)/.95 var(--carve);letter-spacing:.04em;margin:0 0 14px;color:var(--granite);text-transform:uppercase}
+h1 .sub{display:block;font:400 clamp(1.05rem,2vw,1.45rem)/1.35 var(--doc);font-style:italic;letter-spacing:0;text-transform:none;color:#3f3c37;margin-top:14px}
+.hero .lede{max-width:42em;font-size:clamp(1.08rem,1.5vw,1.22rem);margin:22px 0 28px}
+.stones{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 22px;margin:28px 0 0;padding:0;list-style:none;border-top:1px solid #8c8577}
+.stones li{border-bottom:1px solid rgba(140,133,119,.5)}
+.stones a{display:flex;gap:10px;align-items:baseline;padding:8px 0;color:var(--ink);text-decoration:none;font:500 .92rem/1.25 var(--ui)}
+.stones a b{font:700 .8rem/1 var(--carve);color:var(--gilt);min-width:2.4em}
+.stones a:hover{color:var(--pool2)}
+
+/* stone and pool stages (HTML in canvas with a plain fallback) */
+.stage{position:relative}
+.stage canvas.pool{display:block;width:100%}
+.slab{position:relative;color:#2a2b2c;padding:clamp(22px,4vw,46px) clamp(18px,4vw,48px)}
+.slab.flat{background:linear-gradient(135deg,#f3f0e9,#e4dfd3 55%,#ece8df);box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 18px 34px -22px rgba(30,28,24,.6);text-shadow:1px 1px 0 rgba(255,255,255,.8),-1px -1px 0 rgba(0,0,0,.12)}
+.stage.live .slab{background:rgba(255,255,255,.012);box-shadow:none;text-shadow:none}
+.poolband{height:clamp(70px,10vw,120px);background:linear-gradient(180deg,#2c2e30 0 6px,var(--pool3) 6px,var(--pool2) 40%,var(--pool));opacity:.95}
+.stage.live .poolband{display:none}
+.inscr{text-align:center}
+.inscr .line{display:block;font:500 clamp(1rem,2.3vw,1.7rem)/1.35 var(--carve);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px;padding:2px 6px;border:0;background:transparent;color:inherit;cursor:pointer;width:100%}
+.inscr .yr{display:block;font:700 .82rem/1 var(--carve);letter-spacing:.3em;color:var(--gilt);margin:0 0 18px}
+.inscr .line:hover,.inscr .line:focus-visible{color:var(--gilt)}
+.hicnote{font:500 .74rem/1.4 var(--ui);letter-spacing:.06em;color:var(--faint);margin-top:10px;text-transform:uppercase}
+
+/* sections */
+section.stone{padding:clamp(64px,10vh,116px) 0 clamp(40px,6vh,70px);position:relative}
+section.stone:nth-of-type(even){background:linear-gradient(180deg,rgba(225,219,207,.65),rgba(225,219,207,.2))}
+.slug{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:6px 22px;border-top:1px solid var(--granite);border-bottom:1px solid var(--line);padding:12px 0 10px;margin-bottom:28px}
+.slug .no{font:500 clamp(2.4rem,6vw,4.2rem)/.85 var(--carve);color:var(--gilt)}
+.slug .name{font:600 .78rem/1.3 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.slug .when{font:500 .95rem/1.2 var(--carve);letter-spacing:.14em;color:var(--granite);text-align:right}
+h2{font:500 clamp(2rem,4.6vw,3.3rem)/1.05 var(--carve);margin:0 0 22px;letter-spacing:.03em;color:var(--granite)}
+h3{font:600 1.2rem/1.25 var(--ui);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:24px}
+blockquote{margin:24px 0;padding:6px 0 6px 22px;border-left:3px solid var(--gilt);font:400 1.24rem/1.5 var(--doc)}
+blockquote cite{display:block;font:500 .74rem/1.4 var(--ui);font-style:normal;letter-spacing:.1em;color:var(--soft);margin-top:8px;text-transform:uppercase}
+.carved{font:500 1.02rem/1.6 var(--carve);letter-spacing:.05em;text-transform:uppercase;background:var(--marble3);border:1px solid var(--line);padding:18px 22px;margin:22px 0;color:#34332f}
+.carved cite{display:block;font:500 .72rem/1.4 var(--ui);letter-spacing:.12em;color:var(--gilt);margin-top:10px}
+figure{margin:0}
+.plate{background:var(--marble3);padding:10px 10px 4px;border:1px solid var(--line);box-shadow:0 18px 30px -20px rgba(30,28,24,.55)}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .88rem/1.45 var(--serif);padding:10px 2px 8px}
+.plate figcaption small{display:block;font:500 .7rem/1.4 var(--ui);letter-spacing:.06em;color:var(--faint);margin-top:4px;text-transform:uppercase}
+.plate.sm{max-width:360px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.mi{background:var(--pool);color:#eef1ee;padding:20px 22px;margin:28px 0 0;border-top:4px solid var(--gilt2)}
+.mi b.k{display:block;font:600 .72rem/1.2 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--gilt2);margin-bottom:8px}
+.mi .pair{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+.mi .plate{background:#20454b;border-color:#2f5e66;color:#eef1ee}
+.mi .plate figcaption small{color:#a9c3c4}
+
+/* instruments */
+.desk{background:var(--marble3);border:1px solid var(--granite);padding:clamp(18px,3vw,28px);margin:30px 0 0;box-shadow:0 1px 0 #fff inset,0 20px 34px -26px rgba(30,28,24,.6)}
+.desk .lab{font:600 .74rem/1.2 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--gilt);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:600 .84rem/1 var(--ui);letter-spacing:.03em;background:#fff;color:var(--granite);border:1px solid var(--granite);padding:10px 14px;cursor:pointer;border-radius:2px}
+.key:hover{background:var(--marble)}
+.key[aria-pressed=true]{background:var(--pool);color:#fff;border-color:var(--pool)}
+.readout{font:400 1.02rem/1.6 var(--serif);min-height:3em}
+.readout strong{font-family:var(--ui);font-weight:600}
+/* demands */
+.demands{list-style:none;margin:0;padding:0;counter-reset:d}
+.demands li{display:grid;grid-template-columns:2.2em 1fr auto;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.45;transition:opacity .3s}
+.demands li::before{counter-increment:d;content:counter(d);font:600 1.1rem/1.2 var(--carve);color:var(--gilt)}
+.demands .st{font:600 .72rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--line);color:var(--faint);white-space:nowrap}
+.demands .st.won{background:var(--pool);color:#fff;border-color:var(--pool)}
+.demands .st.part{background:#e9dcc0;color:#5a4410;border-color:#c9ae73}
+.demands .st.no{background:#fff;color:#7a2e1a;border-color:#c79a8c}
+.demands li.dim{color:var(--soft)}.demands li.dim::before{color:var(--faint)}
+.demands .why{grid-column:2/4;font-size:.88rem;color:var(--soft);margin-top:2px}
+/* sources matcher */
+.match{display:grid;gap:12px}
+.mrow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;align-items:center;padding:10px 12px;background:#fff;border:1px solid var(--line)}
+.mrow p{margin:0;font-size:.98rem;line-height:1.45}
+.mrow select{font:500 .9rem/1.2 var(--ui);padding:9px 8px;border:1px solid var(--granite);background:var(--marble3);color:var(--ink);width:100%}
+.mrow.ok{border-color:var(--pool2);box-shadow:inset 4px 0 0 var(--pool2)}
+.mrow.bad{border-color:#b26a52;box-shadow:inset 4px 0 0 #b26a52}
+.mrow .fb{grid-column:1/-1;font-size:.88rem;color:var(--soft);display:none}
+.mrow.ok .fb,.mrow.bad .fb{display:block}
+/* echo wall */
+.wall .ideas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 20px}
+.wall .idea{font:600 .82rem/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;background:transparent;color:#2a2b2c;border:1.5px solid #2a2b2c;padding:10px 14px;cursor:pointer;border-radius:0}
+.wall .idea[aria-pressed=true]{color:#a87414;border-color:#a87414;box-shadow:inset 0 0 0 1px #a87414}
+.tablets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tablet{border:1.5px solid #2a2b2c;padding:14px 14px 10px;min-width:0}
+.tablet h4{font:700 .86rem/1.25 var(--carve);letter-spacing:.08em;text-transform:uppercase;margin:0 0 2px;text-align:center}
+.tablet .yr{display:block;text-align:center;font:500 .74rem/1 var(--ui);letter-spacing:.2em;margin:0 0 10px;color:#55534e}
+.tablet p{font:400 .95rem/1.5 var(--doc);margin:0 0 .6em}
+.tablet p.kp{font-family:var(--serif);font-size:.9rem}
+.tablet mark{background:transparent;color:inherit;transition:color .2s}
+.tablet mark.on{color:#b07800;font-weight:600}
+.tablet .none{font:italic 400 .9rem/1.4 var(--doc);color:#6b6862}
+.wall .wnote{font:400 .78rem/1.4 var(--ui);text-align:center;margin:12px 0 0;color:#55534e}
+/* who could vote */
+.vtable{width:100%;border-collapse:collapse;font-size:.95rem}
+.vtable th,.vtable td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.vtable th{font:600 .78rem/1.3 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.vtable td.g{font-weight:600;width:34%}
+.chip{display:inline-block;font:600 .72rem/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;margin-right:8px;border:1px solid}
+.chip.y{background:var(--pool);color:#fff;border-color:var(--pool)}
+.chip.s{background:#e9dcc0;color:#5a4410;border-color:#c9ae73}
+.chip.n{background:#fff;color:#7a2e1a;border-color:#c79a8c}
+.chip.x{background:transparent;color:var(--soft);border-color:var(--line)}
+.vtable .note{display:block;color:var(--soft);font-size:.86rem;margin-top:4px}
+/* questions */
+.qbox{background:#fff;border:1px solid var(--granite);padding:clamp(18px,3vw,28px);margin:34px 0 0;box-shadow:6px 6px 0 var(--marble2)}
+.qbox h4{font:600 .74rem/1 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--gilt);margin:0 0 14px}
+.q label{display:block;font:600 1.04rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1px solid var(--granite);background:var(--marble3);color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:500 .72rem/1.3 var(--ui);color:var(--soft);margin-top:6px}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--marble3);border:1px solid var(--line);border-top:3px solid var(--granite);padding:14px 16px;font-size:.98rem;line-height:1.5}
+.term b{display:block;font:500 1.1rem/1.2 var(--carve);letter-spacing:.04em;margin-bottom:6px}
+.term i{display:block;font:500 .74rem/1.4 var(--ui);font-style:normal;color:var(--soft);margin-top:8px}
+footer{padding:60px 0 120px;border-top:1px solid var(--granite);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:600 .78rem/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(236,232,223,.98) 62%,rgba(236,232,223,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:600 .76rem/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;background:#fff;color:var(--granite);border:1px solid var(--granite);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--pool);border-color:var(--pool);color:#fff}
+.castnow{font:500 .82rem/1.2 var(--carve);letter-spacing:.08em;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:#fff;color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border:1px solid var(--granite);box-shadow:0 18px 30px -18px rgba(30,28,24,.6)}
+.castpanel b{display:block;font:600 .72rem/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--gilt);margin-bottom:8px}
+@media (max-width:900px){.tablets{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+  .cols,.mi .pair{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .slug{grid-template-columns:auto 1fr}.slug .when{grid-column:1/-1;text-align:left}
+  .mrow{grid-template-columns:1fr}
+  .vtable td.g{width:auto}
+}
+@media (max-width:560px){.pair{grid-template-columns:1fr}.tablets{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#steps">Skip to the story</a>
+<main>
+
+<header class="hero" id="top" data-title="The Reflecting Pool" data-who="Martin Luther King Jr. and the 250,000 people at the March on Washington, and the writers of three older American documents: Thomas Jefferson and the Continental Congress, Elizabeth Cady Stanton and the Seneca Falls convention, and Abraham Lincoln." data-what="How the ideals of the March on Washington compare with the Declaration of Independence, the Declaration of Sentiments and the Gettysburg Address." data-when="1776, 1848, 1863 and August 28, 1963" data-where="Philadelphia, Seneca Falls in New York, Gettysburg in Pennsylvania, and the Lincoln Memorial in Washington, D.C.">
+ <div class="wrap">
+  <p class="kick">U.S. History 9 · Unit 8 · Civil Rights and the Soundtrack of a Movement</p>
+  <h1>The reflecting pool<span class="sub">The March on Washington and the promises America wrote down, 1776 to 1963</span></h1>
+  <p class="lede">On August 28, 1963, about 250,000 people filled both sides of the Reflecting Pool in Washington and looked up at the Lincoln Memorial, where the Gettysburg Address is carved into the wall. Martin Luther King Jr. built his speech that afternoon out of older American promises. This lesson sets his ideas beside three of them, the Declaration of Independence, the Seneca Falls Declaration of Sentiments and the Gettysburg Address, and asks what each generation added to the words it inherited.</p>
+  <div class="stage" id="heroStage">
+   <div class="slab inscr flat" id="heroSlab" role="group" aria-label="Four versions of one American idea, 1776 to 1963">
+    <button type="button" class="line" data-y="1776">We hold these truths to be self-evident, that all men are created equal</button><span class="yr">1776 · Declaration of Independence</span>
+    <button type="button" class="line" data-y="1848">We hold these truths to be self-evident: that all men and women are created equal</button><span class="yr">1848 · Declaration of Sentiments</span>
+    <button type="button" class="line" data-y="1863">Dedicated to the proposition that all men are created equal</button><span class="yr">1863 · Gettysburg Address</span>
+    <button type="button" class="line" data-y="1963">"We hold these truths to be self-evident"</button><span class="yr" style="margin-bottom:0">1963 · King quotes 1776 at the Lincoln Memorial</span>
+   </div>
+   <div class="poolband" aria-hidden="true"></div>
+  </div>
+  <p class="hicnote" id="heroNote">In browsers with HTML in canvas the inscription is carved in marble above a moving pool. Press a line to drop a stone in the water.</p>
+  <ol class="stones" aria-label="Stones in this lesson">
+   <li><a href="#steps"><b>I</b>The steps</a></li><li><a href="#decl"><b>II</b>1776</a></li><li><a href="#seneca"><b>III</b>1848</a></li><li><a href="#gettysburg"><b>IV</b>1863</a></li><li><a href="#march"><b>V</b>Jobs and freedom</a></li><li><a href="#speech"><b>VI</b>The speech</a></li><li><a href="#echo"><b>VII</b>The echo wall</a></li><li><a href="#vote"><b>VIII</b>Who counted</a></li><li><a href="#close"><b>IX</b>Your inscription</a></li>
+  </ol>
+ </div>
+</header>
+
+<section class="stone" id="steps" data-who="Robert Russa Moton, principal of the Tuskegee Institute, Chief Justice William Howard Taft, President Warren Harding, and the Black guests who were seated apart. Later, the singer Marian Anderson." data-what="The dedication of the Lincoln Memorial, where the only Black speaker was asked to cut his speech and Black guests were roped off, and how the memorial became a stage for civil rights." data-when="May 30, 1922, and Easter Sunday, April 9, 1939" data-where="The Lincoln Memorial, Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">I</span><span class="name">The steps</span><span class="when">1922 · 1939</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The steps</h2>
+    <p>The Lincoln Memorial was dedicated on May 30, 1922, in front of about 50,000 people. The only Black speaker was Robert Russa Moton, the principal of the Tuskegee Institute in Alabama. Before the ceremony, Chief Justice William Howard Taft, who chaired the memorial commission, asked Moton to cut his speech. The organizers wanted a tribute to Lincoln, not a protest. Moton took out a passage saying that the work Lincoln began was still unfinished for Black Americans.</p>
+    <p>On the day, Black guests were directed to a separate area behind a rope. Some of them left in protest. The Black Civil War veterans who came were the exception: they sat with the white veterans.</p>
+    <p>Seventeen years later the steps became a stage. In 1939 the Daughters of the American Revolution refused to let the singer Marian Anderson perform in their Washington concert hall because she was Black. First Lady Eleanor Roosevelt resigned from the group, and the Interior Department offered the Lincoln Memorial instead. On Easter Sunday about 75,000 people stood in the cold to hear her. In 1963 the leaders of the March on Washington chose the same steps, and they put Anderson's name first on the program.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/moton-1922.webp" width="1100" height="931" alt="A Black man in a dark suit speaks from the top of the memorial steps between tall columns while men in suits listen in rows of chairs below." loading="lazy"><figcaption>Robert Russa Moton speaks at the dedication of the Lincoln Memorial, May 30, 1922.<small>Library of Congress, LC-USZ62-99406</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/the-reflecting-pool/assets/dedication-1922.webp" width="1004" height="1200" alt="Tall marble columns tower over a speaker at a lectern on the memorial platform, with a seated crowd on the steps below." loading="lazy"><figcaption>The dedication ceremony, May 30, 1922.<small>Harris &amp; Ewing, Library of Congress, LC-DIG-hec-14448</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Inscription 1</h4>
+   <div class="q"><label for="q-steps-1">Moton was told to cut the line about unfinished work. Forty one years later the March on Washington chose the same steps. Why do you think the march's leaders wanted to speak at the Lincoln Memorial instead of somewhere else in Washington?</label><textarea id="q-steps-1" name="q-steps-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="decl" data-who="Thomas Jefferson, who wrote the first draft, the Continental Congress, John Adams and Abigail Adams. About half a million enslaved people in the thirteen colonies." data-what="The Declaration of Independence, which announced that all men are created equal while slavery was legal in every colony." data-when="July 1776" data-where="Philadelphia, Pennsylvania.">
+ <div class="wrap">
+  <div class="slug"><span class="no">II</span><span class="name">The first promise</span><span class="when">1776</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>1776: "all men are created equal"</h2>
+    <p>The Continental Congress approved the Declaration of Independence on July 4, 1776. That night a Philadelphia printer, John Dunlap, set it in type so it could be read aloud in every colony. Its second paragraph is the part every later movement reached for.</p>
+    <div class="carved">We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed.<cite>Declaration of Independence, July 4, 1776</cite></div>
+    <p>Read it as a list of ideas. People are equal by nature. Some rights come from the Creator, so no government can take them away. Governments exist to protect those rights and get their power from the people. When a government destroys those rights, the people may change it or throw it off. The rest of the document is a list of wrongs the king had done.</p>
+    <p>The men who signed it did not apply it to everyone. About one in five people in the colonies was enslaved, and Thomas Jefferson, who wrote the first draft, enslaved more than 600 people over his lifetime. In most colonies only men who owned property could vote. In March 1776 Abigail Adams wrote to her husband John, a member of Congress, asking him to "remember the ladies." He wrote back that he could not help laughing.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/dunlap-1776.webp" width="1068" height="1300" alt="A printed broadside with the heading In Congress, July 4, 1776. A Declaration by the Representatives of the United States of America." loading="lazy"><figcaption>The first printing of the Declaration, made by John Dunlap on the night of July 4, 1776.<small>National Archives, Dunlap Broadside</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Inscription 2</h4>
+   <div class="q"><label for="q-decl-1">Who did "all men are created equal" include in 1776, and who did it leave out? Why might a promise that was broken at the start still be useful to people who were left out?</label><textarea id="q-decl-1" name="q-decl-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="seneca" data-who="Elizabeth Cady Stanton, Lucretia Mott, Martha Wright, Mary Ann M'Clintock, Jane Hunt and Frederick Douglass. About 300 people attended. Sojourner Truth, who later made her home in Battle Creek, Michigan." data-what="The first women's rights convention, which rewrote the Declaration of Independence as a Declaration of Sentiments and asked for the vote." data-when="July 19 and 20, 1848" data-where="The Wesleyan Chapel in Seneca Falls, New York.">
+ <div class="wrap">
+  <div class="slug"><span class="no">III</span><span class="name">The promise rewritten</span><span class="when">1848</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>1848: "all men and women"</h2>
+    <p>In July 1848 five women, Elizabeth Cady Stanton, Lucretia Mott, Martha Wright, Mary Ann M'Clintock and Jane Hunt, called a convention on "the social, civil, and religious condition and rights of woman" at a chapel in Seneca Falls, New York. About 300 people came. Stanton had drafted a Declaration of Sentiments by copying the shape of the Declaration of Independence and changing who it was about.</p>
+    <div class="carved">We hold these truths to be self-evident: that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness.<cite>Declaration of Sentiments, Seneca Falls, July 1848</cite></div>
+    <p>Where the 1776 Declaration listed the king's wrongs against the colonies, this one listed men's wrongs against women. "The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman," it began. Women could not vote, in most states a married woman's property and wages belonged to her husband, and nearly every college and profession was closed to her. The declaration ended by demanding "immediate admission to all the rights and privileges which belong to them as citizens of these United States."</p>
+    <p>One hundred people signed it, 68 women and 32 men. Every resolution passed easily except the ninth. It said that women should seek "their sacred right to the elective franchise," and it nearly failed. Even Mott worried it would make the convention look ridiculous. Frederick Douglass, who had escaped slavery ten years earlier, rose to support it, and it passed narrowly. The report of the convention was printed in Rochester at the office of Douglass's newspaper, the <i>North Star</i>.</p>
+   </div>
+   <div class="stack">
+    <div class="pair">
+     <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/seneca-title-1848.webp" width="596" height="1000" alt="A worn pamphlet title page reading Report of the Woman's Rights Convention, held at Seneca Falls, N.Y., July 19th and 20th, 1848. Rochester: printed by John Dick at the North Star office." loading="lazy"><figcaption>The convention's report, printed at the <i>North Star</i> office, 1848.<small>Library of Congress, National American Woman Suffrage Association Collection</small></figcaption></figure>
+     <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/seneca-declaration-1848.webp" width="588" height="1000" alt="A printed page headed Declaration of Sentiments, beginning When, in the course of human events." loading="lazy"><figcaption>The page where the Declaration of Sentiments begins.<small>Library of Congress, same pamphlet, page 7</small></figcaption></figure>
+    </div>
+    <div class="pair">
+     <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/stanton-1856.webp" width="659" height="728" alt="A woman in a bonnet holds a baby on her lap." loading="lazy"><figcaption>Elizabeth Cady Stanton with her daughter Harriot, from an 1856 daguerreotype.<small>Library of Congress, LC-DIG-ppmscd-04571</small></figcaption></figure>
+     <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/douglass-1862.webp" width="654" height="616" alt="Portrait of Frederick Douglass with a full beard and a dark coat and bow tie." loading="lazy"><figcaption>Frederick Douglass, 1862.<small>Library of Congress, LC-DIG-ds-07422</small></figcaption></figure>
+    </div>
+   </div>
+  </div>
+  <div class="mi">
+   <b class="k">Michigan connection</b>
+   <div class="pair">
+    <div>
+     <p>Sojourner Truth was born into slavery in New York and freed herself in 1826. She became one of the best known speakers for both abolition and women's rights, and in 1857 she made her home in and near Battle Creek, Michigan, where she lived for the rest of her life. She is buried in Battle Creek's Oak Hill Cemetery.</p>
+     <p>Her most famous speech, at a women's rights convention in Akron, Ohio, in 1851, is a lesson in reading sources. A newspaper reported it in 1851. The version most people quote, with the refrain "Ain't I a woman?", was written down twelve years later by a white organizer, Frances Gage, in a Southern dialect Truth did not speak. She had grown up speaking Dutch.</p>
+     <p style="margin:0">In 1863 she sat for this photograph holding a picture of her grandson, James Caldwell, who had joined the 54th Massachusetts, one of the first Black regiments in the Union army. She sold photographs like it to pay for her travels.</p>
+    </div>
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/truth-1863.webp" width="568" height="900" alt="Sojourner Truth sits in a white cap and shawl with a small framed photograph on her lap." loading="lazy"><figcaption>Sojourner Truth with a photograph of her grandson on her lap, 1863.<small>Library of Congress, Liljenquist Family Collection, LC-DIG-ppmsca-52069</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Inscription 3</h4>
+   <div class="q"><label for="q-seneca-1">Stanton copied the Declaration of Independence almost word for word and added two words: "and women." Why would a reformer borrow the shape and language of 1776 instead of writing something completely new? What did the borrowing let her argue?</label><textarea id="q-seneca-1" name="q-seneca-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="gettysburg" data-who="Abraham Lincoln, the orator Edward Everett, and the families of more than 3,000 Union soldiers buried at Gettysburg." data-what="The Gettysburg Address, 272 words that dated the nation from 1776 and promised a new birth of freedom." data-when="November 19, 1863" data-where="The Soldiers' National Cemetery, Gettysburg, Pennsylvania. Since 1922 the address is carved in the Lincoln Memorial.">
+ <div class="wrap">
+  <div class="slug"><span class="no">IV</span><span class="name">The promise renewed</span><span class="when">1863</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>1863: "a new birth of freedom"</h2>
+    <p>In July 1863 the Union and Confederate armies fought for three days at Gettysburg, Pennsylvania. More than 50,000 men were killed, wounded, captured or missing. In November a cemetery for the Union dead was dedicated there. The main speaker, Edward Everett, talked for about two hours. President Lincoln spoke for about two minutes.</p>
+    <div class="carved">Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.<cite>Abraham Lincoln, Gettysburg, November 19, 1863</cite></div>
+    <p>Do the math: four score and seven is 87, and 1863 minus 87 is 1776. Lincoln dated the nation from the Declaration of Independence, not from the Constitution of 1787, which had protected slavery. He called equality a "proposition," an idea the war was testing. Less than a year earlier he had signed the Emancipation Proclamation, and the Union army was now enlisting Black soldiers.</p>
+    <p>He ended by giving the living a job. They were to finish "the unfinished work which they who fought here have thus far so nobly advanced," so that "this nation, under God, shall have a new birth of freedom" and "government of the people, by the people, for the people, shall not perish from the earth." Lincoln did not name slavery in the speech. He did not have to.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/gettysburg-1863.webp" width="1300" height="959" alt="A large crowd of soldiers and civilians stands in a bare field, some in the foreground looking toward the camera." loading="lazy"><figcaption>The crowd at the dedication of the Soldiers' National Cemetery, Gettysburg, November 19, 1863.<small>Library of Congress, LC-DIG-ppmsca-32847</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/the-reflecting-pool/assets/inscription-1924.webp" width="827" height="1000" alt="The text of the Gettysburg Address carved in capital letters on a tall stone panel between carved eagles." loading="lazy"><figcaption>The Gettysburg Address carved on the south wall of the Lincoln Memorial, about 1924. In 1963 it stood inside the memorial, behind King as he spoke on the steps.<small>Library of Congress, LC-USZ62-108349</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="qbox">
+   <h4>Inscription 4</h4>
+   <div class="q"><label for="q-gettysburg-1">Why did Lincoln count back to 1776 instead of to the Constitution? What was the "unfinished work," and who did Lincoln say had to do it?</label><textarea id="q-gettysburg-1" name="q-gettysburg-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="march" data-who="A. Philip Randolph and Bayard Rustin, who organized it, the leaders of the civil rights, labor and church groups who sponsored it, including Walter Reuther of the United Auto Workers in Detroit, and about 250,000 marchers." data-what="The March on Washington for Jobs and Freedom and its ten demands." data-when="August 28, 1963" data-where="From the Washington Monument to the Lincoln Memorial, Washington, D.C. Two months earlier, Woodward Avenue in Detroit.">
+ <div class="wrap">
+  <div class="slug"><span class="no">V</span><span class="name">Jobs and freedom</span><span class="when">August 28, 1963</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Jobs and freedom</h2>
+    <p>A. Philip Randolph had first threatened a march on Washington in 1941. He finally held it in 1963, a century after the Emancipation Proclamation, with Bayard Rustin as the organizer who made it work: buses, trains, sandwiches, toilets, first aid, a sound system and marshals. The leaders expected 100,000 people. About 250,000 came, Black and white, many in their church clothes.</p>
+    <p>Its full name was the March on Washington <i>for Jobs and Freedom</i>. Black unemployment was more than twice white unemployment. "We march to redress old grievances and to help resolve an American crisis," the organizers' pamphlet said, and it named the crisis: "the twin evils of racism and economic deprivation." It ended with ten demands. Some became law within five years. Some never did.</p>
+    <p>The program ran for hours: songs, prayers and speeches by the leaders of civil rights groups, unions and churches. John Lewis, 23, spoke for SNCC. Walter Reuther of the United Auto Workers spoke seventh. Martin Luther King Jr., listed sixteenth, spoke near the end of the afternoon.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/program-1963.webp" width="646" height="1000" alt="The printed Lincoln Memorial program listing eighteen items from the national anthem to the benediction." loading="lazy"><figcaption>The Lincoln Memorial program. Rosa Parks and Daisy Bates are among the women honored at item 5.<small>National Archives, Official Program for the March on Washington</small></figcaption></figure>
+   </div>
+  </div>
+  <figure class="plate" style="margin-top:28px"><img src="/storyhub/ush9/the-reflecting-pool/assets/final-plans-1963.webp" width="1600" height="920" alt="A four page folded pamphlet titled Final Plans for the March on Washington for Jobs and Freedom, August 28, 1963, with sections Who is sponsoring the march, Why we march and What we demand." loading="lazy"><figcaption>The organizers' last instructions, Organizing Manual No. 2, with "Why we march" and "What we demand."<small>National Archives, Records of the U.S. House of Representatives</small></figcaption></figure>
+  <div class="desk" id="demandDesk">
+   <p class="lab">Instrument · The ten demands</p>
+   <p class="how">These are the ten demands from the organizers' pamphlet, shortened. Choose a year to see which ones the federal government had met by then.</p>
+   <div class="keys" role="group" aria-label="Year">
+    <button type="button" class="key" data-d="1963" aria-pressed="true">August 1963</button>
+    <button type="button" class="key" data-d="1965" aria-pressed="false">1965</button>
+    <button type="button" class="key" data-d="1968" aria-pressed="false">1968</button>
+    <button type="button" class="key" data-d="1974" aria-pressed="false">1974</button>
+   </div>
+   <ol class="demands" id="demands"></ol>
+   <p class="readout" id="demandOut" aria-live="polite" style="margin-top:12px"></p>
+  </div>
+  <div class="cols" style="margin-top:34px">
+   <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/leaders-1963.webp" width="1300" height="873" alt="A front row of men in suits with linked arms marches in front of a crowd holding signs that read End segregated rules in public schools, We demand voting rights now and Jobs for all now." loading="lazy"><figcaption>Leaders march from the Washington Monument. In the front row are Whitney Young, Roy Wilkins, A. Philip Randolph, Walter Reuther and Arnold Aronson.<small>U.S. Information Agency, National Archives 306-SSM-4C-46-14</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/crowd-1963.webp" width="1200" height="1183" alt="A dense crowd sits near the Lincoln Memorial with the Reflecting Pool and the Washington Monument in the distance." loading="lazy"><figcaption>The crowd along the Reflecting Pool, looking toward the Washington Monument.<small>U.S. Information Agency, National Archives 306-SSM-4D-89-9</small></figcaption></figure>
+  </div>
+  <div class="mi">
+   <b class="k">Michigan connection</b>
+   <p>Two months before Washington, on June 23, 1963, about 125,000 people marched down Woodward Avenue in Detroit in the Walk to Freedom, called by the Detroit Council for Human Rights. Walter Reuther, the president of the United Auto Workers, marched near the front with King. At Cobo Hall that afternoon King told the crowd about a dream of Black and white Americans walking together as equals, the same refrain he would use in Washington. Detroit's Motown label put out his Detroit speech on a record that summer.</p>
+   <p style="margin:0">Reuther was one of the ten chairmen of the March on Washington and brought the UAW in as a sponsor, even though the national AFL-CIO refused to endorse it. Detroit heard the dream two months before Washington did.</p>
+  </div>
+  <div class="qbox">
+   <h4>Inscription 5</h4>
+   <div class="q"><label for="q-march-1">The march was "for Jobs and Freedom." Use the ten demands. Why did the organizers put jobs and wages next to voting and integrated schools? Which demand surprised you, and was it met?</label><textarea id="q-march-1" name="q-march-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="speech" data-who="Martin Luther King Jr., 34, president of the Southern Christian Leadership Conference, and the gospel singer Mahalia Jackson." data-what="King's speech at the March on Washington, and the older American and Biblical words he built it from." data-when="Late afternoon, August 28, 1963" data-where="The steps of the Lincoln Memorial.">
+ <div class="wrap">
+  <div class="slug"><span class="no">VI</span><span class="name">The speech</span><span class="when">August 28, 1963</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The speech</h2>
+    <p>King's speech is still protected by copyright, so this lesson describes it in its own words and quotes only a few short phrases. Your teacher can play the whole speech for you.</p>
+    <p>Early on he said "five score years ago," in Lincoln's rhythm, to point back exactly one hundred years to the Emancipation Proclamation. A century later, he said, Black Americans were still not free: held down by segregation and discrimination, poor in a rich country, exiles in their own land.</p>
+    <p>Then he turned the founding documents into money. When the founders wrote the Constitution and the Declaration, King said, they signed "a promissory note," a promise to pay, that every American would inherit the rights of life, liberty and the pursuit of happiness. America had handed its Black citizens a bad check that came back marked "insufficient funds." The marchers had come to cash it. He refused to believe the bank of justice was bankrupt.</p>
+    <p>He warned against waiting, against the comfort of going slowly, and called it "the fierce urgency of now." He also warned his own side: no violence, no bitterness, and no distrust of all white people, since many white marchers were there because their freedom was tied up with Black freedom. He listed what would not satisfy them, from police brutality to "whites only" signs to a Black man in Mississippi who could not vote, until justice rolled down like waters, in the words of the prophet Amos.</p>
+    <p>Near the end he left his written text. Mahalia Jackson, who had sung earlier, is remembered calling out to him to tell them about the dream. He described a dream that grew out of the American dream: that the nation would live out its creed, and he quoted the Declaration, "We hold these truths to be self-evident." He dreamed that his four children would be judged by "the content of their character," not the color of their skin. He finished with the words of the hymn "America," "let freedom ring," from mountains in every state, and with an old spiritual: free at last.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/king-1963.webp" width="1200" height="951" alt="Martin Luther King Jr. stands at a bank of microphones in front of the memorial's marble, with a uniformed man in a campaign hat in the foreground." loading="lazy"><figcaption>King speaking at the Lincoln Memorial, August 28, 1963.<small>U.S. Information Agency, National Archives 306-SSM-4D-107-8</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-reflecting-pool/assets/leaders-statue-1963.webp" width="1200" height="877" alt="Eleven men in suits pose in two rows in front of the giant seated statue of Abraham Lincoln." loading="lazy"><figcaption>The march's leaders in front of the statue of Lincoln that day. King is seated second from right, and Walter Reuther of the UAW stands at the far right.<small>U.S. Information Agency, National Archives 306-SSM-4D-102-15</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="srcDesk">
+   <p class="lab">Instrument · Where did he get that?</p>
+   <p class="how">King borrowed from American documents, the Bible and old songs that his listeners already knew. Match each part of the speech to where it came from, then check.</p>
+   <div class="match" id="match"></div>
+   <div class="keys" style="margin-top:14px"><button type="button" class="key" id="matchCheck">Check my matches</button><button type="button" class="key" id="matchShow">Show the answers</button></div>
+   <p class="readout" id="matchOut" aria-live="polite"></p>
+  </div>
+  <div class="qbox">
+   <h4>Inscription 6</h4>
+   <div class="q"><label for="q-speech-1">Explain King's promissory note in your own words. What had been promised, by whom, and in which documents? What did he mean when he said the check came back marked "insufficient funds"?</label><textarea id="q-speech-1" name="q-speech-1"></textarea><small>About 3 to 5 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="echo" data-who="Jefferson and the Continental Congress, Stanton and the Seneca Falls convention, Lincoln, and King." data-what="The four documents side by side, so you can trace one idea through all of them." data-when="1776, 1848, 1863, 1963" data-where="Philadelphia, Seneca Falls, Gettysburg, Washington.">
+ <div class="wrap">
+  <div class="slug"><span class="no">VII</span><span class="name">Compare the four</span><span class="when">1776 to 1963</span></div>
+  <h2>The echo wall</h2>
+  <p class="prose">Each document answers the one before it. Choose an idea. The words that carry it light up in gold on each stone, and the pool shows how far the echo travels. Where a stone stays dark, that writer did not say it.</p>
+  <div class="stage" id="wallStage">
+   <div class="slab wall flat" id="wallSlab" role="group" aria-label="Four documents side by side">
+    <div class="ideas" role="group" aria-label="Choose an idea">
+     <button type="button" class="idea" data-i="equal" aria-pressed="false">Created equal</button>
+     <button type="button" class="idea" data-i="rights" aria-pressed="false">Rights no one can take</button>
+     <button type="button" class="idea" data-i="consent" aria-pressed="false">Consent and the vote</button>
+     <button type="button" class="idea" data-i="wrongs" aria-pressed="false">A list of wrongs</button>
+     <button type="button" class="idea" data-i="work" aria-pressed="false">A call to act</button>
+    </div>
+    <div class="tablets">
+     <div class="tablet"><h4>Declaration of Independence</h4><span class="yr">1776</span>
+      <p>We hold these truths to be self-evident, <mark data-i="equal">that all men are created equal</mark>, that they are endowed by their Creator with <mark data-i="rights">certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness</mark>.</p>
+      <p>Governments are instituted among Men, <mark data-i="consent">deriving their just powers from the consent of the governed</mark>.</p>
+      <p>Whenever any Form of Government becomes destructive of these ends, <mark data-i="work">it is the Right of the People to alter or to abolish it</mark>.</p>
+      <p><mark data-i="wrongs">The history of the present King of Great Britain is a history of repeated injuries and usurpations</mark>.</p></div>
+     <div class="tablet"><h4>Declaration of Sentiments</h4><span class="yr">1848</span>
+      <p>We hold these truths to be self-evident: <mark data-i="equal">that all men and women are created equal</mark>; that they are endowed by their Creator with <mark data-i="rights">certain inalienable rights</mark>.</p>
+      <p><mark data-i="wrongs">The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman</mark>.</p>
+      <p><mark data-i="consent">He has never permitted her to exercise her inalienable right to the elective franchise.</mark></p>
+      <p>We insist that they have <mark data-i="work">immediate admission to all the rights and privileges which belong to them as citizens of these United States</mark>.</p></div>
+     <div class="tablet"><h4>Gettysburg Address</h4><span class="yr">1863</span>
+      <p>A new nation, conceived in Liberty, and <mark data-i="equal">dedicated to the proposition that all men are created equal</mark>.</p>
+      <p>It is for us the living, rather, to be dedicated here to <mark data-i="work">the unfinished work which they who fought here have thus far so nobly advanced</mark>.</p>
+      <p>That this nation, under God, shall have <mark data-i="rights">a new birth of freedom</mark>, and that <mark data-i="consent">government of the people, by the people, for the people</mark>, shall not perish from the earth.</p>
+      <p class="none" data-none="wrongs">Lincoln lists no wrongs. He honors the dead instead.</p></div>
+     <div class="tablet"><h4>King at the Memorial</h4><span class="yr">1963 · described, with short quotes</span>
+      <p class="kp">The nation should live out its creed: <mark data-i="equal">"We hold these truths to be self-evident"</mark>, and children should be judged by <mark data-i="equal">"the content of their character"</mark>.</p>
+      <p class="kp">The founders signed <mark data-i="rights">"a promissory note"</mark> that every American would inherit <mark data-i="rights">life, liberty and the pursuit of happiness</mark>.</p>
+      <p class="kp">He listed <mark data-i="wrongs">what would not satisfy them: police brutality, closed hotels, "whites only" signs</mark>, and <mark data-i="consent">a Black man in Mississippi who cannot vote</mark>.</p>
+      <p class="kp">There is no time for going slowly: <mark data-i="work">"the fierce urgency of now"</mark>.</p></div>
+    </div>
+    <p class="wnote">Wording from 1776, 1848 and 1863 is exact. King's ideas are described in this lesson's words, with his short phrases in quotation marks.</p>
+   </div>
+   <div class="poolband" aria-hidden="true"></div>
+  </div>
+  <p class="readout" id="echoOut" aria-live="polite" style="margin-top:16px">Choose an idea above.</p>
+  <p class="hicnote" id="wallNote">In browsers with HTML in canvas the four stones are carved in marble above the pool.</p>
+  <div class="qbox">
+   <h4>Inscription 7</h4>
+   <div class="q"><label for="q-echo-1">Choose one idea on the echo wall and trace it through all four documents. How did its meaning grow, or change, from 1776 to 1963? Quote or describe the words from at least three of the stones.</label><textarea id="q-echo-1" name="q-echo-1"></textarea><small>About 4 to 6 sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="vote" data-who="Every group the documents' &ldquo;all men&rdquo; did or did not include." data-what="Who could actually vote in the year each document was written." data-when="1776, 1848, 1863 and 1963" data-where="The United States, including Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">VIII</span><span class="name">Who counted</span><span class="when">1776 to 1963</span></div>
+  <h2>Who counted</h2>
+  <p class="prose">"Consent of the governed" means something only if the governed can vote. Choose a year to see who could vote in it. The rules were set by each state, so the table describes most of the country, with the important exceptions.</p>
+  <div class="desk" id="voteDesk">
+   <p class="lab">Instrument · The voter rolls</p>
+   <div class="keys" role="group" aria-label="Year">
+    <button type="button" class="key" data-v="1776" aria-pressed="true">1776</button>
+    <button type="button" class="key" data-v="1848" aria-pressed="false">1848</button>
+    <button type="button" class="key" data-v="1863" aria-pressed="false">1863</button>
+    <button type="button" class="key" data-v="1963" aria-pressed="false">1963</button>
+   </div>
+   <table class="vtable"><thead><tr><th scope="col">Group</th><th scope="col">Could they vote?</th></tr></thead><tbody id="vbody"></tbody></table>
+   <p class="readout" id="voteOut" aria-live="polite" style="margin-top:12px"></p>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="terms" data-who="Everyone in these stones." data-what="Key terms, each tied to something you already saw." data-when="1776 to 1963" data-where="From Philadelphia to the Lincoln Memorial.">
+ <div class="wrap">
+  <div class="slug"><span class="no">·</span><span class="name">Terms</span><span class="when">Review</span></div>
+  <h2>Terms</h2>
+  <div class="terms">
+   <div class="term"><b>Unalienable rights</b>Rights that come with being human, so no government can rightly take them away.<i>Stone II · Declaration of Independence</i></div>
+   <div class="term"><b>Consent of the governed</b>The idea that a government's power comes from the people it rules.<i>Stones II and VIII</i></div>
+   <div class="term"><b>Declaration of Sentiments</b>The 1848 Seneca Falls statement that rewrote the Declaration of Independence to include women.<i>Stone III</i></div>
+   <div class="term"><b>Elective franchise</b>The right to vote. Seneca Falls called it a sacred right of women.<i>Stone III</i></div>
+   <div class="term"><b>Proposition</b>Lincoln's word for equality at Gettysburg: an idea the nation had to prove.<i>Stone IV</i></div>
+   <div class="term"><b>Emancipation Proclamation</b>Lincoln's 1863 order freeing enslaved people in Confederate territory. King began from its hundredth year.<i>Stones IV and VI</i></div>
+   <div class="term"><b>Promissory note</b>A written promise to pay. King's image for the founding documents' promise of rights.<i>Stone VI</i></div>
+   <div class="term"><b>March on Washington for Jobs and Freedom</b>The August 28, 1963 gathering of about 250,000 people at the Lincoln Memorial.<i>Stone V</i></div>
+   <div class="term"><b>Walk to Freedom</b>Detroit's march of about 125,000 people on June 23, 1963, where King first told a huge crowd about the dream.<i>Stone V · Michigan</i></div>
+   <div class="term"><b>Gradualism</b>Moving slowly on civil rights so as not to upset white voters. King warned against it.<i>Stone VI</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="stone" id="close" data-who="You." data-what="Your comparison of the four documents." data-when="Now" data-where="Your desk.">
+ <div class="wrap">
+  <div class="slug"><span class="no">IX</span><span class="name">Your inscription</span><span class="when">Now</span></div>
+  <h2>Your inscription</h2>
+  <p class="prose">King did not invent a new American creed. He asked the country to keep the one it had already carved in stone, and he widened who it covered. Seneca Falls had done the same thing in 1848, and Lincoln in 1863.</p>
+  <div class="qbox">
+   <h4>Last word</h4>
+   <div class="q"><label for="q-close-1">Compare the ideals in King's March on Washington speech with the Declaration of Independence, the Seneca Falls Declaration of Sentiments and the Gettysburg Address. Give one way King's ideals are the same as each of the three, and one way his speech asked for something none of them did. Use evidence from at least three stones.</label><textarea id="q-close-1" name="q-close-1"></textarea><small>About 150 to 200 words.</small></div>
+  </div>
+  <div class="qbox" style="background:transparent;box-shadow:none;padding:0;border:0"><div data-desk-turnin></div></div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Declaration of Independence, July 4, 1776, National Archives. Abigail Adams to John Adams, March 31, 1776, and his reply of April 14, 1776, Adams Family Papers, Massachusetts Historical Society.</li>
+   <li>Report of the Woman's Rights Convention, held at Seneca Falls, N.Y., July 19th and 20th, 1848 (Rochester: John Dick at the North Star office, 1848), Library of Congress. Quotations of the Declaration of Sentiments are from this printing.</li>
+   <li>Abraham Lincoln, address at Gettysburg, November 19, 1863, in the wording carved in the Lincoln Memorial.</li>
+   <li>Lincoln Memorial dedication, May 30, 1922: National Park Service and Smithsonian Magazine accounts of Robert Russa Moton's edited speech and the segregated seating.</li>
+   <li>Marian Anderson at the Lincoln Memorial, April 9, 1939: National Park Service and Library of Congress.</li>
+   <li>Final Plans for the March on Washington for Jobs and Freedom (Organizing Manual No. 2) and the Lincoln Memorial program, August 28, 1963, National Archives.</li>
+   <li>Martin Luther King Jr., address at the March on Washington, August 28, 1963. Described, with short quotations, from the recording and the published text.</li>
+   <li>Detroit Walk to Freedom, June 23, 1963: Michigan History Center (Michiganology) and the Walter P. Reuther Library, Wayne State University.</li>
+   <li>Sojourner Truth: Library of Congress, and the 1851 report of her Akron speech in the Anti-Slavery Bugle compared with Frances Gage's 1863 version.</li>
+   <li>Later laws in the ten demands: Civil Rights Act of 1964, Voting Rights Act of 1965, Fair Labor Standards Amendments of 1966 and 1974, Fair Housing Act of 1968, Equal Employment Opportunity Act of 1972.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>National Archives: the Dunlap broadside of the Declaration. U.S. Information Agency photographs of the March on Washington (Record Group 306). The march program and the Final Plans pamphlet.</li>
+   <li>Library of Congress: Lincoln Memorial dedication photographs, 1922, and the Gettysburg Address inscription, about 1924. The Seneca Falls report, 1848. Portraits of Elizabeth Cady Stanton, Frederick Douglass and Sojourner Truth. The crowd at Gettysburg, November 19, 1863. All are public domain or listed with no known restrictions.</li>
+  </ul>
+  <p>Michigan standard 8.3.2, Ideals of the civil rights movement. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------------------------------------------------------- ten demands */
+var DEM=[
+ ['Civil rights legislation, without compromise or filibuster, guaranteeing public accommodations, decent housing, integrated schools and the right to vote',{1965:'part',1968:'won'},'Public places and schools: Civil Rights Act, July 1964. The vote: Voting Rights Act, August 1965. Housing: Fair Housing Act, April 1968.'],
+ ['Withhold federal money from every program that discriminates',{1965:'won'},'Title VI of the Civil Rights Act of 1964.'],
+ ['Desegregate every school district in 1963',{},'Not in 1963. Most Southern districts were not desegregated until the Supreme Court ordered it done at once in 1968 and 1969.'],
+ ['Enforce the Fourteenth Amendment by cutting the seats in Congress of states that keep citizens from voting',{},'Never enforced. Congress has never used this part of the amendment.'],
+ ['A new executive order banning discrimination in all housing paid for with federal money',{1968:'won'},'A 1962 order covered only some federal housing. The Fair Housing Act of 1968 went further, by law instead of by order.'],
+ ['Let the Attorney General sue whenever any constitutional right is violated',{1965:'part'},'Partly: the 1964 and 1965 laws let the Attorney General sue over public places, schools and voting, but not over every right.'],
+ ['A huge federal program to train and place all unemployed workers, Black and white, in decent jobs',{1965:'part'},'Partly: the Economic Opportunity Act of 1964 started the Job Corps and other War on Poverty programs, far smaller than asked.'],
+ ['A national minimum wage of $2.00 an hour',{1974:'won'},'The minimum wage was $1.15 on the day of the march and $1.60 in 1968. It reached $2.00 in May 1974.'],
+ ['Extend the Fair Labor Standards Act to all the jobs it left out',{1968:'part'},'The 1966 amendments covered farm, hotel, restaurant, hospital and school workers for the first time, and 1974 added household workers. Some jobs are still left out.'],
+ ['A federal fair employment law barring job discrimination by governments, employers, unions and agencies',{1965:'part',1974:'won'},'Title VII of the Civil Rights Act of 1964 covered employers, unions and agencies. State and local governments were added in 1972.']];
+var dl=$('#demands');DEM.forEach(function(d){var li=document.createElement('li');li.innerHTML='<span>'+d[0]+'</span><span class="st"></span><span class="why"></span>';dl.appendChild(li);d.el=li});
+var YRS=['1963','1965','1968','1974'];
+function demandStatus(d,y){var s='no';YRS.forEach(function(yy){if(+yy<=+y&&d[1][yy])s=d[1][yy]});return s}
+function drawDem(y){var won=0,part=0;DEM.forEach(function(d){var s=demandStatus(d,y),st=$('.st',d.el);st.className='st '+(s==='won'?'won':s==='part'?'part':'no');st.textContent=s==='won'?'Met':s==='part'?'Partly':(y==='1974'?'Not met':'Not yet');d.el.classList.toggle('dim',s==='no');$('.why',d.el).textContent=y==='1963'?'':d[2];if(s==='won')won++;else if(s==='part')part++});
+ $('#demandOut').innerHTML=y==='1963'?'<strong>August 1963.</strong> None of the ten had been met on the day of the march.':'<strong>By '+y+':</strong> '+won+' met in full and '+part+' partly. '+(y==='1974'?'Two were never met: desegregating every school in 1963, and cutting the seats of states that block voters. One more, covering every job under the wage law, is still only partly met.':'')}
+$$('#demandDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawDem(b.getAttribute('data-d'))})});
+drawDem('1963');
+
+/* ---------------------------------------------------------------- sources of the speech */
+var SRC=['The Gettysburg Address (1863)','The Emancipation Proclamation (1863)','The Declaration of Independence (1776)','The book of Amos in the Bible','The book of Isaiah in the Bible','The hymn "America" (1831)','An African American spiritual'];
+var MT=[
+ ['He opens with "five score years ago."',0,'Lincoln opened with "four score and seven years ago." King borrowed the rhythm and pointed back exactly one hundred years.'],
+ ['He says that a century earlier a great American had signed a document that gave hope to millions of enslaved people.',1,'Lincoln signed the Emancipation Proclamation on January 1, 1863, one hundred years before the march.'],
+ ['He quotes "We hold these truths to be self-evident, that all men are created equal."',2,'This is the Declaration word for word. King called it the nation’s creed.'],
+ ['He says they will not be satisfied until justice rolls down like waters.',3,'Amos 5:24, a prophet demanding justice instead of empty ceremony.'],
+ ['He dreams that every valley shall be exalted and every hill and mountain made low.',4,'Isaiah 40:4, a promise that the whole land will be made level.'],
+ ['He says "let freedom ring" from the mountains of New Hampshire to Mississippi.',5,'Samuel Francis Smith’s hymn "America" ("My Country, ’Tis of Thee," 1831) ends its first verse with "let freedom ring."'],
+ ['He ends with "free at last."',6,'King said the words came from an old spiritual sung in slavery.']];
+var mt=$('#match');MT.forEach(function(m,i){var d=document.createElement('div');d.className='mrow';var o='<option value="">Choose the source</option>';SRC.forEach(function(s,j){o+='<option value="'+j+'">'+s+'</option>'});
+ d.innerHTML='<p>'+m[0]+'</p><select aria-label="Source for line '+(i+1)+'" data-desk-skip>'+o+'</select><span class="fb"></span>';mt.appendChild(d);m.el=d});
+$('#matchCheck').addEventListener('click',function(){var r=0,n=0;MT.forEach(function(m){var v=$('select',m.el).value;m.el.classList.remove('ok','bad');if(v===''){return}n++;var ok=+v===m[1];if(ok)r++;m.el.classList.add(ok?'ok':'bad');$('.fb',m.el).textContent=ok?'Yes. '+m[2]:'Not quite. Listen for whose words he is borrowing, and try another source.'});
+ $('#matchOut').textContent=n?r+' of '+n+' matched correctly.':'Choose at least one source first.'});
+$('#matchShow').addEventListener('click',function(){MT.forEach(function(m){$('select',m.el).value=String(m[1]);m.el.classList.remove('bad');m.el.classList.add('ok');$('.fb',m.el).textContent=m[2]});$('#matchOut').textContent='King drew from four kinds of sources: founding documents, Lincoln, the Bible and songs. His listeners knew all of them.'});
+
+/* ---------------------------------------------------------------- who could vote */
+var GROUPS=['White men who owned property','White men without property','Women','Free Black men','Enslaved people','Native Americans','Black citizens in the South','Young people, 18 to 20'];
+var V={
+ 1776:[['y',''],['s','Only in a few states, such as Pennsylvania, where paying taxes was enough.'],['n','Except in New Jersey, where women with enough property could vote until 1807.'],['s','In a few states, if they met the property rule.'],['n',''],['n','Not citizens. Native nations were treated as separate peoples.'],['s','Almost all were enslaved. A few free Black men who owned property could vote, as in North Carolina until 1835.'],['n','The voting age was 21.']],
+ 1848:[['y',''],['y','Nearly every state had dropped the property rule by the 1850s.'],['n','Seneca Falls asked for it this year.'],['s','Only in five New England states, and in New York with a $250 property rule. Michigan allowed white men only.'],['n',''],['n',''],['n','Free Black men in the South could not vote anywhere.'],['n','The voting age was 21.']],
+ 1863:[['y',''],['y',''],['n',''],['s','Still only in a handful of Northern states. Michigan allowed white men only until 1870.'],['n','The Emancipation Proclamation freed people in Confederate areas but gave no one the vote.'],['n',''],['n','The Fifteenth Amendment would come in 1870.'],['n','The voting age was 21.']],
+ 1963:[['y',''],['y',''],['y','Since the Nineteenth Amendment in 1920.'],['y','Outside the South, yes.'],['x','Slavery ended in 1865.'],['s','Citizens since 1924. Arizona and New Mexico stopped barring them in 1948 and Utah in 1957, but literacy tests and other rules still kept many from voting.'],['s','On paper, yes. In practice literacy tests, poll taxes and violence kept most from registering. In Mississippi fewer than 7 in 100 were registered in early 1965.'],['s','Only in Georgia and Kentucky, plus 19 and 20 year olds in Alaska and Hawaii. The Twenty-sixth Amendment came in 1971.']]};
+var VNOTE={1776:'In 1776 the people who could vote were mostly white men with property, a small part of the "all men" in the Declaration.',1848:'By 1848 nearly every white man could vote. Almost no one else could, which is why Seneca Falls made the vote its boldest demand.',1863:'At Gettysburg Lincoln spoke of government "of the people." Most of the people still had no vote.',1963:'By 1963 the law had promised the vote to almost every adult. The March on Washington was about the places where the promise was not kept.'};
+function drawVote(y){var html='';V[y].forEach(function(r,i){var t=r[0]==='y'?'Yes':r[0]==='s'?'Some':r[0]==='x'?'Ended':'No';html+='<tr><td class="g">'+GROUPS[i]+'</td><td><span class="chip '+r[0]+'">'+t+'</span>'+(r[1]?'<span class="note">'+r[1]+'</span>':'')+'</td></tr>'});$('#vbody').innerHTML=html;$('#voteOut').textContent=VNOTE[y]}
+$$('#voteDesk .key').forEach(function(b){b.addEventListener('click',function(){press(b.parentNode,b);drawVote(b.getAttribute('data-v'))})});
+drawVote('1776');
+
+/* ---------------------------------------------------------------- echo wall logic */
+var ECHO={equal:'Every stone says it. In 1776 "all men" meant free men. Seneca Falls added women by name, Lincoln called it a proposition the war was testing, and King asked the nation to live out the creed for Black Americans and to judge his children by their character.',
+ rights:'1776 says some rights come from the Creator and cannot be taken away. 1848 claims the same rights for women. Lincoln promises "a new birth of freedom." King turns the promise into a debt: a promissory note the nation still owed.',
+ consent:'1776 says power comes from the consent of the governed. Seneca Falls points out that women had never been asked, because they could not vote. Lincoln speaks of government "of the people, by the people." King names the Black man in Mississippi who cannot vote at all.',
+ wrongs:'1776 and 1848 both list wrongs, and 1848 copies the very sentence that introduces the king’s wrongs. Lincoln does not list wrongs. King lists what will not satisfy the marchers.',
+ work:'Each stone ends by asking someone to act. 1776 gives the people the right to change a government that fails them. 1848 insists on "immediate admission" to citizens\u2019 rights. Lincoln hands the living "unfinished work." King says it cannot wait: "the fierce urgency of now."'};
+var wall=$('#wallSlab');
+function chooseIdea(i,btn){$$('.idea',wall).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))});var lit=[];$$('mark',wall).forEach(function(m){var on=m.getAttribute('data-i')===i;m.classList.toggle('on',on);if(on)lit.push(m)});
+ $$('.none',wall).forEach(function(n){n.style.fontWeight=n.getAttribute('data-none')===i?'600':''});
+ $('#echoOut').textContent=ECHO[i];
+ if(window.__storyhub&&__storyhub.pool){var done=[];lit.forEach(function(m){var t=m.closest('.tablet');if(done.indexOf(t)>-1)return;done.push(t);__storyhub.pool.ripple('wall',t)})}}
+$$('.idea',wall).forEach(function(b){b.addEventListener('click',function(){chooseIdea(b.getAttribute('data-i'),b)})});
+$$('.line',$('#heroSlab')).forEach(function(b){b.addEventListener('click',function(){if(window.__storyhub&&__storyhub.pool)__storyhub.pool.ripple('hero',b)})});
+
+/* ================================================================ the reflecting pool: HTML in canvas */
+/* The inscription and the echo wall are real HTML. Where the browser can draw HTML into a canvas, each slab is moved inside a
+   <canvas content="drawable" layoutsubtree> and drawn through WebGL: first carved into veined marble (dark cut letters with a lit
+   lower edge, gold that stays gold), then reflected upside down in a pool that moves. Pressing a line or an idea drops a ripple
+   under it. The buttons stay real buttons. Everywhere else the slabs show as plain HTML styled as stone. Add #flat to force that. */
+var POOL=(function(){
+ var stages={},forceFlat=/[#&]flat\b/.test(location.hash);
+ function features(){var f={markup:null,paint:false,webgl:null,c2d:null};try{var cp=HTMLCanvasElement.prototype,c=document.createElement('canvas');c.setAttribute('content','drawable');
+  if(c.content==='drawable')f.markup='drawable';else if('layoutSubtree' in cp)f.markup='layoutsubtree';f.paint='requestPaint' in cp||'onpaint' in cp;
+  var gp=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;f.webgl=gp?('texElementSubImage2D' in gp?'new':'texElementImage2D' in gp?'old':null):null;
+  var p2=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;f.c2d=p2?('drawElementImage' in p2?'drawElementImage':'drawElement' in p2?'drawElement':null):null}catch(e){}return f}
+ var feat=features();
+ var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=p;gl_Position=vec4(p.x*2.0-1.0,1.0-p.y*2.0,0.0,1.0);}';
+ var NOISE='float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7))+uSeed)*43758.5453);}'+
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}'+
+  'float fbm(vec2 p){float s=0.0,a=0.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}';
+ /* pass 1: carve the slab into marble, once per upload */
+ var FS_STONE=['#version 300 es','precision highp float;','uniform sampler2D uT;uniform vec2 uSize;uniform float uSeed;in vec2 vUv;out vec4 o;',NOISE,
+  /* the uploaded element may arrive with straight or premultiplied alpha: dividing and clamping reads both the same way */
+  'vec3 unp(vec4 c){return clamp(c.rgb/max(c.a,0.004),0.0,1.0);}',
+  'float inkAt(vec2 uv){vec4 c=texture(uT,uv);return c.a*(1.0-dot(unp(c),vec3(0.299,0.587,0.114)));}',
+  'void main(){vec2 px=vUv*uSize;vec2 uv=vUv;vec2 tx=1.0/uSize;',
+  ' float v=fbm(px*vec2(0.0035,0.009)+fbm(px*0.004)*2.5);',
+  ' vec3 base=mix(vec3(0.945,0.932,0.905),vec3(0.86,0.846,0.815),v);',
+  ' float vein=exp(-abs(sin(px.x*0.004+px.y*0.0022+v*5.0))*26.0)+0.6*exp(-abs(sin(px.x*0.011-px.y*0.006+v*9.0))*40.0);base-=vein*0.045;',
+  ' base-=h(floor(px*0.9))*0.018;',
+  ' vec4 c=texture(uT,uv);vec3 rgb=unp(c);float ink=inkAt(uv);',
+  ' float e=inkAt(uv-tx*1.25)-inkAt(uv+tx*1.25);',
+  ' float ik=min(1.0,ink*1.35);vec3 col=base*(1.0-0.76*ik)*mix(1.0,0.9,ik*v);',
+  ' col+=vec3(0.22,0.21,0.19)*e;',
+  ' float chroma=max(max(rgb.r,rgb.g),rgb.b)-min(min(rgb.r,rgb.g),rgb.b);float g=smoothstep(0.16,0.38,chroma)*c.a;',
+  ' vec3 gilt=mix(vec3(0.55,0.37,0.06),vec3(0.98,0.80,0.36),clamp(0.5+e*1.4+fbm(px*0.05)*0.5,0.0,1.0));',
+  ' col=mix(col,gilt,g);',
+  ' o=vec4(col,1.0);}'].join('\n');
+ /* pass 2: every frame, the carved slab on top and its reflection in the moving pool below */
+ var FS_POOL=['#version 300 es','precision highp float;','uniform sampler2D uS;uniform vec2 uRes;uniform float uH;uniform float uTime;uniform vec4 uRip[6];uniform float uSeed;in vec2 vUv;out vec4 o;',NOISE,
+  'vec3 slab(vec2 p){vec2 q=clamp(p,vec2(0.5),vec2(uRes.x-0.5,uH-0.5));return texture(uS,vec2(q.x/uRes.x,1.0-q.y/uH)).rgb;}',
+  'void main(){vec2 px=vUv*uRes;',
+  ' if(px.y<uH){o=vec4(slab(px),1.0);return;}',
+  ' float d=px.y-uH;',
+  ' if(d<7.0){vec3 c=vec3(0.20,0.21,0.21)+(d<1.6?0.16:0.0)+fbm(px*vec2(0.3,1.0))*0.05;o=vec4(c,1.0);return;}',
+  ' float dd=d-7.0;float P=max(1.0,uRes.y-uH-7.0);float k=dd/P;',
+  ' float amp=0.6+dd*0.05;',
+  ' vec2 w=vec2(sin(px.x*0.045+uTime*1.1+dd*0.09)+0.6*sin(px.x*0.11-uTime*1.7+dd*0.05),sin(px.x*0.021-uTime*0.8+dd*0.23)*1.4)*amp;',
+  ' for(int i=0;i<6;i++){vec4 R=uRip[i];if(R.w<=0.0)continue;float age=uTime-R.z;if(age<0.0||age>4.0)continue;vec2 q=(px-R.xy)*vec2(1.0,2.8);float r=length(q);float front=age*120.0;',
+  '  float env=exp(-abs(r-front)*0.045)*exp(-age*0.85)*R.w;w+=normalize(q+vec2(0.001))*sin((r-front)*0.32)*env*9.0;}',
+  ' float ry=uH-dd*1.35-w.y;vec2 rp=vec2(px.x+w.x,ry);',
+  ' vec3 sky=mix(vec3(0.80,0.72,0.56),vec3(0.55,0.60,0.62),k);',
+  ' vec3 refl=ry>0.0?slab(rp):sky;',
+  ' vec3 deep=mix(vec3(0.17,0.32,0.34),vec3(0.05,0.13,0.15),clamp(k*1.1,0.0,1.0));',
+  ' float f=0.78*exp(-k*1.4);',
+  ' vec3 col=mix(deep,refl*vec3(0.62,0.76,0.78),f);',
+  ' float glint=pow(max(0.0,sin(px.x*0.08+w.x*0.7+uTime*2.1)*sin(dd*0.35-uTime*1.4+w.y*0.4)),14.0)*0.4*(1.0-k);',
+  ' col+=glint;col*=mix(1.0,0.9,smoothstep(0.0,1.0,abs(vUv.x-0.5)*1.8));',
+  ' o=vec4(col,1.0);}'].join('\n');
+ function setNote(id,t){var n=document.getElementById(id);if(n)n.textContent=t}
+ function make(name,stageId,sheetId,noteId,opts){
+  var stage=document.getElementById(stageId),sheet=document.getElementById(sheetId),S={name:name,live:false,dead:false,painted:0,visible:true,rips:[]};stages[name]=S;
+  if(forceFlat||!(feat.markup||feat.paint)||!feat.webgl){setNote(noteId,forceFlat?'Plain stone (asked for in the address).':opts.flatNote);return S}
+  var canvas=document.createElement('canvas');canvas.className='pool';canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');canvas.setAttribute('aria-label',sheet.getAttribute('aria-label')||'');
+  var gl=null;try{gl=canvas.getContext('webgl2',{alpha:false,antialias:false,premultipliedAlpha:true})}catch(e){}
+  if(!gl){setNote(noteId,opts.flatNote);return S}
+  S.canvas=canvas;stage.insertBefore(canvas,sheet);canvas.appendChild(sheet);sheet.setAttribute('drawable','');sheet.classList.remove('flat');stage.classList.add('live');S.live=true;
+  function fail(why){if(S.dead)return;S.dead=true;S.live=false;try{console.info('[the reflecting pool] plain stone: '+why)}catch(e){}
+   sheet.removeAttribute('drawable');sheet.style.width='';sheet.classList.add('flat');stage.insertBefore(sheet,canvas);canvas.remove();stage.classList.remove('live');setNote(noteId,opts.flatNote)}
+  S.fail=fail;
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  function prog(fs){var p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,VS));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));return p}
+  var pStone,pPool;try{pStone=prog(FS_STONE);pPool=prog(FS_POOL)}catch(e){fail('shader: '+e.message);return S}
+  var U1={},U2={};['uT','uSize','uSeed'].forEach(function(k){U1[k]=gl.getUniformLocation(pStone,k)});['uS','uRes','uH','uTime','uRip','uSeed'].forEach(function(k){U2[k]=gl.getUniformLocation(pPool,k)});
+  function mkTex(){var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t}
+  var tEl=mkTex(),tStone=mkTex(),fbo=gl.createFramebuffer(),texW=0,texH=0,stW=0,stH=0,variant=null,probeOK=false,dirty=true;
+  canvas.addEventListener('webglcontextlost',function(e){e.preventDefault();fail('context lost')});
+  var W=1,H=1,P=1,dpr=1;
+  function size(){W=Math.max(1,Math.round(stage.clientWidth));if(sheet.style.width!==W+'px')sheet.style.width=W+'px';H=Math.max(1,Math.round(sheet.offsetHeight));
+   P=Math.round(Math.max(opts.poolMin,Math.min(opts.poolMax,H*opts.poolRatio)));dpr=Math.min(1.5,window.devicePixelRatio||1);
+   canvas.style.height=(H+P)+'px';canvas.width=Math.round(W*dpr);canvas.height=Math.round((H+P)*dpr);
+   if(canvas.updateElementGeometry){try{canvas.updateElementGeometry(sheet,{canvasTransform:new DOMMatrix()})}catch(e){}}dirty=true}
+  function uploadWith(v){gl.bindTexture(gl.TEXTURE_2D,tEl);
+   if(v==='old3'){gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet);return}
+   if(v==='old6'){gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);return}
+   var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:W*dpr,height:H*dpr};
+   /* round up: a texture even a fraction of a pixel smaller than the element rejects the upload */
+   var w=Math.max(1,Math.ceil(s.width)),hh=Math.max(1,Math.ceil(s.height));
+   if(w!==texW||hh!==texH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);texW=w;texH=hh}
+   gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+  function upload(){var tries=variant?[variant]:(feat.webgl==='new'?['sub','old3','old6']:['old3','old6']),err=null;
+   for(var i=0;i<tries.length;i++){try{uploadWith(tries[i]);variant=tries[i];return}catch(e){err=e}}throw err||new Error('no upload')}
+  function probe(){gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tEl,0);var ok=false;
+   if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE){var px=new Uint8Array(4),tw=texW||W,th=texH||H;[[.2,.2],[.5,.5],[.8,.3],[.3,.8],[.7,.7]].forEach(function(p){gl.readPixels(Math.floor(p[0]*tw),Math.floor(p[1]*th),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);if(px[3]>0)ok=true})}else ok=true;
+   gl.bindFramebuffer(gl.FRAMEBUFFER,null);return ok}
+  function carve(){var w=Math.round(W*dpr),hh=Math.round(H*dpr);gl.bindTexture(gl.TEXTURE_2D,tStone);
+   if(w!==stW||hh!==stH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);stW=w;stH=hh}
+   gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tStone,0);gl.viewport(0,0,w,hh);
+   gl.useProgram(pStone);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tEl);gl.uniform1i(U1.uT,0);gl.uniform2f(U1.uSize,W,H);gl.uniform1f(U1.uSeed,opts.seed);
+   gl.drawArrays(gl.TRIANGLES,0,3);gl.bindFramebuffer(gl.FRAMEBUFFER,null)}
+  var t0=performance.now(),ripArr=new Float32Array(24);
+  function draw(){if(!probeOK||S.dead)return;var now=reduce?0:(performance.now()-t0)/1000;
+   gl.viewport(0,0,canvas.width,canvas.height);gl.useProgram(pPool);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tStone);gl.uniform1i(U2.uS,0);
+   gl.uniform2f(U2.uRes,W,H+P);gl.uniform1f(U2.uH,H);gl.uniform1f(U2.uTime,now);gl.uniform1f(U2.uSeed,opts.seed);
+   ripArr.fill(0);S.rips=S.rips.filter(function(r){return now-r[2]<4.5});S.rips.slice(-6).forEach(function(r,i){ripArr[i*4]=r[0];ripArr[i*4+1]=r[1];ripArr[i*4+2]=r[2];ripArr[i*4+3]=r[3]});
+   gl.uniform4fv(U2.uRip,ripArr);gl.drawArrays(gl.TRIANGLES,0,3);S.painted++}
+  S.ripple=function(el){if(reduce||!probeOK)return;var cr=canvas.getBoundingClientRect(),er=el.getBoundingClientRect();var x=er.left+er.width/2-cr.left;
+   S.rips.push([x,H+7+8+Math.random()*10,(performance.now()-t0)/1000,1])};
+  canvas.addEventListener('paint',function(e){if(S.dead)return;
+   try{if(dirty||!e||!e.changedElements||e.changedElements.length){upload();
+     if(!probeOK){if(!probe()){if(S.visible){S.blankT=S.blankT||performance.now();S.blanks=(S.blanks||0)+1;if(S.blanks>20&&performance.now()-S.blankT>3500){fail('the slab came back blank');return}}
+       setTimeout(function(){if(!S.dead&&S.visible)canvas.requestPaint()},150);return}probeOK=true;setNote(noteId,opts.liveNote)}
+     dirty=false;carve()}
+    draw()}catch(err){fail('upload: '+(err&&err.message))}});
+  /* the water moves on its own: about 30 frames a second while the pool is on screen */
+  var last=0;function loop(ts){if(S.dead)return;if(S.visible&&!reduce&&document.visibilityState==='visible'&&ts-last>32){last=ts;draw()}requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){S.visible=es[0].isIntersecting;if(S.visible&&!S.dead)canvas.requestPaint()}).observe(stage)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(function(){if(S.dead)return;size();canvas.requestPaint()});ro.observe(sheet);ro.observe(stage)}
+  ['click','focusin','focusout','keyup'].forEach(function(t){sheet.addEventListener(t,function(){if(!S.dead){dirty=true;canvas.requestPaint()}})});
+  size();try{canvas.requestPaint()}catch(e){fail('no requestPaint');return S}
+  setTimeout(function wd(){if(S.dead||probeOK)return;if(document.visibilityState!=='visible'||!S.visible){setTimeout(wd,1500);return}fail('no paint arrived')},4500);
+  return S}
+ function lazy(name,stageId,sheetId,noteId,opts){var st=document.getElementById(stageId);
+  if(!('IntersectionObserver' in window))return make(name,stageId,sheetId,noteId,opts);
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();make(name,stageId,sheetId,noteId,opts)}},{rootMargin:'400px 0px'});io.observe(st)}
+ function ripple(name,el){var S=stages[name];if(S&&S.live&&!S.dead&&S.ripple)S.ripple(el)}
+ return {make:make,lazy:lazy,ripple:ripple,stages:stages,features:feat};
+})();
+window.__storyhub={pool:POOL};
+POOL.make('hero','heroStage','heroSlab','heroNote',{seed:1.7,poolRatio:.55,poolMin:130,poolMax:260,liveNote:'The inscription is real text, carved into marble and reflected in a moving pool with HTML in canvas. Press a line to drop a stone in the water.',flatNote:'In Chrome or Edge 157 and newer the inscription is carved in marble above a moving pool.'});
+POOL.lazy('wall','wallStage','wallSlab','wallNote',{seed:4.2,poolRatio:.2,poolMin:110,poolMax:170,liveNote:'The four stones are live HTML carved into marble with HTML in canvas. Choose an idea and watch the echo cross the pool.',flatNote:'In Chrome or Edge 157 and newer the four stones are carved in marble above the pool.'});
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

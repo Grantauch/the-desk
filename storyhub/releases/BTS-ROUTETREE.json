@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-the-route-tree.html",
-      "bytes": 7356,
-      "sha256": "2759a1dfebc9d433b1a6dfae34f56fa86c4b24544ef98481be606b3cd48e362e"
+      "bytes": 7762,
+      "sha256": "e074ebf81014426148d7f2ba2d2d4e075ee187e58c4f3cf3c3c5daa6e96ac6aa"
     },
     {
       "path": "/storyhub/bts/route-tree/assets/aircraft.webp",
@@ -612,8 +612,8 @@
     },
     {
       "path": "/hubs/bts-route-tree-a.html",
-      "bytes": 91957,
-      "sha256": "c8520d8251c3b36d9bba3c4434cc3d55f5178a21d54cda495731889d1553682b"
+      "bytes": 93334,
+      "sha256": "bf41e5b0baf37e44618bb812a0f3c2419b0821b1914a651b4490809788e96d41"
     },
     {
       "path": "/hubs/bts-route-tree-full-reference.html",
@@ -622,12 +622,12 @@
     },
     {
       "path": "/hubs/bts-route-tree-b.html",
-      "bytes": 91820,
-      "sha256": "a5bc33021200639ed1e4d4bc1d35b386101e2b0f805791501d110d008295d7c7"
+      "bytes": 92507,
+      "sha256": "00b3fbad91142637915f2cc8bb21d2c131d9ccc04ffb0056272a9ae8489075e0"
     }
   ],
-  "totalBytes": 10808143,
-  "sealedAt": "2026-11-30",
+  "totalBytes": 10810613,
+  "sealedAt": "2026-12-11",
   "assignmentRoutes": [
     "/hubs/bts-route-tree-a.html",
     "/hubs/bts-route-tree-b.html"

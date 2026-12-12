@@ -777,7 +777,6 @@ await test('every catalogue assignment uses the PIN gate, compact controls, auto
         assert.ok(box && box.height >= 64 && box.x >= -1 && box.x + box.width <= width + 1, `Turn In fits ${width}px`);
       }
       if (item.hub === 'bts-golf-special-edition.html') await p.locator('#make-card').click();
-      if (item.hub === 'ush9-l018-the-debt-didnt-move.html') await p.locator('#notesBtn').click();
       const field = p.locator('textarea:visible:not([data-desk-skip]):not([disabled]):not([readonly])').first();
       const fieldIndex = await field.evaluate(el => [...document.querySelectorAll('textarea')].indexOf(el));
       const text = `Catalogue recovery check for ${item.hub}`;
@@ -797,7 +796,6 @@ await test('every catalogue assignment uses the PIN gate, compact controls, auto
       await q.reload({ waitUntil: 'load' });
       await q.waitForFunction(() => window.__deskSave?.ready && !window.__deskSave.gate());
       assert.equal(await q.locator('textarea').nth(fieldIndex).inputValue(), text);
-      if (item.hub === 'ush9-l018-the-debt-didnt-move.html') await q.locator('#closeNotes').click();
       await panel(q).getByRole('button', { name: 'Turn In', exact: true }).click();
       await waitFor(() => s.rows('Turn Ins').length === 1);
       assert.ok(s.rows('Turn Ins')[0].Answers.includes(text));

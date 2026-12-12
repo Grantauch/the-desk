@@ -239,7 +239,7 @@ export const media: Visual[] = [
     "source": "speech",
     "transcript": [
       "Page 1 opens by identifying the attack and explains that talks with Japan were still underway. Roosevelt describes the distance from Japan and argues that the attack was planned in advance.",
-      "The transcript and playback below preserve the words of the address and identify the edition."
+      "The transcript and recording below follow the address line by line."
     ]
   },
   {
@@ -288,7 +288,7 @@ export const media: Visual[] = [
     "width": 1380,
     "height": 770,
     "alt": "Geographic base map of the Pacific from East Asia to North America",
-    "caption": "Pacific shorelines, plotted from Natural Earth. The 1941 situation appears in the lesson’s labels.",
+    "caption": "Pacific shorelines, plotted from Natural Earth. Labels mark places as they were in 1941.",
     "credit": "Natural Earth 1:10m land, v5.1.2",
     "rights": "Public domain · Natural Earth",
     "source": "coastlines"
