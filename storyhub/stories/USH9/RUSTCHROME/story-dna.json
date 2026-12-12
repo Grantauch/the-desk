@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-RUSTCHROME",
+  "title": "rust and chrome",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a Michigan assembly plant at shift change: stamped steel, yellow floor lines, plant lights and printout paper, with rust where the jobs left"
+    ],
+    "paletteIntent": "tractor-feed printout paper for reading, plant floor black for instruments, safety yellow for controls, chrome and steel gray, a deep candy red for paint, teal for import competition, and rust orange for loss",
+    "typographyIntent": "a very wide grotesque like a car badge for headings and station numbers, a sturdy serif for the story, and a mono like a build sheet printer for labels",
+    "textureLanguage": [
+      "brushed and stamped steel in the hero",
+      "tractor-feed perforations",
+      "yellow and black floor tape on the instrument floors"
+    ],
+    "shapeLanguage": "numbered chrome station plates, riveted panels, floor-taped instrument bays, hard shadowed photographs",
+    "motionGrammar": [
+      "the press slams and the paint line wipes primer, color and clear coat across the panel",
+      "rust spreads as the jobs fall",
+      "dust rises from Poletown and the plant rises from the ground",
+      "a light sweep crosses the chrome plates as they pass under the page's lights"
+    ],
+    "interactionSignature": [
+      "run the paint line",
+      "rust the panel with the jobs data",
+      "read the gauge",
+      "watch the lot change",
+      "clear the site",
+      "balance the ledger",
+      "match the message",
+      "rank the forces and sign the build sheet"
+    ],
+    "densityRhythm": "Thirteen numbered stations alternating printout reading blocks with dark plant-floor instruments, nine written reports, key terms and a final inspection.",
+    "archivalBehavior": "Every photograph carries a dateline caption and archive identifier; contact sheet crops are labeled; chart values name their agency source and year.",
+    "endingLanguage": "The student ranks the forces, signs a build sheet and defends the order in writing."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Dodge Main's 1980 HAER photographs, Documerica gas lines, chrome trim and candy red paint, and the Packard plant's rust",
+    "edgeTreatment": "Riveted panel corners, floor tape tops on instrument bays, perforated printout edges",
+    "controlLanguage": "Safety yellow keys and buttons on plant black, chrome station plates",
+    "spacingLanguage": "Each section is a numbered station with a dateline above a badge heading and force chips",
+    "transitionLanguage": "Natural scrolling, with shader transitions inside instruments and a scroll-driven light on the station plates"
+  }
+}
