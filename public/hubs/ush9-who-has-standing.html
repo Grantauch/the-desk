@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Has Standing | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on the Supreme Court rulings and the environmental movement that divided Americans from 1953 to 1978: one person, one vote, school prayer, Gideon, Miranda, Tinker and Hazelwood, Roe v. Wade, busing and Milliken v. Bradley, Earth Day and the laws that followed, with Michigan's part in each.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Besley:wght@500;700;800;900&family=Courier+Prime:wght@400;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3ecdc;--paper2:#eadfc8;--white:#fbf7ec;--buck:#c9b68c;--buck2:#c2ae84;--buck3:#d1c09a;--line:#c7b894;
+  --ink:#1d1814;--soft:#574d42;--ox:#6b181d;--ox2:#84222a;--black:#16120e;--gold:#e3c060;--goldink:#75560d;
+  --graph:#3a3a40;--river:#17493e;--blue:#1f3f6e;
+  --disp:'Besley','Rockwell',Georgia,serif;--serif:'Libre Caslon Text',Georgia,'Times New Roman',serif;
+  --ui:'Archivo Narrow','Arial Narrow',Arial,sans-serif;--hand:'Patrick Hand','Segoe Print','Comic Sans MS',cursive;--type:'Courier Prime','Courier New',monospace;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.02rem/1.72 var(--serif);-webkit-font-smoothing:antialiased}
+main{position:relative;z-index:2}
+a{color:var(--ox)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--black);color:var(--gold);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* HTML in canvas stages, each with a plain HTML fallback */
+.stage{position:relative}
+.stage:not(.live)+.under2 .do{display:none}
+.stage canvas.hic{display:block;width:100%;position:relative;z-index:1}
+.hicnote{font:600 .78rem/1.45 var(--ui);letter-spacing:.06em;color:var(--soft);margin:10px 0 0;text-transform:uppercase}
+
+/* hero: the cover of a law book, tan buckram with a red and a black label stamped in gold */
+.hero{padding:0 0 5vh}
+.cover{background:var(--buck);padding:clamp(34px,7vh,80px) clamp(16px,6vw,90px) clamp(30px,6vh,64px);text-align:center}
+.cover .kick{font:700 .84rem/1.4 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:#2a2118;margin:0 0 clamp(20px,4vh,36px)}
+.lab{margin:0 auto;max-width:980px;padding:clamp(18px,3.4vw,40px) clamp(14px,3vw,40px)}
+.lab.red{background:var(--ox);border-top:3px double var(--gold);border-bottom:3px double var(--gold);box-shadow:0 0 0 clamp(5px,.9vw,10px) var(--ox)}
+.lab.blk{background:var(--black);border-top:3px double var(--gold);border-bottom:3px double var(--gold);box-shadow:0 0 0 clamp(5px,.9vw,10px) var(--black);margin-top:clamp(26px,4.4vw,46px);max-width:760px;padding-block:clamp(12px,2vw,20px)}
+.cover .over{font:700 clamp(.8rem,1.5vw,1.02rem)/1.3 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 clamp(8px,1.4vw,16px)}
+h1{font:900 clamp(2.7rem,10.4vw,7.6rem)/.94 var(--disp);letter-spacing:-.01em;margin:0;color:var(--gold)}
+h1 em{font-style:normal;display:block}
+.cover .under{font:700 clamp(.98rem,1.9vw,1.3rem)/1.4 var(--disp);color:var(--gold);margin:0}
+.cover .imprint{font:700 .8rem/1.4 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:#2a2118;margin:clamp(22px,4vh,38px) 0 0}
+.herotext{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,56px);align-items:start;margin-top:clamp(30px,5vh,52px)}
+.hero .lede{font-size:clamp(1.04rem,1.35vw,1.16rem);margin:0}
+.std{font:500 .92rem/1.5 var(--ui);color:var(--soft);margin:16px 0 0}
+/* the contents are a shelf of law books */
+.shelfwrap h2{font:700 .84rem/1.2 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--ox);margin:0 0 10px;border:0;padding:0}
+.shelf{list-style:none;margin:0;padding:0;display:flex;background:#2a1d12;border-bottom:10px solid #3a2616}
+.shelf li{flex:1;min-width:0}
+.spine{display:flex;flex-direction:column;align-items:stretch;height:clamp(250px,30vw,292px);background:var(--buck);text-decoration:none;padding:12px 0 14px;gap:10px}
+.shelf li:nth-child(3n+2) .spine{background:var(--buck2)}
+.shelf li:nth-child(3n) .spine{background:var(--buck3)}
+.spine b{display:block;background:var(--black);color:var(--gold);font:800 clamp(.82rem,1.5vw,1.02rem)/1 var(--disp);text-align:center;padding:8px 0 7px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
+.spine span{flex:1;display:flex;align-items:center;justify-content:center;background:var(--ox);color:var(--gold);writing-mode:vertical-rl;font:700 clamp(.78rem,1.45vw,.98rem)/1.1 var(--disp);letter-spacing:.03em;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:8px 0;white-space:nowrap}
+.spine span{flex:0 0 64%}
+.spine::after{content:"";display:block;height:3px;background:var(--gold);margin:auto 16% 4px;box-shadow:0 -9px 0 var(--gold)}
+.spine:hover span,.spine:focus-visible span{background:var(--ox2)}
+.spine:focus-visible{outline-offset:-3px;outline-color:#fff}
+
+/* sections */
+section.sh{padding:clamp(56px,9vh,104px) 0 clamp(40px,6vh,70px);position:relative}
+section.sh:nth-of-type(even){background:var(--paper2)}
+.slug{display:flex;align-items:center;gap:14px;margin-bottom:22px;border-bottom:3px double var(--ink);padding-bottom:12px}
+.slug .no{font:800 clamp(1.3rem,2.6vw,1.8rem)/1 var(--disp);color:var(--gold);background:var(--black);padding:.34em .5em .3em;flex:none;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);box-shadow:0 0 0 4px var(--black);margin:4px}
+.slug .name{font:700 .98rem/1.2 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--ox)}
+.slug .when{margin-left:auto;font:600 .98rem/1 var(--ui);letter-spacing:.08em;color:var(--soft)}
+h2{font:800 clamp(2rem,4.6vw,3.4rem)/1.02 var(--disp);letter-spacing:-.01em;margin:0 0 22px;color:var(--ink)}
+h3{font:700 1.16rem/1.25 var(--disp);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:26px}
+blockquote{margin:22px 0;padding:4px 0 4px 20px;border-left:6px solid var(--ox);font:italic 400 1.12rem/1.6 var(--serif);color:var(--ink)}
+blockquote cite{display:block;font:600 .8rem/1.4 var(--ui);font-style:normal;letter-spacing:.1em;color:var(--soft);margin-top:8px;text-transform:uppercase}
+figure{margin:0}
+/* a photograph entered as an exhibit */
+.plate{background:var(--white);border:1px solid var(--line);padding:11px 11px 4px;position:relative;box-shadow:0 14px 22px -16px rgba(40,25,10,.55)}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .9rem/1.5 var(--serif);padding:10px 2px 8px}
+.plate figcaption small{display:block;font:600 .72rem/1.4 var(--ui);letter-spacing:.06em;color:var(--soft);margin-top:4px;text-transform:uppercase}
+.plate::after{content:attr(data-ex);position:absolute;top:-11px;left:14px;background:var(--black);color:var(--gold);font:700 .72rem/1 var(--ui);letter-spacing:.14em;padding:6px 9px 5px;text-transform:uppercase}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;align-items:start}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 18px;align-items:start;margin-top:36px}
+.mt{margin-top:36px}
+.even img{aspect-ratio:10/9;object-fit:cover}
+/* the Michigan box */
+.mich{background:var(--white);border:1px solid var(--line);border-left:8px solid var(--ox);padding:24px 26px 22px;margin:38px 0 0}
+.mich b.k{display:inline-block;font:700 .86rem/1 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:var(--black);padding:8px 11px 6px;margin-bottom:12px}
+.mich .pair{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+.mich p:last-child{margin-bottom:0}
+.mich .plate{box-shadow:none;margin-top:8px;background:var(--paper)}
+
+/* instruments */
+.desk{background:var(--buck3);border:1px solid #a8966c;border-top:6px solid var(--ox);padding:clamp(16px,3vw,28px);margin:38px 0 0}
+.desk .lab2{font:700 1rem/1.2 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--ox);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:#2c241c;margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.key{font:700 .92rem/1.1 var(--ui);letter-spacing:.03em;background:var(--white);color:var(--ink);border:2px solid var(--ink);padding:10px 14px;cursor:pointer;border-radius:2px}
+.key:hover{background:#fff}
+.key[aria-pressed=true]{background:var(--ox);color:var(--gold);border-color:var(--ox)}
+.readout{font:400 1.02rem/1.6 var(--serif);min-height:3.2em;margin:14px 0 0;background:var(--white);border:1px solid #a8966c;padding:14px 16px}
+.readout strong{font-family:var(--ui);font-weight:700;letter-spacing:.02em;color:var(--ox)}
+.readout p:last-child{margin-bottom:0}
+.do{font:700 .92rem/1 var(--ui);letter-spacing:.04em;background:var(--black);color:var(--gold);border:0;padding:12px 16px;cursor:pointer;border-radius:2px}
+
+/* sorters: read a card, press where it belongs */
+.sort{display:grid;gap:10px}
+.arg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;padding:12px 14px;background:var(--white);border:1px solid #a8966c}
+.arg p{margin:0;font-size:.98rem;line-height:1.5}
+.arg .btns{display:flex;flex-wrap:wrap;gap:6px}
+.arg .key{padding:8px 10px;font-size:.84rem}
+.arg .fb{grid-column:1/-1;font:400 .94rem/1.5 var(--serif);color:#2c241c;display:none;border-top:1px dashed #a8966c;padding-top:8px}
+.arg.ok{box-shadow:inset 7px 0 0 #1c6b45}
+.arg.bad{box-shadow:inset 7px 0 0 var(--ox)}
+.arg.ok .fb,.arg.bad .fb{display:block}
+.tally{font:700 1rem/1.3 var(--ui);margin:14px 0 0}
+/* two sides of an argument */
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0 0}
+.side{background:var(--white);border:1px solid var(--line);border-top:6px solid var(--black);padding:16px 18px}
+.side.b{border-top-color:var(--ox)}
+.side h3{font:700 .86rem/1.2 var(--ui);letter-spacing:.18em;text-transform:uppercase;margin:0 0 8px}
+.side p{font-size:.98rem;line-height:1.55;margin:0 0 .7em}.side p:last-child{margin:0}
+
+/* 01 the bench */
+.casehd{background:var(--black);color:var(--gold);padding:14px 18px;margin:0 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.casehd b{font:800 clamp(1.2rem,2.6vw,1.7rem)/1.1 var(--disp)}
+.casehd span{font:600 .92rem/1.3 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:#f0dfae}
+.casehd i{font:800 clamp(1.2rem,2.6vw,1.7rem)/1 var(--disp);font-style:normal;margin-left:auto}
+.seats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0}
+.seat{background:var(--white);color:var(--ink);padding:12px 6px 10px;text-align:center;display:flex;flex-direction:column;gap:5px;justify-content:center;min-height:150px;border:1px solid var(--line)}
+.seat b{font:700 clamp(.84rem,1.35vw,1.06rem)/1.05 var(--ui);letter-spacing:.01em}
+.seat i{font:500 .72rem/1.2 var(--ui);font-style:normal;color:var(--soft)}
+.seat span{font:700 .68rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;padding:5px 3px 4px;background:var(--black);color:var(--gold);align-self:center;min-width:86%}
+.seat.dis span{background:var(--ox);color:#fff}
+.seat.out{background:#ddd5c2}.seat.out span{background:#5a5046;color:#fff}
+.seat.wrote span{box-shadow:0 0 0 2px var(--gold),0 0 0 4px var(--black)}
+.seats.flat{gap:6px}
+.benchwrap{background:var(--black);padding:0}
+.benchwrap .stage:not(.live){padding:10px}
+.benchnote{margin:0}
+.caselinks{font:500 .95rem/1.5 var(--ui);margin:10px 0 0}
+
+/* 02 the scale */
+.scale{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,6vw,90px);padding:0}
+.pan{background:var(--white);border:2px solid var(--ink);padding:14px 12px 12px;text-align:center}
+.pan small{display:block;font:700 .74rem/1.2 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ox);margin-bottom:6px}
+.pan b{display:block;font:800 clamp(1rem,2.2vw,1.3rem)/1.15 var(--disp);margin-bottom:8px}
+.pan .wt{display:block;font:900 clamp(2.2rem,7vw,3.6rem)/1 var(--disp);color:var(--ox)}
+.pan .wl{display:block;font:600 .8rem/1.3 var(--ui);color:var(--soft);margin-top:4px}
+.scale.flat{margin:6px 0 0}
+.scalewrap{max-width:820px;margin:0 auto}
+
+/* 03 the billboard */
+.board{background:#f4f1e6;color:#12306b;text-align:center;padding:clamp(18px,4vw,44px) clamp(10px,3vw,30px);border:clamp(6px,1.2vw,12px) solid #f4f1e6;outline:3px solid #12306b;outline-offset:calc(-1*clamp(6px,1.2vw,12px))}
+.board p{margin:0}
+.board .b1{font:900 clamp(1.5rem,5.6vw,3.7rem)/1 var(--disp);letter-spacing:.01em;text-transform:uppercase;color:#12306b}
+.board .b2{font:900 clamp(1.9rem,7.4vw,5rem)/.98 var(--disp);letter-spacing:.005em;text-transform:uppercase;color:#a3161b;margin-top:clamp(6px,1.4vw,16px)}
+.boardwrap{max-width:900px;margin:0 auto}
+.board.flat{box-shadow:0 14px 22px -16px rgba(40,25,10,.55)}
+
+/* 04 the pencil petition */
+.petition{--L:34px;background-color:#f1e7c9;color:var(--graph);font:400 1.34rem/var(--L) var(--hand);padding:calc(var(--L)*2) clamp(16px,4vw,44px) calc(var(--L)*2) clamp(46px,9vw,92px);
+  background-image:linear-gradient(90deg,transparent calc(clamp(46px,9vw,92px) - 14px),#c7868a calc(clamp(46px,9vw,92px) - 14px),#c7868a calc(clamp(46px,9vw,92px) - 12px),transparent calc(clamp(46px,9vw,92px) - 12px)),repeating-linear-gradient(180deg,transparent 0,transparent calc(var(--L) - 2px),#9db3c9 calc(var(--L) - 2px),#9db3c9 calc(var(--L) - 1px),transparent calc(var(--L) - 1px),transparent var(--L))}
+.petition p{margin:0 0 var(--L)}
+.petition p:last-child{margin:0}
+.petition .ctr{text-align:center}
+.petition .sp{color:#2a2a30}
+.stage.live .petition{background-image:none}
+.petition.typed{font:700 1.02rem/var(--L) var(--type);color:#17171a}
+.petwrap{max-width:760px;margin:0 auto}
+.petition.flat{box-shadow:0 14px 22px -16px rgba(40,25,10,.55)}
+.under2{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+
+/* 04 the Miranda card */
+.mcard{display:grid;grid-auto-rows:1fr;gap:0}
+.face{background:#f6f0dc;color:#15171c;padding:20px 22px 18px;font:700 .95rem/1.5 var(--type);border:1px solid #b9ad8c}
+.face h4{font:800 1.02rem/1.2 var(--disp);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid #15171c}
+.face ol{margin:0;padding:0 0 0 1.5em}
+.face li{margin-bottom:5px}
+.face p{margin:0 0 8px}
+.face .ft{font:600 .7rem/1.3 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:#4b4638;text-align:center;margin:10px 0 0}
+.mcard.flat{gap:14px;max-width:470px;margin:0 auto}
+.cardwrap{max-width:640px;margin:0 auto}
+
+/* 06 who decides */
+.who{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.who .key{display:flex;flex-direction:column;gap:4px;text-align:left;padding:10px 12px}
+.who .key b{font:800 1.3rem/1 var(--disp)}
+.who .key span{font:600 .8rem/1.25 var(--ui)}
+.decider{display:inline-block;font:700 .8rem/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;background:var(--black);color:var(--gold);padding:7px 10px 6px;margin-bottom:10px}
+
+/* 07 the district line */
+.metro{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px;background:var(--white);border:1px solid #a8966c;padding:14px}
+.metro i{display:block;aspect-ratio:1;background:#9db3c9;border:2px solid #56718f;border-radius:2px}
+.metro i.det{background:var(--ox);border-color:var(--black)}
+.metro.court i{background:#e5ddc9;border-color:#b7ab8c}
+.metro.court i.det{background:var(--ox);border-color:var(--black);outline:3px solid var(--black);outline-offset:2px}
+.mkey{display:flex;flex-wrap:wrap;gap:6px 18px;font:600 .86rem/1.4 var(--ui);color:#2c241c;margin:10px 0 0}
+.mkey span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--c);border:1px solid #2c241c}
+
+/* 08 the river */
+.riverp{background:#0d2a33}
+.rv-water{min-height:clamp(230px,34vw,330px);padding:clamp(18px,3vw,34px) clamp(16px,3vw,40px);display:flex;flex-direction:column;justify-content:center;color:#f4eeda}
+.rv-yr{font:900 clamp(4rem,15vw,9.5rem)/.86 var(--disp);letter-spacing:-.02em;margin:0;color:#f4eeda}
+.rv-hd{font:700 clamp(1.1rem,2.8vw,1.9rem)/1.15 var(--disp);margin:8px 0 0;color:#f4eeda;max-width:22em}
+.rv-cap{background:var(--white);color:var(--ink);padding:16px clamp(16px,3vw,40px) 18px;border-top:6px solid #2a1d12}
+.rv-cap ol{list-style:none;margin:0;padding:0}
+.rv-cap li{margin:0}
+.rv-cap p{margin:0 0 .6em;font-size:1rem;line-height:1.6}.rv-cap p:last-child{margin:0}
+.rv-cap b.tag{font:700 .8rem/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ox);display:block;margin-bottom:6px}
+.riverp.flat{border:1px solid #2a1d12}
+.stepkeys{position:sticky;top:0;z-index:6;background:linear-gradient(180deg,var(--buck3) 82%,rgba(209,192,154,0));padding:8px 0 14px;margin:0}
+.stepkeys .keys{margin:0}
+.robins{display:grid;grid-template-columns:repeat(37,minmax(0,1fr));gap:3px;margin:12px 0 0}
+.robins i{display:block;aspect-ratio:1;border-radius:50%;background:#b4532a}
+.robins i.gone{background:transparent;border:1px solid #b7ab8c}
+/* 09 a three-inch fish */
+.darter{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;background:var(--white);border:1px solid var(--line);padding:16px 18px;margin:30px 0 0}
+.darter svg{width:3in;max-width:100%;height:auto;display:block;flex:none}
+.darter p{margin:0;flex:1 1 16em;font-size:.98rem;line-height:1.55}
+
+/* questions, terms, footer */
+.qbox{background:var(--white);padding:clamp(18px,3vw,28px);margin:38px 0 0;border:1px solid var(--line);border-top:6px solid var(--black)}
+.qbox h4{font:700 .9rem/1 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--ox);margin:0 0 14px}
+.q+.q{margin-top:20px}
+.q label{display:block;font:700 1.04rem/1.5 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.6 var(--serif);padding:12px;border:2px solid var(--ink);background:#fffdf6;color:var(--ink);resize:vertical;min-height:7.5em;border-radius:0}
+.q small{display:block;font:500 .84rem/1.3 var(--ui);color:var(--soft);margin-top:6px}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--white);border:1px solid var(--line);border-top:5px solid var(--ox);padding:14px 16px;font-size:.98rem;line-height:1.55}
+.term b{display:block;font:800 1.14rem/1.15 var(--disp);color:var(--ink);margin-bottom:6px}
+.term i{display:block;font:500 .84rem/1.4 var(--ui);font-style:normal;color:var(--soft);margin-top:8px}
+footer{padding:56px 0 120px;border-top:3px double var(--ink);margin-top:40px;font-size:.92rem;color:#2c241c}
+footer h3{font:700 .84rem/1.3 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--ox)}
+footer li{margin-bottom:4px}
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;background:linear-gradient(0deg,rgba(22,18,14,.97) 62%,rgba(22,18,14,0))}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:700 .82rem/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;background:var(--black);color:#f3ecdc;border:2px solid var(--gold);padding:8px 12px 7px;cursor:pointer;border-radius:2px}
+.cast button[aria-expanded=true]{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.castnow{font:700 .9rem/1.2 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:#f0dfae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;order:-1;margin-right:auto}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--white);color:var(--ink);padding:16px 18px;font:400 1rem/1.5 var(--serif);border-top:6px solid var(--ox);box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.castpanel b{display:block;font:700 .86rem/1 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--ox);margin-bottom:8px}
+@media (max-width:860px){
+  .herotext,.cols,.mich .pair,.sides{grid-template-columns:1fr}
+  .castnow{display:none}
+  .cast button{padding:7px 9px 6px;font-size:.74rem}
+  .slug{flex-wrap:wrap}.slug .when{margin-left:0;flex-basis:100%}
+  .arg{grid-template-columns:1fr}
+  .trio{grid-template-columns:1fr 1fr}
+  .who{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .casehd i{margin-left:0}
+}
+@media (max-width:700px){
+  .seats{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .seat{min-height:104px;padding:9px 2px 8px}
+  .seat i{font-size:.64rem}.seat span{font-size:.56rem;letter-spacing:.02em}
+  .seats.flat{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .seats.flat .seat b{font-size:.95rem}.seats.flat .seat span{font-size:.66rem}
+}
+@media (max-width:560px){
+  .pair,.trio{grid-template-columns:1fr}
+  .petition{font-size:1.16rem;--L:30px}
+  .robins{grid-template-columns:repeat(19,minmax(0,1fr))}
+  .face{padding:16px 14px 14px;font-size:.86rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#docket">Skip to the first part</a>
+<main>
+<header class="hero">
+ <div class="stage" id="heroStage">
+  <div class="cover flat" id="heroSheet">
+   <p class="kick">U.S. History 9 · America after 1945 · StoryHub</p>
+   <div class="lab red">
+    <p class="over">Cases argued and decided, 1953 to 1978</p>
+    <h1>Who Has <em>Standing?</em></h1>
+   </div>
+   <div class="lab blk"><p class="under">Nine justices, a prisoner&rsquo;s pencil, a thirteen-year-old&rsquo;s armband and a river that caught fire</p></div>
+   <p class="imprint">The Warren Court and the environmental movement</p>
+  </div>
+ </div>
+ <div class="wrap">
+  <p class="hicnote" id="heroNote">Title page.</p>
+  <div class="herotext">
+   <div>
+    <p class="lede">To take a fight to court you need <strong>standing</strong>: a real stake in a real dispute. For most of American history that rule, and the cost of a lawyer, kept a lot of people outside the courthouse door. Then, in about twenty-five years, a prisoner with a pencil, a union man from Michigan, a thirteen-year-old with a black armband and a law student with a three-inch fish all got a hearing. Nine justices rewrote the rules for voting, police, schools, privacy and pollution, and every ruling made some Americans cheer and others put up billboards. This page follows the cases, the laws and the arguments, and then asks you to rule.</p>
+    <p class="std">Michigan standard 8.2.4: the competing perspectives and controversies generated by Supreme Court decisions (Roe v. Wade, Gideon, Miranda, Tinker, Hazelwood) and by the environmental movement. The rest of this standard, Vietnam and Watergate, is in <a href="/hubs/ush9-living-room-war.html">the living room war</a> and <a href="/hubs/ush9-government-of-laws.html">a government of laws</a>.</p>
+   </div>
+   <nav class="shelfwrap" aria-labelledby="shelfH">
+    <h2 id="shelfH">On the shelf</h2>
+    <div class="stage" id="shelfStage">
+     <ol class="shelf flat" id="shelfSheet">
+      <li><a class="spine" href="#docket"><b>01</b><span>The docket</span></a></li>
+      <li><a class="spine" href="#vote"><b>02</b><span>One person, one vote</span></a></li>
+      <li><a class="spine" href="#prayer"><b>03</b><span>The prayer</span></a></li>
+      <li><a class="spine" href="#accused"><b>04</b><span>The accused</span></a></li>
+      <li><a class="spine" href="#gate"><b>05</b><span>The schoolhouse gate</span></a></li>
+      <li><a class="spine" href="#privacy"><b>06</b><span>Privacy</span></a></li>
+      <li><a class="spine" href="#busing"><b>07</b><span>The city line</span></a></li>
+      <li><a class="spine" href="#river"><b>08</b><span>The river</span></a></li>
+      <li><a class="spine" href="#fish"><b>09</b><span>A three-inch fish</span></a></li>
+      <li><a class="spine" href="#opinion"><b>10</b><span>Your opinion</span></a></li>
+     </ol>
+    </div>
+    <p class="hicnote" id="shelfNote">Ten parts. Pick a volume.</p>
+   </nav>
+  </div>
+ </div>
+</header>
+
+<section class="sh" id="docket" data-title="The docket" data-who="Chief Justice Earl Warren and the fifteen other justices who served with him from 1953 to 1969; Potter Stewart, born in Jackson, Michigan" data-what="A Supreme Court led by a former governor of California uses cases brought by ordinary people to change the rules for schools, voting, police and privacy." data-when="1953 to 1969, and on under Chief Justice Warren Burger" data-where="The Supreme Court building, Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">01</span><span class="name">The docket</span><span class="when">1953 to 1969</span></div>
+  <h2>Nine chairs, five votes</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The Supreme Court does not go looking for arguments. It waits for a person with a real stake in a real dispute, someone the law says has <strong>standing</strong>, to carry a case up through the lower courts. Nine justices hear it. Five votes decide it. One justice writes the majority&rsquo;s reasons, and any justice who disagrees may write a dissent that says why the majority is wrong.</p>
+    <p>In 1953 President Dwight Eisenhower named Earl Warren, the Republican governor of California, as Chief Justice. Within a year the Warren Court ruled school segregation unconstitutional in Brown v. Board of Education, a story told in <a href="/hubs/ush9-nobody-turn-me-around.html">nobody turn me around</a>. Over the next fifteen years it used cases brought by ordinary people to change the rules of American life: who counts when voting districts are drawn, what a public school may ask of a child, what police must tell a suspect, what a state may forbid a married couple to do.</p>
+    <p>Supporters said the Court was finally making the Bill of Rights real for people who had never had the power to demand it. Critics, including some of the justices themselves, said nine unelected judges were deciding questions that belonged to voters and legislatures. That argument runs through every case on this page. It did not end when Warren retired in 1969. Under the next Chief Justice, Warren Burger, the Court took on abortion, busing and a new set of environmental laws.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" data-ex="Exhibit A"><img src="/storyhub/ush9/who-has-standing/assets/court62.webp" width="890" height="610" alt="Nine men in black robes pose in two rows in front of a red curtain, five seated and four standing." decoding="async">
+     <figcaption>The nine justices who decided Gideon v. Wainwright, photographed on November 19, 1962. Seated from left: Tom Clark, Hugo Black, Chief Justice Earl Warren, William O. Douglas and John Marshall Harlan. Standing: Byron White, William Brennan, Potter Stewart and Arthur Goldberg.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="desk" id="benchDesk">
+   <p class="lab2">The bench</p>
+   <p class="how">Thirteen cases from this page. Pick one and watch the nine chairs. The majority comes forward into the light, the dissenters turn away, and a justice who took no part sits in the dark.</p>
+   <div class="keys" id="caseKeys" role="group" aria-label="Choose a case"></div>
+   <div class="benchwrap">
+    <p class="casehd" id="caseHd" aria-live="polite"><b id="caseName">Gideon v. Wainwright</b><span id="caseDate">March 18, 1963</span><i id="caseVote">9 to 0</i></p>
+    <div class="stage" id="benchStage">
+     <ol class="seats flat" id="benchSheet" aria-label="The nine seats, left to right as seen from the courtroom"></ol>
+    </div>
+   </div>
+   <p class="hicnote benchnote" id="benchNote">Nine seats.</p>
+   <div class="readout" id="benchOut" aria-live="polite"></div>
+  </div>
+
+  <div class="mich">
+   <b class="k">Michigan</b>
+   <div class="pair">
+    <div>
+     <h3>The chair from Jackson</h3>
+     <p>One of the nine chairs belonged to a man born in Jackson, Michigan. Potter Stewart was born there on January 23, 1915, grew up in Cincinnati and sat on the Court from 1958 to 1981. He is hard to label, which makes his chair a good one to follow on the bench above. He dissented when the Court threw out a state-written school prayer and dissented again in Griswold and Miranda. He joined the majority in Tinker and Roe, and he wrote the opinion that told the Sierra Club it had not shown it had standing.</p>
+     <p>Two of the biggest cases on this page also began in Michigan: Scholle v. Hare in Lansing (part 02) and Milliken v. Bradley in Detroit (part 07).</p>
+    </div>
+    <figure class="plate" data-ex="Exhibit B"><img src="/storyhub/ush9/who-has-standing/assets/statue.webp" width="760" height="973" alt="A white marble statue of a seated, robed figure beside tall marble columns under a deep blue sky." loading="lazy" decoding="async">
+     <figcaption>One of the two marble figures by James Earle Fraser that sit beside the Court&rsquo;s front steps. Above the doors behind them are the words &ldquo;Equal Justice Under Law.&rdquo;<small>Carol M. Highsmith Archive, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-1">1. In your own words, what does it mean to have standing? Then use the bench: pick one case where the vote was close and one where it was not, and say what you think made the difference.</label>
+    <textarea id="q-st-1" name="q-st-1" rows="5"></textarea><small>Three or four sentences.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="vote" data-title="One person, one vote" data-who="Charles Baker, a Tennessee voter; Gus Scholle of the Michigan AFL-CIO; Chief Justice Earl Warren; Justices Felix Frankfurter and John Marshall Harlan, dissenting; Senator Everett Dirksen" data-what="City and suburban voters sue because their legislative districts hold many times more people than rural ones. The Court rules that districts must be equal in population." data-when="1959 to 1964" data-where="Tennessee, Alabama and Lansing, Michigan">
+ <div class="wrap">
+  <div class="slug"><span class="no">02</span><span class="name">One person, one vote</span><span class="when">1962 to 1964</span></div>
+  <h2>Whose vote weighs more?</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>By 1960 most Americans lived in cities and suburbs, but many state legislatures were still drawn for the farm country of 1900. Tennessee had not redrawn its districts since 1901. A lawmaker from a thinly settled county and a lawmaker from Memphis each cast one vote in the legislature, though one of them spoke for many times more people. Voters could not fix it at the ballot box, because the lawmakers who benefited were the ones who would have to redraw the lines.</p>
+    <p>Charles Baker, a voter from the Memphis area, sued. For years the Court had refused cases like his. Justice Felix Frankfurter had warned in 1946 that judges &ldquo;ought not to enter this political thicket.&rdquo; In Baker v. Carr (1962) the Court entered it, ruling 6 to 2 that a federal court could hear a voter&rsquo;s claim that unequal districts denied him the equal protection of the laws. Two years later, in Reynolds v. Sims, it set the rule: both houses of a state legislature must be based on population.</p>
+    <blockquote>&ldquo;Legislators represent people, not trees or acres.&rdquo;<cite>Chief Justice Earl Warren, Reynolds v. Sims, June 15, 1964</cite></blockquote>
+    <p>Warren later said the districting cases were the most important of his years on the Court.</p>
+   </div>
+   <div class="desk" style="margin-top:0">
+    <p class="lab2">The scale</p>
+    <p class="how">One ballot from the most crowded district, one from the emptiest. Each district elects one state senator. Choose a year and see whose vote weighs more.</p>
+    <div class="keys" id="scaleKeys" role="group" aria-label="Choose a legislature">
+     <button class="key" type="button" data-i="0" aria-pressed="true">Michigan senate, 1961</button>
+     <button class="key" type="button" data-i="1" aria-pressed="false">Alabama senate, 1964</button>
+     <button class="key" type="button" data-i="2" aria-pressed="false">After the rulings</button>
+    </div>
+    <div class="scalewrap">
+     <div class="stage" id="scaleStage">
+      <div class="scale flat" id="scaleSheet">
+       <div class="pan"><small>One voter in</small><b>the most crowded district</b><span class="wt" id="wtL">1</span><span class="wl">vote</span></div>
+       <div class="pan"><small>One voter in</small><b>the emptiest district</b><span class="wt" id="wtR">12</span><span class="wl" id="wlR">times the say</span></div>
+      </div>
+     </div>
+    </div>
+    <p class="hicnote" id="scaleNote">Two ballots.</p>
+    <div class="readout" id="scaleOut" aria-live="polite"></div>
+   </div>
+  </div>
+
+  <div class="sides">
+   <div class="side"><h3>For the rulings</h3>
+    <p>A citizen&rsquo;s vote should not count for less because of where that citizen lives. Growing cities and suburbs, including Black and immigrant neighborhoods, were being outvoted by a shrinking share of the state.</p>
+    <p>Legislatures could not be trusted to fix it. The people with the power to redraw the lines were the people the old lines kept in office.</p></div>
+   <div class="side b"><h3>Against the rulings</h3>
+    <p>Justice John Marshall Harlan dissented: nothing in the Constitution, he argued, gives federal judges the job of drawing a state&rsquo;s districts. The U.S. Senate itself gives every state two seats no matter how few people live there. Why could a state not do the same for its counties?</p>
+    <p>Senator Everett Dirksen of Illinois proposed a constitutional amendment to let a state draw one house on something other than population. In 1965 it won a majority of the Senate but not the two thirds it needed. Rural communities said they would be run from the big cities.</p></div>
+  </div>
+
+  <div class="mich">
+   <b class="k">Michigan</b>
+   <div class="pair">
+    <div>
+     <h3>Scholle v. Hare</h3>
+     <p>August &ldquo;Gus&rdquo; Scholle was president of the Michigan AFL-CIO and lived in Oakland County. In 1952 Michigan voters had approved an amendment that fixed the state senate&rsquo;s districts in place no matter how the population moved. By the time Scholle sued in 1959, his senate district held more than twelve times as many people as the smallest one in the state.</p>
+     <p>He sued Secretary of State James Hare and lost in the Michigan Supreme Court in 1960. He appealed, and after Baker v. Carr the U.S. Supreme Court sent his case back to Lansing. On July 18, 1962, less than four months after Baker, the Michigan court reversed itself. A plan that gave some districts more than double the population of others, it said, &ldquo;cannot be sustained.&rdquo;</p>
+    </div>
+    <figure class="plate" data-ex="Exhibit C"><img src="/storyhub/ush9/who-has-standing/assets/capitol.webp" width="1000" height="815" alt="The Michigan State Capitol at dusk, its tall dome and stone front lit against a dark blue sky." loading="lazy" decoding="async">
+     <figcaption>The Michigan State Capitol in Lansing, where the senate that Scholle sued over met.<small>Carol M. Highsmith, 2019, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-2">2. Michigan voters approved the 1952 senate districts themselves. Should a court be able to throw out a plan the voters chose? Use Scholle v. Hare or Reynolds v. Sims in your answer.</label>
+    <textarea id="q-st-2" name="q-st-2" rows="5"></textarea><small>Take a side and give a reason the other side would have to answer.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="prayer" data-title="The prayer" data-who="Five families from New Hyde Park, New York; Justice Hugo Black; Justice Potter Stewart, dissenting; President John F. Kennedy; the John Birch Society" data-what="The Court rules that a public school may not open the day with a prayer written by the state, even a short and voluntary one. The backlash is immediate." data-when="June 25, 1962" data-where="New Hyde Park, New York; Washington, D.C.; billboards along American highways">
+ <div class="wrap">
+  <div class="slug"><span class="no">03</span><span class="name">The prayer</span><span class="when">June 25, 1962</span></div>
+  <h2>Twenty-two words</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>In the 1950s the New York State Board of Regents wrote a short prayer and recommended that public schools open each day with it.</p>
+    <blockquote>&ldquo;Almighty God, we acknowledge our dependence upon Thee, and we beg Thy blessings upon us, our parents, our teachers and our Country.&rdquo;<cite>The Regents&rsquo; prayer, as quoted in Engel v. Vitale</cite></blockquote>
+    <p>No child had to say it. A student could stay silent or leave the room. Five families in New Hyde Park, on Long Island, sued anyway. Among them were Jews, a Unitarian, a member of the Ethical Culture Society and a nonbeliever. They argued that a prayer written by the government was the government practicing religion, whether or not anyone was forced to join in.</p>
+    <p>On June 25, 1962, in Engel v. Vitale, the Court agreed, 6 to 1. Mail poured into the Court. Dozens of members of Congress proposed constitutional amendments to undo the ruling, and none passed. What the ruling did not do is often forgotten. It did not stop any student from praying. It said a government may not write a prayer and lead children in it at a public school.</p>
+   </div>
+   <div class="desk" style="margin-top:0">
+    <p class="lab2">Who said it?</p>
+    <p class="how">Four statements from the week of the ruling. Press who made each one.</p>
+    <div class="sort" id="prayerSort">
+     <div class="arg" data-ans="m"><p>&ldquo;It is no part of the business of government to compose official prayers for any group of the American people to recite as a part of a religious program carried on by government.&rdquo;</p>
+      <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">Majority</button><button class="key" type="button" data-v="d" aria-pressed="false">Dissent</button><button class="key" type="button" data-v="p" aria-pressed="false">President</button></div>
+      <p class="fb" data-right="Yes. Justice Hugo Black wrote this for the six-justice majority." data-wrong="Look again. This is the heart of Justice Hugo Black&rsquo;s majority opinion."></p></div>
+     <div class="arg" data-ans="d"><p>&ldquo;I cannot see how an &lsquo;official religion&rsquo; is established by letting those who want to say a prayer say it.&rdquo;</p>
+      <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">Majority</button><button class="key" type="button" data-v="d" aria-pressed="false">Dissent</button><button class="key" type="button" data-v="p" aria-pressed="false">President</button></div>
+      <p class="fb" data-right="Yes. Justice Potter Stewart, the only dissenter, born in Jackson, Michigan." data-wrong="Look again. Only one justice disagreed with the ruling, and this is his main point."></p></div>
+     <div class="arg" data-ans="p"><p>&ldquo;We have in this case a very easy remedy, and that is to pray ourselves.&rdquo;</p>
+      <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">Majority</button><button class="key" type="button" data-v="d" aria-pressed="false">Dissent</button><button class="key" type="button" data-v="p" aria-pressed="false">President</button></div>
+      <p class="fb" data-right="Yes. President Kennedy, two days after the ruling, asked Americans to support the Court even when they disagreed with it." data-wrong="Look again. This speaker was not a judge. He was asked about the ruling at a press conference two days later."></p></div>
+     <div class="arg" data-ans="m"><p>It does not matter that the prayer is voluntary. When the government puts its power and prestige behind one religious belief, the pressure on everyone else to go along is plain.</p>
+      <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">Majority</button><button class="key" type="button" data-v="d" aria-pressed="false">Dissent</button><button class="key" type="button" data-v="p" aria-pressed="false">President</button></div>
+      <p class="fb" data-right="Yes. This is a summary of the majority&rsquo;s answer to the argument that no one was forced to pray." data-wrong="Look again. This answers the argument that the prayer was harmless because it was voluntary."></p></div>
+    </div>
+    <p class="tally" id="prayerTally" aria-live="polite"></p>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">The backlash, twelve feet high</p>
+   <p class="how">The angriest critics already had a slogan. From 1961 on, billboards like this one stood along highways from California to the Carolinas. Ask three questions about it.</p>
+   <div class="boardwrap">
+    <div class="stage" id="boardStage">
+     <div class="board flat" id="boardSheet">
+      <p class="b1">Save Our Republic!</p>
+      <p class="b2">Impeach Earl Warren</p>
+     </div>
+    </div>
+   </div>
+   <p class="hicnote" id="boardNote">The words are from real billboards. This board is a drawing.</p>
+   <div class="keys" id="boardKeys" role="group" aria-label="Questions about the billboard" style="margin-top:16px">
+    <button class="key" type="button" data-i="0" aria-pressed="true">Who paid for it?</button>
+    <button class="key" type="button" data-i="1" aria-pressed="false">Why were they angry?</button>
+    <button class="key" type="button" data-i="2" aria-pressed="false">Did it work?</button>
+   </div>
+   <div class="readout" id="boardOut" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="accused" data-title="The accused" data-who="Clarence Earl Gideon; Abe Fortas, his appointed lawyer; Ernesto Miranda; Chief Justice Earl Warren; Justices John Marshall Harlan and Byron White, dissenting" data-what="The Court rules that a poor defendant must be given a lawyer, and that police must warn a suspect of his rights before questioning him." data-when="1961 to 1966" data-where="Panama City, Florida; Phoenix, Arizona; Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">04</span><span class="name">The accused</span><span class="when">1963 to 1966</span></div>
+  <h2>A pencil and a card</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>On June 3, 1961, someone broke into the Bay Harbor Poolroom in Panama City, Florida, and took money and drinks. Police arrested Clarence Earl Gideon, a 50-year-old drifter with a record. He had no money for a lawyer, so he asked the judge to appoint one.</p>
+    <blockquote>&ldquo;Mr. Gideon, I am sorry, but I cannot appoint Counsel to represent you in this case.&rdquo;<cite>The trial judge</cite>&ldquo;The United States Supreme Court says I am entitled to be represented by Counsel.&rdquo;<cite>Clarence Earl Gideon, from the trial record</cite></blockquote>
+    <p>Gideon was wrong about the law as it stood. Florida appointed lawyers only for defendants who faced the death penalty, and the Supreme Court had allowed that since 1942. He defended himself, lost and was sentenced to five years.</p>
+    <p>From prison he wrote to the Supreme Court in pencil, on lined paper, asking it to hear him. The Court said yes and appointed one of Washington&rsquo;s best lawyers, Abe Fortas, to argue his side. Twenty-two states filed a brief supporting Gideon. On March 18, 1963, all nine justices agreed: a poor person charged with a serious crime must be given a lawyer. &ldquo;Lawyers in criminal courts,&rdquo; Justice Hugo Black wrote, &ldquo;are necessities, not luxuries.&rdquo;</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" data-ex="Exhibit D"><img src="/storyhub/ush9/who-has-standing/assets/fortas.webp" width="900" height="565" alt="A balding man in a dark suit and tie smiles slightly, photographed against a black background." loading="lazy" decoding="async">
+     <figcaption>Abe Fortas on October 4, 1965, the day he took his own seat on the Court. As a lawyer he argued Gideon&rsquo;s case. As a justice he wrote the Tinker opinion in part 05.<small>Marion S. Trikosko, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">In his own hand</p>
+   <p class="how">Florida&rsquo;s lawyers answered Gideon&rsquo;s petition with a typed legal brief. In April 1962 he wrote back. These are his words, with his spelling.</p>
+   <div class="petwrap">
+    <div class="stage" id="penStage">
+     <div class="petition flat" id="penSheet">
+      <p class="ctr">Clarence Earl Gideon, Petitioner<br>vs.<br>H.G. Cochran, Jr., Director, Division of Corrections, State of Florida, Respondent</p>
+      <p class="ctr sp">Answer to respondent&rsquo;s response to petition for Writ of Certiorari</p>
+      <p>It makes no difference how old I am or what color I am or what church I belong too if any. The question is I did not get a fair trial. The question is very simple. I requested the court to appoint me attorney and the court refused. All countrys try to give there Citizens a fair trial and see to it that they have counsel.</p>
+     </div>
+    </div>
+    <div class="under2">
+     <button class="do" type="button" id="penAgain">Write it again</button>
+     <button class="key" type="button" id="penTyped" aria-pressed="false">Read it typed</button>
+    </div>
+   </div>
+   <p class="hicnote" id="penNote">Gideon&rsquo;s words. The handwriting is a typeface, not a copy of his hand. His petition is kept at the National Archives.</p>
+  </div>
+
+  <div class="cols mt">
+   <div class="prose">
+    <h3>Miranda v. Arizona</h3>
+    <p>Three years later the question moved from the courtroom to the police station. In March 1963 Phoenix police arrested Ernesto Miranda, questioned him for two hours and came out with a signed confession. Nobody had told him he could stay silent or see a lawyer first.</p>
+    <p>On June 13, 1966, by a single vote, the Court threw out the confession. A police station, Chief Justice Warren wrote, is built to pressure a person into talking, and the right not to be a witness against yourself means little to someone who does not know he has it. From then on police had to say so before questioning anyone in custody. Departments printed the warnings on pocket cards.</p>
+    <div class="sides" style="grid-template-columns:1fr;margin-top:20px">
+     <div class="side"><h3>The majority</h3><p>Wealthy and experienced suspects already knew to keep quiet and call a lawyer. The warnings gave the poor and the frightened the same knowledge. The FBI was already giving similar warnings and still solving crimes.</p></div>
+     <div class="side b"><h3>The dissenters</h3><p>Justice Harlan wrote that &ldquo;the social costs of crime are too great to call the new rules anything but a hazardous experimentation.&rdquo; Justice White warned that some guilty people would go free. Many police chiefs and prosecutors agreed, and in 1968 Richard Nixon ran for president promising judges who would be tougher on crime.</p></div>
+    </div>
+   </div>
+   <div class="desk" style="margin-top:0">
+    <p class="lab2">The card</p>
+    <p class="how">Turn it over. The front follows the Court&rsquo;s own words.</p>
+    <div class="cardwrap">
+     <div class="stage" id="cardStage">
+      <div class="mcard flat" id="cardSheet">
+       <div class="face"><h4>Warning</h4>
+        <ol><li>You have the right to remain silent.</li><li>Anything you say can be used against you in a court of law.</li><li>You have the right to the presence of an attorney.</li><li>If you cannot afford an attorney, one will be appointed for you prior to any questioning if you so desire.</li></ol>
+        <p class="ft">Read to the suspect before questioning</p></div>
+       <div class="face"><h4>Waiver</h4>
+        <p>1. Do you understand each of these rights I have explained to you?</p>
+        <p>2. Having these rights in mind, do you wish to talk to us now?</p>
+        <p>If the suspect asks for a lawyer at any point, the questioning stops until one is present.</p>
+        <p class="ft">Both answers must be yes before any questions</p></div>
+      </div>
+     </div>
+     <div class="under2"><button class="do" type="button" id="cardFlip">Turn the card over</button></div>
+    </div>
+    <p class="hicnote" id="cardNote">A drawing of a pocket card. Real cards varied from one department to the next.</p>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">What happened next?</p>
+   <div class="keys" id="nextKeys" role="group" aria-label="What happened next">
+    <button class="key" type="button" data-i="0" aria-pressed="true">To Gideon</button>
+    <button class="key" type="button" data-i="1" aria-pressed="false">To Miranda</button>
+    <button class="key" type="button" data-i="2" aria-pressed="false">To the rule</button>
+   </div>
+   <div class="readout" id="nextOut" aria-live="polite"></div>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-3">3. Justice Harlan called the Miranda rules &ldquo;a hazardous experimentation.&rdquo; Chief Justice Warren said a right means little to a person who does not know he has it. Use what happened afterward to Gideon and to Miranda to argue which side had the better case.</label>
+    <textarea id="q-st-3" name="q-st-3" rows="5"></textarea><small>Use at least one fact from &ldquo;What happened next?&rdquo;</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="gate" data-title="The schoolhouse gate" data-who="Mary Beth Tinker, John Tinker and Christopher Eckhardt of Des Moines; Justice Abe Fortas; Justice Hugo Black, dissenting; Cathy Kuhlmeier of Hazelwood East High School; Justices Byron White and William Brennan" data-what="The Court rules that students keep their freedom of speech at school, then, nineteen years later, that a school may edit a newspaper it sponsors." data-when="December 1965 to January 1988" data-where="Des Moines, Iowa; Hazelwood, Missouri">
+ <div class="wrap">
+  <div class="slug"><span class="no">05</span><span class="name">The schoolhouse gate</span><span class="when">1965 to 1988</span></div>
+  <h2>Does the Constitution come to school?</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>In December 1965 a group of students in Des Moines, Iowa, planned to wear black armbands to school to mourn the dead in Vietnam and support a Christmas truce. The principals heard about it and banned armbands two days ahead. Mary Beth Tinker, who was 13, her brother John, 15, and their friend Christopher Eckhardt, 16, wore them anyway and were sent home.</p>
+    <p>Their families sued, and on February 24, 1969, the Court ruled 7 to 2 for the students. Neither students nor teachers, Justice Abe Fortas wrote, &ldquo;shed their constitutional rights to freedom of speech or expression at the schoolhouse gate.&rdquo; A school could stop student speech only if it would seriously disrupt class or invade the rights of others. A silent armband did neither.</p>
+    <p>Justice Hugo Black, who had written the school prayer and Gideon opinions, dissented sharply. He warned that the ruling opened &ldquo;a new revolutionary era of permissiveness&rdquo; in which students would decide for themselves which school rules to follow.</p>
+   </div>
+   <div class="prose">
+    <p>In 1983 the principal of Hazelwood East High School, near St. Louis, pulled two pages from the student newspaper, the Spectrum, because of stories about teen pregnancy and divorce. Student editor Cathy Kuhlmeier and two classmates sued.</p>
+    <p>On January 13, 1988, a different Court ruled 5 to 3 for the principal. A newspaper produced in a journalism class is part of the school&rsquo;s own teaching, Justice Byron White wrote, and educators may edit it for reasons &ldquo;reasonably related to legitimate pedagogical concerns.&rdquo;</p>
+    <blockquote>&ldquo;The young men and women of Hazelwood East expected a civics lesson, but not the one the Court teaches them today.&rdquo;<cite>Justice William Brennan, dissenting, Hazelwood v. Kuhlmeier</cite></blockquote>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">You are the judge</p>
+   <p class="how">Five disputes land on your desk. Using Tinker and Hazelwood, press who should win.</p>
+   <div class="sort" id="gateSort">
+    <div class="arg" data-ans="s"><p>Three students wear black armbands to mourn soldiers killed in a war. Classes go on as usual.</p>
+     <div class="btns"><button class="key" type="button" data-v="s" aria-pressed="false">Student wins</button><button class="key" type="button" data-v="c" aria-pressed="false">School wins</button></div>
+     <p class="fb" data-right="Yes. This is Tinker itself. Silent, symbolic speech that does not disrupt class is protected." data-wrong="Look again. This is Tinker itself. A silent armband that disrupts nothing is protected speech."></p></div>
+    <div class="arg" data-ans="c"><p>The principal removes two stories from the newspaper that students produce for credit in journalism class, saying the topics are too mature for younger readers.</p>
+     <div class="btns"><button class="key" type="button" data-v="s" aria-pressed="false">Student wins</button><button class="key" type="button" data-v="c" aria-pressed="false">School wins</button></div>
+     <p class="fb" data-right="Yes. This is Hazelwood. The paper is sponsored by the school and part of a class, so the school may edit it for a reasonable teaching purpose." data-wrong="Look again. This is Hazelwood. Because the paper is part of a class, the Court let the school edit it for a reasonable teaching purpose."></p></div>
+    <div class="arg" data-ans="s"><p>A student wears a T-shirt backing a candidate for governor. A few classmates argue about it at lunch.</p>
+     <div class="btns"><button class="key" type="button" data-v="s" aria-pressed="false">Student wins</button><button class="key" type="button" data-v="c" aria-pressed="false">School wins</button></div>
+     <p class="fb" data-right="Yes. A student&rsquo;s own political speech is protected under Tinker unless it truly disrupts school. An argument at lunch does not stop a class." data-wrong="Look again. The shirt is the student&rsquo;s own speech, not the school&rsquo;s, so Tinker applies. An argument at lunch does not disrupt classwork."></p></div>
+    <div class="arg" data-ans="c"><p>During a test, a group stands and chants a protest slogan until the teacher has to stop the class.</p>
+     <div class="btns"><button class="key" type="button" data-v="s" aria-pressed="false">Student wins</button><button class="key" type="button" data-v="c" aria-pressed="false">School wins</button></div>
+     <p class="fb" data-right="Yes. Tinker draws this line itself. Speech that &ldquo;materially disrupts classwork&rdquo; is not protected, whatever its message." data-wrong="Look again. Tinker protects speech only up to the point where it &ldquo;materially disrupts classwork.&rdquo; This crossed it."></p></div>
+    <div class="arg" data-ans="s"><p>A student prints her own newsletter at home criticizing the dress code and hands it out on the sidewalk before school.</p>
+     <div class="btns"><button class="key" type="button" data-v="s" aria-pressed="false">Student wins</button><button class="key" type="button" data-v="c" aria-pressed="false">School wins</button></div>
+     <p class="fb" data-right="Yes. The school did not sponsor it, so Hazelwood does not apply. Under Tinker it is protected unless it causes real disruption." data-wrong="Look again. Hazelwood covers only speech the school itself sponsors. This newsletter is her own, so Tinker protects it."></p></div>
+   </div>
+   <p class="tally" id="gateTally" aria-live="polite"></p>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-4">4. A student reporter writes a story for your school&rsquo;s newspaper class about students whose parents are divorcing. The principal cuts it. Which case decides this, Tinker or Hazelwood, and how would the Court rule? Then say whether you think that rule is fair.</label>
+    <textarea id="q-st-4" name="q-st-4" rows="5"></textarea><small>Name the case, give the ruling, then give your own view.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="privacy" data-title="Privacy" data-who="Estelle Griswold and Dr. C. Lee Buxton; Justice William O. Douglas; &ldquo;Jane Roe&rdquo; of Texas; Justice Harry Blackmun; Justices Byron White and William Rehnquist, dissenting; Michigan voters" data-what="The Court finds a right to privacy in the Constitution and strikes down a ban on birth control. Eight years later it applies that right to abortion, and the argument over who should decide begins." data-when="1965 to 1973, and again in 2022" data-where="New Haven, Connecticut; Dallas, Texas; Washington, D.C.; Michigan">
+ <div class="wrap">
+  <div class="slug"><span class="no">06</span><span class="name">Privacy</span><span class="when">1965 to 1973</span></div>
+  <h2>A right the text does not name</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The word privacy appears nowhere in the Constitution. In 1961 Estelle Griswold, who ran Planned Parenthood in Connecticut, and Dr. C. Lee Buxton opened a clinic in New Haven. They were arrested under an 1879 state law that made it a crime for anyone, married couples included, to use birth control. Each was fined $100.</p>
+    <p>In Griswold v. Connecticut (1965) the Court struck the law down, 7 to 2. Justice William O. Douglas wrote that several amendments, read together, protect a zone of privacy that government may not enter, and that a marriage is inside it.</p>
+    <p>Justice Potter Stewart called it &ldquo;an uncommonly silly law&rdquo; and voted to uphold it anyway, because he could find nothing in the Constitution that forbade it. Justice Hugo Black agreed with him: &ldquo;I like my privacy as well as the next one, but I am nevertheless compelled to admit that government has a right to invade it unless prohibited by some specific constitutional provision.&rdquo;</p>
+   </div>
+   <div class="prose">
+    <p>Eight years later the Court applied the idea to the most divisive question it had ever taken. A Texas woman, called Jane Roe in the court papers, challenged a state law that made abortion a crime except to save the mother&rsquo;s life.</p>
+    <p>On January 22, 1973, in Roe v. Wade, the Court ruled 7 to 2. Justice Harry Blackmun wrote that the right of privacy is &ldquo;broad enough&rdquo; to cover a woman&rsquo;s decision to end a pregnancy, that the right is not unlimited, and that a state&rsquo;s power to regulate grows as the pregnancy goes on. The abortion laws of most states, Michigan&rsquo;s among them, could no longer be enforced as written.</p>
+    <p>Justice Byron White, dissenting, called the ruling &ldquo;an exercise of raw judicial power.&rdquo; Justice William Rehnquist wrote that the Court had found a right the authors of the Fourteenth Amendment never knew they had written.</p>
+   </div>
+  </div>
+
+  <p class="prose mt">Roe did not settle the argument. It moved it. Americans who believed abortion ends a human life organized to overturn the ruling and marched in Washington every January 22. Americans who believed the decision belongs to the woman organized to defend it. Both movements grew for the next fifty years.</p>
+  <div class="pair even" style="margin-top:26px">
+   <figure class="plate" data-ex="Exhibit E"><img src="/storyhub/ush9/who-has-standing/assets/rtl78.webp" width="974" height="652" alt="A dense crowd carries hand-lettered signs, among them Abortion is murder, Save my life and I want to live." loading="lazy" decoding="async">
+    <figcaption>A Right to Life demonstration in Washington on January 23, 1978, five years after Roe.<small>Thomas J. O&rsquo;Halloran, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit F"><img src="/storyhub/ush9/who-has-standing/assets/prochoice76.webp" width="646" height="942" alt="Demonstrators hold a large banner reading Freedom of choice and signs reading Keep abortion legal." loading="lazy" decoding="async" style="object-position:50% 18%">
+    <figcaption>Demonstrators outside the 1976 Democratic National Convention in New York protest an anti-abortion candidate for president.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">Michigan: who decides?</p>
+   <p class="how">Follow one state across ninety years. Each time, notice who gave the answer as well as what the answer was.</p>
+   <div class="who" id="whoKeys" role="group" aria-label="Five moments in Michigan">
+    <button class="key" type="button" data-i="0" aria-pressed="true"><b>1931</b><span>Lansing</span></button>
+    <button class="key" type="button" data-i="1" aria-pressed="false"><b>1972</b><span>The ballot</span></button>
+    <button class="key" type="button" data-i="2" aria-pressed="false"><b>1973</b><span>Washington</span></button>
+    <button class="key" type="button" data-i="3" aria-pressed="false"><b>June 2022</b><span>Washington</span></button>
+    <button class="key" type="button" data-i="4" aria-pressed="false"><b>Nov. 2022</b><span>The ballot</span></button>
+   </div>
+   <div class="readout" id="whoOut" aria-live="polite"></div>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-5">5. Without arguing for or against abortion itself, explain the disagreement over who should decide a question like this: judges, lawmakers or voters. Use Michigan&rsquo;s 1972 vote and the words of at least one justice.</label>
+    <textarea id="q-st-5" name="q-st-5" rows="5"></textarea><small>Give the strongest reason for each of two answers.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="busing" data-title="The city line" data-who="Judge Damon Keith; Irene McCabe of Pontiac; Ronald Bradley and the Detroit NAACP; lawyer Nathaniel Jones; Judge Stephen Roth; Chief Justice Warren Burger; Justice Thurgood Marshall, dissenting" data-what="The Court approves busing to desegregate schools, then rules that a plan for Detroit may not reach into the suburbs." data-when="1970 to 1974" data-where="Charlotte, North Carolina; Pontiac and Detroit, Michigan">
+ <div class="wrap">
+  <div class="slug"><span class="no">07</span><span class="name">The city line</span><span class="when">1971 to 1974</span></div>
+  <h2>The bus stops at the city line</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>Brown v. Board of Education said segregated schools were unconstitutional. It did not say how to end them. By 1970 most Black and white children in American cities still went to different schools, in the North as well as the South, because they lived in different neighborhoods. How those neighborhoods were drawn is the subject of <a href="/hubs/ush9-two-societies.html">two societies</a>.</p>
+    <p>In Swann v. Charlotte-Mecklenburg (1971) a unanimous Court approved a tool: a federal judge could order students bused across town to mix the schools.</p>
+    <p>Busing reached Michigan quickly. In February 1970 federal judge Damon Keith ordered Pontiac to desegregate its schools. On August 30, 1971, days before classes began, members of the Ku Klux Klan dynamited ten empty school buses. A Pontiac mother, Irene McCabe, led rallies of thousands for a group called the National Action Group, then led a march to Washington that arrived on April 27, 1972, to ask for a constitutional amendment against busing. That May, Alabama governor George Wallace, campaigning against busing, won Michigan&rsquo;s Democratic presidential primary.</p>
+   </div>
+   <div class="prose">
+    <p>Then came Detroit. The NAACP sued on behalf of Ronald Bradley and other Detroit schoolchildren. Its lead lawyer, Nathaniel Jones, argued that government decisions about housing and school boundaries had built a Black city school system ringed by white suburban ones. A remedy inside Detroit alone could not work, he said, because too few white students were left in the city.</p>
+    <p>Federal judge Stephen Roth agreed. In 1972 he ordered a plan covering Detroit and 53 suburban districts. On July 25, 1974, the Supreme Court said no, 5 to 4. The suburbs had not been shown to cause Detroit&rsquo;s segregation, Chief Justice Burger wrote, so they could not be made part of the cure. &ldquo;No single tradition in public education is more deeply rooted than local control over the operation of schools.&rdquo;</p>
+    <blockquote>&ldquo;In the short run, it may seem to be the easier course to allow our great metropolitan areas to be divided up each into two cities&mdash;one white, the other black&mdash;but it is a course, I predict, our people will ultimately regret.&rdquo;<cite>Justice Thurgood Marshall, dissenting, Milliken v. Bradley</cite></blockquote>
+   </div>
+  </div>
+
+  <div class="trio">
+   <figure class="plate" data-ex="Exhibit G"><img src="/storyhub/ush9/who-has-standing/assets/pickets71.webp" width="962" height="632" alt="Men and women walk a picket line on a wide sidewalk carrying signs, with the columns of the Supreme Court building behind them." loading="lazy" decoding="async">
+    <figcaption>Pickets against busing outside the Supreme Court in 1971, the year of the Swann ruling. One sign reads &ldquo;Stop mass busing, Newport News, Va.&rdquo;<small>Thomas J. O&rsquo;Halloran, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit H"><img src="/storyhub/ush9/who-has-standing/assets/charlottebus.webp" width="984" height="644" alt="Black and white children fill the seats of a school bus, looking toward the camera." loading="lazy" decoding="async">
+    <figcaption>Children ride from the suburbs to a city school in Charlotte, North Carolina, on February 21, 1973, under the plan the Court approved in Swann.<small>Warren K. Leffler, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit I"><img src="/storyhub/ush9/who-has-standing/assets/marshall76.webp" width="760" height="921" alt="A man in judicial robes and heavy glasses sits in front of shelves of law books and an American flag." loading="lazy" decoding="async">
+    <figcaption>Justice Thurgood Marshall in his official portrait, January 28, 1976. Twenty years before Milliken he had argued Brown v. Board of Education as a lawyer.<small>Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">Michigan: where the plan stopped</p>
+   <p class="how">Each square is one school district. The dark one is Detroit. Switch between the judge&rsquo;s plan and the Court&rsquo;s ruling.</p>
+   <div class="keys" id="metroKeys" role="group" aria-label="Plan or ruling">
+    <button class="key" type="button" data-i="0" aria-pressed="true">Judge Roth&rsquo;s plan, 1972</button>
+    <button class="key" type="button" data-i="1" aria-pressed="false">The Supreme Court&rsquo;s ruling, 1974</button>
+   </div>
+   <div class="metro" id="metro" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="det"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <p class="mkey"><span style="--c:#6b181d">Detroit</span><span style="--c:#9db3c9">Suburban district inside the plan</span><span style="--c:#e5ddc9">Suburban district left out</span></p>
+   <div class="readout" id="metroOut" aria-live="polite"></div>
+  </div>
+
+  <div class="sides">
+   <div class="side"><h3>For the metropolitan plan</h3>
+    <p>Segregation did not stop at the city line, so the remedy could not stop there either. The State of Michigan, not just Detroit, was responsible for its public schools.</p>
+    <p>If only the city were covered, families who could afford to move would leave, and the plan would undo itself.</p></div>
+   <div class="side b"><h3>Against it</h3>
+    <p>Suburban parents said they had chosen their homes for the neighborhood school and objected to long rides for small children. Districts that had broken no law, they said, should not be made to pay for one that had.</p>
+    <p>Some Black parents also doubted that a bus was the answer and asked for better schools close to home instead.</p></div>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-6">6. Chief Justice Burger wrote about &ldquo;local control&rdquo; of schools. Justice Marshall predicted the country would regret letting its cities be &ldquo;divided up each into two cities.&rdquo; Whose argument is stronger? Support it with one fact from Pontiac or Detroit.</label>
+    <textarea id="q-st-6" name="q-st-6" rows="5"></textarea><small>Quote or name the justice you are answering.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="river" data-title="The river" data-who="Rachel Carson; Senators Gaylord Nelson, Edmund Muskie and Philip Hart; President Richard Nixon; Mayor Carl Stokes of Cleveland; Joseph Sax and Joan Wolfe of Michigan; Lee Iacocca of Ford" data-what="A book, an oil spill and a burning river turn pollution into a national cause. Twenty million people join the first Earth Day, and Congress passes laws on air, water and wildlife." data-when="1962 to 1976" data-where="East Lansing and Ann Arbor, Michigan; Santa Barbara, California; Cleveland, Ohio; Washington, D.C.">
+ <div class="wrap">
+  <div class="slug"><span class="no">08</span><span class="name">The river</span><span class="when">1962 to 1976</span></div>
+  <h2>Who speaks for the river?</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>A courtroom was one way to be heard. In the same years another movement found others: a book, a teach-in, a day in the streets and, in the end, the courts as well.</p>
+    <p>In September 1962 Rachel Carson, a marine biologist who had worked for the government, published <i>Silent Spring</i>. It argued that DDT and other pesticides sprayed across American farms and towns were moving up the food chain, killing birds and fish and reaching people. Chemical companies attacked the book and its author. In 1963 a panel of President Kennedy&rsquo;s science advisers reviewed the evidence and largely backed her.</p>
+    <p>Then came events nobody could argue with. In January 1969 an oil well blew out off Santa Barbara, California, and coated the beaches. That June an oil slick on the Cuyahoga River in Cleveland caught fire. It was out in half an hour, but it was at least the thirteenth time the river had burned, and this time the country was paying attention.</p>
+    <p>On April 22, 1970, an estimated 20 million Americans took part in the first Earth Day. Congress moved faster than it had on almost anything in years, and at first the votes were not close. The fight came afterward, over what it would all cost.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate" data-ex="Exhibit J"><img src="/storyhub/ush9/who-has-standing/assets/earthday1.webp" width="973" height="644" alt="Children in coats walk through a crowded city street wearing large yellow paper flowers." loading="lazy" decoding="async">
+     <figcaption>Children wearing paper flowers at the first Earth Day in New York City, April 22, 1970.<small>Bernard Gotfryd, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">The river, step by step</p>
+   <p class="how">Eight moments. Step through them and watch the water.</p>
+   <div class="stepkeys"><div class="keys" id="riverKeys" role="group" aria-label="Choose a year">
+    <button class="key" type="button" data-i="0" aria-pressed="true">1962</button>
+    <button class="key" type="button" data-i="1" aria-pressed="false">1969</button>
+    <button class="key" type="button" data-i="2" aria-pressed="false">1970</button>
+    <button class="key" type="button" data-i="3" aria-pressed="false">1972</button>
+    <button class="key" type="button" data-i="4" aria-pressed="false">1973</button>
+    <button class="key" type="button" data-i="5" aria-pressed="false">1976</button>
+    <button class="key" type="button" data-i="6" aria-pressed="false">1978</button>
+    <button class="key" type="button" data-i="7" aria-pressed="false">2019</button>
+   </div></div>
+   <div class="stage" id="riverStage">
+    <div class="riverp flat" id="riverSheet">
+     <div class="rv-water"><p class="rv-yr" id="rvYr">1962</p><p class="rv-hd" id="rvHd">A book says the poison comes back to us</p></div>
+     <div class="rv-cap" aria-live="polite"><ol id="rvList">
+      <li><b class="tag">Silent Spring</b><p>Rachel Carson shows how DDT sprayed on elms and crops ends up in earthworms, robins, fish and people. One of her main examples is the campus of Michigan State University.</p><p><strong>Pushback:</strong> chemical makers call the book alarmist and warn that without pesticides, insects will destroy the food supply.</p></li>
+      <li hidden><b class="tag">Santa Barbara and the Cuyahoga</b><p>January: an oil platform blows out off Santa Barbara. June 22: a spark from a passing train lights the oily Cuyahoga in Cleveland. The fire does about $50,000 in damage and no photograph of it exists, but Mayor Carl Stokes takes reporters to the river the next day. No fish live in that stretch.</p><p><strong>In Michigan:</strong> the state becomes the first to ban the sale of DDT.</p></li>
+      <li hidden><b class="tag">Earth Day and a year of new rules</b><p>January 1: President Nixon signs a law that makes federal agencies study the damage a project will do before they build it. April 22: Earth Day. December 2: the Environmental Protection Agency opens. December 31: the Clean Air Act orders a 90 percent cut in car exhaust within about five years. The Senate passed it 73 to 0.</p><p><strong>Pushback:</strong> Ford&rsquo;s Lee Iacocca warns that the bill &ldquo;could prevent continued production of automobiles.&rdquo;</p></li>
+      <li hidden><b class="tag">Clean water, over a veto</b><p>Congress passes the Clean Water Act to make the nation&rsquo;s waters safe for fishing and swimming. President Nixon vetoes it over its cost, about $24 billion. Within a day Congress overrides him, 52 to 12 in the Senate and 247 to 23 in the House. The EPA bans DDT nationwide.</p><p><strong>Pushback:</strong> the Supreme Court tells the Sierra Club it has no standing to sue (part 09).</p></li>
+      <li hidden><b class="tag">The Endangered Species Act</b><p>December 28: a new law forbids any federal project that would wipe out a listed species. The final House vote is 355 to 4. Almost no one argues, because almost no one imagines what the law will stop.</p></li>
+      <li hidden><b class="tag">Michigan puts a dime on it</b><p>November 2: Michigan voters approve the bottle bill, a ten-cent deposit on beer and soft drink containers. It takes effect in 1978.</p><p><strong>Pushback:</strong> bottlers and brewers predict it will cost jobs.</p></li>
+      <li hidden><b class="tag">A three-inch fish stops a dam</b><p>June 15: in TVA v. Hill the Court halts a nearly finished dam to protect a fish called the snail darter (part 09). For the first time, many Americans ask whether the new laws have gone too far.</p></li>
+      <li hidden><b class="tag">The fish come back</b><p>The Cuyahoga now holds about 70 kinds of fish. In March 2019 Ohio&rsquo;s environmental agency says fish caught there are safe to eat. The arguments are not over. Each of these laws is still fought over in Congress and in court: what it costs, whose jobs it touches, and how clean is clean enough.</p></li>
+     </ol></div>
+    </div>
+   </div>
+   <p class="hicnote" id="riverNote">The water in this panel illustrates the story. It is not a measurement of any river.</p>
+  </div>
+
+  <div class="trio">
+   <figure class="plate" data-ex="Exhibit K"><img src="/storyhub/ush9/who-has-standing/assets/smog.webp" width="979" height="649" alt="Skyscrapers, among them the Empire State Building, fade into a grey-brown haze." loading="lazy" decoding="async">
+    <figcaption>Smog over New York City, July 30, 1970.<small>Bernard Gotfryd, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit L"><img src="/storyhub/ush9/who-has-standing/assets/watertour.webp" width="976" height="652" alt="A man and a woman lean over the side of a boat lettered Federal Water Pollution Control Administration and lower a metal sampler toward the water." loading="lazy" decoding="async">
+    <figcaption>A water sample is taken from a federal pollution control boat during a tour for members of Congress, July 2, 1969.<small>Marion S. Trikosko, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit M"><img src="/storyhub/ush9/who-has-standing/assets/potomac70.webp" width="1000" height="656" alt="A girl kneeling in a canoe reaches into a river thick with floating branches and trash." loading="lazy" decoding="async">
+    <figcaption>A Girl Scout in a canoe pulls trash from the Potomac River during Earth Week, April 22, 1970.<small>Thomas J. O&rsquo;Halloran, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+  </div>
+  <div class="trio">
+   <figure class="plate" data-ex="Exhibit N"><img src="/storyhub/ush9/who-has-standing/assets/muskie.webp" width="640" height="962" alt="A man with dark hair in a tweed jacket sits behind a cluster of microphones." loading="lazy" decoding="async">
+    <figcaption>Senator Edmund Muskie of Maine, chief author of the Clean Air Act and the Clean Water Act, at a press conference on January 18, 1971.<small>Marion S. Trikosko, U.S. News &amp; World Report collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit O"><img src="/storyhub/ush9/who-has-standing/assets/epaposter.webp" width="758" height="966" alt="A poster with a drawing of a house among tall grasses and trees and the words Clean air is a product of the United States Environmental Protection Agency." loading="lazy" decoding="async">
+    <figcaption>A poster from the new Environmental Protection Agency in the 1970s.<small>Yanker Poster Collection, Library of Congress</small></figcaption></figure>
+   <figure class="plate" data-ex="Exhibit P"><img src="/storyhub/ush9/who-has-standing/assets/earthday3.webp" width="652" height="973" alt="A young man holding a hand-lettered sign stands on the base of a lamppost above a crowd in a park, next to an overflowing wire trash basket." loading="lazy" decoding="async">
+    <figcaption>Earth Day in New York City, 1970. A young man with a sign climbs a lamppost above an overflowing trash basket.<small>Bernard Gotfryd, Library of Congress</small></figcaption></figure>
+  </div>
+
+  <div class="mich">
+   <b class="k">Michigan</b>
+   <h3>Michigan was early</h3>
+   <div class="pair">
+    <div>
+     <p><strong>The robins.</strong> In the late 1950s Michigan State University sprayed its elms with DDT to stop Dutch elm disease. Professor George Wallace and his students began finding dead and dying robins on campus. The poison had moved from the leaves to the earthworms that ate them, and from the worms to the birds. Before the spraying, graduate student John Mehner estimated about 370 adult robins on the main campus. Within a few years only a few dozen at most were left, and almost no young birds. Rachel Carson made the MSU robins one of the main cases in <i>Silent Spring</i>. In 1969 Michigan became the first state to ban the sale of DDT.</p>
+     <div class="keys" id="robinKeys" role="group" aria-label="Robin counts" style="margin:14px 0 0">
+      <button class="key" type="button" data-i="0" aria-pressed="true">Before spraying: about 370</button>
+      <button class="key" type="button" data-i="1" aria-pressed="false">A few years later</button>
+     </div>
+     <div class="robins" id="robins" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+     <p class="hicnote">Each dot is one adult robin. The later picture shows about two dozen; reports from those years range from a handful to three dozen.</p>
+    </div>
+    <figure class="plate" data-ex="Exhibit Q"><img src="/storyhub/ush9/who-has-standing/assets/msu.webp" width="1000" height="750" alt="Red brick college buildings stand around a lawn with a tree in autumn color." loading="lazy" decoding="async">
+     <figcaption>Laboratory Row on the Michigan State University campus in East Lansing. The dying robins Rachel Carson wrote about were found on this campus.<small>Carol M. Highsmith, 2019, Library of Congress</small></figcaption></figure>
+   </div>
+   <div class="pair" style="margin-top:22px">
+    <div>
+     <p><strong>The teach-in.</strong> From March 11 to 14, 1970, five weeks before Earth Day, students at the University of Michigan ran a four-day teach-in on the environment. Opening night outgrew Hill Auditorium, moved to Crisler Arena and overflowed its 13,609 seats. Senators Gaylord Nelson and Philip Hart spoke. So did Governor William Milliken, Walter Reuther of the United Auto Workers and the president of Dow Chemical. Students put a 1959 Ford on trial on the Diag. Critics came too. Some students said pollution was a distraction from Vietnam and racism, and some Black students stayed away.</p>
+     <p><strong>The law.</strong> That summer Michigan passed a law unlike any in the country. The Michigan Environmental Protection Act, written by University of Michigan law professor Joseph Sax, let any citizen sue a company or a government agency to protect the air, water and land. Joan Wolfe of Grand Rapids testified for it on behalf of the West Michigan Environmental Action Council and 27 other groups. The House passed it with three votes against, and Governor Milliken signed it on July 27, 1970.</p>
+     <p><strong>The cars.</strong> Detroit&rsquo;s automakers said the Clean Air Act demanded technology that did not exist. Then they built it. The catalytic converter arrived on 1975 models.</p>
+    </div>
+    <figure class="plate" data-ex="Exhibit R"><img src="/storyhub/ush9/who-has-standing/assets/rouge.webp" width="1000" height="750" alt="A wide grey river under a cloudy sky, with docks, boats and industrial buildings along the far shore." loading="lazy" decoding="async">
+     <figcaption>The Detroit River shore at River Rouge, still lined with industry in 2019.<small>Carol M. Highsmith, Library of Congress</small></figcaption></figure>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">Whose argument?</p>
+   <p class="how">Five things people said in Michigan and Washington. Press who was speaking.</p>
+   <div class="sort" id="envSort">
+    <div class="arg" data-ans="m"><p>The public has a right to a decent environment, and any citizen should be able to go to court to defend it.</p>
+     <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">The movement</button><button class="key" type="button" data-v="i" aria-pressed="false">Industry</button><button class="key" type="button" data-v="o" aria-pressed="false">Other critics</button></div>
+     <p class="fb" data-right="Yes. This was Joseph Sax&rsquo;s case for the Michigan Environmental Protection Act." data-wrong="Look again. This is the idea behind Michigan&rsquo;s 1970 law, written by Joseph Sax."></p></div>
+    <div class="arg" data-ans="i"><p>This bill &ldquo;could prevent continued production of automobiles.&rdquo;</p>
+     <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">The movement</button><button class="key" type="button" data-v="i" aria-pressed="false">Industry</button><button class="key" type="button" data-v="o" aria-pressed="false">Other critics</button></div>
+     <p class="fb" data-right="Yes. Lee Iacocca of Ford said it about the Clean Air Act in 1970." data-wrong="Look again. The speaker was a Ford executive, Lee Iacocca, talking about the Clean Air Act."></p></div>
+    <div class="arg" data-ans="i"><p>Letting citizens sue &ldquo;would create a serious threat to the operation and growth of business and industry.&rdquo;</p>
+     <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">The movement</button><button class="key" type="button" data-v="i" aria-pressed="false">Industry</button><button class="key" type="button" data-v="o" aria-pressed="false">Other critics</button></div>
+     <p class="fb" data-right="Yes. The Michigan State Chamber of Commerce said it about the 1970 law." data-wrong="Look again. This came from the Michigan State Chamber of Commerce."></p></div>
+    <div class="arg" data-ans="o"><p>All this talk about pollution pulls attention away from the war in Vietnam and from racism.</p>
+     <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">The movement</button><button class="key" type="button" data-v="i" aria-pressed="false">Industry</button><button class="key" type="button" data-v="o" aria-pressed="false">Other critics</button></div>
+     <p class="fb" data-right="Yes. Some students at the University of Michigan teach-in said so, and they were not speaking for any company." data-wrong="Look again. This criticism came from other students at the Ann Arbor teach-in, not from business."></p></div>
+    <div class="arg" data-ans="i"><p>A deposit on every bottle and can will cost Michigan jobs.</p>
+     <div class="btns"><button class="key" type="button" data-v="m" aria-pressed="false">The movement</button><button class="key" type="button" data-v="i" aria-pressed="false">Industry</button><button class="key" type="button" data-v="o" aria-pressed="false">Other critics</button></div>
+     <p class="fb" data-right="Yes. Bottlers and brewers argued this in 1976. Voters approved the deposit anyway." data-wrong="Look again. Bottlers and brewers made this argument against the 1976 bottle bill."></p></div>
+   </div>
+   <p class="tally" id="envTally" aria-live="polite"></p>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-7">7. Choose one law or event from the river timeline. Who pushed for it, who pushed back, and what did each side say it stood to lose?</label>
+    <textarea id="q-st-7" name="q-st-7" rows="5"></textarea><small>Name the year and at least one person or group on each side.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="fish" data-title="A three-inch fish" data-who="The Sierra Club; Justice Potter Stewart; Justice William O. Douglas, dissenting; biologist David Etnier; law student Hiram Hill and Professor Zygmunt Plater; Chief Justice Warren Burger; Justice Lewis Powell, dissenting" data-what="The Court tells the Sierra Club it has not shown standing to defend a valley, then stops a nearly finished dam to protect an endangered fish." data-when="1972 to 1979" data-where="Mineral King, California; the Little Tennessee River, Tennessee">
+ <div class="wrap">
+  <div class="slug"><span class="no">09</span><span class="name">A three-inch fish</span><span class="when">1972 to 1979</span></div>
+  <h2>Can a valley sue?</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>The new laws raised the oldest question on this page in a new form. If a company fouls a river, the people who fish downstream have standing to sue. But what if nobody has been hurt yet in a way a court can count?</p>
+    <p>In 1969 the Forest Service approved a plan by Walt Disney Enterprises to build a $35 million ski resort for 14,000 visitors a day in Mineral King, a quiet valley in California&rsquo;s Sierra Nevada. The Sierra Club sued to stop it. In Sierra Club v. Morton (1972) the Court ruled 4 to 3 that the club had no standing. It had told the court that it cared about the valley, not that the resort would harm its own members.</p>
+    <p>Justice Potter Stewart&rsquo;s opinion also pointed to the way back in. Harm to &ldquo;aesthetic and environmental well-being&rdquo; counts, he wrote, if you can show the harm is yours. The club rewrote its complaint to say that its members hiked and camped in Mineral King. The resort was never built, and in 1978 Congress added the valley to Sequoia National Park.</p>
+    <p>Justice Douglas wanted to go further. Ships and corporations can be parties in court, he wrote. Why not a valley or a river?</p>
+    <blockquote>&ldquo;The river as plaintiff speaks for the ecological unit of life that is part of it.&rdquo;<cite>Justice William O. Douglas, dissenting, Sierra Club v. Morton</cite></blockquote>
+    <p>Michigan had already tried a different answer. Its 1970 law gave standing to everyone.</p>
+   </div>
+   <div class="prose">
+    <h3>TVA v. Hill</h3>
+    <p>The Tennessee Valley Authority had been building Tellico Dam on the Little Tennessee River since 1967. In 1973 a University of Tennessee biologist, David Etnier, found a small fish there that science had never described: the snail darter. That December the Endangered Species Act became law. A law student, Hiram Hill, and his professor, Zygmunt Plater, sued under it. By the time the case reached the Supreme Court, Congress had spent more than $100 million and the dam was nearly finished.</p>
+    <p>On June 15, 1978, the Court ruled 6 to 3 for the fish. Chief Justice Burger wrote that the words of the law were plain. Congress meant &ldquo;to halt and reverse the trend toward species extinction, whatever the cost.&rdquo; If the result looked foolish, Congress could change the law. Justice Lewis Powell, dissenting, called it an &ldquo;absurd result&rdquo; that Congress could never have intended.</p>
+    <div class="darter">
+     <svg viewBox="0 0 288 84" role="img" aria-label="Outline drawing of a small slender fish, three inches long"><path d="M6 44c26-20 70-28 128-26 44 2 80 10 104 22l40-22-10 26 10 26-40-20c-26 12-62 20-106 20C76 70 32 62 6 44z" fill="#b99a66" stroke="#2c241c" stroke-width="2.5" stroke-linejoin="round"/><path d="M70 22c14-12 40-16 70-12l-8 12M150 18c18-8 44-8 62 2l-10 12M96 66c8 8 24 10 36 6M150 68c10 6 24 6 34 0" fill="#d2b888" stroke="#2c241c" stroke-width="2" stroke-linejoin="round"/><path d="M60 40h34M112 38h30M160 40h30M206 44h22" stroke="#6b4a22" stroke-width="7" stroke-linecap="round" opacity=".7"/><circle cx="30" cy="40" r="5.5" fill="#16120e"/><path d="M12 48c6 3 12 3 18 0" fill="none" stroke="#2c241c" stroke-width="2"/></svg>
+     <p>About actual size on most screens. The Court&rsquo;s opinion described the snail darter as a &ldquo;three-inch, tannish-colored fish.&rdquo;</p>
+    </div>
+   </div>
+  </div>
+
+  <div class="desk">
+   <p class="lab2">Then what?</p>
+   <p class="how">The ruling was not the end. Three branches of government each took a turn.</p>
+   <div class="keys" id="tvaKeys" role="group" aria-label="What happened after the ruling">
+    <button class="key" type="button" data-i="0" aria-pressed="true">The Court, 1978</button>
+    <button class="key" type="button" data-i="1" aria-pressed="false">The committee, 1979</button>
+    <button class="key" type="button" data-i="2" aria-pressed="false">Congress, 1979</button>
+    <button class="key" type="button" data-i="3" aria-pressed="false">The fish</button>
+   </div>
+   <div class="readout" id="tvaOut" aria-live="polite"></div>
+  </div>
+
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-8">8. Justice Douglas wanted rivers and valleys to be able to sue in their own name. Michigan&rsquo;s 1970 law instead let any person sue on their behalf. Which is the better way to give nature a voice in court? Explain, and name one problem with the idea you did not choose.</label>
+    <textarea id="q-st-8" name="q-st-8" rows="5"></textarea><small>Use Sierra Club v. Morton or TVA v. Hill as an example.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="opinion" data-title="Your opinion" data-who="You, and the justices whose reasoning you choose to follow or to answer" data-what="Choose one case from this page and write a short opinion of your own, for the majority or in dissent." data-when="Today" data-where="Your desk">
+ <div class="wrap">
+  <div class="slug"><span class="no">10</span><span class="name">Your opinion</span><span class="when">Today</span></div>
+  <h2>The Court is waiting for yours</h2>
+  <div class="cols">
+   <div class="prose">
+    <p>Every case on this page had a majority that won and a dissent that lost. Sometimes the dissent later became the law. Hugo Black lost the argument for a right to a lawyer in 1942 and wrote the opinion that won it in Gideon. The dissenters in Roe lost in 1973, and their view carried the Court in 2022.</p>
+    <p>Go back to <a href="#benchDesk">the bench</a> and pick one case. Then write a short opinion of your own. You may side with the majority or write a dissent.</p>
+   </div>
+   <div class="side" style="margin:0"><h3>A good opinion</h3>
+    <p>1. States the question the case asks.</p>
+    <p>2. Gives a rule that answers it.</p>
+    <p>3. Applies the rule to the facts.</p>
+    <p>4. Answers the other side&rsquo;s best argument.</p></div>
+  </div>
+  <div class="qbox">
+   <h4>Write</h4>
+   <div class="q"><label for="q-st-9">9. Name the case and say whether you are writing for the majority or in dissent. Then write your opinion.</label>
+    <textarea id="q-st-9" name="q-st-9" rows="9"></textarea><small>Six to eight sentences. Follow the four steps.</small></div>
+   <div data-desk-turnin></div>
+  </div>
+ </div>
+</section>
+
+<section class="sh" id="terms">
+ <div class="wrap">
+  <div class="slug"><span class="no">&sect;</span><span class="name">Words to know</span></div>
+  <h2>Words to know</h2>
+  <div class="terms">
+   <div class="term"><b>Standing</b>The right to bring a case to court. A person has standing when they have a real stake in the dispute, usually because they have been harmed or are about to be.<i>Part 01, part 09</i></div>
+   <div class="term"><b>Majority opinion</b>The written reasons of the justices who won the vote. It becomes the law that lower courts must follow.<i>Part 01</i></div>
+   <div class="term"><b>Dissent</b>An opinion written by a justice who disagrees with the majority. It changes nothing that day, but later courts sometimes adopt it.<i>Part 01, part 10</i></div>
+   <div class="term"><b>Precedent</b>An earlier ruling that courts follow when a similar question comes up again. Gideon overturned a precedent from 1942.<i>Part 04</i></div>
+   <div class="term"><b>Judicial review</b>The power of a court to strike down a law or government action that violates the Constitution.<i>Every part</i></div>
+   <div class="term"><b>Equal protection</b>The Fourteenth Amendment&rsquo;s promise that a state must treat people in similar situations alike. It is the basis of the districting and busing cases.<i>Part 02, part 07</i></div>
+   <div class="term"><b>Reapportionment</b>Redrawing the districts that elect lawmakers so that each one holds about the same number of people.<i>Part 02</i></div>
+   <div class="term"><b>Establishment clause</b>The First Amendment&rsquo;s rule that government may not set up or sponsor a religion.<i>Part 03</i></div>
+   <div class="term"><b>Self-incrimination</b>Being made to give evidence against yourself. The Fifth Amendment forbids it, and the Miranda warnings exist to protect that right.<i>Part 04</i></div>
+   <div class="term"><b>Local control</b>The idea that each community should run its own schools. Chief Justice Burger relied on it in Milliken v. Bradley.<i>Part 07</i></div>
+   <div class="term"><b>Citizen suit</b>A lawsuit that a law lets any member of the public bring to enforce it. Michigan&rsquo;s 1970 environmental law was built on the idea.<i>Part 08, part 09</i></div>
+   <div class="term"><b>Endangered species</b>A kind of plant or animal in danger of dying out. Since 1973 federal law has protected the ones on its list.<i>Part 09</i></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Opinions of the U.S. Supreme Court, read at the Legal Information Institute and the Library of Congress: Baker v. Carr (1962), Engel v. Vitale (1962), Gideon v. Wainwright (1963), Reynolds v. Sims (1964), Griswold v. Connecticut (1965), Miranda v. Arizona (1966), Tinker v. Des Moines (1969), Swann v. Charlotte-Mecklenburg (1971), Sierra Club v. Morton (1972), Roe v. Wade (1973), Milliken v. Bradley (1974), TVA v. Hill (1978), Hazelwood v. Kuhlmeier (1988), Dickerson v. United States (2000) and Dobbs v. Jackson Women&rsquo;s Health Organization (2022).</li>
+   <li>Clarence Earl Gideon&rsquo;s petition and reply: National Archives, and the transcription published by the Connecticut Division of Public Defender Services. Case summary: United States Courts.</li>
+   <li>Scholle v. Hare: State Bar of Michigan Legal Milestones; Michigan Supreme Court Historical Society.</li>
+   <li>Michigan Proposal B (1972) and Proposal 3 (2022): official results as reported by Ballotpedia.</li>
+   <li>Pontiac busing: Michigan Advance. Milliken v. Bradley: Michigan Public.</li>
+   <li>The 1970 teach-in, the Michigan Environmental Protection Act, the DDT ban and the bottle bill: University of Michigan Heritage Project and the university&rsquo;s &ldquo;Give Earth a Chance&rdquo; history exhibit. The MSU robins: Michigan State University.</li>
+   <li>The Cuyahoga River fire: National Geographic and NPR.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <p>All eighteen pictures, seventeen photographs and one poster, are from the Library of Congress, which lists each with no known restrictions on publication.</p>
+  <ul>
+   <li><a href="https://www.loc.gov/item/2016646476/">The Supreme Court, 1962</a> · <a href="https://www.loc.gov/item/2011633243/">Statues at the Supreme Court</a> · <a href="https://www.loc.gov/item/2020722934/">Michigan State Capitol</a> · <a href="https://www.loc.gov/item/2013647412/">Abe Fortas, 1965</a></li>
+   <li><a href="https://www.loc.gov/item/2016646416/">Right to Life demonstration, 1978</a> · <a href="https://www.loc.gov/item/2005696369/">Demonstration at the Democratic convention, 1976</a></li>
+   <li><a href="https://www.loc.gov/item/2017646385/">Anti-busing pickets, 1971</a> · <a href="https://www.loc.gov/item/2011648709/">School bus in Charlotte, 1973</a> · <a href="https://www.loc.gov/item/2002721282/">Thurgood Marshall, 1976</a></li>
+   <li><a href="https://www.loc.gov/item/2020737259/">Earth Day, New York, 1970</a> · <a href="https://www.loc.gov/item/2020738311/">Earth Day, New York, 1970 (lamppost)</a> · <a href="https://www.loc.gov/item/2020736491/">Smog, New York, 1970</a> · <a href="https://www.loc.gov/item/2019636745/">Water pollution tour, 1969</a> · <a href="https://www.loc.gov/item/2011646492/">Girl Scout on the Potomac, 1970</a></li>
+   <li><a href="https://www.loc.gov/item/2017646211/">Senator Muskie, 1971</a> · <a href="https://www.loc.gov/item/2015649425/">EPA poster</a> · <a href="https://www.loc.gov/item/2020722745/">Laboratory Row, Michigan State University</a> · <a href="https://www.loc.gov/item/2020723019/">Detroit River shore at River Rouge</a></li>
+  </ul>
+  <p>The billboard, the pocket card, the scale, the bench and the river panel on this page are drawings made for it. The words on them are real and are sourced above.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <span class="castnow" id="castNow"></span>
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+ </div>
+</div>
+
+<script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn,sel){$$(sel||'.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
+function ease(a,b,k){return a+(b-a)*k}
+
+/* ---------------------------------------------------------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'Words to know');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ================================================================ HTML in canvas
+   One engine draws every effect on this page. A sheet of ordinary HTML is handed to WebGL as a texture
+   (texElementSubImage2D) and drawn either on a full rectangle or on a mesh that the vertex shader bends.
+   If any step is missing or fails, the sheet goes back into the page as plain HTML. */
+var HIC=(function(){
+ var stages={},forceFlat=/[#&]flat\b/.test(location.hash),NOOP=['refresh','wake','need'];
+ function features(){var f={markup:null,paint:false,webgl:null};try{var cp=HTMLCanvasElement.prototype,c=document.createElement('canvas');c.setAttribute('content','drawable');
+  if(c.content==='drawable')f.markup='drawable';else if('layoutSubtree' in cp)f.markup='layoutsubtree';f.paint='requestPaint' in cp||'onpaint' in cp;
+  var gp=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;f.webgl=gp?('texElementSubImage2D' in gp?'new':'texElementImage2D' in gp?'old':null):null}catch(e){}return f}
+ var feat=features();
+ var VSQ='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=p;gl_Position=vec4(p.x*2.0-1.0,1.0-p.y*2.0,0.0,1.0);}';
+ var VHEAD='#version 300 es\nprecision highp float;layout(location=0) in vec2 aUv;uniform vec2 uSize;uniform vec2 uCan;uniform vec2 uPad;uniform float uSeed;uniform float uTime;out vec2 vUv;\n';
+ var HEAD=['#version 300 es','precision highp float;',
+  'uniform sampler2D uT;uniform vec2 uSize;uniform vec2 uCan;uniform vec2 uPad;uniform float uSeed;uniform float uTime;in vec2 vUv;out vec4 o;',
+  'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7))+uSeed)*43758.5453);}',
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}',
+  'float fbm(vec2 p){float s=0.0,a=0.5;for(int i=0;i<4;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}',
+  /* the uploaded element may arrive with straight or premultiplied alpha: dividing and clamping reads both the same way */
+  'vec3 unp(vec4 c){return clamp(c.rgb/max(c.a,0.004),0.0,1.0);}',
+  'vec3 tex(vec2 uv){return unp(texture(uT,uv));}'].join('\n');
+ function setNote(id,t){var n=document.getElementById(id);if(n&&t)n.textContent=t}
+ function make(name,o){
+  var stage=document.getElementById(o.stage),sheet=document.getElementById(o.sheet),S={name:name,live:false,dead:false,painted:0,visible:true,ptr:[0.5,0.5,0],W:1,H:1,CW:1,CH:1,pad:[0,0]};stages[name]=S;
+  NOOP.forEach(function(k){S[k]=function(){}});S.sptr=function(){return [0.5,0.5]};
+  if(forceFlat||!(feat.markup||feat.paint)||!feat.webgl){setNote(o.note,forceFlat?'Plain version (asked for in the address).':o.flatNote);return S}
+  var canvas=document.createElement('canvas');canvas.className='hic';canvas.setAttribute('content','drawable');canvas.setAttribute('layoutsubtree','');
+  var gl=null;try{gl=canvas.getContext('webgl2',{alpha:!!o.alpha,antialias:!!o.mesh,premultipliedAlpha:true,depth:!!o.mesh})}catch(e){}
+  if(!gl){setNote(o.note,o.flatNote);return S}
+  S.canvas=canvas;stage.insertBefore(canvas,sheet);canvas.appendChild(sheet);sheet.setAttribute('drawable','');sheet.classList.remove('flat');stage.classList.add('live');S.live=true;
+  var raf=0,anims=[],looping=false;
+  function fail(why){if(S.dead)return;S.dead=true;S.live=false;if(raf)cancelAnimationFrame(raf);raf=0;try{console.info('[who has standing] plain '+name+': '+why)}catch(e){}
+   sheet.removeAttribute('drawable');sheet.style.width='';sheet.classList.add('flat');stage.insertBefore(sheet,canvas);canvas.remove();stage.classList.remove('live');setNote(o.note,o.flatNote)}
+  S.fail=fail;
+  function sh(t,src){var x=gl.createShader(t);gl.shaderSource(x,src);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var prog;try{prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,o.vs?VHEAD+o.vs:VSQ));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,HEAD+'\n'+o.fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog))}catch(e){fail('shader: '+e.message);return S}
+  var U={};['uT','uSize','uSeed','uTime','uCan','uPad'].concat(o.uni||[]).forEach(function(k){U[k]=gl.getUniformLocation(prog,k)});
+  var vao=null,count=0;
+  if(o.mesh){var nx=o.mesh[0],ny=o.mesh[1],uv=new Float32Array((nx+1)*(ny+1)*2),ix=new Uint16Array(nx*ny*6),k=0,q=0,x,y;
+   for(y=0;y<=ny;y++)for(x=0;x<=nx;x++){uv[k++]=x/nx;uv[k++]=y/ny}
+   for(y=0;y<ny;y++)for(x=0;x<nx;x++){var a=y*(nx+1)+x,b=a+1,c=a+nx+1,d=c+1;ix[q++]=a;ix[q++]=c;ix[q++]=b;ix[q++]=b;ix[q++]=c;ix[q++]=d}
+   vao=gl.createVertexArray();gl.bindVertexArray(vao);var vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,uv,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+   var ib=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);gl.bindVertexArray(null);count=ix.length}
+  var tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,o.mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  var fbo=gl.createFramebuffer(),texW=0,texH=0,variant=null,probeOK=false,dirty=true,W=1,H=1,CW=1,CH=1,padX=0,padY=0,dpr=1,seed=o.seed||1,T0=performance.now();
+  S.now=function(){return (performance.now()-T0)/1000};
+  canvas.addEventListener('webglcontextlost',function(e){e.preventDefault();fail('context lost')});
+  function size(){CW=Math.max(1,Math.round(stage.clientWidth));var pad=o.pad?o.pad(CW):[0,0];padX=Math.round(pad[0]);padY=Math.round(pad[1]);var padB=Math.round(pad[2]==null?pad[1]:pad[2]);
+   W=Math.max(1,CW-2*padX);if(sheet.style.width!==W+'px')sheet.style.width=W+'px';H=Math.max(1,Math.round(sheet.offsetHeight));CH=o.canvasH?Math.max(1,Math.round(o.canvasH(W,H,CW))):H+padY+padB;dpr=Math.min(o.dprMax||1.5,window.devicePixelRatio||1);
+   canvas.style.height=CH+'px';canvas.width=Math.round(CW*dpr);canvas.height=Math.round(CH*dpr);S.W=W;S.H=H;S.CW=CW;S.CH=CH;S.pad=[padX,padY];S.dpr=dpr;
+   stage.style.setProperty('--padx',padX+'px');stage.style.setProperty('--pady',padY+'px');
+   /* tell the browser where the sheet sits inside the canvas so clicks, focus and typing still land on it */
+   if(canvas.updateElementGeometry){try{canvas.updateElementGeometry(sheet,{canvasTransform:new DOMMatrix().translate(padX*GEO,padY*GEO)})}catch(e){}}dirty=true}
+  var GEO=o.geoUnit==='device'?Math.min(o.dprMax||1.5,window.devicePixelRatio||1):1;
+  S.sptr=function(){return [(S.ptr[0]*CW-padX)/W,(S.ptr[1]*CH-padY)/H]};
+  function uploadWith(v){gl.bindTexture(gl.TEXTURE_2D,tex);
+   if(v==='old3'){gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,sheet);return}
+   if(v==='old6'){gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,sheet);return}
+   var s=canvas.getElementImageDefaultSize?canvas.getElementImageDefaultSize(sheet):{width:W*dpr,height:H*dpr};
+   /* round up: a texture even a fraction of a pixel smaller than the element rejects the upload */
+   var w=Math.max(1,Math.ceil(s.width)),hh=Math.max(1,Math.ceil(s.height));
+   if(w!==texW||hh!==texH){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);texW=w;texH=hh}
+   gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,sheet)}
+  function upload(){var tries=variant?[variant]:(feat.webgl==='new'?['sub','old3','old6']:['old3','old6']),err=null;
+   for(var i=0;i<tries.length;i++){try{uploadWith(tries[i]);variant=tries[i];if(o.mip)gl.generateMipmap(gl.TEXTURE_2D);return}catch(e){err=e}}throw err||new Error('no upload')}
+  function probe(){gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);var ok=false;
+   if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)===gl.FRAMEBUFFER_COMPLETE){var px=new Uint8Array(4),tw=texW||W,th=texH||H;[[.5,.3],[.5,.5],[.3,.7],[.7,.5],[.5,.8]].forEach(function(p){gl.readPixels(Math.floor(p[0]*tw),Math.floor(p[1]*th),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);if(px[3]>0)ok=true})}else ok=true;
+   gl.bindFramebuffer(gl.FRAMEBUFFER,null);return ok}
+  function prim(){if(vao)gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_SHORT,0);else gl.drawArrays(gl.TRIANGLES,0,3)}
+  function setU(){gl.viewport(0,0,canvas.width,canvas.height);gl.useProgram(prog);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+   gl.uniform2f(U.uSize,W,H);gl.uniform2f(U.uCan,CW,CH);gl.uniform2f(U.uPad,padX,padY);gl.uniform1f(U.uSeed,seed);gl.uniform1f(U.uTime,S.now());if(o.set)o.set(gl,U,S)}
+  S.draw=function(){if(!probeOK||S.dead)return;setU();
+   if(vao){gl.bindVertexArray(vao);gl.clearColor(0,0,0,0);gl.clearDepth(1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    if(o.render)o.render(gl,U,S,prim);else{gl.enable(gl.DEPTH_TEST);prim()}gl.bindVertexArray(null)}
+   else prim();
+   S.painted++};
+  /* a bent sheet no longer sits where its layout says, so a second pass draws each pixel's place on the sheet and a click is sent to the button that is really under it */
+  var pfb=null,ptex=null,pw=0,pht=0;
+  S.pick=function(cx,cy){if(!o.pickDraw||!probeOK||S.dead)return null;var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return null;
+   var x=Math.floor((cx-r.left)/r.width*canvas.width),y=Math.floor((1-(cy-r.top)/r.height)*canvas.height);if(x<0||y<0||x>=canvas.width||y>=canvas.height)return null;
+   try{if(!pfb){pfb=gl.createFramebuffer();ptex=gl.createTexture()}gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,ptex);
+    if(pw!==canvas.width||pht!==canvas.height){pw=canvas.width;pht=canvas.height;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,pw,pht,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST)}
+    gl.bindFramebuffer(gl.FRAMEBUFFER,pfb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,ptex,0);
+    setU();gl.bindVertexArray(vao);gl.disable(gl.BLEND);gl.disable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);o.pickDraw(gl,U,S,prim);
+    var px=new Uint8Array(4);gl.readPixels(x,y,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);gl.bindVertexArray(null);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE0);
+    var a=px[0]*256+px[1],b=px[2]*256+px[3];return (a&&b)?[(a-1)/65534,(b-1)/65534]:null}catch(e){try{gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE0)}catch(e2){}return null}};
+  if(o.pickSel&&o.pickDraw){canvas.addEventListener('click',function(e){if(!e.isTrusted||e.detail===0||S.dead||!probeOK)return;
+    var uv=S.pick(e.clientX,e.clientY),sr=sheet.getBoundingClientRect(),hit=null;
+    if(uv){var x=sr.left+uv[0]*sr.width,y=sr.top+uv[1]*sr.height;$$(o.pickSel,sheet).forEach(function(b){var r=b.getBoundingClientRect();if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)hit=b})}
+    var cur=e.target&&e.target.closest?e.target.closest(o.pickSel):null;if(hit===cur)return;
+    e.stopPropagation();e.preventDefault();if(hit){try{hit.focus({preventScroll:true})}catch(er){}hit.click()}},true)}
+  function frame(now){raf=0;if(S.dead)return;anims=anims.filter(function(f){return f(now)});S.draw();if(anims.length)raf=requestAnimationFrame(frame)}
+  S.anim=function(f){if(S.dead)return;anims.push(f);if(!raf)raf=requestAnimationFrame(frame)};
+  S.need=function(){if(!raf&&!S.dead&&probeOK)raf=requestAnimationFrame(frame)};
+  /* the effect's own loop runs while it is on screen and has something to move, then rests */
+  S.wake=function(){if(S.dead||looping||!o.loop||!probeOK||!S.visible)return;looping=true;S.anim(function(now){var k=o.loop(now,S);if(!k||!S.visible||S.dead){looping=false;return false}return true})};
+  var first=false;
+  canvas.addEventListener('paint',function(e){if(S.dead)return;
+   try{if(dirty||!e||!e.changedElements||e.changedElements.length){upload();
+     if(!probeOK){if(!probe()){if(S.visible){S.blankT=S.blankT||performance.now();S.blanks=(S.blanks||0)+1;if(S.blanks>20&&performance.now()-S.blankT>3500){fail('the element came back blank');return}}
+       setTimeout(function(){if(!S.dead&&S.visible)canvas.requestPaint()},150);return}probeOK=true;setNote(o.note,o.liveNote)}
+     dirty=false}
+    if(!first&&S.visible){first=true;if(o.first)o.first(S);S.wake()}
+    if(!raf)S.draw()}catch(err){fail('upload: '+(err&&err.message))}});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){S.visible=es[0].isIntersecting;if(S.visible&&!S.dead){canvas.requestPaint();S.wake()}}).observe(stage)}
+  if('ResizeObserver' in window){var ro=new ResizeObserver(function(){if(S.dead)return;size();canvas.requestPaint()});ro.observe(sheet);ro.observe(stage)}
+  ['input','focusin','focusout','keyup','click'].forEach(function(t){sheet.addEventListener(t,function(){if(!S.dead){dirty=true;canvas.requestPaint()}})});
+  S.refresh=function(){if(!S.dead){dirty=true;canvas.requestPaint();S.wake()}};
+  if(o.pointer){var pe=function(e){var r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;S.ptr=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height,1];if(o.onptr)o.onptr(S,e.type);S.wake()};
+   canvas.addEventListener('pointermove',pe);canvas.addEventListener('pointerdown',pe);
+   var off=function(){S.ptr[2]=0;S.wake()};canvas.addEventListener('pointerleave',off);canvas.addEventListener('pointercancel',off);
+   canvas.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')off()})}
+  if(o.init)o.init(S);
+  size();try{canvas.requestPaint()}catch(e){fail('no requestPaint');return S}
+  setTimeout(function wd(){if(S.dead||probeOK)return;if(document.visibilityState!=='visible'||!S.visible){setTimeout(wd,1500);return}fail('no paint arrived')},4500);
+  return S}
+ function lazy(name,o){var st=document.getElementById(o.stage),ph={sptr:function(){return [0.5,0.5]}};NOOP.forEach(function(k){ph[k]=function(){}});stages[name]=ph;
+  if(!('IntersectionObserver' in window))return make(name,o);
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();make(name,o)}},{rootMargin:'400px 0px'});io.observe(st)}
+ return {make:make,lazy:lazy,stages:stages,features:feat};
+})();
+function wake(n){var s=HIC.stages[n];if(s)s.wake()}
+function refresh(n){var s=HIC.stages[n];if(s)s.refresh()}
+function mat4mul(a,b){var o=new Float32Array(16),i,j,k;for(i=0;i<4;i++)for(j=0;j<4;j++){var s=0;for(k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];o[i*4+j]=s}return o}
+function persp(fovy,asp,nr,fr){var f=1/Math.tan(fovy/2),o=new Float32Array(16);o[0]=f/asp;o[5]=f;o[10]=(fr+nr)/(nr-fr);o[11]=-1;o[14]=2*fr*nr/(nr-fr);return o}
+function lookAt(e,c,u){var z=[e[0]-c[0],e[1]-c[1],e[2]-c[2]],l=Math.hypot(z[0],z[1],z[2]);z=[z[0]/l,z[1]/l,z[2]/l];
+ var x=[u[1]*z[2]-u[2]*z[1],u[2]*z[0]-u[0]*z[2],u[0]*z[1]-u[1]*z[0]];l=Math.hypot(x[0],x[1],x[2]);x=[x[0]/l,x[1]/l,x[2]/l];
+ var y=[z[1]*x[2]-z[2]*x[1],z[2]*x[0]-z[0]*x[2],z[0]*x[1]-z[1]*x[0]],o=new Float32Array(16);
+ o[0]=x[0];o[1]=y[0];o[2]=z[0];o[4]=x[1];o[5]=y[1];o[6]=z[1];o[8]=x[2];o[9]=y[2];o[10]=z[2];
+ o[12]=-(x[0]*e[0]+x[1]*e[1]+x[2]*e[2]);o[13]=-(y[0]*e[0]+y[1]*e[1]+y[2]*e[2]);o[14]=-(z[0]*e[0]+z[1]*e[1]+z[2]*e[2]);o[15]=1;return o}
+
+/* ---------------------------------------------------------------- gold leaf: the title page and the shelf. Gold-colored HTML becomes stamped foil on cloth and leather, lit by a lamp that follows the pointer */
+var FS_COVER=['uniform vec3 uL;uniform vec2 uSp;',
+'float gm(vec3 c){return smoothstep(0.20,0.34,min(c.r,c.g)-c.b);}',
+'float gmb(vec2 uv,float l){return gm(unp(textureLod(uT,uv,l)));}',
+'void main(){vec2 p=vUv*uSize;vec3 c=tex(vUv);float L=dot(c,vec3(0.299,0.587,0.114));float g=gm(c);',
+' float wv=sin(p.x*2.4)*sin(p.y*2.4);float thr=n(vec2(p.x*0.9,p.y*0.07))*0.5+n(vec2(p.x*0.07,p.y*0.9))*0.5;',
+' float cloth=0.93+0.07*wv+0.16*(thr-0.5);float leather=0.92+0.26*(fbm(p*0.20)-0.5)+0.08*(n(p*1.3)-0.5);',
+' float dark=smoothstep(0.42,0.22,L)*(1.0-g);float surf=mix(cloth,leather,dark);',
+' vec2 e=vec2(1.5)/uSize;float gx=gmb(vUv+vec2(e.x,0.0),1.0)-gmb(vUv-vec2(e.x,0.0),1.0);float gy=gmb(vUv+vec2(0.0,e.y),1.0)-gmb(vUv-vec2(0.0,e.y),1.0);',
+' float press=gmb(vUv,3.5);',
+' vec3 N=normalize(vec3(-gx*1.8,-gy*1.8,1.0));float sx=0.0;',
+' if(uSp.x>0.5){sx=(fract(vUv.x*uSp.x)-0.5)*2.0;N=normalize(N+vec3(sx*0.85,0.0,0.0));}',
+' vec3 Lv=vec3((uL.xy-vUv)*uSize/uSize.y,0.42);float d2=dot(Lv.xy,Lv.xy);vec3 Ld=normalize(Lv);vec3 Hh=normalize(Ld+vec3(0.0,0.0,1.0));',
+' float dif=max(dot(N,Ld),0.0);float spec=pow(max(dot(N,Hh),0.0),30.0);float fall=exp(-d2*1.1);',
+' vec3 col=c*surf*(1.0-0.20*press*(1.0-g))*(0.66+0.46*dif*mix(0.55,1.0,fall));',
+' col+=vec3(1.0,0.92,0.82)*spec*0.07*dark*uL.z;',
+' vec3 gold=vec3(0.90,0.72,0.30);float fl=0.84+0.16*n(p*0.8);',
+' vec3 foil=gold*(0.40+0.66*dif)*fl+vec3(1.0,0.94,0.72)*spec*(0.5+1.5*fall)*uL.z;',
+' float band=exp(-pow((vUv.x+vUv.y*0.3-uL.x-0.15)*(uSp.x>0.5?2.2:3.4),2.0));foil+=vec3(1.0,0.90,0.62)*band*0.26*uL.z;',
+' col=mix(col,foil,g);',
+' if(uSp.x>0.5){col*=1.0-0.40*sx*sx;col*=1.0-0.7*smoothstep(0.93,1.0,abs(sx));}',
+' o=vec4(col,1.0);}'].join('\n');
+function coverFx(o){var L=[0.3,0.3,1],T0=performance.now();
+ o.fs=FS_COVER;o.uni=['uL','uSp'];o.pointer=true;o.mip=true;o.dprMax=1.5;
+ o.set=function(gl,U,S){gl.uniform3f(U.uL,L[0],L[1],L[2]);gl.uniform2f(U.uSp,o.spines||0,0)};
+ o.loop=function(now,S){var sp=S.sptr(),want=S.ptr[2]?1:0,tx,ty;
+  if(want){tx=sp[0];ty=sp[1]}else if(reduce){tx=0.3;ty=0.3}else{var t=(now-T0)/1000;tx=0.5+0.42*Math.sin(t*0.42);ty=0.38+0.2*Math.sin(t*0.27+1.0)}
+  L[0]=ease(L[0],tx,0.12);L[1]=ease(L[1],ty,0.12);
+  if(reduce)return Math.abs(L[0]-tx)>0.003||Math.abs(L[1]-ty)>0.003;return true};
+ return o}
+
+/* ---------------------------------------------------------------- shared vertex shader for scenes built from flat pieces in 3D */
+var VS_Q=['uniform mat4 uMVP;uniform vec3 uO;uniform vec3 uA;uniform vec3 uB;out vec3 vP;out vec2 vQ;',
+'void main(){vec3 P=uO+uA*aUv.x+uB*aUv.y;vP=P;vQ=aUv;vUv=aUv;gl_Position=uMVP*vec4(P,1.0);}'].join('\n');
+
+/* ---------------------------------------------------------------- the bench: nine HTML seat cards set into nine leather chairs in front of the curtain */
+var FS_BENCH=['in vec3 vP;in vec2 vQ;uniform vec4 uF;uniform vec4 uR;uniform vec4 uK;uniform vec3 uEye;uniform vec3 uNn;',
+'void main(){vec3 col;float ty=uF.x;',
+' if(ty>2.5){vec2 g=vP.xz;float chk=mod(floor(g.x*0.8)+floor(g.y*0.8),2.0);vec3 m=mix(vec3(0.20,0.17,0.15),vec3(0.34,0.31,0.27),chk);m*=0.8+0.3*fbm(g*3.0);',
+'  col=m*(0.35+0.65*exp(-pow(g.y-1.2,2.0)*0.12));}',
+' else if(ty>1.5){vec2 g=vP.xy;float gr=fbm(vec2(g.x*1.2,g.y*14.0))*0.6+n(vec2(g.x*40.0,g.y*3.0))*0.15;vec3 w=mix(vec3(0.20,0.07,0.04),vec3(0.44,0.18,0.08),gr);',
+'  float pan=smoothstep(0.03,0.0,abs(fract(g.x*0.5+0.25)-0.5)-0.46);w*=1.0-0.35*pan;float top=smoothstep(0.07,0.0,vQ.y);w+=vec3(0.5,0.3,0.15)*top*0.5;col=w*(0.55+0.5*(1.0-vQ.y));}',
+' else if(ty>0.5){float x=vP.x*2.6;float f=sin(x)+0.5*sin(x*2.3+1.7)+0.25*sin(x*5.1);float sh=0.55+0.25*f;float fold=0.5+0.5*cos(x+f);',
+'  vec3 v=vec3(0.44,0.05,0.07)*sh*(0.7+0.5*fold);v*=0.40+0.80*smoothstep(-0.8,3.2,vP.y);',
+'  float cd=abs(abs(vP.x)-uF.y);float colu=smoothstep(0.50,0.42,cd)*step(0.01,uF.y);v=mix(v,vec3(0.80,0.76,0.68)*(0.50+0.50*cos(cd*3.4))*(0.92+0.08*n(vP.xy*5.0)),colu);col=v;}',
+' else{float asp=uF.y;vec2 q=vQ;vec2 pp=vec2(q.x-0.5,(q.y-0.5)*asp);vec2 hs=vec2(0.5,0.5*asp);float r=q.y<0.5?0.26:0.04;vec2 dd=abs(pp)-hs+r;float sd=length(max(dd,0.0))+min(max(dd.x,dd.y),0.0)-r;',
+'  if(sd>0.0)discard;',
+'  float m=0.075;vec2 iq=vec2((q.x-m)/(1.0-2.0*m),(q.y*asp-0.24)/(asp-0.334));float inside=step(0.0,iq.x)*step(iq.x,1.0)*step(0.0,iq.y)*step(iq.y,1.0);',
+'  float lg=0.86+0.30*(fbm(pp*26.0+uK.z)-0.5);vec3 leather=vec3(0.13,0.07,0.06)*lg;',
+'  float along=(dd.x>dd.y)?pp.y:pp.x;float tack=smoothstep(0.014,0.008,length(vec2(-sd-0.030,mod(along,0.075)-0.0375)));leather=mix(leather,vec3(0.80,0.62,0.26),tack);',
+'  vec3 card=tex(uR.xy+clamp(iq,0.0,1.0)*uR.zw);col=mix(leather,card,inside);',
+'  float st=uK.x;vec3 Ld=normalize(vec3(0.15,0.75,0.9));float lam=0.50+0.60*max(dot(normalize(uNn),Ld),0.0);',
+'  vec3 warm=vec3(1.07,1.0,0.90),cool=vec3(0.66,0.66,0.74),off=vec3(0.28,0.28,0.32);',
+'  vec3 tint=st<1.0?mix(warm,cool,st):mix(cool,off,st-1.0);col*=lam*tint;',
+'  float rim=smoothstep(-0.035,0.0,sd);col+=vec3(0.95,0.74,0.28)*rim*uK.y*0.9;col+=vec3(0.9,0.7,0.3)*uK.y*0.12*(1.0-inside);}',
+' float fog=1.0-exp(-length(uEye-vP)*0.03);col=mix(col,vec3(0.05,0.03,0.03),clamp(fog-0.14,0.0,0.6));',
+' o=vec4(col,1.0);}'].join('\n');
+function benchFx(o){var st=o.state,N=9,cur=[],rects=null,rw=0,rh=0,par=[0,0],FOV=0.6,T0=performance.now(),i;
+ for(i=0;i<N;i++)cur.push({s:0,w:0,yaw:0,z:0});
+ o.vs=VS_Q;o.fs=FS_BENCH;o.uni=['uMVP','uO','uA','uB','uF','uR','uK','uEye','uNn'];o.mesh=[1,1];o.pointer=true;o.mip=true;o.dprMax=1.5;
+ function two(CW){return CW<700}
+ o.canvasH=function(W,H,CW){return two(CW)?clamp(CW*0.66,230,420):clamp(CW*0.27,240,330)};
+ function getRects(S){if(rects&&rw===S.W&&rh===S.H)return rects;var sh=document.getElementById(o.sheet);rects=$$('.seat',sh).map(function(c){return [c.offsetLeft/S.W,c.offsetTop/S.H,c.offsetWidth/S.W,c.offsetHeight/S.H,c.offsetHeight/c.offsetWidth]});rw=S.W;rh=S.H;return rects}
+ function place(S,i){if(!two(S.CW)){var k=i-4;return {x:k*1.13,y:0.25,z:0.02*k*k,yaw:-k*0.05,k:k}}
+  if(i%2===0){var b=i/2-2;return {x:b*1.16,y:1.95,z:-1.3+0.05*b*b,yaw:-b*0.07,k:b}}
+  var f=(i-1)/2-1.5;return {x:f*1.16,y:0.25,z:0.3+0.05*f*f,yaw:-f*0.07,k:f}}
+ o.render=function(gl,U,S,draw){var R=getRects(S),tw=two(S.CW),a=S.CW/S.CH,th=Math.tan(FOV/2),halfW=tw?3.4:6.3,halfH=tw?2.15:1.42,d=Math.max(halfW/(th*a),halfH/th),yc=tw?1.62:0.86;
+  var E=[par[0]*0.9,yc+0.35+par[1]*0.4,d],T=[par[0]*0.25,yc,0],m=mat4mul(persp(FOV,a,0.1,90),lookAt(E,T,[0,1,0]));
+  gl.clearColor(0.05,0.03,0.03,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.BLEND);
+  gl.uniformMatrix4fv(U.uMVP,false,m);gl.uniform3f(U.uEye,E[0],E[1],E[2]);
+  function quad(O,A,B,F,Rc,K,Nn){gl.uniform3f(U.uO,O[0],O[1],O[2]);gl.uniform3f(U.uA,A[0],A[1],A[2]);gl.uniform3f(U.uB,B[0],B[1],B[2]);gl.uniform4f(U.uF,F[0],F[1],F[2],F[3]);gl.uniform4f(U.uR,Rc[0],Rc[1],Rc[2],Rc[3]);gl.uniform4f(U.uK,K[0],K[1],K[2],K[3]);gl.uniform3f(U.uNn,Nn[0],Nn[1],Nn[2]);draw()}
+  var Z=[0,0,1],I=[0,0,1,1],K0=[0,0,0,0];
+  quad([-14,7,-2.4],[28,0,0],[0,-9,0],[1,tw?3.9:7.2,0,0],I,K0,Z);
+  quad([-14,-0.9,5],[28,0,0],[0,0,-7.4],[3,0,0,0],I,K0,[0,1,0]);
+  for(var i=0;i<N;i++){var pl=place(S,i),c=cur[i],rc=R[i]||[0,0,1,1,1.2],asp=rc[4]*0.85+0.334,w=1.0,hh=w*asp,yaw=pl.yaw+c.yaw,r=[Math.cos(yaw),0,-Math.sin(yaw)],nn=[Math.sin(yaw),0,Math.cos(yaw)],cz=pl.z+c.z,cx=pl.x*(d-cz)/(d-pl.z);
+   quad([cx-r[0]*w/2,pl.y+hh,cz-r[2]*w/2],[r[0]*w,0,r[2]*w],[0,-hh,0],[0,asp,0,0],rc,[c.s,c.w,i*3.1,0],nn)}
+  if(tw)quad([-3.4,1.95,-0.55],[6.8,0,0],[0,-1.2,0],[2,0,0,0],I,K0,Z);
+  quad([-7,0.25,tw?1.05:0.85],[14,0,0],[0,-1.3,0],[2,0,0,0],I,K0,Z)};
+ o.loop=function(now,S){var busy=false,tx=S.ptr[2]?(S.ptr[0]-0.5):(reduce?0:Math.sin((now-T0)/4700)*0.16),ty=S.ptr[2]?(0.5-S.ptr[1]):0;
+  par[0]=ease(par[0],tx,0.07);par[1]=ease(par[1],ty,0.07);
+  for(var i=0;i<N;i++){var t=st.seats[i]||{s:2,w:0},c=cur[i],pl=place(S,i),sg=pl.k===0?(i%2?1:-1):(pl.k>0?1:-1);
+   var ts=t.s,tyaw=t.s===1?sg*0.36:0,tz=t.s===0?0.28:(t.s===1?-0.2:-0.5),f=reduce?1:0.085;
+   if(Math.abs(c.s-ts)>0.004||Math.abs(c.yaw-tyaw)>0.004||Math.abs(c.z-tz)>0.004||Math.abs(c.w-t.w)>0.01)busy=true;
+   c.s=ease(c.s,ts,f);c.yaw=ease(c.yaw,tyaw,f);c.z=ease(c.z,tz,f);c.w=ease(c.w,t.w,f)}
+  if(reduce)return busy||Math.abs(par[0]-tx)>0.003;return true};
+ return o}
+
+/* ---------------------------------------------------------------- the scale: two HTML ballots hang from a brass beam that swings to the weight of each vote */
+var FS_SCALE=['uniform vec4 uSc;uniform vec4 uRL;uniform vec4 uRR;uniform vec3 uPv;',
+'float sdSeg(vec2 p,vec2 a,vec2 b){vec2 pa=p-a,ba=b-a;float k=clamp(dot(pa,ba)/dot(ba,ba),0.0,1.0);return length(pa-ba*k);}',
+'float sdBox(vec2 p,vec2 c,vec2 hs){vec2 d=abs(p-c)-hs;return length(max(d,0.0))+min(max(d.x,d.y),0.0);}',
+'vec3 brass(float t){float l=0.55+0.45*cos((t+0.35)*2.2);return vec3(0.80,0.60,0.22)*(0.42+0.78*l)+vec3(1.0,0.95,0.8)*pow(max(l,0.0),9.0)*0.42;}',
+'float aa(float d){return smoothstep(0.8,-0.8,d);}',
+'void main(){vec2 p=vUv*uCan;vec2 piv=uPv.xy;float th=uSc.x;float Lb=uSc.w;vec2 d=vec2(cos(th),sin(th));vec2 eL=piv-d*Lb,eR=piv+d*Lb;float Hc=uPv.z;',
+' float fib=0.96+0.06*fbm(p*0.03)+0.03*n(p*1.3);vec3 col=vec3(0.955,0.925,0.845)*fib;',
+' float arc=abs(length(p-piv)-Lb);col=mix(col,vec3(0.72,0.66,0.52),smoothstep(1.2,0.2,arc)*0.5*step(piv.y-4.0,p.y)*step(abs(p.y-piv.y),Lb*0.34));',
+' vec2 cs=vec2(uSc.y,uSc.z)*0.5;vec2 cL=eL+vec2(0.0,Hc+cs.y),cR=eR+vec2(0.0,Hc+cs.y);',
+' float floorY=uCan.y-20.0;vec2 colC=vec2(piv.x,(piv.y+floorY)*0.5),colH=vec2(7.5,(floorY-piv.y)*0.5);',
+' vec2 so=vec2(8.0,12.0);float shd=min(min(sdBox(p-so,cL,cs),sdBox(p-so,cR,cs)),min(sdSeg(p-so,eL,eR)-7.0,sdBox(p-so,colC,colH)));col*=1.0-0.26*smoothstep(12.0,-3.0,shd);',
+' col=mix(col,brass((p.x-piv.x)/7.5),aa(sdBox(p,colC,colH)));',
+' float bw=min(uCan.x*0.2,130.0);col=mix(col,brass((p.y-floorY)/10.0)*0.92,aa(sdBox(p,vec2(piv.x,floorY+2.0),vec2(bw,7.0))-3.0));',
+' float ch=min(min(sdSeg(p,eL,cL+vec2(-cs.x+14.0,-cs.y)),sdSeg(p,eL,cL+vec2(cs.x-14.0,-cs.y))),min(sdSeg(p,eR,cR+vec2(-cs.x+14.0,-cs.y)),sdSeg(p,eR,cR+vec2(cs.x-14.0,-cs.y))));',
+' col=mix(col,vec3(0.47,0.35,0.13)*(0.75+0.5*step(0.5,fract(p.y*0.17))),aa(ch-1.5));',
+' vec2 pb=p-piv;float al=dot(pb,d);float pe=dot(pb,vec2(-d.y,d.x));float tp=mix(8.5,5.0,clamp(abs(al)/Lb,0.0,1.0));',
+' col=mix(col,brass(pe/tp),aa(max(abs(al)-Lb-5.0,abs(pe)-tp)));',
+' float dl=length(p-eL),dr=length(p-eR);col=mix(col,brass((p.y-(dl<dr?eL.y:eR.y))/7.5),aa(min(dl,dr)-7.5));',
+' float pv=length(p-piv)-15.0;col=mix(col,brass((p.y-piv.y)/15.0)*(pv>-4.0?0.72:1.0),aa(pv));',
+' float fin=sdSeg(p,piv,piv-vec2(-d.y,d.x)*34.0)-2.2;col=mix(col,vec3(0.36,0.25,0.08),aa(fin));',
+' vec2 qL=(p-(cL-cs))/(cs*2.0),qR=(p-(cR-cs))/(cs*2.0);float tx=0.97+0.05*fbm(p*0.05);',
+' if(qL.x>=0.0&&qL.x<=1.0&&qL.y>=0.0&&qL.y<=1.0)col=tex(uRL.xy+qL*uRL.zw)*tx;',
+' if(qR.x>=0.0&&qR.x<=1.0&&qR.y>=0.0&&qR.y<=1.0)col=tex(uRR.xy+qR*uRR.zw)*tx;',
+' col=mix(col,brass((p.y-(cL.y-cs.y))/4.0),aa(min(sdBox(p,vec2(cL.x,cL.y-cs.y),vec2(cs.x+3.0,3.5)),sdBox(p,vec2(cR.x,cR.y-cs.y),vec2(cs.x+3.0,3.5)))));',
+' o=vec4(col,1.0);}'].join('\n');
+function scaleFx(o){var st=o.state,th=0,om=0,last=0,rw=0,rh=0,g={cw:100,ch:100,Lb:100,rl:[0,0,.5,1],rr:[.5,0,.5,1]};
+ o.fs=FS_SCALE;o.uni=['uSc','uRL','uRR','uPv'];o.dprMax=1.5;
+ function measure(W,H){var sh=document.getElementById(o.sheet),pans=$$('.pan',sh);if(pans.length<2||!W||!H)return;var a=pans[0],b=pans[1];
+  g.cw=a.offsetWidth;g.ch=Math.max(a.offsetHeight,b.offsetHeight);g.Lb=((b.offsetLeft+b.offsetWidth/2)-(a.offsetLeft+a.offsetWidth/2))/2;
+  g.rl=[a.offsetLeft/W,a.offsetTop/H,a.offsetWidth/W,g.ch/H];g.rr=[b.offsetLeft/W,b.offsetTop/H,b.offsetWidth/W,g.ch/H]}
+ o.canvasH=function(W,H,CW){measure(W,H);return 66+0.27*g.Lb+58+g.ch+46};
+ o.set=function(gl,U,S){if(rw!==S.W||rh!==S.H){measure(S.W,S.H);rw=S.W;rh=S.H}
+  gl.uniform4f(U.uSc,th,g.cw,g.ch,g.Lb);gl.uniform4f(U.uRL,g.rl[0],g.rl[1],g.rl[2],g.rl[3]);gl.uniform4f(U.uRR,g.rr[0],g.rr[1],g.rr[2],g.rr[3]);gl.uniform3f(U.uPv,S.CW/2,66,58)};
+ o.loop=function(now,S){var tgt=st.theta;if(reduce){th=tgt;om=0;return false}var dt=last?Math.min(0.034,(now-last)/1000):0.016;last=now;
+  om+=(42*(tgt-th)-5.2*om)*dt;th+=om*dt;if(Math.abs(tgt-th)<0.0004&&Math.abs(om)<0.0004){th=tgt;om=0;last=0;return false}return true};
+ return o}
+
+/* ---------------------------------------------------------------- the billboard: the HTML sign stands on posts in a field at dusk, under its own lamps, swept by passing headlights */
+var FS_BOARD=['in vec3 vP;in vec2 vQ;uniform vec4 uF;uniform vec3 uEye;uniform vec4 uHl;uniform vec3 uSp2;',
+'void main(){vec3 col;float ty=uF.x;',
+' if(ty>0.5&&ty<1.5){float y=vQ.y;vec3 top=vec3(0.03,0.05,0.13),mid=vec3(0.22,0.14,0.28),hor=vec3(0.95,0.48,0.20);',
+'  col=mix(top,mid,smoothstep(0.0,0.70,y));col=mix(col,hor,smoothstep(0.62,0.97,y)*0.95);',
+'  vec2 g=vQ*vec2(150.0,64.0);vec2 id=floor(g);float r=h(id);float tw=0.6+0.4*sin(uF.w*(1.0+r*3.0)+r*50.0);',
+'  col+=vec3(0.9,0.9,1.0)*step(0.988,r)*smoothstep(0.22,0.0,length(fract(g)-0.5))*tw*(1.0-smoothstep(0.35,0.80,y));',
+'  float tl=0.945-0.035*fbm(vec2(vQ.x*34.0,1.0))-0.012*n(vec2(vQ.x*170.0,3.0));col=mix(col,vec3(0.02,0.03,0.04),smoothstep(tl-0.003,tl+0.003,y));}',
+' else if(ty>1.5&&ty<2.5){vec2 g=vP.xz;float gr=fbm(g*1.6)*0.6+n(g*14.0)*0.4;col=vec3(0.06,0.09,0.05)*(0.5+1.0*gr);',
+'  float bl=n(vec2(g.x*22.0,g.y*5.0));col+=vec3(0.05,0.07,0.03)*smoothstep(0.6,0.9,bl);',
+'  float hx=g.x-uHl.x;col+=col*vec3(1.0,0.9,0.7)*2.6*uHl.y*exp(-hx*hx*0.05);',
+'  col+=col*vec3(1.0,0.8,0.5)*1.1*uF.y*exp(-(g.x*g.x*0.07+g.y*g.y*0.5));}',
+' else if(ty>2.5){float gr=0.7+0.5*fbm(vec2(vP.x*9.0,vP.y*1.5));col=vec3(0.075,0.058,0.046)*gr;',
+'  float hx=vP.x-uHl.x;col+=col*vec3(1.0,0.9,0.7)*2.2*uHl.y*exp(-hx*hx*0.05);}',
+' else{vec3 c=tex(vQ);float seam=smoothstep(0.004,0.0,abs(fract(vQ.x*6.0)-0.5)-0.496);',
+'  float wth=0.94+0.09*fbm(vQ*vec2(9.0,5.0))-0.07*smoothstep(0.55,0.9,fbm(vec2(vQ.x*22.0,vQ.y*2.0)+7.0));c*=wth*(1.0-0.10*seam);',
+'  vec3 amb=vec3(0.26,0.27,0.40);float hx=vP.x-uHl.x;float hl=uHl.y*exp(-hx*hx*0.045);',
+'  vec2 sd=vP.xy-uSp2.xy;float sp=uSp2.z*exp(-dot(sd,sd)*0.55);',
+'  float lamps=0.0;for(int i=0;i<3;i++){float lx=(float(i)+0.5)/3.0;vec2 dl=vec2((vQ.x-lx)*3.0,vQ.y*1.15);lamps+=exp(-dot(dl,dl)*2.0);}',
+'  col=c*(amb+vec3(1.0,0.86,0.62)*lamps*uF.y*0.72+vec3(1.0,0.93,0.78)*(hl*0.7+sp*0.75));}',
+' float fog=1.0-exp(-length(uEye-vP)*0.016);if(ty>1.5)col=mix(col,vec3(0.16,0.10,0.14),clamp(fog-0.10,0.0,0.8));',
+' o=vec4(col,1.0);}'].join('\n');
+function boardFx(o){var par=0,spot=[0,2,0],lamp=0,t0=0,hl=[-20,0],T0=performance.now(),FOV=0.62,BW=6,g={bh:2,hv:1.6};
+ o.vs=VS_Q;o.fs=FS_BOARD;o.uni=['uMVP','uO','uA','uB','uF','uEye','uHl','uSp2'];o.mesh=[1,1];o.pointer=true;o.mip=true;o.dprMax=1.5;
+ o.canvasH=function(W,H,CW){g.bh=BW*H/W;g.hv=(0.9+g.bh+0.75)/2;return clamp(CW*g.hv/3.75,190,580)};
+ function view(S){var a=S.CW/S.CH,th=Math.tan(FOV/2),d=3.75/(th*a),hv=th*d;return {a:a,d:d,hv:hv,Ty:hv-0.3}}
+ o.first=function(S){t0=performance.now()};
+ o.render=function(gl,U,S,draw){var v=view(S),y0=0.9,E=[par*1.3,v.Ty-0.4,v.d],T=[par*0.3,v.Ty,0],m=mat4mul(persp(FOV,v.a,0.1,140),lookAt(E,T,[0,1,0])),now=(performance.now()-T0)/1000,bh=g.bh;
+  gl.clearColor(0.03,0.05,0.13,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.BLEND);
+  gl.uniformMatrix4fv(U.uMVP,false,m);gl.uniform3f(U.uEye,E[0],E[1],E[2]);gl.uniform4f(U.uHl,hl[0],hl[1],0,0);gl.uniform3f(U.uSp2,spot[0],spot[1],spot[2]);
+  function quad(O,A,B,F){gl.uniform3f(U.uO,O[0],O[1],O[2]);gl.uniform3f(U.uA,A[0],A[1],A[2]);gl.uniform3f(U.uB,B[0],B[1],B[2]);gl.uniform4f(U.uF,F[0],F[1],F[2],F[3]);draw()}
+  quad([-80,36,-38],[160,0,0],[0,-36.6,0],[1,0,0,reduce?0:now]);
+  quad([-44,0,-40],[88,0,0],[0,0,54],[2,lamp,0,0]);
+  quad([-BW/2-0.14,y0+bh+0.14,-0.06],[BW+0.28,0,0],[0,-bh-0.28,0],[3,0,0,0]);
+  [-2.1,0,2.1].forEach(function(x){quad([x-0.11,y0+0.05,-0.1],[0.22,0,0],[0,-y0-0.05,0],[3,0,0,0])});
+  quad([-BW/2,y0+bh,0],[BW,0,0],[0,-bh,0],[0,lamp,0,0])};
+ o.loop=function(now,S){var v=view(S),want=S.ptr[2]?1:0,tx=want?(S.ptr[0]-0.5):0;par=ease(par,tx,0.07);spot[2]=ease(spot[2],want,0.12);
+  if(want){spot[0]=ease(spot[0],(S.ptr[0]-0.5)*2*v.hv*v.a,0.3);spot[1]=ease(spot[1],v.Ty+(0.5-S.ptr[1])*2*v.hv,0.3)}
+  if(reduce){lamp=1;hl[1]=0;return want>0||spot[2]>0.01||Math.abs(par-tx)>0.003}
+  var k=t0?(now-t0)/1000:9;lamp=k<0.12?0:k<0.22?0.75:k<0.38?0.08:k<0.52?0.95:k<0.64?0.35:1;
+  var ph=(((now-T0)/1000+5.4)%8)/2.4;if(ph<1){hl[0]=-11+22*ph;hl[1]=Math.sin(Math.PI*ph)*0.9}else hl[1]=0;
+  return true};
+ return o}
+
+/* ---------------------------------------------------------------- the pencil: the HTML words are redrawn as graphite on ruled prison paper and written out line by line */
+var FS_PEN=['uniform vec4 uPen;',
+'float lum(vec3 c){return dot(c,vec3(0.299,0.587,0.114));}',
+'void main(){vec2 p=vUv*uSize;vec3 c=tex(vUv);float L=uPen.y;',
+' float fib=0.955+0.07*fbm(p*vec2(0.035,0.012))+0.035*n(p*1.6);vec3 paper=vec3(0.945,0.906,0.788)*fib;',
+' vec2 e=min(vUv,1.0-vUv)*uSize;paper*=1.0-0.10*smoothstep(46.0,0.0,min(e.x,e.y));',
+' float ry=mod(p.y,L);float rule=smoothstep(1.1,0.2,abs(ry-(L-1.5)));paper=mix(paper,vec3(0.55,0.66,0.78),rule*0.55*step(L*1.5,p.y));',
+' float mg=smoothstep(1.3,0.3,abs(p.x-uPen.w));paper=mix(paper,vec3(0.78,0.45,0.47),mg*0.6);',
+' float tm=smoothstep(0.74,0.42,lum(c));vec3 col;',
+' if(uPen.z>0.5){col=mix(paper,c*fib,tm);}',
+' else{float li=floor(p.y/L);float rv=uPen.x;float fl=floor(rv);float xr=fract(rv)*(uSize.x+40.0)-20.0;',
+'  float inked=li<fl?1.0:(li>fl?0.0:smoothstep(xr+5.0,xr-5.0,p.x));',
+'  float tooth=0.74+0.40*n(p*1.9)+0.16*(fbm(p*0.4)-0.5);float g=tm*inked*clamp(tooth,0.0,1.0);',
+'  col=mix(paper,vec3(0.15,0.15,0.18),clamp(g*1.25,0.0,0.97));col+=vec3(0.10)*g*smoothstep(0.6,1.0,n(p*0.7+3.0))*0.5;',
+'  float on=step(rv,uSize.y/L-0.01);vec2 tip=vec2(xr,(fl+0.62)*L);',
+'  col*=1.0-0.22*on*smoothstep(28.0,4.0,length(p-tip-vec2(9.0,12.0)));col=mix(col,vec3(0.16,0.16,0.18),on*smoothstep(4.6,2.6,length(p-tip)));}',
+' o=vec4(col,1.0);}'].join('\n');
+function penFx(o){var st=o.state,rev=999,t0=0,L=34,mg=40,lines=20,mw=0;
+ o.fs=FS_PEN;o.uni=['uPen'];o.dprMax=1.5;
+ function measure(S){if(mw===S.W+S.H)return;mw=S.W+S.H;var sh=document.getElementById(o.sheet),cs=getComputedStyle(sh);L=parseFloat(cs.lineHeight)||34;mg=(parseFloat(cs.paddingLeft)||60)-13;lines=S.H/L}
+ o.set=function(gl,U,S){measure(S);gl.uniform4f(U.uPen,st.typed?999:rev,L,st.typed?1:0,mg)};
+ st.write=function(){if(reduce||st.typed){rev=999;t0=0;return}t0=performance.now();rev=1.5};
+ o.first=function(S){st.write()};
+ o.loop=function(now,S){if(!t0)return false;rev=1.5+(now-t0)/1000*3.1;if(rev>lines+1){rev=999;t0=0;return false}return true};
+ return o}
+
+/* ---------------------------------------------------------------- the card: two HTML faces are the front and back of one pocket card that turns over in 3D */
+var VS_CARD=['uniform vec4 uC;out vec2 vQ;',
+'void main(){vQ=aUv;vUv=aUv;',
+' if(uC.w>0.5){gl_Position=vec4(aUv.x*2.0-1.0,1.0-aUv.y*2.0,0.9,1.0);return;}',
+' vec2 hs=vec2(uSize.x,uSize.y*0.5)*0.5;vec3 l=vec3((aUv.x-0.5)*2.0*hs.x,(aUv.y-0.5)*2.0*hs.y,0.0);',
+' float an=uC.x+uC.z;float ca=cos(an),sa=sin(an);vec3 r=vec3(l.x*ca,l.y,l.x*sa);',
+' float cx=cos(uC.y),sx=sin(uC.y);r=vec3(r.x,r.y*cx-r.z*sx,r.y*sx+r.z*cx);',
+' float D=1500.0;float f=D/(D-r.z);vec2 c=uCan*0.5+r.xy*f;',
+' gl_Position=vec4(c.x/uCan.x*2.0-1.0,1.0-c.y/uCan.y*2.0,0.0,1.0);}'].join('\n');
+var FS_CARD=['uniform vec4 uC;uniform vec3 uCl;in vec2 vQ;',
+'void main(){float an=uC.x+uC.z;',
+' if(uC.w>0.5){vec2 p=vQ*uCan;float lg=0.86+0.26*(fbm(p*0.05)-0.5)+0.07*(n(p*0.9)-0.5);vec3 col=vec3(0.30,0.07,0.08)*lg;',
+'  vec2 bd=abs(p-uCan*0.5)-uCan*0.5+18.0;float bx=max(bd.x,bd.y);col=mix(col,vec3(0.80,0.62,0.26)*(0.7+0.5*n(p*0.6)),smoothstep(1.4,0.4,abs(bx)));',
+'  float w=uSize.x*abs(cos(an))*0.5;vec2 d=(p-uCan*0.5-vec2(10.0,18.0))/vec2(w+26.0,uSize.y*0.25+22.0);col*=1.0-0.55*smoothstep(1.3,0.55,length(d));',
+'  col*=0.75+0.35*exp(-dot((vQ-vec2(0.5,0.35))*vec2(1.4,1.8),(vQ-vec2(0.5,0.35))*vec2(1.4,1.8)));o=vec4(col,1.0);return;}',
+' bool front=cos(an)>0.0;vec2 q=vQ;vec2 uv=front?vec2(q.x,q.y*0.5):vec2(1.0-q.x,0.5+q.y*0.5);vec3 c=tex(uv);',
+' vec2 hs=vec2(uSize.x,uSize.y*0.5)*0.5;vec2 pp=(q-0.5)*2.0*hs;float r=13.0;vec2 dd=abs(pp)-hs+r;float sd=length(max(dd,0.0))+min(max(dd.x,dd.y),0.0)-r;float a=smoothstep(0.8,-0.8,sd);',
+' float ca=abs(cos(an));float lam=0.50+0.52*ca;float sheen=exp(-pow((q.x-0.5+sin(an)*0.9+(uCl.x-0.5)*0.6*uCl.z)*3.0,2.0))*0.20*(1.0-ca+0.25);',
+' vec3 col=c*lam*(0.96+0.06*fbm(pp*0.35))+vec3(1.0,0.97,0.9)*sheen;col=mix(col,col*0.8,smoothstep(-3.0,0.0,sd));',
+' o=vec4(col*a,a);}'].join('\n');
+function cardFx(o){var st=o.state,ang=0,tilt=[0,0];
+ o.vs=VS_CARD;o.fs=FS_CARD;o.uni=['uC','uCl'];o.mesh=[1,1];o.pointer=true;o.dprMax=1.5;
+ o.pad=function(w){var cw=Math.min(w-36,470);return [Math.round((w-cw)/2),0,0]};
+ o.canvasH=function(W,H,CW){return H/2+96};
+ o.render=function(gl,U,S,draw){gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.uniform3f(U.uCl,S.ptr[0],S.ptr[1],S.ptr[2]);gl.uniform4f(U.uC,ang,tilt[1],tilt[0],1);draw();
+  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.uniform4f(U.uC,ang,tilt[1],tilt[0],0);draw();gl.disable(gl.BLEND)};
+ o.init=function(S){S.canvas.style.cursor='pointer';S.canvas.addEventListener('click',function(){if(st.flip)st.flip()})};
+ o.loop=function(now,S){var tgt=st.back?Math.PI:0,tx=S.ptr[2]?(S.ptr[0]-0.5)*0.5:0,ty=S.ptr[2]?(S.ptr[1]-0.5)*0.35:0;
+  ang=reduce?tgt:ease(ang,tgt,0.11);tilt[0]=ease(tilt[0],tx,0.1);tilt[1]=ease(tilt[1],ty,0.1);
+  return Math.abs(ang-tgt)>0.002||Math.abs(tilt[0]-tx)>0.002||Math.abs(tilt[1]-ty)>0.002};
+ return o}
+
+/* ---------------------------------------------------------------- the river: the year and headline float on water that carries oil, fire or fish depending on the step */
+var FS_RIVER=['uniform vec4 uRv;uniform vec4 uRp;',
+'float lum(vec3 c){return dot(c,vec3(0.299,0.587,0.114));}',
+'vec3 pal(float t){return 0.5+0.5*cos(6.2832*(t+vec3(0.0,0.33,0.67)));}',
+'void main(){vec2 p=vUv*uSize;float t=uTime*(1.0-uRp.w);float split=uRv.w;',
+' if(vUv.y>split){vec3 c=tex(vUv);float sh=smoothstep(20.0,0.0,(vUv.y-split)*uSize.y);o=vec4(c*(1.0-0.20*sh),1.0);return;}',
+' float poll=uRv.x;vec2 wp=p*0.012;float depth=vUv.y/split;',
+' vec2 rip=vec2(n(wp*3.0+vec2(t*0.35,0.0))-0.5,n(wp*3.0+vec2(7.0,t*0.3))-0.5);',
+' vec2 pd=(vUv-uRp.xy)*uSize;float pr=length(pd);rip+=normalize(pd+0.001)*sin(pr*0.09-t*5.0)*exp(-pr*0.012)*0.55*uRp.z;',
+' vec2 uv=vUv+rip*(2.0+3.0*(1.0-poll))/uSize;uv.y=min(uv.y,split-1.5/uSize.y);',
+' vec3 c=tex(uv);float tm=smoothstep(0.30,0.62,lum(c));float halo=smoothstep(0.10,0.45,lum(unp(textureLod(uT,uv,3.5))));',
+' vec3 clean=mix(vec3(0.10,0.42,0.46),vec3(0.03,0.20,0.27),depth);',
+' float ca=n(wp*3.2+vec2(t*0.25,t*0.18))+n(wp*5.5-vec2(t*0.2,t*0.3));float caus=pow(clamp(1.0-abs(ca-1.0)*2.0,0.0,1.0),3.0);clean+=vec3(0.35,0.5,0.42)*caus*0.24;',
+' float murk=fbm(wp*2.2+vec2(t*0.03,t*0.02));vec3 dirty=mix(vec3(0.19,0.14,0.07),vec3(0.07,0.06,0.05),murk);',
+' vec3 water=mix(clean,dirty,smoothstep(0.0,0.9,poll));',
+' float film=fbm(wp*1.6+vec2(t*0.05,-t*0.03)+4.0);float oil=smoothstep(0.66-0.26*poll,0.84-0.24*poll,film)*smoothstep(0.55,0.95,poll);',
+' vec3 irid=pal(film*3.5+n(wp*4.0+t*0.1)*0.8);water=mix(water,mix(vec3(0.03,0.03,0.035),mix(vec3(0.45),irid,0.6),0.30),oil*0.85);',
+' vec2 g=p/11.0+vec2(t*0.25,0.0);vec2 id=floor(g);float r=h(id);float bit=step(1.0-0.05*poll,r)*smoothstep(0.30,0.12,length(fract(g)-0.5-0.3*vec2(h(id+3.0)-0.5,h(id+7.0)-0.5)));water=mix(water,vec3(0.56,0.52,0.40),bit*0.7);',
+' float fsh=0.0;for(int i=0;i<7;i++){float fi=float(i);float lane=(fi+0.5)/7.0;float sp=0.035+0.03*h(vec2(fi,2.0));float x=fract(h(vec2(fi,5.0))+t*sp)*1.3-0.15;float sz=(0.10+0.06*h(vec2(fi,9.0)))*uSize.y*split;',
+'  vec2 q=(p-vec2(x*uSize.x,(lane*0.8+0.1)*uSize.y*split+sin(t*1.3+fi)*5.0))/sz;q.y+=0.06*sin(q.x*5.0-t*7.0-fi)*(0.4-q.x);',
+'  float body=length(q*vec2(1.0,3.0))-0.42;float tail=max(abs(q.y)-(-q.x-0.30)*0.8,max(-q.x-0.72,q.x+0.30));float sd=min(body,tail);',
+'  float vis=step(fi+0.5,uRv.z*7.0);fsh=max(fsh,vis*smoothstep(0.04,-0.04,sd));}',
+' water=mix(water,water*0.22+vec3(0.01,0.04,0.05),fsh*0.9);',
+' float fire=uRv.y;if(fire>0.01){vec2 fp=vec2(p.x*0.016,p.y*0.007+t*1.3);float fl=fbm(fp)+0.5*fbm(fp*2.3+vec2(0.0,t*0.9));',
+'  float base=smoothstep(0.25,0.75,fbm(vec2(p.x*0.006+2.0,t*0.12)));',
+'  float flame=smoothstep(0.62,1.05,fl*0.80+base*0.55+depth*0.70-0.30)*fire;',
+'  vec3 fc=mix(vec3(0.80,0.16,0.02),vec3(1.0,0.80,0.28),smoothstep(0.35,1.0,flame));water=mix(water,fc,clamp(flame,0.0,1.0)*0.9);water+=vec3(0.5,0.18,0.03)*fire*0.25*depth;',
+'  float smk=smoothstep(0.5,0.95,fbm(vec2(p.x*0.007-t*0.05,p.y*0.010+t*0.35)+9.0))*(1.0-depth)*fire;water=mix(water,vec3(0.06,0.055,0.05),smk*0.7);}',
+' water*=1.0-0.62*halo;',
+' vec3 ink=mix(vec3(0.97,0.94,0.84),vec3(1.0,0.90,0.66),fire*0.6);vec3 col=mix(water,ink,tm*0.97);',
+' col*=0.90+0.12*smoothstep(0.0,0.25,depth);',
+' o=vec4(col,1.0);}'].join('\n');
+function riverFx(o){var st=o.state,cur=[st.target[0],st.target[1],st.target[2]],pt=[0.5,0.3,0],split=0.6,rw=0,rh=0;
+ o.fs=FS_RIVER;o.uni=['uRv','uRp'];o.pointer=true;o.mip=true;o.dprMax=1.25;
+ o.set=function(gl,U,S){if(rw!==S.W||rh!==S.H){var sh=document.getElementById(o.sheet),w=$('.rv-water',sh);split=w&&S.H?w.offsetHeight/S.H:0.6;rw=S.W;rh=S.H}
+  gl.uniform4f(U.uRv,cur[0],cur[1],cur[2],split);gl.uniform4f(U.uRp,pt[0],pt[1],pt[2],reduce?1:0)};
+ o.loop=function(now,S){var t=st.target,busy=false,i;for(i=0;i<3;i++){if(Math.abs(cur[i]-t[i])>0.004)busy=true;cur[i]=reduce?t[i]:ease(cur[i],t[i],0.035)}
+  var sp=S.sptr(),want=S.ptr[2]?1:0;pt[2]=ease(pt[2],want,0.1);if(want){pt[0]=sp[0];pt[1]=sp[1]}
+  if(reduce)return busy||Math.abs(pt[2]-want)>0.01;return true};
+ return o}
+
+/* ================================================================ the page's own activities */
+function keysOut(keysId,outId,html,cb){var g=$('#'+keysId),out=outId?$('#'+outId):null;if(!g)return;
+ function set(i,b){if(b)press(g,b);if(out)out.innerHTML=html[i];if(cb)cb(i)}
+ $$('.key',g).forEach(function(b){b.addEventListener('click',function(){set(+b.getAttribute('data-i'),b)})});set(0,null)}
+function sorter(id,tallyId){var root=$('#'+id);if(!root)return;var args=$$('.arg',root),tl=$('#'+tallyId);
+ function tally(){var done=0,ok=0;args.forEach(function(a){if(a.classList.contains('ok')){done++;ok++}else if(a.classList.contains('bad'))done++});
+  tl.textContent=done?ok+' of '+args.length+' right'+(done<args.length?' so far.':'.'):''}
+ args.forEach(function(a){var fb=$('.fb',a);$$('.key',a).forEach(function(b){b.addEventListener('click',function(){press(a,b);var ok=b.getAttribute('data-v')===a.getAttribute('data-ans');
+  a.classList.toggle('ok',ok);a.classList.toggle('bad',!ok);fb.textContent=fb.getAttribute(ok?'data-right':'data-wrong');tally()})})})}
+sorter('prayerSort','prayerTally');sorter('gateSort','gateTally');sorter('envSort','envTally');
+
+/* ---------------------------------------------------------------- the bench */
+var JU={warren:['Warren','Eisenhower, 1953'],black:['Black','F. Roosevelt, 1937'],frank:['Frankfurter','F. Roosevelt, 1939'],douglas:['Douglas','F. Roosevelt, 1939'],clark:['Clark','Truman, 1949'],
+ harlan:['Harlan','Eisenhower, 1955'],brennan:['Brennan','Eisenhower, 1956'],whit:['Whittaker','Eisenhower, 1957'],stewart:['Stewart','Eisenhower, 1958'],white:['White','Kennedy, 1962'],
+ gold:['Goldberg','Kennedy, 1962'],fortas:['Fortas','Johnson, 1965'],marsh:['Marshall','Johnson, 1967'],burger:['Burger','Nixon, 1969'],blackmun:['Blackmun','Nixon, 1970'],
+ powell:['Powell','Nixon, 1972'],rehn:['Rehnquist','Nixon, 1972'],stevens:['Stevens','Ford, 1975'],oconnor:['O’Connor','Reagan, 1981'],scalia:['Scalia','Reagan, 1986'],vacant:['Vacant','Seat not yet filled']};
+/* each case: the chief first, then the associates in order of seniority, each with a vote: W wrote the opinion, M majority, D dissent, O took no part, V vacant */
+var CASES=[
+ {k:'Baker',y:'1962',n:'Baker v. Carr',d:'March 26, 1962',v:'6 to 2',h:'#vote',pt:'02',q:'Can a federal court hear a voter’s claim that his state’s legislative districts are unfair?',r:'Yes. The Court did not redraw Tennessee’s districts itself, but it opened the courthouse door to every voter in the country.',c:'warren:M black:M frank:D douglas:M clark:M harlan:D brennan:W whit:O stewart:M'},
+ {k:'Engel',y:'1962',n:'Engel v. Vitale',d:'June 25, 1962',v:'6 to 1',h:'#prayer',pt:'03',q:'May a public school open the day with a prayer written by the state if no child is forced to say it?',r:'No. Government may not write or sponsor a prayer.',c:'warren:M black:W frank:O douglas:M clark:M harlan:M brennan:M stewart:D white:O'},
+ {k:'Gideon',y:'1963',n:'Gideon v. Wainwright',d:'March 18, 1963',v:'9 to 0',h:'#accused',pt:'04',q:'Must a state give a lawyer to a defendant who is too poor to hire one?',r:'Yes, in every serious criminal case.',c:'warren:M black:W douglas:M clark:M harlan:M brennan:M stewart:M white:M gold:M'},
+ {k:'Reynolds',y:'1964',n:'Reynolds v. Sims',d:'June 15, 1964',v:'8 to 1',h:'#vote',pt:'02',q:'Must both houses of a state legislature be based on population?',r:'Yes. One person, one vote.',c:'warren:W black:M douglas:M clark:M harlan:D brennan:M stewart:M white:M gold:M'},
+ {k:'Griswold',y:'1965',n:'Griswold v. Connecticut',d:'June 7, 1965',v:'7 to 2',h:'#privacy',pt:'06',q:'May a state make it a crime for married couples to use birth control?',r:'No. The Constitution protects a right of privacy.',c:'warren:M black:D douglas:W clark:M harlan:M brennan:M stewart:D white:M gold:M'},
+ {k:'Miranda',y:'1966',n:'Miranda v. Arizona',d:'June 13, 1966',v:'5 to 4',h:'#accused',pt:'04',q:'Can a confession be used if police never told the suspect he could stay silent or have a lawyer?',r:'No. Police must give the warnings first.',c:'warren:W black:M douglas:M clark:D harlan:D brennan:M stewart:D white:D fortas:M'},
+ {k:'Tinker',y:'1969',n:'Tinker v. Des Moines',d:'February 24, 1969',v:'7 to 2',h:'#gate',pt:'05',q:'May a school punish students for wearing armbands in a silent protest?',r:'No, unless the speech seriously disrupts school.',c:'warren:M black:D douglas:M harlan:D brennan:M stewart:M white:M fortas:W marsh:M'},
+ {k:'Swann',y:'1971',n:'Swann v. Charlotte-Mecklenburg',d:'April 20, 1971',v:'9 to 0',h:'#busing',pt:'07',q:'May a federal judge order busing to desegregate a school district?',r:'Yes. Busing is one tool a court may use.',c:'burger:W black:M douglas:M harlan:M brennan:M stewart:M white:M marsh:M blackmun:M'},
+ {k:'Sierra Club',y:'1972',n:'Sierra Club v. Morton',d:'April 19, 1972',v:'4 to 3',h:'#fish',pt:'09',q:'Does a group that cares about a valley have standing to sue over it?',r:'Not unless it shows that its own members would be harmed.',c:'burger:M douglas:D brennan:D stewart:W white:M marsh:M blackmun:D powell:O rehn:O'},
+ {k:'Roe',y:'1973',n:'Roe v. Wade',d:'January 22, 1973',v:'7 to 2',h:'#privacy',pt:'06',q:'May a state make abortion a crime in nearly all cases?',r:'No. The right of privacy covers the decision, within limits that grow during pregnancy. The Court overturned this ruling in 2022.',c:'burger:M douglas:M brennan:M stewart:M white:D marsh:M blackmun:W powell:M rehn:D'},
+ {k:'Milliken',y:'1974',n:'Milliken v. Bradley',d:'July 25, 1974',v:'5 to 4',h:'#busing',pt:'07',q:'May a court order suburban districts into a plan to desegregate Detroit’s schools?',r:'No, not unless the suburbs helped cause the segregation.',c:'burger:W douglas:D brennan:D stewart:M white:D marsh:D blackmun:M powell:M rehn:M'},
+ {k:'TVA v. Hill',y:'1978',n:'TVA v. Hill',d:'June 15, 1978',v:'6 to 3',h:'#fish',pt:'09',q:'Does the Endangered Species Act stop a dam that is almost finished?',r:'Yes. The law’s words are plain, and only Congress can change them.',c:'burger:W brennan:M stewart:M white:M marsh:M blackmun:D powell:D rehn:D stevens:M'},
+ {k:'Hazelwood',y:'1988',n:'Hazelwood v. Kuhlmeier',d:'January 13, 1988',v:'5 to 3',h:'#gate',pt:'05',q:'May a principal remove stories from a newspaper produced in a journalism class?',r:'Yes, for a reasonable teaching purpose.',c:'rehn:M brennan:D white:W marsh:D blackmun:D stevens:M oconnor:M scalia:M vacant:V'}];
+var ORDER=[7,5,3,1,0,2,4,6,8],VLAB={W:'Wrote it',M:'Majority',D:'Dissent',O:'Took no part',V:'No vote'},VCLS={W:'maj wrote',M:'maj',D:'dis',O:'out',V:'out'};
+var benchState={seats:[]};
+(function(){var keys=$('#caseKeys'),sheet=$('#benchSheet'),out=$('#benchOut');if(!keys||!sheet)return;
+ function names(list,code){return list.filter(function(s){return code.indexOf(s.v)>=0}).map(function(s){return s.name+(s.v==='W'?' (wrote the opinion)':'')})}
+ function join(a){return a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a.join('')}
+ function show(ci){var C=CASES[ci],sen=C.c.split(' ').map(function(t,i){var kv=t.split(':'),j=JU[kv[0]];return {name:j[0],ap:i===0?'Chief · '+({warren:'Eisenhower',burger:'Nixon',rehn:'Reagan'})[kv[0]]:j[1],v:kv[1]}});
+  var seats=ORDER.map(function(i){return sen[i]});
+  sheet.innerHTML=seats.map(function(s){return '<li class="seat '+VCLS[s.v]+'"><b>'+s.name+'</b><i>'+s.ap+'</i><span>'+VLAB[s.v]+'</span></li>'}).join('');
+  benchState.seats=seats.map(function(s){return {s:s.v==='D'?1:(s.v==='O'||s.v==='V')?2:0,w:s.v==='W'?1:0}});
+  $('#caseName').textContent=C.n;$('#caseDate').textContent=C.d;$('#caseVote').textContent=C.v;
+  var maj=names(sen,'WM'),dis=names(sen,'D'),off=names(sen,'O');
+  out.innerHTML='<p><strong>The question:</strong> '+C.q+'</p><p><strong>The ruling:</strong> '+C.r+'</p><p><strong>Majority:</strong> '+join(maj)+'.'+(dis.length?' <strong>Dissent:</strong> '+join(dis)+'.':' <strong>Dissent:</strong> none.')+(off.length?' <strong>Took no part:</strong> '+join(off)+'.':'')+(C.k==='Hazelwood'?' One seat was empty.':'')+'</p><p class="caselinks"><a hre'+'f="'+C.h+'">The story is in part '+C.pt+'.</a></p>';
+  refresh('bench')}
+ keys.innerHTML=CASES.map(function(C,i){return '<button class="key" type="button" data-i="'+i+'" aria-pressed="'+(i===2)+'">'+C.k+', '+C.y+'</button>'}).join('');
+ $$('.key',keys).forEach(function(b){b.addEventListener('click',function(){press(keys,b);show(+b.getAttribute('data-i'))})});
+ show(2)})();
+
+/* ---------------------------------------------------------------- the scale */
+var scaleState={theta:0};
+keysOut('scaleKeys','scaleOut',[
+ '<p><strong>Michigan, 1961.</strong> The state froze its senate districts in its constitution in 1952. By the time Gus Scholle sued, his district in Oakland County held more than twelve times as many people as the smallest district in the state. Each elected one senator.</p>',
+ '<p><strong>Alabama, 1964.</strong> The Court found gaps of about 41 to 1 in the state senate and about 16 to 1 in the house. Roughly a quarter of the state’s people could elect a majority of either chamber.</p>',
+ '<p><strong>After the rulings.</strong> Reynolds v. Sims required districts of nearly equal population in both houses of every state legislature. Within a few years most states had redrawn their maps, and they have redrawn them after every census since.</p>'],
+ function(i){var w=[12,41,1][i];$('#wtR').textContent=String(w);$('#wlR').textContent=w===1?'vote':'times the say';scaleState.theta=[0.245,0.265,0][i];refresh('scale')});
+
+/* ---------------------------------------------------------------- the billboard */
+keysOut('boardKeys','boardOut',[
+ '<p><strong>The John Birch Society.</strong> Robert Welch, a retired candy maker, founded it in 1958 in the belief that communists had worked their way into American government. In 1961 the society began its campaign against the Chief Justice with billboards, bumper stickers and an essay contest for college students on why he should be removed.</p>',
+ '<p><strong>One ruling after another.</strong> Brown v. Board of Education started it in 1954. Rulings in 1957 that protected the rights of accused communists added to it. Then came districts, school prayer and the rights of criminal suspects. To the people who paid for these boards, each ruling took a decision away from their state or town and handed it to nine judges in Washington.</p>',
+ '<p><strong>No.</strong> Removing a justice takes a majority of the House and two thirds of the Senate, and the campaign never came close to a vote. No Supreme Court justice has ever been removed that way. But anger at the Court became a force in elections. In 1968 Richard Nixon ran for president promising judges who would be tougher on crime, and when Warren retired in 1969, Nixon chose his replacement.</p>']);
+
+/* ---------------------------------------------------------------- the pencil and the card */
+var penState={typed:false},cardState={back:false};
+(function(){var again=$('#penAgain'),typed=$('#penTyped'),sheet=$('#penSheet');if(again)again.addEventListener('click',function(){if(penState.typed){penState.typed=false;sheet.classList.remove('typed');typed.setAttribute('aria-pressed','false')}if(penState.write)penState.write();refresh('pen')});
+ if(typed)typed.addEventListener('click',function(){penState.typed=!penState.typed;sheet.classList.toggle('typed',penState.typed);typed.setAttribute('aria-pressed',String(penState.typed));if(!penState.typed&&penState.write)penState.write();refresh('pen')});
+ var flip=$('#cardFlip');cardState.flip=function(){cardState.back=!cardState.back;if(flip)flip.textContent=cardState.back?'Turn it back':'Turn the card over';wake('card')};
+ if(flip)flip.addEventListener('click',cardState.flip)})();
+keysOut('nextKeys','nextOut',[
+ '<p><strong>Gideon</strong> got a new trial in August 1963. This time he had a lawyer, who showed the jury the holes in the state’s case. The jury found him not guilty. Across the country, states had to provide lawyers to poor defendants, and public defender offices grew to meet the need.</p>',
+ '<p><strong>Miranda</strong> was tried again in 1967. The jury never heard his confession. Prosecutors used other evidence, and he was convicted a second time and sent back to prison. The ruling had changed how police gathered evidence, not whether a guilty man could be convicted.</p>',
+ '<p><strong>The rule</strong> survived. In 1968 Congress passed a law meant to undo Miranda in federal courts. In 2000, in Dickerson v. United States, the Court ruled 7 to 2 that Congress could not do that. The opinion was written by Chief Justice William Rehnquist, a longtime critic, who noted that the warnings “have become part of our national culture.”</p>']);
+
+/* ---------------------------------------------------------------- who decides, the metro plan, the dam */
+keysOut('whoKeys','whoOut',[
+ '<span class="decider">Decided by the legislature</span><p>Michigan lawmakers pass a law making abortion a felony unless it is needed to save the woman’s life. For forty years the question is settled in Lansing.</p>',
+ '<span class="decider">Decided by the voters</span><p>A petition drive puts Proposal B on the November ballot. It would allow abortion through the twentieth week of pregnancy. Michigan voters reject it, 61 percent to 39.</p>',
+ '<span class="decider">Decided by the Supreme Court</span><p>Eleven weeks after that vote, Roe v. Wade makes Michigan’s 1931 law unenforceable. Supporters say a constitutional right cannot depend on an election. Opponents say seven judges have just overruled 1,958,265 Michigan voters.</p>',
+ '<span class="decider">Sent back to the states</span><p>In Dobbs v. Jackson Women’s Health Organization the Court overturns Roe after forty-nine years and says the Constitution leaves the question to each state’s voters and lawmakers.</p>',
+ '<span class="decider">Decided by the voters</span><p>That November, Michigan voters approve Proposal 3, about 57 percent to 43. It writes a right to reproductive freedom into the state constitution. The same state gave two different answers fifty years apart, and both times the people who lost said the wrong body had decided.</p>']);
+keysOut('metroKeys','metroOut',[
+ '<p><strong>One plan, 54 districts.</strong> Detroit and 53 suburban districts would trade students so that no school stayed all Black or all white. The plan covered about 780,000 students, and at least 310,000 of them would ride a bus each day.</p>',
+ '<p><strong>The line holds.</strong> Desegregation stops at the Detroit city limit unless a suburb can be shown to have caused the segregation. Fewer than a third of Detroit’s students were white in 1974, so no plan inside the city alone could mix its schools for long.</p>'],
+ function(i){var m=$('#metro');if(m)m.classList.toggle('court',i===1)});
+keysOut('tvaKeys','tvaOut',[
+ '<p><strong>The dam stops.</strong> The Court says its job is to apply the law Congress wrote, not to weigh a fish against a dam. If Congress dislikes the result, Congress can change the law.</p>',
+ '<p><strong>Congress builds an exit.</strong> It creates a committee of cabinet officers with the power to exempt a project from the Act. Reporters call it the God Committee. In January 1979 it votes unanimously against Tellico. Its finding: even with the fish left out, the dam was not worth the cost of finishing.</p>',
+ '<p><strong>Congress uses a side door.</strong> Later that year a line exempting Tellico is added to a spending bill. President Carter signs it. The gates close on November 29, 1979, and the valley floods.</p>',
+ '<p><strong>The fish lives.</strong> Biologists moved some snail darters to other rivers, and more were later found in streams nearby. In 2022 the fish was taken off the endangered list.</p>']);
+
+/* ---------------------------------------------------------------- the river and the robins */
+var RV={yr:['1962','1969','1970','1972','1973','1976','1978','2019'],
+ hd:['A book says the poison comes back to us','The river burns','Twenty million people, and a year of new rules','Clean water, over a veto','Even the smallest ones','Michigan puts a dime on it','A three-inch fish stops a dam','The fish come back'],
+ tg:[[0.62,0,0.15],[1,1,0],[0.85,0,0],[0.62,0,0.15],[0.48,0,0.3],[0.36,0,0.45],[0.28,0,0.6],[0.05,0,1]]};
+var riverState={target:RV.tg[0]};
+keysOut('riverKeys',null,null,function(i){$('#rvYr').textContent=RV.yr[i];$('#rvHd').textContent=RV.hd[i];$$('#rvList li').forEach(function(li,k){li.hidden=k!==i});riverState.target=RV.tg[i];refresh('river')});
+keysOut('robinKeys',null,null,function(i){$$('#robins i').forEach(function(d,k){var keep=Math.floor(k*24/370)!==Math.floor((k-1)*24/370);d.classList.toggle('gone',i===1&&!keep)})});
+
+/* ================================================================ stages */
+HIC.make('hero',coverFx({stage:'heroStage',sheet:'heroSheet',note:'heroNote',flatNote:'Title page.',liveNote:'Live title page: the gold lettering is the real heading, stamped into cloth and leather. Move your pointer to move the lamp.'}));
+HIC.make('shelf',coverFx({stage:'shelfStage',sheet:'shelfSheet',note:'shelfNote',spines:10,flatNote:'Ten parts. Pick a volume.',liveNote:'Live: ten real links bound as law books. Pick a volume.'}));
+HIC.lazy('bench',benchFx({stage:'benchStage',sheet:'benchSheet',note:'benchNote',state:benchState,flatNote:'Nine seats, left to right as seen from the courtroom.',liveNote:'Live: each seat card is set into a chair in 3D. Move your pointer to walk along the bench.'}));
+HIC.lazy('scale',scaleFx({stage:'scaleStage',sheet:'scaleSheet',note:'scaleNote',state:scaleState,flatNote:'Two ballots.',liveNote:'Live: the two ballots hang from a brass scale that swings to their weight.'}));
+HIC.lazy('board',boardFx({stage:'boardStage',sheet:'boardSheet',note:'boardNote',flatNote:'The words are from real billboards. This board is a drawing.',liveNote:'Live: the sign stands in a field at dusk. Your pointer is a flashlight. The words are from real billboards; the board is a drawing.'}));
+HIC.lazy('pen',penFx({stage:'penStage',sheet:'penSheet',note:'penNote',state:penState,flatNote:'Gideon’s words. The handwriting is a typeface, not a copy of his hand. His petition is kept at the National Archives.',liveNote:'Live: Gideon’s words are written out in pencil on ruled paper. The handwriting is a typeface, not a copy of his hand. His petition is kept at the National Archives.'}));
+HIC.lazy('card',cardFx({stage:'cardStage',sheet:'cardSheet',note:'cardNote',state:cardState,flatNote:'A drawing of a pocket card, front and back. Real cards varied from one department to the next.',liveNote:'Live: one card with two sides. Click it or use the button. Real cards varied from one department to the next.'}));
+HIC.lazy('river',riverFx({stage:'riverStage',sheet:'riverSheet',note:'riverNote',state:riverState,flatNote:'The panel illustrates the story. It is not a measurement of any river.',liveNote:'Live: the year floats on water that changes with each step. Move your pointer to disturb it. It illustrates the story and is not a measurement of any river.'}));
+window.__standing={HIC:HIC};
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>
