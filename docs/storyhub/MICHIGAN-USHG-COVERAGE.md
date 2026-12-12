@@ -49,10 +49,10 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 | --- | --- | --- | --- |
 | 8.1.1 | Origins of the Cold War | after the handshake | covered |
 | 8.1.2 | Cold War foreign policy and containment | hold the line | covered |
-| 8.1.3 | End of the Cold War | none | gap |
+| 8.1.3 | End of the Cold War | the wall comes down | covered |
 | 8.2.1 | Demographic changes | the map moved | covered |
 | 8.2.2 | Postwar domestic policy | there ought to be a law | covered |
-| 8.2.3 | New Deal, Great Society and Reagan compared | none | gap |
+| 8.2.3 | New Deal, Great Society and Reagan compared | whose job is it? | covered |
 | 8.2.4 | Domestic conflicts: the Court, Vietnam, the environment, Watergate | who has standing (the Court and the environment), the living room war (Vietnam), a government of laws (Watergate) | covered |
 | 8.3.1 | The civil rights movement | nobody turn me around | covered |
 | 8.3.2 | Ideals of the movement: the March on Washington speech | the reflecting pool | covered |
@@ -64,15 +64,15 @@ Each hub built for this series lists its standard in its manifest (`standards` i
 
 | Code | Standard | Hubs | Status |
 | --- | --- | --- | --- |
-| 9.1.1 | Economic change through the auto industry | none | gap |
-| 9.1.2 | Transformation of American politics | none | gap |
-| 9.2.1 | The United States in the post Cold War world | none | gap |
-| 9.2.2 | September 11 and the response to terrorism | none | gap |
-| 9.3.1 | Public policy argument grounded in history | none | gap |
+| 9.1.1 | Economic change through the auto industry | rust and chrome | covered |
+| 9.1.2 | Transformation of American politics | choosing sides | covered |
+| 9.2.1 | The United States in the post Cold War world | the lone superpower | covered |
+| 9.2.2 | September 11 and the response to terrorism | everything after | covered |
+| 9.3.1 | Public policy argument grounded in history | old enough | covered |
 
 ## Totals
 
-39 content expectations. 26 covered, 13 gaps.
+39 content expectations. 33 covered, 6 gaps.
 
 ## Build order
 
@@ -92,8 +92,10 @@ The series is built in the order the class will meet it, so the next unit taught
 | 7.2.4 | the paper wall | https://grant-desk.com/hubs/ush9-the-paper-wall.html |
 | 8.1.1 | after the handshake | https://grant-desk.com/hubs/ush9-after-the-handshake.html |
 | 8.1.2 | hold the line | https://grant-desk.com/hubs/ush9-hold-the-line.html |
+| 8.1.3 | the wall comes down | https://grant-desk.com/hubs/ush9-the-wall-comes-down.html |
 | 8.2.1 | the map moved | https://grant-desk.com/hubs/ush9-the-map-moved.html |
 | 8.2.2 | there ought to be a law | https://grant-desk.com/hubs/ush9-there-ought-to-be-a-law.html |
+| 8.2.3 | whose job is it? | https://grant-desk.com/hubs/ush9-whose-job.html |
 | 8.2.4 | the living room war | https://grant-desk.com/hubs/ush9-living-room-war.html |
 | 8.2.4 | a government of laws | https://grant-desk.com/hubs/ush9-government-of-laws.html |
 | 8.2.4 | who has standing | https://grant-desk.com/hubs/ush9-who-has-standing.html |
@@ -102,3 +104,8 @@ The series is built in the order the class will meet it, so the next unit taught
 | 8.3.3 | help wanted | https://grant-desk.com/hubs/ush9-help-wanted.html |
 | 8.3.4 | cut from the same cloth | https://grant-desk.com/hubs/ush9-same-cloth.html |
 | 8.3.5 | two societies | https://grant-desk.com/hubs/ush9-two-societies.html |
+| 9.1.1 | rust and chrome | https://grant-desk.com/hubs/ush9-rust-and-chrome.html |
+| 9.1.2 | choosing sides | https://grant-desk.com/hubs/ush9-choosing-sides.html |
+| 9.2.1 | the lone superpower | https://grant-desk.com/hubs/ush9-lone-superpower.html |
+| 9.2.2 | everything after | https://grant-desk.com/hubs/ush9-everything-after.html |
+| 9.3.1 | old enough | https://grant-desk.com/hubs/ush9-old-enough.html |
