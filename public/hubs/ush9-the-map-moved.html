@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Map Moved | U.S. History 9 | the desk</title>
+<meta name="description" content="A StoryHub on how Americans moved after World War II: the Baby Boom, the suburbs, redlining, urban renewal, the 1965 immigration law, Indian relocation, the return south and the Sunbelt, read from census data and mapped by students, with Detroit at the center.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3eee2;--paper2:#e9e2d0;--card:#fbf8f1;--ink:#1e2731;--soft:#47515c;--faint:#5c6570;--rule:#cdc3ad;--rule2:#b9ae95;
+  --red:#ad3526;--red2:#8f2a1e;--green:#3d6b38;--blue:#2d5c8f;--orange:#9c520f;--sun:#e48a2c;--sun2:#f3c27f;--concrete:#8b8f8a;
+  --hA:#6aa864;--hB:#5b8fc4;--hC:#e0c341;--hD:#d1503f;
+  --mono:'IBM Plex Mono','Courier New',monospace;--serif:'Source Serif 4',Georgia,serif;--head:'Jost','Futura','Century Gothic',Arial,sans-serif;
+  --w:min(1120px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.1rem/1.66 var(--serif);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  linear-gradient(90deg,rgba(45,92,143,.05) 1px,transparent 1px) 0 0/48px 48px,
+  linear-gradient(0deg,rgba(45,92,143,.05) 1px,transparent 1px) 0 0/48px 48px}
+main{position:relative;z-index:2}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:var(--w);margin:0 auto}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:99}
+.skip:focus{left:8px}
+.num{font-family:var(--mono);font-size:.94em}
+
+/* hero */
+.hero{min-height:96vh;display:grid;align-items:center;padding:8vh 0 7vh;position:relative;overflow:hidden;background:radial-gradient(120% 90% at 70% 10%,#1f2c3b 0,#121a24 60%,#0d131b 100%);color:#e9e2d2}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(143,163,184,.07) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(0deg,rgba(143,163,184,.07) 1px,transparent 1px) 0 0/48px 48px}
+.hero .wrap{position:relative;z-index:1}
+.herocopy{position:relative;padding:clamp(10px,3vw,36px) 0}
+.kick{font:500 .86rem/1.4 var(--mono);letter-spacing:.14em;color:#f3c27f;text-transform:uppercase;margin-bottom:14px}
+h1{font:700 clamp(3.6rem,12.5vw,10rem)/.86 var(--head);letter-spacing:-.02em;margin:0 0 20px;color:#f6f1e6}
+h1 .dot{color:#ff6b52}
+h1 .sub{display:block;font:500 clamp(.95rem,1.6vw,1.15rem)/1.4 var(--mono);letter-spacing:.06em;color:#b9c3cc;margin-top:18px}
+.lede{font-size:clamp(1.08rem,1.6vw,1.25rem);max-width:40em;margin:0;color:#ddd6c6}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.toc a{font:500 .8rem/1 var(--mono);color:#efe8d8;text-decoration:none;border:1px solid #3d4b5b;padding:9px 11px;background:rgba(255,255,255,.04)}
+.toc a:hover,.toc a:focus-visible{border-color:#f3c27f;color:#fff}
+.toc a b{color:#f3c27f;font-weight:500;margin-right:6px}
+.hero :focus-visible{outline-color:#f3c27f}
+.census{display:inline-flex;gap:18px;flex-wrap:wrap;margin:22px 0 0;font:400 .84rem/1.3 var(--mono);color:#b9c3cc}
+.census b{display:block;font:700 1.6rem/1.05 var(--head);color:#fff}
+
+/* HTML-in-canvas hosts */
+canvas.hic{display:block;width:100%}
+canvas.hic>[drawable]{width:100%}
+canvas.h2c>h2{margin:0}
+canvas.herofx{touch-action:pan-y}
+.fxnote:empty{display:none}
+.fxnote{font:400 .76rem/1.4 var(--mono);color:var(--faint);letter-spacing:.03em;margin-top:10px}
+
+/* tracks */
+section.track{padding:clamp(64px,10vh,116px) 0 clamp(40px,6vh,70px);position:relative}
+.slug{display:flex;flex-wrap:wrap;gap:4px 18px;font:500 .82rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule2);padding:9px 0;margin-bottom:28px}
+.slug .no{color:var(--red)}
+h2{font:700 clamp(2.5rem,6vw,4.4rem)/.95 var(--head);margin:0 0 22px;letter-spacing:-.015em;overflow-wrap:break-word}
+h2 .dot{color:var(--red)}
+@media (max-width:400px){h2{font-size:2.15rem}}
+h3{font:600 1.45rem/1.15 var(--head);margin:0 0 10px}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,56px);align-items:start}
+.cols.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.prose{max-width:38em}
+.stack{display:flex;flex-direction:column;gap:24px}
+blockquote{margin:24px 0;padding:2px 0 2px 20px;border-left:3px solid var(--red);font:400 1.16rem/1.55 var(--serif);font-style:italic}
+blockquote cite{display:block;overflow-wrap:anywhere;font:500 .78rem/1.4 var(--mono);font-style:normal;letter-spacing:.05em;color:var(--soft);margin-top:8px;text-transform:uppercase}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:22px 0}
+.stat div{border-top:3px solid var(--ink);padding-top:8px;font:400 .84rem/1.4 var(--mono);color:var(--soft)}
+.stat b{display:block;font:700 1.9rem/1.05 var(--head);color:var(--ink)}
+.stat .up b{color:var(--green)}.stat .dn b{color:var(--red)}
+
+/* atlas plates */
+figure{margin:0}
+.plate{background:var(--card);border:1px solid var(--rule2);padding:10px;position:relative;box-shadow:0 1px 0 var(--rule),0 10px 24px rgba(30,39,49,.08)}
+.plate img{display:block;width:100%;height:auto}
+.plate figcaption{font:400 .82rem/1.45 var(--mono);color:var(--soft);padding:10px 2px 2px}
+.plate figcaption b{font-weight:500;color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
+.plate figcaption small{display:block;color:var(--faint);font-size:.74rem;margin-top:4px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.trio{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:start}
+
+/* instruments */
+.desk{background:var(--card);border:1px solid var(--rule2);border-top:4px solid var(--ink);padding:clamp(16px,3vw,26px);margin:30px 0 0;position:relative}
+.desk .lab{font:500 .78rem/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.desk .how{font:400 .98rem/1.5 var(--serif);color:var(--soft);margin:0 0 16px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.key{font:500 .86rem/1 var(--mono);letter-spacing:.02em;background:var(--paper);color:var(--ink);border:1px solid var(--rule2);padding:10px 12px;cursor:pointer;border-radius:2px}
+.key:hover{border-color:var(--ink)}
+.key[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.key:disabled{opacity:.4;cursor:default}
+.readout{font:400 1rem/1.55 var(--serif);background:var(--paper);border-left:3px solid var(--red);padding:12px 14px;min-height:4.6em}
+.readout strong{font-family:var(--mono);font-weight:500}
+.yearrow{display:flex;align-items:center;gap:14px;margin:0 0 12px}
+.yearrow input{flex:1;accent-color:var(--red);min-height:28px}
+.yearrow output{font:700 2.1rem/1 var(--head);color:var(--red);min-width:3.1em}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font:400 .8rem/1.3 var(--mono);color:var(--soft);margin:10px 0 0}
+.legend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.25)}
+
+/* 01 births */
+.births svg{display:block;width:100%;height:auto}
+.births .bar{cursor:pointer}
+.births .bar{fill:#9fb3c8}.births .bar.boom{fill:var(--blue)}.births .bar.sel{fill:var(--red)}
+.births .ax{font:12px var(--mono);fill:var(--soft)}
+.births .gl{stroke:var(--rule);stroke-width:1}
+.births .band{fill:rgba(45,92,143,.08)}
+.cohort{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.cohort div{background:var(--paper);border:1px solid var(--rule);padding:8px 10px;font:400 .78rem/1.35 var(--mono);color:var(--soft)}
+.cohort b{display:block;font:700 1.3rem/1.1 var(--head);color:var(--ink)}
+
+/* 02 tract */
+.tract{--paint:#7fa37a;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:18px;align-items:stretch;background:var(--card);padding:4px}
+.model{border:1px solid var(--rule2);background:var(--paper);padding:14px}
+.model h4{font:600 1.15rem/1.1 var(--head);margin:0 0 4px}
+.model p{font:400 .84rem/1.4 var(--mono);color:var(--soft);margin:0 0 10px}
+.houseart{--trim:#fbf8f1;--roof:#4b4f55;position:relative;width:100%;aspect-ratio:1.45;margin:4px 0 12px;background:linear-gradient(0deg,#86a86f 0 16%,#d9e3c9 16%)}
+.houseart .roof{position:absolute;left:8%;right:8%;top:8%;height:40%;background:var(--roof);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.houseart.ranch .roof{left:2%;right:2%;top:24%;height:24%;clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.houseart .body{position:absolute;left:14%;right:14%;top:48%;bottom:16%;background:var(--paint);border:2px solid rgba(0,0,0,.18)}
+.houseart.ranch .body{left:5%;right:5%}
+.houseart .door{position:absolute;left:46%;width:9%;top:62%;bottom:16%;background:#5a3b2a;border:2px solid var(--trim)}
+.houseart .win{position:absolute;top:58%;width:13%;height:14%;background:#cfe0ea;border:3px solid var(--trim)}
+.houseart .w1{left:22%}.houseart .w2{right:22%}
+.houseart.ranch .w1{left:12%}.houseart.ranch .w2{right:12%}
+.houseart .chim{position:absolute;right:28%;top:14%;width:6%;height:18%;background:#7b4a3a}
+.houseart.ranch .chim{top:16%}
+.radios{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.radios label{display:inline-flex;align-items:center;gap:6px;font:400 .82rem/1.2 var(--mono);border:1px solid var(--rule2);padding:6px 8px;background:var(--card);cursor:pointer}
+.radios input{accent-color:var(--ink)}
+.sw{display:inline-block;width:12px;height:12px;border:1px solid rgba(0,0,0,.3)}
+.field{position:relative;min-height:340px;border:1px solid var(--rule2);background:#d9e3c9;overflow:hidden}
+.field .fl{position:absolute;left:10px;top:8px;font:500 .78rem/1.2 var(--mono);color:#2f3c25;background:rgba(251,248,241,.85);padding:4px 6px;z-index:2}
+.field .lots{position:absolute;inset:34px 8px 8px;display:flex;flex-wrap:wrap;align-content:flex-end;gap:4px}
+.field .lots .houseart{width:44px;margin:0;background:none}
+canvas.hic .field .lots{visibility:hidden}
+.lease{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-4deg);width:min(86%,440px);background:rgba(251,248,241,.96);border:3px double var(--red);color:var(--ink);padding:14px 16px;font:400 .95rem/1.45 var(--serif);z-index:3}
+.lease b{display:block;font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.counter{font:700 1.8rem/1 var(--head);color:var(--ink)}
+.counter small{display:block;font:400 .74rem/1.3 var(--mono);color:var(--soft);margin-top:4px}
+
+/* 03 holc */
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.grade{font:500 .86rem/1.2 var(--mono);text-align:left;border:1px solid var(--rule2);background:var(--paper);padding:10px;cursor:pointer;border-left-width:10px;color:var(--ink)}
+.grade.a{border-left-color:var(--hA)}.grade.b{border-left-color:var(--hB)}.grade.c{border-left-color:var(--hC)}.grade.d{border-left-color:var(--hD)}
+.grade[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.holcview{position:relative;overflow:hidden;border:1px solid var(--rule2);background:#e8e1cc}
+.holcview img{display:block;width:100%;height:auto;transform-origin:var(--zx,50%) var(--zy,50%);transition:transform .5s}
+.holcview.zoom img{transform:scale(2.2)}
+.holcview button.zt{position:absolute;right:8px;top:8px;z-index:2}
+
+/* 04 metro map */
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:20px;align-items:start}
+.mapwrap.wide{grid-template-columns:minmax(0,1.45fr) minmax(0,.55fr)}
+.mapwrap.holcwrap{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.holcwrap .grades{grid-template-columns:1fr 1fr}
+.statcol{grid-template-columns:minmax(0,1fr);margin:0;background:var(--card);border:1px solid var(--rule2);padding:18px 20px;box-shadow:0 10px 24px rgba(30,39,49,.08)}
+.statcol b{font-size:2.5rem}
+.metro svg,.usmap svg,.flow svg{display:block;width:100%;height:auto}
+.metro .cty{fill:#efe9db;stroke:var(--rule2);stroke-width:.12}
+.metro .eight{stroke:var(--ink);stroke-width:.22;fill:none}
+.metro .river{fill:#bcd2e0}
+.metro .road{stroke:#d8cfba;stroke-width:.06}
+.metro .place{stroke:var(--ink);stroke-width:.18;cursor:pointer}
+.metro .place:focus{outline:none;stroke:var(--blue);stroke-width:.45}
+.metro .pl{font:600 .95px var(--head);fill:var(--ink);pointer-events:none}
+.metro .pn{font:400 .62px var(--mono);fill:var(--ink);pointer-events:none}
+.metro .cl{font:500 .7px var(--mono);fill:var(--faint);letter-spacing:.06px}
+.metro .wrong{stroke:var(--red);stroke-width:.5;stroke-dasharray:.6 .4}
+.c-none{fill:#f7f4ec}.c-shrank{fill:#d9826f}.c-grew{fill:#9cc18f}.c-doubled{fill:#3d7a3a}
+.metro.raised .place{pointer-events:none}
+.metro .cl,.metro .pl,.metro .pn{transition:opacity .35s}
+canvas.hic .metro.raised .cl,canvas.hic .metro.raised .pl,canvas.hic .metro.raised .pn{opacity:0}
+canvas.hic #usLabs{visibility:hidden}
+.legend i.c-shrank{background:#d9826f}.legend i.c-grew{background:#9cc18f}.legend i.c-doubled{background:#3d7a3a}
+.legend i.u-gain{background:#e48a2c}.legend i.u-loss{background:#6c8db0}
+.legend i.g0{background:#c9d3dc}.legend i.g1{background:#f3d7ae}.legend i.g2{background:#eba862}.legend i.g3{background:#cf6d1d}.legend i.g4{background:#8a3b0c}
+table.data{width:100%;border-collapse:collapse;font:400 .84rem/1.35 var(--mono)}
+table.data th{text-align:right;font-weight:500;color:var(--soft);border-bottom:2px solid var(--ink);padding:6px 6px}
+table.data th:first-child,table.data td:first-child{text-align:left}
+table.data td{text-align:right;padding:6px 6px;border-bottom:1px solid var(--rule)}
+table.data tbody th{text-align:left;font-weight:500;color:var(--ink);border-bottom:1px solid var(--rule);padding:6px}
+.tablescroll{overflow-x:auto}
+
+/* 05 freeway */
+.bb{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;background:var(--card);padding:4px}
+.bbmap{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) var(--hw,18px) repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto);gap:10px;padding:34px 12px 12px;background:#e7dfcc;border:1px solid var(--rule2);transition:grid-template-columns 1.2s ease}
+.bbmap.fw1{--hw:54px}.bbmap.fw2{--hw:104px}
+.bbmap .lbl{position:absolute;font:600 .82rem/1 var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);z-index:1}
+.blk{background:repeating-linear-gradient(90deg,rgba(201,190,164,.4) 0 1px,transparent 1px 24px),#f6f1e4;border:1px solid #c9bea4;padding:6px;display:flex;flex-wrap:wrap;gap:4px;min-height:64px;align-content:flex-start;transition:background .6s,opacity .6s}
+.blk span{font:400 .7rem/1.15 var(--mono);background:var(--card);border:1px solid #bdb196;color:var(--ink);padding:4px 5px;border-radius:1px}
+.blk.slated{outline:2px dashed var(--red);outline-offset:-5px}
+.blk.gone{background:#d8cdb2;border-style:dashed}
+.blk.gone span{visibility:hidden}
+.blk.park{background:#b9cfa6}
+.blk.park span{display:none}
+.blk .tower{display:none;width:30%;height:52px;background:linear-gradient(90deg,#8d9aa3 1px,transparent 1px) 0 0/6px 6px,#5f6b74;border:2px solid #2f3a42;margin:2px}
+.blk.park .tower{display:block}
+.blk.fw{background:#cfc4ab}
+.hast{grid-row:1/-1;grid-column:3;background:#cfc4ab;position:relative;border-left:1px solid #b7aa8c;border-right:1px solid #b7aa8c;display:flex;align-items:center;justify-content:center;transition:background .8s}
+.hast span{writing-mode:vertical-rl;transform:rotate(180deg);font:500 .72rem/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#4b4434;white-space:nowrap}
+.bbmap.fw1 .hast,.bbmap.fw2 .hast{background:#9a9d98}
+.bbmap.fw2 .hast span{color:#fff}
+.bbnote{font:400 1rem/1.55 var(--serif);background:var(--paper);border-left:3px solid var(--red);padding:12px 14px;min-height:5.6em}
+.bbnote b{font:500 .78rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:4px}
+
+/* 06 arrivals */
+.stackbar{display:flex;height:54px;border:1px solid var(--ink);margin:10px 0 6px;overflow:hidden}
+.stackbar div{height:100%;display:flex;align-items:center;justify-content:center;font:500 .76rem/1 var(--mono);color:#fff;overflow:hidden;white-space:nowrap;transition:flex-basis .7s ease}
+.seg-eu{background:#2d5c8f}.seg-as{background:#ad3526}.seg-am{background:#3d6b38}.seg-af{background:#5b4a8a}.seg-ot{background:#6b6f72}
+.board+.stackbar{margin-top:12px}
+#arrRead{margin-top:10px}
+
+/* 06 arrivals board */
+.board{background:#1b232c;color:#f2ead7;padding:12px 12px 8px;border-radius:4px;margin:6px 0 4px;box-shadow:inset 0 0 0 1px #2c3743,0 10px 24px rgba(30,39,49,.18)}
+.bhead{display:flex;justify-content:space-between;gap:10px;font:600 .8rem/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#f3c27f;padding:2px 4px 10px;border-bottom:1px solid #3a4654;margin-bottom:4px}
+.bhead #arrDec{padding:4px 8px;background:linear-gradient(#0f151b 0 49%,#05080b 49% 51%,#161e26 51%);border-radius:3px;color:#f2ead7}
+.brow{display:grid;grid-template-columns:minmax(0,1fr) auto 4.6em;gap:10px;align-items:center;padding:5px 4px;border-bottom:1px solid #26303a}
+.bfrom{font:500 .86rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.bnum,.bpct{font:600 1.1rem/1 var(--mono);padding:7px 8px;border-radius:3px;text-align:right;letter-spacing:.06em;background:linear-gradient(#0f151b 0 49%,#05080b 49% 51%,#161e26 51%);color:#fff7e3}
+.bnum{min-width:7.4em}
+.brow.sub .bfrom{color:#b9c3cc;font-size:.78rem;padding-left:12px}
+.brow.total .bfrom{color:#f3c27f}
+.brow.total{border-bottom:0}
+@media (max-width:520px){.brow{grid-template-columns:minmax(0,1fr) auto auto;gap:6px}.bnum{min-width:0}.bnum,.bpct{font-size:.86rem;padding:6px}.bfrom{font-size:.7rem}}
+
+/* 07 promise cards */
+.curls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.curl{display:grid;padding:0;border:1px solid var(--rule2);background:var(--card);color:var(--ink);text-align:left;cursor:pointer;font:inherit;border-radius:2px}
+.curl:hover{border-color:var(--ink)}
+.curl>span{grid-area:1/1;padding:10px;display:flex;flex-direction:column;gap:6px}
+.curl .crop{display:block;aspect-ratio:16/9;background-image:url(/storyhub/ush9/the-map-moved/assets/come-to-denver.webp);background-repeat:no-repeat;border:1px solid var(--rule)}
+.curl b{font:700 1.2rem/1.1 var(--head)}
+.curl small{font:400 .78rem/1.35 var(--mono);color:var(--soft)}
+.curl .cb{visibility:hidden;background:#24303c;color:#f2ead7;font:400 .95rem/1.45 var(--serif)}
+.curl .cb b{font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#f3c27f}
+.curl[aria-pressed=true] .cf{visibility:hidden}
+.curl[aria-pressed=true] .cb{visibility:visible}
+@media (max-width:860px){.curls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.curls{grid-template-columns:minmax(0,1fr)}}
+
+/* 08 flow */
+.flowfig{margin:10px 0 12px;background:var(--card);border:1px solid var(--rule2);padding:6px}
+.flow .reg{fill:#e6dfcf;stroke:#fff;stroke-width:2;transition:fill .6s}
+.flow .reg.gain{fill:#e48a2c}.flow .reg.loss{fill:#6c8db0}
+.flow .rl{font:600 22px var(--head);fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:#fbf8f1;stroke-width:5px}
+.flow .rn{font:500 20px var(--mono);fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:#fbf8f1;stroke-width:5px}
+.flow .arrow{fill:none;stroke:#1e2731;stroke-opacity:.5;stroke-linecap:round}
+
+/* 09 sunbelt */
+.usmap{position:relative;background:var(--card);border:1px solid var(--rule2);padding:8px}
+.usmap .st{stroke:#fff;stroke-width:.8;fill:#e6dfcf;transition:fill .5s}
+.usmap .st.pick{stroke:var(--ink);stroke-width:1.6;cursor:pointer}
+.usmap .st.wrong{stroke:var(--red);stroke-width:2.4;stroke-dasharray:5 3}
+.usmap .lab{font:600 15px var(--mono);fill:var(--ink);pointer-events:none;text-anchor:middle;paint-order:stroke;stroke:#fbf8f1;stroke-width:4px}
+.usmap .st.pick:focus{outline:none;stroke:var(--blue);stroke-width:3}
+.key:disabled{opacity:.45}
+.g0{fill:#c9d3dc!important}.g1{fill:#f3d7ae!important}.g2{fill:#eba862!important}.g3{fill:#cf6d1d!important}.g4{fill:#8a3b0c!important}
+.u-gain{fill:#e48a2c!important}.u-loss{fill:#6c8db0!important}
+.seatshead{font:500 .78rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:18px 0 0}
+.seats{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;margin:8px 0 0}
+.seats div{background:var(--paper);border:1px solid var(--rule);padding:8px 10px;font:400 .78rem/1.35 var(--mono);color:var(--soft)}
+.seats b{display:block;font:700 1.25rem/1.1 var(--head);color:var(--ink)}
+
+/* questions */
+.qbox{background:#fffdf7;color:var(--ink);padding:clamp(18px,3vw,30px);margin:34px 0 0;border:1px solid var(--rule2);border-left:6px solid var(--red);position:relative;box-shadow:0 12px 28px rgba(30,39,49,.08)}
+.qbox h4{font:500 .8rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.q label{display:block;font:600 1.05rem/1.45 var(--serif);margin-bottom:8px}
+.q textarea{width:100%;font:400 1rem/1.55 var(--serif);padding:12px;border:1px solid var(--rule2);background:var(--card);color:var(--ink);resize:vertical;min-height:7.5em}
+.q small{display:block;font:400 .78rem/1.3 var(--mono);color:var(--soft);margin-top:6px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.term{background:var(--card);border:1px solid var(--rule2);border-top:3px solid var(--ink);padding:14px 16px;font-size:1rem;line-height:1.5}
+.term b{display:block;font:700 1.3rem/1.05 var(--head);margin-bottom:6px}
+.term i{display:block;font:400 .78rem/1.4 var(--mono);font-style:normal;color:var(--soft);margin-top:8px}
+
+footer{padding:60px 0 120px;border-top:2px solid var(--ink);margin-top:40px;font-size:.92rem;color:var(--soft)}
+footer h3{font:500 .82rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+footer li{margin-bottom:4px}
+
+/* cast bar */
+.cast{position:sticky;bottom:0;z-index:20;padding:0 clamp(10px,2.4vw,30px) 10px;pointer-events:none}
+.cast button,.castpanel,.castnow{pointer-events:auto}
+.cast button{box-shadow:0 4px 14px rgba(13,19,27,.25)}
+.castrow{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:16px}
+.cast button{font:500 .82rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--card);color:var(--ink);border:1px solid var(--rule2);padding:9px 12px 8px;cursor:pointer}
+.cast button[aria-expanded=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.castnow{font:400 .8rem/1.2 var(--mono);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%;background:var(--card);border:1px solid var(--rule2);padding:8px 10px;box-shadow:0 4px 14px rgba(13,19,27,.25)}
+.castnow:empty{display:none}
+.castpanel{position:absolute;right:clamp(10px,2.4vw,30px);width:min(640px,calc(100% - 20px));bottom:62px;background:var(--ink);color:var(--paper);padding:16px 18px;font:400 1rem/1.5 var(--serif);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.castpanel b{display:block;font:500 .76rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sun2);margin-bottom:8px}
+
+@media (max-width:860px){
+  .cols,.cols.flip,.mapwrap,.mapwrap.wide,.mapwrap.holcwrap,.tract,.pair{grid-template-columns:minmax(0,1fr)}
+  .trio{grid-template-columns:1fr 1fr}
+  .castnow{display:none}
+  .cast button{padding:8px 9px 7px;font-size:.72rem}
+  .grades{grid-template-columns:1fr 1fr}
+  .cohort{grid-template-columns:1fr 1fr}
+  .bbmap{--hw:12px;gap:5px;padding:30px 6px 6px}
+  .bbmap.fw1{--hw:32px}.bbmap.fw2{--hw:60px}
+  .bbmap .lbl{font-size:.62rem;letter-spacing:.06em}
+  .blk{padding:3px;gap:3px;min-height:54px}
+  .blk span{font-size:.6rem;padding:3px}
+  .blk .tower{height:40px}
+}
+@media (max-width:520px){.trio{grid-template-columns:1fr}.metro .pn{font-size:.82px}.metro .pl{font-size:1.02px}.blk{overflow:hidden}.blk span{overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<a class="skip" href="#boom">Skip to the first track</a>
+<main>
+<header class="hero" id="top" data-title="The Map Moved" data-who="American families after World War II: veterans and their children, Black families in Detroit, new immigrants, Native Americans on reservations, and retirees heading south." data-what="How and why Americans moved between 1945 and 1980, read from census data and the maps people made of it." data-when="1945 to 1980, with a look ahead to today" data-where="The whole United States, with Detroit and its suburbs at the center.">
+ <div class="wrap">
+  <div class="herocopy" id="heroCopy">
+   <div class="kick">U.S. History 9 · Postwar America · Michigan 8.2.1</div>
+   <h1>the map moved<span class="dot">.</span><span class="sub">Where Americans went after World War II, and why · 1945 to 1980</span></h1>
+   <p class="lede">Between 1950 and 1980 the United States gained 75 million people, and almost none of them stayed put. Babies filled new suburbs. Detroit lost a third of its people while the towns past Eight Mile Road doubled and tripled. A freeway ran through a Black neighborhood. A new law opened the country to Asia and Latin America. And the center of the country slid south and west. Every dot on these maps is somebody who moved.</p>
+   <div class="census"><span><b>151.3 million</b>Americans, 1950 census</span><span><b>226.5 million</b>Americans, 1980 census</span><span><b>1.85 → 1.20 million</b>Detroit, 1950 to 1980</span></div>
+   <nav class="toc" aria-label="Tracks in this lesson">
+    <a href="#boom"><b>01</b>The boom</a><a href="#tract"><b>02</b>The tract</a><a href="#line"><b>03</b>The line</a><a href="#metro"><b>04</b>City and suburb</a><a href="#freeway"><b>05</b>The freeway</a><a href="#arrivals"><b>06</b>New arrivals</a><a href="#relocation"><b>07</b>Relocation</a><a href="#return"><b>08</b>The return</a><a href="#sunbelt"><b>09</b>The Sunbelt</a><a href="#close"><b>10</b>Still moving</a>
+   </nav>
+  </div>
+  <p class="fxnote" id="heroFx"></p>
+ </div>
+</header>
+
+<section class="track" id="boom" data-who="American families after World War II, the veterans who came home, and the hospitals, schools and colleges that had to make room for about 76 million babies." data-what="The Baby Boom, nineteen years in which Americans had far more children than in the years before or after." data-when="1946 to 1964" data-where="Every state, and above all the new suburbs.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 01</span><span>The United States</span><span>1946 to 1964</span><span>Births</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The boom<span class="dot">.</span></h2>
+    <p>In 1945, the last year of the war, about 2.86 million babies were born in the United States. In 1946, with millions of soldiers home, the number jumped to 3.41 million, an increase of more than half a million in one year. It never fell back. From 1954 through 1964, more than four million Americans were born every single year. The peak came in 1957, with about 4.3 million births.</p>
+    <p>Couples who had waited through the Depression and the war married and started families at the same time. Jobs were plentiful, the GI Bill paid for veterans' college and home loans, and many people married younger than their parents had. Demographers later called the births from 1946 through 1964 the Baby Boom: about 76 million children in nineteen years.</p>
+    <p>A boom like that does not stay in the maternity ward. It moves through a country one birthday at a time. The babies of 1946 needed kindergarten classrooms in 1951, high school seats in the early 1960s and college places by 1964. Their parents needed bigger houses, and many of those houses were built in the new suburbs.</p>
+   </div>
+   <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/nursery-1958.webp" width="1600" height="1060" alt="Two nurses in white caps tend rows of newborn babies in small metal-framed bassinets in a long hospital nursery." loading="lazy"><figcaption><b>Plate 1</b>Nurses with newborns at Columbia Hospital for Women, Washington, D.C., November 1958.<small>Photograph by Marion S. Trikosko, U.S. News &amp; World Report Collection, Library of Congress.</small></figcaption></figure>
+  </div>
+  <div class="desk births" id="births">
+   <p class="lab">Instrument · Follow a class through the boom</p>
+   <p class="how">Each bar is one year of births. Move the slider to a birth year and follow that class forward in time.</p>
+   <div class="yearrow"><input type="range" id="bYear" min="1940" max="1975" step="1" value="1946" aria-label="Birth year" data-desk-skip><output id="bOut" for="bYear">1946</output></div>
+   <svg id="bChart" viewBox="0 0 720 260" role="img" aria-label="Bar chart of United States births each year from 1940 to 1975. Births rise from 2.6 million in 1940 to a peak of 4.3 million in 1957 and fall to 3.2 million by 1975."></svg>
+   <div class="readout" id="bRead" aria-live="polite"></div>
+   <div class="cohort" id="bCohort"></div>
+   <p class="legend"><span><i style="background:var(--blue)"></i>Baby Boom years, 1946 to 1964</span><span><i style="background:#9fb3c8"></i>Other years</span><span>Source: National Center for Health Statistics</span></p>
+  </div>
+  <div class="qbox"><h4>Track 01 report</h4>
+   <div class="q"><label for="q-boom-1">Pick a birth year from the chart and follow that class through school. Explain why the jump in births after 1946 became a problem for school districts in the 1950s and for colleges in the 1960s. Use two numbers from the chart.</label><textarea id="q-boom-1" rows="5" data-q="Pick a birth year from the chart and follow that class through school. Explain why the jump in births after 1946 became a problem for school districts in the 1950s and for colleges in the 1960s. Use two numbers from the chart."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="tract" data-who="William Levitt and his builders, young veteran families, the Federal Housing Administration and the Veterans Administration, and the families the leases shut out, including William and Daisy Myers." data-what="Levittown, the mass-produced suburb, and the federal loans that made suburbs affordable for white families." data-when="1947 to 1957" data-where="Levittown, New York, on Long Island, and Levittown, Pennsylvania, near Philadelphia.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 02</span><span>Long Island and Bucks County</span><span>1947 to 1957</span><span>Suburbs</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The tract<span class="dot">.</span></h2>
+    <p>Veterans came home to a housing shortage. Many young families lived with parents or in rented rooms. Washington changed that with loans, not houses. The Federal Housing Administration, created in 1934, insured mortgages so banks would lend for thirty years with small down payments. The GI Bill of 1944 let the Veterans Administration guarantee home loans for veterans. For many families, a monthly payment on a new house now cost less than rent in the city.</p>
+    <p>William Levitt and his family's company built for that market. On Long Island potato fields, Levitt and Sons put up 17,447 houses between 1947 and 1951 and called the place Levittown. Crews moved from lot to lot, each doing one job, so the houses went up like cars on an assembly line in reverse. A second Levittown in Pennsylvania grew to more than 17,000 homes in the 1950s.</p>
+    <p>The early Levittown leases said the house could not be used or occupied "by any person other than members of the Caucasian race." In 1948 the Supreme Court ruled in <i>Shelley v. Kraemer</i>, decided together with a Detroit case, <i>McGhee v. Sipes</i>, that courts could not enforce such promises. Builders and lenders kept selling to white buyers anyway.</p>
+    <p>In August 1957 William and Daisy Myers, a Black couple, bought a house in the Dogwood Hollow section of Levittown, Pennsylvania. Hundreds of people gathered outside. They threw stones through the picture window and burned three crosses on the lawn. Governor George Leader sent the State Police. By August 26 the crowds were gone, and the Myers family moved in.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/levittown-1958.webp" width="1600" height="1277" alt="A two-story house with a lawn, young trees and a car in the driveway on a wide, quiet suburban street in Levittown, New York." loading="lazy"><figcaption><b>Plate 2</b>A Levittown house on Regent Lane, Levittown, New York, August 28, 1958.<small>Gottscho-Schleisner Collection, Library of Congress.</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/myers-1957.webp" width="1600" height="958" alt="William and Daisy Myers sit in a crowded living room with white neighbors, laughing and holding cups." loading="lazy"><figcaption><b>Plate 3</b>William and Daisy Myers, the first Black residents of Levittown, Pennsylvania, with neighbors who welcomed them, 1957.<small>Photograph by Charlotte Brooks for LOOK magazine, Library of Congress.</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="tractDesk">
+   <p class="lab">Instrument · Build a tract</p>
+   <p class="how">Choose a model and a paint color, then build. Every house in the tract is the same house, so change the paint and watch all of them change. When the tract is finished, read the lease.</p>
+   <div class="tract" id="tractStage">
+    <div class="model">
+     <h4>The model house</h4>
+     <p>Lot 1, Levittown, N.Y.</p>
+     <div class="houseart" id="houseArt" aria-hidden="true"><i class="roof"></i><i class="chim"></i><i class="body"></i><i class="win w1"></i><i class="win w2"></i><i class="door"></i></div>
+     <div class="radios" role="radiogroup" aria-label="Model"><label><input type="radio" name="tModel" value="cape" checked data-desk-skip>Cape Cod, 1947</label><label><input type="radio" name="tModel" value="ranch" data-desk-skip>Ranch, 1949</label></div>
+     <div class="radios" role="radiogroup" aria-label="Paint"><label><input type="radio" name="tPaint" value="#7fa37a" checked data-desk-skip><i class="sw" style="background:#7fa37a"></i>Green</label><label><input type="radio" name="tPaint" value="#e9e4d4" data-desk-skip><i class="sw" style="background:#e9e4d4"></i>White</label><label><input type="radio" name="tPaint" value="#e6c76a" data-desk-skip><i class="sw" style="background:#e6c76a"></i>Yellow</label><label><input type="radio" name="tPaint" value="#8fb0cf" data-desk-skip><i class="sw" style="background:#8fb0cf"></i>Blue</label></div>
+     <div class="yearrow"><input type="range" id="tBuild" min="0" max="100" step="1" value="12" aria-label="How much of the tract is built" data-desk-skip></div>
+     <div class="counter" id="tCount" aria-live="polite">2,094<small>houses built of 17,447</small></div>
+     <div class="keys" style="margin:12px 0 0"><button type="button" class="key" id="tLease" aria-pressed="false" data-desk-skip>Read the lease</button></div>
+    </div>
+    <div class="field" id="tField" role="img" aria-label="A field of identical houses that fills up as the tract is built."><span class="fl">The tract · each drawn house stands for about 150 real ones</span><div class="lots" id="tLots"></div><div class="lease" id="tLeaseText" hidden><b>From the early Levittown lease</b>"The tenant agrees not to permit the premises to be used or occupied by any person other than members of the Caucasian race."</div></div>
+   </div>
+   <p class="fxnote" id="tractFx"></p>
+  </div>
+  <div class="qbox"><h4>Track 02 report</h4>
+   <div class="q"><label for="q-tract-1">Explain how the federal government helped create the suburbs, and who was left out. Use the Levittown lease and the Myers family's move in 1957 in your answer.</label><textarea id="q-tract-1" rows="5" data-q="Explain how the federal government helped create the suburbs, and who was left out. Use the Levittown lease and the Myers family's move in 1957 in your answer."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="line" data-who="Appraisers for the federal Home Owners' Loan Corporation, the Federal Housing Administration, the developer of a white subdivision, the Black families of Detroit's Eight Mile and Wyoming neighborhood, Rev. Horace White, and the families who moved into the Sojourner Truth Homes." data-what="Redlining in Detroit, a concrete wall built so a white subdivision could get federal loans, and a fight over federal housing for Black war workers." data-when="1939 to 1942" data-where="Detroit, from Eight Mile Road and Wyoming Avenue on the northwest side to the Sojourner Truth Homes on the northeast side.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 03</span><span>Detroit</span><span>1939 to 1942</span><span>Redlining</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The line<span class="dot">.</span></h2>
+    <p>In 1939 the Home Owners' Loan Corporation, a federal agency, finished a map of Greater Detroit. Appraisers graded every neighborhood from A, colored green, to D, colored red and labeled "hazardous." Neighborhoods where Black families lived were marked hazardous for loans, whatever the houses were like. Banks and the Federal Housing Administration used ratings like these to decide who could borrow. Drawing those red lines became known as redlining.</p>
+    <p>The FHA's own 1936 underwriting manual told appraisers that barriers could protect property values from "adverse influences" and "inharmonious racial groups." In 1941 a developer near Eight Mile Road and Wyoming Avenue wanted federal financing for a new white subdivision next to an existing Black neighborhood. The answer was a wall: six feet tall, a foot thick, running south from Eight Mile Road for about half a mile. John Vachon photographed it that August for the federal government. Rev. Horace White, the first Black member of the Detroit Housing Commission, led protests against it.</p>
+    <p>Six months later the fight moved to the federal Sojourner Truth Homes on the northeast side, built for Black defense workers. White neighbors put up a sign across the street, and when the first Black families tried to move in, a riot broke out. The families moved in later that spring under the guard of police and Michigan's home guard. The wall on Birwood Street still stands.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/birwood-children-1941.webp" width="1600" height="1188" alt="Four Black children stand in tall grass in front of a long, plain concrete wall taller than they are." loading="lazy"><figcaption><b>Plate 4</b>"Negro children standing in front of half mile concrete wall, Detroit, Michigan." August 1941.<small>Photograph by John Vachon, Farm Security Administration, Library of Congress.</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/sojourner-sign-1942.webp" width="1600" height="1230" alt="A large hand-lettered sign flanked by two American flags reads We want white tenants in our white community." loading="lazy"><figcaption><b>Plate 5</b>A sign "directly opposite the housing project" at the Sojourner Truth Homes, Detroit, February 1942.<small>Photograph by Arthur S. Siegel, Office of War Information, Library of Congress.</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="holcDesk">
+   <p class="lab">Instrument · Read the 1939 security map</p>
+   <p class="how">Choose a grade to read what it meant. Then use the magnifier to look closely at where the red and yellow areas sit compared with downtown and the river.</p>
+   <div class="mapwrap holcwrap">
+    <div>
+     <div class="grades keys" id="holcGrades">
+      <button type="button" class="grade a" data-g="a" aria-pressed="false">A · "Best"</button><button type="button" class="grade b" data-g="b" aria-pressed="false">B · "Still desirable"</button><button type="button" class="grade c" data-g="c" aria-pressed="false">C · "Definitely declining"</button><button type="button" class="grade d" data-g="d" aria-pressed="false">D · "Hazardous"</button>
+     </div>
+     <div class="readout" id="holcRead" aria-live="polite">Choose a grade.</div>
+     <p class="legend"><span><i style="background:var(--hA)"></i>A</span><span><i style="background:var(--hB)"></i>B</span><span><i style="background:var(--hC)"></i>C</span><span><i style="background:var(--hD)"></i>D</span><span>Greater Detroit, Michigan, Security Map, Home Owners' Loan Corporation, 1939. National Archives.</span></p>
+     <p class="fxnote" id="holcFx"></p>
+    </div>
+    <div class="holcview" id="holcView"><button type="button" class="key zt" id="holcZoom" aria-pressed="false">Magnify</button><img src="/storyhub/ush9/the-map-moved/assets/holc-detroit-1939.webp" width="1700" height="1996" alt="The 1939 Home Owners' Loan Corporation residential security map of Greater Detroit. Large red areas cover the old neighborhoods around downtown and along the river, yellow areas ring them, and green and blue areas sit mostly at the edges of the city." loading="lazy"></div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Track 03 report</h4>
+   <div class="q"><label for="q-line-1">The security map, the Birwood wall and the Sojourner Truth sign were made by different people for different reasons. Explain how, together, they shaped where Black families in Detroit could live after World War II.</label><textarea id="q-line-1" rows="5" data-q="The security map, the Birwood wall and the Sojourner Truth sign were made by different people for different reasons. Explain how, together, they shaped where Black families in Detroit could live after World War II."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="metro" data-who="Detroit families, white and Black, the developers and auto companies that built past the city line, and the six places on this map: Detroit, Dearborn, Livonia, Southfield, Warren and Sterling Heights." data-what="Suburbanization in metro Detroit: the city lost people while the towns past Eight Mile Road filled up." data-when="1950 to 1980" data-where="Detroit and its suburbs in Wayne, Oakland and Macomb counties, Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 04</span><span>Metro Detroit</span><span>1950 to 1980</span><span>City and suburb</span></div>
+  <div class="cols flip">
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/freeways-2020.webp" width="1800" height="1200" alt="An aerial view of three Detroit freeways meeting in a tangle of ramps and overpasses beside the city of Hamtramck." loading="lazy"><figcaption><b>Plate 6</b>Freeway interchange at the edge of Hamtramck, Detroit, 2020. Freeways built in the 1950s and 1960s carried commuters from the suburbs into the city and back out.<small>Photograph by Carol M. Highsmith, Library of Congress.</small></figcaption></figure>
+   </div>
+   <div class="prose">
+    <h2>City and suburb<span class="dot">.</span></h2>
+    <p>In 1950 Detroit counted 1,849,568 people. It was the fifth-largest city in the United States, and the factories that had built tanks and bombers in the war were building cars again. That census was the city's peak. By 1980 Detroit had 1,203,368 people. It lost about a third of its population in thirty years.</p>
+    <p>Most of those people did not leave Michigan. They moved a few miles, across Eight Mile Road into Oakland and Macomb counties or west into Wayne County's townships. Factories, stores and offices moved with them. Northland Center, one of the country's first big suburban shopping malls, opened in Southfield in 1954. General Motors opened its Technical Center in Warren in 1956. New freeways carried commuters into the city in the morning and back out at night.</p>
+    <p>The move was not open to everyone. Federal loans, restrictive covenants and real estate agents kept most new suburbs white, and Black families who moved in could face the kind of mob that met the Myers family in Pennsylvania. Detroit's population was 16 percent Black in 1950 and about 44 percent Black in 1970. By 1980 a majority of Detroiters were Black, and much of the city's tax base had moved to the suburbs.</p>
+    <div class="stat"><div class="dn"><b>−34.9%</b>Detroit, 1950 to 1980</div><div class="up"><b>+645%</b>Sterling Heights, 1960 to 1980</div><div><b>16% → 44%</b>Detroit's Black population, 1950 to 1970</div></div>
+   </div>
+  </div>
+  <div class="desk" id="metroDesk">
+   <p class="lab">Instrument · Color the census map</p>
+   <p class="how">Use the table to find how each place changed from 1960 to 1980. Tap a place on the map (or Tab to it and press Enter) until its color matches: shrank, grew, or more than doubled. Then check your map, and pick a census year to see each place's population.</p>
+   <div class="mapwrap">
+    <figure class="metro" id="metroFig">
+     <svg id="metroMap" viewBox="-24 -13 34 27" role="group" aria-label="Simplified map of Detroit and five suburbs. Each place is a button you can color.">
+      <rect x="-24" y="-13" width="34" height="27" class="cty"/>
+      <path class="river" d="M10,-2.2 L8.4,1.4 L6,4.6 L2.2,7.2 L0,8 L-3,9.4 L-6,11.6 L-7.4,14 L10,14 Z"/>
+      <path class="road" d="M0,8 V-13 M-24,6 H-11 M1,-13 V0 M-24,-6 H10" fill="none"/>
+      <path class="eight" d="M-24,0 H8.6"/>
+      <text class="cl" x="-23.4" y="-0.45">EIGHT MILE ROAD</text>
+      <text class="cl" x="-23.4" y="-12.2">OAKLAND COUNTY</text>
+      <text class="cl" x="1.4" y="-12.2">MACOMB COUNTY</text>
+      <text class="cl" x="-23.4" y="13.4">WAYNE COUNTY</text>
+      <text class="cl" x="3.6" y="11.6">DETROIT RIVER</text><text class="cl" x="5.6" y="12.8">CANADA</text>
+      <g id="metroPlaces">
+       <path class="place c-none" data-p="det" tabindex="0" role="button" aria-label="Detroit. Not colored yet." d="M-11,0 H7 V3 L6,4.6 L2.2,7.2 L0,8 L-3,9.4 L-6,11.6 L-8,11 V6 H-11 Z"/>
+       <path class="place c-none" data-p="dbn" tabindex="0" role="button" aria-label="Dearborn. Not colored yet." d="M-14,6 H-8 V11 L-9.4,11.6 H-14 Z"/>
+       <path class="place c-none" data-p="liv" tabindex="0" role="button" aria-label="Livonia. Not colored yet." d="M-21,0 H-15 V6 H-21 Z"/>
+       <path class="place c-none" data-p="sfd" tabindex="0" role="button" aria-label="Southfield. Not colored yet." d="M-13,-5 H-8 V0 H-13 Z"/>
+       <path class="place c-none" data-p="war" tabindex="0" role="button" aria-label="Warren. Not colored yet." d="M1,-6 H7 V0 H1 Z"/>
+       <path class="place c-none" data-p="stg" tabindex="0" role="button" aria-label="Sterling Heights. Not colored yet." d="M1,-11.6 H7 V-6 H1 Z"/>
+      </g>
+      <g id="metroLabels">
+       <text class="pl" x="-4.6" y="3.6">Detroit</text><text class="pn" data-n="det" x="-4.6" y="4.6"></text>
+       <text class="pl" x="-13.5" y="8.4">Dearborn</text><text class="pn" data-n="dbn" x="-13.5" y="9.4"></text>
+       <text class="pl" x="-20.5" y="2.6">Livonia</text><text class="pn" data-n="liv" x="-20.5" y="3.6"></text>
+       <text class="pl" x="-12.6" y="-2.6">Southfield</text><text class="pn" data-n="sfd" x="-12.6" y="-1.6"></text>
+       <text class="pl" x="1.5" y="-3.2">Warren</text><text class="pn" data-n="war" x="1.5" y="-2.2"></text>
+       <text class="pl" x="1.3" y="-8.9">Sterling Hts.</text><text class="pn" data-n="stg" x="1.3" y="-7.9"></text>
+      </g>
+     </svg>
+     <figcaption class="legend"><span><i class="c-shrank"></i>Shrank</span><span><i class="c-grew"></i>Grew</span><span><i class="c-doubled"></i>More than doubled</span><span>Simplified and approximate, not a survey map.</span></figcaption>
+    </figure>
+    <div>
+     <div class="tablescroll"><table class="data" id="metroTable">
+      <thead><tr><th scope="col">Place</th><th scope="col">1950</th><th scope="col">1960</th><th scope="col">1970</th><th scope="col">1980</th></tr></thead>
+      <tbody>
+       <tr><th scope="row">Detroit</th><td>1,849,568</td><td>1,670,144</td><td>1,511,482</td><td>1,203,368</td></tr>
+       <tr><th scope="row">Dearborn</th><td>94,994</td><td>112,007</td><td>104,199</td><td>90,660</td></tr>
+       <tr><th scope="row">Livonia</th><td>17,634</td><td>66,702</td><td>110,109</td><td>104,814</td></tr>
+       <tr><th scope="row">Southfield</th><td>—</td><td>31,531</td><td>69,298</td><td>75,608</td></tr>
+       <tr><th scope="row">Warren</th><td>42,653</td><td>89,246</td><td>179,260</td><td>161,134</td></tr>
+       <tr><th scope="row">Sterling Heights</th><td>6,509</td><td>14,622</td><td>61,365</td><td>108,999</td></tr>
+      </tbody>
+     </table></div>
+     <p class="legend"><span>U.S. Census counts. Some of these places became cities only in the 1950s and 1960s, so their earliest counts are for the townships they grew from. Southfield has no 1950 count.</span></p>
+     <div class="keys" id="metroYears" role="group" aria-label="Census year shown on the map" style="margin-top:14px"><button type="button" class="key" data-y="0" aria-pressed="false">1950</button><button type="button" class="key" data-y="1" aria-pressed="true">1960</button><button type="button" class="key" data-y="2" aria-pressed="false">1970</button><button type="button" class="key" data-y="3" aria-pressed="false">1980</button></div>
+     <div class="keys"><button type="button" class="key" id="metroCheck">Check my map</button><button type="button" class="key" id="metroRaise" aria-pressed="false" hidden>Raise the map</button></div>
+     <div class="readout" id="metroRead" aria-live="polite">Six places, one color each. Start with Detroit.</div>
+    </div>
+   </div>
+   <p class="fxnote" id="metroFx"></p>
+  </div>
+  <div class="qbox"><h4>Track 04 report</h4>
+   <div class="q"><label for="q-metro-1">Detroit lost 466,776 people between 1960 and 1980, while Sterling Heights grew from 14,622 to 108,999. Give two reasons from this lesson for that shift, and explain why the move to the suburbs was easier for white families than for Black families.</label><textarea id="q-metro-1" rows="5" data-q="Detroit lost 466,776 people between 1960 and 1980, while Sterling Heights grew from 14,622 to 108,999. Give two reasons from this lesson for that shift, and explain why the move to the suburbs was easier for white families than for Black families."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="freeway" data-who="The families, churches and Black-owned businesses of Black Bottom and Paradise Valley, Mayor Edward Jeffries, Detroit city planners, the architect Ludwig Mies van der Rohe, and the highway builders." data-what="Urban renewal and freeway building that cleared Detroit's oldest Black neighborhood." data-when="1946 to 1964" data-where="Black Bottom and Paradise Valley, on Detroit's near east side, along Hastings Street between downtown and the Detroit River.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 05</span><span>Detroit's near east side</span><span>1946 to 1964</span><span>Urban renewal</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The freeway<span class="dot">.</span></h2>
+    <p>Black Bottom sat just east of downtown Detroit, between Gratiot Avenue, Brush Street, the Grand Trunk railroad tracks and the Detroit River. Hastings Street ran north and south through it into Paradise Valley, the business and entertainment district next door. Because redlining and covenants shut Black families out of most of the city, tens of thousands of people lived there, crowded into old houses owned by landlords who often lived elsewhere. By the 1940s the area also held more than 300 Black-owned businesses: barbershops, churches, groceries, hotels, funeral homes and the jazz clubs that made Hastings Street famous.</p>
+    <p>City planners called the neighborhood a slum. In April 1946 Mayor Edward Jeffries asked for the power to clear it. Federal housing laws in 1949 and 1954 paid cities to buy and demolish "blighted" land, a program called urban renewal. Families got thirty days' notice. Many moved to the Brewster-Douglass public housing projects or to other crowded neighborhoods. By 1954 Black Bottom was gone.</p>
+    <p>On the cleared land the city built Lafayette Park, apartment towers and townhouses designed by the architect Ludwig Mies van der Rohe. The people who moved in were mostly white. Then came the freeways. The Interstate Highway Act of 1956 promised 41,000 miles of highway, with the federal government paying 90 percent. In Detroit the Chrysler Freeway was laid over Hastings Street. By 1964 the freeway ran where Paradise Valley had been.</p>
+   </div>
+   <div class="stack">
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/business-district-1942.webp" width="1600" height="1671" alt="A street of old two-story brick and frame storefronts with signs, one reading Drugs, and 1940s cars parked along the curb under overhead wires." loading="lazy"><figcaption><b>Plate 7</b>"Typical Negro business district," Detroit, 1942. The photographer did not record the street.<small>Photograph by Arthur S. Siegel, Farm Security Administration, Library of Congress.</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/lafayette-park-1958.webp" width="1600" height="2060" alt="A tall glass and steel apartment tower rises behind tall trees, with a concrete walkway crossing a lawn toward its glass-walled entrance." loading="lazy"><figcaption><b>Plate 8</b>The Pavilion apartments at Lafayette Park, built on cleared Black Bottom land, 1958.<small>Photograph by Balthazar Korab, Library of Congress.</small></figcaption></figure>
+   </div>
+  </div>
+  <div class="desk" id="bbDesk">
+   <p class="lab">Instrument · Watch the corridor change</p>
+   <p class="how">This diagram shows Hastings Street and the blocks on each side. Step through the years to see what urban renewal and the freeway did to them.</p>
+   <div class="keys" id="bbYears" role="group" aria-label="Year"><button type="button" class="key" data-s="0" aria-pressed="true">1945</button><button type="button" class="key" data-s="1" aria-pressed="false">1946</button><button type="button" class="key" data-s="2" aria-pressed="false">1949</button><button type="button" class="key" data-s="3" aria-pressed="false">1954</button><button type="button" class="key" data-s="4" aria-pressed="false">1959</button><button type="button" class="key" data-s="5" aria-pressed="false">1964</button></div>
+   <div class="bb" id="bbStage">
+    <div class="bbmap" id="bbMap" role="img" aria-label="Diagram of Hastings Street with six blocks on each side.">
+     <span class="lbl" style="left:12px;top:10px">West of Hastings</span><span class="lbl" style="right:12px;top:10px">East of Hastings</span>
+     <div class="hast" id="bbHast"><span>Hastings Street</span></div>
+    </div>
+    <div class="bbnote" id="bbNote" aria-live="polite"></div>
+   </div>
+   <p class="legend"><span>Blocks and businesses are representative, not a survey of real addresses.</span></p>
+   <p class="fxnote" id="bbFx"></p>
+  </div>
+  <div class="qbox"><h4>Track 05 report</h4>
+   <div class="q"><label for="q-freeway-1">City leaders said clearing Black Bottom and building the Chrysler Freeway would help Detroit. Using what happened between 1946 and 1964, explain who gained from these projects and who lost, and give one detail about the families who were moved out.</label><textarea id="q-freeway-1" rows="5" data-q="City leaders said clearing Black Bottom and building the Chrysler Freeway would help Detroit. Using what happened between 1946 and 1964, explain who gained from these projects and who lost, and give one detail about the families who were moved out."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="arrivals" data-who="President Lyndon Johnson, the members of Congress who wrote the Immigration and Nationality Act, and the immigrants from Asia, Latin America, Africa and the Middle East who came after it, including the Arab American families of Dearborn." data-what="The Immigration and Nationality Act of 1965, which ended quotas based on national origin, and the new immigration that followed." data-when="Signed October 3, 1965; its effects grew through the 1970s and 1980s" data-where="Signed at the foot of the Statue of Liberty, New York; felt across the country, including in Dearborn, Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 06</span><span>Liberty Island and Dearborn</span><span>1965 to 1989</span><span>Immigration</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>New arrivals<span class="dot">.</span></h2>
+    <p>Since the 1920s, American immigration law had set quotas by national origin. Countries in northern and western Europe got most of the places. Southern and eastern Europe got few, and immigration from most of Asia was nearly shut off. On October 3, 1965, President Lyndon Johnson signed a new law at the foot of the Statue of Liberty that ended the national origins system.</p>
+    <blockquote>"This bill that we will sign today is not a revolutionary bill. It does not affect the lives of millions."<cite>Lyndon B. Johnson, Liberty Island, October 3, 1965</cite></blockquote>
+    <p>Johnson called the old quotas "un-American in the highest sense." The Immigration and Nationality Act gave visas by skills and by family ties to people already living in the United States. Its supporters expected most new immigrants to keep coming from Europe. They were wrong. Family ties let each new arrival sponsor relatives, and immigrants from Asia and Latin America used them. Total immigration rose every decade after 1965, and by the 1970s more immigrants came from Asia than from Europe.</p>
+    <p>In Michigan the change showed in Dearborn. Lebanese immigrants, many of them Muslim, had settled in Dearborn's Southend in the 1920s to work at Ford's Rouge plant. After 1965 they were joined by Yemenis, by Palestinians after the 1967 war, by Lebanese families escaping the civil war that began in 1975, and later by Iraqis. In a 2023 Census survey, about 55 percent of Dearborn residents said they had Middle Eastern or North African ancestry.</p>
+   </div>
+   <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/liberty-island-1965.webp" width="1100" height="1670" alt="President Johnson signs a bill at a small table outdoors, with officials standing around him and the base of the Statue of Liberty rising behind them." loading="lazy"><figcaption><b>Plate 9</b>President Johnson signs the Immigration and Nationality Act on Liberty Island, October 3, 1965.<small>White House Photo Office, LBJ Library, National Archives.</small></figcaption></figure>
+  </div>
+  <div class="desk" id="arrDesk">
+   <p class="lab">Instrument · The arrivals board</p>
+   <p class="how">Pick a decade. The board shows how many immigrants became permanent residents that decade and where they came from.</p>
+   <div class="keys" id="arrKeys" role="group" aria-label="Decade"><button type="button" class="key" data-d="0" aria-pressed="true">1950s</button><button type="button" class="key" data-d="1" aria-pressed="false">1960s</button><button type="button" class="key" data-d="2" aria-pressed="false">1970s</button><button type="button" class="key" data-d="3" aria-pressed="false">1980s</button></div>
+   <div class="board" id="arrBoard">
+    <div class="bhead"><span>Arrivals</span><span id="arrDec">1950 to 1959</span></div>
+    <div class="brow" data-r="eu"><span class="bfrom">Europe</span><span class="bnum"></span><span class="bpct"></span></div>
+    <div class="brow" data-r="as"><span class="bfrom">Asia</span><span class="bnum"></span><span class="bpct"></span></div>
+    <div class="brow" data-r="am"><span class="bfrom">The Americas</span><span class="bnum"></span><span class="bpct"></span></div>
+    <div class="brow sub" data-r="mx"><span class="bfrom">· of them Mexico</span><span class="bnum"></span><span class="bpct"></span></div>
+    <div class="brow" data-r="af"><span class="bfrom">Africa</span><span class="bnum"></span><span class="bpct"></span></div>
+    <div class="brow" data-r="ot"><span class="bfrom">Oceania, other</span><span class="bnum"></span><span class="bpct"></span></div>
+    <div class="brow total" data-r="all"><span class="bfrom">Total</span><span class="bnum"></span><span class="bpct"></span></div>
+   </div>
+   <div class="stackbar" id="arrBar" aria-hidden="true"><div class="seg-eu"></div><div class="seg-as"></div><div class="seg-am"></div><div class="seg-af"></div><div class="seg-ot"></div></div>
+   <p class="legend"><span><i class="seg-eu"></i>Europe</span><span><i class="seg-as"></i>Asia</span><span><i class="seg-am"></i>The Americas</span><span><i class="seg-af"></i>Africa</span><span><i class="seg-ot"></i>Oceania, other</span><span>Persons obtaining lawful permanent resident status. Department of Homeland Security, Yearbook of Immigration Statistics 2019, Table 2.</span></p>
+   <div class="readout" id="arrRead" aria-live="polite"></div>
+   <p class="fxnote" id="arrFx"></p>
+  </div>
+  <div class="qbox"><h4>Track 06 report</h4>
+   <div class="q"><label for="q-arrivals-1">President Johnson said the 1965 law would not "affect the lives of millions." Use two numbers from the arrivals board, one from the 1950s and one from the 1980s, to explain whether he was right. Then explain how the law's family rule changed who came.</label><textarea id="q-arrivals-1" rows="5" data-q="President Johnson said the 1965 law would not affect the lives of millions. Use two numbers from the arrivals board, one from the 1950s and one from the 1980s, to explain whether he was right. Then explain how the law's family rule changed who came."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="relocation" data-who="Native American families from reservations in the West and Southwest, the Bureau of Indian Affairs and its relocation officers, and Congress, which voted for termination in 1953." data-what="The Bureau of Indian Affairs relocation program, which paid Native Americans to move from reservations to cities, and the termination policy that came with it." data-when="1951 to the 1960s" data-where="From reservations to relocation offices in Denver, Salt Lake City, Los Angeles, Chicago, Cleveland, Dallas, Minneapolis, St. Louis, San Francisco, Seattle and other cities.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 07</span><span>Reservations to cities</span><span>1951 to the 1960s</span><span>Relocation</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Relocation<span class="dot">.</span></h2>
+    <p>The government also tried to move one group of Americans on purpose. In 1951 the Bureau of Indian Affairs set up a Branch of Placement and Relocation. Its officers urged Native Americans living on reservations, where jobs were scarce, to move to cities. The bureau paid for the trip and offered help finding a job and a place to live. The first relocation offices opened in Denver, Salt Lake City and Los Angeles. Chicago, Cleveland, Dallas, Minneapolis, St. Louis, San Francisco, Seattle and other cities followed.</p>
+    <p>Relocation went together with a policy called termination. In 1953 Congress declared that it wanted to end the federal government's special relationship with tribes as soon as possible: no more reservations, no more treaty services, Native Americans treated like any other citizens. Moving people off reservations fit that goal.</p>
+    <p>The program grew fast. The bureau placed more than 2,600 people in fiscal year 1953, more than 3,400 in 1955 and more than 6,900 in 1957. In 1956 Congress added job training with Public Law 959. But the bureau paid for the trip one way only, and the National Archives' own summary of the records says relocatees faced "unemployment, low-end jobs, discrimination, homesickness." When relocation began, nearly 8 percent of Native Americans lived in cities. Relocation helped make Native America an urban population as well as a reservation one.</p>
+   </div>
+   <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/come-to-denver.webp" width="1100" height="1380" alt="A Bureau of Indian Affairs flyer headed Come to Denver, The chance of your lifetime, with photos of a work truck, a Native American family, a student at a drafting table and snowy mountains, and lists of jobs, homes, training and Colorado attractions." loading="lazy"><figcaption><b>Plate 10</b>"Come to Denver: The chance of your lifetime!" A Bureau of Indian Affairs relocation flyer, 1950s.<small>Records of the Bureau of Indian Affairs, National Archives.</small></figcaption></figure>
+  </div>
+  <div class="desk" id="relDesk">
+   <p class="lab">Instrument · Promise and record</p>
+   <p class="how">Each card shows one promise from the flyer. Turn it over to read what the government's own records show.</p>
+   <div class="curls" id="relCards">
+    <button type="button" class="curl" aria-pressed="false"><span class="cf"><span class="crop" style="background-size:250%;background-position:83% 23%"></span><b>Good jobs</b><small>Retail trade, manufacturing, government, construction</small></span><span class="cb"><b>The record</b>Placements grew from about 2,600 in 1953 to about 6,900 in 1957. The National Archives sums up what many relocatees found: "unemployment, low-end jobs, discrimination, homesickness."</span></button>
+    <button type="button" class="curl" aria-pressed="false"><span class="cf"><span class="crop" style="background-size:270%;background-position:17% 46%"></span><b>Happy homes</b><small>Beautiful houses, many churches, exciting community life</small></span><span class="cb"><b>The record</b>The bureau paid for the trip one way only. A family that found no steady job in the city had to find its own way home.</span></button>
+    <button type="button" class="curl" aria-pressed="false"><span class="cf"><span class="crop" style="background-size:250%;background-position:83% 70%"></span><b>Training</b><small>Vocational training and adult education</small></span><span class="cb"><b>The record</b>Training was added only in 1956, by Public Law 959, five years after the relocation office opened and after thousands of people had already moved.</span></button>
+    <button type="button" class="curl" aria-pressed="false"><span class="cf"><span class="crop" style="background-size:278%;background-position:17% 92%"></span><b>Beautiful Colorado</b><small>Mountains, sunshine, mild winters</small></span><span class="cb"><b>The record</b>Relocation came with termination, the 1953 policy that aimed to end reservations and treaty services. Moving to the city could mean moving away from a tribal homeland the government planned to close.</span></button>
+   </div>
+   <p class="fxnote" id="relFx"></p>
+  </div>
+  <div class="qbox"><h4>Track 07 report</h4>
+   <div class="q"><label for="q-relocation-1">Compare one promise on the "Come to Denver" flyer with what the records show. Then explain how the relocation program and the 1953 termination policy worked together.</label><textarea id="q-relocation-1" rows="5" data-q="Compare one promise on the Come to Denver flyer with what the records show. Then explain how the relocation program and the 1953 termination policy worked together."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="return" data-who="Black Americans who had left the South in the Great Migration, their children and grandchildren, and the cities they left and moved to, including Detroit and Atlanta." data-what="The reversal of the Great Migration: after 1970 more Black Americans moved to the South than left it." data-when="1965 to 2000" data-where="The four census regions of the United States: the Northeast, the Midwest, the South and the West.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 08</span><span>North, South, West</span><span>1965 to 2000</span><span>The return</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The return<span class="dot">.</span></h2>
+    <p>From about 1910 to 1970, some six million Black Southerners left the South in the Great Migration. They went to Chicago, New York, Philadelphia, Los Angeles and Detroit for factory jobs and to get away from Jim Crow laws and lynching. Detroit's auto plants made it one of the biggest destinations.</p>
+    <p>Around 1970 the current turned. Factory jobs in the North were disappearing, the civil rights laws of the 1960s had ended legal segregation in the South, and Southern cities were growing. In the late 1960s the South still lost Black residents to every other region. By the late 1970s it was gaining them. By the late 1990s the South gained more Black residents from the rest of the country than any other region, and Atlanta gained more than any other metro area.</p>
+    <p>Detroit felt the other side. Between 1995 and 2000, the Detroit area lost 15,095 more Black residents than it gained from moves within the United States, the fifth-largest loss of any metro area. Many of the people moving south were the children and grandchildren of people who had come north.</p>
+   </div>
+   <div class="stat statcol"><div class="dn"><b>−287,440</b>Net Black migration, the South, 1965 to 1970</div><div class="up"><b>+346,546</b>Net Black migration, the South, 1995 to 2000</div><div class="up"><b>+114,478</b>Net Black migration, metro Atlanta, 1995 to 2000</div><div class="dn"><b>−15,095</b>Net Black migration, metro Detroit, 1995 to 2000</div></div>
+  </div>
+  <div class="desk flow" id="flowDesk">
+   <p class="lab">Instrument · Run the census years</p>
+   <p class="how">Pick a five-year period. Regions that gained Black residents on net turn orange; regions that lost them turn blue.</p>
+   <div class="mapwrap wide">
+    <figure class="flowfig" id="flowFig">
+     <svg id="flowMap" viewBox="0 0 975 610" role="img" aria-labelledby="flowRead">
+      <defs><marker id="flowHead" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e2731"/></marker></defs>
+      <g id="flowRegions"><path class="reg" data-r="NE" data-cx="854.9" data-cy="170.4" d="M939.8,114.8L939.8,114.8L939.8,114.8ZM938.0,116.1L938.0,116.1L938.0,116.1ZM936.3,112.2L936.3,112.2L936.3,112.2ZM932.2,116.0L932.2,116.0L932.2,116.0ZM933.5,124.7L933.5,124.7L933.5,124.7ZM931.4,119.2L931.4,119.2L931.4,119.2ZM930.1,116.3L930.1,116.3L930.1,116.3ZM910.5,182.8L909.8,182.1L907.6,190.7L901.7,193.5L884.7,198.4L874.1,208.3L899.5,201.8L885.7,213.0L871.7,219.3L869.2,216.4L868.9,217.2L866.6,221.4L871.4,222.4L873.2,237.3L865.4,257.2L849.4,246.3L849.2,245.8L849.7,244.4L850.8,241.4L844.9,244.6L782.3,256.9L764.5,259.9L761.1,239.2L756.1,209.0L767.5,200.3L780.3,186.1L774.8,176.0L783.8,171.7L799.8,171.9L809.0,169.2L819.3,161.1L815.0,146.4L820.5,141.3L832.3,124.4L857.6,117.8L886.1,110.5L890.9,102.4L900.0,86.1L899.1,67.5L905.9,47.6L912.5,52.3L922.6,45.8L929.7,49.8L938.7,79.9L944.6,79.9L946.1,87.0L952.0,88.1L957.1,94.8L950.2,105.6L935.7,117.6L931.0,110.1L930.2,122.9L918.1,130.9L912.8,138.3L910.2,150.1L909.5,154.8L914.3,158.4L909.5,165.8L921.7,177.7L931.0,176.8L920.0,183.3L917.9,179.4L912.8,186.4ZM927.7,186.8L927.7,186.8L927.7,186.8ZM918.3,188.3L918.3,188.3L918.3,188.3ZM899.3,195.7L899.3,195.7L899.3,195.7ZM896.7,198.0L896.7,198.0L896.7,198.0ZM815.5,153.8L815.5,153.8L815.5,153.8ZM814.2,153.7L814.2,153.7L814.2,153.7ZM908.4,188.4L908.4,188.4L908.4,188.4ZM906.7,196.0L906.7,196.0L906.7,196.0Z"/><path class="reg" data-r="MW" data-cx="534.5" data-cy="214.8" d="M708.3,221.7L725.6,227.4L737.5,223.2L748.5,213.0L756.1,209.0L761.1,239.2L757.8,263.4L741.4,279.5L737.9,293.5L733.2,294.8L727.0,287.9L720.6,292.4L703.9,289.8L698.5,283.2L692.5,284.3L693.5,291.6L682.6,295.0L674.1,312.8L668.6,308.8L655.3,318.6L646.7,315.0L639.4,319.7L639.0,327.3L632.2,329.8L631.5,337.1L624.4,334.1L621.2,339.9L616.9,351.3L615.6,351.5L614.7,351.5L611.9,363.1L600.2,364.0L605.2,357.3L603.6,352.2L549.9,354.7L523.0,355.3L522.8,343.8L489.0,344.0L432.6,342.7L389.7,340.7L393.9,271.9L395.3,249.0L361.4,246.5L365.3,201.0L369.1,155.7L371.1,134.3L376.9,65.7L444.9,69.8L479.5,70.7L510.8,70.8L510.7,62.2L515.6,64.1L520.2,77.3L540.3,78.2L563.4,87.3L565.8,90.7L576.7,85.8L596.2,90.7L582.0,97.5L558.9,119.4L560.2,121.1L576.2,115.1L585.3,123.1L600.5,115.8L618.6,100.5L624.4,99.7L615.4,111.8L628.3,114.3L633.1,120.8L643.6,121.4L651.8,115.2L670.0,111.0L669.8,117.6L683.4,114.8L684.4,121.5L694.0,127.6L674.2,131.0L662.9,127.3L637.9,139.6L632.4,153.0L628.1,166.1L641.6,147.6L635.5,165.1L635.4,173.6L630.8,195.3L634.2,212.4L640.3,229.8L651.9,227.6L658.6,215.5L658.9,198.0L652.4,184.3L651.9,174.9L654.9,159.7L663.6,147.8L674.2,141.9L670.5,138.3L675.4,132.7L696.7,139.9L701.3,147.0L702.4,162.5L694.1,177.1L699.0,180.2L704.6,170.6L709.9,167.7L715.2,172.4L721.5,191.2L720.9,199.8L716.3,199.4ZM677.1,130.8L677.1,130.8L677.1,130.8ZM663.5,133.2L663.5,133.2L663.5,133.2ZM662.4,138.6L662.4,138.6L662.4,138.6ZM660.9,135.6L660.9,135.6L660.9,135.6ZM658.8,142.5L658.8,142.5L658.8,142.5ZM656.6,149.6L656.6,149.6L656.6,149.6ZM655.4,152.7L655.4,152.7L655.4,152.7ZM645.5,139.9L645.5,139.9L645.5,139.9ZM601.4,92.4L601.4,92.4L601.4,92.4ZM720.6,223.0L720.6,223.0L720.6,223.0ZM718.7,222.3L718.7,222.3L718.7,222.3ZM641.9,146.3L641.9,146.3L641.9,146.3ZM635.6,150.4L635.6,150.4L635.6,150.4ZM584.0,113.3L584.0,113.3L584.0,113.3ZM583.2,116.2L583.2,116.2L583.2,116.2ZM581.2,115.2L581.2,115.2L581.2,115.2ZM579.6,117.2L579.6,117.2L579.6,117.2ZM579.8,114.4L579.8,114.4L579.8,114.4ZM579.1,113.0L579.1,113.0L579.1,113.0ZM579.2,118.5L579.2,118.5L579.2,118.5ZM576.0,114.1L576.0,114.1L576.0,114.1Z"/><path class="reg" data-r="S" data-cx="604" data-cy="417.9" d="M648.0,492.4L648.0,492.4L648.0,492.4ZM615.6,351.5L616.9,351.3L621.2,339.9L624.4,334.1L631.5,337.1L632.2,329.8L639.0,327.3L639.4,319.7L646.7,315.0L655.3,318.6L668.6,308.8L674.1,312.8L682.6,295.0L693.5,291.6L692.5,284.3L698.5,283.2L703.9,289.8L720.6,292.4L727.0,287.9L733.2,294.8L737.9,293.5L741.4,279.5L757.8,263.4L761.1,239.2L764.5,259.9L782.3,256.9L844.9,244.6L850.8,241.4L849.7,244.4L854.8,258.0L861.3,262.7L863.7,270.3L862.5,280.5L858.4,288.2L856.6,301.3L852.6,300.7L855.5,283.8L851.6,285.3L846.4,271.3L839.0,266.3L841.6,251.7L836.8,254.0L836.2,268.8L843.8,284.1L834.6,281.5L827.1,273.8L824.5,278.6L845.9,287.3L849.2,305.5L846.3,310.5L854.9,308.3L858.8,315.9L859.3,323.0L847.4,332.7L863.3,329.4L865.7,334.5L859.7,344.3L843.0,343.4L854.2,347.1L850.5,355.8L859.2,353.5L855.6,361.2L843.8,364.5L834.5,376.7L833.4,384.1L822.8,386.1L816.3,392.2L813.6,403.6L800.6,419.0L792.1,423.7L786.1,434.6L782.6,442.3L780.1,466.1L787.0,486.3L794.9,499.6L806.1,513.6L806.6,521.9L820.0,544.3L822.8,554.1L823.8,574.5L819.7,586.1L806.9,589.7L800.6,577.8L791.9,575.4L785.5,563.3L777.5,556.8L766.5,542.9L771.2,533.2L761.9,533.4L763.6,517.1L758.9,505.1L746.1,498.3L740.3,490.6L727.4,487.4L713.7,500.8L707.4,499.8L705.7,493.6L695.8,488.4L680.7,485.8L663.7,490.1L655.9,487.8L646.5,489.5L636.2,489.7L624.8,495.4L619.2,498.9L627.3,507.2L626.3,513.4L632.4,513.8L634.2,521.8L619.8,515.3L612.6,521.1L608.1,515.4L601.0,522.8L590.3,517.5L584.2,507.9L578.8,505.8L570.6,513.1L553.6,508.2L540.6,510.4L522.4,517.4L523.7,509.2L518.4,510.5L519.9,519.4L510.3,529.5L492.0,539.2L480.2,548.4L477.4,546.5L469.4,564.3L467.9,575.9L471.5,591.7L474.4,595.1L451.8,592.1L434.3,583.6L427.9,569.9L427.6,559.5L412.0,540.8L405.1,521.7L390.3,505.7L366.4,505.5L356.8,521.6L337.2,510.9L330.0,503.6L328.1,492.0L323.0,479.9L315.8,475.4L296.3,452.1L295.1,447.0L362.9,453.3L370.9,350.7L371.6,350.8L372.5,339.4L389.7,340.7L432.6,342.7L489.0,344.0L522.8,343.8L523.0,355.3L549.9,354.7L603.6,352.2L605.2,357.3L600.2,364.0L611.9,363.1L614.7,351.5ZM814.6,594.5L814.6,594.5L814.6,594.5ZM812.7,596.0L812.7,596.0L812.7,596.0ZM807.4,599.0L807.4,599.0L807.4,599.0ZM793.7,604.2L800.5,597.7L805.1,600.1ZM789.6,605.4L789.6,605.4L789.6,605.4ZM786.4,605.5L786.4,605.5L786.4,605.5ZM777.4,558.3L777.4,558.3L777.4,558.3ZM770.3,606.2L770.3,606.2L770.3,606.2ZM720.4,495.2L720.4,495.2L720.4,495.2ZM864.3,329.1L864.3,329.1L864.3,329.1ZM863.3,349.7L863.3,349.7L863.3,349.7ZM849.2,245.8L849.4,246.3L849.2,245.8ZM848.9,285.2L849.9,285.0L848.9,285.2ZM847.3,281.5L847.3,281.5L847.3,281.5ZM644.5,493.1L644.5,493.1L644.5,493.1ZM639.3,492.9L639.3,492.9L639.3,492.9ZM635.2,493.9L635.2,493.9L635.2,493.9ZM631.8,493.6L631.8,493.6L631.8,493.6ZM637.5,497.4L637.5,497.4L637.5,497.4ZM628.5,497.9L628.5,497.9L628.5,497.9ZM623.7,510.2L623.7,510.2L623.7,510.2ZM609.5,520.8L609.5,520.8L609.5,520.8ZM606.0,521.3L606.0,521.3L606.0,521.3ZM602.2,522.4L602.2,522.4L602.2,522.4ZM576.5,511.5L576.5,511.5L576.5,511.5Z"/><path class="reg" data-r="W" data-cx="206.1" data-cy="254.3" d="M104.2,551.6L104.2,551.6L104.2,551.6ZM99.1,569.9L99.1,569.9L99.1,569.9ZM95.1,582.0L95.1,582.0L95.1,582.0ZM93.3,575.4L99.0,570.7L104.5,573.3L95.4,579.6ZM93.1,582.8L93.1,582.8L93.1,582.8ZM88.9,587.6L88.9,587.6L88.9,587.6ZM71.8,593.7L71.8,593.7L71.8,593.7ZM71.0,591.7L71.0,591.7L71.0,591.7ZM68.2,593.5L68.2,593.5L68.2,593.5ZM65.8,590.1L65.8,590.1L65.8,590.1ZM67.5,564.2L67.5,564.2L67.5,564.2ZM60.9,591.2L60.9,591.2L60.9,591.2ZM58.3,592.4L58.3,592.4L58.3,592.4ZM66.1,523.9L66.1,523.9L66.1,523.9ZM56.0,595.9L56.0,595.9L56.0,595.9ZM44.6,597.0L44.6,597.0L44.6,597.0ZM42.7,595.5L42.7,595.5L42.7,595.5ZM40.6,595.9L40.6,595.9L40.6,595.9ZM44.2,547.5L44.2,547.5L44.2,547.5ZM31.3,600.8L31.3,600.8L31.3,600.8ZM50.7,504.5L65.7,499.7L65.2,503.9L74.3,503.7L73.2,497.6L66.5,495.6L59.4,484.4L67.2,481.3L75.3,471.4L89.3,465.1L122.5,473.6L132.9,474.4L147.3,547.1L154.6,547.3L163.6,554.8L169.4,545.9L180.8,553.8L192.6,565.1L200.1,566.6L201.4,577.9L192.8,573.7L188.2,565.4L183.2,563.5L171.4,551.2L168.0,559.3L151.0,551.3L135.3,551.6L119.2,547.1L121.1,552.9L104.8,560.3L106.3,546.2L99.6,563.5L76.7,585.8L46.7,594.8L66.5,584.6L80.9,573.4L83.9,563.2L75.7,566.2L71.0,560.7L64.7,564.1L63.8,551.1L58.4,553.3L52.6,546.7L51.1,538.2L60.7,525.7L64.3,527.9L73.0,523.2L72.5,514.0L67.6,516.5L55.2,514.1ZM24.9,603.0L24.9,603.0L24.9,603.0ZM28.5,573.3L28.5,573.3L28.5,573.3ZM20.4,602.1L20.4,602.1L20.4,602.1ZM26.8,568.3L26.8,568.3L26.8,568.3ZM16.0,603.0L16.0,603.0L16.0,603.0ZM34.4,517.8L44.8,522.4L40.8,524.5ZM7.0,603.0L7.0,603.0L7.0,603.0ZM23.4,539.9L23.4,539.9L23.4,539.9ZM-0.0,602.3L-0.0,602.3L-0.0,602.3ZM-6.2,601.2L-6.2,601.2L-6.2,601.2ZM-10.2,599.4L-10.2,599.4L-10.2,599.4ZM-11.0,601.2L-11.0,601.2L-11.0,601.2ZM-15.0,601.4L-15.0,601.4L-15.0,601.4ZM-18.1,599.6L-18.1,599.6L-18.1,599.6ZM-20.1,597.5L-20.1,597.5L-20.1,597.5ZM-30.2,592.5L-30.2,592.5L-30.2,592.5ZM-35.2,593.3L-35.2,593.3L-35.2,593.3ZM-40.8,588.6L-40.8,588.6L-40.8,588.6ZM-55.8,576.6L-55.8,576.6L-55.8,576.6ZM-57.6,570.9L-57.6,570.9L-57.6,570.9ZM197.4,577.4L197.4,577.4L197.4,577.4ZM196.5,577.0L196.5,577.0L196.5,577.0ZM194.7,574.9L194.7,574.9L194.7,574.9ZM187.6,570.0L187.6,570.0L187.6,570.0ZM187.1,569.1L187.1,569.1L187.1,569.1ZM186.2,576.9L186.2,576.9L186.2,576.9ZM184.9,573.1L186.8,569.5L195.7,580.1ZM182.7,574.2L182.7,574.2L182.7,574.2ZM180.3,567.2L180.3,567.2L180.3,567.2ZM174.6,555.9L181.4,562.6L179.6,565.9ZM173.9,564.8L177.2,563.4L180.8,572.7ZM173.5,565.9L173.5,565.9L173.5,565.9ZM169.1,561.4L169.1,561.4L169.1,561.4ZM120.8,555.1L120.8,555.1L120.8,555.1ZM120.4,551.4L120.4,551.4L120.4,551.4ZM32.6,160.0L32.8,139.9L45.4,120.7L57.2,92.5L65.0,70.6L71.0,70.2L64.1,65.2L66.9,51.0L66.5,23.5L69.7,20.2L76.9,27.1L90.2,33.0L96.6,39.0L92.4,52.4L96.1,51.9L101.7,37.6L102.4,20.9L100.0,14.4L140.1,25.4L183.6,35.9L198.1,39.0L265.4,51.9L302.8,57.5L340.4,62.1L376.9,65.7L371.1,134.3L369.1,155.7L365.3,201.0L361.4,246.5L395.3,249.0L393.9,271.9L389.7,340.7L372.5,339.4L371.6,350.8L370.9,350.7L362.9,453.3L295.1,447.0L296.3,452.1L264.2,448.2L262.9,458.4L246.8,456.3L208.2,450.5L142.3,411.7L145.1,407.0L99.5,401.7L96.5,382.3L81.7,362.5L69.7,356.7L65.0,349.3L48.8,344.3L46.5,340.5L49.8,328.1L41.6,313.3L34.8,296.1L39.7,285.9L31.4,274.3L33.3,260.8L38.5,270.1L35.8,257.2L29.4,254.6L27.1,243.1L20.1,229.0L24.0,209.2L18.5,197.2L31.3,172.9ZM77.2,374.3L77.2,374.3L77.2,374.3ZM74.7,384.2L74.7,384.2L74.7,384.2ZM65.2,358.4L65.2,358.4L65.2,358.4ZM58.3,374.3L58.3,374.3L58.3,374.3ZM56.6,355.1L56.6,355.1L56.6,355.1ZM50.3,355.2L50.3,355.2L50.3,355.2ZM46.8,353.4L46.8,353.4L46.8,353.4ZM305.4,584.5L309.7,572.5L322.2,578.3L332.1,589.1L317.3,598.1L309.3,600.5ZM291.6,557.9L293.9,555.4L306.5,560.7L298.5,565.6ZM291.6,566.7L291.6,566.7L291.6,566.7ZM283.9,558.3L283.9,558.3L283.9,558.3ZM278.6,553.8L279.6,551.2L291.4,552.6ZM258.1,543.0L264.7,540.0L271.4,549.4L261.5,549.3ZM226.1,532.6L235.4,528.6L235.8,534.3ZM216.3,536.6L216.3,536.6L216.3,536.6ZM93.2,50.9L93.2,50.9L93.2,50.9ZM98.7,24.6L98.7,24.6L98.7,24.6ZM98.9,20.3L98.9,20.3L98.9,20.3ZM97.7,23.5L97.7,23.5L97.7,23.5ZM95.0,31.0L95.0,31.0L95.0,31.0ZM95.5,17.9L95.5,17.9L95.5,17.9ZM93.6,19.6L93.6,19.6L93.6,19.6ZM95.2,13.0L95.2,13.0L95.2,13.0ZM91.0,21.2L98.1,21.8L95.6,26.6ZM91.1,19.1L91.1,19.1L91.1,19.1Z"/></g>
+      <g id="flowNums"></g>
+     </svg>
+    </figure>
+    <div>
+     <div class="keys" id="flowKeys" role="group" aria-label="Period"><button type="button" class="key" data-p="0" aria-pressed="true">1965–70</button><button type="button" class="key" data-p="1" aria-pressed="false">1975–80</button><button type="button" class="key" data-p="2" aria-pressed="false">1985–90</button><button type="button" class="key" data-p="3" aria-pressed="false">1995–2000</button></div>
+     <div class="readout" id="flowRead" aria-live="polite"></div>
+     <p class="legend"><span><i class="u-gain"></i>Gained on net</span><span><i class="u-loss"></i>Lost on net</span><span>Arrows show which regions gained and lost, not exact routes. William H. Frey, "The New Great Migration," Brookings Institution, 2004, from census data.</span></p>
+     <p class="fxnote" id="flowFx"></p>
+    </div>
+   </div>
+  </div>
+  <div class="qbox"><h4>Track 08 report</h4>
+   <div class="q"><label for="q-return-1">Compare the South's net migration in 1965 to 1970 with 1995 to 2000, using the numbers. Give two reasons from this lesson why Black families, including families from Detroit, moved south after 1970.</label><textarea id="q-return-1" rows="5" data-q="Compare the South's net migration in 1965 to 1970 with 1995 to 2000, using the numbers. Give two reasons from this lesson why Black families, including families from Detroit, moved south after 1970."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="sunbelt" data-who="Retirees, job seekers, defense and aerospace workers, and the families who moved to the South and West, and the states that gained and lost seats in Congress because of them." data-what="The rise of the Sunbelt, the shift of people and political power to the South and West." data-when="1950 to 1980" data-where="The Sunbelt states from Florida to California, and the older industrial states of the Northeast and Midwest, including Michigan.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 09</span><span>The South and West</span><span>1950 to 1980</span><span>The Sunbelt</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>The Sunbelt<span class="dot">.</span></h2>
+    <p>Between 1950 and 1980 the population of the United States grew by half. The South and West grew much faster. Nevada grew 400 percent, Arizona 263 percent, Florida 252 percent and California 124 percent. New York grew only 18 percent. Writers started calling the band of warm states from Florida to California the Sunbelt.</p>
+    <p>People came for jobs at military bases, defense plants and aerospace companies that grew during the Cold War, for cheap land and lower taxes, and for weather. Air conditioning made Southern and desert summers easier to live with. Retirees came with pensions and Social Security checks. Sun City, Arizona, one of the first big retirement communities, opened in 1960.</p>
+    <p>Michigan grew too, by 45 percent. That sounds like a lot until you compare it with the country's 50 percent. A state that grows more slowly than the nation loses its share of the people, and every ten years the census divides the 435 seats in the House of Representatives by share. Michigan had 18 seats after the 1950 census, 19 after 1960 and 1970, and 18 again after 1980. California went from 30 to 45.</p>
+   </div>
+   <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/sun-city-2018.webp" width="1600" height="1067" alt="A low, wide one-story house with a palm tree, a tall saguaro cactus and a gravel yard under a clear blue sky in Sun City, Arizona." loading="lazy"><figcaption><b>Plate 11</b>A house in Sun City, Arizona, 2018. The retirement community opened in 1960.<small>Photograph by Carol M. Highsmith, Library of Congress.</small></figcaption></figure>
+  </div>
+  <div class="desk" id="sunDesk">
+   <p class="lab">Instrument · Who gained a share?</p>
+   <p class="how">The country grew 50 percent from 1950 to 1980. Tap each outlined state (or Tab to it and press Enter) to mark whether it gained or lost a share of the country's people. Then check, and step through the census years.</p>
+   <div class="mapwrap wide">
+    <figure class="usmap" id="usFig">
+     <svg id="usMap" viewBox="0 0 975 610" role="group" aria-label="Map of the United States. Six outlined states are buttons you can mark.">
+      <g id="usStates"><path class="st" data-f="01" data-n="Alabama" d="M648.0,492.4L648.0,492.4L648.0,492.4ZM641.6,384.0L689.2,379.7L702.5,427.0L709.6,439.9L705.9,450.1L710.8,468.8L660.7,474.0L666.3,486.4L663.7,490.1L655.9,487.8L646.5,489.5L642.2,455.0L643.7,386.2Z"/><path class="st" data-f="02" data-n="Alaska" d="M104.2,551.6L104.2,551.6L104.2,551.6ZM99.1,569.9L99.1,569.9L99.1,569.9ZM95.1,582.0L95.1,582.0L95.1,582.0ZM93.3,575.4L99.0,570.7L104.5,573.3L95.4,579.6ZM93.1,582.8L93.1,582.8L93.1,582.8ZM88.9,587.6L88.9,587.6L88.9,587.6ZM71.8,593.7L71.8,593.7L71.8,593.7ZM71.0,591.7L71.0,591.7L71.0,591.7ZM68.2,593.5L68.2,593.5L68.2,593.5ZM65.8,590.1L65.8,590.1L65.8,590.1ZM67.5,564.2L67.5,564.2L67.5,564.2ZM60.9,591.2L60.9,591.2L60.9,591.2ZM58.3,592.4L58.3,592.4L58.3,592.4ZM66.1,523.9L66.1,523.9L66.1,523.9ZM56.0,595.9L56.0,595.9L56.0,595.9ZM44.6,597.0L44.6,597.0L44.6,597.0ZM42.7,595.5L42.7,595.5L42.7,595.5ZM40.6,595.9L40.6,595.9L40.6,595.9ZM44.2,547.5L44.2,547.5L44.2,547.5ZM31.3,600.8L31.3,600.8L31.3,600.8ZM50.7,504.5L65.7,499.7L65.2,503.9L74.3,503.7L73.2,497.6L66.5,495.6L59.4,484.4L67.2,481.3L75.3,471.4L89.3,465.1L122.5,473.6L132.9,474.4L147.3,547.1L154.6,547.3L163.6,554.8L169.4,545.9L180.8,553.8L192.6,565.1L200.1,566.6L201.4,577.9L192.8,573.7L188.2,565.4L183.2,563.5L171.4,551.2L168.0,559.3L151.0,551.3L135.3,551.6L119.2,547.1L121.1,552.9L104.8,560.3L106.3,546.2L99.6,563.5L76.7,585.8L46.7,594.8L66.5,584.6L80.9,573.4L83.9,563.2L75.7,566.2L71.0,560.7L64.7,564.1L63.8,551.1L58.4,553.3L52.6,546.7L51.1,538.2L60.7,525.7L64.3,527.9L73.0,523.2L72.5,514.0L67.6,516.5L55.2,514.1ZM24.9,603.0L24.9,603.0L24.9,603.0ZM28.5,573.3L28.5,573.3L28.5,573.3ZM20.4,602.1L20.4,602.1L20.4,602.1ZM26.8,568.3L26.8,568.3L26.8,568.3ZM16.0,603.0L16.0,603.0L16.0,603.0ZM34.4,517.8L44.8,522.4L40.8,524.5ZM7.0,603.0L7.0,603.0L7.0,603.0ZM23.4,539.9L23.4,539.9L23.4,539.9ZM-0.0,602.3L-0.0,602.3L-0.0,602.3ZM-6.2,601.2L-6.2,601.2L-6.2,601.2ZM-10.2,599.4L-10.2,599.4L-10.2,599.4ZM-11.0,601.2L-11.0,601.2L-11.0,601.2ZM-15.0,601.4L-15.0,601.4L-15.0,601.4ZM-18.1,599.6L-18.1,599.6L-18.1,599.6ZM-20.1,597.5L-20.1,597.5L-20.1,597.5ZM-30.2,592.5L-30.2,592.5L-30.2,592.5ZM-35.2,593.3L-35.2,593.3L-35.2,593.3ZM-40.8,588.6L-40.8,588.6L-40.8,588.6ZM-55.8,576.6L-55.8,576.6L-55.8,576.6ZM-57.6,570.9L-57.6,570.9L-57.6,570.9ZM197.4,577.4L197.4,577.4L197.4,577.4ZM196.5,577.0L196.5,577.0L196.5,577.0ZM194.7,574.9L194.7,574.9L194.7,574.9ZM187.6,570.0L187.6,570.0L187.6,570.0ZM187.1,569.1L187.1,569.1L187.1,569.1ZM186.2,576.9L186.2,576.9L186.2,576.9ZM184.9,573.1L186.8,569.5L195.7,580.1ZM182.7,574.2L182.7,574.2L182.7,574.2ZM180.3,567.2L180.3,567.2L180.3,567.2ZM174.6,555.9L181.4,562.6L179.6,565.9ZM173.9,564.8L177.2,563.4L180.8,572.7ZM173.5,565.9L173.5,565.9L173.5,565.9ZM169.1,561.4L169.1,561.4L169.1,561.4ZM120.8,555.1L120.8,555.1L120.8,555.1ZM120.4,551.4L120.4,551.4L120.4,551.4Z"/><path class="st" data-f="05" data-n="Arkansas" d="M523.0,355.3L549.9,354.7L603.6,352.2L605.2,357.3L600.2,364.0L611.9,363.1L612.7,367.3L604.7,377.7L602.8,386.7L598.4,393.0L591.8,415.1L587.6,420.4L589.4,433.1L535.0,434.7L534.8,422.5L526.4,420.7L526.8,380.5Z"/><path class="st" data-f="08" data-n="Colorado" d="M277.1,237.2L333.1,244.0L361.4,246.5L395.3,249.0L393.9,271.9L389.7,340.7L372.5,339.4L315.3,334.3L264.6,328.0Z"/><path class="st" data-f="09" data-n="Connecticut" d="M871.1,184.0L898.8,178.0L901.7,193.5L884.7,198.4L874.1,208.3Z"/><path class="st" data-f="10" data-n="Delaware" d="M849.2,245.8L849.4,246.3L849.2,245.8ZM844.9,244.6L850.8,241.4L849.7,244.4L854.8,258.0L861.3,262.7L863.7,270.3L852.6,272.5Z"/><path class="st" data-f="11" data-n="District of Columbia" d="M825.9,267.0L827.9,269.9L825.9,267.0Z"/><path class="st" data-f="13" data-n="Georgia" d="M689.2,379.7L712.7,376.8L734.9,373.7L731.7,381.5L741.1,385.4L748.3,396.2L771.3,414.4L774.0,422.8L786.1,434.6L782.6,442.3L780.1,466.1L768.7,466.0L769.7,475.6L765.8,471.5L714.2,475.0L710.8,468.8L705.9,450.1L709.6,439.9L702.5,427.0Z"/><path class="st" data-f="15" data-n="Hawaii" d="M305.4,584.5L309.7,572.5L322.2,578.3L332.1,589.1L317.3,598.1L309.3,600.5ZM291.6,557.9L293.9,555.4L306.5,560.7L298.5,565.6ZM291.6,566.7L291.6,566.7L291.6,566.7ZM283.9,558.3L283.9,558.3L283.9,558.3ZM278.6,553.8L279.6,551.2L291.4,552.6ZM258.1,543.0L264.7,540.0L271.4,549.4L261.5,549.3ZM226.1,532.6L235.4,528.6L235.8,534.3ZM216.3,536.6L216.3,536.6L216.3,536.6Z"/><path class="st" data-f="16" data-n="Idaho" d="M170.5,102.4L170.8,92.4L183.6,35.9L198.1,39.0L193.3,61.5L195.3,74.3L200.8,79.7L208.9,95.6L213.4,96.3L205.2,119.7L214.6,118.2L219.4,138.5L224.1,141.5L224.8,149.1L236.7,148.5L256.0,153.9L247.2,209.6L197.7,201.1L148.9,190.7L157.9,150.5L161.7,143.3L157.4,136.6L175.7,112.3Z"/><path class="st" data-f="17" data-n="Illinois" d="M576.5,264.7L583.7,247.9L581.6,240.8L593.2,236.1L595.5,223.8L587.0,215.4L634.2,212.4L640.3,229.8L646.5,298.5L638.0,317.4L639.4,319.7L639.0,327.3L632.2,329.8L631.5,337.1L624.4,334.1L621.2,339.9L613.8,333.4L614.1,326.4L597.6,313.2L601.0,298.4L591.3,297.3L589.7,289.9L578.1,279.5Z"/><path class="st" data-f="18" data-n="Indiana" d="M640.3,229.8L651.9,227.6L685.6,223.9L685.8,225.4L692.5,284.3L693.5,291.6L682.6,295.0L674.1,312.8L668.6,308.8L655.3,318.6L646.7,315.0L639.4,319.7L638.0,317.4L646.5,298.5Z"/><path class="st" data-f="19" data-n="Iowa" d="M490.6,195.2L549.3,194.4L576.3,193.3L579.9,210.5L587.0,215.4L595.5,223.8L593.2,236.1L581.6,240.8L583.7,247.9L576.5,264.7L570.9,259.6L544.8,261.3L502.0,261.9L496.9,234.0L490.6,218.3L487.5,211.9Z"/><path class="st" data-f="20" data-n="Kansas" d="M393.9,271.9L464.8,274.9L509.9,275.2L516.5,277.7L513.5,285.8L522.3,295.2L522.8,343.8L489.0,344.0L432.6,342.7L389.7,340.7Z"/><path class="st" data-f="21" data-n="Kentucky" d="M621.2,339.9L624.4,334.1L631.5,337.1L632.2,329.8L639.0,327.3L639.4,319.7L646.7,315.0L655.3,318.6L668.6,308.8L674.1,312.8L682.6,295.0L693.5,291.6L692.5,284.3L698.5,283.2L703.9,289.8L720.6,292.4L727.0,287.9L733.2,294.8L733.8,301.7L740.9,311.1L747.1,313.2L735.2,324.6L729.0,334.2L719.8,338.7L704.2,340.8L644.8,346.1L641.4,349.5L616.9,351.3ZM615.6,351.5L614.7,351.5L615.6,351.5Z"/><path class="st" data-f="22" data-n="Louisiana" d="M637.5,497.4L637.5,497.4L637.5,497.4ZM628.5,497.9L628.5,497.9L628.5,497.9ZM623.7,510.2L623.7,510.2L623.7,510.2ZM609.5,520.8L609.5,520.8L609.5,520.8ZM606.0,521.3L606.0,521.3L606.0,521.3ZM602.2,522.4L602.2,522.4L602.2,522.4ZM576.5,511.5L576.5,511.5L576.5,511.5ZM535.0,434.7L589.4,433.1L590.9,444.9L595.4,448.2L584.4,467.0L582.6,479.2L619.1,477.1L617.6,484.9L624.8,495.4L619.2,498.9L627.3,507.2L626.3,513.4L632.4,513.8L634.2,521.8L619.8,515.3L612.6,521.1L608.1,515.4L601.0,522.8L590.3,517.5L584.2,507.9L578.8,505.8L570.6,513.1L553.6,508.2L540.6,510.4L543.1,502.1L542.3,490.3L545.4,476.2L535.5,457.9Z"/><path class="st" data-f="23" data-n="Maine" d="M939.8,114.8L939.8,114.8L939.8,114.8ZM938.0,116.1L938.0,116.1L938.0,116.1ZM936.3,112.2L936.3,112.2L936.3,112.2ZM932.2,116.0L932.2,116.0L932.2,116.0ZM933.5,124.7L933.5,124.7L933.5,124.7ZM931.4,119.2L931.4,119.2L931.4,119.2ZM930.1,116.3L930.1,116.3L930.1,116.3ZM910.2,150.1L904.5,145.2L890.9,102.4L900.0,86.1L899.1,67.5L905.9,47.6L912.5,52.3L922.6,45.8L929.7,49.8L938.7,79.9L944.6,79.9L946.1,87.0L952.0,88.1L957.1,94.8L950.2,105.6L935.7,117.6L931.0,110.1L930.2,122.9L918.1,130.9L912.8,138.3Z"/><path class="st" data-f="24" data-n="Maryland" d="M849.9,285.0L848.9,285.2L849.9,285.0ZM847.3,281.5L847.3,281.5L847.3,281.5ZM782.3,256.9L844.9,244.6L852.6,272.5L863.7,270.3L862.5,280.5L855.5,283.8L851.6,285.3L846.4,271.3L839.0,266.3L841.6,251.7L836.8,254.0L836.2,268.8L843.8,284.1L834.6,281.5L827.1,273.8L827.9,269.9L825.9,267.0L813.9,260.3L804.5,253.4L800.4,258.3L794.3,257.4L784.1,268.5Z"/><path class="st" data-f="25" data-n="Massachusetts" d="M927.7,186.8L927.7,186.8L927.7,186.8ZM918.3,188.3L918.3,188.3L918.3,188.3ZM871.0,167.6L884.1,164.8L902.9,160.7L909.5,154.8L914.3,158.4L909.5,165.8L921.7,177.7L931.0,176.8L920.0,183.3L917.9,179.4L912.8,186.4L910.5,182.8L909.8,182.1L905.5,176.0L898.8,178.0L871.1,184.0Z"/><path class="st" data-f="27" data-n="Minnesota" d="M479.5,70.7L510.8,70.8L510.7,62.2L515.6,64.1L520.2,77.3L540.3,78.2L563.4,87.3L565.8,90.7L576.7,85.8L596.2,90.7L582.0,97.5L558.9,119.4L560.2,121.1L555.9,122.3L556.4,135.6L547.5,147.3L551.3,149.9L549.3,165.9L572.3,182.2L576.3,193.3L549.3,194.4L490.6,195.2L490.8,154.3L484.4,147.3L489.1,139.9L485.5,123.3L484.9,102.5L480.5,89.4Z"/><path class="st" data-f="28" data-n="Mississippi" d="M644.5,493.1L644.5,493.1L644.5,493.1ZM639.3,492.9L639.3,492.9L639.3,492.9ZM635.2,493.9L635.2,493.9L635.2,493.9ZM631.8,493.6L631.8,493.6L631.8,493.6ZM589.4,433.1L587.6,420.4L591.8,415.1L598.4,393.0L602.8,386.7L641.6,384.0L643.7,386.2L642.2,455.0L646.5,489.5L636.2,489.7L624.8,495.4L617.6,484.9L619.1,477.1L582.6,479.2L584.4,467.0L595.4,448.2L590.9,444.9Z"/><path class="st" data-f="29" data-n="Missouri" d="M502.0,261.9L544.8,261.3L570.9,259.6L576.5,264.7L578.1,279.5L589.7,289.9L591.3,297.3L601.0,298.4L597.6,313.2L614.1,326.4L613.8,333.4L621.2,339.9L616.9,351.3L615.6,351.5L614.7,351.5L611.9,363.1L600.2,364.0L605.2,357.3L603.6,352.2L549.9,354.7L523.0,355.3L522.8,343.8L522.3,295.2L513.5,285.8L516.5,277.7L509.9,275.2Z"/><path class="st" data-f="30" data-n="Montana" d="M198.1,39.0L265.4,51.9L302.8,57.5L340.4,62.1L376.9,65.7L371.1,134.3L369.1,155.7L339.2,153.0L298.3,148.0L257.8,142.0L256.0,153.9L236.7,148.5L224.8,149.1L224.1,141.5L219.4,138.5L214.6,118.2L205.2,119.7L213.4,96.3L208.9,95.6L200.8,79.7L195.3,74.3L193.3,61.5Z"/><path class="st" data-f="31" data-n="Nebraska" d="M365.3,201.0L403.8,203.9L456.8,206.2L465.7,211.6L476.4,209.5L490.6,218.3L496.9,234.0L502.0,261.9L509.9,275.2L464.8,274.9L393.9,271.9L395.3,249.0L361.4,246.5Z"/><path class="st" data-f="32" data-n="Nevada" d="M100.5,179.2L148.9,190.7L197.7,201.1L176.0,313.3L172.6,331.5L159.9,331.1L156.8,356.2L83.3,245.5Z"/><path class="st" data-f="33" data-n="New Hampshire" d="M886.1,110.5L890.9,102.4L904.5,145.2L910.2,150.1L909.5,154.8L902.9,160.7L884.1,164.8L880.6,145.8L881.8,127.9L887.9,122.1Z"/><path class="st" data-f="34" data-n="New Jersey" d="M849.2,245.8L849.7,244.4L850.8,241.4L860.6,230.8L849.9,220.8L849.6,213.8L855.0,204.0L870.1,209.0L869.2,216.4L868.9,217.2L866.6,221.4L871.4,222.4L873.2,237.3L865.4,257.2L849.4,246.3Z"/><path class="st" data-f="35" data-n="New Mexico" d="M264.6,328.0L315.3,334.3L372.5,339.4L371.6,350.8L370.9,350.7L362.9,453.3L295.1,447.0L296.3,452.1L264.2,448.2L262.9,458.4L246.8,456.3Z"/><path class="st" data-f="37" data-n="North Carolina" d="M864.3,329.1L864.3,329.1L864.3,329.1ZM863.3,349.7L863.3,349.7L863.3,349.7ZM755.5,334.0L780.3,331.1L812.1,325.5L858.8,315.9L859.3,323.0L847.4,332.7L863.3,329.4L865.7,334.5L859.7,344.3L843.0,343.4L854.2,347.1L850.5,355.8L859.2,353.5L855.6,361.2L843.8,364.5L834.5,376.7L833.4,384.1L822.8,386.1L798.1,368.4L777.6,371.5L772.0,364.7L749.4,367.0L734.9,373.7L712.7,376.8L712.6,371.4L721.1,362.5L726.3,361.7L737.8,350.2L750.7,345.5Z"/><path class="st" data-f="38" data-n="North Dakota" d="M376.9,65.7L444.9,69.8L479.5,70.7L480.5,89.4L484.9,102.5L485.5,123.3L489.1,139.9L459.9,139.4L412.5,137.3L371.1,134.3Z"/><path class="st" data-f="39" data-n="Ohio" d="M720.6,223.0L720.6,223.0L720.6,223.0ZM718.7,222.3L718.7,222.3L718.7,222.3ZM685.8,225.4L708.3,221.7L725.6,227.4L737.5,223.2L748.5,213.0L756.1,209.0L761.1,239.2L757.8,263.4L741.4,279.5L737.9,293.5L733.2,294.8L727.0,287.9L720.6,292.4L703.9,289.8L698.5,283.2L692.5,284.3Z"/><path class="st" data-f="40" data-n="Oklahoma" d="M372.5,339.4L389.7,340.7L432.6,342.7L489.0,344.0L522.8,343.8L523.0,355.3L526.8,380.5L526.4,420.7L512.4,413.5L499.2,415.2L491.6,419.8L481.1,413.8L476.1,418.5L466.5,412.7L454.0,408.5L451.6,410.6L423.9,398.3L425.8,353.9L371.6,350.8Z"/><path class="st" data-f="41" data-n="Oregon" d="M71.0,70.2L80.1,80.0L79.0,86.8L86.2,91.5L98.2,90.6L102.8,94.7L138.7,94.8L170.5,102.4L175.7,112.3L157.4,136.6L161.7,143.3L157.9,150.5L148.9,190.7L100.5,179.2L32.6,160.0L32.8,139.9L45.4,120.7L57.2,92.5L65.0,70.6Z"/><path class="st" data-f="44" data-n="Rhode Island" d="M910.5,182.8L912.8,186.4L910.5,182.8ZM908.4,188.4L908.4,188.4L908.4,188.4ZM906.7,196.0L906.7,196.0L906.7,196.0ZM901.7,193.5L898.8,178.0L905.5,176.0L909.8,182.1L907.6,190.7Z"/><path class="st" data-f="45" data-n="South Carolina" d="M734.9,373.7L749.4,367.0L772.0,364.7L777.6,371.5L798.1,368.4L822.8,386.1L816.3,392.2L813.6,403.6L800.6,419.0L792.1,423.7L786.1,434.6L774.0,422.8L771.3,414.4L748.3,396.2L741.1,385.4L731.7,381.5Z"/><path class="st" data-f="46" data-n="South Dakota" d="M369.1,155.7L371.1,134.3L412.5,137.3L459.9,139.4L489.1,139.9L484.4,147.3L490.8,154.3L490.6,195.2L487.5,211.9L490.6,218.3L476.4,209.5L465.7,211.6L456.8,206.2L403.8,203.9L365.3,201.0Z"/><path class="st" data-f="47" data-n="Tennessee" d="M611.9,363.1L614.7,351.5L615.6,351.5L616.9,351.3L641.4,349.5L644.8,346.1L704.2,340.8L719.8,338.7L755.5,334.0L750.7,345.5L737.8,350.2L726.3,361.7L721.1,362.5L712.6,371.4L712.7,376.8L689.2,379.7L641.6,384.0L602.8,386.7L604.7,377.7L612.7,367.3Z"/><path class="st" data-f="48" data-n="Texas" d="M371.6,350.8L425.8,353.9L423.9,398.3L451.6,410.6L454.0,408.5L466.5,412.7L476.1,418.5L481.1,413.8L491.6,419.8L499.2,415.2L512.4,413.5L526.4,420.7L534.8,422.5L535.0,434.7L535.5,457.9L545.4,476.2L542.3,490.3L543.1,502.1L540.6,510.4L522.4,517.4L523.7,509.2L518.4,510.5L519.9,519.4L510.3,529.5L492.0,539.2L480.2,548.4L477.4,546.5L469.4,564.3L467.9,575.9L471.5,591.7L474.4,595.1L451.8,592.1L434.3,583.6L427.9,569.9L427.6,559.5L412.0,540.8L405.1,521.7L390.3,505.7L366.4,505.5L356.8,521.6L337.2,510.9L330.0,503.6L328.1,492.0L323.0,479.9L315.8,475.4L296.3,452.1L295.1,447.0L362.9,453.3L370.9,350.7Z"/><path class="st" data-f="49" data-n="Utah" d="M197.7,201.1L247.2,209.6L243.5,232.2L277.1,237.2L264.6,328.0L239.3,324.3L176.0,313.3Z"/><path class="st" data-f="50" data-n="Vermont" d="M857.6,117.8L886.1,110.5L887.9,122.1L881.8,127.9L880.6,145.8L884.1,164.8L871.0,167.6L867.1,150.3L863.6,148.6L862.0,134.0Z"/><path class="st" data-f="51" data-n="Virginia" d="M855.5,283.8L862.5,280.5L858.4,288.2L856.6,301.3L852.6,300.7ZM849.9,285.0L848.9,285.2L849.9,285.0ZM747.1,313.2L750.0,318.6L761.3,318.1L776.6,309.3L783.8,282.9L790.3,285.9L794.0,275.0L796.6,276.6L802.9,266.0L802.6,259.1L812.9,264.9L813.9,260.3L825.9,267.0L827.9,269.9L827.1,273.8L824.5,278.6L845.9,287.3L849.2,305.5L846.3,310.5L854.9,308.3L858.8,315.9L812.1,325.5L780.3,331.1L755.5,334.0L719.8,338.7L729.0,334.2L735.2,324.6Z"/><path class="st" data-f="53" data-n="Washington" d="M93.2,50.9L93.2,50.9L93.2,50.9ZM98.7,24.6L98.7,24.6L98.7,24.6ZM98.9,20.3L98.9,20.3L98.9,20.3ZM97.7,23.5L97.7,23.5L97.7,23.5ZM95.0,31.0L95.0,31.0L95.0,31.0ZM95.5,17.9L95.5,17.9L95.5,17.9ZM93.6,19.6L93.6,19.6L93.6,19.6ZM95.2,13.0L95.2,13.0L95.2,13.0ZM91.0,21.2L98.1,21.8L95.6,26.6ZM91.1,19.1L91.1,19.1L91.1,19.1ZM183.6,35.9L170.8,92.4L170.5,102.4L138.7,94.8L102.8,94.7L98.2,90.6L86.2,91.5L79.0,86.8L80.1,80.0L71.0,70.2L64.1,65.2L66.9,51.0L66.5,23.5L69.7,20.2L76.9,27.1L90.2,33.0L96.6,39.0L92.4,52.4L96.1,51.9L101.7,37.6L102.4,20.9L100.0,14.4L140.1,25.4Z"/><path class="st" data-f="54" data-n="West Virginia" d="M733.2,294.8L737.9,293.5L741.4,279.5L757.8,263.4L761.1,239.2L764.5,259.9L782.3,256.9L784.1,268.5L794.3,257.4L800.4,258.3L804.5,253.4L813.9,260.3L812.9,264.9L802.6,259.1L802.9,266.0L796.6,276.6L794.0,275.0L790.3,285.9L783.8,282.9L776.6,309.3L761.3,318.1L750.0,318.6L747.1,313.2L740.9,311.1L733.8,301.7Z"/><path class="st" data-f="55" data-n="Wisconsin" d="M641.9,146.3L641.9,146.3L641.9,146.3ZM635.6,150.4L635.6,150.4L635.6,150.4ZM584.0,113.3L584.0,113.3L584.0,113.3ZM583.2,116.2L583.2,116.2L583.2,116.2ZM581.2,115.2L581.2,115.2L581.2,115.2ZM579.6,117.2L579.6,117.2L579.6,117.2ZM579.8,114.4L579.8,114.4L579.8,114.4ZM579.1,113.0L579.1,113.0L579.1,113.0ZM579.2,118.5L579.2,118.5L579.2,118.5ZM576.0,114.1L576.0,114.1L576.0,114.1ZM560.2,121.1L576.2,115.1L585.3,123.1L590.3,128.0L622.7,135.0L628.2,140.2L627.3,147.0L632.4,153.0L628.1,166.1L641.6,147.6L635.5,165.1L635.4,173.6L630.8,195.3L634.2,212.4L587.0,215.4L579.9,210.5L576.3,193.3L572.3,182.2L549.3,165.9L551.3,149.9L547.5,147.3L556.4,135.6L555.9,122.3Z"/><path class="st" data-f="56" data-n="Wyoming" d="M369.1,155.7L365.3,201.0L361.4,246.5L333.1,244.0L277.1,237.2L243.5,232.2L247.2,209.6L256.0,153.9L257.8,142.0L298.3,148.0L339.2,153.0Z"/><path class="st" data-f="04" data-n="Arizona" d="M145.1,407.0L148.8,406.9L148.0,391.7L152.4,389.1L153.9,380.5L162.8,373.6L156.8,356.2L159.9,331.1L172.6,331.5L176.0,313.3L239.3,324.3L264.6,328.0L246.8,456.3L208.2,450.5L142.3,411.7Z"/><path class="st" data-f="06" data-n="California" d="M77.2,374.3L77.2,374.3L77.2,374.3ZM74.7,384.2L74.7,384.2L74.7,384.2ZM65.2,358.4L65.2,358.4L65.2,358.4ZM58.3,374.3L58.3,374.3L58.3,374.3ZM56.6,355.1L56.6,355.1L56.6,355.1ZM50.3,355.2L50.3,355.2L50.3,355.2ZM46.8,353.4L46.8,353.4L46.8,353.4ZM32.6,160.0L100.5,179.2L83.3,245.5L156.8,356.2L162.8,373.6L153.9,380.5L152.4,389.1L148.0,391.7L148.8,406.9L145.1,407.0L99.5,401.7L96.5,382.3L81.7,362.5L69.7,356.7L65.0,349.3L48.8,344.3L46.5,340.5L49.8,328.1L41.6,313.3L34.8,296.1L39.7,285.9L31.4,274.3L33.3,260.8L38.5,270.1L35.8,257.2L29.4,254.6L27.1,243.1L20.1,229.0L24.0,209.2L18.5,197.2L31.3,172.9Z"/><path class="st" data-f="12" data-n="Florida" d="M814.6,594.5L814.6,594.5L814.6,594.5ZM812.7,596.0L812.7,596.0L812.7,596.0ZM807.4,599.0L807.4,599.0L807.4,599.0ZM793.7,604.2L800.5,597.7L805.1,600.1ZM789.6,605.4L789.6,605.4L789.6,605.4ZM786.4,605.5L786.4,605.5L786.4,605.5ZM777.4,558.3L777.4,558.3L777.4,558.3ZM770.3,606.2L770.3,606.2L770.3,606.2ZM720.4,495.2L720.4,495.2L720.4,495.2ZM710.8,468.8L714.2,475.0L765.8,471.5L769.7,475.6L768.7,466.0L780.1,466.1L787.0,486.3L794.9,499.6L806.1,513.6L806.6,521.9L820.0,544.3L822.8,554.1L823.8,574.5L819.7,586.1L806.9,589.7L800.6,577.8L791.9,575.4L785.5,563.3L777.5,556.8L766.5,542.9L771.2,533.2L761.9,533.4L763.6,517.1L758.9,505.1L746.1,498.3L740.3,490.6L727.4,487.4L713.7,500.8L707.4,499.8L705.7,493.6L695.8,488.4L680.7,485.8L663.7,490.1L666.3,486.4L660.7,474.0Z"/><path class="st" data-f="26" data-n="Michigan" d="M677.1,130.8L677.1,130.8L677.1,130.8ZM663.5,133.2L663.5,133.2L663.5,133.2ZM662.4,138.6L662.4,138.6L662.4,138.6ZM660.9,135.6L660.9,135.6L660.9,135.6ZM658.8,142.5L658.8,142.5L658.8,142.5ZM656.6,149.6L656.6,149.6L656.6,149.6ZM655.4,152.7L655.4,152.7L655.4,152.7ZM645.5,139.9L645.5,139.9L645.5,139.9ZM651.9,227.6L658.6,215.5L658.9,198.0L652.4,184.3L651.9,174.9L654.9,159.7L663.6,147.8L674.2,141.9L670.5,138.3L675.4,132.7L696.7,139.9L701.3,147.0L702.4,162.5L694.1,177.1L699.0,180.2L704.6,170.6L709.9,167.7L715.2,172.4L721.5,191.2L720.9,199.8L716.3,199.4L708.3,221.7L685.8,225.4L685.6,223.9ZM601.4,92.4L601.4,92.4L601.4,92.4ZM585.3,123.1L600.5,115.8L618.6,100.5L624.4,99.7L615.4,111.8L628.3,114.3L633.1,120.8L643.6,121.4L651.8,115.2L670.0,111.0L669.8,117.6L683.4,114.8L684.4,121.5L694.0,127.6L674.2,131.0L662.9,127.3L637.9,139.6L632.4,153.0L627.3,147.0L628.2,140.2L622.7,135.0L590.3,128.0Z"/><path class="st" data-f="36" data-n="New York" d="M899.3,195.7L899.3,195.7L899.3,195.7ZM896.7,198.0L896.7,198.0L896.7,198.0ZM868.9,217.2L866.6,221.4L868.9,217.2ZM815.5,153.8L815.5,153.8L815.5,153.8ZM814.2,153.7L814.2,153.7L814.2,153.7ZM767.5,200.3L780.3,186.1L774.8,176.0L783.8,171.7L799.8,171.9L809.0,169.2L819.3,161.1L815.0,146.4L820.5,141.3L832.3,124.4L857.6,117.8L862.0,134.0L863.6,148.6L867.1,150.3L871.0,167.6L871.1,184.0L874.1,208.3L899.5,201.8L885.7,213.0L871.7,219.3L869.2,216.4L870.1,209.0L855.0,204.0L849.7,202.4L840.9,192.1L768.6,206.4Z"/><path class="st" data-f="42" data-n="Pennsylvania" d="M756.1,209.0L767.5,200.3L768.6,206.4L840.9,192.1L849.7,202.4L855.0,204.0L849.6,213.8L849.9,220.8L860.6,230.8L850.8,241.4L844.9,244.6L782.3,256.9L764.5,259.9L761.1,239.2Z"/></g>
+      <g id="usLabs"></g>
+     </svg>
+    </figure>
+    <div>
+     <div class="keys"><button type="button" class="key" id="sunCheck">Check my map</button></div>
+     <div class="keys" id="sunYears" role="group" aria-label="Census year"><button type="button" class="key" data-y="0" aria-pressed="true">1950</button><button type="button" class="key" data-y="1" aria-pressed="false">1960</button><button type="button" class="key" data-y="2" aria-pressed="false">1970</button><button type="button" class="key" data-y="3" aria-pressed="false">1980</button></div>
+     <div class="readout" id="sunRead" aria-live="polite">Six states to mark: Michigan, New York, Pennsylvania, Florida, Arizona and California.</div>
+     <p class="legend" id="sunLegend"><span><i class="u-gain"></i>Gained share</span><span><i class="u-loss"></i>Lost share</span><span>U.S. Census Bureau, state resident population, 1950 to 1980.</span></p>
+     <p class="fxnote" id="sunFx"></p>
+    </div>
+   </div>
+   <p class="seatshead" id="sunSeatsHead">Seats in the U.S. House of Representatives</p>
+   <div class="seats" id="sunSeats"></div>
+  </div>
+  <div class="qbox"><h4>Track 09 report</h4>
+   <div class="q"><label for="q-sunbelt-1">Michigan grew by 45 percent from 1950 to 1980, but it ended with one fewer seat in Congress than in 1960. Explain how that can happen, and give two reasons from this lesson why so many Americans moved to Sunbelt states like Arizona and Florida.</label><textarea id="q-sunbelt-1" rows="5" data-q="Michigan grew by 45 percent from 1950 to 1980, but it ended with one fewer seat in Congress than in 1960. Explain how that can happen, and give two reasons from this lesson why so many Americans moved to Sunbelt states like Arizona and Florida."></textarea><small>About 100 to 150 words.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="terms" data-who="The laws, agencies and ideas behind the moves in this lesson." data-what="Key terms for postwar demographic change." data-when="1934 to 1980" data-where="The United States.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Key terms</span><span>For the reports</span></div>
+  <h2>Words to use<span class="dot">.</span></h2>
+  <div class="terms">
+   <div class="term"><b>Baby Boom</b>The jump in births from 1946 through 1964, about 76 million children in nineteen years.<i>Track 01</i></div>
+   <div class="term"><b>FHA and the GI Bill</b>The Federal Housing Administration (1934) insured long, low-down-payment mortgages. The GI Bill (1944) guaranteed home loans for veterans. Together they paid for the suburbs.<i>Track 02</i></div>
+   <div class="term"><b>Restrictive covenant</b>A promise written into a deed or lease that a home would not be sold or rented to people of certain races. In <em>Shelley v. Kraemer</em> (1948) the Supreme Court ruled courts could not enforce them.<i>Track 02</i></div>
+   <div class="term"><b>Redlining</b>Rating neighborhoods for lending risk and marking Black and immigrant neighborhoods "hazardous," which cut them off from loans.<i>Track 03</i></div>
+   <div class="term"><b>Suburbanization</b>The movement of people, stores and factories from central cities to the towns around them.<i>Track 04</i></div>
+   <div class="term"><b>Urban renewal</b>Federal programs under the Housing Acts of 1949 and 1954 that paid cities to clear neighborhoods they called blighted and rebuild them.<i>Track 05</i></div>
+   <div class="term"><b>Interstate Highway Act</b>The 1956 law that planned 41,000 miles of highway, 90 percent paid by the federal government.<i>Track 05</i></div>
+   <div class="term"><b>Immigration and Nationality Act</b>The 1965 law that ended quotas by national origin and gave visas by skills and family ties.<i>Track 06</i></div>
+   <div class="term"><b>Relocation and termination</b>Federal policies of the 1950s that moved Native Americans to cities and aimed to end reservations and tribal services.<i>Track 07</i></div>
+   <div class="term"><b>Reverse migration</b>The movement of Black Americans back to the South after about 1970, reversing the Great Migration.<i>Track 08</i></div>
+   <div class="term"><b>Sunbelt</b>The fast-growing states of the South and Southwest, from Florida to California.<i>Track 09</i></div>
+   <div class="term"><b>Apportionment</b>Dividing the 435 House seats among the states by population after each census.<i>Track 09</i></div>
+  </div>
+ </div>
+</section>
+
+<section class="track" id="close" data-who="You, your family and your town, and every American counted in a census since 1950." data-what="How the moves of 1945 to 1980 still shape where Americans live." data-when="1980 to today" data-where="Detroit, Michigan, and the whole United States.">
+ <div class="wrap">
+  <div class="slug"><span class="no">Track 10</span><span>Detroit and the nation</span><span>1980 to today</span><span>Still moving</span></div>
+  <div class="cols">
+   <div class="prose">
+    <h2>Still moving<span class="dot">.</span></h2>
+    <p>The census of 2020 counted 639,111 people in Detroit, about a third of its 1950 peak. Michigan now has 13 seats in the House of Representatives, six fewer than it had in the 1960s. Texas and Florida keep gaining seats. The moves you mapped in this lesson did not stop in 1980.</p>
+    <p>Some of the lines stayed too. The Birwood wall still runs south from Eight Mile Road, with murals painted on parts of it now. The freeway still runs where Hastings Street was. And the decisions that drew those lines, about loans, highways, immigration and reservations, were made by governments that could have drawn them differently.</p>
+    <p>Every family in this lesson moved for a reason: a job, a house, a loan, a war, a law, a promise or a threat. Some were pulled toward something better. Some were pushed out. Most were both.</p>
+   </div>
+   <figure class="plate"><img src="/storyhub/ush9/the-map-moved/assets/birwood-wall-1941.webp" width="1600" height="1233" alt="A long concrete wall made of panels between square posts runs across a grassy lot under a summer sky, with trees and a utility pole behind it." loading="lazy"><figcaption><b>Plate 12</b>The wall between a Black neighborhood and a new white subdivision near Eight Mile Road, Detroit, August 1941.<small>Photograph by John Vachon, Farm Security Administration, Library of Congress.</small></figcaption></figure>
+  </div>
+  <div class="qbox"><h4>Final report</h4>
+   <div class="q"><label for="q-close-1">Choose two moves from this lesson, for example the move to Levittown, the clearing of Black Bottom, relocation to Denver, or the move to the Sunbelt. For each, name who moved, one thing that pulled or pushed them, and one government decision that shaped the move. Then explain which of your two moves was more shaped by government, and why.</label><textarea id="q-close-1" rows="7" data-q="Choose two moves from this lesson, for example the move to Levittown, the clearing of Black Bottom, relocation to Denver, or the move to the Sunbelt. For each, name who moved, one thing that pulled or pushed them, and one government decision that shaped the move. Then explain which of your two moves was more shaped by government, and why."></textarea><small>About 150 to 250 words.</small></div>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Births: National Center for Health Statistics, National Vital Statistics System, annual births 1940 to 1975, as tabulated in PMC article PMC10162794, Table 1.</li>
+   <li>State and national population, 1950 to 1980, and House apportionment: U.S. Census Bureau.</li>
+   <li>Detroit and suburban populations, 1950 to 1980 and 2020: U.S. Census Bureau decennial counts.</li>
+   <li>Levittown: Pennsylvania Historical and Museum Commission, "Levittown, Pa.: Building the Suburban Dream" (the Myers family, 1957); Levittown lease clause as quoted by Martha Biondi.</li>
+   <li>Redlining and the Birwood wall: Home Owners' Loan Corporation, Greater Detroit Security Map and Area Descriptions, 1939, Record Group 195, National Archives; Michigan Historical Marker, "Birwood Wall"; Historic Detroit.</li>
+   <li>Black Bottom and Paradise Valley: Detroit Historical Society, Encyclopedia of Detroit; Ken Coleman, "Detroit's Black Bottom and Paradise Valley," <i>Humanities</i>, National Endowment for the Humanities, Fall 2021.</li>
+   <li>Immigration: Lyndon B. Johnson, Remarks at the Signing of the Immigration Bill, Liberty Island, October 3, 1965; Department of Homeland Security, Yearbook of Immigration Statistics 2019, Table 2.</li>
+   <li>Dearborn: <i>The Conversation</i>, on Dearborn's Arab American community and the 2023 American Community Survey.</li>
+   <li>Relocation: National Archives, records and educator materials on the Bureau of Indian Affairs relocation program.</li>
+   <li>Reverse migration: William H. Frey, "The New Great Migration: Black Americans' Return to the South, 1965–2000," Brookings Institution, May 2004.</li>
+  </ul>
+  <h3>Pictures</h3>
+  <ul>
+   <li>Plates 1 to 8, 11 and 12: Library of Congress Prints and Photographs Division (U.S. News &amp; World Report, Gottscho-Schleisner, LOOK Magazine, Farm Security Administration and Office of War Information, Balthazar Korab and Carol M. Highsmith collections), no known restrictions on publication.</li>
+   <li>Plates 9 and 10 and the 1939 security map: National Archives (LBJ Library White House Photo Office; Records of the Bureau of Indian Affairs; Records of the Federal Home Loan Bank Board).</li>
+   <li>State outlines: U.S. Census Bureau cartographic boundaries, through the us-atlas project.</li>
+  </ul>
+  <p>the desk · U.S. History 9 · Michigan standard 8.2.1, demographic changes</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+<script>
+(function(){
+'use strict';
+var D=document,root=D.documentElement;root.classList.add('js');
+var reduce=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+function $(s,r){return (r||D).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function pct(n,d){return (n/d*100).toFixed(1)+'%'}
+function press(group,btn){$$('.key',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+function clamp(v,a,b){return v<a?a:v>b?b:v}
+function ease(t){t=clamp(t,0,1);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function eout(t){t=clamp(t,0,1);return 1-Math.pow(1-t,3)}
+var FX={};
+
+/* ---------------- cast bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panel=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panel.hidden=true;return}panel.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var h=s.querySelector('h2');castNow.textContent=s.getAttribute('data-title')||(h?h.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+D.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- census data */
+var POP={"US":[151325798,179323175,203211926,226545805],"01":[3061743,3266740,3444165,3893888],"02":[128643,226167,300382,401851],"05":[1909511,1786272,1923295,2286435],"08":[1325089,1753947,2207259,2889964],"09":[2007280,2535234,3031709,3107576],"10":[318085,446292,548104,594338],"11":[802178,763956,756510,638333],"13":[3444578,3943116,4589575,5463105],"15":[499794,632772,768561,964691],"16":[588637,667191,712567,943935],"17":[8712176,10081158,11113976,11426518],"18":[3934224,4662498,5193669,5490224],"19":[2621073,2757537,2824376,2913808],"20":[1905299,2178611,2246578,2363679],"21":[2944806,3038156,3218706,3660777],"22":[2683516,3257022,3641306,4205900],"23":[913774,969265,992048,1124660],"24":[2343001,3100689,3922399,4216975],"25":[4690514,5148578,5689170,5737037],"27":[2982483,3413864,3804971,4075970],"28":[2178914,2178141,2216912,2520638],"29":[3954653,4319813,4676501,4916686],"30":[591024,674767,694409,786690],"31":[1325510,1411330,1483493,1569825],"32":[160083,285278,488738,800493],"33":[533242,606921,737681,920610],"34":[4835329,6066782,7168164,7364823],"35":[681187,951023,1016000,1302894],"37":[4061929,4556155,5082059,5881766],"38":[619636,632446,617761,652717],"39":[7946627,9706397,10652017,10797630],"40":[2233351,2328284,2559229,3025290],"41":[1521341,1768687,2091385,2633105],"44":[791896,859488,946725,947154],"45":[2117027,2382594,2590516,3121820],"46":[652740,680514,665507,690768],"47":[3291718,3567089,3923687,4591120],"48":[7711194,9579677,11196730,14229191],"49":[688862,890627,1059273,1461037],"50":[377747,389881,444330,511456],"51":[3318680,3966949,4648494,5346818],"53":[2378963,2853214,3409169,4132156],"54":[2005552,1860421,1744237,1949644],"55":[3434575,3951777,4417731,4705767],"56":[290529,330066,332416,469557],"04":[749587,1302161,1770900,2718215],"06":[10586223,15717204,19953134,23667902],"12":[2771305,4951560,6789443,9746324],"26":[6371766,7823194,8875083,9262078],"36":[14830192,16782304,18236967,17558072],"42":[10498012,11319366,11793909,11863895]};
+var US=POP.US;
+
+/* ---------------- 01 · births */
+(function(){
+ var B=[2559000,2703000,2989000,3104000,2939000,2858000,3411000,3817000,3637000,3649000,3632000,3820000,3909000,3959000,4071000,4097000,4210000,4300000,4246000,4286000,4257850,4268326,4167362,4098020,4027490,3760358,3606274,3520959,3501564,3600206,3737800,3563548,3266235,3146125,3170631,3153556];
+ var Y0=1940,svg=$('#bChart'),inp=$('#bYear'),out=$('#bOut'),rd=$('#bRead'),coh=$('#bCohort');
+ var L=46,R=712,T=12,Bm=230,max=4500000,bw=(R-L)/B.length,NS='http://www.w3.org/2000/svg',h='';
+ function y(v){return Bm-(Bm-T)*v/max}
+ h+='<rect class="band" x="'+(L+(1946-Y0)*bw).toFixed(1)+'" y="'+T+'" width="'+(19*bw).toFixed(1)+'" height="'+(Bm-T)+'"/>';
+ for(var g=1;g<=4;g++)h+='<line class="gl" x1="'+L+'" x2="'+R+'" y1="'+y(g*1e6)+'" y2="'+y(g*1e6)+'"/><text class="ax" x="'+(L-6)+'" y="'+(y(g*1e6)+4)+'" text-anchor="end">'+g+'M</text>';
+ B.forEach(function(v,i){var yr=Y0+i;h+='<rect class="bar'+(yr>=1946&&yr<=1964?' boom':'')+'" data-i="'+i+'" x="'+(L+i*bw+1.5).toFixed(1)+'" y="'+y(v).toFixed(1)+'" width="'+(bw-3).toFixed(1)+'" height="'+(Bm-y(v)).toFixed(1)+'"/>';if(yr%5===0)h+='<text class="ax" x="'+(L+i*bw+bw/2).toFixed(1)+'" y="'+(Bm+18)+'" text-anchor="middle">'+yr+'</text>'});
+ svg.innerHTML=h;
+ var bars=$$('.bar',svg);
+ function show(){
+  var yr=+inp.value,i=yr-Y0,v=B[i],boom=yr>=1946&&yr<=1964;out.textContent=yr;
+  bars.forEach(function(b,j){b.classList.toggle('sel',j===i)});
+  var d=v-B[5],s='<strong>'+yr+'</strong>: about <strong>'+fmt(v)+'</strong> babies were born in the United States. ';
+  if(yr<1946)s+='This is a wartime or Depression-era year, before the boom.';
+  else if(boom)s+='That is '+fmt(Math.abs(d))+(d>=0?' more':' fewer')+' than in 1945. It is a Baby Boom year.';
+  else s+='The boom is over. Births are '+(v<B[6]?'below':'above')+' the 1946 level.';
+  rd.innerHTML=s;
+  coh.innerHTML='<div><b>'+(yr+5)+'</b>starts kindergarten</div><div><b>'+(yr+14)+'</b>starts high school</div><div><b>'+(yr+18)+'</b>finishes high school, may start college</div><div><b>'+(yr+65)+'</b>turns 65</div>';
+ }
+ inp.addEventListener('input',show);
+ svg.addEventListener('click',function(e){var b=e.target.closest('.bar');if(b){inp.value=Y0+(+b.getAttribute('data-i'));show()}});
+ show();
+})();
+
+/* ---------------- 02 · the tract */
+var TRACT=(function(){
+ var stage=$('#tractStage'),art=$('#houseArt'),lots=$('#tLots'),rng=$('#tBuild'),cnt=$('#tCount'),lease=$('#tLease'),lt=$('#tLeaseText'),TOTAL=17447,SLOTS=116;
+ var api={slots:SLOTS,built:0,onchange:null};
+ function paint(v){stage.style.setProperty('--paint',v)}
+ function model(m){$$('.houseart',stage).forEach(function(h){h.classList.toggle('ranch',m==='ranch')})}
+ function build(){
+  var p=+rng.value/100,n=Math.round(p*SLOTS);api.built=n;
+  cnt.innerHTML=fmt(p*TOTAL)+'<small>houses built of '+fmt(TOTAL)+'</small>';
+  var have=lots.children.length;
+  while(have<n){var c=art.cloneNode(true);c.removeAttribute('id');lots.appendChild(c);have++}
+  while(have>n){lots.removeChild(lots.lastChild);have--}
+  model($('input[name=tModel]:checked').value);
+ }
+ $$('input[name=tPaint]').forEach(function(r){r.addEventListener('change',function(){if(api.onchange)api.onchange('paint');paint(r.value)})});
+ $$('input[name=tModel]').forEach(function(r){r.addEventListener('change',function(){if(api.onchange)api.onchange('model');model(r.value)})});
+ rng.addEventListener('input',function(){build();if(api.onchange)api.onchange('build')});
+ lease.addEventListener('click',function(){var on=lease.getAttribute('aria-pressed')!=='true';lease.setAttribute('aria-pressed',String(on));lt.hidden=!on;lease.textContent=on?'Hide the lease':'Read the lease';if(api.onchange)api.onchange('lease')});
+ paint($('input[name=tPaint]:checked').value);build();
+ return api;
+})();
+
+/* ---------------- 03 · the security map */
+var HOLC=(function(){
+ var TXT={
+  a:'<strong>Grade A, green, "Best."</strong> Newer neighborhoods, many at the edge of the city or past it, that appraisers expected to keep their value. Appraisers favored neighborhoods with no Black residents, and deed restrictions often kept Black families out. Loans were easy to get.',
+  b:'<strong>Grade B, blue, "Still desirable."</strong> Settled, mostly white neighborhoods that appraisers expected to stay stable. Banks lent here.',
+  c:'<strong>Grade C, yellow, "Definitely declining."</strong> Older houses, or neighborhoods appraisers thought were threatened by the arrival of Black, Jewish or immigrant families. Loans were harder to get and cost more.',
+  d:'<strong>Grade D, red, "Hazardous."</strong> Appraisers gave this grade to almost every neighborhood where Black families lived, whatever shape the houses were in. Banks and the FHA rarely lent here, so families could not borrow to buy or fix up a home, and the neighborhoods were starved of money.'};
+ var box=$('#holcGrades'),rd=$('#holcRead'),view=$('#holcView'),zb=$('#holcZoom'),api={grade:null,zoom:false,onchange:null};
+ box.addEventListener('click',function(e){var b=e.target.closest('.grade');if(!b)return;var g=b.getAttribute('data-g');api.grade=(api.grade===g)?null:g;$$('.grade',box).forEach(function(x){x.setAttribute('aria-pressed',String(x.getAttribute('data-g')===api.grade))});rd.innerHTML=api.grade?TXT[api.grade]:'Choose a grade.';if(api.onchange)api.onchange('grade')});
+ zb.addEventListener('click',function(){api.zoom=!api.zoom;zb.setAttribute('aria-pressed',String(api.zoom));zb.textContent=api.zoom?'Close magnifier':'Magnify';if(api.onchange)api.onchange('zoom');else view.classList.toggle('zoom',api.zoom)});
+ view.style.setProperty('--zx','50%');view.style.setProperty('--zy','62%');
+ return api;
+})();
+
+/* ---------------- 04 · city and suburb */
+var METRO=(function(){
+ var P={det:{n:'Detroit',p:[1849568,1670144,1511482,1203368],c:'shrank'},dbn:{n:'Dearborn',p:[94994,112007,104199,90660],c:'shrank'},liv:{n:'Livonia',p:[17634,66702,110109,104814],c:'grew'},sfd:{n:'Southfield',p:[0,31531,69298,75608],c:'doubled'},war:{n:'Warren',p:[42653,89246,179260,161134],c:'grew'},stg:{n:'Sterling Heights',p:[6509,14622,61365,108999],c:'doubled'}};
+ var ORDER=['none','shrank','grew','doubled'],NAME={none:'not colored yet',shrank:'shrank',grew:'grew',doubled:'more than doubled'};
+ var fig=$('#metroFig'),rd=$('#metroRead'),yk=$('#metroYears'),rb=$('#metroRaise'),api={P:P,year:1,raised:false,done:false,onchange:null,canRaise:false};
+ $$('.place',fig).forEach(function(el){
+  var k=el.getAttribute('data-p');P[k].el=el;P[k].pick='none';
+  function cyc(){var i=ORDER.indexOf(P[k].pick);P[k].pick=ORDER[i>=3?1:i+1];el.setAttribute('class','place c-'+P[k].pick);el.setAttribute('aria-label',P[k].n+'. Colored: '+NAME[P[k].pick]+'.');if(api.onchange)api.onchange('pick')}
+  el.addEventListener('click',cyc);
+  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();cyc()}});
+ });
+ function labels(){var y=api.year;$$('.pn',fig).forEach(function(t){var v=P[t.getAttribute('data-n')].p[y];t.textContent=v?fmt(v):'no count'})}
+ yk.addEventListener('click',function(e){var b=e.target.closest('.key');if(!b)return;press(yk,b);api.year=+b.getAttribute('data-y');labels();if(api.onchange)api.onchange('year')});
+ $('#metroCheck').addEventListener('click',function(){
+  var right=0,miss=[];Object.keys(P).forEach(function(k){var ok=P[k].pick===P[k].c;P[k].el.classList.toggle('wrong',!ok);if(ok)right++;else miss.push(P[k].n)});
+  if(right===6){api.done=true;rd.innerHTML='<strong>6 of 6.</strong> Detroit and Dearborn shrank. Livonia and Warren grew. Southfield and Sterling Heights more than doubled. The city emptied while the newer suburbs filled.'+(api.canRaise?' Now raise the map to see the people as height.':'');if(api.canRaise)rb.hidden=false}
+  else rd.innerHTML='<strong>'+right+' of 6.</strong> Look again at '+miss.join(', ')+'. Compare each place\'s 1960 and 1980 counts: is 1980 smaller, bigger, or more than twice as big?';
+  if(api.onchange)api.onchange('check');
+ });
+ rb.addEventListener('click',function(){api.raised=!api.raised;rb.setAttribute('aria-pressed',String(api.raised));rb.textContent=api.raised?'Flatten the map':'Raise the map';fig.classList.toggle('raised',api.raised);$$('.place',fig).forEach(function(p){p.setAttribute('tabindex',api.raised?'-1':'0')});if(api.onchange)api.onchange('raise')});
+ labels();
+ return api;
+})();
+
+/* ---------------- 05 · the freeway */
+var BB=(function(){
+ var LOTS=[['church','houses','grocery'],['jazz club','hotel','barber'],['restaurant','record shop','houses'],['houses','beauty shop','tailor'],
+  ['houses','doctor','drugstore'],['theater','pool hall','café'],['newspaper','bar','houses'],['church','houses','school'],
+  ['houses','houses','grocery'],['barber','funeral home','houses'],['church','bakery','houses'],['houses','houses','coal yard'],
+  ['houses','church','market'],['houses','laundry','shoe repair'],['houses','garage','houses'],['houses','houses','corner store']];
+ var COL=[1,2,4,5];
+ /* f full · s slated · g gone · p park · w freeway */
+ var ST=[
+  {y:'1945',k:'ffff ffff ffff ffff',fw:0,h:'Hastings Street',n:'Black Bottom and Paradise Valley are crowded and busy. Redlining and covenants keep Black families out of most of Detroit, so tens of thousands of people live here. Hastings Street is lined with Black-owned shops, churches, clubs and hotels.'},
+  {y:'1946',k:'ffff ffff ssss ssss',fw:0,h:'Hastings Street',n:'In April, Mayor Edward Jeffries asks for the power to clear the neighborhood. The city begins condemning property, using the law to force owners to sell for a public project.'},
+  {y:'1949',k:'ffff ffff sgsg gggg',fw:0,h:'Hastings Street',n:'The National Housing Act of 1949 pays cities to clear land they call blighted. Families get thirty days\' notice to leave. Many move to the Brewster-Douglass projects or to other crowded neighborhoods.'},
+  {y:'1954',k:'ffff ffff gggg gggg',fw:0,h:'Hastings Street',n:'Black Bottom is gone. Much of the cleared land sits empty for years. Paradise Valley, to the north, survives a few years more.'},
+  {y:'1959',k:'fssf fssf pggp pggp',fw:1,h:'Hastings Street',n:'Lafayette Park rises on the cleared land, and the people who move in are mostly white. The 1956 highway law pays for a freeway along Hastings Street, and the blocks in its path are marked.'},
+  {y:'1964',k:'fwwf fwwf pwwp pwwp',fw:2,h:'Chrysler Freeway',n:'The Chrysler Freeway runs where Hastings Street was. Paradise Valley\'s clubs, hotels and shops are gone.'}];
+ var map=$('#bbMap'),hast=$('#bbHast'),note=$('#bbNote'),keys=$('#bbYears'),blks=[],api={s:0,ST:ST,blks:blks,onchange:null};
+ for(var r=0;r<4;r++)for(var c=0;c<4;c++){var i=r*4+c,b=D.createElement('div');b.className='blk';b.style.gridRow=String(r+1);b.style.gridColumn=String(COL[c]);b.innerHTML=LOTS[i].map(function(t){return '<span>'+t+'</span>'}).join('')+'<i class="tower"></i><i class="tower"></i>';map.appendChild(b);blks.push(b)}
+ var CLS={f:'',s:' slated',g:' gone',p:' gone park',w:' gone fw'};
+ function set(s){
+  api.s=s;var st=ST[s],k=st.k.replace(/ /g,'');
+  blks.forEach(function(b,i){b.className='blk'+CLS[k.charAt(i)]});
+  map.classList.toggle('fw1',st.fw===1);map.classList.toggle('fw2',st.fw===2);
+  $('span',hast).textContent=st.h;
+  note.innerHTML='<b>'+st.y+'</b>'+st.n;
+  map.setAttribute('aria-label','Diagram of Hastings Street in '+st.y+'. '+st.n);
+  $$('.key',keys).forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-s')===s))});
+  if(api.onchange)api.onchange(s);
+ }
+ keys.addEventListener('click',function(e){var b=e.target.closest('.key');if(b)set(+b.getAttribute('data-s'))});
+ set(0);
+ return api;
+})();
+
+/* ---------------- 06 · arrivals */
+var ARR=(function(){
+ var A=[{d:'1950 to 1959',eu:1404973,as:135844,am:921644,mx:273847,af:13016,ot:23791,all:2499268},
+  {d:'1960 to 1969',eu:1133443,as:358563,am:1674185,mx:441824,af:23780,ot:23778,all:3213749},
+  {d:'1970 to 1979',eu:826327,as:1406526,am:1903636,mx:621218,af:71405,ot:40309,all:4248203},
+  {d:'1980 to 1989',eu:669694,as:2391356,am:2694504,mx:1009586,af:141987,ot:346838,all:6244379}];
+ var keys=$('#arrKeys'),board=$('#arrBoard'),bar=$('#arrBar'),rd=$('#arrRead'),api={d:0,before:null,after:null};
+ function set(i){
+  if(api.before)api.before();
+  api.d=i;var a=A[i];$('#arrDec').textContent=a.d;
+  $$('.brow',board).forEach(function(r){var k=r.getAttribute('data-r');$('.bnum',r).textContent=fmt(a[k]);$('.bpct',r).textContent=k==='all'?'100%':Math.round(a[k]/a.all*100)+'%'});
+  ['eu','as','am','af','ot'].forEach(function(k,j){bar.children[j].style.flexBasis=(a[k]/a.all*100).toFixed(2)+'%'});
+  var x=(a.all/A[0].all).toFixed(1),lead=['eu','as','am'].sort(function(p,q){return a[q]-a[p]})[0],NM={eu:'Europe',as:'Asia',am:'the Americas'};
+  rd.innerHTML='<strong>'+a.d+':</strong> '+fmt(a.all)+' new permanent residents'+(i?', '+x+' times as many as in the 1950s':'')+'. The most came from '+NM[lead]+'. Asia sent '+Math.round(a.as/a.all*100)+' percent and Europe '+Math.round(a.eu/a.all*100)+' percent.';
+  $$('.key',keys).forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-d')===i))});
+  if(api.after)api.after();
+ }
+ keys.addEventListener('click',function(e){var b=e.target.closest('.key');if(b&&+b.getAttribute('data-d')!==api.d)set(+b.getAttribute('data-d'))});
+ set(0);
+ return api;
+})();
+
+/* ---------------- 07 · promise and record */
+var CURL=(function(){
+ var box=$('#relCards'),api={before:null,after:null};
+ $$('.curl',box).forEach(function(b){b.addEventListener('click',function(){if(api.before)api.before(b);var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));if(api.after)api.after(b,on)})});
+ return api;
+})();
+
+/* ---------------- 08 · the return */
+var FLOW=(function(){
+ var F=[{p:'1965 to 1970',S:-287440,NE:58774,MW:127015,W:101651},{p:'1975 to 1980',S:108878,NE:-170366,MW:-47570,W:109058},{p:'1985 to 1990',S:179975,NE:-163214,MW:-66815,W:50054},{p:'1995 to 2000',S:346546,NE:-232885,MW:-64014,W:-49647}];
+ var NM={S:'South',NE:'Northeast',MW:'Midwest',W:'West'},C={},keys=$('#flowKeys'),svg=$('#flowMap'),rd=$('#flowRead'),nums=$('#flowNums'),api={p:0,arrows:[],C:C,onchange:null};
+ $$('#flowRegions path').forEach(function(p){C[p.getAttribute('data-r')]={x:+p.getAttribute('data-cx'),y:+p.getAttribute('data-cy'),el:p}});
+ var ag=D.createElementNS('http://www.w3.org/2000/svg','g');ag.id='flowArrows';svg.insertBefore(ag,nums);
+ function set(i){
+  api.p=i;var f=F[i],gain=[],loss=[],tg=0,h='';
+  Object.keys(NM).forEach(function(k){(f[k]>0?gain:loss).push(k);if(f[k]>0)tg+=f[k];C[k].el.setAttribute('class','reg '+(f[k]>0?'gain':'loss'))});
+  api.arrows=[];
+  loss.forEach(function(a){gain.forEach(function(b){var v=-f[a]*f[b]/tg,A=C[a],B=C[b],mx=(A.x+B.x)/2,my=(A.y+B.y)/2,dx=B.x-A.x,dy=B.y-A.y,cx=mx-dy*.18,cy=my+dx*.18;api.arrows.push({a:a,b:b,v:v,x0:A.x,y0:A.y,cx:cx,cy:cy,x1:B.x,y1:B.y});h+='<path class="arrow" d="M'+A.x+','+A.y+' Q'+cx.toFixed(1)+','+cy.toFixed(1)+' '+B.x+','+B.y+'" stroke-width="'+(2+v/9000).toFixed(1)+'" marker-end="url(#flowHead)"/>'})});
+  ag.innerHTML=h;
+  var t='';Object.keys(NM).forEach(function(k){var v=f[k];t+='<text class="rl" x="'+C[k].x+'" y="'+(C[k].y-12)+'">'+NM[k]+'</text><text class="rn" x="'+C[k].x+'" y="'+(C[k].y+10)+'">'+(v>0?'+':'−')+fmt(Math.abs(v))+'</text>'});nums.innerHTML=t;
+  var big=gain.slice().sort(function(a,b){return f[b]-f[a]})[0];
+  rd.innerHTML='<strong>'+f.p+':</strong> The South '+(f.S<0?'lost '+fmt(-f.S)+' Black residents on net to the other regions.':'gained '+fmt(f.S)+' Black residents on net.')+' '+(big==='S'?'No region gained more.':'The '+NM[big]+' gained the most, '+fmt(f[big])+'.')+loss.filter(function(k){return k!=='S'}).map(function(k){return ' The '+NM[k]+' lost '+fmt(-f[k])+'.'}).join('');
+  $$('.key',keys).forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-p')===i))});
+  if(api.onchange)api.onchange(i);
+ }
+ keys.addEventListener('click',function(e){var b=e.target.closest('.key');if(b)set(+b.getAttribute('data-p'))});
+ set(0);
+ return api;
+})();
+
+/* ---------------- 09 · the Sunbelt */
+var SUN=(function(){
+ var PICK={'26':'loss','36':'loss','42':'loss','12':'gain','04':'gain','06':'gain'};
+ var SEATS=[['Michigan',[18,19,19,18]],['California',[30,38,43,45]],['Florida',[8,12,15,19]],['Texas',[22,23,24,27]],['Arizona',[2,3,4,5]],['New York',[43,41,39,34]],['Pennsylvania',[30,27,25,23]],['Ohio',[23,24,23,21]],['Illinois',[25,24,24,22]]];
+ var YR=['1950','1960','1970','1980'],fig=$('#usFig'),rd=$('#sunRead'),yk=$('#sunYears'),api={y:0,done:false,onchange:null,PICK:PICK};
+ var st={};
+ $$('#usStates path').forEach(function(p){var f=p.getAttribute('data-f');st[f]=p;if(PICK[f]){p.pick='none';p.setAttribute('class','st pick');p.setAttribute('tabindex','0');p.setAttribute('role','button');var nm=p.getAttribute('data-n');p.setAttribute('aria-label',nm+'. Not marked yet.');
+  function cyc(){if(api.done)return;p.pick=p.pick==='gain'?'loss':'gain';p.setAttribute('class','st pick u-'+p.pick);p.setAttribute('aria-label',nm+'. Marked: '+(p.pick==='gain'?'gained share':'lost share')+'.');if(api.onchange)api.onchange('pick')}
+  p.addEventListener('click',cyc);p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();cyc()}})}});
+ function chg(f){var p=POP[f];return (p[3]/p[0]-1)*100}
+ function bin(v){return v<50?0:v<100?1:v<150?2:v<250?3:4}
+ function seats(){var y=api.y;$('#sunSeatsHead').textContent='Seats in the U.S. House of Representatives after the '+YR[y]+' census'+(y?' (change since 1950)':'');$('#sunSeats').innerHTML=SEATS.map(function(s){var d=s[1][y]-s[1][0];return '<div><b>'+s[1][y]+'</b>'+s[0]+(y?' ('+(d>0?'+':d<0?'−':'±')+Math.abs(d)+')':'')+'</div>'}).join('')}
+ function read(){var y=api.y,s='<strong>'+YR[y]+' census:</strong> ';s+=['06','36','12','26','04','42'].map(function(f){return st[f].getAttribute('data-n')+' '+pct(POP[f][y],US[y])}).join(', ');rd.innerHTML=s+' of all Americans.'}
+ $('#sunCheck').addEventListener('click',function(){
+  var right=0,miss=[];Object.keys(PICK).forEach(function(f){var ok=st[f].pick===PICK[f];if(ok)right++;else miss.push(st[f].getAttribute('data-n'));st[f].classList.toggle('wrong',!ok)});
+  if(right<6){rd.innerHTML='<strong>'+right+' of 6.</strong> Look again at '+miss.join(', ')+'. A state gained share only if it grew faster than the country\'s 50 percent.';return}
+  api.done=true;
+  Object.keys(st).forEach(function(f){var p=st[f];var c='st g'+bin(chg(f))+(PICK[f]?' pick':'');p.setAttribute('class',c);p.setAttribute('aria-label',p.getAttribute('data-n')+', grew '+Math.round(chg(f))+' percent, 1950 to 1980.')});
+  $('#sunLegend').innerHTML='<span><i class="g0"></i>Under 50% (lost share)</span><span><i class="g1"></i>50 to 99%</span><span><i class="g2"></i>100 to 149%</span><span><i class="g3"></i>150 to 249%</span><span><i class="g4"></i>250% or more</span><span>Growth 1950 to 1980. U.S. Census Bureau.</span>';
+  var lab='';Object.keys(PICK).forEach(function(f){var b=st[f].getBBox?st[f].getBBox():null;if(b)lab+='<text class="lab" x="'+(b.x+b.width/2).toFixed(0)+'" y="'+(b.y+b.height/2+4).toFixed(0)+'">'+(chg(f)>0?'+':'')+Math.round(chg(f))+'%</text>'});$('#usLabs').innerHTML=lab;
+  $$('.key',yk).forEach(function(b){b.disabled=false});
+  rd.innerHTML='<strong>6 of 6.</strong> Florida, Arizona and California grew far faster than the country and gained share. New York, Pennsylvania and Michigan lost share. Michigan grew 45 percent and still fell behind. Now step through the census years.';
+  if(api.onchange)api.onchange('check');
+ });
+ yk.addEventListener('click',function(e){var b=e.target.closest('.key');if(!b||b.disabled)return;press(yk,b);api.y=+b.getAttribute('data-y');seats();read();if(api.onchange)api.onchange('year')});
+ $$('.key',yk).forEach(function(b){b.disabled=true});
+ seats();
+ return api;
+})();
+
+/* ================================================================ HTML in canvas
+   Eleven effects draw the page's own live HTML into canvases with drawElementImage:
+   the 1950 dot map that becomes the title, headings that print like atlas plates,
+   photographs that develop out of census dots, the tract of identical houses, the
+   redlining map's grade filter and magnifier, the raised census map of metro Detroit,
+   the freeway cut through Hastings Street, the arrivals board, the promise cards,
+   the migration streams and the Sunbelt dot shares. Where the browser cannot do this
+   (anything before Chrome 157, Firefox, Safari, or #flat in the address), the plain
+   page stays exactly as it is and every instrument still works. */
+var HIC=(function(){try{if(/[#&](flat|fallback)\b/.test(location.hash))return false;var p=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;return !!p&&typeof p.drawElementImage==='function'&&typeof HTMLCanvasElement.prototype.requestPaint==='function'}catch(e){return false}})();
+function off(w,h){var x=D.createElement('canvas');x.width=Math.max(1,w|0);x.height=Math.max(1,h|0);return x}
+function copyOf(c){var x=off(c.width,c.height);x.getContext('2d').drawImage(c,0,0);return x}
+function cut(c,r,d){var x=off(Math.round(r.w*d),Math.round(r.h*d));x.getContext('2d').drawImage(c,Math.round(r.x*d),Math.round(r.y*d),x.width,x.height,0,0,x.width,x.height);return x}
+function rectIn(e,h){var a=e.getBoundingClientRect(),b=h.getBoundingClientRect();return {x:a.left-b.left,y:a.top-b.top,w:a.width,h:a.height}}
+function dev(S){S.ctx.setTransform(1,0,0,1,0,0)}
+function css(S){S.ctx.setTransform(S.dpr,0,0,S.dpr,0,0)}
+/* A last full draw at 0,0 with zero alpha leaves no ghost but keeps clicks, focus and the keyboard mapped to where things are shown. */
+function hit(S){var ctx=S.ctx;css(S);ctx.shadowBlur=0;ctx.globalCompositeOperation='source-over';ctx.globalAlpha=0;ctx.drawElementImage(S.el,0,0,S.W,S.H);ctx.globalAlpha=1}
+function hic(el,o){
+ if(!HIC||!el)return null;
+ var home=el.parentNode,c=D.createElement('canvas'),ctx=null;
+ c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');c.className='hic'+(o.cls?' '+o.cls:'');
+ try{ctx=c.getContext('2d')}catch(e){}
+ if(!ctx)return null;
+ var cs=getComputedStyle(el),mg=[cs.marginTop,cs.marginRight,cs.marginBottom,cs.marginLeft].join(' ');
+ el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);c.style.margin=mg;el.style.margin='0';
+ var S={c:c,ctx:ctx,el:el,W:0,H:0,dpr:1,t:0,dt:0,changed:true,busy:false,dead:false,visible:true,kick:kick,undo:undo,paints:0,seen:false};
+ var t0=performance.now(),last=t0,armed=false,errs=0,rq=0;
+ function layout(){
+  rq=0;if(S.dead)return;
+  var w=Math.max(1,Math.round(c.getBoundingClientRect().width||home.clientWidth));
+  if(w!==S.W)el.style.width=w+'px';
+  var h=Math.max(1,el.offsetHeight),d=Math.min(o.maxDpr||2,window.devicePixelRatio||1);
+  if(w!==S.W||h!==S.H||d!==S.dpr){S.W=w;S.H=h;S.dpr=d;c.style.height=h+'px';c.width=Math.round(w*d);c.height=Math.round(h*d);S.changed=true;S.sized=(S.sized||0)+1}
+  kick();
+ }
+ function later(){if(!rq)rq=requestAnimationFrame(layout)}
+ function kick(){if(!S.dead&&S.visible)try{c.requestPaint()}catch(e){}}
+ c.addEventListener('paint',function(ev){
+  if(S.dead)return;
+  var now=performance.now();S.dt=Math.min(.1,(now-last)/1000);last=now;S.t=(now-t0)/1000;
+  if(!ev.changedElements||ev.changedElements.length)S.changed=true;
+  try{
+   ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.shadowBlur=0;ctx.clearRect(0,0,c.width,c.height);
+   ctx.setTransform(S.dpr,0,0,S.dpr,0,0);
+   o.draw(S);S.changed=false;S.paints++;errs=0;
+  }catch(e){
+   if(++errs>3){undo(e);return}
+   try{ctx.setTransform(S.dpr,0,0,S.dpr,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.drawElementImage(el,0,0,S.W,S.H)}catch(e2){}
+   S.changed=true;kick();return;
+  }
+  if(S.busy&&S.visible)kick();
+ });
+ function undo(why){
+  if(S.dead)return;S.dead=true;
+  try{console.info('[the-map-moved] plain version:',String(why&&why.message||why))}catch(e){}
+  el.style.width='';el.style.margin='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(o.off)o.off(S);
+ }
+ function arm(){if(armed)return;armed=true;setTimeout(function(){if(!S.paints)undo('no paint event')},3500)}
+ if('IntersectionObserver' in window){
+  new IntersectionObserver(function(es){S.visible=es[es.length-1].isIntersecting;if(S.visible){arm();kick()}},{rootMargin:'80px 0px'}).observe(c);
+  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!S.seen){S.seen=true;if(o.seen)o.seen(S);kick()}})},{threshold:o.seeAt||.35}).observe(c);
+ }else{arm();S.seen=true}
+ if('ResizeObserver' in window){var ro=new ResizeObserver(later);ro.observe(c);ro.observe(el)}
+ addEventListener('resize',later);
+ if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){S.changed=true;S.fontsAt=S.t;later()});
+ layout();
+ return S;
+}
+
+/* ---- the state map: paths, areas and random points inside each state */
+var GEO=(function(){
+ var list=[],tc=off(1,1).getContext('2d');
+ $$('#usStates path').forEach(function(p){
+  var d=p.getAttribute('d'),f=p.getAttribute('data-f'),n=d.match(/-?\d+(?:\.\d+)?/g)||[],b=[1e9,1e9,-1e9,-1e9],P=null;
+  for(var i=0;i+1<n.length;i+=2){var x=+n[i],y=+n[i+1];if(x<b[0])b[0]=x;if(x>b[2])b[2]=x;if(y<b[1])b[1]=y;if(y>b[3])b[3]=y}
+  try{P=new Path2D(d)}catch(e){}
+  if(P&&POP[f])list.push({f:f,P:P,b:b,pts:[]});
+ });
+ function points(s,n){
+  var tries=0,b=s.b;
+  while(s.pts.length<n*2&&tries<n*500){tries++;var x=b[0]+Math.random()*(b[2]-b[0]),y=b[1]+Math.random()*(b[3]-b[1]);if(tc.isPointInPath(s.P,x,y))s.pts.push(x,y)}
+  while(s.pts.length<n*2)s.pts.push((b[0]+b[2])/2,(b[1]+b[3])/2);
+  return s.pts;
+ }
+ function alloc(N,y){
+  var tot=0,used=0,parts=[];list.forEach(function(s){tot+=POP[s.f][y]});
+  list.forEach(function(s){var e=POP[s.f][y]/tot*N,k=Math.floor(e);parts.push({s:s,k:k,r:e-k});used+=k});
+  parts.slice().sort(function(a,b){return b.r-a.r}).slice(0,N-used).forEach(function(p){p.k++});
+  return parts;
+ }
+ return {list:list,points:points,alloc:alloc};
+})();
+
+if(HIC){
+
+/* ---- 1 · hero: the 1950 census as dots, flying in to spell the title */
+FX.hero=(function(){
+ var el=$('#heroCopy'),h1=el&&$('h1',el),sub=h1&&$('.sub',h1);if(!el||!h1||!sub)return null;
+ var N=0,hx,hy,x,y,vx,vy,sx,sy,col,dl,mv,G=null,born=-1,ptr={x:-1e4,y:-1e4},lastSwap=0,perDot=0,MAP=null;
+ function geom(S){
+  var ctx=S.ctx,W=S.W,H=S.H,r1=rectIn(h1,el),rs=rectIn(sub,el),T={x:r1.x,y:r1.y,w:r1.w,h:Math.max(10,rs.y-r1.y)},d=S.dpr;
+  ctx.drawElementImage(el,T.x,T.y,T.w,T.h,T.x,T.y,T.w,T.h);
+  var px=Math.max(0,Math.floor(T.x*d)),py=Math.max(0,Math.floor(T.y*d)),pw=Math.min(S.c.width-px,Math.ceil(T.w*d)),ph=Math.min(S.c.height-py,Math.ceil(T.h*d));
+  var id=ctx.getImageData(px,py,pw,ph).data;dev(S);ctx.clearRect(0,0,S.c.width,S.c.height);css(S);
+  function at(cx,cy){var ix=Math.round((cx-T.x)*d),iy=Math.round((cy-T.y)*d);if(ix<0||iy<0||ix>=pw||iy>=ph)return -1;return (iy*pw+ix)*4}
+  var cnt=0;for(var yy=T.y+1;yy<T.y+T.h;yy+=2)for(var xx=T.x+1;xx<T.x+T.w;xx+=2){var k=at(xx,yy);if(k>=0&&id[k+3]>150)cnt++}
+  var target=W<640?1500:2700,g=clamp(2*Math.sqrt(cnt/target),2.6,7.5),pts=[];
+  for(yy=T.y+g/2;yy<T.y+T.h;yy+=g)for(xx=T.x+g/2;xx<T.x+T.w;xx+=g){k=at(xx,yy);if(k>=0&&id[k+3]>150)pts.push(xx,yy,id[k]>id[k+1]+60?1:0)}
+  return {T:T,rs:rs,g:g,pts:pts,W:W,H:H};
+ }
+ function build(S,intro){
+  G=geom(S);var n=G.pts.length/3;N=n;
+  hx=new Float32Array(n);hy=new Float32Array(n);x=new Float32Array(n);y=new Float32Array(n);vx=new Float32Array(n);vy=new Float32Array(n);sx=new Float32Array(n);sy=new Float32Array(n);col=new Uint8Array(n);dl=new Float32Array(n);mv=new Float32Array(n);
+  var order=[];for(var i=0;i<n;i++)order.push(i);
+  order.sort(function(a,b){return G.pts[a*3]-G.pts[b*3]});
+  /* the 1950 census, one dot per (population / n) people, placed inside each state */
+  var sc=Math.min(G.W/975,G.H/610)*.94,ox=(G.W-975*sc)/2,oy=clamp(G.T.y+G.T.h/2-305*sc,0,Math.max(0,G.H-610*sc)),start=[];
+  GEO.alloc(n,0).forEach(function(p){var pts=GEO.points(p.s,p.k);for(var j=0;j<p.k;j++)start.push(ox+pts[j*2]*sc,oy+pts[j*2+1]*sc)});
+  var so=[];for(i=0;i<start.length/2;i++)so.push(i);so.sort(function(a,b){return start[a*2]-start[b*2]});
+  for(i=0;i<n;i++){var k=order[i],m=so[i]!=null?so[i]:0;hx[k]=G.pts[k*3];hy[k]=G.pts[k*3+1];col[k]=G.pts[k*3+2];sx[k]=start[m*2]||hx[k];sy[k]=start[m*2+1]||hy[k];x[k]=intro?sx[k]:hx[k];y[k]=intro?sy[k]:hy[k];dl[k]=.75+(hx[k]/G.W)*.55+Math.random()*.3}
+  perDot=US[0]/n;MAP={sc:sc,ox:ox,oy:oy};
+ }
+ function copy(S,a){
+  var ctx=S.ctx,W=S.W,H=S.H,T=G.T,rs=G.rs,b=T.y+rectIn(h1,el).h;
+  ctx.globalAlpha=a;
+  if(T.y>0)ctx.drawElementImage(el,0,0,W,T.y,0,0,W,T.y);
+  ctx.drawElementImage(el,rs.x,rs.y,rs.w,rs.h,rs.x,rs.y,rs.w,rs.h);
+  if(H-b>0)ctx.drawElementImage(el,0,b,W,H-b,0,b,W,H-b);
+  ctx.globalAlpha=1;
+ }
+ function dots(ctx,r,alpha){
+  ctx.globalAlpha=alpha;
+  for(var c=0;c<2;c++){ctx.fillStyle=c?'#ff6b52':'#f6f1e6';ctx.beginPath();for(var i=0;i<N;i++)if(col[i]===c&&!(mv[i]>0)){ctx.moveTo(x[i]+r,y[i]);ctx.arc(x[i],y[i],r,0,6.2832)}ctx.fill()}
+  ctx.fillStyle='#f3c27f';ctx.beginPath();for(i=0;i<N;i++)if(mv[i]>0){ctx.moveTo(x[i]+r*1.25,y[i]);ctx.arc(x[i],y[i],r*1.25,0,6.2832)}ctx.fill();
+  ctx.globalAlpha=1;
+ }
+ var S=hic(el,{cls:'herofx',draw:function(S){
+  var ctx=S.ctx;
+  if(!G||G.W!==S.W||G.H!==S.H||(S.changed&&S.fontsAt!=null&&S.fontsAt>=S.t-.2)){var fresh=!G;build(S,fresh&&!reduce);if(fresh)born=S.t;S.fontsAt=null}
+  var t=S.t-born,r=G.g*.46,intro=!reduce&&t<3.1;
+  if(intro&&t<2.2&&MAP){
+   var ma=t<.5?t/.5:1-clamp((t-.9)/1,0,1);
+   ctx.save();ctx.translate(MAP.ox,MAP.oy);ctx.scale(MAP.sc,MAP.sc);ctx.globalAlpha=.32*ma;ctx.strokeStyle='#8fa3b8';ctx.lineWidth=1/MAP.sc;GEO.list.forEach(function(s){ctx.stroke(s.P)});ctx.restore();
+   ctx.globalAlpha=ma;ctx.fillStyle='#f3c27f';ctx.font='500 12px "IBM Plex Mono",monospace';ctx.fillText('1950 CENSUS · '+fmt(US[0])+' AMERICANS · ONE DOT ≈ '+fmt(Math.round(perDot/1000)*1000)+' PEOPLE',Math.max(0,G.T.x),Math.max(14,MAP.oy+4));ctx.globalAlpha=1;
+  }
+  var dt=Math.min(S.dt,.033);
+  if(intro){
+   for(var i=0;i<N;i++){var p=ease((t-dl[i])/1.15);x[i]=sx[i]+(hx[i]-sx[i])*p;y[i]=sy[i]+(hy[i]-sy[i])*p-Math.sin(p*Math.PI)*28}
+   dots(ctx,r,clamp(t/.45,0,1));
+   copy(S,clamp((t-2.15)/.7,0,1));
+   S.busy=true;
+  }else if(!reduce){
+   if(S.t-lastSwap>.3&&N>40){lastSwap=S.t;for(var q=0;q<1;q++){var a=(Math.random()*N)|0,b=(Math.random()*N)|0;if(col[a]===col[b]&&Math.abs(hx[a]-hx[b])>G.W*.2){var tx=hx[a],ty=hy[a];hx[a]=hx[b];hy[a]=hy[b];hx[b]=tx;hy[b]=ty;mv[a]=mv[b]=1.6}}}
+   var R=Math.max(60,G.g*16),R2=R*R;
+   for(i=0;i<N;i++){
+    var k=mv[i]>0?7:70,c=mv[i]>0?5:15,ax=(hx[i]-x[i])*k-vx[i]*c,ay=(hy[i]-y[i])*k-vy[i]*c,dx=x[i]-ptr.x,dy=y[i]-ptr.y,d2=dx*dx+dy*dy;
+    if(d2<R2&&d2>.01){var dd=Math.sqrt(d2),f=(1-dd/R)*2600;ax+=dx/dd*f;ay+=dy/dd*f}
+    if(mv[i]>0)mv[i]-=dt;
+    vx[i]+=ax*dt;vy[i]+=ay*dt;x[i]+=vx[i]*dt;y[i]+=vy[i]*dt;
+   }
+   dots(ctx,r,1);copy(S,1);S.busy=true;
+  }else{dots(ctx,r,1);copy(S,1);S.busy=false}
+  hit(S);
+ }});
+ if(!S)return null;
+ if(!reduce){
+  S.c.addEventListener('pointermove',function(e){var b=S.c.getBoundingClientRect();ptr.x=e.clientX-b.left;ptr.y=e.clientY-b.top});
+  S.c.addEventListener('pointerleave',function(){ptr.x=ptr.y=-1e4});
+ }
+ return S;
+})();
+
+/* ---- 2 · headings print like an atlas plate: red and blue plates slide into register */
+FX.heads=reduce?[]:$$('section.track h2').map(function(h){
+ var A=null,Rd=null,Bl=null,t0=-1;
+ function tint(src,c){var x=copyOf(src),g=x.getContext('2d');g.globalCompositeOperation='source-in';g.fillStyle=c;g.fillRect(0,0,x.width,x.height);return x}
+ return hic(h,{cls:'h2c',seeAt:.6,seen:function(S){t0=-2},draw:function(S){
+  var ctx=S.ctx,d=S.dpr;
+  if(S.changed||!A){ctx.drawElementImage(h,0,0,S.W,S.H);A=copyOf(S.c);Rd=tint(A,'#c2412f');Bl=tint(A,'#2f6fb0');dev(S);ctx.clearRect(0,0,S.c.width,S.c.height)}
+  if(t0===-2)t0=S.t;
+  var p=t0<0?0:eout((S.t-t0)/1.25),o=1-p;dev(S);
+  if(p<1){
+   ctx.globalAlpha=.35+.65*Math.min(1,p*2.2);ctx.globalCompositeOperation='multiply';
+   ctx.drawImage(Rd,-18*o*d,8*o*d);ctx.drawImage(Bl,15*o*d,-7*o*d);
+   ctx.globalCompositeOperation='source-over';ctx.globalAlpha=p*p;ctx.drawImage(A,0,0);ctx.globalAlpha=1;
+   S.busy=t0>=0;
+  }else{ctx.drawImage(A,0,0);S.busy=false}
+ }});
+});
+
+/* ---- 3 · plates develop out of census dots when they scroll into view */
+FX.plates=reduce?[]:$$('figure.plate').map(function(fig){
+ var img=$('img',fig);if(!img)return null;
+ var dots=null,t0=-1;
+ img.addEventListener('load',function(){dots=null;if(S)S.kick()});
+ function grid(S,r){
+  var d=S.dpr,ctx=S.ctx,px=Math.max(0,Math.floor(r.x*d)),py=Math.max(0,Math.floor(r.y*d)),pw=Math.max(1,Math.min(S.c.width-px,Math.floor(r.w*d))),ph=Math.max(1,Math.min(S.c.height-py,Math.floor(r.h*d)));
+  var id=ctx.getImageData(px,py,pw,ph).data,s=clamp(r.w/46,6,12),out=[];
+  for(var yy=s/2;yy<r.h;yy+=s)for(var xx=s/2;xx<r.w;xx+=s){var k=(Math.floor(yy*d)*pw+Math.floor(xx*d))*4,R=id[k],G=id[k+1],B=id[k+2],L=(R*.3+G*.59+B*.11)/255;out.push(r.x+xx,r.y+yy,s*.56*Math.sqrt(1-L)+.4,R*.8|0,G*.8|0,B*.8|0,Math.random()*6.283,Math.random())}
+  return {s:s,a:out,r:r};
+ }
+ var S=hic(fig,{seeAt:.3,seen:function(S){if(t0<0)t0=-2},draw:function(S){
+  var ctx=S.ctx;ctx.drawElementImage(fig,0,0,S.W,S.H);
+  var r=rectIn(img,fig);
+  if(!(img.complete&&img.naturalWidth)){ctx.fillStyle='#ece5d4';ctx.fillRect(r.x,r.y,r.w,r.h);if(S.visible&&img.loading==='lazy')img.loading='eager';return}
+  if(t0===-2)t0=S.t;
+  if(t0>=0&&S.t-t0>2.3){S.busy=false;dots=null;return}
+  if(!dots||S.changed&&Math.abs(dots.r.w-r.w)>.5)dots=grid(S,r);
+  var q=t0<0?0:S.t-t0,a=dots.a,rev=ease((q-.9)/1.1);
+  ctx.save();ctx.beginPath();ctx.rect(r.x,r.y,r.w,r.h);ctx.clip();
+  ctx.globalAlpha=1-rev;ctx.fillStyle='#f4eee0';ctx.fillRect(r.x,r.y,r.w,r.h);
+  for(var i=0;i<a.length;i+=8){
+   var gx=a[i],gy=a[i+1],arr=eout((q-a[i+7]*.5)/.8),sp=(1-arr)*34,px=gx+Math.cos(a[i+6])*sp,py=gy+Math.sin(a[i+6])*sp,rr=a[i+2]*(t0<0?.0:arr);
+   if(rr<.3)continue;
+   ctx.fillStyle='rgb('+a[i+3]+','+a[i+4]+','+a[i+5]+')';ctx.beginPath();ctx.arc(px,py,rr,0,6.2832);ctx.fill();
+  }
+  ctx.restore();ctx.globalAlpha=1;
+  S.busy=t0>=0;
+ }});
+ if(S&&'IntersectionObserver' in window)new IntersectionObserver(function(es){if(es[0].isIntersecting&&img.loading==='lazy')img.loading='eager'},{rootMargin:'600px 0px'}).observe(S.c);
+ return S;
+});
+
+/* ---- 4 · the tract: one model house, copied into rows of streets */
+FX.tract=(function(){
+ var st=$('#tractStage'),art=$('#houseArt'),field=$('#tField'),lt=$('#tLeaseText'),fl=$('.fl',field);if(!st)return null;
+ var ROWS=[24,21,18,16,14,12,11],slots=null,born=[],shown=0,rip=null,leaseT=-1;
+ function layoutSlots(fr,ar){
+  var top=fr.y+40,bot=fr.y+fr.h-10,asp=ar.w/ar.h,out=[],R=ROWS.length;
+  for(var k=R-1;k>=0;k--){
+   var f=Math.pow((k+1)/R,1.25),base=top+(bot-top)*f,rw=(fr.w-20)*(.62+.38*(k+1)/R),n=ROWS[k],w=rw/(n*1.08),h=w/asp,x0=fr.x+(fr.w-rw)/2;
+   for(var j=0;j<n;j++)out.push({x:x0+j*rw/n+(rw/n-w)/2,y:base-h,w:w,h:h,k:k});
+  }
+  return out;
+ }
+ TRACT.onchange=function(what){
+  if(!S||S.dead)return;
+  if((what==='paint'||what==='model')&&S.paints&&!reduce)rip={snap:copyOf(S.c),t0:-1};
+  if(what==='lease')leaseT=-1;
+  S.kick();
+ };
+ var S=hic(st,{draw:function(S){
+  var ctx=S.ctx,d=S.dpr;
+  ctx.drawElementImage(st,0,0,S.W,S.H);
+  var fr=rectIn(field,st),ar=rectIn(art,st);
+  if(!slots||S.changed)slots=layoutSlots(fr,ar);
+  var n=TRACT.built,busy=false;
+  for(var i=shown;i<n;i++)born[i]=reduce?-9:S.t+(i-shown)*.03;
+  shown=n;
+  if(rip&&rip.t0<0)rip.t0=S.t;
+  ctx.save();ctx.beginPath();ctx.rect(fr.x+1,fr.y+1,fr.w-2,fr.h-2);ctx.clip();
+  var sky=ctx.createLinearGradient(0,fr.y,0,fr.y+fr.h*.34);sky.addColorStop(0,'rgba(176,206,222,.95)');sky.addColorStop(1,'rgba(176,206,222,0)');ctx.fillStyle=sky;ctx.fillRect(fr.x,fr.y,fr.w,fr.h*.34);
+  var flr=rectIn(fl,st);ctx.drawElementImage(st,flr.x,flr.y,flr.w,flr.h,flr.x,flr.y,flr.w,flr.h);
+  var lastK=-1;
+  /* back rows first so the front rows overlap them */
+  var order=[];for(i=0;i<n;i++)order.push(i);order.sort(function(a,b){return slots[a].k-slots[b].k});
+  order.forEach(function(i){
+   var s=slots[i];if(!s)return;
+   if(s.k!==lastK){lastK=s.k;var rs=slots.filter(function(z){return z.k===s.k});var a=rs[0],b=rs[rs.length-1];ctx.fillStyle='rgba(120,116,104,.55)';ctx.fillRect(a.x-a.w*.3,a.y+a.h,(b.x+b.w)-(a.x-a.w*.3)+a.w*.3,Math.max(2,a.h*.2))}
+   var g=born[i]==null?1:eout((S.t-born[i])/.35);if(g<1)busy=true;if(g<=0)return;
+   var hh=s.h*g,yy=s.y+s.h-hh;
+   if(rip&&S.t-rip.t0<i*.012+.05){busy=true;dev(S);ctx.drawImage(rip.snap,s.x*d,yy*d,s.w*d,hh*d,s.x*d,yy*d,s.w*d,hh*d);css(S)}
+   else ctx.drawElementImage(st,ar.x,ar.y,ar.w,ar.h,s.x,yy,s.w,hh);
+  });
+  if(rip&&S.t-rip.t0>n*.012+.1)rip=null;
+  if(!lt.hidden){
+   if(leaseT<0)leaseT=S.t;var la=reduce?1:eout((S.t-leaseT)/.5);if(la<1)busy=true;
+   ctx.globalCompositeOperation='multiply';ctx.globalAlpha=la;ctx.fillStyle='#ecb5aa';ctx.fillRect(fr.x,fr.y,fr.w,fr.h);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+   var cx=fr.x+fr.w/2,cy=fr.y+fr.h/2,hw=lt.offsetWidth/2,hh2=lt.offsetHeight/2,an=-4*Math.PI/180,co=Math.cos(an),si=Math.sin(an),bw=2*(hw*co+hh2*Math.abs(si))+4,bh=2*(hw*Math.abs(si)+hh2*co)+4;
+   ctx.save();ctx.globalAlpha=la;ctx.beginPath();[[-hw,-hh2],[hw,-hh2],[hw,hh2],[-hw,hh2]].forEach(function(p,j){var px=cx+p[0]*co-p[1]*si,py=cy+p[0]*si+p[1]*co;if(j)ctx.lineTo(px,py);else ctx.moveTo(px,py)});ctx.closePath();
+   ctx.shadowColor='rgba(0,0,0,.4)';ctx.shadowBlur=20;ctx.fillStyle='#fbf8f1';ctx.fill();ctx.shadowBlur=0;ctx.clip();
+   ctx.drawElementImage(st,cx-bw/2,cy-bh/2,bw,bh,cx-bw/2,cy-bh/2,bw,bh);ctx.restore();
+  }
+  ctx.restore();
+  S.busy=busy;hit(S);
+ }});
+ return S;
+})();
+
+/* ---- 5 · the security map: isolate one grade, and a magnifier that reads the scan at full size */
+FX.holc=(function(){
+ var view=$('#holcView'),img=view&&$('img',view),zb=$('#holcZoom'),note=$('#holcFx');if(!view)return null;
+ var NOTE='Choosing a grade fades the rest of the map so only that grade keeps its color.';
+ var AN=null,layers={},pulse=-1,L={x:-1,y:-1},COL={a:'#4f9d48',b:'#3b7bc0',c:'#d8b21f',d:'#d0392b'};
+ function analyze(S){
+  var ctx=S.ctx;ctx.drawElementImage(view,0,0,S.W,S.H);
+  var w=S.c.width,h=S.c.height,src=ctx.getImageData(0,0,w,h),px=src.data,cls=new Uint8Array(w*h),gray=new ImageData(w,h),g=gray.data;
+  for(var i=0,j=0;i<px.length;i+=4,j++){
+   var r=px[i],gg=px[i+1],b=px[i+2],mx=Math.max(r,gg,b),mn=Math.min(r,gg,b),s=mx?(mx-mn)/mx:0,v=mx/255,hue=0,c=0;
+   if(s>.3&&v>.32){var dl=mx-mn;hue=mx===r?((gg-b)/dl)%6:mx===gg?(b-r)/dl+2:(r-gg)/dl+4;hue*=60;if(hue<0)hue+=360;
+    c=(hue>=330||hue<18)?4:(hue>=36&&hue<=70)?3:(hue>=75&&hue<=170)?1:(hue>=178&&hue<=255)?2:0}
+   cls[j]=c;var L2=(r*.3+gg*.59+b*.11)*.5+118;g[i]=L2;g[i+1]=L2*.985;g[i+2]=L2*.95;g[i+3]=255;
+  }
+  var gc=off(w,h);gc.getContext('2d').putImageData(gray,0,0);
+  dev(S);ctx.clearRect(0,0,w,h);css(S);
+  AN={W:S.W,H:S.H,w:w,h:h,src:src,cls:cls,gray:gc};layers={};
+ }
+ function layer(gr){
+  if(layers[gr])return layers[gr];
+  var n={a:1,b:2,c:3,d:4}[gr],out=new ImageData(AN.w,AN.h),o=out.data,p=AN.src.data;
+  for(var i=0,j=0;i<p.length;i+=4,j++)if(AN.cls[j]===n){o[i]=p[i];o[i+1]=p[i+1];o[i+2]=p[i+2];o[i+3]=255}
+  var c=off(AN.w,AN.h);c.getContext('2d').putImageData(out,0,0);return (layers[gr]=c);
+ }
+ HOLC.onchange=function(what){if(what==='grade')pulse=-2;if(what==='zoom'){if(HOLC.zoom&&L.x<0){L.x=-2}note.textContent=HOLC.zoom?'Move the pointer over the map, or press the arrow keys while the magnifier button is selected, to move the magnifier.':NOTE}if(S)S.kick()};
+ var S=hic(view,{maxDpr:1.5,draw:function(S){
+  var ctx=S.ctx,busy=false;
+  if(!(img.complete&&img.naturalWidth)){ctx.drawElementImage(view,0,0,S.W,S.H);if(img.loading==='lazy')img.loading='eager';return}
+  if(HOLC.grade){
+   if(!AN||AN.W!==S.W||AN.H!==S.H)try{analyze(S)}catch(e){AN={fail:true,W:S.W,H:S.H}}
+   if(AN.fail){ctx.drawElementImage(view,0,0,S.W,S.H)}
+   else{
+    if(pulse===-2)pulse=S.t;var k=pulse<0?0:1-clamp((S.t-pulse)/1.8,0,1);if(k>0&&!reduce)busy=true;
+    dev(S);ctx.drawImage(AN.gray,0,0);var ly=layer(HOLC.grade);
+    if(k>0&&!reduce){ctx.shadowColor=COL[HOLC.grade];ctx.shadowBlur=26*k*S.dpr;ctx.drawImage(ly,0,0);ctx.shadowBlur=0}
+    ctx.drawImage(ly,0,0);css(S);
+   }
+  }else ctx.drawElementImage(view,0,0,S.W,S.H);
+  var br=rectIn(zb,view);ctx.drawElementImage(view,br.x-3,br.y-3,br.w+6,br.h+6,br.x-3,br.y-3,br.w+6,br.h+6);
+  if(HOLC.zoom){
+   if(L.x<0){L.x=S.W*.52;L.y=S.H*.6}
+   var R=Math.min(S.W,S.H)*.23,m=3;
+   ctx.save();ctx.beginPath();ctx.arc(L.x,L.y,R,0,6.2832);ctx.shadowColor='rgba(0,0,0,.45)';ctx.shadowBlur=22;ctx.fillStyle='#fff';ctx.fill();ctx.shadowBlur=0;ctx.clip();
+   ctx.drawElementImage(view,L.x-R/m,L.y-R/m,2*R/m,2*R/m,L.x-R,L.y-R,2*R,2*R);
+   ctx.restore();
+   ctx.lineWidth=5;ctx.strokeStyle='#1e2731';ctx.beginPath();ctx.arc(L.x,L.y,R,0,6.2832);ctx.stroke();
+   ctx.lineWidth=1.5;ctx.strokeStyle='#f3c27f';ctx.beginPath();ctx.arc(L.x,L.y,R-4,0,6.2832);ctx.stroke();
+   ctx.fillStyle='#1e2731';ctx.font='500 12px "IBM Plex Mono",monospace';ctx.fillText('×3',L.x+R*.62,L.y+R*.88);
+  }
+  S.busy=busy;hit(S);
+ }});
+ if(!S)return null;
+ note.textContent=NOTE;
+ function mv(e){if(!HOLC.zoom)return;var b=S.c.getBoundingClientRect();L.x=e.clientX-b.left;L.y=e.clientY-b.top;S.kick()}
+ S.c.addEventListener('pointermove',mv);S.c.addEventListener('pointerdown',mv);
+ zb.addEventListener('keydown',function(e){if(!HOLC.zoom)return;var k={ArrowLeft:[-18,0],ArrowRight:[18,0],ArrowUp:[0,-18],ArrowDown:[0,18]}[e.key];if(!k)return;e.preventDefault();L.x=clamp(L.x+k[0],0,S.W);L.y=clamp(L.y+k[1],0,S.H);S.kick()});
+ return S;
+})();
+
+/* ---- 6 · metro Detroit raised: each place's population becomes height */
+FX.metro=(function(){
+ var fig=$('#metroFig'),svg=$('#metroMap'),cap=fig&&$('figcaption',fig);if(!fig)return null;
+ var vb=[-24,-13,34,27],tilt=0,H={},COLS={none:['#d7cfbb','#b3a98f','#9c9277'],shrank:['#d9826f','#b55d4a','#93473a'],grew:['#9cc18f','#77a067','#5b8550'],doubled:['#3d7a3a','#2c5c2a','#20461f']};
+ function poly(d){var t=d.match(/[MHVLZ]|-?\d*\.?\d+/g),out=[],cx=0,cy=0,i=0,c='M';while(i<t.length){var tk=t[i];if(/[MHVLZ]/.test(tk)){c=tk;i++;if(c==='Z')continue}if(c==='M'||c==='L'){cx=+t[i];cy=+t[i+1];i+=2}else if(c==='H'){cx=+t[i];i++}else if(c==='V'){cy=+t[i];i++}out.push([cx,cy])}return out}
+ Object.keys(METRO.P).forEach(function(k){METRO.P[k].poly=poly(METRO.P[k].el.getAttribute('d'));H[k]=0});
+ METRO.canRaise=true;
+ METRO.onchange=function(){if(S)S.kick()};
+ $('#metroFx').textContent='';
+ var S=hic(fig,{draw:function(S){
+  var ctx=S.ctx,target=METRO.raised?1:0,busy=false;
+  tilt+=(target-tilt)*Math.min(1,S.dt*(reduce?99:3.2));if(Math.abs(target-tilt)<.002)tilt=target;else busy=true;
+  if(tilt<=0){ctx.drawElementImage(fig,0,0,S.W,S.H);Object.keys(H).forEach(function(k){H[k]=0});S.busy=busy;$('#metroFx').textContent='';return}
+  var sr=rectIn(svg,fig),cr=rectIn(cap,fig),cx=sr.x+sr.w/2,cy=sr.y+sr.h/2,te=ease(tilt),th=-2.0*te,sc=1-.25*te,kq=1-.46*te,dy=.17*sr.h*te,co=Math.cos(th)*sc,si=Math.sin(th)*sc;
+  var a=co,b=kq*si,c=-si,d=kq*co,e=cx-co*cx+si*cy,f=cy-kq*(si*cx+co*cy)+dy;
+  function P(u,v){var X=sr.x+(u-vb[0])*sr.w/vb[2],Y=sr.y+(v-vb[1])*sr.h/vb[3];return [a*X+c*Y+e,b*X+d*Y+f]}
+  ctx.fillStyle='#e7e1d2';ctx.fillRect(sr.x,sr.y,sr.w,sr.h);
+  ctx.save();ctx.beginPath();ctx.rect(sr.x,sr.y,sr.w,sr.h);ctx.clip();
+  ctx.save();ctx.transform(a,b,c,d,e,f);ctx.shadowColor='rgba(30,39,49,.3)';ctx.shadowBlur=26;ctx.shadowOffsetY=12;ctx.fillStyle='#efe9db';ctx.fillRect(sr.x,sr.y,sr.w,sr.h);ctx.shadowBlur=0;ctx.shadowOffsetY=0;ctx.drawElementImage(fig,sr.x,sr.y,sr.w,sr.h,sr.x,sr.y,sr.w,sr.h);ctx.restore();
+  ctx.globalAlpha=te;ctx.font='500 10px "IBM Plex Mono",monospace';ctx.fillStyle='#47515c';
+  var g1=P(-19,-.9),g2=P(3.4,12.4),n0=P(-22,-8),n1=P(-22,-11.6);ctx.fillText('EIGHT MILE RD',g1[0]+4,g1[1]);ctx.fillText('DETROIT RIVER',g2[0]-30,g2[1]);
+  ctx.strokeStyle='#1e2731';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(n0[0],n0[1]);ctx.lineTo(n1[0],n1[1]);ctx.stroke();var na=Math.atan2(n1[1]-n0[1],n1[0]-n0[0]);ctx.beginPath();ctx.moveTo(n1[0],n1[1]);ctx.lineTo(n1[0]-9*Math.cos(na-.45),n1[1]-9*Math.sin(na-.45));ctx.lineTo(n1[0]-9*Math.cos(na+.45),n1[1]-9*Math.sin(na+.45));ctx.closePath();ctx.fillStyle='#1e2731';ctx.fill();ctx.font='700 12px Jost,"Century Gothic",Arial,sans-serif';ctx.fillText('N',n1[0]+12*Math.cos(na)-4,n1[1]+12*Math.sin(na)+4);
+  ctx.globalAlpha=1;
+  var MAXH=sr.h*.4,list=[];
+  Object.keys(METRO.P).forEach(function(k){
+   var p=METRO.P[k],tgt=p.p[METRO.year]/1849568*MAXH*tilt;H[k]+=(tgt-H[k])*Math.min(1,S.dt*(reduce?99:4));if(Math.abs(tgt-H[k])>.3)busy=true;else H[k]=tgt;
+   var base=p.poly.map(function(q){return P(q[0],q[1])}),my=0,mx=0;base.forEach(function(q){mx+=q[0];my+=q[1]});mx/=base.length;my/=base.length;
+   list.push({k:k,p:p,base:base,mx:mx,my:my,h:H[k]});
+  });
+  list.sort(function(u,v){return u.my-v.my});
+  list.forEach(function(o){
+   var B=o.base,n=B.length,h=o.h,C=COLS[METRO.done?o.p.c:o.p.pick]||COLS.none,ar=0,i;
+   for(i=0;i<n;i++){var q=B[i],r=B[(i+1)%n];ar+=q[0]*r[1]-r[0]*q[1]}
+   var sides=[];
+   for(i=0;i<n;i++){var p1=B[i],p2=B[(i+1)%n],ex=p2[0]-p1[0],ey=p2[1]-p1[1],nx=ar>0?ey:-ey,ny=ar>0?-ex:ex;if(ny>0)sides.push({p1:p1,p2:p2,m:(p1[1]+p2[1])/2,lit:nx<0})}
+   sides.sort(function(u,v){return u.m-v.m});
+   sides.forEach(function(s){ctx.beginPath();ctx.moveTo(s.p1[0],s.p1[1]);ctx.lineTo(s.p2[0],s.p2[1]);ctx.lineTo(s.p2[0],s.p2[1]-h);ctx.lineTo(s.p1[0],s.p1[1]-h);ctx.closePath();ctx.fillStyle=s.lit?C[1]:C[2];ctx.fill();ctx.strokeStyle='rgba(30,39,49,.35)';ctx.lineWidth=.6;ctx.stroke()});
+   ctx.beginPath();B.forEach(function(q,j){if(j)ctx.lineTo(q[0],q[1]-h);else ctx.moveTo(q[0],q[1]-h)});ctx.closePath();ctx.fillStyle=C[0];ctx.globalAlpha=.96;ctx.fill();ctx.globalAlpha=1;ctx.strokeStyle='#1e2731';ctx.lineWidth=1;ctx.stroke();
+  });
+  list.forEach(function(o){
+   var v=o.p.p[METRO.year],t1=o.p.n,t2=v?fmt(v):'no count',y=o.my-o.h-8;
+   ctx.font='600 12px Jost,"Century Gothic",Arial,sans-serif';ctx.textAlign='center';ctx.lineWidth=3.5;ctx.strokeStyle='rgba(251,248,241,.92)';ctx.strokeText(t1,o.mx,y-13);ctx.fillStyle='#1e2731';ctx.fillText(t1,o.mx,y-13);
+   ctx.font='500 11px "IBM Plex Mono",monospace';ctx.strokeText(t2,o.mx,y);ctx.fillText(t2,o.mx,y);ctx.textAlign='left';
+  });
+  ctx.globalAlpha=tilt;ctx.fillStyle='#ad3526';ctx.font='700 '+Math.round(Math.max(26,sr.w*.075))+'px Jost,"Century Gothic",Arial,sans-serif';ctx.fillText(['1950','1960','1970','1980'][METRO.year],sr.x+10,sr.y+Math.max(28,sr.w*.075)+4);
+  ctx.fillStyle='#47515c';ctx.font='500 11px "IBM Plex Mono",monospace';ctx.fillText('HEIGHT = PEOPLE COUNTED',sr.x+12,sr.y+Math.max(28,sr.w*.075)+22);ctx.globalAlpha=1;
+  ctx.restore();ctx.drawElementImage(fig,cr.x,cr.y,cr.w,cr.h,cr.x,cr.y,cr.w,cr.h);
+  $('#metroFx').textContent='In the raised map, each place\'s height shows how many people the census counted there. Pick a census year to watch Detroit sink and the suburbs rise.';
+  S.busy=busy;hit(S);
+ }});
+ return S;
+})();
+
+/* ---- 7 · the freeway: traffic where Hastings Street was, over the ghost of the old blocks */
+FX.bb=(function(){
+ var st=$('#bbStage'),map=$('#bbMap'),hast=$('#bbHast');if(!st)return null;
+ var G=null,cars=[];for(var i=0;i<26;i++)cars.push({l:i%4,o:Math.random(),v:.08+Math.random()*.05});
+ BB.onchange=function(){if(S)S.kick()};
+ function tear(ctx,x,y0,y1,dir,seed){ctx.beginPath();ctx.moveTo(x,y0);var n=0;for(var y=y0;y<=y1;y+=5){n++;var j=(Math.sin(n*12.9898+seed)*43758.5453)%1;ctx.lineTo(x+dir*(2+Math.abs(j)*5),y)}ctx.lineTo(x,y1);ctx.closePath();ctx.fill()}
+ var S=hic(st,{draw:function(S){
+  var ctx=S.ctx,d=S.dpr,s=BB.s;
+  ctx.drawElementImage(st,0,0,S.W,S.H);
+  if(s===0&&(S.changed||!G)){G={c:copyOf(S.c),r:BB.blks.map(function(b){return rectIn(b,st)}),h:rectIn(hast,st)}}
+  var hr=rectIn(hast,st),busy=false;
+  if(G&&s>=2){dev(S);BB.blks.forEach(function(b,i){if(!b.classList.contains('gone'))return;var r=rectIn(b,st),g=G.r[i];if(b.classList.contains('park'))return;ctx.globalAlpha=.3;ctx.globalCompositeOperation='multiply';ctx.drawImage(G.c,g.x*d,g.y*d,g.w*d,g.h*d,r.x*d,r.y*d,r.w*d,r.h*d)});ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';css(S)}
+  if(s===4){ctx.save();ctx.beginPath();ctx.rect(hr.x,hr.y,hr.w,hr.h);ctx.clip();ctx.strokeStyle='rgba(156,82,15,.55)';ctx.lineWidth=3;for(var z=-hr.w;z<hr.h+hr.w;z+=12){ctx.beginPath();ctx.moveTo(hr.x,hr.y+z);ctx.lineTo(hr.x+hr.w,hr.y+z-hr.w);ctx.stroke()}ctx.restore();ctx.setLineDash([6,5]);ctx.strokeStyle='#ad3526';ctx.lineWidth=1.5;ctx.strokeRect(hr.x-4,hr.y+2,hr.w+8,hr.h-4);ctx.setLineDash([])}
+  if(s===5){
+   var gr=ctx.createLinearGradient(hr.x,0,hr.x+hr.w,0);gr.addColorStop(0,'#3d4247');gr.addColorStop(.5,'#52575c');gr.addColorStop(1,'#3d4247');ctx.fillStyle=gr;ctx.fillRect(hr.x,hr.y,hr.w,hr.h);
+   if(G){dev(S);ctx.globalAlpha=.16;ctx.globalCompositeOperation='screen';ctx.drawImage(G.c,G.h.x*d,G.h.y*d,G.h.w*d,G.h.h*d,hr.x*d+hr.w*d*.3,hr.y*d,hr.w*d*.4,hr.h*d);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';css(S)}
+   ctx.fillStyle='#b9ad92';tear(ctx,hr.x,hr.y,hr.y+hr.h,-1,1.3);tear(ctx,hr.x+hr.w,hr.y,hr.y+hr.h,1,7.1);
+   var lw=hr.w/4;ctx.strokeStyle='rgba(255,255,255,.55)';ctx.lineWidth=1.2;ctx.setLineDash([10,9]);for(var l=1;l<4;l++){if(l===2)continue;ctx.beginPath();ctx.moveTo(hr.x+l*lw,hr.y);ctx.lineTo(hr.x+l*lw,hr.y+hr.h);ctx.stroke()}ctx.setLineDash([]);
+   ctx.strokeStyle='#e6c76a';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(hr.x+2*lw-2,hr.y);ctx.lineTo(hr.x+2*lw-2,hr.y+hr.h);ctx.moveTo(hr.x+2*lw+2,hr.y);ctx.lineTo(hr.x+2*lw+2,hr.y+hr.h);ctx.stroke();
+   ctx.save();ctx.beginPath();ctx.rect(hr.x,hr.y,hr.w,hr.h);ctx.clip();
+   cars.forEach(function(c){var down=c.l<2,u=reduce?c.o:(c.o+S.t*c.v*(down?1:-1))%1;if(u<0)u+=1;var y=hr.y+u*(hr.h+30)-15,x=hr.x+(c.l+.5)*lw,w=Math.max(4,lw*.42),h=w*1.9;
+    ctx.fillStyle='#22272c';ctx.fillRect(x-w/2,y-h/2,w,h);
+    ctx.fillStyle=down?'rgba(255,246,214,.95)':'rgba(255,72,52,.95)';var fy=down?y+h/2:y-h/2;ctx.shadowColor=ctx.fillStyle;ctx.shadowBlur=8;ctx.fillRect(x-w/2,fy-1,w*.32,2);ctx.fillRect(x+w/2-w*.32,fy-1,w*.32,2);ctx.shadowBlur=0;});
+   ctx.restore();
+   var sp=$('span',hast),spr=rectIn(sp,st);ctx.fillStyle='rgba(30,39,49,.55)';ctx.fillRect(spr.x-2,spr.y-4,spr.w+4,spr.h+8);ctx.drawElementImage(st,spr.x,spr.y,spr.w,spr.h,spr.x,spr.y,spr.w,spr.h);
+   busy=!reduce;
+  }
+  S.busy=busy;hit(S);
+ }});
+ return S;
+})();
+
+/* ---- 8 · the arrivals board: split flaps turn over when the decade changes */
+FX.board=(function(){
+ var board=$('#arrBoard');if(!board||reduce)return null;
+ var cells=$$('.bnum,.bpct,#arrDec',board),F=null;
+ ARR.before=function(){if(S&&S.paints&&!S.dead)F={snap:copyOf(S.c),r:cells.map(function(c){return rectIn(c,board)}),t0:-1}};
+ ARR.after=function(){if(S){S.busy=true;S.kick()}};
+ var S=hic(board,{draw:function(S){
+  var ctx=S.ctx,d=S.dpr;ctx.drawElementImage(board,0,0,S.W,S.H);
+  if(F){
+   if(F.t0<0)F.t0=S.t;var T=S.t-F.t0,any=false;
+   F.r.forEach(function(r,i){
+    var t=(T-i*.04)/.46;if(t>=1)return;any=true;t=clamp(t,0,1);
+    var mid=r.y+r.h/2,hh=r.h/2;dev(S);
+    ctx.drawImage(F.snap,r.x*d,mid*d,r.w*d,hh*d,r.x*d,mid*d,r.w*d,hh*d);
+    if(t<.5){var s=Math.cos(t/.5*Math.PI/2);ctx.drawImage(F.snap,r.x*d,r.y*d,r.w*d,hh*d,r.x*d,(mid-hh*s)*d,r.w*d,hh*s*d);ctx.fillStyle='rgba(0,0,0,'+(.5*(1-s)).toFixed(3)+')';ctx.fillRect(r.x*d,(mid-hh*s)*d,r.w*d,hh*s*d);css(S)}
+    else{css(S);var s2=Math.sin((t-.5)/.5*Math.PI/2);ctx.drawElementImage(board,r.x,mid,r.w,hh,r.x,mid,r.w,hh*s2);ctx.fillStyle='rgba(0,0,0,'+(.45*(1-s2)).toFixed(3)+')';ctx.fillRect(r.x,mid,r.w,hh*s2)}
+    css(S);ctx.fillStyle='rgba(0,0,0,.6)';ctx.fillRect(r.x,mid-.5,r.w,1);
+   });
+   if(!any){F=null}
+  }
+  S.busy=!!F;
+ }});
+ return S;
+})();
+
+/* ---- 9 · promise and record: each card peels back from the corner */
+FX.curl=(function(){
+ var box=$('#relCards');if(!box||reduce)return null;
+ var A=[];
+ CURL.before=function(b){if(S&&S.paints&&!S.dead){var r=rectIn(b,box);A=A.filter(function(a){return a.b!==b});A.push({b:b,snap:cut(S.c,r,S.dpr),t0:-1})}};
+ CURL.after=function(){if(S){S.busy=true;S.kick()}};
+ function half(pts,g,keep){var out=[];for(var i=0;i<pts.length;i++){var p=pts[i],q=pts[(i+1)%pts.length],a=g(p),b=g(q),ia=keep(a),ib=keep(b);if(ia)out.push(p);if(ia!==ib){var t=a/(a-b);out.push([p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t])}}return out}
+ function path(ctx,P){ctx.beginPath();P.forEach(function(p,i){if(i)ctx.lineTo(p[0],p[1]);else ctx.moveTo(p[0],p[1])});ctx.closePath()}
+ var S=hic(box,{draw:function(S){
+  var ctx=S.ctx;ctx.drawElementImage(box,0,0,S.W,S.H);
+  A=A.filter(function(a){
+   if(a.t0<0)a.t0=S.t;var p=ease((S.t-a.t0)/.9);if(p>=1)return false;
+   var r=rectIn(a.b,box),C=[r.x+r.w,r.y+r.h],ux=-1,uy=-.62,ul=Math.sqrt(ux*ux+uy*uy);ux/=ul;uy/=ul;
+   var Lmax=(r.x-C[0])*ux+(r.y-C[1])*uy,L=p*Lmax*1.04,rect=[[r.x,r.y],[r.x+r.w,r.y],[r.x+r.w,r.y+r.h],[r.x,r.y+r.h]];
+   function g(P){return (P[0]-C[0])*ux+(P[1]-C[1])*uy-L}
+   var keep=half(rect,g,function(v){return v>=0}),peel=half(rect,g,function(v){return v<0});
+   if(keep.length>2){ctx.save();path(ctx,keep);ctx.clip();ctx.drawImage(a.snap,r.x,r.y,r.w,r.h);ctx.restore()}
+   if(peel.length>2){
+    var flap=peel.map(function(P){var k=-2*g(P);return [P[0]+k*ux,P[1]+k*uy]});
+    var fx=C[0]+L*ux,fy=C[1]+L*uy,gr=ctx.createLinearGradient(fx,fy,fx-ux*60,fy-uy*60);gr.addColorStop(0,'#fffdf6');gr.addColorStop(1,'#d9cfb6');
+    ctx.save();ctx.shadowColor='rgba(0,0,0,.35)';ctx.shadowBlur=14;ctx.shadowOffsetX=-3;ctx.shadowOffsetY=-3;path(ctx,flap);ctx.fillStyle=gr;ctx.fill();ctx.restore();
+    ctx.strokeStyle='rgba(30,39,49,.25)';ctx.lineWidth=1;path(ctx,flap);ctx.stroke();
+   }
+   return true;
+  });
+  S.busy=A.length>0;hit(S);
+ }});
+ return S;
+})();
+
+/* ---- 10 · the return: streams of people along the migration arrows */
+FX.flow=(function(){
+ var fig=$('#flowFig'),svg=$('#flowMap');if(!fig||reduce)return null;
+ FLOW.onchange=function(){if(S)S.kick()};
+ var S=hic(fig,{draw:function(S){
+  var ctx=S.ctx;ctx.drawElementImage(fig,0,0,S.W,S.H);
+  var sr=rectIn(svg,fig),k=sr.w/975;
+  FLOW.arrows.forEach(function(a,ai){
+   var n=Math.round(clamp(a.v/5000,3,46)),sp=.16;
+   for(var i=0;i<n;i++){
+    var u=(S.t*sp+i/n+ai*.137)%1,v=1-u,x=v*v*a.x0+2*v*u*a.cx+u*u*a.x1,y=v*v*a.y0+2*v*u*a.cy+u*u*a.y1,X=sr.x+x*k,Y=sr.y+y*k,al=Math.sin(u*Math.PI);
+    ctx.globalAlpha=al;ctx.fillStyle='#fff7e8';ctx.beginPath();ctx.arc(X,Y,Math.max(2,3.2*k+.6),0,6.2832);ctx.fill();
+    ctx.fillStyle='#1e2731';ctx.beginPath();ctx.arc(X,Y,Math.max(1.2,2*k+.3),0,6.2832);ctx.fill();
+   }
+  });
+  ctx.globalAlpha=1;S.busy=true;
+ }});
+ return S;
+})();
+
+/* ---- 11 · the Sunbelt: two thousand dots, each one share of the nation, fly from state to state */
+FX.sun=(function(){
+ var fig=$('#usFig'),svg=$('#usMap'),note=$('#sunFx');if(!fig)return null;
+ var N=innerWidth<640?1000:2000,dots=null,inState={},yr=0,fly=false;
+ function init(){
+  dots=[];inState={};
+  var parts=[0,1,2,3].map(function(y){return GEO.alloc(N,y)});
+  GEO.list.forEach(function(s,i){var mx=0;parts.forEach(function(p){mx=Math.max(mx,p[i].k)});GEO.points(s,mx);inState[s.f]=[]});
+  parts[0].forEach(function(p){for(var j=0;j<p.k;j++){var d={f:p.s.f,slot:j,x:p.s.pts[j*2],y:p.s.pts[j*2+1],t0:-1};dots.push(d);inState[p.s.f].push(d)}});
+ }
+ function go(y){
+  var parts=GEO.alloc(N,y),give=[],need=[];
+  parts.forEach(function(p){var have=inState[p.s.f];while(have.length>p.k)give.push(have.pop());for(var j=have.length;j<p.k;j++)need.push({s:p.s,slot:j})});
+  give.sort(function(a,b){return b.x-a.x});need.sort(function(a,b){return b.s.pts[b.slot*2]-a.s.pts[a.slot*2]});
+  for(var i=0;i<give.length&&i<need.length;i++){var d=give[i],n=need[i];d.fx=d.x;d.fy=d.y;d.f=n.s.f;d.slot=n.slot;d.tx=n.s.pts[n.slot*2];d.ty=n.s.pts[n.slot*2+1];d.t0=-2;d.dl=Math.random()*.9;inState[d.f].push(d)}
+  inState&&Object.keys(inState).forEach(function(f){inState[f].sort(function(a,b){return a.slot-b.slot})});
+  yr=y;fly=!reduce;if(reduce)dots.forEach(function(d){if(d.t0===-2){d.x=d.tx;d.y=d.ty;d.t0=-1}});
+  note.textContent='Each dot is one two-thousandth of all Americans: about '+fmt(US[y]/2000)+' people in '+['1950','1960','1970','1980'][y]+'. '+give.length*(2000/N)+' of 2,000 shares changed states since the last year you picked.';
+ }
+ SUN.onchange=function(w){if(w==='year'&&dots&&SUN.y!==yr)go(SUN.y);if(S)S.kick()};
+ var S=hic(fig,{draw:function(S){
+  var ctx=S.ctx;ctx.drawElementImage(fig,0,0,S.W,S.H);
+  if(!dots)init();
+  var sr=rectIn(svg,fig),k=sr.w/975,r=Math.max(1.05,1.55*k),moving=false,inks=[],flyers=[];
+  dots.forEach(function(d){
+   if(d.t0===-2)d.t0=S.t;
+   if(d.t0>=0){var p=ease((S.t-d.t0-d.dl)/1.5);if(p>=1){d.x=d.tx;d.y=d.ty;d.t0=-1}else{moving=true;var cx=(d.fx+d.tx)/2,cy=Math.min(d.fy,d.ty)-Math.hypot(d.tx-d.fx,d.ty-d.fy)*.28,v=1-p;d.x=v*v*d.fx+2*v*p*cx+p*p*d.tx;d.y=v*v*d.fy+2*v*p*cy+p*p*d.ty;flyers.push(d);return}}
+   inks.push(d);
+  });
+  ctx.fillStyle='rgba(255,252,244,.62)';ctx.beginPath();inks.forEach(function(d){var X=sr.x+d.x*k,Y=sr.y+d.y*k;ctx.moveTo(X+r+.9,Y);ctx.arc(X,Y,r+.9,0,6.2832)});ctx.fill();
+  ctx.fillStyle='rgba(30,39,49,.86)';ctx.beginPath();inks.forEach(function(d){var X=sr.x+d.x*k,Y=sr.y+d.y*k;ctx.moveTo(X+r,Y);ctx.arc(X,Y,r,0,6.2832)});ctx.fill();
+  if(flyers.length){ctx.fillStyle='#ad3526';ctx.shadowColor='rgba(228,138,44,.9)';ctx.shadowBlur=6;ctx.beginPath();flyers.forEach(function(d){var X=sr.x+d.x*k,Y=sr.y+d.y*k;ctx.moveTo(X+r*1.4,Y);ctx.arc(X,Y,r*1.4,0,6.2832)});ctx.fill();ctx.shadowBlur=0}
+  ctx.textAlign='center';ctx.font='600 '+Math.max(10,Math.round(15*k))+'px "IBM Plex Mono",monospace';ctx.lineWidth=4;ctx.strokeStyle='rgba(251,248,241,.95)';ctx.fillStyle='#1e2731';
+  $$('#usLabs text').forEach(function(t){var X=sr.x+(+t.getAttribute('x'))*k,Y=sr.y+(+t.getAttribute('y'))*k;ctx.strokeText(t.textContent,X,Y);ctx.fillText(t.textContent,X,Y)});
+  ctx.textAlign='left';ctx.font='700 '+Math.round(Math.max(18,sr.w*.05))+'px Jost,"Century Gothic",Arial,sans-serif';ctx.fillText(['1950','1960','1970','1980'][yr],sr.x+sr.w*.635,sr.y+sr.h*.955);
+  S.busy=moving;hit(S);
+ }});
+ if(S)note.textContent='Each dot is one two-thousandth of all Americans in 1950, about '+fmt(US[0]/2000)+' people. After you check your map, step through the census years and watch the shares move.';
+ return S;
+})();
+
+}
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

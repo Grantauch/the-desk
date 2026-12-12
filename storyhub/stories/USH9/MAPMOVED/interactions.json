@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-MAPMOVED",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas dot map title",
+      "teaches": "That a population is made of people, and that the lesson reads maps where every dot stands for a share of them",
+      "studentAction": "Watches the 1950 census appear as dots on a map of the states, then moves the pointer through the title",
+      "feedback": "The dots of the 1950 dot map, each standing for tens of thousands of people and placed state by state from census counts, fly in to spell the title. Afterward single dots keep changing places inside the words, and dots scatter from the pointer and return",
+      "staticFallback": "Without HTML in canvas the title is ordinary text on the dark map-room ground. With reduced motion the dots are drawn once in place and do not move. Links work the same either way",
+      "identityFit": "The dot-density map that the whole hub is built on",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "top",
+      "type": "html-in-canvas plate registration",
+      "teaches": "Decorative: marks each track as a new plate of the atlas",
+      "studentAction": "Scrolls to a track",
+      "feedback": "Each track heading is printed like an atlas plate: a red and a blue impression slide into register and the black lands on top",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, headings are plain text",
+      "identityFit": "Color plates in a printed census atlas",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "top",
+      "type": "html-in-canvas dot development",
+      "teaches": "That a photograph of people and a dot map of people are two ways of drawing the same thing",
+      "studentAction": "Scrolls a photograph into view",
+      "feedback": "Each of the plates first appears as dots sampled from its own pixels, sized by how dark the picture is there, which drift into place and resolve into the photograph",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, photographs simply appear",
+      "identityFit": "Every dot is somebody",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "boom",
+      "type": "birth-year chart",
+      "teaches": "How large the Baby Boom was and how a birth year turns into school and college enrollment later",
+      "studentAction": "Moves a slider or taps a bar to choose a birth year from 1940 to 1975",
+      "feedback": "The bar is marked, the readout gives that year's births and compares them with 1945, and four boxes show when that class reached kindergarten, high school, graduation and 65",
+      "staticFallback": "The chart is inline SVG and works without motion or canvas",
+      "identityFit": "A census table turned into a chart",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "tract",
+      "type": "html-in-canvas tract builder",
+      "teaches": "That Levittown was one house built thousands of times, and that the lease decided who could live in all of them at once",
+      "studentAction": "Chooses a model and a paint color, drags the build slider, and opens the lease",
+      "feedback": "With HTML in canvas the one live model house is copied into streets that recede toward a horizon, new houses rise as the slider moves, a repaint rolls through the rows house by house, and opening the lease washes the whole tract red under the clause",
+      "staticFallback": "Without HTML in canvas the same controls fill a flat field with copies of the house and show the lease as a card. With reduced motion houses appear without rising",
+      "identityFit": "A subdivision plat",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "line",
+      "type": "html-in-canvas grade filter and magnifier",
+      "teaches": "Where the 1939 security map put each grade, and that red sat on the old neighborhoods near downtown and the river",
+      "studentAction": "Chooses a grade and turns on the magnifier",
+      "feedback": "The canvas reads the map's own pixels and fades everything except the chosen grade, which keeps its color and pulses once. A round magnifier follows the pointer or the arrow keys and shows the scan at three times size",
+      "staticFallback": "Without HTML in canvas the grade buttons still explain each grade and the Magnify button enlarges the map in place",
+      "identityFit": "A map reader's loupe and color separation",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "metro",
+      "type": "html-in-canvas raised census map",
+      "teaches": "That Detroit shrank while newer suburbs grew or more than doubled, and how large the city was compared with any one suburb",
+      "studentAction": "Colors six places from the census table, checks the map, then raises it and steps through 1950 to 1980",
+      "feedback": "Wrong places are outlined. When all six are right the live map tilts and turns into a ground plane, each place rises as a block whose height is its population, and stepping through the years lowers Detroit and lifts the suburbs",
+      "staticFallback": "Without HTML in canvas the coloring, checking and year buttons work on the flat map and the labels show each count. With reduced motion the raised map appears at once",
+      "identityFit": "A statistical atlas plate",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "freeway",
+      "type": "html-in-canvas corridor",
+      "teaches": "The order of events from condemnation to Lafayette Park to the freeway, and what stood there before",
+      "studentAction": "Steps through six years from 1945 to 1964",
+      "feedback": "Blocks are marked, cleared and rebuilt as the years advance. With HTML in canvas the cleared blocks keep a faint printed ghost of what stood there in 1945, the freeway opens with torn paper edges and lanes of moving traffic, and the old street shows faintly under the pavement",
+      "staticFallback": "Without HTML in canvas the same block states and notes appear without the ghost or traffic. With reduced motion the cars are still",
+      "identityFit": "An overlay on a city plat",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "arrivals",
+      "type": "html-in-canvas arrivals board",
+      "teaches": "How the number and origin of immigrants changed after 1965",
+      "studentAction": "Chooses a decade from the 1950s to the 1980s",
+      "feedback": "The board lists arrivals by region with each share, a bar shows the mix, and a sentence compares the decade with the 1950s. With HTML in canvas each number turns over like a split-flap arrivals board",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the numbers change at once",
+      "identityFit": "An airport arrivals board",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "relocation",
+      "type": "html-in-canvas peeling cards",
+      "teaches": "To check a government promise against the government's own records",
+      "studentAction": "Turns over four cards cut from the Come to Denver flyer",
+      "feedback": "Each card peels back from its corner to show what the records say about that promise",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, each card switches between promise and record at once",
+      "identityFit": "A flyer and the file behind it",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "return",
+      "type": "html-in-canvas migration streams",
+      "teaches": "That the South went from losing Black residents to gaining more than any other region",
+      "studentAction": "Chooses one of four five-year periods",
+      "feedback": "Regions turn orange or blue for net gain or loss, arrows are sized by the numbers, and a sentence states the totals. With HTML in canvas streams of dots travel along the arrows, more of them where more people moved",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the colored regions, arrows and numbers carry the same information",
+      "identityFit": "A flow map",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "sunbelt",
+      "type": "html-in-canvas dot shares",
+      "teaches": "The difference between growing and gaining share, and why Michigan could grow 45 percent and lose a House seat",
+      "studentAction": "Marks six states as gaining or losing share, checks, then steps through the four censuses",
+      "feedback": "When all six are right the map colors every state by growth. With HTML in canvas two thousand dots, each one two-thousandth of the nation, sit in the states by share, and choosing a year sends the dots that changed states arcing to their new ones while the seat counts update",
+      "staticFallback": "Without HTML in canvas the choropleth, readout and seat counts work the same. With reduced motion the dots jump to their new states",
+      "identityFit": "The dot-density map again, now moving",
+      "status": "implemented"
+    }
+  ]
+}
