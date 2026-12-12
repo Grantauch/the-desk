@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-OUGHTLAW",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "top",
+      "type": "html-in-canvas desk",
+      "teaches": "That the lesson is ten separate problems, each a slip of paper on one desk, and where each one starts",
+      "studentAction": "Moves the pointer over the opening and chooses a slip from the docket",
+      "feedback": "A desk lamp lights the blotter and follows the pointer, dust drifts through its light, and the eleven docket slips are dealt onto the desk when they scroll into view. Each slip is a working link",
+      "staticFallback": "Without HTML in canvas the title and the docket are plain text and links on the green desk. With reduced motion the lamp is still and the slips are already in place",
+      "identityFit": "A president's desk with a full in-box",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "top",
+      "type": "html-in-canvas rubber stamps",
+      "teaches": "Decorative: marks how each law came to be (approved, passed over a veto, ratified)",
+      "studentAction": "Scrolls to a track",
+      "feedback": "The stamp under each track heading comes down with a thud, a ring of ink and flecks, and keeps a worn, inked look",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the stamps are plain bordered text",
+      "identityFit": "The approval and veto stamps of the legislative process",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "top",
+      "type": "html-in-canvas plates",
+      "teaches": "Decorative: presents evidence as it would have arrived, by wire or in an envelope",
+      "studentAction": "Scrolls a picture into view",
+      "feedback": "Photographs arrive line by line like a wirephoto, and the two scanned documents unfold in thirds and keep their creases",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, pictures simply appear",
+      "identityFit": "A file of evidence on the desk",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "veterans",
+      "type": "html-in-canvas lecture hall",
+      "teaches": "How large the veteran share of 1947 college students was, how many veterans used the school benefit, and how few Mississippi loans reached Black veterans",
+      "studentAction": "Chooses one of three ways to fill one hundred seats",
+      "feedback": "The seats recolor and the legend and readout change. With HTML in canvas the hundred live seats are set out as a curved lecture hall seen from the lectern, and seats that change rise and settle",
+      "staticFallback": "Without HTML in canvas the seats are a flat grid of one hundred that recolors the same way",
+      "identityFit": "A full postwar lecture hall",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "labor",
+      "type": "html-in-canvas veto desk",
+      "teaches": "What a veto does, what two thirds of each house means, and that Taft-Hartley passed over Truman's veto",
+      "studentAction": "Signs or vetoes the bill, then sends it to Congress",
+      "feedback": "A stamp lands on the bill, two bars count the House and Senate votes past the two-thirds mark, and the bill is stamped as passed over the veto. With HTML in canvas the stamp shakes the page and throws ink, the votes are tallied in fives and the two-thirds line sparks when crossed",
+      "staticFallback": "Without HTML in canvas the stamp text appears and the bars fill. With reduced motion the bars jump to the final count",
+      "identityFit": "The bill on the president's desk",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "loyalty",
+      "type": "html-in-canvas hearing room",
+      "teaches": "That McCarthy's number changed from 205 to 57 to 81 and that a Senate committee found none proven",
+      "studentAction": "Steps through four dates in 1950",
+      "feedback": "The sheet of paper shows each new number with the last one struck out. With HTML in canvas one hanging lamp swings over the sheet, the room has film grain, and each new date sets off a flashbulb",
+      "staticFallback": "Without HTML in canvas the sheet sits on a dark panel and changes the same way. With reduced motion the lamp is still and there is no flash",
+      "identityFit": "A televised hearing room",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "twoterms",
+      "type": "html-in-canvas paper cutter",
+      "teaches": "That Franklin Roosevelt's twelve years broke a custom nine other two-term presidents kept, and what the amendment would have cut",
+      "studentAction": "Applies or removes the amendment",
+      "feedback": "Roosevelt's bar shortens to eight years and the readout asks whether that is an argument for or against. With HTML in canvas a blade drops on the eight-year line and the extra years fall away",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the bar changes length at once",
+      "identityFit": "A ruler and a paper cutter",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "gates",
+      "type": "html-in-canvas quota gate",
+      "teaches": "How unequal the 1952 quotas were between countries",
+      "studentAction": "Chooses one of eight countries from the quota table",
+      "feedback": "The opening in the wall becomes as wide as that country's share of all quota visas, and the readout converts the share to a gate one hundred feet wide. With HTML in canvas a brick wall is drawn around the live opening and a line of figures passes through only as fast as the quota allows",
+      "staticFallback": "Without HTML in canvas a plain opening changes width. With reduced motion the line of figures stands still",
+      "identityFit": "A gate at a port of entry",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "roads",
+      "type": "html-in-canvas windshield",
+      "teaches": "Why a 90 percent federal share made states build Interstates instead of anything else",
+      "studentAction": "Switches between the old 50/50 rule and the 1956 90/10 rule",
+      "feedback": "A bar shows who pays for a mile and what a state dollar buys. With HTML in canvas the view out a windshield changes from a bumpy two-lane road to a divided Interstate, and the four fact signs under it ride past as roadside signs",
+      "staticFallback": "Without HTML in canvas the four signs and the cost bars carry the same information over a plain horizon. With reduced motion the road is a still picture",
+      "identityFit": "The view through a 1956 windshield",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "sputnik",
+      "type": "html-in-canvas chalkboard",
+      "teaches": "What each part of the National Defense Education Act was for",
+      "studentAction": "Matches four worries of 1958 to four parts of the law and checks the board",
+      "feedback": "Each row is marked correct or try again and a count is shown. With HTML in canvas the board has chalk dust, Sputnik circles a chalk Earth at the top with radio rings, and right answers are ringed in chalk",
+      "staticFallback": "Without HTML in canvas the board is a plain slate panel with the same choices. With reduced motion Sputnik is drawn in place",
+      "identityFit": "A classroom chalkboard in the fall of 1957",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "floor",
+      "type": "html-in-canvas poverty chart",
+      "teaches": "How far poverty fell from 1959 to 1973 and how much faster it fell for people 65 and older",
+      "studentAction": "Slides through the years",
+      "feedback": "Markers move along both lines and the readout gives both rates. With HTML in canvas two pens draw the lines when the chart scrolls into view, and the slider adds a guide line with both numbers",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the full chart is shown at once and the slider still works",
+      "identityFit": "A government statistician's chart",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "doctor",
+      "type": "html-in-canvas Medicare card",
+      "teaches": "That health insurance failed for twenty-two years before Medicare passed, and what Medicare did and did not pay for in 1966",
+      "studentAction": "Steps through seven tries, then turns the card over",
+      "feedback": "Each try lights with its result, and after the seventh the card unlocks and turns to show what it paid. With HTML in canvas the card is stamped not yet law until the seventh try, then shines, tilts under the pointer and flips in depth",
+      "staticFallback": "Without HTML in canvas the card is locked, then switches faces when pressed. With reduced motion it switches at once",
+      "identityFit": "A wallet card",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "air",
+      "type": "html-in-canvas haze",
+      "teaches": "How much exhaust from cars and trucks fell in the fifty years after the Clean Air Act",
+      "studentAction": "Switches between 1970 and fifty years later",
+      "feedback": "Four gauges drop to their later levels. With HTML in canvas an illustrated haze drifts across the 1972 photograph and blows away",
+      "staticFallback": "Without HTML in canvas a flat tint is laid over the photograph and removed. With reduced motion the haze does not drift",
+      "identityFit": "A DOCUMERICA photograph and a set of air gauges",
+      "status": "implemented"
+    },
+    {
+      "id": "I14",
+      "chapterId": "close",
+      "type": "html-in-canvas verdict stamps",
+      "teaches": "To weigh evidence and judge each policy",
+      "studentAction": "Stamps each of the ten laws as worked, partly or backfired",
+      "feedback": "Each card shows its stamp and a running count is kept. With HTML in canvas the stamp lands with ink",
+      "staticFallback": "Without HTML in canvas, or with reduced motion, the stamp text appears on the card",
+      "identityFit": "The same rubber stamp, now in the student's hand",
+      "status": "implemented"
+    }
+  ]
+}
