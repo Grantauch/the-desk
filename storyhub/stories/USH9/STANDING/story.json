@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-STANDING",
+  "course": "USH9",
+  "lessonCode": "STANDING",
+  "title": "who has standing",
+  "audience": "students",
+  "narrativeQuestion": "Between 1962 and 1978 the Supreme Court and a new environmental movement changed the rules for voting, police, schools, privacy and pollution. Who brought those cases and causes, what did the rulings and laws decide, and why did so many Americans argue about them?",
+  "standards": [
+    "MI USHG 8.2.4"
+  ],
+  "chapters": [
+    {
+      "id": "docket",
+      "title": "Nine chairs, five votes",
+      "claim": "The Supreme Court decides only real disputes brought by people with standing, and from 1953 to 1969 the Court led by Chief Justice Earl Warren used such cases to change the rules for voting, schools, police and privacy. Potter Stewart, one of the nine, was born in Jackson, Michigan.",
+      "namedPeople": [
+        {
+          "name": "Earl Warren",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Potter Stewart",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A01"
+        },
+        {
+          "name": "Dwight D. Eisenhower",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Warren Burger",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01",
+        "A02"
+      ],
+      "interactionIds": [
+        "I01",
+        "I02",
+        "I03"
+      ]
+    },
+    {
+      "id": "vote",
+      "title": "Whose vote weighs more?",
+      "claim": "In Baker v. Carr (1962) the Court agreed to hear challenges to unequal legislative districts, and in Reynolds v. Sims (1964) it required districts of nearly equal population in both houses of every state legislature. Michigan's own case, Scholle v. Hare, challenged senate districts the voters had frozen into the constitution in 1952.",
+      "namedPeople": [
+        {
+          "name": "Charles Baker",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Gus Scholle",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Felix Frankfurter",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "John Marshall Harlan",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Everett Dirksen",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A03"
+      ],
+      "interactionIds": [
+        "I04"
+      ]
+    },
+    {
+      "id": "prayer",
+      "title": "Twenty-two words",
+      "claim": "In Engel v. Vitale (1962) the Court ruled 6 to 1 that a public school may not lead students in a prayer written by the state. The ruling did not stop any student from praying, and it fed a backlash that included \"Impeach Earl Warren\" billboards.",
+      "namedPeople": [
+        {
+          "name": "Hugo Black",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "John F. Kennedy",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Robert Welch",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I05",
+        "I06"
+      ]
+    },
+    {
+      "id": "accused",
+      "title": "A pencil and a card",
+      "claim": "Gideon v. Wainwright (1963) required states to give a lawyer to a defendant too poor to hire one, and Miranda v. Arizona (1966) required police to warn a suspect of his rights before questioning. Gideon was acquitted at his new trial; Miranda was convicted again without his confession.",
+      "namedPeople": [
+        {
+          "name": "Clarence Earl Gideon",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Abe Fortas",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Ernesto Miranda",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Byron White",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "William Rehnquist",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04"
+      ],
+      "interactionIds": [
+        "I07",
+        "I08",
+        "I09"
+      ]
+    },
+    {
+      "id": "gate",
+      "title": "Does the Constitution come to school?",
+      "claim": "Tinker v. Des Moines (1969) held that students keep their freedom of speech at school unless it substantially disrupts schoolwork. Hazelwood v. Kuhlmeier (1988) let schools edit a newspaper they sponsor for reasons related to teaching.",
+      "namedPeople": [
+        {
+          "name": "Mary Beth Tinker",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Tinker",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Christopher Eckhardt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Cathy Kuhlmeier",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "William Brennan",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I10"
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "A right the text does not name",
+      "claim": "Griswold v. Connecticut (1965) found a right to privacy and struck down a ban on birth control; Roe v. Wade (1973) applied that right to abortion; Dobbs (2022) overturned Roe. Michigan answered the question through its legislature in 1931 and its voters in 1972 and 2022, and each time the argument was also about who should decide.",
+      "namedPeople": [
+        {
+          "name": "Estelle Griswold",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "C. Lee Buxton",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "William O. Douglas",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Harry Blackmun",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Norma McCorvey (\"Jane Roe\")",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09"
+      ],
+      "interactionIds": [
+        "I11"
+      ]
+    },
+    {
+      "id": "busing",
+      "title": "The bus stops at the city line",
+      "claim": "Swann v. Charlotte-Mecklenburg (1971) approved busing to desegregate schools. After a court-ordered plan in Pontiac and a metropolitan plan for Detroit and 53 suburban districts, Milliken v. Bradley (1974) ruled 5 to 4 that a remedy could not cross district lines unless the suburbs had caused the segregation.",
+      "namedPeople": [
+        {
+          "name": "Damon Keith",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Irene McCabe",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ronald Bradley",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Nathaniel Jones",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Stephen Roth",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Thurgood Marshall",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A07"
+        },
+        {
+          "name": "George Wallace",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "interactionIds": [
+        "I12"
+      ]
+    },
+    {
+      "id": "river",
+      "title": "Who speaks for the river?",
+      "claim": "Silent Spring (1962), the Santa Barbara oil spill and the Cuyahoga River fire (1969) turned pollution into a national cause. Twenty million people joined the first Earth Day in 1970, and Congress passed the National Environmental Policy Act, the Clean Air Act, the Clean Water Act and the Endangered Species Act, each over objections about cost and jobs. Michigan acted early: the MSU robins, the first state ban on DDT sales, the Ann Arbor teach-in, the Michigan Environmental Protection Act and the bottle deposit.",
+      "namedPeople": [
+        {
+          "name": "Rachel Carson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George J. Wallace",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "John Mehner",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Gaylord Nelson",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Edmund Muskie",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A16"
+        },
+        {
+          "name": "Philip Hart",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Richard Nixon",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Carl Stokes",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joseph Sax",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Joan Wolfe",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "William Milliken",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Lee Iacocca",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "interactionIds": [
+        "I13",
+        "I14",
+        "I15"
+      ]
+    },
+    {
+      "id": "fish",
+      "title": "Can a valley sue?",
+      "claim": "In Sierra Club v. Morton (1972) the Court said the club had not shown standing to defend Mineral King, while Justice Douglas argued that natural places should be able to sue in their own name. In TVA v. Hill (1978) the Court stopped a nearly finished dam to protect the snail darter; Congress then exempted the dam.",
+      "namedPeople": [
+        {
+          "name": "David Etnier",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Hiram Hill",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Zygmunt Plater",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Lewis Powell",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Jimmy Carter",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I16"
+      ]
+    },
+    {
+      "id": "opinion",
+      "title": "The Court is waiting for yours",
+      "claim": "The student chooses one case from the page and writes a short opinion, for the majority or in dissent, that states the question, the ruling, the reasons and an answer to the other side.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    }
+  ],
+  "accuracyNotes": [
+    "This hub covers the Supreme Court and environmental half of standard 8.2.4. Vietnam and Watergate, the rest of the standard, are covered by the living room war and a government of laws, which the page links.",
+    "Quotations from Supreme Court opinions, presidential remarks and court filings are quoted from the published opinions and public records. Gideon v. Wainwright, Reynolds v. Sims, Sierra Club v. Morton and TVA v. Hill were checked against the opinions at Cornell's Legal Information Institute; the other opinions are quoted from the published reports.",
+    "Gideon's words in the pencil petition are from his handwritten reply to Florida's response (April 1962), with his own spelling kept. The handwriting on the page is a typeface, not a copy of his hand, and the page says so. His first petition is held by the National Archives (NAID 597554).",
+    "The Miranda card is a drawing. The four warnings follow the Court's opinion; real pocket cards varied by department, and the page says so.",
+    "The billboard is a drawing; the words are those of real John Birch Society billboards.",
+    "Bench votes show the final judgment in each case. Justices who concurred separately are shown with the majority. Baker v. Carr was 6 to 2 with one justice not taking part; Engel v. Vitale 6 to 1 with two not taking part; Sierra Club v. Morton 4 to 3 with two not taking part; Hazelwood 5 to 3 with one seat vacant.",
+    "The scale shows the ratio between the most and least populated state senate districts: more than 12 to 1 in Michigan in the Scholle v. Hare record and about 41 to 1 in Alabama in Reynolds v. Sims. The beam angle is illustrative, not to scale.",
+    "The metropolitan plan diagram shows 54 squares for Detroit and the 53 suburban districts in Judge Roth's plan. The squares are not a map. The figures of about 780,000 students and at least 310,000 bused come from accounts of the plan.",
+    "The abortion section presents the legal history and the argument over who decides without taking a side. Michigan's 1972 Proposal B failed about 61 to 39 percent; 2022 Proposal 3 passed about 57 to 43 percent.",
+    "No photographs of Clarence Gideon, Ernesto Miranda, the Tinkers, Rachel Carson or the Cuyahoga River fire are used because none could be found that are free of publication restrictions. No photograph of the June 1969 Cuyahoga fire is known to exist, and the page says so.",
+    "The MSU robin counts: John Mehner estimated about 370 adult robins on the campus before DDT spraying. Reports of the later population range from a handful to two or three dozen, so the page says \"a few dozen at most\" and the dot picture shows about two dozen with a note.",
+    "The river panel is an illustration of the eight steps, not a picture of a particular river. The Cuyahoga fire of June 22, 1969 did about $50,000 in damage.",
+    "Rachel Carson's Silent Spring is paraphrased, not quoted. Lee Iacocca's remark about the Clean Air Act is quoted in one short phrase.",
+    "The snail darter drawing is a simple sketch at about actual size, not a scientific illustration."
+  ]
+}

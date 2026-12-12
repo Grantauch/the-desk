@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-STANDING",
+  "title": "who has standing",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a bound volume of the United States Reports taken down from the shelf: formal, exact and fair to both sides, with a prisoner's pencil and a river running through it"
+    ],
+    "paletteIntent": "law-book buckram tan for the page, oxblood and black leather labels stamped in gold for headings and controls, cream book paper for reading and documents, and one cold river blue-green kept for the environmental half",
+    "typographyIntent": "a heavy Clarendon-style slab for titles as on a law-book spine, a Caslon book face for the reading, a narrow gothic for labels, a pencil hand for Gideon's petition and typewriter type for the pocket card",
+    "textureLanguage": [
+      "woven buckram cloth",
+      "oxblood and black leather labels with gold foil stamping",
+      "ruled prison writing paper and graphite",
+      "mahogany and red velvet curtain",
+      "brass",
+      "river water, oil film and flame"
+    ],
+    "shapeLanguage": "spine labels with double gold rules, numbered exhibit plates, case headings set like the top of an opinion, paired for-and-against columns, and seat cards for nine chairs",
+    "motionGrammar": [
+      "gold foil catches a moving lamp",
+      "chairs come forward or turn away",
+      "a brass beam swings and settles",
+      "headlights sweep a billboard",
+      "a pencil writes line by line",
+      "a card turns over",
+      "water clears, burns and fills with fish"
+    ],
+    "interactionSignature": [
+      "seat nine justices for thirteen cases",
+      "weigh one ballot against another",
+      "question a billboard",
+      "watch a prisoner write his petition and read it typed",
+      "turn over the pocket card",
+      "rule on five school speech disputes",
+      "follow one state through five answers to who decides",
+      "switch a judge's plan for a Court's ruling",
+      "step a river through eight moments"
+    ],
+    "densityRhythm": "Ten numbered parts on a shelf of ten volumes: the docket, five parts on the Court's rulings, the busing cases, the river, the fish, and the student's own opinion. Each part has a reading block, one or two instruments, paired arguments for and against, and a written question, with Michigan boxes in parts 01, 02, 06, 07 and 08.",
+    "archivalBehavior": "Every photograph is a numbered exhibit with its photographer and collection credited and its Library of Congress record linked. Opinions and public records are quoted exactly with the justice named. Anything drawn for the lesson, the billboard, the card, the handwriting, the district squares and the river, is labeled as a drawing.",
+    "endingLanguage": "The student picks one case and writes an opinion of their own, for the majority or in dissent, answering the strongest point on the other side."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The red velvet curtain, black robes and mahogany of the 1962 photograph of the nine justices, the tan buckram and red-and-black labels of bound court reports, and the grey water of the Potomac and Detroit River photographs",
+    "edgeTreatment": "Photographs sit on cream mats with a black exhibit tab lettered in gold; documents are cream sheets under an oxblood rule; instruments are buckram panels",
+    "controlLanguage": "Cream keys with black rules that fill oxblood when chosen, argument cards with ink buttons for sorting, and a shelf of book spines as the table of contents",
+    "spacingLanguage": "Each part opens with a black-and-gold volume number, a label and its dates under a double rule, like the head of a reported case",
+    "transitionLanguage": "Natural scrolling. Eight elements are live HTML redrawn through HTML in canvas: a title page stamped in gold foil on cloth and leather under a moving lamp; a shelf of ten law books whose spines are the page links; nine seat cards set into chairs along a 3D bench; two ballots hanging from a brass scale; a billboard in a field at dusk; a pencil petition written line by line; a pocket card that turns over in 3D; and a river whose water carries the headline. Each stays plain HTML where HTML in canvas is missing."
+  }
+}

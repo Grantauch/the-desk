@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-STANDING",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "docket",
+      "type": "html-in-canvas-title-page",
+      "teaches": "That the page is a volume of court cases, and what four stories it will tell",
+      "studentAction": "Reads the title and moves the pointer across it",
+      "feedback": "The live HTML heading is redrawn as gold foil stamped into leather labels on buckram cloth; a lamp follows the pointer and the foil catches it",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a still title page with the same text. Reduced motion holds the lamp still",
+      "identityFit": "A law-book cover stamped in gold",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "docket",
+      "type": "html-in-canvas-shelf-contents",
+      "teaches": "The order of the ten parts and where each one starts",
+      "studentAction": "Picks a volume to jump to that part, by pointer or keyboard",
+      "feedback": "Ten live links are drawn as rounded book spines with gold lettering that catch the same lamp; each remains a real link",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as ten flat spine labels that are the same links. Reduced motion holds the lamp still",
+      "identityFit": "A shelf of bound reports used as the table of contents",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "docket",
+      "type": "html-in-canvas-3d-bench",
+      "teaches": "Who sat on the Court for thirteen cases, how each justice voted, who wrote the opinion and which president appointed each justice",
+      "studentAction": "Chooses one of thirteen cases and moves the pointer to walk along the bench",
+      "feedback": "Nine live HTML seat cards are set into chairs along a 3D bench in front of a red curtain; the majority comes forward into the light, dissenters turn away and dim, a justice who took no part goes dark, and a readout gives the question, the ruling and the names on each side",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a row of nine labeled seat cards with the same readout. Reduced motion moves the chairs at once",
+      "identityFit": "The bench and curtain of the 1962 photograph of the nine justices",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "vote",
+      "type": "html-in-canvas-scale",
+      "teaches": "What unequal districts meant for one voter, in Michigan in 1961 and Alabama in 1964, and what the rulings changed",
+      "studentAction": "Chooses Michigan, Alabama or after the rulings",
+      "feedback": "Two live HTML ballots hang from a brass scale that swings and settles to the weight of each vote; the number on the second ballot and a readout change with the choice",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as two ballots side by side with the same numbers and readout. Reduced motion sets the beam at once",
+      "identityFit": "The scales of justice, used as a measuring instrument",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "prayer",
+      "type": "who-said-it-sort",
+      "teaches": "The majority, dissenting and presidential responses to Engel v. Vitale",
+      "studentAction": "Matches four statements to the majority, the dissent or the president",
+      "feedback": "Each card says whether the choice was right and explains the statement; a tally counts correct answers",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Argument cards on a buckram panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "prayer",
+      "type": "html-in-canvas-billboard",
+      "teaches": "Who campaigned to impeach Earl Warren, why, and whether it worked",
+      "studentAction": "Asks three questions about the billboard and points a light at it",
+      "feedback": "The live HTML sign stands on posts in a field at dusk under its own lamps, swept by passing headlights and the pointer; a readout answers each question",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a flat sign with the same three questions and answers. Reduced motion holds the lights steady",
+      "identityFit": "A roadside billboard, the medium the backlash used",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "accused",
+      "type": "html-in-canvas-pencil-petition",
+      "teaches": "That Gideon argued his own case in his own words from a prison cell",
+      "studentAction": "Watches the petition write itself, replays it, or switches to typed text",
+      "feedback": "The live HTML text is revealed line by line as graphite on ruled prison paper; a key switches to typewriter type for easier reading",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as the full text on ruled paper with the typed toggle. Reduced motion shows the finished page at once",
+      "identityFit": "The pencil and lined paper of the petition itself",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "accused",
+      "type": "html-in-canvas-3d-card",
+      "teaches": "What the Miranda warnings say and what an officer must ask afterward",
+      "studentAction": "Turns the pocket card over by pressing the card or a button",
+      "feedback": "Two live HTML faces form one card that turns over in 3D",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML with both faces shown one above the other. Reduced motion switches faces without the turn",
+      "identityFit": "A police pocket card",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "accused",
+      "type": "what-happened-next",
+      "teaches": "What became of Gideon, of Miranda and of the rule itself",
+      "studentAction": "Picks one of three",
+      "feedback": "A readout tells what happened",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Keys on a buckram panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "gate",
+      "type": "you-are-the-judge-sort",
+      "teaches": "How to apply the Tinker and Hazelwood rules to new facts",
+      "studentAction": "Rules on five school speech disputes for the student or the school",
+      "feedback": "Each card says which case governs and why; a tally counts correct rulings",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Argument cards on a buckram panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "privacy",
+      "type": "who-decides-timeline",
+      "teaches": "That Michigan's abortion law was set at different times by the legislature, the voters and the Supreme Court",
+      "studentAction": "Steps through five moments from 1931 to 2022",
+      "feedback": "A readout names who decided each time and what they decided",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Keys on a buckram panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "busing",
+      "type": "plan-or-ruling-diagram",
+      "teaches": "What Judge Roth's metropolitan plan covered and where the Supreme Court stopped it",
+      "studentAction": "Switches between the plan and the ruling",
+      "feedback": "Fifty-four district squares join into one plan or separate at the Detroit line, with a readout giving the numbers",
+      "staticFallback": "Plain HTML squares and text",
+      "identityFit": "A simple diagram on a buckram panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "river",
+      "type": "html-in-canvas-river",
+      "teaches": "How eight moments from 1962 to 2019 changed the condition of American rivers, and who pushed back each time",
+      "studentAction": "Steps through eight years and moves the pointer through the water",
+      "feedback": "The live HTML year and headline float on water that is drawn murky, then oily and burning in 1969, then clearer with each law until fish return; the pointer makes ripples, and a card under the water gives the event and the pushback",
+      "staticFallback": "Where HTML in canvas is missing, fails, or is turned off with #flat, the same element is plain HTML as a dark panel with the same year, headline and card. Reduced motion holds the water still",
+      "identityFit": "A river, the hub's second subject",
+      "status": "implemented"
+    },
+    {
+      "id": "I14",
+      "chapterId": "river",
+      "type": "robin-count",
+      "teaches": "How sharply robins declined on the Michigan State campus after DDT spraying",
+      "studentAction": "Switches between the count before spraying and a few years later",
+      "feedback": "A field of 370 dots thins to about two dozen",
+      "staticFallback": "Plain HTML dots and the counts in the text",
+      "identityFit": "Dots on cream paper",
+      "status": "implemented"
+    },
+    {
+      "id": "I15",
+      "chapterId": "river",
+      "type": "whose-argument-sort",
+      "teaches": "The arguments of the environmental movement, industry and other critics",
+      "studentAction": "Matches five statements to who made them",
+      "feedback": "Each card says whether the choice was right and explains it; a tally counts correct answers",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Argument cards on a buckram panel",
+      "status": "implemented"
+    },
+    {
+      "id": "I16",
+      "chapterId": "fish",
+      "type": "then-what-steps",
+      "teaches": "That all three branches acted on the Tellico Dam after the Court ruled",
+      "studentAction": "Steps through the Court, the committee, Congress and the fish",
+      "feedback": "A readout tells what each did",
+      "staticFallback": "Plain HTML buttons and text",
+      "identityFit": "Keys on a buckram panel",
+      "status": "implemented"
+    }
+  ]
+}
