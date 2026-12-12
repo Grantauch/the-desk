@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-REFLECT",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "steps",
+      "type": "html-in-canvas-inscription",
+      "teaches": "That one sentence about equality was carved again in 1848, 1863 and 1963, each time covering more people",
+      "studentAction": "Reads four versions of the equality line carved in marble and presses a line",
+      "feedback": "The live HTML inscription is carved into veined marble by a WebGL shader and reflected in a moving pool, and a ripple spreads under the line pressed",
+      "staticFallback": "Where HTML in canvas is missing, fails or is turned off with #flat, the inscription is plain HTML styled as stone above a still teal band. Reduced motion keeps the carving and stills the water",
+      "identityFit": "The hub's signature object: a marble inscription over the Reflecting Pool",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "march",
+      "type": "status-tracker",
+      "teaches": "Which of the march's ten demands the federal government met, partly met or never met, and how long it took",
+      "studentAction": "Chooses August 1963, 1965, 1968 or 1974",
+      "feedback": "Each demand is marked Met, Partly or Not yet with the law that met it, and a sentence counts the totals",
+      "staticFallback": "Every status and reason is plain text, and August 1963 shows without any action",
+      "identityFit": "Square keys that turn pool teal and plain chips native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "speech",
+      "type": "source-match",
+      "teaches": "That King built his speech from American documents, Lincoln, the Bible and songs his listeners already knew",
+      "studentAction": "Matches seven described parts of the speech to seven sources and checks",
+      "feedback": "Correct rows turn teal with an explanation of the source; wrong rows ask the student to try again without giving the answer",
+      "staticFallback": "Native select menus work without any script beyond checking, and Show the answers lists every source",
+      "identityFit": "Plain white rows on the marble desk with teal and rust edges",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "echo",
+      "type": "html-in-canvas-comparison",
+      "teaches": "How equality, rights, consent, a list of wrongs and a call to act carry from 1776 through 1848 and 1863 to 1963",
+      "studentAction": "Chooses one of five ideas on a wall of four carved tablets",
+      "feedback": "The matching words turn gilt on every tablet, ripples cross the pool under each tablet that answers, and a sentence explains the echo",
+      "staticFallback": "The same buttons and gilt highlights work on a plain HTML wall styled as stone, with the explanation in text",
+      "identityFit": "The echo wall is the hub's second carved slab over the pool, sharing the marble shader",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "vote",
+      "type": "year-table",
+      "teaches": "That consent of the governed covered few people in 1776 and that by 1963 the remaining gap was in the South",
+      "studentAction": "Chooses 1776, 1848, 1863 or 1963",
+      "feedback": "Eight groups are marked Yes, Some or No with the exceptions, and a sentence ties the year to its document",
+      "staticFallback": "Every cell is a text table and 1776 shows without any action",
+      "identityFit": "Plain chips in pool teal, sand and rust on the marble desk",
+      "status": "implemented"
+    }
+  ]
+}
