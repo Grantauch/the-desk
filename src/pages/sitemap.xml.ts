@@ -28,6 +28,7 @@ const paths = [
   '/simulations/',
   '/games/',
   '/hubs/blitzkrieg/',
+  '/hubs/ww2-turning-points/',
   '/hubs/bridge-lab/',
   '/hubs/breakaway/',
   '/hubs/boss-fight-review.html',

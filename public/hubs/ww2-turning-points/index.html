@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World War II Turning Points, 1939–1945: Interactive 3D Map</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0b0c%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2714%27 text-anchor=%27middle%27 fill=%27%23e8c276%27 font-family=%27serif%27%3EII%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Twelve turning points of World War II from the invasion of Poland to the surrender in Tokyo Bay, on a 3D map you can zoom from the whole world down to the battlefield, with archival photographs and primary source quotes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=12" />
+</head>
+<body>
+  <a class="skip-link" href="#timeline-scrubber">Skip to timeline controls</a>
+
+  <!-- Prestige Broadcast Masthead -->
+  <header class="hud-header">
+    <div class="brand">
+      <div class="brand-monogram" aria-hidden="true">
+        <span class="mono-roman">MCMXXXIX</span>
+        <span class="mono-title">WWII</span>
+      </div>
+      <div class="brand-divider" aria-hidden="true"></div>
+      <div class="brand-copy">
+        <p class="brand-eyebrow">WORLD WAR II // 1939–1945</p>
+        <h1 class="brand-title">TWELVE TURNING POINTS</h1>
+      </div>
+    </div>
+
+    <div class="hud-controls" role="toolbar" aria-label="Theater filters and broadcast controls">
+      <nav class="theater-tabs" aria-label="Filter by theater of war">
+        <button type="button" class="theater-tab is-active" data-theater="all" aria-pressed="true" title="Show all theaters">All</button>
+        <button type="button" class="theater-tab" data-theater="european" aria-pressed="false">Europe</button>
+        <button type="button" class="theater-tab" data-theater="mediterranean" aria-pressed="false" title="North Africa &amp; Mediterranean">N. Africa</button>
+        <button type="button" class="theater-tab" data-theater="eastern" aria-pressed="false" title="Eastern Front">Eastern</button>
+        <button type="button" class="theater-tab" data-theater="pacific" aria-pressed="false">Pacific</button>
+      </nav>
+
+      <div class="control-sep" aria-hidden="true"></div>
+
+      <div class="hud-toggles">
+        <button type="button" id="btn-tour" class="broadcast-btn" title="Play the chapters in order, or pause">
+          <span class="status-pip" aria-hidden="true"></span>
+          <span class="label">Autoplay</span>
+        </button>
+        <button type="button" id="btn-audio" class="broadcast-btn" aria-pressed="false" title="Turn background music on or off">
+          <span class="label">Music: Off</span>
+        </button>
+        <button type="button" id="btn-light" class="broadcast-btn" aria-pressed="false" title="Switch the map between night and dawn lighting">
+          <span class="label">Light: Night</span>
+        </button>
+        <button type="button" id="btn-fx" class="broadcast-btn is-active" aria-pressed="true" title="Turn searchlights and film grain on or off">
+          <span class="label">Effects: On</span>
+        </button>
+        <button type="button" id="btn-ledger" class="broadcast-btn" title="Compare all twelve battles side by side">
+          <span class="label">War Ledger</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Panoramic 3D Stage + HTML-in-Canvas Editorial Subtree -->
+  <main class="stage" id="stage">
+    <canvas id="raytrace-canvas" layoutsubtree aria-label="3D relief map of the world showing the twelve World War II turning points">
+      <div id="canvas-html-subtree" class="editorial-stage-layer" role="region" aria-label="Active historical chapter">
+        <!-- Single prestige architectural editorial plate hydrated by js/app.js -->
+      </div>
+    </canvas>
+
+    <!-- Collision-Culled 3D Geographic Map Pins & Tactical Sub-Sector Recon Pins -->
+    <div id="map-pins-layer" class="map-pins-layer" aria-label="Interactive theater map markers"></div>
+    <div id="sub-pins-layer" class="sub-pins-layer" aria-label="Tactical battlefield sub-sector markers"></div>
+
+    <!-- Zoomed Tactical Sub-Sector Flyover Strip (appears automatically in Operational/Tactical zoom) -->
+    <nav id="sector-strip" class="sector-strip" hidden aria-label="Tactical battlefield sub-sector objectives">
+      <span class="sector-strip-label">SITES</span>
+      <div id="sector-strip-chips" class="sector-strip-chips"></div>
+      <button type="button" id="sector-strip-next" class="sector-strip-next" title="Fly to the next site on this battlefield">
+        Flyover ›
+      </button>
+    </nav>
+
+    <!-- Tactical Recon Field Callout Card (populates when hovering/selecting a zoomed sub-sector pin) -->
+    <aside id="recon-card" class="recon-card" hidden aria-live="polite">
+      <div class="recon-card-head">
+        <span id="recon-tag" class="recon-tag">BATTLEFIELD SITE</span>
+        <button type="button" id="recon-close" class="recon-close" aria-label="Close this note">✕</button>
+      </div>
+      <h3 id="recon-title" class="recon-title">—</h3>
+      <p id="recon-detail" class="recon-detail">—</p>
+      <div class="recon-card-foot">
+        <span id="recon-coords" class="recon-coords">—</span>
+        <div class="recon-step-group">
+          <button type="button" id="recon-prev" class="recon-step-btn" title="Previous site" aria-label="Previous site">‹</button>
+          <button type="button" id="recon-next" class="recon-step-btn" title="Next site" aria-label="Next site">›</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Optical Multi-Scale Zoom, 360° Compass Gimbal & Cartographic Scale HUD -->
+    <aside class="zoom-hud" aria-label="Map magnification and camera azimuth controls">
+      <button type="button" id="btn-compass" class="compass-btn" title="Compass: right-drag or Shift-drag the map to turn it. Click to point north again.">
+        <svg id="compass-needle" class="compass-svg" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="rgba(207,163,84,0.35)" stroke-width="1.2" />
+          <polygon points="12,3 15,12 12,10.2 9,12" fill="#e8c276" />
+          <polygon points="12,21 15,12 12,13.8 9,12" fill="rgba(255,255,255,0.28)" />
+        </svg>
+        <span class="compass-n">N</span>
+      </button>
+      <span id="zoom-lod-badge" class="zoom-lod-badge">WORLD</span>
+      <span id="zoom-readout" class="zoom-readout">1.0×</span>
+      <button type="button" id="btn-zoom-in" class="zoom-step-btn" title="Zoom in (+)">+</button>
+      <div class="zoom-rail-wrap">
+        <input
+          type="range"
+          id="zoom-slider"
+          class="zoom-slider"
+          min="1"
+          max="5"
+          step="0.05"
+          value="1"
+          aria-label="Tactical map zoom level"
+        />
+      </div>
+      <button type="button" id="btn-zoom-out" class="zoom-step-btn" title="Zoom out (−)">−</button>
+      <button type="button" id="btn-zoom-reset" class="zoom-reset-btn" title="Reset the view">↺</button>
+    </aside>
+
+    <!-- Live Recalibrating Cartographic Scale Bar -->
+    <div class="scale-hud" aria-hidden="true">
+      <span id="scale-lod-hint" class="scale-lod-hint">SCROLL TO ZOOM · DRAG TO MOVE · RIGHT-DRAG TO TURN</span>
+      <div class="scale-bar-box">
+        <span id="scale-label" class="scale-label">500 KM</span>
+        <div id="scale-bracket" class="scale-bracket" style="width: 84px"></div>
+      </div>
+    </div>
+
+    <!-- Precision Architectural SVG Callout Tether (Editorial Plate -> 3D Monument) -->
+    <svg id="tactical-tether-svg" class="tactical-tether-svg" aria-hidden="true">
+      <path id="tether-path" class="tether-path" d="" />
+      <circle id="tether-card-dot" class="tether-dot" cx="-100" cy="-100" r="3" />
+      <g id="tether-map-reticle" transform="translate(-200,-200)">
+        <circle class="reticle-ring-outer" cx="0" cy="0" r="20" />
+        <circle class="reticle-ring-inner" cx="0" cy="0" r="5" />
+        <line x1="-28" y1="0" x2="-14" y2="0" />
+        <line x1="14" y1="0" x2="28" y2="0" />
+        <line x1="0" y1="-28" x2="0" y2="-14" />
+        <line x1="0" y1="14" x2="0" y2="28" />
+      </g>
+    </svg>
+
+    <!-- Open-Stage 3D Kinetic Broadcast Callout (Right Stage Only — Never Collides With Editorial Plate) -->
+    <div id="flying-numbers-layer" class="flying-numbers-layer" aria-hidden="true"></div>
+  </main>
+
+  <!-- Prestige Broadcast Film-Slate Chronology Footer -->
+  <footer class="timeline-footer" id="timeline-scrubber">
+    <div class="chronology-bar">
+      <div class="chronology-nav">
+        <button type="button" id="btn-prev" class="slate-arrow" aria-label="Previous chapter">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <div class="slate-readout">
+          <span id="active-year" class="slate-year">1939</span>
+          <span class="slate-divider" aria-hidden="true"></span>
+          <div class="slate-meta">
+            <span id="hud-theater" class="slate-theater">EUROPEAN THEATER</span>
+            <span id="active-date-sub" class="slate-title">SEP 1, 1939 — INVASION OF POLAND</span>
+          </div>
+        </div>
+        <button type="button" id="btn-next" class="slate-arrow" aria-label="Next chapter">
+          <span aria-hidden="true">›</span>
+        </button>
+      </div>
+
+      <div class="slate-telemetry">
+        <span id="hud-coords">52.23° N, 21.01° E</span>
+      </div>
+    </div>
+
+    <div class="ruler-wrap">
+      <div class="ruler-ticks-minor" aria-hidden="true"></div>
+      <div class="scrubber-rail" aria-hidden="true">
+        <div class="scrubber-progress" id="scrubber-progress"></div>
+      </div>
+      <div class="scrubber-track" id="scrubber-track" role="tablist" aria-label="Chronological chapters 1939 to 1945">
+        <!-- Hydrated by js/app.js -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- Declassified Broadcast Archival Dossier Modal -->
+  <dialog id="dossier-dialog" closedby="any" aria-labelledby="dossier-title">
+    <article class="dossier-shell">
+      <header class="dossier-header">
+        <div>
+          <p id="dossier-classification" class="dossier-eyebrow">THE FULL STORY // PHOTOGRAPH, QUOTE AND RECORD</p>
+          <h2 id="dossier-title" class="dossier-title">Event Title</h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dossier-close" aria-label="Close the full story">✕</button>
+        </form>
+      </header>
+
+      <div class="dossier-body">
+        <figure class="dossier-photo-wrap">
+          <img id="dossier-photo" src="" alt="" loading="lazy" />
+          <figcaption class="dossier-caption-bar">
+            <span id="dossier-credit" class="dossier-credit"></span>
+            <div id="dossier-flags" class="dossier-matchup-wrap"></div>
+          </figcaption>
+        </figure>
+
+        <blockquote class="dossier-quote">
+          <p id="dossier-quote-text"></p>
+          <cite id="dossier-quote-author"></cite>
+        </blockquote>
+
+        <div class="dossier-meta-grid">
+          <div class="meta-cell">
+            <span class="meta-label">DATE</span>
+            <span id="dossier-date" class="meta-value">—</span>
+          </div>
+          <div class="meta-cell">
+            <span class="meta-label">THEATER</span>
+            <span id="dossier-theater" class="meta-value">—</span>
+          </div>
+          <div class="meta-cell">
+            <span class="meta-label">COORDINATES</span>
+            <span id="dossier-coords" class="meta-value">—</span>
+          </div>
+          <div class="meta-cell">
+            <span class="meta-label">SCALE</span>
+            <span id="dossier-scale" class="meta-value">—</span>
+          </div>
+        </div>
+
+        <section class="balance-card" aria-label="Order of battle and casualty record">
+          <div class="balance-header">
+            <span id="dossier-allied-force" class="force-allied">Allied Forces</span>
+            <span class="balance-title">ORDER OF BATTLE</span>
+            <span id="dossier-axis-force" class="force-axis">Axis Forces</span>
+          </div>
+          <div class="balance-meter" aria-hidden="true">
+            <div id="dossier-balance-fill" class="balance-fill" style="width: 50%"></div>
+          </div>
+          <p id="dossier-casualties" class="balance-casualties"></p>
+        </section>
+
+        <div class="dossier-columns">
+          <section class="dossier-section">
+            <h2>WHAT HAPPENED</h2>
+            <p id="dossier-summary"></p>
+          </section>
+
+          <section class="dossier-section">
+            <h2>WHY IT MATTERED</h2>
+            <p id="dossier-impact"></p>
+          </section>
+        </div>
+
+        <section class="dossier-section dossier-commanders">
+          <h2>COMMANDERS</h2>
+          <p id="dossier-forces"></p>
+        </section>
+      </div>
+
+      <footer class="dossier-footer">
+        <button type="button" id="dossier-prev" class="dossier-nav-btn">‹ Previous Chapter</button>
+        <span class="dossier-key-hint">Press <kbd>Esc</kbd> to return to the map</span>
+        <button type="button" id="dossier-next" class="dossier-nav-btn">Next Chapter ›</button>
+      </footer>
+    </article>
+  </dialog>
+
+  <!-- Comparative Strategic War Ledger Modal (1939–1945) -->
+  <dialog id="ledger-dialog" closedby="any" aria-labelledby="ledger-title">
+    <article class="dossier-shell ledger-shell">
+      <header class="dossier-header">
+        <div>
+          <p class="dossier-eyebrow">ALL TWELVE TURNING POINTS // 1939–1945</p>
+          <h2 id="ledger-title" class="dossier-title">THE WAR LEDGER</h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dossier-close" aria-label="Close War Ledger">✕</button>
+        </form>
+      </header>
+
+      <div class="dossier-body ledger-body">
+        <section class="ledger-kpi-grid" aria-label="Global conflict summary metrics">
+          <div class="ledger-kpi">
+            <span class="ledger-kpi-val">2,194 DAYS</span>
+            <span class="ledger-kpi-lbl">SEPT 1, 1939 – SEPT 2, 1945</span>
+          </div>
+          <div class="ledger-kpi">
+            <span class="ledger-kpi-val">12 TURNING POINTS</span>
+            <span class="ledger-kpi-lbl">EUROPE, AFRICA, THE EASTERN FRONT AND THE PACIFIC</span>
+          </div>
+          <div class="ledger-kpi">
+            <span class="ledger-kpi-val">70–85 MILLION</span>
+            <span class="ledger-kpi-lbl">ESTIMATED DEATHS WORLDWIDE</span>
+          </div>
+          <div class="ledger-kpi">
+            <span class="ledger-kpi-val">59 BATTLEFIELD SITES</span>
+            <span class="ledger-kpi-lbl">ZOOM IN ON ANY CHAPTER TO FIND THEM</span>
+          </div>
+        </section>
+
+        <div class="ledger-legend-bar">
+          <span class="ledger-legend-note">PICK ZOOM IN TO FLY TO A BATTLEFIELD, OR FULL STORY TO READ MORE</span>
+          <div class="ledger-legend-keys" aria-hidden="true">
+            <span class="legend-key is-allied"><i></i>Allied share of troops</span>
+            <span class="legend-key is-axis"><i></i>Axis share of troops</span>
+          </div>
+        </div>
+
+        <div id="ledger-rows" class="ledger-rows" role="list">
+          <!-- Hydrated by js/app.js -->
+        </div>
+      </div>
+
+      <footer class="dossier-footer">
+        <span class="dossier-key-hint">Tip: pick <strong>Zoom In ⌖</strong> on any row to fly straight down to that battlefield</span>
+        <form method="dialog">
+          <button type="submit" class="dossier-nav-btn">Return to 3D Map</button>
+        </form>
+      </footer>
+    </article>
+  </dialog>
+
+  <script type="module" src="./js/app.js?v=12"></script>
+</body>
+</html>
