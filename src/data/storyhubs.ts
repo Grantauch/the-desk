@@ -1727,6 +1727,28 @@ export const storyHubs: StoryHub[] = [
     ],
   },
   {
+    slug: 'hh-fermi-paradox',
+    href: '/hubs/hh-fermi-paradox.html',
+    title: 'the fermi paradox: where is everybody?',
+    course: 'hidden history',
+    unit: 'special edition / friday feature',
+    period: '1950–today',
+    status: 'ready to teach',
+    edition: 'special edition no. 2',
+    question: 'the galaxy holds hundreds of billions of stars and most of them have planets. so why has nobody ever called?',
+    blurb:
+      'Enrico Fermi asks his question over lunch at Los Alamos in 1950, and sixty years of listening turn up nothing. Ten possible answers, from a Great Filter to a Dark Forest to a cosmic zoo, told in full size graphic novel art with stars that spell the story.',
+    cover: '/hubs/fermi-paradox/img/cover.webp',
+    coverAlt: 'Illustrated StoryHub cover for the Fermi Paradox: a radio telescope under a spiral galaxy',
+    topics: ['fermi paradox', 'drake equation', 'great filter', 'dark forest', 'wow! signal', 'seti', 'space'],
+    inside: [
+      'Thousands of stars fly together to spell the story from Fermi\'s lunch in 1950 to sixty years of silence.',
+      'Run the Drake Equation as a river of stars, send a radio pulse to Andromeda and launch one probe that fills the galaxy.',
+      'Decode the real Wow! signal printout from Big Ear in Ohio under a lens, then play 10 billion years of civilizations blooming and fading.',
+      'Two Kurzgesagt videos, a frosted zoo window to write on and four questions with Turn In.',
+    ],
+  },
+  {
     slug: 'hh-never-use-the-word',
     href: '/hubs/hh-never-use-the-word.html',
     title: 'never use the word',
