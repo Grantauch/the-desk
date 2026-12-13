@@ -22,32 +22,52 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,[contenteditable
 input[type=range]{width:100%;accent-color:var(--yel)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-/* ---------- hero: stars that spell ---------- */
-.hero{position:relative}
-.sky{position:sticky;top:0;height:100vh;overflow:hidden;z-index:1;cursor:crosshair;background:#04050b}
+/* ---------- the sky: one star field behind the whole page ---------- */
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;background:#04050b;cursor:crosshair}
 #cv{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hud{position:absolute;left:0;right:0;top:0;padding:18px 22px;z-index:3;pointer-events:none}
-.hud h1{font-size:clamp(34px,5vw,58px);color:var(--yel);text-shadow:0 3px 0 #000}
-.hud p{margin:4px 0 0;color:var(--soft);max-width:44ch;font-size:17px}
-.box{position:absolute;left:50%;top:44%;width:1200px;height:520px;margin:-260px 0 0 -600px;transform-origin:50% 50%;z-index:2}
+#scv{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.box{position:absolute;left:50%;top:42%;width:1200px;height:520px;margin:-260px 0 0 -600px;transform-origin:50% 50%;z-index:2}
 .box .layer{position:absolute;inset:0;color:transparent}
 .box .layer ::selection{background:rgba(255,61,139,.35)}
-.w{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;text-align:center;white-space:pre;font:400 200px/1.02 Anton,Impact,sans-serif;letter-spacing:.03em}
+.w{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;text-align:center;white-space:pre;font:400 200px/1 Anton,Impact,sans-serif;letter-spacing:.03em}
 .box.native .layer{color:#fff;position:relative;width:1200px;height:520px;inset:auto}
 .box canvas.src{position:absolute;inset:0;width:1200px;height:520px;opacity:0;pointer-events:auto}
 .box.plain .layer{color:var(--yel)}
-.chl{position:absolute;left:50%;bottom:74px;transform:translateX(-50%);font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);z-index:3;white-space:nowrap}
-.chl b{color:var(--pink)}
-.hero .steps{position:relative;z-index:2;margin-top:-100vh;pointer-events:none}
-.hero .step{min-height:100vh;display:flex;align-items:flex-end;padding:0 20px 120px;max-width:1240px;margin:0 auto}
-.hero .card{pointer-events:auto;background:rgba(12,10,22,.84);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:16px;padding:18px 22px;max-width:480px}
-.card h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:8px;color:var(--ink)}
-.card .when{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yel);margin-bottom:4px}
-.card .try{border-left:3px solid var(--pink);padding-left:12px;color:var(--soft);font-size:16px;margin:0}
-@media(max-width:700px){.box{top:30%}.hero .step{padding:0 14px 110px}.hud{padding:12px 14px}.hud p{display:none}.hero .card{padding:14px 16px;font-size:16px}}
+.beat,.tour,.sec,footer,.wstory{position:relative;z-index:2}
+.beat{min-height:100vh;display:flex;align-items:flex-end;padding:0 22px 13vh;max-width:1240px;margin:0 auto;pointer-events:none}
+.beat .cap{pointer-events:auto}
+.beatlab{position:absolute;left:0;right:0;bottom:17vh;text-align:center;font:700 15px Barlow,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--yel);text-shadow:0 2px 12px #000}
+.hud{position:absolute;left:22px;top:20px;right:22px}
+.hud h1{font-size:clamp(34px,5vw,58px);color:var(--yel);text-shadow:0 3px 0 #000}
+.hud p{margin:4px 0 0;color:var(--soft);max-width:44ch;font-size:17px}
+.tour{pointer-events:none}
+.stop{min-height:100vh;display:flex;align-items:center;padding:0 5vw}
+.stop[data-side=r]{justify-content:flex-end}
+.stop[data-side=o]{align-items:flex-end;padding-bottom:7vh}
+.tour .fb{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.noslides .tour .fb{position:static;width:min(100%,1200px);height:auto;opacity:1;display:block;margin:40px auto 0}
+.noslides .stop{min-height:auto;padding:24px 5vw}
 
+/* captions in the deck's own callout style: chalk border, tape label, offset shadow, halftone */
+.cap{--cc:var(--pink);pointer-events:auto;position:relative;max-width:420px;background:#07060c;border:2.5px solid #f4f1ea;border-radius:3px 9px 4px 11px;padding:30px 22px 16px;transform:rotate(-1deg);box-shadow:9px 9px 0 var(--cc);font-size:19px;line-height:1.48}
+.cap::after{content:"";position:absolute;right:-1px;bottom:-1px;width:120px;height:80px;background:radial-gradient(circle,var(--cc) 1.4px,transparent 1.8px) 0 0/8px 8px;-webkit-mask:linear-gradient(135deg,transparent 45%,#000);mask:linear-gradient(135deg,transparent 45%,#000);opacity:.55;pointer-events:none}
+.cap .when{position:absolute;top:-19px;left:-12px;background:var(--yel);color:#07060c;font:400 21px/1 Anton,sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:7px 12px 5px;transform:rotate(-2.5deg);box-shadow:4px 4px 0 #000;max-width:calc(100% + 8px)}
+.cap p{margin:0 0 8px;position:relative;z-index:1}
+.cap p b{color:var(--yel);font-weight:700}
+.cap h2{font-size:clamp(30px,3.4vw,42px);margin:4px 0 10px;color:#fff}
+.cap .try{border-left:4px solid var(--cc);padding-left:12px;color:#c9c5dc;font-size:16px}
+.cap.big{max-width:520px}
+.cap .arw{position:absolute;top:calc(50% - 20px);right:-92px;width:80px;height:40px;color:var(--yel);filter:drop-shadow(2px 2px 0 #000)}
+.stop[data-side=r] .cap .arw{right:auto;left:-92px;transform:scaleX(-1)}
+.stop:nth-child(4n+3) .cap{--cc:var(--cyan);transform:rotate(.9deg)}
+.stop:nth-child(4n+4) .cap{--cc:#ff5a36;transform:rotate(-.6deg)}
+.stop:nth-child(4n+5) .cap{--cc:#9b5cff;transform:rotate(1.2deg)}
+.stop:nth-child(4n+3) .cap .when{background:var(--cyan)}
+.stop:nth-child(4n+5) .cap .when{background:var(--pink);color:#fff}
+.beat:nth-of-type(3n+2) .cap{--cc:var(--cyan)}
+@media(max-width:899px){.stop,.stop[data-side=r]{align-items:flex-end;justify-content:center;padding:0 16px 9vh}.cap{max-width:560px;font-size:17px}.cap .arw{display:none}.box{top:30%}.beat{padding:0 16px 10vh}.hud p{display:none}}
 /* ---------- sections ---------- */
-.sec{position:relative;max-width:1240px;margin:0 auto;padding:120px 22px 30px;isolation:isolate}
+.sec{max-width:1240px;margin:0 auto;padding:40px 22px 40px;isolation:isolate}
 .kick{font:700 15px Barlow,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
 .tape{display:inline-block;background:var(--yel);color:#07060c;padding:.1em .3em .04em;transform:rotate(-1.2deg);box-shadow:7px 7px 0 #000;font-size:clamp(40px,6.2vw,82px)}
 .sec:nth-of-type(even) .tape{transform:rotate(.9deg)}
@@ -70,8 +90,8 @@ figure.art:hover figcaption{opacity:1}
 .reveal.in{opacity:1;transform:none;transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
 figure.art.reveal.in{transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
-.lab{background:linear-gradient(#100d1c,#08070f);border:1px solid var(--line);border-radius:18px;padding:24px;margin:40px 0;box-shadow:0 0 0 1px rgba(47,211,255,.1),0 24px 70px rgba(0,0,0,.6)}
-.lab h3{font-size:clamp(30px,3.6vw,44px);color:var(--cyan)}
+.lab{position:relative;background:#07060c;border:2.5px solid #f4f1ea;border-radius:4px 12px 5px 14px;padding:40px 24px 24px;margin:50px 0;box-shadow:12px 12px 0 var(--cyan),0 30px 80px rgba(0,0,0,.7)}
+.lab h3{position:absolute;top:-26px;left:-12px;font-size:clamp(28px,3.4vw,42px);background:var(--cyan);color:#07060c;padding:6px 14px 2px;transform:rotate(-1.5deg);box-shadow:5px 5px 0 #000}
 .lab .how{color:var(--soft);margin:8px 0 16px;max-width:72ch}
 canvas.vis{display:block;width:100%;border-radius:12px;background:#04030a;touch-action:pan-y}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0}
@@ -80,7 +100,7 @@ canvas.vis{display:block;width:100%;border-radius:12px;background:#04030a;touch-
 .readout b{display:block;color:var(--ink);font:400 28px/1.1 Anton,sans-serif;letter-spacing:.02em;margin-top:2px}
 .video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;margin:26px 0 8px;box-shadow:0 20px 60px rgba(0,0,0,.6);background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vcard{display:flex;align-items:center;gap:20px;margin:26px 0 8px;padding:22px 24px;border-radius:16px;text-decoration:none;color:var(--ink);background:radial-gradient(120% 160% at 0% 50%,rgba(255,61,139,.28),transparent 60%),linear-gradient(120deg,#1a0f2e,#0b0a16);border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.6);transition:border-color .2s,transform .2s}
+.vcard{position:relative;z-index:2;display:flex;align-items:center;gap:20px;margin:26px 0 8px;padding:22px 24px;border-radius:16px;text-decoration:none;color:var(--ink);background:radial-gradient(120% 160% at 0% 50%,rgba(255,61,139,.28),transparent 60%),linear-gradient(120deg,#1a0f2e,#0b0a16);border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.6);transition:border-color .2s,transform .2s}
 .vcard:hover{border-color:var(--pink);transform:translateY(-2px)}
 .vcard .play{flex:none;width:72px;height:72px;border-radius:50%;background:var(--pink);box-shadow:0 0 30px rgba(255,61,139,.6);position:relative}
 .vcard .play::after{content:"";position:absolute;left:29px;top:22px;border-left:20px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent}
@@ -98,7 +118,7 @@ canvas.vis{display:block;width:100%;border-radius:12px;background:#04030a;touch-
 
 /* ---------- Wow! printout (Living Ink) ---------- */
 .wstory{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto;padding:0 20px}
-.wstage{position:sticky;top:0;height:66vh;display:flex;align-items:center;justify-content:center;z-index:1;background:var(--bg)}
+.wstage{position:sticky;top:0;height:66vh;display:flex;align-items:center;justify-content:center;z-index:1}
 .wfit{position:relative;touch-action:pan-y}
 .paper{position:absolute;left:0;top:0;width:680px;height:860px;transform-origin:0 0;filter:drop-shadow(0 20px 36px rgba(0,0,0,.7))}
 .paper canvas{position:absolute;inset:0;width:680px;height:860px}
@@ -128,10 +148,11 @@ canvas.vis{display:block;width:100%;border-radius:12px;background:#04030a;touch-
 .paper.plain .mark{color:#c21a1a}.paper.plain .ring{border-color:#c21a1a}.paper.plain .rule{background:#222}.paper.plain .cipher{display:none}
 .wsteps{position:relative;z-index:2;padding-bottom:30vh}
 .wsteps .step{min-height:90vh;display:flex;align-items:flex-start;padding-top:4vh}
-.wsteps .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;max-width:500px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.wsteps .card{background:#07060c;border:2.5px solid #f4f1ea;border-radius:3px 9px 4px 11px;padding:22px 22px 16px;max-width:500px;box-shadow:9px 9px 0 #d6402b;transform:rotate(-.8deg)}
+.wsteps .card .when{display:inline-block;background:var(--yel);color:#07060c;padding:4px 10px 2px;font:400 17px Anton,sans-serif;letter-spacing:.04em;transform:rotate(-2deg);box-shadow:3px 3px 0 #000;margin-bottom:10px}
 .whud{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
 .whud b{color:var(--pink)}
-@media(max-width:899px){.wstage{height:54vh}.wsteps .step{min-height:100vh;align-items:flex-end;padding:0 0 3vh}.wsteps .card{padding:16px 18px;font-size:16px}}
+@media(max-width:899px){.wstage{height:54vh;background:rgba(4,5,11,.92)}.wsteps .step{min-height:100vh;align-items:flex-end;padding:0 0 3vh}.wsteps .card{padding:16px 18px;font-size:16px}}
 @media(min-width:900px){.wstory{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}.wstage{height:100vh;background:none}.wsteps .step{align-items:center;padding-top:0}}
 
 @media(max-width:700px){#dcv,#bcv,#rcv{aspect-ratio:4/3!important}#mcv{aspect-ratio:16/10!important}.lab{padding:16px}}
@@ -155,8 +176,8 @@ canvas.vis{display:block;width:100%;border-radius:12px;background:#04030a;touch-
 .forest canvas{position:absolute;inset:0;width:100%;height:100%}
 
 /* ---------- turn in ---------- */
-.ti{background:#0f0d1a;border:2px solid var(--yel);border-radius:18px;padding:26px;margin-top:30px}
-.ti h3{color:var(--yel);font-size:clamp(30px,3.6vw,44px)}
+.ti{position:relative;background:#07060c;border:2.5px solid #f4f1ea;border-radius:4px 12px 5px 14px;padding:44px 26px 26px;margin-top:50px;box-shadow:12px 12px 0 var(--yel)}
+.ti h3{position:absolute;top:-26px;left:-12px;font-size:clamp(28px,3.4vw,42px);background:var(--yel);color:#07060c;padding:6px 14px 2px;transform:rotate(-1.5deg);box-shadow:5px 5px 0 #000}
 .q{margin:22px 0 0}
 .q>p,.q>label,.q legend{display:block;font-weight:700;margin-bottom:8px;padding:0}
 fieldset.q{border:0;padding:0;margin:22px 0 0;min-width:0}
@@ -168,7 +189,7 @@ fieldset.q{border:0;padding:0;margin:22px 0 0;min-width:0}
 .stars5{display:flex;gap:8px;flex-wrap:wrap}
 .stars5 button[aria-pressed=true]{background:var(--yel);color:#000;border-color:var(--yel)}
 .tstatus{color:var(--grn);font-weight:700;min-height:1.6em;margin-top:10px}
-footer{max-width:1240px;margin:0 auto;padding:40px 22px 120px;color:var(--soft);font-size:14px}
+footer{max-width:1240px;margin:0 auto;padding:40px 22px 120px;color:var(--soft);font-size:14px;text-shadow:0 1px 4px #000}
 
 /* ---------- who what when where bar ---------- */
 .cast{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:60;display:flex;gap:6px;align-items:center;background:rgba(10,9,18,.9);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 16px;max-width:calc(100% - 16px);box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -182,77 +203,31 @@ footer{max-width:1240px;margin:0 auto;padding:40px 22px 120px;color:var(--soft);
 dialog.lb{padding:0;border:0;background:transparent;max-width:98vw;max-height:96vh}
 dialog.lb::backdrop{background:rgba(0,0,0,.9)}
 dialog.lb img{display:block;max-width:98vw;max-height:96vh;border-radius:8px;cursor:zoom-out}
-.scrollcue{position:absolute;left:50%;bottom:118px;transform:translateX(-50%);z-index:3;font:700 12px Barlow;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);animation:bob 2s infinite}
+.scrollcue{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);z-index:3;font:700 12px Barlow;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);animation:bob 2s infinite}
 @keyframes bob{50%{transform:translate(-50%,6px)}}
 </style>
 </head>
 <body data-desk-assignment="hh-fermi-paradox" data-desk-autosave-ms="15000">
-
-<!-- ======================= HERO ======================= -->
-<section class="hero" id="hero" data-sec="hero">
-  <div class="sky" id="sky">
-    <canvas id="cv" aria-hidden="true"></canvas>
-    <div class="hud">
-      <h1>The Fermi Paradox</h1>
-      <p>Where is everybody? Ten possible answers to why we have never heard from aliens.</p>
-    </div>
-    <div class="box" id="box">
-      <div class="layer" data-ink="word"><div class="w" id="w" aria-live="polite">WHERE IS
-EVERYBODY?</div></div>
-    </div>
-    <div class="chl" id="chl"><b>1</b> / 5</div>
-  </div>
-  <div class="steps">
-    <div class="step"><div class="card">
-      <div class="when">Summer 1950 · Los Alamos, New Mexico</div>
-      <h2>A question over lunch</h2>
-      <p>Physicist Enrico Fermi was eating lunch with a few fellow scientists, among them Edward Teller. They had been joking about a New Yorker cartoon that blamed aliens for stolen city trash cans. Then Fermi stopped and asked, "Where is everybody?" Everyone at the table knew what he meant. If the galaxy is crowded with life, someone should have shown up by now.</p>
-      <p class="try">Move your cursor or finger through the stars to push them. Click to set off a supernova and watch the letters pull back together.</p>
-    </div></div>
-    <div class="step"><div class="card">
-      <div class="when">Our galaxy</div>
-      <h2>A crowded sky</h2>
-      <p>The Milky Way holds somewhere between 100 billion and 400 billion stars. NASA's Kepler space telescope showed that planets are normal. On average, every star in the sky has at least one.</p>
-    </div></div>
-    <div class="step"><div class="card">
-      <div class="when">The age of the universe</div>
-      <h2>A head start</h2>
-      <p>Earth is 4.5 billion years old. Plenty of stars in the Milky Way are billions of years older than our Sun. A civilization that started on one of their planets could be a billion years ahead of us.</p>
-    </div></div>
-    <div class="step"><div class="card">
-      <div class="when">April 1960 · Green Bank, West Virginia</div>
-      <h2>Project Ozma</h2>
-      <p>Astronomer Frank Drake aimed an 85 foot radio dish at two nearby stars, Tau Ceti and Epsilon Eridani, and listened for about 150 hours. He heard nothing. More than sixty years of searching since then have not produced a single confirmed alien signal.</p>
-    </div></div>
-    <div class="step"><div class="card">
-      <div class="when">The problem</div>
-      <h2>High odds, zero evidence</h2>
-      <p>The numbers say the galaxy should be full of life. The sky says nothing. That clash is the Fermi Paradox. Scientists have offered dozens of explanations. Here are ten of them. At the end you pick the one you believe.</p>
-    </div></div>
-  </div>
+<section class="beat hero" data-words="WHERE IS&#10;EVERYBODY?" data-hue="0.62" data-sec="hero"><div class="hud"><h1>The Fermi Paradox</h1><p>Where is everybody? Ten possible answers to why we have never heard from aliens.</p></div><div class="scrollcue">Scroll</div><div class="cap big"><div class="when">Summer 1950 · Los Alamos, New Mexico</div><h2>A question over lunch</h2><p>Physicist Enrico Fermi was eating lunch with a few fellow scientists, among them Edward Teller. They had been joking about a New Yorker cartoon that blamed aliens for stolen city trash cans. Then Fermi stopped and asked, "Where is everybody?" Everyone at the table knew what he meant. If the galaxy is crowded with life, someone should have shown up by now.</p><p class="try">Move your cursor or finger through the stars to push them. Click to set off a supernova and watch the letters pull back together.</p></div></section>
+<section class="beat hero" data-words="200 BILLION&#10;STARS" data-hue="0.78" data-sec="hero"><div class="cap big"><div class="when">Our galaxy</div><h2>A crowded sky</h2><p>The Milky Way holds somewhere between <b>100 billion</b> and <b>400 billion</b> stars, and the universe holds something like two trillion galaxies.</p></div></section>
+<section class="beat hero" data-words="13.8 BILLION&#10;YEARS" data-hue="0.52" data-sec="hero"><div class="cap big"><div class="when">The age of the universe</div><h2>A head start</h2><p>Earth is <b>4.5 billion</b> years old. Plenty of stars in the Milky Way are billions of years older than our Sun. A civilization that started on one of their planets could be a billion years ahead of us.</p></div></section>
+<section class="beat hero" data-words="SILENCE" data-hue="0.9" data-sec="hero"><div class="cap big"><div class="when">April 1960 · Green Bank, West Virginia</div><h2>Project Ozma</h2><p>Astronomer Frank Drake aimed an <b>85 foot</b> radio dish at two nearby stars, Tau Ceti and Epsilon Eridani, and listened for about <b>150 hours</b>. He heard nothing.</p></div></section>
+<section class="beat hero" data-words="THE FERMI&#10;PARADOX" data-hue="0.05" data-sec="hero"><div class="cap big"><div class="when">The problem</div><h2>High odds, zero evidence</h2><p>The numbers say the galaxy should be full of life. The sky says nothing. That clash is the Fermi Paradox. Scientists have offered dozens of explanations. Here are ten of them. At the end you pick the one you believe.</p></div></section>
+<section class="tour" data-slide="paradox" data-sec="setup">
+  <img class="fb" src="/hubs/fermi-paradox/img/paradox.webp" alt="The Fermi Paradox in six steps: a huge old galaxy, billions of stars, many planets, plenty of time, expected evidence, and the question of where everybody is." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">The setup</div><p>Follow the chain from left to right. Every step sounds reasonable on its own. Put them together and the galaxy should be loud.</p></div></div>
+  <div class="stop" data-r="[0, 0.3, 0.42, 0.8]" data-side="r"><div class="cap"><div class="when">Old and crowded</div><p>The Milky Way is about <b>13.6 billion years</b> old and holds somewhere between <b>100 billion</b> and <b>400 billion stars</b>.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.3, 0.3, 0.7, 0.8]" data-side="l"><div class="cap"><div class="when">Planets everywhere</div><p>NASA's Kepler space telescope showed that planets are normal. On average, every star in the sky has at least one.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.6, 0.3, 1, 0.88]" data-side="l"><div class="cap"><div class="when">So where is everybody?</div><p>A civilization a billion years ahead of us should have left something we could see. Since <b>1960</b> astronomers have searched for radio signals from other worlds. Not one has been confirmed.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.78, 0.62, 1]" data-side="r"><div class="cap"><div class="when">What we hunt for</div><p>In <b>2015</b> a star called KIC <b>8462852</b> dimmed so strangely that some astronomers wondered about a giant alien structure around it. Years of follow up pointed to clouds of dust instead.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= SETUP ======================= -->
-<section class="sec" id="setup" data-sec="setup">
-  <div class="kick reveal">The setup</div>
-  <h2 class="reveal"><span class="tape">The case for a busy galaxy</span></h2>
-  <p class="claim reveal">Follow the logic from left to right. Every step sounds reasonable. Put them together and the galaxy should be loud with radio signals and visiting probes. We hear none of it.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/paradox.webp" alt="The Fermi Paradox in six steps: a huge old galaxy, billions of stars, many planets, plenty of time, expected evidence, and the question of where everybody is." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
+<section class="sec" data-sec="setup">
   <div class="video reveal"><iframe src="https://www.youtube-nocookie.com/embed/sNhhvQGsMEc?rel=0&amp;playsinline=1" title="The Fermi Paradox, Where Are All The Aliens? Part 1, Kurzgesagt" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <p class="vcap">Kurzgesagt: The Fermi Paradox, Part 1 · about 6 minutes · <a href="https://www.youtube.com/watch?v=sNhhvQGsMEc" target="_blank" rel="noopener">Open on YouTube</a></p>
 </section>
-
-<!-- ======================= DRAKE ======================= -->
-<section class="sec" id="drake" data-sec="drake">
-  <div class="kick reveal">Do the math</div>
-  <h2 class="reveal"><span class="tape">The Drake Equation</span></h2>
-  <p class="claim reveal">In November 1961, Frank Drake hosted the first scientific meeting about searching for alien life, back at Green Bank. To give the guests something to argue about, he wrote an equation on the chalkboard that multiplies out how many talking civilizations the galaxy should hold.</p>
-  <div class="facts reveal">
-    <div class="fact"><b>11 guests</b>One of them was a young astronomer named Carl Sagan, who later became the most famous science teacher on television.</div>
-    <div class="fact"><b>Champagne</b>During the meeting, guest Melvin Calvin got word that he had won the Nobel Prize in Chemistry. The group celebrated on the spot.</div>
-    <div class="fact"><b>Unknown</b>More than sixty years later, scientists still argue about nearly every number in the equation. That is why you get to set them yourself.</div>
-  </div>
-  <div class="lab reveal">
+<section class="beat" data-words="THE DRAKE&#10;EQUATION" data-hue="0.7" data-sec="drake"><div class="cap big"><div class="when">November 1961 · Green Bank, West Virginia</div><h2>Do the math</h2><p>Frank Drake invited a handful of scientists to the first meeting ever held about searching for alien life. One was a young astronomer named Carl Sagan. Another, Melvin Calvin, got word during the meeting that he had won the Nobel Prize in Chemistry, and the group celebrated on the spot.</p><p>To give them something to argue about, Drake wrote an equation on the chalkboard that multiplies out how many talking civilizations the galaxy should hold. Scientists still argue about nearly every number in it.</p></div></section>
+<section class="sec" data-sec="drake">
+  <div class="lab">
     <h3>The river of stars</h3>
     <p class="how">Every star in the galaxy enters on the left. Each gate lets through only the share you allow. Drag the sliders and watch the river thin out. Whatever survives the last gate is the number of civilizations sending signals right now.</p>
     <canvas class="vis" id="dcv" style="aspect-ratio:16/7" aria-label="Animated river of stars passing through six gates of the Drake Equation"></canvas>
@@ -261,88 +236,77 @@ EVERYBODY?</div></div>
     <div class="sliders" id="dSliders"></div>
   </div>
 </section>
-
-<!-- ======================= T1 ======================= -->
-<section class="sec" id="t1" data-sec="t1">
-  <div class="bignum" aria-hidden="true">1</div>
-  <div class="kick reveal">Theory 1</div>
-  <h2 class="reveal"><span class="tape">Intelligent life is rare</span></h2>
-  <p class="claim reveal">Simple life might show up all over the galaxy. Thinking, tool building life might almost never happen.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t1-rare.webp" alt="Theory 1: Intelligent life is rare. Many worlds, tiny microbes, and only one thinking species." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>2000</b>Geologist Peter Ward and astronomer Donald Brownlee published Rare Earth. They argued that animals and intelligence need a planet as lucky as ours, and lucky planets are scarce.</div>
-    <div class="fact"><b>One Moon</b>Our unusually large Moon holds Earth's tilt steady. Without it, the planet could wobble enough to scramble its climate over millions of years.</div>
-    <div class="fact"><b>Billions</b>Earth has been home to billions of species since life began. Exactly one of them ever built a radio.</div>
-  </div>
-  <figure class="art half reveal"><img src="/hubs/fermi-paradox/img/rare-solar-system.webp" alt="Rare solar system: four billion years of stability inside a fragile window of habitability." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
+<section class="beat" data-words="THEORY 1&#10;LIFE IS RARE" data-hue="0.62" data-sec="t1"><div class="beatlab">Theory 1 of 10</div></section>
+<section class="tour" data-slide="t1-rare" data-sec="t1">
+  <img class="fb" src="/hubs/fermi-paradox/img/t1-rare.webp" alt="Theory 1: Intelligent life is rare. Many worlds, tiny microbes, and only one thinking species." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 1</div><p>Geologist Peter Ward and astronomer Donald Brownlee made this case in their <b>2000</b> book Rare Earth.</p></div></div>
+  <div class="stop" data-r="[0, 0.2, 0.38, 0.74]" data-side="r"><div class="cap"><div class="when">Many worlds</div><p>Astronomers have confirmed more than <b>6,000</b> planets around other stars. Many are giant balls of gas or scorched rocks hugging their stars.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.6, 0.2, 1, 0.74]" data-side="l"><div class="cap"><div class="when">Tiny microbes</div><p>Life on Earth showed up fast, within a few hundred million years of the planet cooling. That makes simple life look easy.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.36, 0.2, 0.64, 0.86]" data-side="l"><div class="cap"><div class="when">One thinking species</div><p>Earth has been home to billions of species since life began. Exactly one of them ever built a radio.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= T2 ======================= -->
-<section class="sec flip" id="t2" data-sec="t2">
-  <div class="bignum" aria-hidden="true">2</div>
-  <div class="kick reveal">Theory 2</div>
-  <h2 class="reveal"><span class="tape">The Great Filter is behind us</span></h2>
-  <p class="claim reveal">Some step on the road from chemicals to civilization is so unlikely that almost every planet gets stuck there. We already made it past.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t2-filter-behind.webp" alt="Theory 2: The Great Filter is behind us. Five hard steps from chemistry to intelligence across broken cliffs." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>1996</b>Economist Robin Hanson named the idea the Great Filter. Somewhere between dead rock and a species that travels to the stars, nearly everyone fails.</div>
-    <div class="fact"><b>2 billion years</b>Life on Earth started early, then stayed as simple single cells for about 2 billion years. Finally one cell swallowed another and became the ancestor of every plant and animal. As far as scientists can tell, that merger happened only once.</div>
-    <div class="fact"><b>600 million</b>Animals big enough to see showed up only about 600 million years ago. For most of Earth's history, the planet belonged to microbes.</div>
-  </div>
-  <figure class="art half reveal"><img src="/hubs/fermi-paradox/img/complex-life.webp" alt="Complex life is hard: billions of years of simple life, then a staircase to cells, animals, mammals, humans, and civilization." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
+<section class="tour" data-slide="rare-solar-system" data-sec="t1">
+  <img class="fb" src="/hubs/fermi-paradox/img/rare-solar-system.webp" alt="Rare solar system: four billion years of stability inside a fragile window of habitability." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">A quiet neighborhood</div><p>Earth has had about <b>4 billion years</b> without a disaster big enough to wipe out all life. Plenty of planets never get that long.</p></div></div>
+  <div class="stop" data-r="[0, 0.25, 0.34, 0.9]" data-side="r"><div class="cap"><div class="when">Danger nearby</div><p>A nearby supernova can strip away a planet's ozone layer. Two stars orbiting each other can fling planets out into the dark.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.3, 0.12, 0.74, 0.92]" data-side="l"><div class="cap"><div class="when">Our lucky spot</div><p>Earth circles a steady star in a nearly round orbit. Its magnetic field blocks the solar wind. Mars lost its magnetic field and most of its air.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.72, 0.15, 1, 0.92]" data-side="l"><div class="cap"><div class="when">Burned out too soon</div><p>The biggest, hottest stars burn out in a few million years, long before anything could evolve on their planets.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= T3 ======================= -->
-<section class="sec" id="t3" data-sec="t3">
-  <div class="bignum" aria-hidden="true">3</div>
-  <div class="kick reveal">Theory 3</div>
-  <h2 class="reveal"><span class="tape">The Great Filter is ahead</span></h2>
-  <p class="claim reveal">Civilizations reach powerful technology, then wipe themselves out before they can spread to other stars. The filter is waiting for us.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t3-filter-ahead.webp" alt="Theory 3: The Great Filter is ahead. War, climate, bio risk, and runaway technology threaten a rising civilization." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>1942</b>The man who asked "Where is everybody?" built the world's first nuclear reactor, under the football stands at the University of Chicago. His famous lunch happened at Los Alamos, the lab that built the atomic bomb.</div>
-    <div class="fact"><b>Oct. 27, 1962</b>During the Cuban Missile Crisis, Soviet officer Vasili Arkhipov refused to approve firing a nuclear torpedo from submarine B-59. One officer saying no may have stopped a nuclear war.</div>
-    <div class="fact"><b>12,000</b>That is roughly how many nuclear warheads still exist in the world today.</div>
-  </div>
-  <figure class="art half reveal"><img src="/hubs/fermi-paradox/img/great-filter.webp" alt="The Great Filter: human progress from early tools to rockets runs into a wall of fire, war, and ruin." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
+<section class="beat" data-words="THEORY 2&#10;THE FILTER&#10;IS BEHIND US" data-hue="0.78" data-sec="t2"><div class="beatlab">Theory 2 of 10</div></section>
+<section class="tour" data-slide="t2-filter-behind" data-sec="t2">
+  <img class="fb" src="/hubs/fermi-paradox/img/t2-filter-behind.webp" alt="Theory 2: The Great Filter is behind us. Five hard steps from chemistry to intelligence across broken cliffs." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 2</div><p>Economist Robin Hanson named this idea the Great Filter in <b>1996.</b> Somewhere between dead rock and a species that travels to the stars, nearly everyone fails.</p></div></div>
+  <div class="stop" data-r="[0, 0.2, 0.4, 0.94]" data-side="r"><div class="cap"><div class="when">The first steps</div><p>Life needs chemicals that organize themselves and copy themselves. Nobody has ever made life from scratch in a lab, so nobody knows how likely that first step is.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.3, 0.24, 0.66, 0.86]" data-side="l"><div class="cap"><div class="when">First cells</div><p>Earth stayed a world of single cells for about <b>2 billion years</b>. Then one cell swallowed another and the two became partners. As far as scientists can tell, that happened only once.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.6, 0.15, 1, 0.96]" data-side="l"><div class="cap"><div class="when">We made it</div><p>If the hardest step is behind us, an empty sky is good news. It means we already beat the odds.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= T4 ======================= -->
-<section class="sec flip" id="t4" data-sec="t4">
-  <div class="bignum" aria-hidden="true">4</div>
-  <div class="kick reveal">Theory 4</div>
-  <h2 class="reveal"><span class="tape">Civilizations bloom and die unseen</span></h2>
-  <p class="claim reveal">Alien societies flare up and vanish so quickly that their signals never overlap with ours.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t4-bloom.webp" alt="Theory 4: Civilizations bloom and die unseen. Glowing worlds across the galaxy whose signals never cross." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>125 years</b>That is how long humans have been sending radio into space. Guglielmo Marconi sent the first radio signal across the Atlantic in 1901.</div>
-    <div class="fact"><b>100 light years</b>Our oldest broadcasts have traveled about 100 light years from Earth. That bubble covers about four millionths of the galaxy's disk.</div>
-    <div class="fact"><b>Getting quieter</b>Cable, fiber and satellites replaced giant TV towers. Earth leaks less radio into space every year, so our own window is already closing.</div>
-  </div>
+<section class="tour" data-slide="complex-life" data-sec="t2">
+  <img class="fb" src="/hubs/fermi-paradox/img/complex-life.webp" alt="Complex life is hard: billions of years of simple life, then a staircase to cells, animals, humans and civilization." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Complex life is hard</div><p>Earth's own timeline makes the case. Read it from left to right.</p></div></div>
+  <div class="stop" data-r="[0, 0.27, 0.56, 0.94]" data-side="r"><div class="cap"><div class="when">A planet of microbes</div><p>The oldest fossils of microbes are about <b>3.5 billion years</b> old. For most of Earth's history, every living thing was too small to see.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.45, 0.25, 0.73, 0.76]" data-side="l"><div class="cap"><div class="when">The fateful encounter</div><p>The tiny power plants inside your cells were once free living bacteria. Biologist Lynn Margulis argued this in <b>1967,</b> after more than a dozen journals rejected her paper. She turned out to be right.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.62, 0, 1, 0.86]" data-side="l"><div class="cap"><div class="when">The staircase</div><p>Animals big enough to see showed up about <b>600 million years</b> ago. Humans have existed for about <b>300,000.</b> On this timeline, we fill the last sliver.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= T5 ======================= -->
-<section class="sec" id="t5" data-sec="t5">
-  <div class="bignum" aria-hidden="true">5</div>
-  <div class="kick reveal">Theory 5</div>
-  <h2 class="reveal"><span class="tape">We might be early</span></h2>
-  <p class="claim reveal">The universe may still be young. Most intelligent life could show up long after we are gone.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t5-early.webp" alt="Theory 5: We might be early. A timeline of 13.8 billion years with far more time ahead than behind." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>3 out of 4</b>Red dwarfs are small, dim stars. They make up about three out of every four stars in the Milky Way.</div>
-    <div class="fact"><b>Trillions</b>A red dwarf can keep shining for trillions of years. Our Sun gets about 10 billion. By red dwarf time, the universe has barely started.</div>
-    <div class="fact"><b>2016</b>Harvard astronomer Avi Loeb and two colleagues calculated that life is far more likely to appear in the distant future than right now.</div>
-  </div>
+<section class="beat" data-words="THEORY 3&#10;THE FILTER&#10;IS AHEAD" data-hue="0.02" data-sec="t3"><div class="beatlab">Theory 3 of 10</div></section>
+<section class="tour" data-slide="t3-filter-ahead" data-sec="t3">
+  <img class="fb" src="/hubs/fermi-paradox/img/t3-filter-ahead.webp" alt="Theory 3: The Great Filter is ahead. War, climate, bio risk and runaway technology threaten a rising civilization." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 3</div><p>The man who asked the question built the world's first nuclear reactor, under the football stands at the University of Chicago in <b>1942.</b></p></div></div>
+  <div class="stop" data-r="[0, 0.15, 0.34, 0.52]" data-side="r"><div class="cap"><div class="when">War</div><p>On October <b>27,</b> <b>1962,</b> during the Cuban Missile Crisis, Soviet officer Vasili Arkhipov refused to approve firing a nuclear torpedo from submarine B-<b>59.</b> About <b>12,000</b> nuclear warheads still exist.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.6, 0.12, 1, 0.46]" data-side="l"><div class="cap"><div class="when">Bio risk</div><p>In <b>2012</b> scientists showed that a tool called CRISPR could edit genes like text. The same power that can cure a disease could build one.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.62, 0.42, 1, 0.86]" data-side="l"><div class="cap"><div class="when">Runaway tech</div><p>In <b>2023</b> hundreds of AI researchers signed a one sentence statement saying the risk of extinction from AI should be a global priority alongside pandemics and nuclear war.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= T6 ======================= -->
-<section class="sec flip" id="t6" data-sec="t6">
-  <div class="bignum" aria-hidden="true">6</div>
-  <div class="kick reveal">Theory 6</div>
-  <h2 class="reveal"><span class="tape">Space is just too big</span></h2>
-  <p class="claim reveal">Aliens may be out there, but the distances are so huge that talking and traveling are close to impossible.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t6-too-big.webp" alt="Theory 6: Space is just too big. The Milky Way is 100,000 light years across." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="lab reveal">
+<section class="tour" data-slide="great-filter" data-sec="t3">
+  <img class="fb" src="/hubs/fermi-paradox/img/great-filter.webp" alt="The Great Filter: human progress from early tools to rockets runs into a wall of fire, war and ruin." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">The Great Filter</div><p>Read the painting from left to right.</p></div></div>
+  <div class="stop" data-r="[0, 0.3, 0.42, 1]" data-side="r"><div class="cap"><div class="when">The climb</div><p>The oldest stone tools are about <b>3.3 million years</b> old. The first rocket to reach space flew in <b>1944.</b></p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.4, 0, 0.72, 1]" data-side="l"><div class="cap"><div class="when">The wall</div><p>Every threat in that fire was invented in the last <b>85 years</b>.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.68, 0, 1, 1]" data-side="l"><div class="cap"><div class="when">The other side</div><p>If nobody gets through, the galaxy should be full of ruins and silent planets. That is exactly what our telescopes see.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="beat" data-words="THEORY 4&#10;BLOOM AND FADE" data-hue="0.9" data-sec="t4"><div class="beatlab">Theory 4 of 10</div></section>
+<section class="tour" data-slide="t4-bloom" data-sec="t4">
+  <img class="fb" src="/hubs/fermi-paradox/img/t4-bloom.webp" alt="Theory 4: Civilizations bloom and die unseen. Glowing worlds whose signals never cross." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 4</div><p>Each glowing world on this slide had its moment. None of them lasted long enough to hear the others.</p></div></div>
+  <div class="stop" data-r="[0, 0.15, 0.4, 0.56]" data-side="r"><div class="cap"><div class="when">A brief lifetime</div><p>Humans have sent radio into space for about <b>125 years</b>. Guglielmo Marconi sent the first radio signal across the Atlantic in <b>1901.</b></p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.6, 0.15, 1, 0.56]" data-side="l"><div class="cap"><div class="when">Signals fade</div><p>Earth is getting quieter. Cable, fiber and satellites replaced giant TV towers, so we leak less radio into space every year.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.55, 1, 1]" data-side="l"><div class="cap"><div class="when">Missed</div><p>Our oldest broadcasts have traveled about <b>100 light years</b>. That bubble covers about four millionths of the galaxy's disk.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="beat" data-words="THEORY 5&#10;WE&#x27;RE EARLY" data-hue="0.52" data-sec="t5"><div class="beatlab">Theory 5 of 10</div></section>
+<section class="tour" data-slide="t5-early" data-sec="t5">
+  <img class="fb" src="/hubs/fermi-paradox/img/t5-early.webp" alt="Theory 5: We might be early. A timeline of 13.8 billion years with far more time ahead than behind." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 5</div><p>Maybe nobody has called yet because the party has barely started.</p></div></div>
+  <div class="stop" data-r="[0, 0.15, 0.36, 0.74]" data-side="r"><div class="cap"><div class="when">You are here</div><p>The universe is <b>13.8 billion years</b> old. Earth formed <b>4.5 billion years</b> ago, so our planet has been around for a third of all time.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.25, 0.12, 1, 0.74]" data-side="l"><div class="cap"><div class="when">More time ahead</div><p>Red dwarf stars make up about three of every four stars in the galaxy, and they can shine for trillions of years. Our Sun gets about <b>10 billion</b>.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.72, 1, 1]" data-side="l"><div class="cap"><div class="when">First, not last</div><p>In <b>2016</b> Harvard astronomer Avi Loeb and two colleagues calculated that life is far more likely to appear in the distant future than right now.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="beat" data-words="THEORY 6&#10;TOO FAR" data-hue="0.6" data-sec="t6"><div class="beatlab">Theory 6 of 10</div></section>
+<section class="tour" data-slide="t6-too-big" data-sec="t6">
+  <img class="fb" src="/hubs/fermi-paradox/img/t6-too-big.webp" alt="Theory 6: Space is just too big. The Milky Way is 100,000 light years across." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 6</div><p>Maybe they are out there and simply too far away.</p></div></div>
+  <div class="stop" data-r="[0, 0.12, 0.42, 0.56]" data-side="r"><div class="cap"><div class="when">Galactic scale</div><p>Light needs <b>100,000 years</b> to cross the Milky Way. The starlight now arriving from the far side left before humans invented farming.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.5, 0.62, 0.96]" data-side="r"><div class="cap"><div class="when">A slow journey</div><p>Voyager <b>1</b> left Earth in <b>1977</b> and still flies about <b>17 kilometers</b> every second. At that speed it would need about <b>75,000 years</b> to reach the nearest star.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.62, 0.35, 1, 0.96]" data-side="l"><div class="cap"><div class="when">Huge delays</div><p>In <b>1974</b> scientists beamed the Arecibo message at star cluster M13, about <b>25,000 light years</b> away. The earliest possible reply lands around the year <b>51,974.</b></p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="sec" data-sec="t6">
+  <div class="lab">
     <h3>Send a message</h3>
     <p class="how">Pick a destination and fire a radio signal at the speed of light. The scale is stretched so the whole trip fits on screen: every tick is ten times farther than the last.</p>
     <canvas class="vis" id="mcv" style="aspect-ratio:16/5" aria-label="A radio pulse traveling from Earth toward the chosen destination"></canvas>
@@ -354,41 +318,39 @@ EVERYBODY?</div></div>
     </div>
     <p class="how" id="mNote" style="margin-top:12px">&nbsp;</p>
   </div>
-  <div class="facts reveal">
-    <div class="fact"><b>1974</b>Scientists beamed the Arecibo message toward star cluster M13, about 25,000 light years away. The earliest possible answer would land around the year 51,974.</div>
-    <div class="fact"><b>17 km per second</b>Voyager 1 left Earth in 1977 and still flies about 17 kilometers every second. At that speed it would need about 75,000 years to reach the nearest star.</div>
-  </div>
-  <figure class="art half reveal"><img src="/hubs/fermi-paradox/img/interstellar.webp" alt="Interstellar travel is brutal: radiation, gravity wells, fuel, and the unforgiving scale of distance." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
 </section>
-
-<!-- ======================= T7 ======================= -->
-<section class="sec" id="t7" data-sec="t7">
-  <div class="bignum" aria-hidden="true">7</div>
-  <div class="kick reveal">Theory 7</div>
-  <h2 class="reveal"><span class="tape">The Dark Forest</span></h2>
-  <p class="claim reveal">Smart civilizations stay quiet on purpose. Anyone who announces where they live risks getting destroyed by someone stronger.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t7-dark-forest.webp" alt="Theory 7: The Dark Forest. A radio tower in a forest full of watching eyes. Silence is survival." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>2008</b>Chinese author Liu Cixin named the idea in his novel The Dark Forest, the sequel to The Three Body Problem. Netflix turned the series into a show in 2024.</div>
-    <div class="fact"><b>2010</b>Physicist Stephen Hawking warned that meeting aliens could go for us the way Columbus's arrival went for Native Americans.</div>
-    <div class="fact"><b>14 pulsars</b>Both Voyager probes carry a golden record. On its cover is a map, built from 14 pulsars, showing exactly where our Sun is.</div>
-  </div>
-  <div class="lab reveal">
+<section class="tour" data-slide="interstellar" data-sec="t6">
+  <img class="fb" src="/hubs/fermi-paradox/img/interstellar.webp" alt="Interstellar travel is brutal: radiation, gravity wells, fuel and the unforgiving scale of distance." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Interstellar travel is brutal</div><p>Getting there is even harder than talking.</p></div></div>
+  <div class="stop" data-r="[0, 0.42, 0.5, 0.96]" data-side="r"><div class="cap"><div class="when">Alpha Centauri</div><p>Even at one tenth the speed of light, a ship would need about <b>43 years</b> to reach the nearest star system. A project called Breakthrough Starshot, announced in <b>2016,</b> hopes to send probes the size of a phone chip at <b>20 percent</b> of light speed.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.4, 0.15, 1, 0.62]" data-side="l"><div class="cap"><div class="when">The hazards</div><p>At that speed, a speck of dust weighing one millionth of a gram hits with the energy of about half a kilogram of TNT.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.62, 0.62, 1, 1]" data-side="l"><div class="cap"><div class="when">The scale</div><p>Light reaches the Moon in <b>1.3 seconds</b> and Alpha Centauri in <b>4.37 years</b>. Each jump in that table is thousands of times bigger than the last.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="beat" data-words="THEORY 7&#10;THE DARK FOREST" data-hue="0.32" data-sec="t7"><div class="beatlab">Theory 7 of 10</div></section>
+<section class="tour" data-slide="t7-dark-forest" data-sec="t7">
+  <img class="fb" src="/hubs/fermi-paradox/img/t7-dark-forest.webp" alt="Theory 7: The Dark Forest. A radio tower in a forest full of watching eyes." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 7</div><p>A darker answer: everyone is out there, and everyone is hiding.</p></div></div>
+  <div class="stop" data-r="[0, 0.22, 0.33, 0.96]" data-side="r"><div class="cap"><div class="when">Stay hidden</div><p>Chinese author Liu Cixin named this idea in his <b>2008</b> novel The Dark Forest, the sequel to The Three Body Problem. Netflix turned the series into a show in <b>2024.</b></p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.3, 0.26, 0.7, 1]" data-side="l"><div class="cap"><div class="when">Broadcast</div><p>Both Voyager probes carry a golden record. On its cover is a map, built from <b>14</b> pulsars, showing exactly where our Sun is.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.68, 0.2, 1, 0.96]" data-side="l"><div class="cap"><div class="when">Silence</div><p>In <b>2010</b> physicist Stephen Hawking warned that meeting aliens could go for us the way Columbus's arrival went for Native Americans.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="sec" data-sec="t7">
+  <div class="lab">
     <h3>Into the dark forest</h3>
     <p class="how">Your light only reaches a few steps into the trees. Look around. Then press Broadcast and find out who was listening.</p>
     <div class="forest" id="forest"><canvas id="fcv" aria-label="A dark forest scene lit only by your lantern. Broadcasting reveals watching eyes."></canvas></div>
     <div class="row"><button type="button" class="hot" id="fBtn">Broadcast</button><button type="button" id="fReset">Start over</button><span id="fOut" aria-live="polite" style="font-weight:700">Eyes that know where you are: 0</span></div>
   </div>
 </section>
-
-<!-- ======================= T8 + WOW ======================= -->
-<section class="sec flip" id="t8" data-sec="t8">
-  <div class="bignum" aria-hidden="true">8</div>
-  <div class="kick reveal">Theory 8</div>
-  <h2 class="reveal"><span class="tape">We're listening for the wrong thing</span></h2>
-  <p class="claim reveal">Aliens might talk with lasers, particles or methods we have not invented yet. We point radio dishes at the sky and hope. Once, in Ohio, a dish heard something.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t8-wrong-thing.webp" alt="Theory 8: We are listening for the wrong thing. Radio dishes miss quantum signals, neutrino streams, and unknown technology." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
+<section class="beat" data-words="THEORY 8&#10;THE WRONG&#10;CHANNEL" data-hue="0.85" data-sec="t8"><div class="beatlab">Theory 8 of 10</div></section>
+<section class="tour" data-slide="t8-wrong-thing" data-sec="t8">
+  <img class="fb" src="/hubs/fermi-paradox/img/t8-wrong-thing.webp" alt="Theory 8: We are listening for the wrong thing. Radio dishes miss quantum signals, neutrino streams and unknown technology." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 8</div><p>Maybe the messages are flying past us right now.</p></div></div>
+  <div class="stop" data-r="[0, 0.15, 0.4, 0.96]" data-side="r"><div class="cap"><div class="when">Radio</div><p>Radio is a thin slice of all the light in the universe. Nearly every search since <b>1960</b> has listened inside that slice.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.38, 0.15, 1, 0.76]" data-side="l"><div class="cap"><div class="when">Other channels</div><p>Aliens could use lasers, neutrinos or something we have not discovered. Breakthrough Listen, started in <b>2015,</b> is scanning the million stars closest to us.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.72, 0.66, 1, 1]" data-side="l"><div class="cap"><div class="when">Once, in Ohio</div><p>Once, a radio telescope in Ohio heard something nobody could explain. Keep scrolling to read the printout.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
+<section class="beat" data-words="6EQUJ5" data-hue="0.02" data-sec="wow"><div class="beatlab">August 15, 1977 · Big Ear, Delaware, Ohio</div></section>
 <section class="wstory" id="wow" data-sec="wow">
   <div class="wstage" id="wstage">
     <div class="wfit" id="wfit">
@@ -448,14 +410,16 @@ EVERYBODY?</div></div>
     </div></div>
   </div>
 </section>
-
-<!-- ======================= REPLICATORS ======================= -->
-<section class="sec" id="rep" data-sec="rep">
-  <div class="kick reveal">A problem for the optimists</div>
-  <h2 class="reveal"><span class="tape">Where are the replicators?</span></h2>
-  <p class="claim reveal">Mathematician John von Neumann described machines that could build copies of themselves. Send one probe to a star, let it mine the asteroids there and build two more, and the swarm doubles at every stop.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/replicators.webp" alt="Where are the replicators? One probe becomes two, then four, then many, and should fill the galaxy." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="lab reveal">
+<section class="beat" data-words="WHERE ARE&#10;THE PROBES?" data-hue="0.55" data-sec="rep"><div class="beatlab">A problem for the optimists</div></section>
+<section class="tour" data-slide="replicators" data-sec="rep">
+  <img class="fb" src="/hubs/fermi-paradox/img/replicators.webp" alt="Where are the replicators? One probe becomes two, then four, then many, and should fill the galaxy." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Where are the replicators?</div><p>Mathematician John von Neumann described machines that could build copies of themselves.</p></div></div>
+  <div class="stop" data-r="[0, 0.1, 1, 0.5]" data-side="l"><div class="cap"><div class="when">Doubling</div><p>Send one probe to a star and let it mine the asteroids to build two more. After <b>10</b> rounds there are <b>1,024</b> probes. After <b>40</b> rounds there are more than a trillion.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.5, 0.76, 1]" data-side="r"><div class="cap"><div class="when">Filling the galaxy</div><p>In <b>1975</b> astronomer Michael Hart argued that one species with probes like these could spread across the whole galaxy in a few million years.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.74, 0.55, 1, 0.95]" data-side="l"><div class="cap"><div class="when">The paradox</div><p>The Milky Way is about <b>13.6 billion years</b> old. A few million years is a tiny sliver of that, so the probes should be everywhere.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="sec" data-sec="rep">
+  <div class="lab">
     <h3>Launch one probe</h3>
     <p class="how">Each probe flies at one tenth the speed of light, spends 500 years building two copies, and sends them to the nearest stars nobody has visited. Launch the first one from Earth and see how long the galaxy lasts.</p>
     <canvas class="vis" id="rcv" style="aspect-ratio:16/8" aria-label="A swarm of self copying probes spreading across a spiral galaxy"></canvas>
@@ -467,32 +431,25 @@ EVERYBODY?</div></div>
     </div>
     <p class="how" id="rNote" style="margin-top:12px">&nbsp;</p>
   </div>
-  <div class="facts reveal">
-    <div class="fact"><b>1975</b>Astronomer Michael Hart argued that one species with ships like these could spread across the whole galaxy in a few million years. Since nobody has, he concluded nobody else exists.</div>
-    <div class="fact"><b>13.6 billion</b>The Milky Way is about 13.6 billion years old. A few million years is a tiny sliver of that, which is exactly what makes the empty sky so strange.</div>
-  </div>
 </section>
-
-<!-- ======================= ALREADY HERE ======================= -->
-<section class="sec flip" id="here" data-sec="here">
-  <div class="kick reveal">Another possibility</div>
-  <h2 class="reveal"><span class="tape">They may already be here</span></h2>
-  <p class="claim reveal">A probe could be small, quiet and parked somewhere we never look, like an asteroid or the far side of the Moon.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/already-here.webp" alt="They may already be here. A family watches the sky while a tiny probe sits on an asteroid near Earth." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>Oct. 19, 2017</b>A telescope in Hawaii spotted ʻOumuamua, the first object ever seen passing through our solar system from another star. Avi Loeb argued it might be an alien light sail. Most astronomers think it was a chunk of ice.</div>
-    <div class="fact"><b>2023</b>NASA's study team on unexplained sightings in the sky found no evidence that any of them came from aliens.</div>
-  </div>
+<section class="beat" data-words="ALREADY&#10;HERE?" data-hue="0.12" data-sec="here"><div class="beatlab">Another possibility</div></section>
+<section class="tour" data-slide="already-here" data-sec="here">
+  <img class="fb" src="/hubs/fermi-paradox/img/already-here.webp" alt="They may already be here. A family watches the sky while a tiny probe sits on an asteroid near Earth." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">They may already be here</div><p>A probe could be small, quiet and parked somewhere we never look.</p></div></div>
+  <div class="stop" data-r="[0.55, 0, 1, 0.56]" data-side="l"><div class="cap"><div class="when">Parked nearby</div><p>Astronomers have suggested the Moon and the asteroids that travel near Earth as places a probe could wait for a very long time without anyone noticing.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.3, 0.6, 0.66, 0.96]" data-side="l"><div class="cap"><div class="when">Too small to see</div><p>On October <b>19,</b> <b>2017,</b> a telescope in Hawaii spotted ʻOumuamua, the first object ever seen passing through from another star. Avi Loeb argued it might be an alien light sail. Most astronomers think it was a chunk of ice.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.6, 0.42, 1]" data-side="r"><div class="cap"><div class="when">Looking up</div><p>In <b>2023</b> NASA's study team on unexplained sightings in the sky found no evidence that any of them came from aliens.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
 </section>
-
-<!-- ======================= T9 ======================= -->
-<section class="sec" id="t9" data-sec="t9">
-  <div class="bignum" aria-hidden="true">9</div>
-  <div class="kick reveal">Theory 9</div>
-  <h2 class="reveal"><span class="tape">We miss each other in time</span></h2>
-  <p class="claim reveal">The galaxy could be full of civilizations. They just never exist at the same moment.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t9-time.webp" alt="Theory 9: We miss each other in time. The age of giants, the age of mysteries, the age of humans, and the age beyond." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="lab reveal">
+<section class="beat" data-words="THEORY 9&#10;OUT OF TIME" data-hue="0.95" data-sec="t9"><div class="beatlab">Theory 9 of 10</div></section>
+<section class="tour" data-slide="t9-time" data-sec="t9">
+  <img class="fb" src="/hubs/fermi-paradox/img/t9-time.webp" alt="Theory 9: We miss each other in time. The age of giants, the age of mysteries, the age of humans and the age beyond." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 9</div><p>Timing might be everything.</p></div></div>
+  <div class="stop" data-r="[0, 0.22, 0.5, 0.86]" data-side="r"><div class="cap"><div class="when">Too early</div><p>Dinosaurs ruled Earth for about <b>165 million years</b>. A visitor arriving then would have found nobody to talk to.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.5, 0.22, 0.77, 0.86]" data-side="l"><div class="cap"><div class="when">The age of humans</div><p>Our species has existed for about <b>300,000 years</b>. We have had radio for about <b>125</b> of them.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.74, 0.22, 1, 0.86]" data-side="l"><div class="cap"><div class="when">Too late</div><p>A civilization that lasts <b>10,000 years</b> is alive for one millionth of the galaxy's <b>10 billion</b> year life.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="sec" data-sec="t9">
+  <div class="lab">
     <h3>Bloom and fade</h3>
     <p class="how">Set how often a civilization appears somewhere in the Milky Way and how long each one lasts. Then press play and run 10 billion years of galactic history in 16 seconds. Each flower is a civilization. Watch how many are still open when the clock reaches today.</p>
     <canvas class="vis" id="bcv" style="aspect-ratio:16/8" aria-label="Civilizations blooming and fading across a galaxy over 10 billion years"></canvas>
@@ -504,25 +461,23 @@ EVERYBODY?</div></div>
       <div>Average alive at any moment<b id="bAvg">0.1</b></div>
     </div>
   </div>
-  <div class="facts reveal">
-    <div class="fact"><b>300,000 years</b>That is about how long our species has existed. We have had radio for about 125 of those years.</div>
-    <div class="fact"><b>1 millionth</b>A civilization that lasts 10,000 years is alive for one millionth of the galaxy's 10 billion year life.</div>
-  </div>
-  <figure class="art half reveal"><img src="/hubs/fermi-paradox/img/orchids.webp" alt="Civilizations don't overlap. Glowing orchids bloom at different times above the ruins of past civilizations." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
 </section>
-
-<!-- ======================= T10 ======================= -->
-<section class="sec flip" id="t10" data-sec="t10">
-  <div class="bignum" aria-hidden="true">10</div>
-  <div class="kick reveal">Theory 10</div>
-  <h2 class="reveal"><span class="tape">The Zoo Hypothesis</span></h2>
-  <p class="claim reveal">Advanced civilizations know we are here. They watch, and they leave us alone so we can develop on our own.</p>
-  <figure class="art reveal"><img src="/hubs/fermi-paradox/img/t10-zoo.webp" alt="Theory 10: The Zoo Hypothesis. Earth inside a glass dome, a cosmic nature preserve under observation." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
-  <div class="facts reveal">
-    <div class="fact"><b>1973</b>MIT radio astronomer John Ball published the Zoo Hypothesis. He compared Earth to a wildlife preserve that is watched from outside but never disturbed.</div>
-    <div class="fact"><b>General Order 1</b>Star Trek's Prime Directive forbids starship crews from interfering with less advanced civilizations. Fans and scientists borrow the name for this theory.</div>
-  </div>
-  <div class="lab reveal">
+<section class="tour" data-slide="orchids" data-sec="t9">
+  <img class="fb" src="/hubs/fermi-paradox/img/orchids.webp" alt="Civilizations don&#x27;t overlap. Glowing orchids bloom at different times above the ruins of past civilizations." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Civilizations don&#x27;t overlap</div><p>Each orchid stands for a civilization that bloomed and faded before anyone else arrived.</p></div></div>
+  <div class="stop" data-r="[0, 0.16, 1, 0.56]" data-side="l"><div class="cap"><div class="when">Blooms</div><p>The numbers beside each flower count how long ago it was gone. None of them overlap.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0, 0.45, 0.62, 1]" data-side="r"><div class="cap"><div class="when">What is left</div><p>Earth's own past works this way. The stone temple at Göbekli Tepe in Turkey was built about <b>11,000 years</b> ago, and it was buried and forgotten long before anyone wrote history.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="beat" data-words="THEORY 10&#10;THE ZOO" data-hue="0.45" data-sec="t10"><div class="beatlab">Theory 10 of 10</div></section>
+<section class="tour" data-slide="t10-zoo" data-sec="t10">
+  <img class="fb" src="/hubs/fermi-paradox/img/t10-zoo.webp" alt="Theory 10: The Zoo Hypothesis. Earth inside a glass dome, a cosmic nature preserve under observation." loading="lazy" decoding="async">
+  <div class="stop" data-r="[0, 0, 1, 1]" data-side="o"><div class="cap"><div class="when">Theory 10</div><p>The last answer: they know exactly where we are.</p></div></div>
+  <div class="stop" data-r="[0, 0.16, 0.34, 0.96]" data-side="r"><div class="cap"><div class="when">Under observation</div><p>In <b>1973</b> MIT radio astronomer John Ball published the Zoo Hypothesis. He compared Earth to a wildlife preserve that is watched from outside.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.28, 0.16, 0.72, 0.96]" data-side="l"><div class="cap"><div class="when">The preserve</div><p>Ball argued that anyone able to reach us would be far ahead of us, the way people are ahead of the animals in a nature preserve.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="stop" data-r="[0.68, 0.12, 1, 0.96]" data-side="l"><div class="cap"><div class="when">Do not interfere</div><p>Star Trek's Prime Directive, General Order <b>1,</b> forbids starship crews from interfering with less advanced civilizations. Fans and scientists borrow the name for this theory.</p><svg class="arw" viewBox="0 0 80 40" aria-hidden="true"><path d="M3 24c18-6 38-8 62-6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M52 7l18 11-17 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+</section>
+<section class="sec" data-sec="t10">
+  <div class="lab">
     <h3>The observation window</h3>
     <p class="how">You are looking through the glass of the zoo. Frost keeps growing over it. Wipe it with your cursor or finger to see who is watching. Then write them a message. Your words melt straight through the ice.</p>
     <div class="zfit" id="zfit"><div class="pane" id="zpane">
@@ -531,17 +486,12 @@ EVERYBODY?</div></div>
     </div></div>
     <div class="zin"><label for="zin">Write a message to whoever might be watching</label><input id="zin" type="text" data-desk-skip maxlength="40" autocomplete="off" value="Hello? Is anyone watching?"></div>
   </div>
-  <figure class="art half reveal"><img src="/hubs/fermi-paradox/img/prime-directive.webp" alt="The Prime Directive: aliens watch Earth inside a dome with a sign reading young civilization, do not interfere." loading="lazy" decoding="async"><figcaption>Click to enlarge</figcaption></figure>
 </section>
-
-<!-- ======================= VERDICT ======================= -->
+<section class="beat" data-words="SO WHERE IS&#10;EVERYBODY?" data-hue="0.62" data-sec="verdict"><div class="beatlab">Your verdict</div></section>
 <section class="sec" id="verdict" data-sec="verdict">
-  <div class="kick reveal">Your verdict</div>
-  <h2 class="reveal"><span class="tape">So where is everybody?</span></h2>
-  <p class="claim reveal">Nobody has solved the Fermi Paradox. Some of these answers are hopeful and some are terrifying. More than one could be true at the same time. Watch part two, then make your call.</p>
+  <p class="lede reveal">Nobody has solved the Fermi Paradox. Some of these answers are hopeful and some are terrifying. More than one could be true at the same time. Watch part two, then make your call.</p>
   <div class="video reveal"><iframe src="https://www.youtube-nocookie.com/embed/1fQkVqno-uI?rel=0&amp;playsinline=1" title="The Fermi Paradox II, Solutions and Ideas, Kurzgesagt" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <p class="vcap">Kurzgesagt: The Fermi Paradox II, Solutions and Ideas · about 7 minutes · <a href="https://www.youtube.com/watch?v=1fQkVqno-uI" target="_blank" rel="noopener">Open on YouTube</a></p>
-
   <div class="ti" id="turnin">
     <h3>Your answers</h3>
     <fieldset class="q"><legend>1. Which answer to the Fermi Paradox do you find most convincing?</legend>
@@ -563,9 +513,10 @@ EVERYBODY?</div></div>
     <div data-desk-turnin></div>
   </div>
 </section>
-
 <footer>Artwork from the Answering the Fermi Paradox deck. Videos by Kurzgesagt, In a Nutshell.</footer>
 
+<div class="sky" id="sky"><canvas id="cv" aria-hidden="true"></canvas><div class="box" id="box"><div class="layer" data-ink="word"><div class="w" id="w" aria-live="polite"></div></div></div></div>
+<canvas id="scv" aria-hidden="true"></canvas>
 <div class="cast" role="toolbar" aria-label="Who, what, when, where">
   <span class="where" id="castWhere">Where is everybody?</span>
   <button type="button" data-w="who" aria-expanded="false">Who</button>
@@ -734,26 +685,23 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
 `;
 
 /* ======================================================================
-   1. HERO: stars that fly together to spell real HTML words
+   1. THE SKY: one star field behind the whole page. At every heading the
+      stars fly together to spell real HTML words, then scatter again.
    ====================================================================== */
-(function hero() {
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+window.__slideCover = 0;
+(function sky() {
   const W = 1200, H = 520;
-  const sky = $('#sky'), cvs = $('#cv'), box = $('#box'), wEl = $('#w'), chl = $('#chl');
-  const steps = [...document.querySelectorAll('#hero .step')];
-  const CH = [
-    { text: 'WHERE IS\nEVERYBODY?', hue: .62, name: 'A question over lunch' },
-    { text: '200 BILLION\nSTARS', hue: .78, name: 'A crowded sky' },
-    { text: '13.8 BILLION\nYEARS', hue: .52, name: 'A head start' },
-    { text: 'SILENCE', hue: .9, name: 'Project Ozma' },
-    { text: 'THE FERMI\nPARADOX', hue: .05, name: 'High odds, zero evidence' }
-  ];
+  const sky = $('#sky'), cvs = $('#cv'), box = $('#box'), wEl = $('#w');
+  const zones = [...document.querySelectorAll('[data-words]')];
+  function zone() { const mid = innerHeight * .5; for (const z of zones) { const r = z.getBoundingClientRect(); if (r.top < mid && r.bottom > mid) return z; } return null; }
   function setWord(t) {
     if (wEl.textContent === t) return;
-    wEl.style.fontSize = '200px'; wEl.textContent = t; let fs = 200;
+    wEl.style.fontSize = '200px'; wEl.textContent = t; if (!t) return; let fs = 200;
     while ((wEl.offsetWidth > W * .95 || wEl.offsetHeight > H * .95) && fs > 40) { fs *= .93; wEl.style.fontSize = fs + 'px'; }
   }
   const gl = cvs.getContext('webgl', { antialias: false, alpha: false });
-  if (!gl) { box.classList.add('plain'); return; }
+  if (!gl) { box.classList.add('plain'); const upd = () => { const z = zone(); setWord(z ? z.dataset.words : ''); }; addEventListener('scroll', upd, { passive: true }); upd(); return; }
 
   const small = innerWidth < 700;
   const N = small ? 4200 : 7000, MAXT = Math.floor(N * .72);
@@ -779,7 +727,7 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
     out[0] = cx + ex * ct - ey * st; out[1] = cy + ex * st + ey * ct;
   }
   const samp = document.createElement('canvas'), sctx = samp.getContext('2d', { willReadFrequently: true });
-  let sampledKey = '', clock = 0;
+  let sampledKey = null, clock = 0;
   function sample(l) {
     const w = W / 2, hh = H / 2; samp.width = w; samp.height = hh;
     sctx.clearRect(0, 0, w, hh); sctx.drawImage(l.cv, 0, 0, w, hh);
@@ -802,9 +750,8 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
     for (let k = 0; k < n; k++) { const i = order[k]; TX[i] = pts[k * 2]; TY[i] = pts[k * 2 + 1]; WAKE[i] = clock + (reduce ? 0 : Math.random() * .8); }
   }
   const ink = LivingInk.mount(box, { W, H, layers: ['word'], read: true, maxR: 2,
-    onlayer: l => { const key = wEl.textContent + '|' + s.toFixed(2); if (key === sampledKey) return; sampledKey = key; assign(sample(l)); } });
+    onlayer: l => { const key = wEl.textContent + '|' + s.toFixed(2); if (key === sampledKey) return; sampledKey = key; assign(wEl.textContent ? sample(l) : []); } });
 
-  const QUAD = QUAD_VS;
   const PAL = `vec3 pal(float t){return .5+.5*cos(6.2832*(t+vec3(0.,.33,.67)));}`;
   const NEB = `precision highp float;varying vec2 v;uniform vec2 uView;uniform float uT,uHue;${NOISE}${PAL}
   void main(){vec2 p=(v-.5)*uView/uView.y;float t=uT*.02;
@@ -845,7 +792,7 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
     if(vHero>.5)i=exp(-d2*300.)*1.8+exp(-d2*40.)*.2+(exp(-abs(c.x)*80.)*exp(-abs(c.y)*7.)+exp(-abs(c.y)*80.)*exp(-abs(c.x)*7.))*.8;
     else i=exp(-d2*36.)*.85+exp(-d2*110.)*.6;
     gl_FragColor=vec4(vCol*vB*i,1.);}`;
-  const pNeb = glProgram(gl, QUAD, NEB), pSky = glProgram(gl, QUAD, SKY), pStar = glProgram(gl, STAR_V, STAR_F);
+  const pNeb = glProgram(gl, QUAD_VS, NEB), pSky = glProgram(gl, QUAD_VS, SKY), pStar = glProgram(gl, STAR_V, STAR_F);
   const qb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, qb); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
   const quad = p => { gl.useProgram(p); gl.bindBuffer(gl.ARRAY_BUFFER, qb); gl.enableVertexAttribArray(p.a); gl.vertexAttribPointer(p.a, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); gl.disableVertexAttribArray(p.a); };
   const db = gl.createBuffer(), sb = gl.createBuffer();
@@ -865,7 +812,7 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
     vw = sky.clientWidth; vh = sky.clientHeight; dpr = DPR();
     s = Math.max(.15, Math.min(vw * .94 / W, vh * .46 / H));
     box.style.transform = `scale(${s})`;
-    const by = vw <= 700 ? .30 : .44;
+    const by = vw <= 899 ? .30 : .42;
     boxL = vw / 2 - W / 2 * s; boxT = vh * by - H / 2 * s;
     cx = vw / 2; cy = vh * .44; maxR = Math.hypot(vw, vh) * .55;
     cvs.width = Math.round(vw * dpr); cvs.height = Math.round(vh * dpr);
@@ -876,23 +823,21 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
   new ResizeObserver(layout).observe(sky);
 
   let mx = -1e4, my = -1e4, burst = [0, 0, 9];
-  const rel = e => { const r = sky.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-  addEventListener('pointermove', e => { if (e.target.closest && e.target.closest('.card,.hud,.cast')) { mx = my = -1e4; return; } [mx, my] = rel(e); }, { passive: true });
-  sky.addEventListener('pointerleave', () => { mx = my = -1e4; });
+  addEventListener('pointermove', e => { if (e.target.closest && e.target.closest('.cap,.card,.lab,.ti,.cast,.vcard,.video,.wfit')) { mx = my = -1e4; return; } mx = e.clientX; my = e.clientY; }, { passive: true });
   sky.addEventListener('click', e => {
     if (!getSelection().isCollapsed) return;
-    const [bx, by] = rel(e); burst = [bx, by, 0];
+    if (window.__slideCover > .6 && window.__slideName && window.__openSlide) { window.__openSlide(window.__slideName); return; }
+    const bx = e.clientX, by = e.clientY; burst = [bx, by, 0];
     for (let i = 0; i < N; i++) { const dx = X[i] - bx, dy = Y[i] - by, d = Math.hypot(dx, dy) + 1; if (d < 320) { const f = (320 - d) * .09 / d; VX[i] += dx * f + (Math.random() - .5) * 4; VY[i] += dy * f + (Math.random() - .5) * 4; WAKE[i] = clock + .35 + Math.random() * .5; } }
   });
   const tmp = [0, 0];
   for (let i = 0; i < N; i++) { orbit(i, 0, tmp); X[i] = tmp[0]; Y[i] = tmp[1]; }
-  let hue = CH[0].hue, lastCh = -1;
-  function chapter() { const mid = innerHeight * .6; let c = 0; steps.forEach((st, i) => { if (st.getBoundingClientRect().top < mid) c = i; }); return c; }
+  let hue = .62;
   function frame(dt) {
     clock += dt;
-    const f = dt * 60, ch = chapter();
-    if (ch !== lastCh) { lastCh = ch; setWord(CH[ch].text); chl.innerHTML = `<b>${ch + 1}</b> / 5 ${CH[ch].name}`; }
-    hue += (CH[ch].hue - hue) * Math.min(1, dt * .8);
+    const f = dt * 60, z = zone();
+    setWord(z && window.__slideCover < .2 ? z.dataset.words : '');
+    if (z && z.dataset.hue) hue += (+z.dataset.hue - hue) * Math.min(1, dt * .8);
     const dmA = Math.pow(reduce ? .7 : .88, f), dmF = Math.pow(.96, f);
     for (let i = 0; i < N; i++) {
       let x = X[i], y = Y[i], vx = VX[i], vy = VY[i], tx, ty, k, dm, sw = 0;
@@ -932,8 +877,132 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
     gl.disableVertexAttribArray(aD); gl.disableVertexAttribArray(aS); gl.disable(gl.BLEND);
   }
   document.fonts.load('200px Anton').catch(() => {}).then(() => document.fonts.ready).then(() => {
-    setWord(CH[0].text); ink.start(); lastS = 0; layout(); runWhileVisible(sky, frame);
+    ink.start(); lastS = 0; layout(); runWhileVisible(sky, frame);
   });
+})();
+
+/* ======================================================================
+   1b. THE SLIDES: each slide dissolves out of the stars and floats in the
+       sky. Scrolling flies a camera across it, stop by stop, while the
+       stars keep turning around it. Stars in the art twinkle, light moves
+       across the paint, and a loupe follows the mouse for small print.
+   ====================================================================== */
+(function slides() {
+  const cv = $('#scv'), tours = [...document.querySelectorAll('.tour')], IMG = '/hubs/fermi-paradox/img/';
+  const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
+  if (!gl || !tours.length) { document.body.classList.add('noslides'); return; }
+  const FS = `precision highp float;
+  uniform sampler2D tI;uniform vec2 uView,uC,uA;uniform vec4 uR,uM;uniform float uZ,uFit,uIn,uT,uSpot,uSide,uDpr;${NOISE}
+  float lum(vec3 c){return dot(c,vec3(.299,.587,.114));}
+  void main(){
+    vec2 fc=vec2(gl_FragCoord.x,uView.y-gl_FragCoord.y);
+    vec2 rel=fc-uA*uView;
+    float ld=length(fc-uM.xy);
+    float inL=uM.z>0.?1.-smoothstep(uM.z-1.5*uDpr,uM.z,ld):0.;
+    if(inL>0.)rel=mix(rel,(uM.xy-uA*uView)+(fc-uM.xy)/2.2,inL);
+    vec2 SZ=vec2(1600.,900.)*uFit*uZ;
+    vec2 uv=uC+rel/SZ;
+    vec2 eg=min(uv,1.-uv)*SZ;float edgeD=min(eg.x,eg.y);
+    vec3 col=texture2D(tI,clamp(uv,0.,1.)).rgb;
+    vec2 px=1./vec2(1600.,900.);
+    float l0=lum(col);
+    float ring=(lum(texture2D(tI,uv+vec2(3.,0.)*px).rgb)+lum(texture2D(tI,uv-vec2(3.,0.)*px).rgb)+lum(texture2D(tI,uv+vec2(0.,3.)*px).rgb)+lum(texture2D(tI,uv-vec2(0.,3.)*px).rgb))*.25;
+    float star=smoothstep(.16,.42,l0-ring)*step(.45,l0);
+    vec2 sc=floor(uv*vec2(520.,292.));
+    float tw=.5+.5*sin(uT*(1.5+h(sc)*4.)+h(sc+3.)*40.);
+    col+=col*star*(tw*1.3-.35);
+    float dark=1.-smoothstep(.1,.38,l0);
+    float nb=fbm(uv*vec2(4.,2.25)+vec2(uT*.035,uT*.012));
+    col+=dark*pow(nb,2.6)*mix(vec3(.25,.35,.9),vec3(.9,.3,.7),fbm(uv*2.+uT*.02))*.32;
+    float sw=pow(max(0.,sin((uv.x*1.3+uv.y*.7)*3.1-uT*.45)),40.);col+=col*sw*.35;
+    float inR=smoothstep(uR.x-.012,uR.x+.004,uv.x)*(1.-smoothstep(uR.z-.004,uR.z+.012,uv.x))*smoothstep(uR.y-.02,uR.y+.006,uv.y)*(1.-smoothstep(uR.w-.006,uR.w+.02,uv.y));
+    col*=mix(1.,.32+.68*inR,uSpot);
+    if(uM.z>0.){float rr=abs(ld-uM.z);col=mix(col,vec3(1.,.82,.25),(1.-smoothstep(0.,2.*uDpr,rr))*.95);}
+    vec2 sN=fc/uView.y;
+    float a=1.;
+    float soft=40.*uDpr+60.*uDpr*fbm(sN*6.+uT*.05);
+    a*=smoothstep(0.,soft,edgeD);
+    vec2 vs=fc/uView;
+    float scr=min(min(vs.x,1.-vs.x)*uView.x/uView.y,min(vs.y,1.-vs.y));
+    a*=smoothstep(0.,.09+.05*fbm(sN*4.),scr);
+    if(uSide>.5)a*=mix(1.,smoothstep(.0,.36,vs.x+.06*fbm(sN*5.)),uSpot);
+    if(uSide<-.5)a*=mix(1.,smoothstep(.0,.36,1.-vs.x+.06*fbm(sN*5.)),uSpot);
+    float dn=fbm(sN*5.)*.8+n(sN*40.)*.2;
+    float d=smoothstep(dn-.04,dn+.04,uIn*1.12-.06);
+    float edge=d*(1.-d)*4.;
+    col+=vec3(.45,.75,1.)*edge*1.3+vec3(1.,.8,.3)*edge*step(.75,h(floor(fc/(3.*uDpr))));
+    a*=d;
+    gl_FragColor=vec4(col*a,a);
+  }`;
+  const VS = `attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`;
+  const P = glProgram(gl, VS, FS); gl.useProgram(P);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(P.a); gl.vertexAttribPointer(P.a, 2, gl.FLOAT, false, 0, 0);
+  gl.uniform1i(P.u('tI'), 0);
+  const cache = new Map(); let tick = 0;
+  function tex(name) {
+    let e = cache.get(name); if (e) { e.used = ++tick; return e; }
+    if (cache.size >= 4) { let old = null; cache.forEach((v, k) => { if (!old || v.used < old[1].used) old = [k, v]; }); if (old[1].t) gl.deleteTexture(old[1].t); cache.delete(old[0]); }
+    e = { t: null, ready: false, used: ++tick }; cache.set(name, e);
+    const img = new Image(); img.decoding = 'async';
+    img.onload = () => { if (cache.get(name) !== e) return; e.t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, e.t);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img); e.ready = true; };
+    img.src = IMG + name + '.webp';
+    return e;
+  }
+  const pio = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) tex(en.target.dataset.slide); }), { rootMargin: '120% 0px' });
+  tours.forEach(t => pio.observe(t));
+  let vw = 1, vh = 1, d = 1;
+  function resize() { vw = innerWidth; vh = innerHeight; d = Math.min(1.75, window.devicePixelRatio || 1); cv.width = Math.round(vw * d); cv.height = Math.round(vh * d); }
+  resize(); addEventListener('resize', resize);
+  const stopsOf = t => t._s || (t._s = [...t.querySelectorAll('.stop')].map(s => ({ r: JSON.parse(s.dataset.r), side: s.dataset.side })));
+  function cam(st) {
+    const wide = vw >= 900 && vw / vh > 1.1;
+    const [x0, y0, x1, y1] = st.r, rw = x1 - x0, rh = y1 - y0, ov = st.side === 'o';
+    const fit = Math.min(vw / 1600, vh / 900);
+    let ax = .5, ay = .5, aw = vw * .9, ah = vh * .8, side = 0;
+    if (wide) { if (ov) { ay = .44; aw = vw * .86; ah = vh * .78; } else { side = st.side === 'l' ? 1 : -1; ax = side > 0 ? .67 : .33; aw = vw * .58; ah = vh * .84; } }
+    else { ay = ov ? .3 : .3; aw = vw * .98; ah = vh * .5; side = 0; }
+    let z = Math.min(aw / (rw * 1600 * fit), ah / (rh * 900 * fit));
+    z = ov ? Math.min(z, wide ? .88 : 1) : clamp(z, 1, 2.4);
+    return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, z, ax, ay, r: st.r, spot: ov ? 0 : 1, side, fit };
+  }
+  let mouse = [-1e4, -1e4], hover = false;
+  addEventListener('pointermove', e => { mouse = [e.clientX, e.clientY]; hover = e.pointerType === 'mouse' && !(e.target.closest && e.target.closest('.cap,.lab,.cast,.sec,.beat .cap,a,button,iframe,.ti,.wstory')); }, { passive: true });
+  addEventListener('pointerleave', () => { hover = false; });
+  let shown = 1, t0 = performance.now();
+  function loop(now) {
+    requestAnimationFrame(loop);
+    let best = null, bestA = 0, bestR = null;
+    for (const t of tours) { const r = t.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) continue; const a = Math.min(clamp((vh * .85 - r.top) / (vh * .35)), clamp((r.bottom - vh * .15) / (vh * .35))); if (a > bestA) { bestA = a; best = t; bestR = r; } }
+    const e = best && tex(best.dataset.slide);
+    if (!best || !e.ready || bestA <= 0) { window.__slideCover = 0; window.__slideName = null; if (shown) { gl.viewport(0, 0, cv.width, cv.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); shown = 0; } return; }
+    shown = 1;
+    const S = stopsOf(best), n = S.length;
+    let t = clamp(((vh * .5 - bestR.top) / bestR.height) * n - .5, 0, n - 1);
+    const i = Math.min(Math.max(0, n - 2), Math.floor(t)); let f = n > 1 ? t - i : 0; f = clamp((f - .28) / .44); f = f * f * (3 - 2 * f);
+    const A = cam(S[i]), B = cam(S[Math.min(n - 1, i + 1)]), L = (a, b) => a + (b - a) * f;
+    const z = Math.exp(L(Math.log(A.z), Math.log(B.z)));
+    const loupe = hover && bestA > .95 && vw >= 900 ? 120 * d : 0;
+    gl.viewport(0, 0, cv.width, cv.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, e.t);
+    gl.uniform2f(P.u('uView'), cv.width, cv.height);
+    gl.uniform2f(P.u('uC'), L(A.cx, B.cx), L(A.cy, B.cy));
+    gl.uniform2f(P.u('uA'), L(A.ax, B.ax), L(A.ay, B.ay));
+    gl.uniform1f(P.u('uZ'), z); gl.uniform1f(P.u('uFit'), A.fit * d);
+    gl.uniform4f(P.u('uR'), L(A.r[0], B.r[0]), L(A.r[1], B.r[1]), L(A.r[2], B.r[2]), L(A.r[3], B.r[3]));
+    gl.uniform1f(P.u('uSpot'), L(A.spot, B.spot));
+    gl.uniform1f(P.u('uSide'), f < .5 ? A.side : B.side);
+    gl.uniform4f(P.u('uM'), mouse[0] * d, mouse[1] * d, loupe, 0);
+    gl.uniform1f(P.u('uIn'), reduce ? (bestA > .05 ? 1 : 0) : bestA);
+    gl.uniform1f(P.u('uT'), reduce ? 0 : (now - t0) / 1000);
+    gl.uniform1f(P.u('uDpr'), d);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    window.__slideCover = bestA; window.__slideName = best.dataset.slide;
+  }
+  requestAnimationFrame(loop);
 })();
 
 /* ======================================================================
@@ -1559,12 +1628,8 @@ float ridge(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*(1.-abs(n(p)*2.-1.
    ====================================================================== */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-if (!reduce && matchMedia('(hover:hover)').matches) document.querySelectorAll('figure.art').forEach(f => {
-  f.addEventListener('pointermove', e => { const r = f.getBoundingClientRect(), u = (e.clientX - r.left) / r.width, v = (e.clientY - r.top) / r.height; f.style.setProperty('--ry', ((u - .5) * 6).toFixed(2) + 'deg'); f.style.setProperty('--rx', ((.5 - v) * 5).toFixed(2) + 'deg'); f.style.setProperty('--sx', (130 - u * 160).toFixed(1) + '%'); });
-  f.addEventListener('pointerleave', () => { f.style.setProperty('--rx', '0deg'); f.style.setProperty('--ry', '0deg'); f.style.setProperty('--sx', '130%'); });
-});
 const lb = $('#lb'), lbi = lb.querySelector('img');
-document.querySelectorAll('figure.art').forEach(f => f.addEventListener('click', () => { const i = f.querySelector('img'); lbi.src = i.src; lbi.alt = i.alt; lb.showModal(); }));
+window.__openSlide = name => { lbi.src = '/hubs/fermi-paradox/img/' + name + '.webp'; lbi.alt = ''; try { lb.showModal(); } catch (e) {} };
 lb.addEventListener('click', () => lb.close());
 
 const CAST = {
