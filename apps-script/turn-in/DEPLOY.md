@@ -1,5 +1,16 @@
 # Update the existing Turn In service
 
+## v20 reading map and interest reach the sheet
+
+Saves and Turn Ins keep the reading map (seconds each headed part of the page
+was on screen, how far down the page the student got, active seconds) and the
+1 to 5 "How interesting was this lesson?" answer in the hidden Data column of
+Progress and Turn Ins. The website has sent both since Dec 11 (#840), but the
+live v19 script dropped them, so no row before this release has them.
+
+Verify the stable `/exec` reports `2026-12-13-turn-in-v20`. No setup or workbook
+migration is required.
+
 ## v19 partner boxes never block a save
 
 A Medal of Honor save or Turn In no longer refuses with `partner_field`. Text in a
