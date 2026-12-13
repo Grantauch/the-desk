@@ -108,6 +108,16 @@ export const interactiveExperiences: Hub[] = [
     blurb: 'Hold the road on 10 playable maps. Explore scenarios inspired by the September 1939 invasion of Poland, including Bzura and Warsaw, or try two fictional bonus challenges: Signal Junction and Canal Loop.',
   },
   {
+    name: 'world war ii: twelve turning points',
+    section: 'investigation',
+    course: 'us history',
+    kind: 'interactive 3D map',
+    theme: 'casefile',
+    previewEyebrow: '1939–1945 · poland to tokyo bay',
+    href: '/hubs/ww2-turning-points/',
+    blurb: 'Fly a 3D map of the world from the invasion of Poland to the surrender in Tokyo Bay. Each of the twelve chapters has an archival photograph, a primary source quote, and a zoom that drops you onto the battlefield sites. Nothing is saved or sent anywhere.',
+  },
+  {
     name: 'the roswell signal',
     section: 'investigation',
     course: 'hidden history',
