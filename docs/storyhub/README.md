@@ -27,7 +27,7 @@ The fast lane is allowed only when the diff is limited to:
 - catalogued standalone StoryHub HTML under `public/hubs/`
 - lesson-specific public assets under `public/storyhub/`, excluding the shared runtime
 - StoryHub manifests and public source notes under `storyhub/stories/`
-- the StoryHub catalog in `src/data/storyhubs.ts`
+- the StoryHub catalog in `src/data/storyhubs.ts` and its class period list in `src/data/storyhub-class-periods.ts`
 - `docs/storyhub/work-panel-catalog.json`, when the only changes add or edit entries for hubs in the StoryHub catalog and `catalogueCount` matches that catalog
 - a course page change whose only semantic difference is its `storyhub: { ... }` block
 

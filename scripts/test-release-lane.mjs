@@ -64,6 +64,17 @@ await test('new catalogued StoryHub, assets, manifests, and course pointer use f
   assert.deepEqual(result.routes, ['/hubs/ush9-l016.html', '/storyhubs/', '/us-history/']);
 });
 
+await test('a new hub with its class period line stays in fast lane', () => {
+  const f = createFixture();
+  write(f.base, 'src/data/storyhubs.ts', "export const storyHubs = [{ href: '/hubs/ush9-l015.html' }, { href: '/hubs/ush9-l016.html' }];\n");
+  write(f.base, 'src/data/storyhub-class-periods.ts', "export const classPeriods = { 'ush9-l016': 1 };\n");
+  write(f.base, 'public/hubs/ush9-l016.html', '<!doctype html><h1>L016</h1>\n');
+  const head = commit(f.base, 'hub with class periods');
+  const result = classifyRelease({ projectRoot: f.base, baseRef: f.initial, headRef: head });
+  assert.equal(result.mode, 'storyhub');
+  assert.ok(result.routes.includes('/hubs/ush9-l016.html'));
+});
+
 await test('editing an existing StoryHub page stays in fast lane', () => {
   const f = createFixture();
   write(f.base, 'public/hubs/ush9-l015.html', '<!doctype html><h1>L015 improved</h1>\n');

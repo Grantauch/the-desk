@@ -206,6 +206,7 @@ export function classifyRelease({ projectRoot = root, baseRef, headRef = 'HEAD',
 
   for (const path of changed) {
     if (path === 'src/data/storyhubs.ts') continue;
+    if (path === 'src/data/storyhub-class-periods.ts') continue;
     if (path.startsWith('storyhub/stories/')) continue;
     if (path.startsWith('public/storyhub/') && !path.startsWith('public/storyhub/runtime/')) continue;
     if (/^public\/hubs\/[^/]+\.html$/.test(path) && knownHubPaths.has(path)) {
