@@ -111,7 +111,7 @@ export const classPeriods: Record<string, number> = {
   'hh-too-successful': 1, // about 46 min, 2,711 words, 5 answers
   'hh-sheer-poppycock': 1, // about 49 min, 3,117 words, 5 answers
   'hh-dont-worry-about-it': 1, // about 46 min, 2,763 words, 5 answers
-  'hh-fermi-paradox': 1, // about 55 min, 2,522 words, 4 answers, two videos
+  'hh-fermi-paradox': 1, // about 60 min, 3,083 words, 4 answers, two videos
   'ush9-indianapolis': 1, // about 49 min, 3,172 words, 5 answers
   'hh-the-ship-nobody-missed': 1, // about 49 min, 2,509 words, 6 answers
   'hh-nothing-but-black-sea': 1, // about 51 min, 2,908 words, 6 answers
