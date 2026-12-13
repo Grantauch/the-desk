@@ -1,6 +1,9 @@
 // storyhubs.ts — the StoryHub catalog.
 // Add a new StoryHub by appending an entry. The /storyhubs/ page and the
 // sitemap both read from this list, so nothing else needs editing.
+// Also give it a line in storyhub-class-periods.ts so the store can label and price it.
+
+import { classPeriods } from './storyhub-class-periods.ts';
 
 export interface StoryHub {
   slug: string;
@@ -22,6 +25,8 @@ export interface StoryHub {
   edition?: string;
   /** Set for the ByteSize line, short hubs that cover two presidents each, e.g. 'bytesize no. 1'. */
   bytesize?: string;
+  /** Class periods the hub fills (0.5 for half a period). Set from storyhub-class-periods.ts. */
+  classPeriods?: number;
 }
 
 export const storyHubs: StoryHub[] = [
@@ -2554,3 +2559,7 @@ export const storyHubs: StoryHub[] = [
   },
   {"slug": "ush9-wwii-1940", "href": "/storyhub/us-history/wwii-1940/", "title": "1940: Britain Stands Alone", "course": "us history", "unit": "world war ii", "period": "1940–1941", "status": "interactive lesson", "edition": "director’s cut · documentary", "question": "How did Britain and its allies continue resisting after France fell?", "blurb": "Investigate the fall of Western Europe, Dunkirk, the War Cabinet debate, air defense and civilian resilience through archival photographs and hands-on evidence exhibits.", "cover": "/storyhub/us-history/wwii-1940/assets/photos/01.jpg", "coverAlt": "St Paul’s western bell towers framed by a ruined archway after the December 1940 raid", "topics": ["world war ii", "1940", "dunkirk", "battle of britain", "blitz", "winston churchill", "polish 303 squadron"], "inside": ["20 authentic archival photographs and an interactive map of Western Europe", "Dunkirk model, War Cabinet decision exercise, RAF radar and Blitz photo lab", "HallPass account work recovery and Turn In, written evidence-based assessment"]},
 ];
+
+for (const hub of storyHubs) {
+  if (classPeriods[hub.slug] !== undefined) hub.classPeriods = classPeriods[hub.slug];
+}

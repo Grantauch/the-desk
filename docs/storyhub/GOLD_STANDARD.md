@@ -89,6 +89,18 @@ Prefer questions over blanket visual prohibitions:
 
 Hard prohibitions are most useful for factual accuracy, privacy, accessibility, safety, broken responsive behavior, and proven technical failure modes.
 
+## Class length
+
+A StoryHub is built to fill one class period, about 55 minutes of student work. In practice that means roughly 3,000 words of reading and five or six written answers of 150 words or less, along with the interactives, images and Turn In the rest of this standard requires.
+
+When the material needs more room, the hub is built as a Two Period StoryHub on purpose. It gets a natural stopping point near the middle, where a student can close the tab and pick up the next day from autosave. Two periods holds about 6,000 words and nine to eleven written answers. Anything longer is planned as a documentary or a project from the start.
+
+ByteSize hubs fill half a period, about 1,300 words with three to five answers.
+
+Length still follows the content. A thin topic makes a short one period hub, and nothing is padded to reach a word count. What changes is that every hub declares its length before it ships: add its line to `src/data/storyhub-class-periods.ts` with the measured minutes. The Lesson Press labels and prices every product from that number, and the store build stops on a hub that has none.
+
+After classes use a hub, the Turn In reading map (seconds each section was on screen while the student was active, and how far down the page they got) replaces the estimate.
+
 ## Technical floor
 
 - student-readable without the teacher present
