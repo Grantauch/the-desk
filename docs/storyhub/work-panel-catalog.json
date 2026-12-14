@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 120,
+  "catalogueCount": 121,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -599,6 +599,11 @@
     },
     {
       "hub": "hh-fermi-paradox.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "hh-fermi-paradox-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
