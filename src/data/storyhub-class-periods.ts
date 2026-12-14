@@ -14,34 +14,51 @@
 
 export const classPeriods: Record<string, number> = {
   'ush9-world-at-war': 2, // about 66 min, 4,473 words, 7 answers
-  'ush9-self-evident': 2, // about 84 min, 4,784 words, 11 answers
-  'ush9-government-of-laws': 2, // about 82 min, 4,459 words, 11 answers
+  'ush9-self-evident': 2, // the set: Part One here about 44 min (2,033 words, 5 answers) plus Part Two
+  'ush9-self-evident-part-two': 1, // about 52 min, 2,706 words, 6 answers; sold inside ush9-self-evident
+  'ush9-government-of-laws': 2, // the set: Part One here about 48 min (2,144 words, 6 answers) plus Part Two
+  'ush9-government-of-laws-part-two': 1, // about 45 min, 2,208 words, 5 answers; sold inside ush9-government-of-laws
   'ush9-who-gets-a-say': 2, // about 73 min, 3,733 words, 10 answers
   'ush9-double-security': 2, // about 73 min, 3,807 words, 10 answers
   'ush9-the-paper-wall': 2, // about 73 min, 4,972 words, 8 answers
   'ush9-semester-review': 1, // about 45 min, 2,600 words, 6 answers
   'ush9-after-the-handshake': 2, // about 68 min, 4,166 words, 8 answers
-  'ush9-hold-the-line': 2, // about 79 min, 5,283 words, 9 answers
-  'ush9-the-map-moved': 2, // about 79 min, 4,699 words, 10 answers
-  'ush9-there-ought-to-be-a-law': 2, // about 95 min, 7,056 words, 10 answers
+  'ush9-hold-the-line': 2, // the set: Part One here about 42 min (2,456 words, 4 answers) plus Part Two
+  'ush9-hold-the-line-part-two': 1, // about 46 min, 2,427 words, 5 answers; sold inside ush9-hold-the-line
+  'ush9-the-map-moved': 2, // the set: Part One here about 45 min (2,250 words, 5 answers) plus Part Two
+  'ush9-the-map-moved-part-two': 1, // about 45 min, 2,289 words, 5 answers; sold inside ush9-the-map-moved
+  'ush9-there-ought-to-be-a-law': 2, // the set: Part One here about 55 min (3,731 words, 5 answers) plus Part Two
+  'ush9-there-ought-to-be-a-law-part-two': 1, // about 50 min, 3,024 words, 5 answers; sold inside ush9-there-ought-to-be-a-law
   'ush9-whose-job': 1, // about 65 min, 3,820 words, 8 answers
-  'ush9-nobody-turn-me-around': 2, // about 81 min, 5,617 words, 9 answers
+  'ush9-nobody-turn-me-around': 2, // the set: Part One here about 47 min (2,583 words, 5 answers) plus Part Two
+  'ush9-nobody-turn-me-around-part-two': 1, // about 45 min, 2,842 words, 4 answers; sold inside ush9-nobody-turn-me-around
   'ush9-the-wall-comes-down': 2, // about 75 min, 4,706 words, 9 answers
-  'ush9-rust-and-chrome': 2, // about 80 min, 5,435 words, 9 answers
-  'ush9-lone-superpower': 2, // about 90 min, 6,838 words, 9 answers
+  'ush9-rust-and-chrome': 2, // the set: Part One here about 50 min (3,063 words, 5 answers) plus Part Two
+  'ush9-rust-and-chrome-part-two': 1, // about 40 min, 2,166 words, 4 answers; sold inside ush9-rust-and-chrome
+  'ush9-lone-superpower': 2, // the set: Part One here about 52 min (3,361 words, 5 answers) plus Part Two
+  'ush9-lone-superpower-part-two': 1, // about 48 min, 3,369 words, 4 answers; sold inside ush9-lone-superpower
   'ush9-everything-after': 2, // the set: Part One here about 55 min (3,718 words, 5 answers) plus Part Two
   'ush9-everything-after-part-two': 1, // about 56 min, 3,873 words, 5 answers; sold inside ush9-everything-after
-  'ush9-choosing-sides': 2, // about 90 min, 6,330 words, 10 answers
-  'ush9-old-enough': 2, // about 80 min, 4,857 words, 10 answers
-  'ush9-living-room-war': 2, // about 86 min, 5,129 words, 11 answers
+  'ush9-choosing-sides': 2, // the set: Part One here about 53 min (3,469 words, 5 answers) plus Part Two
+  'ush9-choosing-sides-part-two': 1, // about 53 min, 3,389 words, 5 answers; sold inside ush9-choosing-sides
+  'ush9-old-enough': 2, // the set: Part One here about 54 min (2,974 words, 6 answers) plus Part Two
+  'ush9-old-enough-part-two': 1, // about 42 min, 2,368 words, 4 answers; sold inside ush9-old-enough
+  'ush9-living-room-war': 2, // the set: Part One here about 45 min (2,198 words, 5 answers) plus Part Two
+  'ush9-living-room-war-part-two': 1, // about 52 min, 2,692 words, 6 answers; sold inside ush9-living-room-war
   'ush9-the-reflecting-pool': 2, // about 66 min, 3,975 words, 8 answers
   'ush9-help-wanted': 2, // about 72 min, 4,248 words, 9 answers
-  'ush9-same-cloth': 2, // about 79 min, 5,200 words, 9 answers
-  'ush9-two-societies': 2, // about 80 min, 5,397 words, 9 answers
-  'ush9-who-has-standing': 2, // about 92 min, 7,137 words, 9 answers
-  'ush9-the-fine-print': 2, // about 79 min, 5,866 words, 8 answers
-  'ush9-seventy-two-years': 2, // about 86 min, 5,689 words, 10 answers
-  'ush9-over-here': 2, // about 87 min, 5,296 words, 11 answers
+  'ush9-same-cloth': 2, // the set: Part One here about 43 min (2,583 words, 4 answers) plus Part Two
+  'ush9-same-cloth-part-two': 1, // about 47 min, 2,478 words, 5 answers; sold inside ush9-same-cloth
+  'ush9-two-societies': 2, // the set: Part One here about 55 min (3,715 words, 5 answers) plus Part Two
+  'ush9-two-societies-part-two': 1, // about 37 min, 1,654 words, 4 answers; sold inside ush9-two-societies
+  'ush9-who-has-standing': 2, // the set: Part One here about 54 min (3,661 words, 5 answers) plus Part Two
+  'ush9-who-has-standing-part-two': 1, // about 48 min, 3,370 words, 4 answers; sold inside ush9-who-has-standing
+  'ush9-the-fine-print': 2, // the set: Part One here about 48 min (2,717 words, 5 answers) plus Part Two
+  'ush9-the-fine-print-part-two': 1, // about 45 min, 3,452 words, 3 answers; sold inside ush9-the-fine-print
+  'ush9-seventy-two-years': 2, // the set: Part One here about 50 min (3,014 words, 5 answers) plus Part Two
+  'ush9-seventy-two-years-part-two': 1, // about 47 min, 2,507 words, 5 answers; sold inside ush9-seventy-two-years
+  'ush9-over-here': 2, // the set: Part One here about 45 min (2,286 words, 5 answers) plus Part Two
+  'ush9-over-here-part-two': 1, // about 53 min, 2,803 words, 6 answers; sold inside ush9-over-here
   'ush9-harlem-sound-1': 2, // about 70 min, 2,763 words, 11 answers
   'ush9-harlem-sound-2': 2, // about 70 min, 2,726 words, 11 answers
   'ush9-wwii-1943': 2, // about 69 min, 3,722 words, 9 answers

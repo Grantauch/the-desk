@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 124,
+  "catalogueCount": 141,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -488,7 +488,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-nobody-turn-me-around-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-self-evident.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-self-evident-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -503,12 +513,22 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-the-fine-print-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-double-security.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
     {
       "hub": "ush9-hold-the-line.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-hold-the-line-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -523,7 +543,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-living-room-war-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-government-of-laws.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-government-of-laws-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -538,6 +568,11 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-rust-and-chrome-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-help-wanted.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
@@ -548,7 +583,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-seventy-two-years-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-the-map-moved.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-the-map-moved-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -558,7 +603,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-same-cloth-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-over-here.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-over-here-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -568,12 +623,27 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-there-ought-to-be-a-law-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-lone-superpower.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-lone-superpower-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-two-societies.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-two-societies-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -593,12 +663,27 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-who-has-standing-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-choosing-sides.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-choosing-sides-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-old-enough.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-old-enough-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
