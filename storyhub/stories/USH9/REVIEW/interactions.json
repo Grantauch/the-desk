@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-REVIEW",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "map",
+      "type": "semester-transit-map",
+      "teaches": "How the five parts connect through repeating ideas such as citizenship, the color line and work",
+      "studentAction": "Chooses a stop or one of seven threads",
+      "feedback": "The stop card explains the stop and lists its threads. A thread lights its stops and draws connecting lines with a numbered route",
+      "staticFallback": "Every stop is a keyboard button with a full label, and the numbered route is plain text in the card",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "part1",
+      "type": "paper-versus-ground",
+      "teaches": "The gap between what the 13th, 14th and 15th Amendments promised and what happened in the South",
+      "studentAction": "Flips each amendment between on paper and on the ground",
+      "feedback": "The card text changes to the matching version",
+      "staticFallback": "Both texts are plain HTML and the paper version shows by default",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "part1",
+      "type": "cycle-stepper",
+      "teaches": "Why sharecropping debt carried from one year into the next",
+      "studentAction": "Steps through five stages of a crop year",
+      "feedback": "The active stage lights and a debt bar grows each new year",
+      "staticFallback": "Each step is written in the readout",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "part2",
+      "type": "integration-builder",
+      "teaches": "The difference between horizontal and vertical integration",
+      "studentAction": "Buys rival refineries or the steps of steelmaking, then sorts four moves",
+      "feedback": "Shapes fill in with the result written below, and each sorted move gets a reason",
+      "staticFallback": "The result sentences carry the whole idea without animation",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "part2",
+      "type": "pattern-board",
+      "teaches": "That every major strike ended with force on the owners' side and a loss for workers",
+      "studentAction": "Opens four strikes",
+      "feedback": "Each strike shows its cause, who came in and the result, and the shared pattern appears after all four",
+      "staticFallback": "All strike text is plain HTML",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "part2",
+      "type": "price-slider",
+      "teaches": "Why falling wheat prices crushed farmers with fixed debts",
+      "studentAction": "Slides the price of wheat",
+      "feedback": "The bushels needed for a 500 dollar debt update with sack icons",
+      "staticFallback": "The number is written in a live readout",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "part3",
+      "type": "cause-result-matcher",
+      "teaches": "Which exposé led to which law or ruling",
+      "studentAction": "Pairs four exposés with four results",
+      "feedback": "Matches lock in and wrong picks get a hint",
+      "staticFallback": "Each pair can be done independently with the keyboard",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "part3",
+      "type": "amendment-shelf",
+      "teaches": "Every amendment on the final, colored by the part it came from",
+      "studentAction": "Chooses an amendment block",
+      "feedback": "A sentence explains it and connects it to other parts",
+      "staticFallback": "Text readout for every block",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "part3",
+      "type": "empire-map",
+      "teaches": "Where American control reached after the war with Spain",
+      "studentAction": "Chooses one of six places",
+      "feedback": "A sentence explains how each place came under American control",
+      "staticFallback": "Pins are labeled buttons and the map is decoration",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "part4",
+      "type": "alliance-chain",
+      "teaches": "How alliances turned a murder in Sarajevo into a world war",
+      "studentAction": "Steps through seven links",
+      "feedback": "Countries turn red as they enter and alliance lines light",
+      "staticFallback": "Each link is written in the readout",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "part4",
+      "type": "neutrality-scale",
+      "teaches": "Which events moved the United States from neutrality to war",
+      "studentAction": "Adds three events to the scale",
+      "feedback": "The beam tips and the result appears after the third",
+      "staticFallback": "Readout gives the result in words",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I12",
+      "chapterId": "part4",
+      "type": "static-bar-chart",
+      "teaches": "How influenza deaths compared with battle deaths",
+      "studentAction": "Reads the chart",
+      "feedback": "None",
+      "staticFallback": "Values are written beside each bar",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I13",
+      "chapterId": "part5",
+      "type": "promise-result-scorecard",
+      "teaches": "What happened to five of the Fourteen Points at Versailles",
+      "studentAction": "Chooses a point",
+      "feedback": "The promise, a verdict and the result appear",
+      "staticFallback": "Text for each point in the readout",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    },
+    {
+      "id": "I14",
+      "chapterId": "part5",
+      "type": "migration-map",
+      "teaches": "What pushed Black families out of the South and pulled them to Chicago, Detroit and New York",
+      "studentAction": "Chooses a city",
+      "feedback": "Arrows draw from Southern origins and the population change and reasons appear",
+      "staticFallback": "City buttons and text readout",
+      "identityFit": "Transit map keys and part colors native to this hub",
+      "status": "implemented"
+    }
+  ]
+}

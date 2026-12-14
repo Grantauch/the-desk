@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-REVIEW",
+  "course": "USH9",
+  "lessonCode": "REVIEW",
+  "title": "US History Final Review: Reconstruction to the Roaring Twenties",
+  "audience": "students",
+  "narrativeQuestion": "How do Reconstruction, the Gilded Age, the Progressive Era and empire, World War I and the Twenties connect to each other?",
+  "standards": [
+    "MI USHG 6.1 Growth of an Industrial and Urban America",
+    "MI USHG 6.2 Becoming a World Power",
+    "MI USHG 6.3 Progressive Era",
+    "MI USHG 7.1 Growing Crisis of Industrial Capitalism and Responses (Twenties)"
+  ],
+  "chapters": [
+    {
+      "id": "map",
+      "title": "The semester map",
+      "claim": "The five parts of the final run as one line, and seven threads tie stops in different parts together.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01"
+      ]
+    },
+    {
+      "id": "part1",
+      "title": "Reconstruction",
+      "claim": "Three amendments wrote new rights on paper, and Black Codes, sharecropping and the end of federal protection took most of them back on the ground.",
+      "namedPeople": [
+        {
+          "name": "Rutherford B. Hayes",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ulysses S. Grant",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A01"
+      ],
+      "interactionIds": [
+        "I02",
+        "I03"
+      ]
+    },
+    {
+      "id": "part2",
+      "title": "The Gilded Age",
+      "claim": "Railroads, oil and steel made a few men rich while workers, Chinese immigrants and farmers pushed back and mostly lost.",
+      "namedPeople": [
+        {
+          "name": "John D. Rockefeller",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A03"
+        },
+        {
+          "name": "Andrew Carnegie",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Wong Kim Ark",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Boss Tweed",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Thomas Nast",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A06"
+        },
+        {
+          "name": "Mark Twain",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "interactionIds": [
+        "I04",
+        "I05",
+        "I06"
+      ]
+    },
+    {
+      "id": "part3",
+      "title": "The Progressive Era and empire",
+      "claim": "Exposés led to laws, reform left Black Americans out, and the country took an empire overseas.",
+      "namedPeople": [
+        {
+          "name": "Ida Tarbell",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "Jacob Riis",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A09"
+        },
+        {
+          "name": "Upton Sinclair",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Theodore Roosevelt",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Ida B. Wells",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A10"
+        },
+        {
+          "name": "Booker T. Washington",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "W. E. B. Du Bois",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "interactionIds": [
+        "I07",
+        "I08",
+        "I09"
+      ]
+    },
+    {
+      "id": "part4",
+      "title": "World War I",
+      "claim": "Alliances turned one murder into a world war, and submarine attacks and the Zimmermann Telegram tipped the United States in.",
+      "namedPeople": [
+        {
+          "name": "Gavrilo Princip",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Franz Ferdinand",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A13"
+        },
+        {
+          "name": "Woodrow Wilson",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "George Creel",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Eugene Debs",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A13",
+        "A14",
+        "A15",
+        "A16"
+      ],
+      "interactionIds": [
+        "I10",
+        "I11",
+        "I12"
+      ]
+    },
+    {
+      "id": "part5",
+      "title": "The peace and the Twenties",
+      "claim": "Versailles broke most of the Fourteen Points, the Senate refused the League, and the Great Migration built the sound of Harlem.",
+      "namedPeople": [
+        {
+          "name": "Woodrow Wilson",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A17"
+        },
+        {
+          "name": "Georges Clemenceau",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A17"
+        },
+        {
+          "name": "David Lloyd George",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A17"
+        },
+        {
+          "name": "Vittorio Orlando",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A17"
+        },
+        {
+          "name": "Henry Cabot Lodge",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Mamie Smith",
+          "anchorStatus": "not-available"
+        },
+        {
+          "name": "Duke Ellington",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "V01"
+        },
+        {
+          "name": "Langston Hughes",
+          "anchorStatus": "not-available"
+        }
+      ],
+      "visualAnchorIds": [
+        "A17",
+        "A18",
+        "A19",
+        "V01"
+      ],
+      "interactionIds": [
+        "I13",
+        "I14"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "The body text carries no specific dates so it matches the dateless study guide. Order and cause are taught instead.",
+    "Wheat prices use the USDA series already used in The Debt Didn't Move. Bushels are 500 dollars divided by the price, rounded.",
+    "Great Migration city populations are Census counts for Black residents at the start and end of the years covered.",
+    "War deaths: Meuse-Argonne killed 26,277, battle deaths about 53,000, influenza about 675,000 Americans. Influenza deaths include civilians and are a CDC estimate.",
+    "Standard Oil bought 22 of 26 Cleveland rivals in the Cleveland Massacre, per Tarbell. Steel rail prices are rounded.",
+    "Maps use present day borders and do not show period colonial boundaries."
+  ]
+}

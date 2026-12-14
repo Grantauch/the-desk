@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "storyId": "USH9-REVIEW",
+  "title": "US History Final Review: Reconstruction to the Roaring Twenties",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "a city transit map of the whole semester: one line that runs in order, with threads that link stops in different parts"
+    ],
+    "paletteIntent": "a near black map ground with five line colors that match the color coded study guide: purple for Reconstruction, orange for the Gilded Age, green for the Progressive Era and empire, red for World War I and teal for the peace and the Twenties",
+    "typographyIntent": "a condensed sans like station signage for headings and stop names, and a highly legible body face for reading",
+    "textureLanguage": [
+      "a faint square grid like a planning map",
+      "thick colored route lines with ringed stop markers",
+      "archival plates in thin dark frames"
+    ],
+    "shapeLanguage": "circles for stops, long rounded lines for parts, pill shaped keys for threads and choices",
+    "motionGrammar": [
+      "thread lines draw stop to stop when a thread is chosen",
+      "alliance links light one at a time",
+      "the neutrality beam tips as weights are added"
+    ],
+    "interactionSignature": [
+      "follow a thread across the semester",
+      "flip paper and ground",
+      "buy the rivals or own every step",
+      "slide the price of wheat",
+      "match the exposé to the law",
+      "tip the scale toward war",
+      "choose a migration city"
+    ],
+    "densityRhythm": "A semester map up front, then one colored band per part of the final with a short narrative, one or two instruments, archival plates and one written check.",
+    "archivalBehavior": "Captions name the collection for every image. The body avoids specific dates to match the dateless study guide and teaches order and connection instead.",
+    "endingLanguage": "The student connects a Great Migration city to a stop from an earlier part of the semester, then turns in."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "The five part colors of the color coded study guide doc",
+    "edgeTreatment": "A thick colored rule opens each part band, instrument panels have thin rules, check boxes carry a part colored left edge",
+    "controlLanguage": "Condensed uppercase keys that fill with the part color when chosen",
+    "spacingLanguage": "Each part is a numbered band with its line color, the question count for the final and a short subtitle",
+    "transitionLanguage": "Natural scrolling. Motion only comes from the instruments and stops under reduced motion"
+  }
+}
