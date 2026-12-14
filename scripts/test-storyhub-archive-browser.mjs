@@ -17,7 +17,7 @@ try {
   server = await preview({ server: { host: '127.0.0.1', port: 4436 } });
   const origin = `http://127.0.0.1:${server.port}`;
   browser = await chromium.launch({ headless: true });
-  for (const mode of ['available', 'blocked', 'no-js']) {
+  for (const mode of ['available', 'external-blocked', 'blocked', 'no-js']) {
     const context = await browser.newContext({
       javaScriptEnabled: mode !== 'no-js',
       serviceWorkers: 'block',
@@ -28,8 +28,9 @@ try {
       await context.route('**/*', route => {
         const request = route.request();
         const url = new URL(request.url());
+        if (mode === 'blocked' && url.pathname.startsWith('/storyhub/hh/northwoods/')) return route.abort('failed');
         if (request.resourceType() === 'image' && archiveHosts.has(url.hostname)) {
-          return mode === 'blocked' ? route.abort('failed')
+          return ['blocked', 'external-blocked'].includes(mode) ? route.abort('failed')
             : route.fulfill({ contentType: 'image/gif', body: photo });
         }
         // Archive links stay on the page, but classroom and all other external
@@ -43,6 +44,8 @@ try {
       page.setDefaultNavigationTimeout(12_000);
       for (const [story, count] of pages) {
         const label = `${mode} ${story}`;
+        const localDocuments = story === 'hh-s01-the-desk-it-stopped-at';
+        const archival = mode === 'available' || (mode === 'external-blocked' && localDocuments);
         const errors = [];
         const recordError = error => errors.push(error.message);
         page.on('pageerror', recordError);
@@ -63,7 +66,7 @@ try {
           for (const [index, scope] of (await anchors.all()).entries()) {
             if (mode !== 'no-js') {
               await scope.evaluate(el => el.scrollIntoView({ block: 'center' }));
-              const state = mode === 'available' ? 'archival' : 'unavailable';
+              const state = archival ? 'archival' : 'unavailable';
               await anchors.nth(index).and(page.locator(`[data-archive-state="${state}"]`)).waitFor({ state: 'attached' });
             }
             const v = await scope.evaluate(el => {
@@ -84,14 +87,19 @@ try {
             });
             assert.match(v.source ?? '', /^https:\/\/.+/, `${label}: source is still linked`);
             assert.equal(v.duplicate, false, `${label}: no duplicate generated artwork`);
-            if (mode === 'available') {
+            if (localDocuments) {
+              assert.match(await scope.locator('img').getAttribute('src'), /^\/storyhub\/hh\/northwoods\//, `${label}: image is local`);
+              assert.match(await scope.locator('a[href^="/storyhub/hh/northwoods/"]').getAttribute('href'), /\.png$/, `${label}: complete scan remains linked, including without JS`);
+            }
+            if (archival) {
               assert.equal(v.state, 'archival', label);
               assert.equal(v.alt, v.archiveAlt, label);
               assert.equal(v.caption, v.archiveCaption, label);
               assert.equal(v.visibility, 'visible', label);
               assert.ok(v.width > 0, label);
+              if (localDocuments) assert.equal(v.width, 757, `${label}: original scan decoded`);
             } else {
-              assert.equal(v.state, mode === 'blocked' ? 'unavailable' : undefined, label);
+              assert.equal(v.state, mode === 'no-js' ? undefined : 'unavailable', label);
               assert.equal(v.alt, '', label);
               assert.equal(v.visibility, 'hidden', label);
               assert.notEqual(v.caption, v.archiveCaption, label);
