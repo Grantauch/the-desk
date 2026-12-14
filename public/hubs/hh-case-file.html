@@ -122,6 +122,25 @@ section{padding:84px 0}
 .claim{width:100%;background:var(--ink);color:var(--card);border:0;padding:12px;min-height:46px;font:700 .82rem var(--type);letter-spacing:.1em;text-transform:uppercase}
 .claim:hover{background:var(--ox)}
 .icard.mine .claim{background:var(--brass);color:var(--walnut)}
+.icard.taken{filter:saturate(.25);opacity:.62}
+.icard.taken::after{content:"Taken";position:absolute;top:14px;right:-6px;background:var(--ink);color:var(--card);font:700 .72rem var(--type);letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;transform:rotate(-3deg)}
+.icard.taken:hover{transform:none}
+.claim:disabled{background:#6f6a60;cursor:not-allowed}
+.claim[aria-busy="true"]{opacity:.7}
+.lockline{font:400 .9rem var(--type);color:#cbbd9f;margin:-12px 0 22px}
+.mycase{display:none;font:700 .74rem var(--type);letter-spacing:.06em;color:var(--walnut);background:var(--brass);padding:6px 10px;border-radius:3px;text-decoration:none;max-width:42vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mycase.on{display:inline-block}
+.claimmsg{margin:10px 0 0;font:700 .9rem/1.4 var(--type);color:var(--ox)}
+.claimmsg.good{color:var(--ok)}
+.claimmsg:empty{display:none}
+.casebtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.casebtns button{background:transparent;border:2px solid var(--ink);color:var(--ink);padding:8px 14px;min-height:44px;font:700 .76rem var(--type);letter-spacing:.08em;text-transform:uppercase}
+.casebtns button:hover{background:var(--card2)}
+.own{margin-top:18px;border-top:1px dashed var(--rule);padding-top:4px}
+.own summary{cursor:pointer;font:700 .8rem var(--type);letter-spacing:.08em;text-transform:uppercase;padding:10px 0;min-height:44px}
+.ownrow{display:flex;gap:10px;flex-wrap:wrap}
+.ownrow input{flex:1 1 220px}
+.ownrow button{background:var(--ink);color:var(--card);border:0;padding:10px 16px;min-height:46px;font:700 .78rem var(--type);letter-spacing:.08em;text-transform:uppercase}
 .hole{position:absolute;bottom:9px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--walnut);box-shadow:inset 0 2px 3px rgba(0,0,0,.6)}
 .empty{color:#cbbd9f;font:400 1rem var(--type);padding:20px 0}
 
@@ -138,7 +157,7 @@ textarea{resize:vertical;min-height:96px}
 input[type=text]:focus,textarea:focus{outline:3px solid rgba(199,154,69,.55);outline-offset:0;background:#fff}
 input[readonly]{background:var(--card2);font-family:var(--type);font-size:.92rem}
 .topicline{display:flex;gap:10px;align-items:stretch}
-.topicline input{font:700 1.2rem var(--disp)}
+.topicline input,.topicline input[readonly]{font:700 1.2rem var(--disp);background:#fffaf0}
 .topicline a{flex:0 0 auto;display:flex;align-items:center;padding:0 14px;border:2px solid var(--ink);text-decoration:none;color:var(--ink);font:700 .78rem var(--type);letter-spacing:.08em;text-transform:uppercase}
 
 /* sources */
@@ -242,6 +261,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
 <header class="bar" aria-label="Case file progress">
   <div class="wrap">
     <a class="brand" href="#top">Hidden History · Case File</a>
+    <a class="mycase" id="mycase" href="#day1"></a>
     <a class="daypill" href="#day1" data-day="1">Day 1 <b>0/6</b></a>
     <a class="daypill" href="#day2" data-day="2">Day 2 <b>0/19</b></a>
     <a class="daypill" href="#day3" data-day="3">Day 3 <b>0/7</b></a>
@@ -315,109 +335,110 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
       <button type="button" class="chip" data-era="c" aria-pressed="false">1990 to now</button>
       <span class="count" id="count" aria-live="polite">34 cases</span>
     </div>
+    <p class="lockline">One student per case in each class. A claimed case shows as Taken on every Chromebook in your hour.</p>
     <div class="grid" id="grid">
-<article class="icard has-img" data-era="a" data-name="Amelia Earhart" id="t-amelia-earhart">
+<article class="icard has-img" data-era="a" data-name="Amelia Earhart" data-slug="amelia-earhart" id="t-amelia-earhart">
   <figure class="ic-img"><img src="/images/curiosity/earhart-vega.webp" alt="Amelia Earhart’s red Lockheed Vega airplane in a museum gallery." loading="lazy" decoding="async"><figcaption>Earhart’s Lockheed Vega 5B<span>Smithsonian National Air and Space Museum, CC0</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Amelia Earhart</h3><p class="ic-claim">Earhart and navigator Fred Noonan did not simply crash into the Pacific on July 2, 1937. They were captured by Japanese forces or died as castaways on a remote island.</p><p class="ic-start"><b>Start here</b> 1937 Navy search reports, TIGHAR research on Nikumaroro Island</p>
-  <button type="button" class="claim" data-topic="Amelia Earhart">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Bermuda Triangle" id="t-bermuda-triangle">
+  <button type="button" class="claim" data-topic="Amelia Earhart" data-slug="amelia-earhart">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Bermuda Triangle" data-slug="bermuda-triangle" id="t-bermuda-triangle">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Bermuda Triangle</h3><p class="ic-claim">Ships and planes vanish in a patch of ocean off Florida at rates no normal cause explains, starting with Flight 19 on December 5, 1945.</p><p class="ic-start"><b>Start here</b> Navy Board of Investigation report on Flight 19, Lawrence Kusche&#x27;s 1975 book The Bermuda Triangle Mystery Solved</p>
-  <button type="button" class="claim" data-topic="Bermuda Triangle">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Big Tobacco" id="t-big-tobacco">
+  <button type="button" class="claim" data-topic="Bermuda Triangle" data-slug="bermuda-triangle">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Big Tobacco" data-slug="big-tobacco" id="t-big-tobacco">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Big Tobacco</h3><p class="ic-claim">Cigarette companies knew smoking caused cancer and addiction decades before they admitted it and paid to keep the public doubting.</p><p class="ic-start"><b>Start here</b> UCSF Truth Tobacco Industry Documents library, the 1969 Brown &amp; Williamson memo that says &quot;Doubt is our product&quot;</p>
-  <button type="button" class="claim" data-topic="Big Tobacco">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Birds Aren&#x27;t Real" id="t-birds-aren-t-real">
+  <button type="button" class="claim" data-topic="Big Tobacco" data-slug="big-tobacco">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Birds Aren&#x27;t Real" data-slug="birds-aren-t-real" id="t-birds-aren-t-real">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Birds Aren&#x27;t Real</h3><p class="ic-claim">Every bird in America was killed off by the government and replaced with a surveillance drone.</p><p class="ic-start"><b>Start here</b> Peter McIndoe&#x27;s December 2021 interview with The New York Times</p>
-  <button type="button" class="claim" data-topic="Birds Aren&#x27;t Real">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Black Knight Satellite" id="t-black-knight-satellite">
+  <button type="button" class="claim" data-topic="Birds Aren&#x27;t Real" data-slug="birds-aren-t-real">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Black Knight Satellite" data-slug="black-knight-satellite" id="t-black-knight-satellite">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Black Knight Satellite</h3><p class="ic-claim">An alien object has circled Earth for 13,000 years, and NASA photographed it in 1998.</p><p class="ic-start"><b>Start here</b> NASA photos and mission records from the December 1998 Endeavour flight</p>
-  <button type="button" class="claim" data-topic="Black Knight Satellite">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="Business Plot" id="t-business-plot">
+  <button type="button" class="claim" data-topic="Black Knight Satellite" data-slug="black-knight-satellite">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="Business Plot" data-slug="business-plot" id="t-business-plot">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/butler.webp" alt="Smedley Butler in uniform stands beside an open touring car with other Marines." loading="lazy" decoding="async"><figcaption>Brig. Gen. Smedley Butler, June 19, 1922<span>National Photo Company, Library of Congress</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Business Plot</h3><p class="ic-claim">Wall Street businessmen tried to recruit retired Marine general Smedley Butler in 1933 to lead a veterans march on Washington and seize power from Franklin Roosevelt.</p><p class="ic-start"><b>Start here</b> Butler&#x27;s November 1934 testimony to the House committee led by John McCormack and Samuel Dickstein</p>
-  <button type="button" class="claim" data-topic="Business Plot">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="D.B. Cooper" id="t-d-b-cooper">
+  <button type="button" class="claim" data-topic="Business Plot" data-slug="business-plot">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="D.B. Cooper" data-slug="d-b-cooper" id="t-d-b-cooper">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>D.B. Cooper</h3><p class="ic-claim">The man who hijacked Northwest Orient Flight 305 on November 24, 1971 and jumped with $200,000 survived and lived out his life under another name.</p><p class="ic-start"><b>Start here</b> FBI Vault case files on the hijacking</p>
-  <button type="button" class="claim" data-topic="D.B. Cooper">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Dark Alliance" id="t-dark-alliance">
+  <button type="button" class="claim" data-topic="D.B. Cooper" data-slug="d-b-cooper">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Dark Alliance" data-slug="dark-alliance" id="t-dark-alliance">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Dark Alliance</h3><p class="ic-claim">The CIA let its Contra allies smuggle cocaine into Los Angeles in the 1980s and fed the crack epidemic.</p><p class="ic-start"><b>Start here</b> Gary Webb&#x27;s August 1996 San Jose Mercury News series, the 1998 CIA Inspector General report by Frederick Hitz</p>
-  <button type="button" class="claim" data-topic="Dark Alliance">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Dead Internet Theory" id="t-dead-internet-theory">
+  <button type="button" class="claim" data-topic="Dark Alliance" data-slug="dark-alliance">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Dead Internet Theory" data-slug="dead-internet-theory" id="t-dead-internet-theory">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Dead Internet Theory</h3><p class="ic-claim">Most of what you see online is made by bots and AI, and real human activity online shrank years ago without anyone noticing.</p><p class="ic-start"><b>Start here</b> The 2021 Agora Road forum post that started the theory, Imperva&#x27;s yearly Bad Bot Report</p>
-  <button type="button" class="claim" data-topic="Dead Internet Theory">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Denver International Airport" id="t-denver-international-airport">
+  <button type="button" class="claim" data-topic="Dead Internet Theory" data-slug="dead-internet-theory">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Denver International Airport" data-slug="denver-international-airport" id="t-denver-international-airport">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Denver International Airport</h3><p class="ic-claim">The airport that opened 16 months late in 1995 hides bunkers for the global elite, and its murals carry coded messages.</p><p class="ic-start"><b>Start here</b> Muralist Leo Tanguma&#x27;s statements on his work, Denver Post coverage of the airport&#x27;s construction</p>
-  <button type="button" class="claim" data-topic="Denver International Airport">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Dieselgate" id="t-dieselgate">
+  <button type="button" class="claim" data-topic="Denver International Airport" data-slug="denver-international-airport">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Dieselgate" data-slug="dieselgate" id="t-dieselgate">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Dieselgate</h3><p class="ic-claim">Volkswagen hid software in its diesel cars that cheated emissions tests while the cars polluted far over the legal limit on the road.</p><p class="ic-start"><b>Start here</b> EPA Notice of Violation dated September 18, 2015</p>
-  <button type="button" class="claim" data-topic="Dieselgate">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Dyatlov Pass" id="t-dyatlov-pass">
+  <button type="button" class="claim" data-topic="Dieselgate" data-slug="dieselgate">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Dyatlov Pass" data-slug="dyatlov-pass" id="t-dyatlov-pass">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Dyatlov Pass</h3><p class="ic-claim">Nine Soviet hikers who died in the Ural Mountains in February 1959 were killed by a secret weapons test that the government covered up.</p><p class="ic-start"><b>Start here</b> The hikers&#x27; own diaries and photos, the 2021 avalanche study by Johan Gaume and Alexander Puzrin</p>
-  <button type="button" class="claim" data-topic="Dyatlov Pass">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="b" data-name="Elvis Is Alive" id="t-elvis-is-alive">
+  <button type="button" class="claim" data-topic="Dyatlov Pass" data-slug="dyatlov-pass">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="b" data-name="Elvis Is Alive" data-slug="elvis-is-alive" id="t-elvis-is-alive">
   <figure class="ic-img"><img src="/images/curiosity/nixon-elvis.webp" alt="Elvis Presley and President Richard Nixon shake hands in the Oval Office." loading="lazy" decoding="async"><figcaption>Elvis Presley meets President Nixon, December 21, 1970<span>Ollie Atkins, Nixon Presidential Library, National Archives</span></figcaption></figure><div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Elvis Is Alive</h3><p class="ic-claim">Elvis Presley faked his death at Graceland on August 16, 1977 and lived on in hiding.</p><p class="ic-start"><b>Start here</b> Shelby County medical examiner statements from 1977, Memphis newspapers from August 1977</p>
-  <button type="button" class="claim" data-topic="Elvis Is Alive">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="c" data-name="Flat Earth" id="t-flat-earth">
+  <button type="button" class="claim" data-topic="Elvis Is Alive" data-slug="elvis-is-alive">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="c" data-name="Flat Earth" data-slug="flat-earth" id="t-flat-earth">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/bluemarble.webp" alt="The whole round Earth against black space, with Africa and Antarctica in view." loading="lazy" decoding="async"><figcaption>Apollo 17, December 7, 1972<span>NASA AS17 148 22727</span></figcaption></figure><div class="ic-body"><p class="ic-era">1990 to now</p><h3>Flat Earth</h3><p class="ic-claim">The Earth is a flat disc, and governments and space agencies hide the truth.</p><p class="ic-start"><b>Start here</b> Samuel Rowbotham&#x27;s book Zetetic Astronomy on the Internet Archive, the Apollo 17 Blue Marble photo from December 7, 1972</p>
-  <button type="button" class="claim" data-topic="Flat Earth">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Flint Water" id="t-flint-water">
+  <button type="button" class="claim" data-topic="Flat Earth" data-slug="flat-earth">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Flint Water" data-slug="flint-water" id="t-flint-water">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Flint Water</h3><p class="ic-claim">State and city officials knew Flint&#x27;s water was unsafe after the April 25, 2014 switch to the Flint River and hid it from residents.</p><p class="ic-start"><b>Start here</b> Flint Water Advisory Task Force final report, March 2016</p>
-  <button type="button" class="claim" data-topic="Flint Water">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Ford Pinto" id="t-ford-pinto">
+  <button type="button" class="claim" data-topic="Flint Water" data-slug="flint-water">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Ford Pinto" data-slug="ford-pinto" id="t-ford-pinto">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Ford Pinto</h3><p class="ic-claim">Ford knew the Pinto&#x27;s gas tank could burst into flames in rear crashes and decided paying for deaths was cheaper than a fix.</p><p class="ic-start"><b>Start here</b> Mark Dowie&#x27;s 1977 Mother Jones article &quot;Pinto Madness&quot;, the June 1978 federal recall records</p>
-  <button type="button" class="claim" data-topic="Ford Pinto">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="HAARP" id="t-haarp">
+  <button type="button" class="claim" data-topic="Ford Pinto" data-slug="ford-pinto">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="HAARP" data-slug="haarp" id="t-haarp">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>HAARP</h3><p class="ic-claim">A research station in Gakona, Alaska controls the weather and can cause earthquakes.</p><p class="ic-start"><b>Start here</b> University of Alaska Fairbanks HAARP website and its public FAQ</p>
-  <button type="button" class="claim" data-topic="HAARP">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="Hindenburg Sabotage" id="t-hindenburg-sabotage">
+  <button type="button" class="claim" data-topic="HAARP" data-slug="haarp">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="Hindenburg Sabotage" data-slug="hindenburg-sabotage" id="t-hindenburg-sabotage">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/hindenburg.webp" alt="The burning Hindenburg drops toward the ground, its frame glowing through a wall of flame and smoke." loading="lazy" decoding="async"><figcaption>Lakehurst, New Jersey, May 6, 1937<span>Library of Congress, New York World Telegram and Sun collection</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Hindenburg Sabotage</h3><p class="ic-claim">The airship that burned at Lakehurst, New Jersey on May 6, 1937 was brought down by a bomb.</p><p class="ic-start"><b>Start here</b> 1937 Commerce Department accident report, Herbert Morrison&#x27;s live radio recording</p>
-  <button type="button" class="claim" data-topic="Hindenburg Sabotage">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="John Wilkes Booth Escaped" id="t-john-wilkes-booth-escaped">
+  <button type="button" class="claim" data-topic="Hindenburg Sabotage" data-slug="hindenburg-sabotage">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="John Wilkes Booth Escaped" data-slug="john-wilkes-booth-escaped" id="t-john-wilkes-booth-escaped">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/booth.webp" alt="War Department poster offering a $100,000 reward for the murderer of Abraham Lincoln, with three photographs across the top." loading="lazy" decoding="async"><figcaption>War Department reward poster, April 20, 1865<span>Library of Congress 96521960</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>John Wilkes Booth Escaped</h3><p class="ic-claim">The man killed at the Garrett farm on April 26, 1865 was not Lincoln&#x27;s assassin. Booth escaped and lived for decades under a false name.</p><p class="ic-start"><b>Start here</b> Finis Bates&#x27;s 1907 book The Escape and Suicide of John Wilkes Booth, testimony from the 1865 conspiracy trial</p>
-  <button type="button" class="claim" data-topic="John Wilkes Booth Escaped">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="Lindbergh Kidnapping" id="t-lindbergh-kidnapping">
+  <button type="button" class="claim" data-topic="John Wilkes Booth Escaped" data-slug="john-wilkes-booth-escaped">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="Lindbergh Kidnapping" data-slug="lindbergh-kidnapping" id="t-lindbergh-kidnapping">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/lindbergh.webp" alt="A white two story farmhouse with a ladder leaning against a second floor window." loading="lazy" decoding="async"><figcaption>The Lindbergh house, Hopewell, New Jersey, 1932<span>Library of Congress, New York World Telegram and Sun collection</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Lindbergh Kidnapping</h3><p class="ic-claim">Bruno Richard Hauptmann was framed for the 1932 kidnapping and murder of Charles Lindbergh&#x27;s baby son.</p><p class="ic-start"><b>Start here</b> The 1935 trial transcript of New Jersey v. Hauptmann, FBI Vault files on the case</p>
-  <button type="button" class="claim" data-topic="Lindbergh Kidnapping">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="Lusitania" id="t-lusitania">
+  <button type="button" class="claim" data-topic="Lindbergh Kidnapping" data-slug="lindbergh-kidnapping">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="Lusitania" data-slug="lusitania" id="t-lusitania">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/lusitania.webp" alt="A long four funneled ocean liner steams across the sea on a Cunard Line postcard." loading="lazy" decoding="async"><figcaption>Cunard postcard of the Lusitania, 1907<span>Library of Congress 2013646024</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Lusitania</h3><p class="ic-claim">The British government let the Lusitania sail into danger in 1915 while it secretly carried war munitions, hoping its sinking would pull America into the war.</p><p class="ic-start"><b>Start here</b> The ship&#x27;s cargo manifest, the 1915 British inquiry led by Lord Mersey</p>
-  <button type="button" class="claim" data-topic="Lusitania">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Mandela Effect" id="t-mandela-effect">
+  <button type="button" class="claim" data-topic="Lusitania" data-slug="lusitania">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Mandela Effect" data-slug="mandela-effect" id="t-mandela-effect">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Mandela Effect</h3><p class="ic-claim">Huge groups of people remember the same details wrong, which proves history was changed or we slipped into a parallel universe.</p><p class="ic-start"><b>Start here</b> Fiona Broome&#x27;s original 2009 posts, the 2022 Visual Mandela Effect study in Psychological Science</p>
-  <button type="button" class="claim" data-topic="Mandela Effect">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Nayirah Testimony" id="t-nayirah-testimony">
+  <button type="button" class="claim" data-topic="Mandela Effect" data-slug="mandela-effect">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Nayirah Testimony" data-slug="nayirah-testimony" id="t-nayirah-testimony">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Nayirah Testimony</h3><p class="ic-claim">The teenage girl who told Congress on October 10, 1990 that Iraqi soldiers pulled babies from hospital incubators in Kuwait was part of a public relations campaign to sell a war.</p><p class="ic-start"><b>Start here</b> C-SPAN video of the October 10, 1990 hearing, John MacArthur&#x27;s January 1992 New York Times article</p>
-  <button type="button" class="claim" data-topic="Nayirah Testimony">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="NSA Mass Surveillance" id="t-nsa-mass-surveillance">
+  <button type="button" class="claim" data-topic="Nayirah Testimony" data-slug="nayirah-testimony">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="NSA Mass Surveillance" data-slug="nsa-mass-surveillance" id="t-nsa-mass-surveillance">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>NSA Mass Surveillance</h3><p class="ic-claim">The National Security Agency collected the phone records of millions of ordinary Americans who were suspected of nothing.</p><p class="ic-start"><b>Start here</b> The Guardian&#x27;s June 6, 2013 report on the Verizon court order, James Clapper&#x27;s March 12, 2013 Senate testimony</p>
-  <button type="button" class="claim" data-topic="NSA Mass Surveillance">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="b" data-name="Operation Ajax" id="t-operation-ajax">
+  <button type="button" class="claim" data-topic="NSA Mass Surveillance" data-slug="nsa-mass-surveillance">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="b" data-name="Operation Ajax" data-slug="operation-ajax" id="t-operation-ajax">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/mossadegh.webp" alt="Portrait of Mohammad Mossadegh, an older bald man in a suit, in front of a drawing of a crowd." loading="lazy" decoding="async"><figcaption>Mohammad Mossadegh, 1952<span>Library of Congress, New York World Telegram and Sun collection</span></figcaption></figure><div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Operation Ajax</h3><p class="ic-claim">The CIA secretly overthrew Iran&#x27;s elected prime minister, Mohammad Mossadegh, in August 1953.</p><p class="ic-start"><b>Start here</b> State Department volume Foreign Relations of the United States, Iran 1951 to 1954, CIA records posted by the National Security Archive in 2013</p>
-  <button type="button" class="claim" data-topic="Operation Ajax">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="b" data-name="Operation Mockingbird" id="t-operation-mockingbird">
+  <button type="button" class="claim" data-topic="Operation Ajax" data-slug="operation-ajax">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="b" data-name="Operation Mockingbird" data-slug="operation-mockingbird" id="t-operation-mockingbird">
   <figure class="ic-img"><img src="/storyhub/hh/follow-the-money/assets/dulles.webp" alt="Allen W. Dulles’s CIA identification card with his photograph." loading="lazy" decoding="async"><figcaption>CIA identification card of Allen Dulles, director 1953 to 1961<span>Central Intelligence Agency</span></figcaption></figure><div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Operation Mockingbird</h3><p class="ic-claim">The CIA paid and directed American journalists to shape the news during the Cold War.</p><p class="ic-start"><b>Start here</b> Church Committee final report, Book I, 1976, Carl Bernstein&#x27;s 1977 Rolling Stone article &quot;The CIA and the Media&quot;</p>
-  <button type="button" class="claim" data-topic="Operation Mockingbird">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="b" data-name="Operation Paperclip" id="t-operation-paperclip">
+  <button type="button" class="claim" data-topic="Operation Mockingbird" data-slug="operation-mockingbird">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="b" data-name="Operation Paperclip" data-slug="operation-paperclip" id="t-operation-paperclip">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/paperclip.webp" alt="More than a hundred men in suits stand in rows for a group photograph in front of a long low building." loading="lazy" decoding="async"><figcaption>The German rocket team at Fort Bliss, Texas<span>NASA Marshall Space Flight Center</span></figcaption></figure><div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Operation Paperclip</h3><p class="ic-claim">The United States secretly brought over German scientists who had worked for the Nazis and buried their pasts.</p><p class="ic-start"><b>Start here</b> Joint Intelligence Objectives Agency records at the National Archives</p>
-  <button type="button" class="claim" data-topic="Operation Paperclip">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Polybius" id="t-polybius">
+  <button type="button" class="claim" data-topic="Operation Paperclip" data-slug="operation-paperclip">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Polybius" data-slug="polybius" id="t-polybius">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Polybius</h3><p class="ic-claim">A 1981 arcade game in Portland, Oregon was a government mind control experiment that gave players nightmares before men in black suits hauled it away.</p><p class="ic-start"><b>Start here</b> The 2000 coinop.org listing where the story first appeared, The Oregonian archive from 1981</p>
-  <button type="button" class="claim" data-topic="Polybius">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Princess Diana" id="t-princess-diana">
+  <button type="button" class="claim" data-topic="Polybius" data-slug="polybius">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Princess Diana" data-slug="princess-diana" id="t-princess-diana">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Princess Diana</h3><p class="ic-claim">The car crash in Paris on August 31, 1997 that killed Diana was an assassination.</p><p class="ic-start"><b>Start here</b> Operation Paget report, December 2006, the April 2008 inquest verdict</p>
-  <button type="button" class="claim" data-topic="Princess Diana">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="a" data-name="Shakespeare Authorship" id="t-shakespeare-authorship">
+  <button type="button" class="claim" data-topic="Princess Diana" data-slug="princess-diana">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="a" data-name="Shakespeare Authorship" data-slug="shakespeare-authorship" id="t-shakespeare-authorship">
   <div class="ic-body"><p class="ic-era">Before 1945</p><h3>Shakespeare Authorship</h3><p class="ic-claim">William Shakespeare of Stratford did not write his plays. Edward de Vere, the Earl of Oxford, wrote them in secret.</p><p class="ic-start"><b>Start here</b> J. Thomas Looney&#x27;s 1920 book &quot;Shakespeare&quot; Identified, the 1623 First Folio at the Folger Shakespeare Library</p>
-  <button type="button" class="claim" data-topic="Shakespeare Authorship">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="Teapot Dome" id="t-teapot-dome">
+  <button type="button" class="claim" data-topic="Shakespeare Authorship" data-slug="shakespeare-authorship">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="Teapot Dome" data-slug="teapot-dome" id="t-teapot-dome">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/fall.webp" alt="Albert Fall in a long dark coat and wide brimmed hat walks with a cane down a path while people watch." loading="lazy" decoding="async"><figcaption>Interior Secretary Albert B. Fall, 1921<span>National Photo Company, Library of Congress</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Teapot Dome</h3><p class="ic-claim">President Harding&#x27;s Interior Secretary secretly handed Navy oil reserves to oil men in exchange for bribes.</p><p class="ic-start"><b>Start here</b> The 1923 and 1924 Senate hearings led by Thomas Walsh, the 1927 Supreme Court ruling in Mammoth Oil Co. v. United States</p>
-  <button type="button" class="claim" data-topic="Teapot Dome">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard has-img" data-era="a" data-name="Titanic Switch" id="t-titanic-switch">
+  <button type="button" class="claim" data-topic="Teapot Dome" data-slug="teapot-dome">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard has-img" data-era="a" data-name="Titanic Switch" data-slug="titanic-switch" id="t-titanic-switch">
   <figure class="ic-img"><img src="/storyhub/hh/case-file/titanic.webp" alt="A 1912 store window display of photographs of the Titanic, its captain, lifeboats and the wireless room, under the headline The Great Titanic Disaster." loading="lazy" decoding="async"><figcaption>A store window display, 1912<span>Library of Congress 96514444</span></figcaption></figure><div class="ic-body"><p class="ic-era">Before 1945</p><h3>Titanic Switch</h3><p class="ic-claim">The ship that sank on April 15, 1912 was really its damaged sister ship Olympic, swapped and sunk on purpose for the insurance money.</p><p class="ic-start"><b>Start here</b> Robin Gardiner&#x27;s 1998 book on the theory, the 1912 British and American inquiry transcripts</p>
-  <button type="button" class="claim" data-topic="Titanic Switch">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="c" data-name="Tupac Is Alive" id="t-tupac-is-alive">
+  <button type="button" class="claim" data-topic="Titanic Switch" data-slug="titanic-switch">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="c" data-name="Tupac Is Alive" data-slug="tupac-is-alive" id="t-tupac-is-alive">
   <div class="ic-body"><p class="ic-era">1990 to now</p><h3>Tupac Is Alive</h3><p class="ic-claim">Tupac Shakur, shot in Las Vegas on September 7, 1996, faked his death and is still alive.</p><p class="ic-start"><b>Start here</b> Las Vegas Metropolitan Police Department&#x27;s 2023 announcement on the case, Clark County coroner records</p>
-  <button type="button" class="claim" data-topic="Tupac Is Alive">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
-<article class="icard" data-era="b" data-name="Tuskegee Study" id="t-tuskegee-study">
+  <button type="button" class="claim" data-topic="Tupac Is Alive" data-slug="tupac-is-alive">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+<article class="icard" data-era="b" data-name="Tuskegee Study" data-slug="tuskegee-study" id="t-tuskegee-study">
   <div class="ic-body"><p class="ic-era">1945 to 1989</p><h3>Tuskegee Study</h3><p class="ic-claim">The U.S. Public Health Service watched hundreds of Black men with syphilis go untreated for 40 years to study the disease.</p><p class="ic-start"><b>Start here</b> Jean Heller&#x27;s July 25, 1972 Associated Press story, the 1973 final report of the Tuskegee Syphilis Study advisory panel</p>
-  <button type="button" class="claim" data-topic="Tuskegee Study">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
+  <button type="button" class="claim" data-topic="Tuskegee Study" data-slug="tuskegee-study">Claim this case</button></div><span class="hole" aria-hidden="true"></span></article>
     </div>
     <p class="empty" id="empty" hidden>No case matches that search.</p>
   </div>
@@ -430,8 +451,14 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
     <div class="page">
       <div class="page-head"><h3>Page 1</h3><span class="due">Due at the bell, Day 1</span></div>
       <label class="lab" for="topic">My case</label>
-      <p class="hint">Claim a card in the drawer, or type a topic Mr. Auch approved.</p>
-      <div class="topicline"><input type="text" id="topic" data-q="My case" data-req="1" autocomplete="off"><a href="#drawer">Drawer</a></div>
+      <p class="hint">Claim a card in the drawer. Your claim locks that case for the rest of your class.</p>
+      <div class="topicline"><input type="text" id="topic" data-q="My case" data-req="1" autocomplete="off" readonly><a href="#drawer">Drawer</a></div>
+      <p class="claimmsg" id="claimmsg" role="status" aria-live="polite"></p>
+      <div class="casebtns" id="casebtns" hidden><button type="button" id="release">Give this case back</button></div>
+      <details class="own" data-desk-skip>
+        <summary>Mr. Auch approved a topic that is not in the drawer</summary>
+        <div class="ownrow"><input type="text" id="owntopic" aria-label="Your approved topic" placeholder="Name of your approved topic" maxlength="60"><button type="button" id="ownclaim">Claim it</button></div>
+      </details>
       <label class="lab" for="believers">What believers say happened</label>
       <p class="hint">Tell the theory in two or three sentences, the way someone who believes it would tell it.</p>
       <textarea id="believers" rows="4" data-q="What believers say happened" data-req="1"></textarea>
@@ -771,13 +798,104 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
       filter();
     });
   });
-  all('.claim').forEach(function (b) {
-    b.addEventListener('click', function () {
-      setVal($('topic'), b.getAttribute('data-topic'));
-      sync();
-      $('topic').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  /* claims: one student per case in each class hour.
+     The Turn In app's team record holds the claim (working alone, choice = case),
+     so the lock is shared by every Chromebook signed in to the same class. */
+  var HUB = 'hh-case-file';
+  var NAMES = {};
+  cards.forEach(function (c) { NAMES[c.getAttribute('data-slug')] = c.getAttribute('data-name'); });
+  var claims = { mine: '', taken: [], busy: false, loaded: false };
+  function account() { return window.__deskSave && window.__deskSave.account && window.__deskSave.account(); }
+  function say(text, good) { var m = $('claimmsg'); m.textContent = text || ''; m.className = 'claimmsg' + (good ? ' good' : ''); }
+  function slugOf(text) { return String(text).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+  function api(op, extra) {
+    var acc = account();
+    if (!acc || !acc.endpoint) { var no = new Error('Enter your PIN at the top of the page first, then claim your case.'); no.code = 'signed_out'; return Promise.reject(no); }
+    var body = Object.assign({ action: 'team', op: op, token: acc.token, hub: HUB, course: acc.course, classPeriod: acc.classPeriod, device: acc.device }, extra || {});
+    var tries = 0;
+    function once() {
+      return fetch(acc.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body), redirect: 'follow', credentials: 'omit' })
+        .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+        .then(function (data) {
+          if (data && data.ok) return data;
+          var e = new Error(data && data.error || 'That did not go through. Press the button again.'); e.code = (data && data.code) || 'refused'; throw e;
+        })
+        .catch(function (e) {
+          if (!e.code && tries++ < 2) return new Promise(function (res) { setTimeout(res, 1200 * tries); }).then(once);
+          if (!e.code) { e.code = 'network'; e.message = 'The claim server did not answer. Check the WiFi and press the button again.'; }
+          throw e;
+        });
+    }
+    return once();
+  }
+  function apply(data) {
+    claims.loaded = true;
+    claims.taken = (data && data.taken) || [];
+    claims.mine = (data && data.team && data.team.choice) || '';
+    // The claim on the server outranks whatever text an older draft left in the box.
+    if (claims.mine && NAMES[claims.mine]) setVal($('topic'), NAMES[claims.mine]);
+    else if (/^own-/.test(claims.mine) && slugOf($('topic').value).slice(0, 40) !== claims.mine.slice(4)) {
+      setVal($('topic'), claims.mine.slice(4).split('-').map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(' '));
+    }
+    if (!claims.mine && $('topic').value.trim() && !$('claimmsg').textContent) say('Your case is not locked yet. Press Claim this case on its card so nobody else in your class takes it.');
+    paintClaims();
+  }
+  function paintClaims() {
+    cards.forEach(function (c) {
+      var s = c.getAttribute('data-slug'), b = c.querySelector('.claim');
+      var taken = claims.taken.indexOf(s) >= 0 && s !== claims.mine;
+      c.classList.toggle('taken', taken);
+      b.disabled = taken || claims.busy;
+      b.textContent = taken ? 'Claimed in your class' : s === claims.mine ? 'Your case' : 'Claim this case';
     });
+    $('casebtns').hidden = !claims.mine;
+    $('ownclaim').disabled = claims.busy;
+  }
+  function refresh() {
+    if (!account() || claims.busy) return Promise.resolve();
+    return api('status').then(apply).catch(function () {});
+  }
+  function take(slug, name, btn) {
+    if (claims.busy) return;
+    if (slug === claims.mine) { say(name + ' is already your case.', true); return; }
+    claims.busy = true; paintClaims();
+    if (btn) btn.setAttribute('aria-busy', 'true');
+    say('Claiming ' + name + '...', true);
+    var req = claims.mine ? api('choose', { choice: slug }) : api('create', { mode: 'solo', choice: slug });
+    req.then(function (data) {
+      claims.busy = false; apply(data);
+      setVal($('topic'), name); sync();
+      say(name + ' is yours. Nobody else in your class can claim it now.', true);
+      $('topic').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    }).catch(function (e) {
+      claims.busy = false; paintClaims();
+      if (e.code === 'taken') { say('Someone in your class just claimed ' + name + '. Pick another case.'); refresh(); }
+      else say(e.message);
+      if (btn) btn.closest('.icard') && btn.closest('.icard').scrollIntoView({ block: 'nearest' });
+    }).then(function () { if (btn) btn.removeAttribute('aria-busy'); });
+  }
+  all('.claim').forEach(function (b) {
+    b.addEventListener('click', function () { take(b.getAttribute('data-slug'), b.getAttribute('data-topic'), b); });
   });
+  $('ownclaim').addEventListener('click', function () {
+    var name = $('owntopic').value.trim().replace(/\s+/g, ' ');
+    if (name.length < 3) { say('Type the name of your approved topic first.'); return; }
+    var slug = slugOf(name).slice(0, 40);
+    if (NAMES[slug]) { take(slug, NAMES[slug], null); return; }
+    take('own-' + slug, name, null);
+  });
+  $('release').addEventListener('click', function () {
+    if (claims.busy || !claims.mine) return;
+    if (!window.confirm('Give ' + ($('topic').value || 'this case') + ' back so someone else can claim it?')) return;
+    claims.busy = true; paintClaims();
+    api('cancel').then(function (data) {
+      claims.busy = false; apply(data); setVal($('topic'), ''); sync();
+      say('Case given back. Claim a new one in the drawer.', true);
+    }).catch(function (e) { claims.busy = false; paintClaims(); say(e.message); });
+  });
+  window.addEventListener('desk-save:account', function () { refresh(); });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
+  setInterval(function () { if (!document.hidden) refresh(); }, 45000);
 
   /* evidence tags */
   all('.ev').forEach(function (row) {
@@ -847,6 +965,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
 
   function sync() {
     var t = $('topic').value.trim().toLowerCase();
+    var chipEl = $('mycase'); chipEl.textContent = t ? 'My case: ' + $('topic').value.trim() : ''; chipEl.classList.toggle('on', !!t);
     cards.forEach(function (c) { c.classList.toggle('mine', !!t && c.getAttribute('data-name').toLowerCase() === t); });
     all('.ev').forEach(function (r) { r._fromOut(); });
     syncPull(); syncStamp(); meter(); slides(); progress();
