@@ -19,6 +19,7 @@ export const classPeriods: Record<string, number> = {
   'ush9-who-gets-a-say': 2, // about 73 min, 3,733 words, 10 answers
   'ush9-double-security': 2, // about 73 min, 3,807 words, 10 answers
   'ush9-the-paper-wall': 2, // about 73 min, 4,972 words, 8 answers
+  'ush9-semester-review': 1, // about 45 min, 2,600 words, 6 answers
   'ush9-after-the-handshake': 2, // about 68 min, 4,166 words, 8 answers
   'ush9-hold-the-line': 2, // about 79 min, 5,283 words, 9 answers
   'ush9-the-map-moved': 2, // about 79 min, 4,699 words, 10 answers
