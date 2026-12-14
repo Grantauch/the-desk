@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Everything After, Part Two | U.S. History 9 | the desk</title>
+<meta name="description" content="Part Two of a StoryHub on September 11, 2001, and the response: the Patriot Act and surveillance, Michigan's border and Dearborn, Guantanamo and four Supreme Court cases, the case for war in Iraq, and a ledger of what the response cost.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;1,400&family=Red+Hat+Mono:wght@500;700&family=Sofia+Sans+Extra+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky1:#083a86;--sky2:#1c69c9;--sky3:#7fb8ee;--haze:#dfe6ec;--ash:#8b9199;--ash2:#5a606a;--char:#22262d;--night:#070b16;
+  --paper:#f7f6f1;--paper2:#eceae1;--rule:#cdcabd;--ink:#16191f;--soft:#434955;
+  --l1:#2a9a4b;--l2:#2867cc;--l3:#f2c010;--l4:#ee7f1a;--l5:#d2232b;--l3d:#6b5300;--l4d:#8a3f00;--l1d:#17662f;
+  --head:'Sofia Sans Extra Condensed','Arial Narrow',Arial,sans-serif;--serif:'Gelasio',Georgia,'Times New Roman',serif;--mono:'Red Hat Mono','Courier New',monospace;
+  --w:min(1120px,94vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* the page starts under a clear morning sky and ends at night */
+body{margin:0;color:var(--ink);font:400 1.16rem/1.62 var(--serif);-webkit-font-smoothing:antialiased;
+  background:linear-gradient(180deg,var(--ash2) 0,var(--ash) 18%,var(--ash2) 48%,var(--char) 74%,var(--night) 100%)}
+.hero2 .stage{align-items:center}
+.recap{margin-top:26px;background:rgba(14,17,24,.55);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:16px 18px}
+.recap h2{font:500 .78rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#e6e9ee;margin:0 0 8px}
+.recap p{margin:0 0 12px;font:400 1.02rem/1.5 var(--serif);color:#fff}
+.recap a{color:#fff;font:700 .82rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;text-underline-offset:3px}
+.herofig{margin:0;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.3);background:#0e1118;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.herofig img{display:block;width:100%;height:auto}
+.herofig figcaption{padding:8px 12px;font:500 .74rem/1.4 var(--mono);letter-spacing:.03em;color:#e6e9ee;background:rgba(10,12,18,.85)}
+.herofig figcaption b{color:#fff;margin-right:6px}
+@media (max-width:820px){.hero2 .stage{grid-template-columns:1fr}}
+main{position:relative;z-index:2}
+a{color:#0f4fa8}
+.skip{position:absolute;left:-999px;top:8px;background:var(--l3);color:#000;padding:8px 12px;z-index:50}.skip:focus{left:8px}
+.wrap{width:var(--w);margin:0 auto}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--l4);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+h1,h2,h3,h4{overflow-wrap:break-word}
+canvas.hic{display:block;max-width:100%}
+.hichome{min-width:0}
+.sky.live .skysheet .dot{fill:#f0f}
+.board.live svg{visibility:hidden}
+.law.live button.w[aria-pressed=true]{background:rgba(242,192,16,.28)}
+.lightfield.live{justify-content:flex-start}
+.file.live li.bulk span{padding-right:106px}
+.queue.live{min-height:330px;padding:14px calc(50% - 75px);flex-wrap:wrap-reverse;align-content:flex-start;gap:12px 10px;background:none}
+.queue.live i{width:22px;height:38px;border-radius:3px}
+.queue.live i::after{right:auto;left:3px;top:-8px;width:16px;height:9px}
+.queue.live .none{width:100%;text-align:center}
+
+/* five colors: the thread that runs through the page */
+.five{display:flex;height:6px;border-radius:3px;overflow:hidden}
+.five i{flex:1}.five i:nth-child(1){background:var(--l1)}.five i:nth-child(2){background:var(--l2)}.five i:nth-child(3){background:var(--l3)}.five i:nth-child(4){background:var(--l4)}.five i:nth-child(5){background:var(--l5)}
+
+/* ---------- hero */
+.hero{color:#fff;padding:18px 0 34px;position:relative}
+.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 .78rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#d7e8ff}
+.topline a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.stage{width:var(--w);margin:20px auto 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:34px;align-items:start}
+.kicker{font:500 .86rem/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#cfe4ff;margin:0 0 10px}
+h1{font:800 clamp(2.6rem,13vw,9.6rem)/.84 var(--head);letter-spacing:.005em;text-transform:uppercase;margin:0;text-shadow:0 2px 0 rgba(4,26,66,.35)}
+h1 span{display:inline-block}h1 .l2{color:#fff}
+.headline{margin-top:26px}
+.sub{font:italic 400 1.42rem/1.35 var(--serif);margin:0;color:#eaf3ff;max-width:22em}
+.clockbox{margin-top:26px;background:rgba(5,24,60,.62);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:16px 18px 14px}
+.clockbox label{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:500 .78rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#cfe4ff}
+.clockbox label b{font:700 2.5rem/1 var(--mono);letter-spacing:.02em;color:#fff}
+input[type=range]{width:100%;margin:10px 0 4px;accent-color:var(--l3);height:28px}
+.scale{display:flex;justify-content:space-between;font:500 .72rem/1 var(--mono);color:#bcd6f7}
+.clockbox output{display:block;margin-top:10px;font:400 1.02rem/1.45 var(--serif);color:#fff;min-height:4.4em}
+.sky{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.3);background:#06245a;box-shadow:0 18px 50px rgba(3,18,50,.45)}
+.skysheet{background:linear-gradient(180deg,#0a3a8a,#1557b3 55%,#2a73cf);padding:0}
+.skysheet svg{display:block;width:100%;height:auto}
+.skysheet .us{fill:rgba(255,255,255,.13);stroke:rgba(255,255,255,.75);stroke-width:1.1;stroke-linejoin:round}
+.skysheet .nb{fill:rgba(255,255,255,.045);stroke:rgba(255,255,255,.28);stroke-width:.7}
+.skysheet .dot{fill:#fff}
+.skysheet .trk{fill:none;stroke:#ffd23a;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:3 3;opacity:0}
+.skysheet .trk.on{opacity:1}
+.skysheet .site{opacity:0}.skysheet .site.on{opacity:1}
+.skysheet .site circle{fill:none;stroke:#ffd23a;stroke-width:1.6}
+.skysheet .site .c{fill:#ffd23a;stroke:none}
+.skysheet text{font:700 11px var(--mono);fill:#fff;paint-order:stroke;stroke:#0a3a8a;stroke-width:3px}
+.skysheet text.t{fill:#ffd23a}
+.skysheet text.mi{fill:#cfe4ff;font-weight:500}
+.skynote{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 12px;font:500 .74rem/1.35 var(--mono);letter-spacing:.04em;color:#d7e8ff;background:rgba(4,20,52,.7)}
+.skynote b{color:#fff}
+.events{width:var(--w);margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.events .lab{font:500 .78rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#d7e8ff;margin-right:4px}
+.key{font:700 .84rem/1 var(--mono);letter-spacing:.04em;padding:10px 12px;border-radius:6px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;min-height:40px}
+.key[aria-pressed=true]{background:var(--ink);color:#fff}
+.hero .key{border-color:rgba(255,255,255,.75);background:rgba(5,24,60,.55);color:#fff}
+.hero .key[aria-pressed=true]{background:var(--l3);border-color:var(--l3);color:#111}
+.hicnote{width:var(--w);margin:14px auto 0;font:400 .98rem/1.45 var(--serif);color:#eaf3ff}
+
+/* ---------- sheets */
+.opening,.seg{padding:26px 0}
+.seg{overflow-x:clip}
+.sheet{background:var(--paper);border-radius:6px;padding:34px clamp(16px,4vw,46px) 38px;position:relative;box-shadow:0 14px 40px rgba(10,20,40,.22)}
+.sheet::before{content:attr(data-sheet);position:absolute;top:10px;right:16px;font:500 .68rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#6b7078}
+.lede{font-size:1.3rem;line-height:1.55;margin:6px 0 0}
+.bigq{font:800 clamp(2rem,5.2vw,3.5rem)/.98 var(--head);text-transform:uppercase;margin:22px 0 10px;color:var(--sky1)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.meta span{font:500 .74rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--rule);border-radius:99px;padding:7px 11px;background:#fff}
+.lenses{margin-top:24px;border-top:2px solid var(--ink);padding-top:16px}
+.lenses h2{font:800 1.9rem/1 var(--head);text-transform:uppercase;margin:0 0 6px}
+.lenses p{margin:0 0 10px}
+.lenses dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0}
+.lenses dt{margin-bottom:6px}.lenses dd{margin:0;font-size:1.02rem;line-height:1.45}
+.chip{display:inline-block;font:700 .72rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:4px;color:#fff}
+.chip.home{background:var(--l2)}.chip.abroad{background:var(--l1d)}.chip.trade{background:var(--l4d)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:10px 0 0}
+.openfig{margin:22px 0 0}
+.seghead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-bottom:18px}
+.plate{background:var(--ink);color:#fff;border-radius:8px;padding:10px 12px 9px;min-width:86px;text-align:center}
+.plate span{display:block;font:500 .66rem/1 var(--mono);letter-spacing:.2em}
+.plate b{display:block;font:800 3.3rem/.9 var(--head);margin:3px 0 7px}
+.dateline{font:500 .76rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#5a606a}
+.seghead h2{font:800 clamp(2.5rem,6.6vw,4.3rem)/.9 var(--head);text-transform:uppercase;margin:4px 0 0;letter-spacing:.005em}
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px;align-items:start}
+.prose p{margin:0 0 1em}
+.prose strong{font-weight:600;background:linear-gradient(transparent 62%,rgba(242,192,16,.5) 62%)}
+.pull{font:italic 400 1.34rem/1.4 var(--serif);border-left:6px solid var(--l5);padding:4px 0 4px 16px;margin:18px 0}
+.pull cite{display:block;font:500 .74rem/1.4 var(--mono);letter-spacing:.05em;font-style:normal;margin-top:6px;color:#5a606a;text-transform:uppercase}
+figure{margin:0}
+.ph{margin:0 0 18px;background:#fff;border:1px solid var(--rule);padding:8px 8px 10px;border-radius:4px}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:2px;background:#ddd}
+.ph figcaption{font:400 .9rem/1.4 var(--serif);color:var(--soft);margin-top:8px}
+.ph figcaption b{display:block;font:700 .7rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:2px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:8px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.trio .ph img{aspect-ratio:3/2;object-fit:cover}
+.tall img{max-height:520px;object-fit:cover}
+.cols.mt{margin-top:26px}
+.tight{margin:12px 0 0}
+.trio.mt2{margin-top:20px}
+.termh{font:800 2.6rem/1 var(--head);text-transform:uppercase;margin:0 0 12px}
+.terms{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.terms li{border-top:1px solid var(--rule);padding-top:8px;font-size:1rem;line-height:1.45}
+.terms b{display:block;font:700 .8rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.terms a{text-decoration:underline;white-space:nowrap}
+.closing{max-width:46em}.closing p{margin:0 0 6px}
+
+/* ---------- instruments */
+.panel{margin:26px 0 0;border:2px solid var(--ink);border-radius:10px;background:#fff;padding:0 clamp(12px,3vw,24px) 20px;position:relative}
+.panel .bar{margin:0 calc(-1*clamp(12px,3vw,24px)) 14px;background:var(--ink);color:#fff;border-radius:7px 7px 0 0;padding:9px 16px;font:500 .74rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.panel .bar i{width:10px;height:10px;border-radius:50%;background:var(--l3);flex:none}.panel .bar i+i{background:var(--l5)}
+.panel h3{font:800 2.3rem/.95 var(--head);text-transform:uppercase;margin:0 0 6px}
+.how{margin:0 0 12px;font-size:1.04rem;line-height:1.5}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.btn{font:700 .9rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:13px 18px;border-radius:6px;border:0;background:var(--sky1);color:#fff;cursor:pointer;min-height:44px}
+.btn[disabled]{opacity:.45;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.readout{margin:12px 0 0;padding:12px 14px;background:var(--paper2);border-left:6px solid var(--sky2);font-size:1.04rem;line-height:1.5;min-height:3.2em}
+.readout b{font-weight:600}
+.srcnote{font:400 .84rem/1.4 var(--serif);color:#5a606a;margin:10px 0 0}
+
+/* the day, minute by minute */
+.day{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:18px;align-items:start}
+.dayfig{margin:0;background:#101319;border-radius:6px;overflow:hidden}
+.dayfig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.dayfig figcaption{color:#e9edf3;font:400 .9rem/1.4 var(--serif);padding:9px 12px 11px}
+.daytext .time{font:700 2.4rem/1 var(--mono);margin:0}
+.daytext .place{font:500 .76rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#5a606a;margin:6px 0 8px}
+.daytext p{margin:0 0 .7em}
+
+/* connect the dots */
+.board{position:relative;background:#e9e2d0;border:1px solid #b9ae93;border-radius:6px;padding:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.board svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.board svg line{stroke:var(--l5);stroke-width:2.5;stroke-linecap:round;opacity:.85}
+.clue{position:relative;background:#fffdf6;border:1px solid #c9c2ad;border-radius:3px;padding:12px 12px 12px;box-shadow:0 2px 0 rgba(0,0,0,.12);display:flex;flex-direction:column;gap:6px;z-index:1}
+.clue .when{font:700 .72rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--l5)}
+.clue h4{font:800 1.5rem/1 var(--head);text-transform:uppercase;margin:0}
+.clue p{margin:0;font-size:.95rem;line-height:1.42}
+.clue .who{font:700 .72rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;padding:5px 7px;border-radius:3px;align-self:flex-start}
+.clue button{margin-top:auto}
+.clue .held{display:none;font-size:.93rem;line-height:1.4;border-top:1px dashed #b9ae93;padding-top:7px}
+.clue.open .held{display:block}.clue.open{border-color:var(--ink)}
+
+/* sixty words */
+.law{background:#fffef9;border:1px solid var(--rule);border-radius:4px;padding:22px clamp(14px,3vw,30px);font-size:1.22rem;line-height:1.85}
+.law .cap{display:block;font:500 .72rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#5a606a;margin-bottom:8px}
+.law button.w{font:inherit;color:inherit;text-align:left;background:rgba(242,192,16,.28);border:0;border-bottom:3px solid var(--l3d);padding:1px 3px;margin:0;cursor:pointer;border-radius:2px;line-height:1.3}
+.law button.w[aria-pressed=true]{background:var(--l3);border-bottom-color:var(--ink)}
+.missing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.missing div{border:1.5px dashed var(--ash2);border-radius:6px;padding:10px 12px;font-size:.98rem;line-height:1.4}
+.missing b{display:block;font:700 .74rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.tally{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.tally div{flex:1 1 150px;background:var(--ink);color:#fff;border-radius:6px;padding:12px 14px}
+.tally b{display:block;font:700 1.9rem/1 var(--mono)}.tally span{display:block;font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#cfd6e2}
+
+/* Afghanistan: twenty years of troops */
+.chart{background:#14171d;border-radius:6px;padding:16px 12px 8px;color:#fff}
+.chart .unit{font:500 .68rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#cfd6e2;margin:0 0 24px}
+.bars{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;align-items:end;height:230px;border-bottom:2px solid #6b7078}
+.bars div{background:#8b9199;border-radius:2px 2px 0 0;position:relative;min-height:2px}
+.bars div.on{background:var(--l3)}
+.bars div span{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);font:700 .62rem/1 var(--mono);padding-bottom:3px;white-space:nowrap;color:#fff}
+.barlab{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;margin-top:5px}
+.barlab span{font:500 .6rem/1.1 var(--mono);text-align:center;color:#cfd6e2}
+
+/* the sign */
+.signwrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;align-items:start}
+.sign{background:#0c0e12;border-radius:10px;padding:14px;border:3px solid #2c3038}
+.sign .hd{font:700 .7rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#aeb6c4;text-align:center;margin-bottom:10px}
+.sign ol{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.sign li{border-radius:5px;padding:10px 12px;font:800 1.7rem/1 var(--head);letter-spacing:.04em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:baseline;gap:8px;opacity:.26;color:#fff}
+.sign li small{font:500 .62rem/1.2 var(--mono);letter-spacing:.06em;text-align:right}
+.sign li.on{opacity:1;box-shadow:0 0 0 3px #fff inset}
+.sign .s5{background:var(--l5)}.sign .s4{background:var(--l4);color:#111}.sign .s3{background:var(--l3);color:#111}.sign .s2{background:var(--l2)}.sign .s1{background:var(--l1)}
+.sign .scope{font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;text-align:center;margin-top:10px;min-height:2.6em}
+
+/* the checkpoint */
+.belt{background:#1b1f26;border-radius:8px;padding:14px}
+.tray{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;background:#aeb4bd;border-radius:8px;padding:10px;border:3px solid #7b828c}
+.item{background:#eef0f3;border-radius:6px;padding:8px 6px 8px;text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center;border:2px solid transparent}
+.item svg{width:54px;height:54px;display:block}
+.item b{font:700 .68rem/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.item em{font:normal 500 .66rem/1.25 var(--mono);padding:4px 5px;border-radius:3px;background:#fff;border:1px solid #9aa1ab;width:100%}
+.item.no{border-color:var(--l5)}.item.no em{background:var(--l5);color:#fff;border-color:var(--l5)}
+.item.out{border-color:var(--l4)}.item.out em{background:#ffe1c2;border-color:var(--l4)}
+.item.ok em{background:#d9f2e0;border-color:var(--l1)}
+.screener{color:#fff;font:500 .76rem/1.4 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin:10px 2px 0}
+
+/* the file */
+.file{background:#fbfaf5;border:1px solid var(--rule);border-radius:4px;padding:16px clamp(12px,3vw,24px);font:500 .95rem/1.5 var(--mono)}
+.file .hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:8px;letter-spacing:.06em;text-transform:uppercase;font-size:.74rem}
+.file ul{list-style:none;margin:0;padding:0}
+.file li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:12px;padding:9px 0;border-bottom:1px dashed var(--rule);align-items:center}
+.file li b{font-weight:700}
+.file li span{padding:3px 6px;border-radius:2px}
+.file li.shut span{background:#111;color:#111;user-select:none}
+.file li.order span{background:#ffe9a8}
+.file li.bulk span{background:#ffc9c4}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 0;font:500 .72rem/1.3 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.legend i{display:inline-block;width:22px;height:12px;vertical-align:-1px;margin-right:5px;border:1px solid #111}
+.legend .a{background:#111}.legend .b{background:#ffe9a8}.legend .c{background:#ffc9c4}
+
+/* the bridge */
+.bridge{background:#12161d;border-radius:8px;padding:14px;color:#fff}
+.bridge label{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font:500 .78rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.bridge label b{font:700 1.6rem/1 var(--mono);color:var(--l3)}
+.queue{display:flex;flex-wrap:wrap;gap:4px;min-height:84px;padding:12px 8px;margin-top:8px;border-radius:6px;background:linear-gradient(180deg,#2b313b,#3a414d);align-content:flex-start}
+.queue i{width:26px;height:14px;border-radius:2px;background:var(--l3);position:relative;display:block}
+.queue i::after{content:"";position:absolute;right:-5px;top:3px;width:6px;height:11px;background:#fff;border-radius:1px}
+.queue .none{font:500 .8rem/1.4 var(--mono);color:#cfd6e2}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.nums div{background:#232832;border-radius:6px;padding:10px 12px}
+.nums b{display:block;font:700 1.5rem/1.1 var(--mono);color:#fff}.nums span{font:500 .68rem/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:#cfd6e2}
+.letter{background:#fffef9;border:1px solid var(--rule);border-radius:4px;padding:18px clamp(14px,3vw,26px);margin-top:20px}
+.letter h3{font:800 2rem/1 var(--head);text-transform:uppercase;margin:0 0 8px}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.facts li{border-left:5px solid var(--l2);background:var(--paper2);padding:9px 12px;font-size:.98rem;line-height:1.42}
+.facts li b{font:700 1.3rem/1.1 var(--mono);display:block}
+
+/* four cases */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.case{border:2px solid var(--ink);border-radius:6px;padding:14px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.case .yr{font:700 .74rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#5a606a}
+.case h4{font:800 1.8rem/1 var(--head);text-transform:uppercase;margin:0}
+.case p{margin:0;font-size:1rem;line-height:1.45}
+.case .ans{display:none;border-top:2px solid var(--ink);padding-top:8px}
+.case.done .ans{display:block}
+.case .vote{font:700 1.25rem/1.1 var(--mono)}
+.case .mark{font:700 .74rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+
+/* roll call */
+.rollgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.rollgrid div{display:flex;justify-content:space-between;gap:8px;border:1px solid var(--rule);border-radius:4px;padding:7px 9px;font:500 .8rem/1.25 var(--mono);background:#fff}
+.rollgrid div b{font-weight:700}
+.rollgrid .y b{color:var(--l1d)}.rollgrid .n b{color:var(--l5)}
+.rollgrid .wait b{color:transparent}
+.rollgrid .sen{border-color:var(--ink);border-width:2px}
+
+/* the projector */
+.screen{background:#0d0f13;border-radius:8px;padding:clamp(10px,3vw,26px)}
+.slide{background:#f4f1e6;border-radius:3px;padding:clamp(14px,3.4vw,30px);min-height:250px;display:flex;flex-direction:column;gap:10px}
+.slide .tag{font:700 .76rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--l5);padding:6px 9px;border-radius:3px;align-self:flex-start}
+.slide.found .tag{background:var(--l1d)}
+.slide h4{font:800 clamp(1.9rem,4.6vw,2.9rem)/.98 var(--head);text-transform:uppercase;margin:0}
+.slide p{margin:0;font-size:1.08rem;line-height:1.5}
+.slide .by{font:500 .74rem/1.4 var(--mono);letter-spacing:.04em;color:#5a606a;margin-top:auto}
+
+/* the ledger */
+.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.entry{border:1px solid var(--rule);border-radius:6px;padding:12px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.entry h4{font:800 1.5rem/1 var(--head);text-transform:uppercase;margin:0}
+.entry p{margin:0;font-size:.97rem;line-height:1.42}
+.entry .keys{margin:auto 0 0}
+.entry .key{padding:8px 9px;font-size:.74rem;min-height:36px}
+.entry[data-v=keep]{border-left:8px solid var(--l1)}.entry[data-v=drop]{border-left:8px solid var(--l5)}.entry[data-v=unsure]{border-left:8px solid var(--l3)}
+
+/* 2,977 lights */
+.lights{background:#05070d;border-radius:8px;padding:clamp(12px,3vw,26px);margin-top:22px}
+.lightfield{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}
+.lightfield i{width:5px;height:5px;border-radius:50%;background:#ffe9b0;display:block}
+.lights p{color:#e9edf3;text-align:center;font:italic 400 1.1rem/1.45 var(--serif);margin:16px auto 0;max-width:34em}
+
+/* ---------- questions */
+.qbox{margin:28px 0 0;border-top:6px solid var(--ink);padding-top:14px}
+.qbox h4{font:700 .8rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px}
+.q label{display:block;font-weight:600;margin-bottom:8px;line-height:1.45}
+.q textarea{width:100%;font:400 1.05rem/1.5 var(--serif);padding:12px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);resize:vertical;min-height:150px}
+.end{color:#fff;text-align:center;padding:30px 0 10px}
+.end h2{font:800 clamp(2.6rem,7vw,4.6rem)/.92 var(--head);text-transform:uppercase;margin:0 0 8px}
+.end p{max-width:36em;margin:0 auto 12px;color:#e9edf3}
+footer.src{color:#d9dee7;padding:26px 0 120px;font-size:.92rem;line-height:1.5}
+footer.src h3{font:700 .8rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#fff;margin:18px 0 8px}
+footer.src ul{margin:0;padding-left:1.1em}footer.src li{margin-bottom:6px}
+footer.src a{color:#fff}
+
+/* ---------- who what when where */
+.cast{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(10,13,20,.96);color:#fff;border-top:3px solid var(--l3)}
+.castrow{width:var(--w);margin:0 auto;display:flex;gap:8px;align-items:center;padding:8px 0;flex-wrap:wrap}
+.castrow button{font:700 .78rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:10px 12px;border-radius:5px;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#fff;cursor:pointer;min-height:38px}
+.castrow button[aria-expanded=true]{background:var(--l3);border-color:var(--l3);color:#111}
+.castnow{font:500 .74rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#cfd6e2;margin-left:auto;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46%}
+.castpanel{width:var(--w);margin:0 auto;padding:12px 0 4px;font-size:1rem;line-height:1.45}
+.castpanel b{display:block;font:700 .72rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--l3);margin-bottom:3px}
+
+@media (max-width:900px){
+  .stage{grid-template-columns:minmax(0,1fr);gap:22px}
+  .cols,.day,.signwrap{grid-template-columns:minmax(0,1fr)}
+  .board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tray{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .rollgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  body{font-size:1.08rem}
+  .lenses dl,.pair,.trio,.missing,.cases,.ledger,.facts,.board,.terms{grid-template-columns:minmax(0,1fr)}
+  .seghead{grid-template-columns:minmax(0,1fr);gap:10px}
+  .plate{display:flex;align-items:center;gap:10px;text-align:left;min-width:0;padding:8px 12px}
+  .plate b{font-size:2.2rem;margin:0}.plate .five{flex:1}
+  .file li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .bars{height:180px;gap:3px}.barlab{gap:3px}.bars div span{font-size:0}.bars div span::after{content:attr(data-s);font-size:.56rem}.barlab span{font-size:.5rem}
+  .lightfield{gap:3px}.lightfield i{width:3px;height:3px}
+  .skysheet text{font-size:13px}
+  .nums{grid-template-columns:minmax(0,1fr)}
+  .castnow{display:none}
+  .law{font-size:1.1rem}
+}
+@media (max-width:400px){
+  .seghead h2{font-size:2.2rem}.panel h3{font-size:1.9rem}
+  .tray{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rollgrid{grid-template-columns:minmax(0,1fr)}
+  .key{padding:9px 9px;font-size:.76rem}
+  .clockbox label b{font-size:2rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#parts">Skip to the lesson</a>
+<main>
+<header class="hero hero2" id="top" data-title="Everything After, Part Two" data-who="President George W. Bush, Congress, the FBI and the National Security Agency, prisoners at Guantanamo Bay and the justices who heard their cases, Arab American and Muslim families in Michigan, and the troops sent to Iraq." data-what="What the United States did after September 11, 2001, and what each choice cost: surveillance at home, suspicion in Michigan, the prison at Guantanamo Bay, and a war in Iraq." data-when="October 26, 2001, to today" data-where="Washington, Detroit and Dearborn, Guantanamo Bay in Cuba, the Supreme Court, and Iraq.">
+ <div class="wrap topline"><span><a href="/storyhubs/">StoryHubs</a> · U.S. History 9 · Reagan to right now</span><span>Michigan 9.2.2 · September 11 and the response</span></div>
+ <div class="wrap headline">
+  <p class="kicker">Part Two · October 2001 to today</p>
+  <h1><span>Everything</span> <span class="l2">After</span><span class="sr">: Part Two</span></h1>
+ </div>
+ <div class="stage">
+  <div class="brief">
+   <p class="sub">What the United States did after the attacks, and what each choice cost.</p>
+   <div class="recap">
+    <h2>Where Part One left off</h2>
+    <p>On September 11, 2001, nineteen al-Qaeda hijackers killed 2,977 people. Three days later Congress passed sixty words that let the president use force against anyone behind the attacks. American bombs began falling on Afghanistan on October 7, and by 2003 the TSA screened every air traveler and 22 agencies had become the Department of Homeland Security.</p>
+    <a href="/hubs/ush9-everything-after.html">Open Part One</a>
+   </div>
+  </div>
+  <figure class="herofig"><img src="/storyhub/ush9/everything-after/assets/oval-address.webp" width="1100" height="733" alt="President Bush sits alone at the big desk in the Oval Office at night, facing a television camera. Cables and a white cloth cover the floor in front of the desk." fetchpriority="high"><figcaption><b>September 11, 2001, 8:30 p.m.</b>The president speaks to the nation from the Oval Office. George W. Bush Presidential Library, National Archives.</figcaption></figure>
+ </div>
+</header>
+
+<div id="parts"></div>
+<section class="opening" aria-labelledby="openH">
+ <div class="wrap sheet" data-sheet="Start here">
+  <h2 id="openH" class="sr">About this lesson</h2>
+  <p class="lede">Six weeks after the attacks, Congress passed a law that let the government see more of its own citizens' records. The first prisoners reached Guantanamo Bay in January 2002, and American troops crossed into Iraq in March 2003. Leaders defended each step as a way to keep September 11 from happening again. This part of the lesson follows what each step cost, and who paid for it.</p>
+  <p class="bigq">How much would you change about your country to make sure it never happened again?</p>
+  <div class="meta"><span>Michigan USHG 9.2.2</span><span>Part Two of two</span><span>Parts 7 to 11</span><span>6 instruments</span><span>5 written reports</span><span>About 55 minutes</span></div>
+  <figure class="ph openfig"><img src="/storyhub/ush9/everything-after/assets/wtc-aerial-2001.webp" width="1100" height="856" alt="Lower Manhattan seen from the air on a clear day. The two matching towers of the World Trade Center stand far above every other building on the skyline, with the Hudson River in front." fetchpriority="high"><figcaption><b>Before</b>Lower Manhattan and the twin towers of the World Trade Center, photographed from the air before the attacks. Carol M. Highsmith Archive, Library of Congress.</figcaption></figure>
+  <div class="lenses">
+   <h2>Three lenses to carry</h2>
+   <p>Michigan's standard asks you to analyze how the attacks and the response to terrorism changed American policy at home and abroad. Every part of this lesson is tagged with the lenses it shows best.</p>
+   <dl>
+    <div><dt><span class="chip home">At home</span></dt><dd>New laws, new agencies and new habits inside the United States.</dd></div>
+    <div><dt><span class="chip abroad">Abroad</span></dt><dd>Wars, allies and the way the rest of the world saw America.</dd></div>
+    <div><dt><span class="chip trade">The trade</span></dt><dd>Moments when more safety cost some freedom, privacy or fairness, and someone had to decide if the price was right.</dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="trade" data-who="Congress, Attorney General John Ashcroft, the FBI, the National Security Agency, a secret federal court, and every American with a phone." data-what="The USA PATRIOT Act and the surveillance programs that followed: what the government was allowed to collect, what it collected in secret, and how the country found out." data-when="October 26, 2001, to June 2, 2015" data-where="Washington, and the phone records of nearly every American.">
+ <div class="wrap sheet" data-sheet="Sheet 07 of 11 · Part Two">
+  <div class="seghead"><div class="plate" aria-hidden="true"><span>PART</span><b>07</b><div class="five"><i></i><i></i><i></i><i></i><i></i></div></div><div><span class="dateline">Washington · October 2001 to June 2015</span><h2>The trade</h2><ul class="chips" aria-label="Lenses"><li class="chip home">At home</li><li class="chip trade">The trade</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Six weeks after the attacks Congress passed a law more than 300 pages long. Its name was built to spell a slogan: Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism, or the <strong>USA PATRIOT Act</strong>. The House passed it 357 to 66. The Senate passed it 98 to 1. President Bush signed it on October 26, 2001.</p>
+    <p>Supporters said investigators had been chasing modern terrorists with rules written for rotary telephones. The law took down much of the wall between spies and police. It let one wiretap order follow a suspect from phone to phone. It let agents search a home and tell the owner later. One part, Section 215, let the FBI ask a secret court for an order to collect "any tangible things" connected to a terrorism investigation, such as store receipts, library records and phone company files.</p>
+    <p>Critics on both the left and the right said the law made it too easy to watch people who had done nothing wrong. Because the court and its orders were secret, they said, no one outside could tell if the powers were being abused.</p>
+    <p>Then it turned out the government was doing more than the law seemed to say. In 2005 reporters revealed that the National Security Agency had been listening to some international calls and emails of people inside the United States with no warrant at all. In June 2013 a contractor named Edward Snowden leaked documents showing that the agency was using Section 215 to collect records of nearly every phone call made in America. It did not record what people said. It recorded who called whom, when, and for how long.</p>
+    <p>In 2015 a federal appeals court ruled that the Patriot Act had never allowed that. Weeks later Congress passed the <strong>USA Freedom Act</strong>, which ended the bulk collection.</p>
+    <p>Michigan's sixteen House members split on the Patriot Act: eleven yes and four no, with one not voting. The four were Democrats David Bonior, John Conyers, John Dingell and Lynn Rivers.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/ashcroft-mueller.webp" width="1100" height="733" alt="Two men in dark suits stand close together talking in the White House Cabinet Room, with flags and a long table behind them." loading="lazy"><figcaption><b>September 12, 2001</b>Attorney General John Ashcroft and FBI Director Robert Mueller in the Cabinet Room. Within a week Ashcroft's Justice Department sent Congress the proposals that became the Patriot Act. George W. Bush Presidential Library, National Archives.</figcaption></figure>
+    <blockquote class="pull">"Those who would give up essential Liberty, to purchase a little temporary Safety, deserve neither Liberty nor Safety."<cite>Benjamin Franklin, 1755. Critics of the Patriot Act quoted this line often. Is it fair to the other side?</cite></blockquote>
+   </div>
+  </div>
+
+  <div class="panel" id="filePanel">
+   <div class="bar" aria-hidden="true"><i></i><i></i>What can the government see?</div>
+   <h3>Your file</h3>
+   <p class="how">Imagine one ordinary person's records. A black bar means investigators cannot see that line unless a judge signs a warrant naming that person. Pick a moment in time and watch the bars move.</p>
+   <div class="keys" id="fileKeys" role="group" aria-label="Moment in time">
+    <button type="button" class="key" data-e="0" aria-pressed="true">September 10, 2001</button>
+    <button type="button" class="key" data-e="1" aria-pressed="false">Patriot Act, 2001</button>
+    <button type="button" class="key" data-e="2" aria-pressed="false">Secret programs, 2001 to 2015</button>
+    <button type="button" class="key" data-e="3" aria-pressed="false">USA Freedom Act, 2015</button>
+   </div>
+   <div class="file" id="file">
+    <div class="hd"><span>Record of: one resident of Dearborn, Michigan</span><span id="fileEra">As of September 10, 2001</span></div>
+    <ul id="fileList">
+     <li data-f="0"><b>Who you call, and when</b><span>(313) 555-0142 called (734) 555-0167 · 9:14 p.m. · 6 min</span></li>
+     <li data-f="1"><b>What you say on the phone</b><span>"Can you pick me up after practice?"</span></li>
+     <li data-f="2"><b>Calls and emails overseas</b><span>Email to a cousin in Beirut · 11:02 p.m.</span></li>
+     <li data-f="3"><b>Library and store records</b><span>Borrowed: a book about flying · Bought: a one-way bus ticket</span></li>
+     <li data-f="4"><b>Who gets a copy of this file</b><span>FBI · CIA · local police</span></li>
+    </ul>
+   </div>
+   <div class="legend" aria-hidden="true"><span><i class="a"></i>Closed without a warrant naming you</span><span><i class="b"></i>Open on easier terms, usually by secret court order</span><span><i class="c"></i>Collected in bulk, or with no warrant</span></div>
+   <p class="readout" id="fileOut" aria-live="polite"></p>
+   <p class="srcnote">Sources: USA PATRIOT Act, Public Law 107-56, sections 203, 215 and 218; Congressional Research Service on Section 215 and the USA FREEDOM Act of 2015. The person and the records in the file are invented.</p>
+  </div>
+
+  <div class="qbox"><h4>Report 06 · The trade</h4>
+   <div class="q"><label for="q-trade-1">Look at the four moments in the file. Which change do you think made Americans safer, and which do you think went too far? The government kept its biggest program secret from the public for years. Does the secrecy change your answer? Explain.</label><textarea id="q-trade-1" rows="7" data-q="Look at the four moments in the file. Which change do you think made Americans safer, and which do you think went too far? The government kept its biggest program secret from the public for years. Does the secrecy change your answer? Explain."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="michigan" data-who="Truck drivers and autoworkers, customs inspectors, Arab American and Muslim families in Dearborn, young men interviewed by the FBI, federal prosecutors and a federal judge in Detroit, and the passengers of Northwest Flight 253." data-what="How September 11 reached Michigan: a border that nearly closed, a community treated with suspicion, a terrorism trial that fell apart, and an attack stopped over Detroit." data-when="September 11, 2001, to February 2012" data-where="The Ambassador Bridge in Detroit, the Blue Water Bridge in Port Huron, Dearborn, the federal courthouse in Detroit, and Detroit Metropolitan Airport.">
+ <div class="wrap sheet" data-sheet="Sheet 08 of 11 · Michigan">
+  <div class="seghead"><div class="plate" aria-hidden="true"><span>PART</span><b>08</b><div class="five"><i></i><i></i><i></i><i></i><i></i></div></div><div><span class="dateline">Detroit, Dearborn and Port Huron · 2001 to 2012</span><h2>The bridge and the letter</h2><ul class="chips" aria-label="Lenses"><li class="chip home">At home</li><li class="chip trade">The trade</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>None of the planes came near Michigan. The response arrived here within hours anyway, in two places: at the bridge, and in Dearborn.</p>
+    <p>The <strong>Ambassador Bridge</strong> between Detroit and Windsor, Ontario, was the busiest border crossing in North America. In 2001 it carried more than a quarter of all the trade between the United States and Canada. Much of that was auto parts headed to factories that kept only a few hours of parts on hand, a system called <strong>just-in-time</strong> delivery. On September 11 customs inspectors went on their highest alert and began searching every vehicle. Within days trucks were waiting as long as 36 hours to cross.</p>
+    <p>Engines and seats stopped showing up. General Motors plants in Flint and Pontiac ran short of parts. So did Ford plants in Wayne, Dearborn and Wixom. Ford said it built more than 16,000 fewer vehicles in the first week alone. No bomb had touched Michigan, and its biggest industry was stalling at a toll booth. Detroit and Windsor kept that single truck bridge until July 2026, when a second span, the Gordie Howe International Bridge, opened nearby.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/ambassador-1943.webp" width="1024" height="821" alt="Black and white photograph of a long flat ferry carrying railroad cars across a wide gray river. Behind it a suspension bridge with a tall steel tower stretches toward the far shore." loading="lazy"><figcaption><b>Detroit, 1943</b>The Ambassador Bridge, with a railroad ferry crossing the Detroit River below it. The bridge opened in 1929. For most of a century it was the main truck route between Michigan and Ontario. Arthur Siegel, Office of War Information, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="panel" id="bridgePanel">
+   <div class="bar" aria-hidden="true"><i></i><i></i>A model · round numbers, not bridge records</div>
+   <h3>The line at the bridge</h3>
+   <p class="how">Suppose 300 trucks reach the bridge every hour, and ten inspectors each check one truck at a time. Before September 11, a check takes about two minutes. Slide to give each truck a longer look, and see what twelve hours does. Each truck in the picture stands for 100.</p>
+   <div class="bridge" id="bridge">
+    <label for="mins"><span>Minutes spent on each truck</span><b id="minsBig">2</b></label>
+    <input type="range" id="mins" min="2" max="8" step="1" value="2" data-desk-skip aria-describedby="bridgeOut">
+    <div class="queue" id="queue" role="img" aria-label="No trucks waiting."></div>
+    <div class="nums">
+     <div><b id="nCap">300</b><span>Trucks cleared each hour</span></div>
+     <div><b id="nLine">0</b><span>Trucks in line after 12 hours</span></div>
+     <div><b id="nWait">0 hours</b><span>Wait for the last truck in line</span></div>
+    </div>
+   </div>
+   <p class="readout" id="bridgeOut" aria-live="polite">Two minutes each. The inspectors clear trucks exactly as fast as they arrive, and there is no line.</p>
+   <p class="srcnote">The trade share is from the Federal Highway Administration, 2002. The 36-hour waits and plant shortages were reported by the auto trade paper Ward's on October 1, 2001. The model is a simplification made for this lesson.</p>
+  </div>
+
+  <div class="cols mt">
+   <div class="prose">
+    <p>The second place was <strong>Dearborn</strong>, home to one of the largest Arab American communities in the country. Families there had lost what every American lost that morning. Many now found that their neighbors and their government were looking at them as suspects too.</p>
+    <p>Across the country the FBI counted 481 hate crimes against Muslims in 2001. The year before it had counted 28. Six days after the attacks President Bush went to a mosque in Washington and said that people who threatened Muslim Americans "represent the worst of humankind."</p>
+    <p>That November the Justice Department announced that it wanted to interview thousands of young men who had recently come to the United States on visas from countries where al-Qaeda was active. More of them lived in eastern Michigan than anywhere else. The federal prosecutor's office in Detroit handled it differently from most of the country. Instead of sending agents to knock on doors, it mailed each man a letter asking him to call and set up a time.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/blue-water-bridge.webp" width="1024" height="768" alt="Two long arched bridges side by side cross a wide green river under a cloudy sky." loading="lazy"><figcaption><b>Port Huron, 2019</b>The Blue Water Bridge, Michigan's other big truck crossing to Ontario. Carol M. Highsmith Archive, Library of Congress.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="letter" id="letter">
+   <h3>The letter from the prosecutor</h3>
+   <p>The letters said the men were not suspected of any crime and that talking to the government was voluntary. Congress's own investigators at the General Accounting Office later checked how the whole project turned out.</p>
+   <ul class="facts">
+    <li><b>About 4,800</b>names on the first list, nationwide</li>
+    <li><b>3,216</b>men interviewed by March 2003</li>
+    <li><b>Fewer than 20</b>arrests, most for visa problems</li>
+    <li><b>0</b>arrests connected to terrorism</li>
+   </ul>
+   <p class="tight">The investigators also reported something the numbers do not show. Many of the men said they had not felt free to say no.</p>
+  </div>
+
+  <div class="cols mt">
+   <div class="prose">
+    <p>Detroit also held the first big terrorism trial after September 11. Days after the attacks, agents raided an apartment in the city and arrested men the government called a "sleeper cell." In June 2003 a jury convicted two of them of conspiring to support terrorism. A year later the Justice Department went back to the judge and asked him to throw those convictions out, because its own prosecutors had kept back evidence that would have helped the defense. Judge Gerald Rosen did.</p>
+    <p>And on Christmas Day 2009, Michigan was nearly the scene of the next attack. As Northwest Flight 253 from Amsterdam came down toward Detroit Metropolitan Airport with about 290 people aboard, a passenger tried to set off a bomb sewn into his underwear. It caught fire and did not explode. Passengers and flight attendants tackled him and put out the flames. He pleaded guilty in federal court in Detroit and was sentenced to life in prison in 2012.</p>
+   </div>
+   <div>
+    <figure class="ph tall"><img src="/storyhub/ush9/everything-after/assets/imam-cathedral.webp" width="733" height="1100" alt="Seen from above inside a stone cathedral, a man in a white cap speaks from a carved pulpit beside a large arrangement of white flowers. Rows of people, many in military uniform, fill the pews." loading="lazy"><figcaption><b>September 14, 2001</b>Imam Muzammil Siddiqi of the Islamic Society of North America speaks at the national service of prayer and remembrance. George W. Bush Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="qbox"><h4>Report 07 · Michigan</h4>
+   <div class="q"><label for="q-michigan-1">The attacks happened in New York, Virginia and Pennsylvania. Explain two ways they changed life in Michigan. Then look at the Detroit interviews and the "sleeper cell" trial. What do they show about the trade between safety and fairness?</label><textarea id="q-michigan-1" rows="7" data-q="The attacks happened in New York, Virginia and Pennsylvania. Explain two ways they changed life in Michigan. Then look at the Detroit interviews and the &quot;sleeper cell&quot; trial. What do they show about the trade between safety and fairness?"></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="blankcheck" data-who="Prisoners captured in the war on terror, their lawyers, Presidents Bush and Obama, Congress, and the nine justices of the Supreme Court." data-what="The prison at Guantanamo Bay, the CIA's secret interrogations, and four Supreme Court cases that tested whether a president's power in wartime has limits." data-when="January 11, 2002, to today. The four cases were decided between 2004 and 2008." data-where="The United States Navy base at Guantanamo Bay, Cuba, and the Supreme Court in Washington.">
+ <div class="wrap sheet" data-sheet="Sheet 09 of 11 · Part Two">
+  <div class="seghead"><div class="plate" aria-hidden="true"><span>PART</span><b>09</b><div class="five"><i></i><i></i><i></i><i></i><i></i></div></div><div><span class="dateline">Guantanamo Bay and the Supreme Court · 2002 to 2008</span><h2>No blank check</h2><ul class="chips" aria-label="Lenses"><li class="chip abroad">Abroad</li><li class="chip trade">The trade</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Wars produce prisoners. In earlier wars, captured soldiers were held under the Geneva Conventions, the treaties that set rules for prisoners of war, and sent home when the fighting stopped. The men captured in Afghanistan wore no uniforms and fought for no country, and this war had no end in sight. The Bush administration called them "enemy combatants" and said that neither the Geneva Conventions nor American courts applied to them.</p>
+    <p>It held them at an American Navy base at <strong>Guantanamo Bay</strong>, on the island of Cuba. The United States has rented the land since 1903 but does not own it. Government lawyers reasoned that because the base was not American soil, American judges would have no say there. The first twenty prisoners arrived on January 11, 2002. About 780 men and boys were held there over the years. Most were never charged with a crime.</p>
+    <p>The CIA held a smaller number of prisoners in secret prisons in other countries. It questioned some of them with methods that included waterboarding, which makes a person feel that he is drowning. A Senate committee that studied the CIA's own records concluded in 2014 that the methods were brutal and had not produced the lifesaving information the agency claimed. President Obama banned them in his first week in office and ordered Guantanamo closed within a year. Congress blocked him from moving the prisoners, and the prison stayed open. In January 2026 fifteen men were still held there.</p>
+    <p>The prisoners' lawyers went to court with one of the oldest rights in English and American law. <strong>Habeas corpus</strong> is the right to make the government explain to a judge why it is holding you. Four times in four years the Supreme Court had to decide whether a president at war must answer.</p>
+   </div>
+   <div>
+    <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/gitmo-meeting-2009.webp" width="1024" height="682" alt="Officials in suits and a military officer in uniform stand around a conference table in a windowless room, opening folders and talking before a meeting begins." loading="lazy"><figcaption><b>April 24, 2009</b>Officials gather in the White House Situation Room for a meeting on the orders to close Guantanamo. The prison outlasted that presidency and every one since. Barack Obama Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="panel" id="courtPanel">
+   <div class="bar" aria-hidden="true"><i></i><i></i>The Supreme Court · 2004 to 2008</div>
+   <h3>Four cases</h3>
+   <p class="how">Each card is a question the Supreme Court had to answer. Predict who won, then see the ruling.</p>
+   <div class="cases" id="cases">
+    <div class="case" data-k="0"><span class="yr">2004 · Rasul v. Bush</span><h4>Can a judge hear him?</h4><p>Men held at Guantanamo ask a federal court to review why they are locked up. The government says the base is in Cuba, outside the reach of any American court.</p><div class="keys" role="group" aria-label="Your prediction"><button type="button" class="key" data-p="gov">The president wins</button><button type="button" class="key" data-p="det">The prisoners win</button></div><div class="ans"><p class="vote">6 to 3 for the prisoners</p><p>American courts can hear cases from Guantanamo. The United States controls the base completely, so its judges have a say there.</p><p class="mark"></p></div></div>
+    <div class="case" data-k="1"><span class="yr">2004 · Hamdi v. Rumsfeld</span><h4>What about a citizen?</h4><p>Yaser Hamdi, born in Louisiana, is captured in Afghanistan. The government holds him in a Navy jail in the United States with no charges, no lawyer and no hearing.</p><div class="keys" role="group" aria-label="Your prediction"><button type="button" class="key" data-p="gov">The president wins</button><button type="button" class="key" data-p="det">The prisoner wins</button></div><div class="ans"><p class="vote">The Court sides with Hamdi</p><p>The sixty words do let a president hold enemy fighters. But a citizen must get a fair chance to argue his side in front of a neutral judge. Justice Sandra Day O'Connor wrote that "a state of war is not a blank check for the President."</p><p class="mark"></p></div></div>
+    <div class="case" data-k="2"><span class="yr">2006 · Hamdan v. Rumsfeld</span><h4>Whose courts?</h4><p>Salim Hamdan was Osama bin Laden's driver. The president orders him tried by a special military court that the president created himself, with its own rules.</p><div class="keys" role="group" aria-label="Your prediction"><button type="button" class="key" data-p="gov">The president wins</button><button type="button" class="key" data-p="det">The prisoner wins</button></div><div class="ans"><p class="vote">5 to 3 for the prisoner</p><p>A president cannot invent a court system on his own. These military courts had not been approved by Congress, and they broke American military law and the Geneva Conventions.</p><p class="mark"></p></div></div>
+    <div class="case" data-k="3"><span class="yr">2008 · Boumediene v. Bush</span><h4>Can Congress shut the door?</h4><p>After losing, the president asks Congress for help. Congress passes a law saying that no court may hear habeas corpus cases from Guantanamo.</p><div class="keys" role="group" aria-label="Your prediction"><button type="button" class="key" data-p="gov">The government wins</button><button type="button" class="key" data-p="det">The prisoners win</button></div><div class="ans"><p class="vote">5 to 4 for the prisoners</p><p>Habeas corpus is written into the Constitution, and it reaches Guantanamo. Not even Congress and the president acting together can switch it off there.</p><p class="mark"></p></div></div>
+   </div>
+   <p class="readout" id="courtOut" aria-live="polite">Make a prediction on each card.</p>
+   <p class="srcnote">Sources: opinions of the Supreme Court in the four cases, as summarized by the National Constitution Center.</p>
+  </div>
+
+  <div class="qbox"><h4>Report 08 · No blank check</h4>
+   <div class="q"><label for="q-blankcheck-1">Explain habeas corpus in your own words. The Supreme Court ruled against the government four times in a row. Why does it matter that a court can say no to a president during a war? Should people captured overseas who are not American citizens have this right? Defend your answer.</label><textarea id="q-blankcheck-1" rows="7" data-q="Explain habeas corpus in your own words. The Supreme Court ruled against the government four times in a row. Why does it matter that a court can say no to a president during a war? Should people captured overseas who are not American citizens have this right? Defend your answer."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="iraq" data-who="President George W. Bush, Secretary of State Colin Powell, Iraqi dictator Saddam Hussein, Congress, Michigan's sixteen representatives and two senators, the United Nations Security Council, and weapons inspector Charles Duelfer." data-what="The decision to invade Iraq, the evidence the government gave for it, and what inspectors found afterward." data-when="October 2002 to December 2011" data-where="Washington, the United Nations in New York, and Iraq.">
+ <div class="wrap sheet" data-sheet="Sheet 10 of 11 · Part Two">
+  <div class="seghead"><div class="plate" aria-hidden="true"><span>PART</span><b>10</b><div class="five"><i></i><i></i><i></i><i></i><i></i></div></div><div><span class="dateline">Washington, New York and Baghdad · 2002 to 2011</span><h2>The case for war</h2><ul class="chips" aria-label="Lenses"><li class="chip abroad">Abroad</li></ul></div></div>
+  <div class="cols">
+   <div class="prose">
+    <p>Iraq had nothing to do with September 11. Its dictator, Saddam Hussein, was no friend of al-Qaeda, and the 9/11 Commission later found no working partnership between them. But September 11 changed how American leaders weighed danger. If nineteen men with knives could kill three thousand people, what could a hostile government do with chemical, biological or nuclear weapons? These are called <strong>weapons of mass destruction</strong>, or WMD.</p>
+    <p>Saddam had built such weapons before and used them. After the Gulf War of 1991, United Nations inspectors spent years destroying them, until they left the country in 1998. By 2002 American intelligence agencies believed he had built the weapons back up. President Bush announced a new rule for a new kind of danger. The United States would not wait to be hit first. It would strike a threat before the threat was ready. This is called <strong>preemptive war</strong>.</p>
+    <p>In October 2002 Congress voted to allow force against Iraq, 296 to 133 in the House and 77 to 23 in the Senate. In November the UN Security Council voted 15 to 0 to send inspectors back with a final warning. On February 5, 2003, Secretary of State Colin Powell laid out the American evidence at the United Nations.</p>
+    <p>This time, unlike 1991, the Security Council would not approve an invasion. France, Germany and Russia said the inspectors needed more time. Millions of people marched against the war in cities around the world. The unity of September 2001 was gone.</p>
+    <p>The United States went ahead with Britain and a smaller group of allies. The invasion began on March 19, 2003. Baghdad fell in three weeks. On May 1 the president stood on an aircraft carrier under a banner that read "Mission Accomplished" and announced that major combat was over.</p>
+    <p>It was not. No stockpiles were ever found. Iraq slid into years of bombings and fighting between its own religious groups. American troops stayed until December 2011. Nearly 4,500 Americans and more than 100,000 Iraqis died. Out of the wreckage grew a new terrorist army, the Islamic State, and American forces went back in 2014 to fight it. Powell later called his speech a "blot" on his record.</p>
+   </div>
+   <div>
+    <figure class="ph map"><img src="/storyhub/ush9/everything-after/assets/iraq-map-2003.webp" width="1400" height="1590" alt="Map of Iraq, bordered by Turkey to the north, Iran to the east, Kuwait and the Persian Gulf to the southeast, Saudi Arabia to the south, and Jordan and Syria to the west. Baghdad sits in the center on the Tigris River." loading="lazy"><figcaption><b>Iraq, 2003</b>American and British forces invaded from Kuwait, in the southeast, and reached Baghdad in three weeks. Central Intelligence Agency map, Library of Congress.</figcaption></figure>
+    <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/powell-un-watch.webp" width="1000" height="667" alt="In a small White House dining room, President Bush and three advisers sit at a round table and watch a small television in the corner." loading="lazy"><figcaption><b>February 5, 2003</b>The president, Condoleezza Rice, Donald Rumsfeld and Ari Fleischer watch Colin Powell's speech to the United Nations on television. George W. Bush Presidential Library, National Archives.</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="panel" id="rollPanel">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Roll call · October 10 and 11, 2002</div>
+   <h3>How did Michigan vote?</h3>
+   <p class="how">Make a prediction first. In 2002 Michigan had sixteen members of the House, nine Democrats and seven Republicans, and two senators, both Democrats. The country was thirteen months past September 11. How do you think Michigan's eighteen voted on the Iraq War?</p>
+   <div class="keys" id="rollGuess" role="group" aria-label="Your prediction for Michigan">
+    <button type="button" class="key" data-g="yes" aria-pressed="false">Most voted yes</button>
+    <button type="button" class="key" data-g="split" aria-pressed="false">Close to even</button>
+    <button type="button" class="key" data-g="no" aria-pressed="false">Most voted no</button>
+   </div>
+   <div class="btnrow"><button type="button" class="btn" id="rollCall">Call the roll</button></div>
+   <div class="rollgrid" id="rollGrid" aria-label="Michigan's members of Congress"></div>
+   <p class="readout" id="rollOut" aria-live="polite">Pick a prediction, then call the roll.</p>
+   <p class="srcnote">Sources: House roll call 455 and Senate roll call 237, 107th Congress, on House Joint Resolution 114.</p>
+  </div>
+
+  <div class="panel" id="projPanel">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Before the war · after the war</div>
+   <h3>The claim and the finding</h3>
+   <p class="how">Each slide is something American leaders told the world before the invasion. Pick a claim. Then switch to what investigators reported once they could search the whole country.</p>
+   <div class="keys" id="projKeys" role="group" aria-label="Claim">
+    <button type="button" class="key" data-s="0" aria-pressed="true">Nuclear</button>
+    <button type="button" class="key" data-s="1" aria-pressed="false">Germ labs</button>
+    <button type="button" class="key" data-s="2" aria-pressed="false">Chemical</button>
+    <button type="button" class="key" data-s="3" aria-pressed="false">Al-Qaeda</button>
+   </div>
+   <div class="screen" id="screen">
+    <div class="slide" id="slide" aria-live="polite">
+     <span class="tag" id="slTag">The claim · 2003</span>
+     <h4 id="slHead"></h4>
+     <p id="slText"></p>
+     <span class="by" id="slBy"></span>
+    </div>
+   </div>
+   <div class="btnrow"><button type="button" class="btn" id="projFlip" aria-pressed="false">Show what investigators found</button></div>
+   <p class="readout" id="projOut" aria-live="polite">Four claims. Start with any one.</p>
+   <p class="srcnote">Sources: Secretary Powell's remarks to the UN Security Council, February 5, 2003; the report of the Iraq Survey Group led by Charles Duelfer, September 30, 2004; the 9/11 Commission Report, 2004.</p>
+  </div>
+
+  <div class="pair">
+   <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/lincoln.webp" width="1000" height="667" alt="Seen from behind a large crowd of sailors in colored deck uniforms on an aircraft carrier at sunset, a speaker stands at a podium on a red, white and blue platform." loading="lazy"><figcaption><b>May 1, 2003</b>President Bush speaks on the flight deck of the USS Abraham Lincoln and says that major combat in Iraq has ended. George W. Bush Presidential Library, National Archives.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/baghdad-2008.webp" width="1000" height="667" alt="President Bush speaks at a wooden podium in a marble palace hall. A giant American flag hangs from the ceiling behind rows of soldiers in camouflage uniforms." loading="lazy"><figcaption><b>December 14, 2008</b>Five and a half years later, the president speaks to American troops still in Baghdad, in one of Saddam Hussein's old palaces. George W. Bush Presidential Library, National Archives.</figcaption></figure>
+  </div>
+
+  <div class="qbox"><h4>Report 09 · The case for war</h4>
+   <div class="q"><label for="q-iraq-1">Compare two of the claims with what investigators found. Leaders must decide before all the facts are in. Does that excuse the decision to invade Iraq? In your answer, explain how the Iraq War changed America's standing with the United Nations and its allies compared with September 2001.</label><textarea id="q-iraq-1" rows="7" data-q="Compare two of the claims with what investigators found. Leaders must decide before all the facts are in. Does that excuse the decision to invade Iraq? In your answer, explain how the Iraq War changed America's standing with the United Nations and its allies compared with September 2001."></textarea></div>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="ledger" data-who="Everyone who made these decisions, everyone who paid for them, and you." data-what="Weighing the response: what it bought, what it cost, and what is still in place." data-when="2001 to today" data-where="The United States, and three memorials in New York, Virginia and Pennsylvania.">
+ <div class="wrap sheet" data-sheet="Sheet 11 of 11 · Part Two">
+  <div class="seghead"><div class="plate" aria-hidden="true"><span>PART</span><b>11</b><div class="five"><i></i><i></i><i></i><i></i><i></i></div></div><div><span class="dateline">The United States · 2001 to now</span><h2>The ledger</h2><ul class="chips" aria-label="Lenses"><li class="chip home">At home</li><li class="chip abroad">Abroad</li><li class="chip trade">The trade</li></ul></div></div>
+  <div class="prose">
+   <p>Since September 11, 2001, no foreign terrorist group has pulled off another attack of that size inside the United States. The people who built the response point to that fact, and it is a real one. The people who question the response point to the bill, and that is real too. A ledger is a book with two columns, what you gained and what you paid. Fill in yours.</p>
+  </div>
+
+  <div class="panel" id="ledgerPanel">
+   <div class="bar" aria-hidden="true"><i></i><i></i>Eight decisions · your judgment</div>
+   <h3>Was it worth it?</h3>
+   <p class="how">There is no answer key for this one. Read each decision and mark it. You will use your marks in the last report.</p>
+   <div class="ledger" id="ledgerGrid"></div>
+   <p class="readout" id="ledgerOut" aria-live="polite">Eight decisions to weigh. You have marked none of them yet.</p>
+  </div>
+
+  <div class="qbox"><h4>Report 10 · Your analysis</h4>
+   <div class="q"><label for="q-ledger-1">Michigan's standard asks you to analyze how the attacks of September 11 and the response to terrorism changed American policy at home and abroad. Write that analysis. Name the two changes you think mattered most, one at home and one abroad. For each, say whether it left the country better or worse off, and back it up with evidence from at least three parts of Everything After, in Part One or Part Two.</label><textarea id="q-ledger-1" rows="10" data-q="Michigan's standard asks you to analyze how the attacks of September 11 and the response to terrorism changed American policy at home and abroad. Write that analysis. Name the two changes you think mattered most, one at home and one abroad. For each, say whether it left the country better or worse off, and back it up with evidence from at least three parts of Everything After, in Part One or Part Two."></textarea></div>
+  </div>
+
+  <div class="lights" id="lights">
+   <div class="lightfield" id="lightField" role="img" aria-label="A field of 2,977 small points of light, one for each person killed on September 11, 2001."></div>
+   <p>2,977 lights. Each one is a person who went to work, boarded a plane or answered an alarm on a Tuesday morning.</p>
+  </div>
+  <div class="trio mt2">
+   <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/flight93-names.webp" width="1024" height="768" alt="A long wall of tall white marble panels, each carved with one name, with small American flags and flowers set along its base." loading="lazy"><figcaption><b>Shanksville, Pennsylvania</b>The Wall of Names at the Flight 93 National Memorial: forty panels for forty passengers and crew. Carol M. Highsmith Archive, Library of Congress.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/pentagon-memorial.webp" width="1100" height="729" alt="Rows of curved metal benches rise out of a gravel plaza, each one lit from below and set over a small pool of water." loading="lazy"><figcaption><b>Arlington, Virginia</b>The Pentagon Memorial: 184 benches, one for each person killed there, arranged by the year they were born. Carol M. Highsmith Archive, Library of Congress.</figcaption></figure>
+   <figure class="ph"><img src="/storyhub/ush9/everything-after/assets/obama-flight93.webp" width="1100" height="733" alt="Two people seen from behind stand side by side in a wide field of grass and wildflowers at the edge of a dark woods, near a large boulder with flowers on it." loading="lazy"><figcaption><b>September 11, 2011</b>President Obama and Michelle Obama stand in the field where Flight 93 came down, ten years later. Barack Obama Presidential Library, National Archives.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="seg" id="terms" data-who="Everyone you met in this lesson." data-what="Key terms, each tied to the part where it appears." data-when="2001 to today" data-where="Washington, Michigan, Afghanistan, Iraq and Guantanamo Bay.">
+ <div class="wrap sheet" data-sheet="Words to know">
+  <h2 class="termh">Words to know</h2>
+  <ul class="terms">
+   <li><b>USA PATRIOT Act</b>The 2001 law that widened the government's power to watch, search and share information in terrorism cases. <a href="#trade">Part 07</a></li>
+   <li><b>Surveillance</b>Watching or recording what people do, say or send. <a href="#trade">Part 07</a></li>
+   <li><b>Just-in-time</b>A way of running a factory with only a few hours of parts on hand, so that any delay stops the line. <a href="#michigan">Part 08</a></li>
+   <li><b>Habeas corpus</b>The right to make the government explain to a judge why it is holding you. <a href="#blankcheck">Part 09</a></li>
+   <li><b>Enemy combatant</b>The label the government gave to prisoners it said were not covered by the rules for prisoners of war. <a href="#blankcheck">Part 09</a></li>
+   <li><b>Weapons of mass destruction</b>Chemical, biological or nuclear weapons that can kill huge numbers of people at once. <a href="#iraq">Part 10</a></li>
+   <li><b>Preemptive war</b>Attacking a threat before it attacks you. <a href="#iraq">Part 10</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="seg last" id="close" data-who="You." data-what="Turning in your five reports for Part Two." data-when="Now" data-where="Your desk.">
+ <div class="wrap sheet" data-sheet="Turn in">
+  <div class="prose closing">
+   <h2 class="termh">Turn in your reports</h2>
+   <p>Check that each of your five reports answers the whole question and points to evidence from its part of the lesson. Then turn in your work.</p>
+  </div>
+  <div data-desk-turnin></div>
+ </div>
+</section>
+</main>
+
+<footer class="src">
+ <div class="wrap">
+  <h3>Sources</h3>
+  <ul>
+   <li>Authorization for Use of Military Force, Public Law 107-40, September 18, 2001. Costs of War project, Watson Institute, Brown University, on where the law has been cited.</li>
+   <li>USA PATRIOT Act, Public Law 107-56; House roll call 398 and Senate roll call 313, 107th Congress. Congressional Research Service on Section 215 and the USA FREEDOM Act of 2015.</li>
+   <li>Federal Highway Administration, report on the Ambassador Bridge border crossing, April 2002. Windsor-Detroit Bridge Authority, opening of the Gordie Howe International Bridge, July 2026. Ward's, report on border delays and parts shortages at auto plants, October 1, 2001. U.S. General Accounting Office, <i>Homeland Security: Justice Department's Project to Interview Aliens after September 11, 2001</i>, GAO-03-459, April 2003. Federal Bureau of Investigation, <i>Hate Crime Statistics, 2001</i>.</li>
+   <li>CBS News, August 31, 2004, on the Detroit terrorism convictions. U.S. Department of Justice, news release on the sentencing of Umar Farouk Abdulmutallab, February 16, 2012.</li>
+   <li>Supreme Court of the United States, <i>Rasul v. Bush</i> (2004), <i>Hamdi v. Rumsfeld</i> (2004), <i>Hamdan v. Rumsfeld</i> (2006) and <i>Boumediene v. Bush</i> (2008); National Constitution Center summaries. Senate Select Committee on Intelligence, study of the CIA's detention and interrogation program, executive summary, December 2014.</li>
+   <li>House roll call 455 and Senate roll call 237, 107th Congress, on House Joint Resolution 114. Secretary of State Colin Powell, remarks to the UN Security Council, February 5, 2003. Iraq Survey Group, <i>Comprehensive Report of the Special Advisor to the Director of Central Intelligence on Iraq's WMD</i> (the Duelfer report), September 30, 2004; Arms Control Association, "Duelfer Disproves U.S. WMD Claims," November 2004.</li>
+  </ul>
+  <h3>Pictures and film</h3>
+  <ul>
+   <li>George W. Bush Presidential Library, National Archives, White House Photo Office: NAIDs 204326548, 204325052, 204326734, 204325046, 204326784, 204326118, 204325516, 205209517, 205207807, 205207437, 213244854, 213245350, 213246374, 213246224, 213244546, 675740117, 452027701, 177304326, 185834444 and 78086754.</li>
+   <li>Barack Obama Presidential Library, National Archives, White House Photo Office: NAIDs 674695640, 294543416, 628707234 and 157649938.</li>
+   <li>Film: White House Television, "Address to Nation on Terrorist Attacks," September 11, 2001, NAID 6171390, George W. Bush Presidential Library. Two excerpts, 35 seconds in all, with captions from the Public Papers of the Presidents.</li>
+   <li>Carol M. Highsmith Archive, Library of Congress: 2011633749, 2019690771, 2010630812 and 2020722898. No known restrictions.</li>
+   <li>Arthur S. Siegel, Office of War Information, Library of Congress: 2017849274. Central Intelligence Agency maps, Geography and Map Division, Library of Congress: 2002626218 and 2003629087.</li>
+   <li>The hero map is drawn from Natural Earth public domain map data. Its dots are a picture of a count, not a record of real aircraft positions.</li>
+  </ul>
+  <p>Michigan standard 9.2.2, September 11 and the response to terrorism. the desk.</p>
+ </div>
+</footer>
+
+<div class="cast" id="cast">
+ <div class="castpanel" id="castPanel" hidden><b id="castK">Who</b><span id="castV"></span></div>
+ <div class="castrow" role="group" aria-label="Context for the part you are reading">
+  <button type="button" data-k="who" aria-expanded="false" aria-controls="castPanel">Who</button>
+  <button type="button" data-k="what" aria-expanded="false" aria-controls="castPanel">What</button>
+  <button type="button" data-k="when" aria-expanded="false" aria-controls="castPanel">When</button>
+  <button type="button" data-k="where" aria-expanded="false" aria-controls="castPanel">Where</button>
+  <span class="castnow" id="castNow"></span>
+ </div>
+</div>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function press(group,btn){$$('button[aria-pressed]',group).forEach(function(b){b.setAttribute('aria-pressed',String(b===btn))})}
+var NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function h(tag,cls,parent,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function T(v){return{from:v,to:v,t0:0,d:0}}
+function tval(o,now){var u=o.d?Math.min(1,((now||performance.now())-o.t0)/o.d):1;return o.from+(o.to-o.from)*ease(u)}
+function tgo(o,from,to,d){o.from=from;o.to=to;o.t0=performance.now();o.d=reduce?0:d}
+function trun(o){return performance.now()<o.t0+o.d+60}
+function num(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+var A='/storyhub/ush9/everything-after/assets/';
+
+/* ---------------- context bar */
+var secs=$$('[data-who]'),cur=secs[0],openK=null,panelC=$('#castPanel'),castNow=$('#castNow');
+function label(k){return k.charAt(0).toUpperCase()+k.slice(1)}
+function showCast(){if(!openK){panelC.hidden=true;return}panelC.hidden=false;$('#castK').textContent=label(openK);$('#castV').textContent=cur.getAttribute('data-'+openK)||''}
+function setCur(s){cur=s;var hh=s.querySelector('.seghead h2, .termh');castNow.textContent=s.getAttribute('data-title')||(hh?hh.textContent:'');showCast()}
+$$('.cast button').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-k');openK=(openK===k)?null:k;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded',String(x.getAttribute('data-k')===openK))});showCast()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK){openK=null;$$('.cast button').forEach(function(x){x.setAttribute('aria-expanded','false')});showCast()}});
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setCur(e.target)})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){co.observe(s)})}
+setCur(cur);
+
+/* ---------------- part 7: the file */
+var FILE=[
+ {era:'As of September 10, 2001',s:['shut','shut','shut','shut','shut'],x:'Every line is closed. To open one, investigators must convince a judge that this particular person is probably a criminal or a foreign agent. The CIA and the FBI keep separate files and rarely compare them.'},
+ {era:'After the Patriot Act, October 2001',s:['order','shut','shut','order','order'],x:'Three lines open. With an order from a secret court, the FBI can get records that are "relevant" to a terrorism investigation, which is a much easier test to pass. The store and the library are forbidden to tell you. The wall comes down, so agencies can share the file. Your actual conversations still need a warrant.'},
+ {era:'Secret programs, 2001 to 2015',s:['bulk','shut','bulk','order','order'],x:'Two lines turn red, and the public does not know it. The government collects the calling records of nearly everyone in the country, and it reads some overseas messages with no warrant at all. Reporters reveal one program in 2005. A leak reveals the other in 2013.'},
+ {era:'After the USA Freedom Act, June 2015',s:['order','shut','order','order','order'],x:'Bulk collection of phone records ends. The records stay with the phone company, and the government must ask a court for them one target at a time. Most of the Patriot Act\'s other powers stay.'}];
+var STAT={shut:'Closed. ',order:'Open on easier terms. ',bulk:'Collected. '},fileFx=null,fileT0=0,filePrev=FILE[0].s.slice(),fileNow=FILE[0].s.slice();
+$$('#fileList li').forEach(function(li){var s=document.createElement('i');s.className='sr';li.insertBefore(s,$('span',li))});
+function setFile(i){var f=FILE[i];filePrev=fileNow.slice();fileNow=f.s.slice();
+  $$('#fileList li').forEach(function(li,j){li.className=f.s[j];$('i.sr',li).textContent=STAT[f.s[j]]});
+  $('#fileEra').textContent=f.era;$('#fileOut').textContent=f.x;$$('#fileKeys .key').forEach(function(b,j){b.setAttribute('aria-pressed',String(j===i))});
+  fileT0=performance.now();if(fileFx){fileFx.busy=!reduce;fileFx.kick()}}
+$$('#fileKeys .key').forEach(function(b,i){b.addEventListener('click',function(){setFile(i)})});
+setFile(0);
+
+/* ---------------- part 8: the bridge */
+var mins=$('#mins'),queue=$('#queue'),bridgeFx=null,qN=T(0);
+function setBridge(){
+  var m=+mins.value,cap=600/m,line=(300-cap)*12,wait=6*m-12,n=Math.round(line/100),i;
+  $('#minsBig').textContent=m;$('#nCap').textContent=num(cap);$('#nLine').textContent=num(line);$('#nWait').textContent=wait+(wait===1?' hour':' hours');
+  while(queue.firstChild)queue.removeChild(queue.firstChild);
+  if(!n)h('span','none',queue,'No line. Trucks roll straight through.');else for(i=0;i<n;i++)h('i','',queue);
+  queue.setAttribute('aria-label',n?(num(line)+' trucks waiting. Each truck shape stands for 100 trucks.'):'No trucks waiting.');
+  var out=$('#bridgeOut');
+  if(m===2)out.textContent='Two minutes each. The inspectors clear trucks exactly as fast as they arrive, and there is no line.';
+  else out.textContent='Give each truck '+m+' minutes and the inspectors clear only '+num(cap)+' an hour while 300 keep arriving. After 12 hours, '+num(line)+' trucks are waiting, and the last driver in line will sit for '+wait+' hours.'+(m===8?' That is the 36-hour wait drivers reported at Detroit in September 2001.':'')+' A factory with only a few hours of parts on hand has already stopped.';
+  tgo(qN,tval(qN),n,600);if(bridgeFx){bridgeFx.busy=!reduce;bridgeFx.layout()}
+}
+mins.addEventListener('input',setBridge);setBridge();
+
+/* ---------------- part 9: four cases */
+var courtFx=null,caseT=[0,0,0,0];
+$$('#cases .case').forEach(function(c,i){$$('.key',c).forEach(function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){
+  if(c.classList.contains('done'))return;c.classList.add('done');caseT[i]=performance.now();
+  $$('.key',c).forEach(function(k){k.setAttribute('aria-pressed',String(k===b));k.disabled=true});
+  $('.mark',c).textContent=b.getAttribute('data-p')==='det'?'You called it.':'You predicted the government would win.';
+  var n=$$('#cases .case.done').length;
+  $('#courtOut').textContent=n<4?(n+' of 4 decided.'):'Four cases, four losses for the government. Notice what the Court did not do. It never ordered the prison closed, and it never said the war was illegal. It said that even in a war, someone outside the White House gets to check the president\'s work.';
+  if(courtFx){courtFx.busy=!reduce;courtFx.layout()}
+})})});
+
+/* ---------------- part 10: roll call */
+var ROLL=[['Rep. Barcia','D','Y'],['Rep. Bonior','D','N'],['Rep. Camp','R','Y'],['Rep. Conyers','D','N'],['Rep. Dingell','D','N'],['Rep. Ehlers','R','Y'],['Rep. Hoekstra','R','Y'],['Rep. Kildee','D','N'],['Rep. Kilpatrick','D','N'],['Rep. Knollenberg','R','Y'],['Rep. S. Levin','D','N'],['Rep. Rivers','D','N'],['Rep. Rogers','R','Y'],['Rep. Smith','R','Y'],['Rep. Stupak','D','N'],['Rep. Upton','R','Y'],['Sen. C. Levin','D','N'],['Sen. Stabenow','D','N']];
+var rollGrid=$('#rollGrid'),rollGuess=null,rollDone=false,rollCells=[];
+ROLL.forEach(function(r,i){var d=h('div','wait'+(i>15?' sen':''),rollGrid);h('span','',d,r[0]+' ('+r[1]+')');h('b','',d,'Yes');rollCells.push(d)});
+$$('#rollGuess .key').forEach(function(b){b.addEventListener('click',function(){press($('#rollGuess'),b);rollGuess=b.getAttribute('data-g');if(!rollDone)$('#rollOut').textContent='Prediction locked in. Now call the roll.'})});
+$('#rollCall').addEventListener('click',function(){
+  if(rollDone)return;rollDone=true;this.disabled=true;
+  function show(i){var r=ROLL[i],d=rollCells[i];d.className=(r[2]==='Y'?'y':'n')+(i>15?' sen':'');$('b',d).textContent=r[2]==='Y'?'Yes':'No'}
+  function done(){var g=rollGuess==='split'?'Close to even was the best call. ':rollGuess==='no'?'Close. The no votes won, but only just. ':rollGuess==='yes'?'Not this time. ':'';
+    $('#rollOut').textContent=g+'Michigan\'s House members split exactly in half, 8 to 8. Every Republican voted yes, and eight of the nine Democrats voted no. Both senators voted no. So Michigan\'s eighteen came out 10 to 8 against a war that Congress as a whole approved easily. Senator Carl Levin, who chaired the Armed Services Committee, had asked the Senate to require United Nations approval first. His proposal lost.'}
+  if(reduce){ROLL.forEach(function(r,i){show(i)});done()}
+  else{ROLL.forEach(function(r,i){setTimeout(function(){show(i);if(i===ROLL.length-1)done()},90*i)})}
+});
+
+/* ---------------- part 10: the claim and the finding */
+var SL=[
+ {c:['Iraq is rebuilding nuclear weapons','Iraq has tried to buy special aluminum tubes that can be used to make fuel for a nuclear bomb.','Secretary of State Powell at the United Nations, February 5, 2003'],f:['The nuclear program ended in 1991','Iraq stopped its nuclear weapons work after the Gulf War and never restarted it. The aluminum tubes were for ordinary artillery rockets.','Iraq Survey Group, the Duelfer report, September 30, 2004']},
+ {c:['Iraq has germ weapon labs on wheels','Iraq has laboratories built into trucks and rail cars that can brew deadly germs and move before inspectors find them.','Secretary of State Powell at the United Nations, February 5, 2003'],f:['No mobile labs existed','Iraq appears to have destroyed its germ weapons in 1991 and 1992. Two trailers found after the invasion had nothing to do with biological weapons.','Iraq Survey Group, the Duelfer report, September 30, 2004']},
+ {c:['Iraq is hiding chemical weapons','Iraq holds a stockpile of between 100 and 500 tons of chemical weapons, enough to fill thousands of rockets.','Secretary of State Powell at the United Nations, February 5, 2003'],f:['The stockpile was destroyed in 1991','Investigators found no stockpile. They found only a few old shells left over from before 1991.','Iraq Survey Group, the Duelfer report, September 30, 2004']},
+ {c:['Iraq and al-Qaeda are partners','There is a "sinister nexus between Iraq and the al Qaeda terrorist network."','Secretary of State Powell at the United Nations, February 5, 2003'],f:['No working partnership','There had been contacts over the years, but no evidence that they ever became a working partnership, and none that Iraq helped with the September 11 attacks.','The 9/11 Commission Report, July 2004']}];
+var slide=$('#slide'),projFlip=$('#projFlip'),projFx=null,projMix=T(1),slI=0,slF=false;
+function setSlide(i,f,quiet){
+  if(projFx&&!quiet){projFx.snap();tgo(projMix,0,1,1000)}
+  slI=i;slF=f;var d=SL[i][f?'f':'c'];
+  slide.classList.toggle('found',f);$('#slTag').textContent=f?'The finding · 2004':'The claim · 2003';$('#slHead').textContent=d[0];$('#slText').textContent=d[1];$('#slBy').textContent=d[2];
+  $$('#projKeys .key').forEach(function(b,j){b.setAttribute('aria-pressed',String(j===i))});
+  projFlip.setAttribute('aria-pressed',String(f));projFlip.textContent=f?'Back to the claim':'Show what investigators found';
+  if(!quiet)$('#projOut').textContent=f?'The investigators also reported that Saddam hoped to rebuild his weapons someday, once the world stopped watching. Wanting weapons and having them are different things, and the war was argued on having.':'That was the claim. Now switch to what investigators found.';
+  if(projFx)projFx.dirty();
+}
+$$('#projKeys .key').forEach(function(b,i){b.addEventListener('click',function(){setSlide(i,false)})});
+projFlip.addEventListener('click',function(){setSlide(slI,!slF)});
+setSlide(0,false,true);
+
+/* ---------------- part 11: the ledger */
+var LED=[
+ ['Federal screeners and locked cockpits','No one has turned an American airliner into a weapon since. Every passenger gives up time and some privacy on every trip.'],
+ ['The Department of Homeland Security','Twenty-two agencies now share one boss and one mission. It is also a department of 260,000 people that did not exist before.'],
+ ['The Patriot Act','The wall between spies and police came down. So did some of the protection around ordinary people\'s records.'],
+ ['The sixty words','Presidents could move fast against al-Qaeda anywhere. Four of them have used one sentence from 2001 in 22 countries without a new vote.'],
+ ['The war in Afghanistan','Al-Qaeda lost its base and bin Laden was killed. The war lasted twenty years, cost more than 2,400 American lives, and ended with the Taliban back in power.'],
+ ['The war in Iraq','A brutal dictator was removed. The weapons were not there, nearly 4,500 Americans and more than 100,000 Iraqis died, and old allies were pushed away.'],
+ ['Guantanamo','Men the government considered dangerous were kept off the battlefield. About 780 people were held, most without ever being charged, and the prison is still open.'],
+ ['The Michigan interviews','Investigators checked thousands of recent visitors for leads. They made no terrorism arrests, and many families in Dearborn felt marked as suspects.']];
+var ledgerGrid=$('#ledgerGrid'),VLAB={keep:'Worth it',drop:'Not worth it',unsure:'Not sure'};
+function ledgerRead(){var c={keep:0,drop:0,unsure:0},n=0;$$('.entry',ledgerGrid).forEach(function(e){var v=e.getAttribute('data-v');if(v){c[v]++;n++}});
+  $('#ledgerOut').textContent=n?('You marked '+c.keep+' worth it, '+c.drop+' not worth it and '+c.unsure+' not sure.'+(n<8?' '+(8-n)+' left.':' Use these marks as evidence in your last report.')):'Eight decisions to weigh. You have marked none of them yet.'}
+LED.forEach(function(L){var e=h('div','entry',ledgerGrid);h('h4','',e,L[0]);h('p','',e,L[1]);var k=h('div','keys',e);k.setAttribute('role','group');k.setAttribute('aria-label','Your mark for '+L[0]);
+  ['keep','drop','unsure'].forEach(function(v){var b=h('button','key',k,VLAB[v]);b.type='button';b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){press(k,b);e.setAttribute('data-v',v);ledgerRead()})})});
+
+/* ---------------- 2,977 lights */
+var lightField=$('#lightField'),lf=document.createDocumentFragment();
+for(var li=0;li<2977;li++)lf.appendChild(document.createElement('i'));
+lightField.appendChild(lf);
+
+/* ---------------------------------------------------------------- HTML-in-canvas core
+   Puts one real HTML element inside a <canvas>, draws it into a WebGL texture every time
+   the browser repaints it, and runs this hub's own fragment shader over it.
+   Returns null (and leaves the page untouched) where the browser cannot do it.
+   opts: el, fs (fragment shader body using uT, uP, uRes, uTime, uPtr), label, names, uniforms(gl,u), busy(), onPtr(x,y,on), tex (texture scale) */
+function HIC(opts){
+  try{
+    var cp=HTMLCanvasElement.prototype,GP=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+    if(/[#&](flat|fallback)\b/.test(location.hash))return null;
+    if(!GP||!('requestPaint' in cp||'onpaint' in cp)||!('texElementSubImage2D' in GP||'texElementImage2D' in GP))return null;
+  }catch(e){return null}
+  var el=opts.el,home=el.parentNode,next=el.nextSibling;
+  var c=document.createElement('canvas');
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');
+  c.className='hic';c.setAttribute('aria-label',opts.label||'');
+  var gl=c.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false,preserveDrawingBuffer:false});
+  if(!gl)return null;
+  var VS='#version 300 es\nout vec2 vUv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUv=vec2(p.x,1.0-p.y);gl_Position=vec4(p*2.0-1.0,0.0,1.0);}';
+  var FS='#version 300 es\nprecision highp float;\nin vec2 vUv;out vec4 o;uniform sampler2D uT,uP;uniform vec2 uRes;uniform float uTime;uniform vec3 uPtr;\n'+opts.fs;
+  function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+  var P;
+  try{P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(P))}catch(e){console.warn('[hic]',e);return null}
+  var U={};['uT','uP','uRes','uTime','uPtr'].forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  (opts.names||[]).forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+  var vao=gl.createVertexArray();
+  function mk(){var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t}
+  var texs=[mk(),mk()],cur=0,tex=texs[0],sizes=[[0,0],[0,0]],hasPrev=false;
+
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var api={sub:typeof gl.texElementSubImage2D==='function',sig:3,cfg:null,paints:0,err:null},W=1,H=1,dpr=1,size=sizes[0],ready=false,dirty=true,t0=performance.now(),ptr=[0,0,0],visible=true,dead=false;
+  function layout(){
+    var w=Math.max(1,(home.clientWidth||c.parentNode.clientWidth));
+    el.style.width=w+'px';
+    var h=Math.max(1,el.offsetHeight);
+    W=w;H=h;dpr=Math.min(2,window.devicePixelRatio||1);
+    c.style.width=w+'px';c.style.height=h+'px';c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);
+    dirty=true;geom();kick();
+  }
+  function geom(){try{if(typeof c.updateElementGeometry==='function')c.updateElementGeometry(el,{canvasTransform:new DOMMatrix()})}catch(e){}}
+  function alloc(w,h){if(size[0]===w&&size[1]===h)return;gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);size[0]=w;size[1]=h}
+  function upload(){
+    gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+    try{
+      if(api.sub){
+        var done=false;
+        if(api.cfg!==false){var TS=opts.tex||1,tw=Math.round(W*dpr*TS),th=Math.round(H*dpr*TS);alloc(tw,th);
+          try{gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el,{width:tw,height:th});done=true;if(api.cfg===null){api.cfg=gl.getError()===gl.NO_ERROR;done=api.cfg}}
+          catch(e){if(e instanceof TypeError)api.cfg=false;else throw e}}
+        if(!done){var s=c.getElementImageDefaultSize(el);alloc(Math.max(1,Math.ceil(s.width)),Math.max(1,Math.ceil(s.height)));gl.texElementSubImage2D(gl.TEXTURE_2D,0,0,0,el)}
+      }else{
+        if(api.sig===3){try{gl.texElementImage2D(gl.TEXTURE_2D,gl.RGBA8,el)}catch(e){if(e instanceof TypeError)api.sig=6;else throw e}}
+        if(api.sig===6)gl.texElementImage2D(gl.TEXTURE_2D,0,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,el);
+        size[0]=size[1]=-1;
+      }
+      ready=true;dirty=false;
+    }catch(e){api.err=String(e)}
+  }
+  function draw(){
+    if(dirty)upload();
+    gl.viewport(0,0,c.width,c.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    if(!ready)return;
+    gl.useProgram(P);gl.bindVertexArray(vao);
+    gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,hasPrev?texs[cur^1]:tex);gl.uniform1i(U.uP,1);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.uT,0);
+    gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uTime,(performance.now()-t0)/1000);gl.uniform3f(U.uPtr,ptr[0],ptr[1],ptr[2]);
+    if(opts.uniforms)opts.uniforms(gl,U,W,H);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  function kick(){if(!dead&&visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(ev){
+    api.paints++;
+    if(!ev.changedElements||ev.changedElements.length||!ready)dirty=true;
+    geom();draw();
+    if(opts.busy&&opts.busy())kick();
+  });
+  function pos(e){var r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+  c.addEventListener('pointermove',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],1);kick()});
+  c.addEventListener('pointerdown',function(e){var p=pos(e);ptr=[p[0],p[1],1];if(opts.onPtr)opts.onPtr(p[0],p[1],2);kick()});
+  c.addEventListener('pointerleave',function(){ptr[2]=0;if(opts.onPtr)opts.onPtr(ptr[0],ptr[1],0);kick()});
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!api.paints||!ready)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)arm();kick()}).observe(c);else arm();
+  if('ResizeObserver' in window)new ResizeObserver(function(){if(Math.abs(el.offsetHeight-H)>1||Math.abs(home.clientWidth-W)>1)layout()}).observe(home);
+  addEventListener('resize',layout);
+  function undo(why){
+    if(dead)return;dead=true;console.info('[hic] plain version:',why,api.err||'');
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(opts.onFallback)opts.onFallback();
+  }
+  layout();
+  function snap(){if(dead||!ready)return;cur^=1;tex=texs[cur];size=sizes[cur];hasPrev=true;dirty=true;kick()}
+  return{kick:kick,dirty:function(){dirty=true;kick()},snap:snap,api:api,canvas:c,undo:undo,live:function(){return!dead},size:function(){return[W,H]}};
+}
+
+/* ================================================================ HTML in canvas
+   Every effect below draws real page HTML into a canvas and runs a shader or a 2D pass over it.
+   Where the browser cannot do that, nothing here runs and the plain page above is the lesson. */
+var FLAT=/[#&](flat|fallback)\b/.test(location.hash),GLOK=false,CAN2D=false;
+try{var cpr=HTMLCanvasElement.prototype,GPR=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;
+  GLOK=!FLAT&&!!GPR&&('requestPaint' in cpr||'onpaint' in cpr)&&('texElementSubImage2D' in GPR||'texElementImage2D' in GPR);
+  CAN2D=!FLAT&&'requestPaint' in cpr&&'drawElementImage' in CanvasRenderingContext2D.prototype}catch(e){}
+function boxed(node){var home=document.createElement('div');home.className='hichome';node.parentNode.insertBefore(home,node);home.appendChild(node);return node}
+function rel(n,root){var a=n.getBoundingClientRect(),b=root.getBoundingClientRect();return{x:a.left-b.left,y:a.top-b.top,w:a.width,h:a.height}}
+function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function rnd(i){var x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+function howTo(panel,text){var p=$(panel+' .how');if(p)p.appendChild(document.createTextNode(' '+text))}
+var GLSL=[
+'float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+'float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+vec2(1.,1.)),f.x),f.y);}',
+'float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*vn(p);p=p*2.07+vec2(1.7,9.2);a*=.5;}return s;}',
+'const float PI=3.14159265;',''].join('\n');
+
+/* ---- the claim and the finding: a slide projector that drops each slide in, soft at first, then pulls focus */
+var PROJ_FS=GLSL+[
+'uniform float uMix,uAnim;',
+'vec3 slideAt(vec2 q,float sh){float x=q.x+sh;if(x<1.)return texture(uP,vec2(x,q.y)).rgb;if(x<1.07)return vec3(.03);return texture(uT,vec2(x-1.07,q.y)).rgb;}',
+'void main(){',
+' vec2 px=vUv*uRes;float m=uMix;float a=texture(uT,vUv).a;vec3 col;',
+' if(m<1.){',
+'  float e=m<.7?smoothstep(0.,.7,m):1.;float sh=e*1.07;',
+'  float br=(1.-smoothstep(.55,1.,m))*4.5+sin(PI*min(m/.7,1.))*2.;',
+'  col=slideAt(vUv,sh)*.2;for(int i=0;i<8;i++){float an=float(i)*.7854;col+=slideAt(vUv+vec2(cos(an),sin(an))*br/uRes,sh)*.1;}',
+' }else col=texture(uT,vUv).rgb;',
+' vec2 v=vUv-.5;float lamp=1.06-dot(v,v)*.7;',
+' float fl=1.+(vn(vec2(uTime*11.,2.))-.5)*.045*uAnim;',
+' col*=lamp*fl*vec3(1.03,1.,.94);',
+' float dust=0.;for(int i=0;i<5;i++){vec2 c=vec2(h21(vec2(float(i),1.7)),fract(h21(vec2(float(i),9.1))+uTime*.013*uAnim*(1.+float(i)*.3)));dust+=exp(-pow(distance(px,c*uRes)/2.2,2.));}',
+' col*=1.-.3*clamp(dust,0.,1.);',
+' o=vec4(col*a,a);',
+'}'].join('\n');
+if(GLOK){
+  try{projFx=HIC({el:boxed($('#screen')),fs:PROJ_FS,label:'Projector screen showing the claim or the finding you picked',names:['uMix','uAnim'],
+    uniforms:function(gl,U){gl.uniform1f(U.uMix,trun(projMix)?tval(projMix):1);gl.uniform1f(U.uAnim,reduce?0:1)},
+    busy:function(){return!reduce||trun(projMix)},onFallback:function(){projFx=null}})}catch(e){console.warn(e)}
+}
+
+/* ---- 2,977 lights: every point glows and flickers on its own, and brightens near your hand */
+var LIGHT_FS=GLSL+[
+'uniform float uAnim,uCell;',
+'void main(){',
+' vec2 px=vUv*uRes;vec4 t=texture(uT,vUv);',
+' float g=0.;for(int i=0;i<12;i++){float a=float(i)*.5236;vec2 q=vec2(cos(a),sin(a))*(i%2==0?.32:.7)*uCell;g+=texture(uT,(px+q)/uRes).a;}g/=12.;',
+' vec2 cell=floor(px/uCell);float r1=h21(cell),r2=h21(cell+17.);',
+' float tw=1.-uAnim*(.3+.3*sin(uTime*(.5+r1*1.7)+r2*6.283));',
+' float wave=uAnim*.35*exp(-pow(fract(px.x/uRes.x*.6-uTime*.045+px.y/uRes.y*.25)-.5,2.)*40.);',
+' float near=uPtr.z>.5?exp(-pow(distance(px,uPtr.xy)/80.,2.)):0.;',
+' float k=tw+wave+near*.9;',
+' vec3 col=t.rgb*t.a*min(k,1.35)+vec3(1.,.86,.58)*g*(.75+near*1.4+wave)*k;',
+' col=min(col,vec3(1.));',
+' o=vec4(col,clamp(max(col.r,max(col.g,col.b)),0.,1.));',
+'}'].join('\n');
+var lightFx=null;
+if(GLOK){
+  lightField.classList.add('live');
+  try{lightFx=HIC({el:boxed(lightField),fs:LIGHT_FS,label:'A field of 2,977 small points of light, one for each person killed on September 11, 2001.',names:['uAnim','uCell'],
+    uniforms:function(gl,U){var k=lightField.children;gl.uniform1f(U.uAnim,reduce?0:1);gl.uniform1f(U.uCell,Math.max(4,k[1].getBoundingClientRect().left-k[0].getBoundingClientRect().left))},busy:function(){return!reduce},
+    onFallback:function(){lightFx=null;lightField.classList.remove('live')}})}catch(e){console.warn(e)}
+  if(!lightFx)lightField.classList.remove('live');
+}
+
+/* ---- 2D HTML in canvas */
+function hic2d(el,o){
+  if(!CAN2D||!el)return null;
+  var home=el.parentNode,c=document.createElement('canvas'),ctx=null;
+  c.setAttribute('content','drawable');c.setAttribute('layoutsubtree','');c.className='hic';if(o.label)c.setAttribute('aria-label',o.label);
+  if(o.hide)c.setAttribute('aria-hidden','true');
+  try{ctx=c.getContext('2d')}catch(e){}
+  if(!ctx)return null;
+  el.setAttribute('drawable','');home.insertBefore(c,el);c.appendChild(el);
+  var S={c:c,ctx:ctx,el:el,W:0,H:0,dpr:1,busy:false,dead:false,visible:true,paints:0};
+  function layout(){
+    if(S.dead)return;
+    var w;if(o.fixed){el.style.width='';w=el.offsetWidth}else w=Math.max(1,home.clientWidth);
+    el.style.width=w+'px';
+    var hh=Math.max(1,el.offsetHeight),d=Math.min(2,window.devicePixelRatio||1);
+    if(w!==S.W||hh!==S.H||d!==S.dpr){S.W=w;S.H=hh;S.dpr=d;c.style.width=w+'px';c.style.height=hh+'px';c.width=Math.round(w*d);c.height=Math.round(hh*d)}
+    kick();
+  }
+  function kick(){if(!S.dead&&S.visible)try{c.requestPaint()}catch(e){}}
+  c.addEventListener('paint',function(){
+    if(S.dead)return;
+    try{ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,c.width,c.height);ctx.setTransform(S.dpr,0,0,S.dpr,0,0);o.draw(S);S.paints++}
+    catch(e){undo(e);return}
+    if(S.busy)kick();
+  });
+  function undo(why){
+    if(S.dead)return;S.dead=true;try{console.info('[hic2d] plain version:',String(why&&why.message||why))}catch(e){}
+    el.style.width='';el.removeAttribute('drawable');home.insertBefore(el,c);c.remove();if(o.off)o.off();
+  }
+  var armed=false;function arm(){if(armed)return;armed=true;setTimeout(function(){if(!S.paints)undo('no paint')},4000)}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){S.visible=es[es.length-1].isIntersecting;if(S.visible){arm();kick()}},{rootMargin:'60px 0px'}).observe(c);else arm();
+  if('ResizeObserver' in window&&!o.fixed)new ResizeObserver(function(){requestAnimationFrame(layout)}).observe(home);
+  addEventListener('resize',function(){requestAnimationFrame(layout)});
+  S.kick=kick;S.undo=undo;S.layout=layout;layout();
+  return S;
+}
+
+/* ---- the file: the censor's marker moves across each line as it closes, and lifts off as it opens */
+function rough(ctx,x,y,w,hh,seed){
+  if(w<=0)return;var i,n=Math.max(2,Math.round(w/9));ctx.beginPath();
+  for(i=0;i<=n;i++){var px=x+w*i/n-(i===0?1+rnd(seed)*2:0),py=y+(rnd(seed*31+i)-.5)*2.4;if(i)ctx.lineTo(px,py);else ctx.moveTo(px,py)}
+  for(i=n;i>=0;i--)ctx.lineTo(x+w*i/n+(i===n?1+rnd(seed+5)*2:0),y+hh+(rnd(seed*17+i+40)-.5)*2.4);
+  ctx.closePath();ctx.fill()}
+function fileDraw(S){
+  var ctx=S.ctx,W=S.W,H=S.H,now=performance.now();ctx.drawElementImage(S.el,0,0,W,H);
+  var u=reduce?1:clamp((now-fileT0)/950,0,1),e=ease(u);
+  $$('#fileList li span').forEach(function(sp,j){
+    var r=rel(sp,S.el),was=filePrev[j],cur=fileNow[j];
+    if(cur==='shut'){
+      var p=was!=='shut'?e:1;
+      if(p<1){ctx.fillStyle='#fbfaf5';ctx.fillRect(r.x+r.w*p-1,r.y-2,r.w*(1-p)+4,r.h+4)}
+      ctx.fillStyle='#111';rough(ctx,r.x-2,r.y-1.5,r.w*p+4,r.h+3,j+1);
+    }else if(was==='shut'&&u<1){ctx.fillStyle='#111';rough(ctx,r.x+r.w*e,r.y-1.5,r.w*(1-e)+2,r.h+3,j+1)}
+    if(cur==='bulk'){
+      var q=was!=='bulk'?clamp((u-.35)/.4,0,1):1;
+      if(q>0){var sc=1+Math.pow(1-q,2)*1.6;ctx.save();ctx.translate(r.x+r.w-52,r.y+r.h/2);ctx.rotate(-.1);ctx.scale(sc,sc);ctx.globalAlpha=Math.min(1,q*1.5)*.9;ctx.globalCompositeOperation='multiply';
+        ctx.strokeStyle='#c8102e';ctx.lineWidth=2;ctx.strokeRect(-46,-10,92,20);ctx.fillStyle='#c8102e';ctx.font='700 11px "Red Hat Mono", monospace';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('COLLECTED',0,.5);ctx.restore()}
+    }
+  });
+  S.busy=!reduce&&u<1;
+}
+if(CAN2D){
+  $('#file').classList.add('live');
+  fileFx=hic2d(boxed($('#file')),{label:'One person’s records, with black bars over the lines investigators cannot see at the moment you picked',draw:fileDraw,off:function(){fileFx=null;$('#file').classList.remove('live')}});
+  if(!fileFx)$('#file').classList.remove('live');
+}
+
+/* ---- the bridge: the truck line is laid down on a road that runs to the bridge at night */
+var qOff=document.createElement('canvas');
+function bridgeDraw(S){
+  var ctx=S.ctx,W=S.W,H=S.H,c=S.c,d=S.dpr,f=.5,i;
+  ctx.drawElementImage(S.el,0,0,W,H);
+  if(qOff.width!==c.width||qOff.height!==c.height){qOff.width=c.width;qOff.height=c.height}
+  var o=qOff.getContext('2d');o.clearRect(0,0,c.width,c.height);o.drawImage(c,0,0);
+  ctx.clearRect(0,0,W,H);
+  var hz=Math.round(H*(1-f)),cx=W/2,rn=Math.min(W*.47,104),rf=rn*f;
+  var g=ctx.createLinearGradient(0,0,0,hz);g.addColorStop(0,'#060a13');g.addColorStop(.7,'#131d33');g.addColorStop(1,'#2a3350');ctx.fillStyle=g;ctx.fillRect(0,0,W,hz);
+  for(i=0;i<46;i++){ctx.fillStyle='rgba(255,255,255,'+(.25+.6*rnd(i+3)).toFixed(2)+')';ctx.fillRect(rnd(i)*W,rnd(i+60)*hz*.62,1.2,1.2)}
+  g=ctx.createLinearGradient(0,hz,0,H);g.addColorStop(0,'#16213a');g.addColorStop(1,'#080c15');ctx.fillStyle=g;ctx.fillRect(0,hz,W,H-hz);
+  /* far shore and its lights on the water */
+  ctx.fillStyle='#0a0f1b';ctx.fillRect(0,hz-5,W,6);
+  for(i=0;i<34;i++){var lx=rnd(i+11)*W,warm=rnd(i+90)>.4;if(Math.abs(lx-cx)<rf+8)continue;
+    ctx.fillStyle=warm?'rgba(255,214,140,.9)':'rgba(190,220,255,.85)';ctx.fillRect(lx,hz-4-rnd(i+7)*3,1.6,1.6);
+    var rg=ctx.createLinearGradient(0,hz+1,0,hz+26+rnd(i)*20);rg.addColorStop(0,warm?'rgba(255,214,140,.32)':'rgba(190,220,255,.28)');rg.addColorStop(1,'rgba(255,214,140,0)');ctx.fillStyle=rg;ctx.fillRect(lx-.4,hz+1,2.2,46)}
+  /* the bridge: deck, two towers, main cable and its string of lights */
+  var bl=W*.06,brt=W*.94,t1=W*.3,t2=W*.7,deck=hz-9,top=Math.max(8,hz-Math.min(hz*.62,92));
+  ctx.strokeStyle='#05070c';ctx.fillStyle='#05070c';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(0,deck+2);ctx.lineTo(W,deck+2);ctx.stroke();
+  [t1,t2].forEach(function(x){ctx.fillRect(x-4,top,2.6,deck-top+2);ctx.fillRect(x+1.4,top,2.6,deck-top+2);ctx.fillRect(x-4,top+6,8,2);ctx.fillRect(x-4,top+(deck-top)*.45,8,2)});
+  function cable(x){var k;if(x<t1){k=(x-bl)/(t1-bl);return deck+(top-deck)*k*k}if(x>t2){k=(brt-x)/(brt-t2);return deck+(top-deck)*k*k}k=(x-t1)/(t2-t1);return top+(deck-8-top)*4*k*(1-k)}
+  ctx.lineWidth=1.3;ctx.beginPath();for(i=0;i<=80;i++){var x=bl+(brt-bl)*i/80;if(i)ctx.lineTo(x,cable(x));else ctx.moveTo(x,cable(x))}ctx.stroke();
+  ctx.lineWidth=.6;ctx.beginPath();for(i=1;i<60;i++){var hx=bl+(brt-bl)*i/60;ctx.moveTo(hx,cable(hx));ctx.lineTo(hx,deck)}ctx.stroke();
+  for(i=0;i<=40;i++){var nx=bl+(brt-bl)*i/40,ny=cable(nx);ctx.fillStyle='rgba(255,236,190,.95)';ctx.beginPath();ctx.arc(nx,ny,1.1,0,7);ctx.fill();
+    ctx.fillStyle='rgba(255,220,150,.16)';ctx.beginPath();ctx.arc(nx,ny,3.4,0,7);ctx.fill()}
+  [t1,t2].forEach(function(x){ctx.fillStyle='rgba(255,60,50,.95)';ctx.beginPath();ctx.arc(x,top-2,1.6,0,7);ctx.fill();ctx.fillStyle='rgba(255,60,50,.22)';ctx.beginPath();ctx.arc(x,top-2,5,0,7);ctx.fill()});
+  /* the road */
+  g=ctx.createLinearGradient(0,hz,0,H);g.addColorStop(0,'#1d222b');g.addColorStop(1,'#333a45');ctx.fillStyle=g;
+  ctx.beginPath();ctx.moveTo(cx-rf,hz-8);ctx.lineTo(cx+rf,hz-8);ctx.lineTo(cx+rn,H);ctx.lineTo(cx-rn,H);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(242,192,16,.8)';ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(cx-rf+2,hz-8);ctx.lineTo(cx-rn+4,H);ctx.moveTo(cx+rf-2,hz-8);ctx.lineTo(cx+rn-4,H);ctx.stroke();
+  /* the inspection booths at the far end */
+  ctx.fillStyle='#0b0e14';ctx.fillRect(cx-rf-3,hz-17,rf*2+6,6);
+  for(i=0;i<5;i++){var gx=cx-rf+4+(rf*2-8)*i/4;ctx.fillStyle=i===2?'rgba(90,255,150,.95)':'rgba(255,70,60,.95)';ctx.beginPath();ctx.arc(gx,hz-14,1.5,0,7);ctx.fill()}
+  /* the page's own truck line, one row of pixels at a time, in perspective */
+  ctx.save();ctx.setTransform(1,0,0,1,0,0);
+  var rows=Math.round(H*f*d),y0=Math.round(hz*d),y;
+  for(y=0;y<rows;y++){var ta=y/rows,tb=(y+1)/rows,tm=(y+.5)/rows,s=f+(1-f)*tm,v0=ta/(f+(1-f)*ta),v1=tb/(f+(1-f)*tb),sy=v0*c.height,sh=Math.max(1,(v1-v0)*c.height),dw=c.width*s;
+    ctx.drawImage(qOff,0,sy,c.width,Math.min(sh,c.height-sy),(c.width-dw)/2,y0+y,dw,1)}
+  ctx.restore();
+  /* tail lights */
+  ctx.save();ctx.globalCompositeOperation='lighter';
+  $$('i',queue).forEach(function(tr){var r=rel(tr,S.el),v=(r.y+r.h)/H,tt=f*v/(1-(1-f)*v),s=f+(1-f)*tt,Y=hz+tt*H*f;
+    [r.x+3,r.x+r.w-3].forEach(function(x){var X=cx+(x-cx)*s,rad=5*s,tg=ctx.createRadialGradient(X,Y,0,X,Y,rad);tg.addColorStop(0,'rgba(255,70,50,.95)');tg.addColorStop(1,'rgba(255,40,30,0)');ctx.fillStyle=tg;ctx.fillRect(X-rad,Y-rad,rad*2,rad*2)})});
+  ctx.restore();
+  S.busy=false;
+}
+if(CAN2D){
+  queue.classList.add('live');
+  bridgeFx=hic2d(boxed(queue),{label:'The line of trucks waiting to cross the bridge at night',draw:bridgeDraw,off:function(){bridgeFx=null;queue.classList.remove('live')}});
+  if(!bridgeFx)queue.classList.remove('live');
+  setBridge();
+}
+
+/* ---- four cases: each undecided case sits behind a chain-link gate that swings open when the ruling comes */
+function mesh(ctx,r){var p=17,i,n=Math.ceil((r.w+r.h)/p)+1;ctx.beginPath();
+  for(i=0;i<n;i++){var o=i*p;ctx.moveTo(r.x+o,r.y);ctx.lineTo(r.x+o-r.h,r.y+r.h);ctx.moveTo(r.x-r.h+o,r.y);ctx.lineTo(r.x+o,r.y+r.h)}ctx.stroke()}
+function casesDraw(S){
+  var ctx=S.ctx,W=S.W,H=S.H,now=performance.now(),any=false;ctx.drawElementImage(S.el,0,0,W,H);
+  $$('#cases .case').forEach(function(cs,i){
+    var done=cs.classList.contains('done'),u=done?(reduce?1:clamp((now-caseT[i])/850,0,1)):0;if(u>=1)return;if(done)any=true;
+    var r=rel(cs,S.el),e=ease(u),half=r.w/2;
+    ctx.save();rr(ctx,r.x+2,r.y+2,r.w-4,r.h-4,4);ctx.clip();
+    [-1,1].forEach(function(sd){
+      var ox=sd*e*(half+4),k;ctx.save();ctx.beginPath();ctx.rect(sd<0?r.x+ox:r.x+half+ox,r.y,half,r.h);ctx.clip();ctx.translate(ox,0);
+      ctx.lineWidth=1.6;ctx.strokeStyle='rgba(0,0,0,.06)';ctx.save();ctx.translate(1.5,2.5);mesh(ctx,r);ctx.restore();
+      ctx.lineWidth=1.1;ctx.strokeStyle='rgba(52,60,72,.22)';mesh(ctx,r);
+      ctx.fillStyle='rgba(52,60,72,.55)';ctx.fillRect(r.x,r.y+2,r.w,4);
+      ctx.strokeStyle='rgba(52,60,72,.42)';ctx.lineWidth=1;ctx.beginPath();for(k=0;k<r.w/9;k++){ctx.moveTo(r.x+k*9+7,r.y+4);ctx.arc(r.x+k*9,r.y+4,7,0,7)}ctx.stroke();
+      ctx.fillStyle='rgba(52,60,72,.6)';ctx.fillRect(sd<0?r.x+half-3:r.x+half,r.y,3,r.h);
+      ctx.restore()});
+    ctx.restore();
+  });
+  S.busy=any&&!reduce;
+}
+if(CAN2D)courtFx=hic2d(boxed($('#cases')),{label:'Four Supreme Court cases, each behind a gate until you predict the ruling',draw:casesDraw,off:function(){courtFx=null}});
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

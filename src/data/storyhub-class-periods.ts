@@ -28,7 +28,8 @@ export const classPeriods: Record<string, number> = {
   'ush9-the-wall-comes-down': 2, // about 75 min, 4,706 words, 9 answers
   'ush9-rust-and-chrome': 2, // about 80 min, 5,435 words, 9 answers
   'ush9-lone-superpower': 2, // about 90 min, 6,838 words, 9 answers
-  'ush9-everything-after': 2, // about 100 min, 7,801 words, 10 answers
+  'ush9-everything-after': 2, // the set: Part One here about 55 min (3,718 words, 5 answers) plus Part Two
+  'ush9-everything-after-part-two': 1, // about 56 min, 3,873 words, 5 answers; sold inside ush9-everything-after
   'ush9-choosing-sides': 2, // about 90 min, 6,330 words, 10 answers
   'ush9-old-enough': 2, // about 80 min, 4,857 words, 10 answers
   'ush9-living-room-war': 2, // about 86 min, 5,129 words, 11 answers
@@ -49,7 +50,9 @@ export const classPeriods: Record<string, number> = {
   'ush9-1938-the-storm-gathers': 2, // about 104 min, 2,995 words, 19 answers
   'ush9-the-piece-of-paper': 1, // about 33 min, 756 words, 5 answers
   'ush9-wwii-1944-great-crusade': 2, // about 77 min, 3,778 words, 11 answers
-  'curriculum-when-america-broke': 2, // about 122 min, 2,736 words, 24 answers
+  'curriculum-when-america-broke': 3, // the set of three pages: Part One here about 54 min (1,178 words, 9 answers)
+  'curriculum-when-america-broke-part-two': 1, // about 49 min, 997 words, 8 answers; sold inside curriculum-when-america-broke
+  'curriculum-when-america-broke-part-three': 1, // about 45 min, 980 words, 7 answers; sold inside curriculum-when-america-broke
   'curriculum-america-on-the-brink': 1, // about 62 min, 2,767 words, 9 answers
   'curriculum-alphabet-soup': 1, // text drawn by script, set by hand
   'curriculum-great-depression-chronicle': 2, // text drawn by script, set by hand
