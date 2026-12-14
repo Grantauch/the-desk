@@ -79,6 +79,16 @@ h1 .sub{display:block;font-size:.42em;color:var(--soft);letter-spacing:.04em;mar
 .minis{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .minis button{font:600 .95rem/1 var(--sign);letter-spacing:.04em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:30px;padding:8px 12px;cursor:pointer}
 .hint{color:var(--soft);font-size:1rem}
+.semlist{display:none}
+.semlist .row{position:relative;padding:4px 0 10px 30px}
+.semlist .row::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:6px;border-radius:3px;background:var(--lc)}
+.semlist h3{font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lc);margin:4px 0 8px -30px}
+.semlist button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:transparent;border:0;color:var(--ink);font:600 1.05rem/1.2 var(--sign);letter-spacing:.02em;padding:7px 0;cursor:pointer;position:relative}
+.semlist button::before{content:"";position:absolute;left:-27px;width:12px;height:12px;border-radius:50%;border:4px solid var(--lc);background:var(--ground)}
+.semlist button.on::before,.semlist.dim button.in::before{background:#fff}
+.semlist.dim button{opacity:.35}
+.semlist.dim button.in{opacity:1}
+@media (max-width:700px){.mapbox{display:none}.semlist{display:block;padding:14px 16px}.maphint{display:none}}
 
 /* parts */
 .part{padding:8vh 0 4vh;border-top:1px solid var(--line);position:relative}
@@ -235,6 +245,7 @@ footer li{margin-bottom:6px}
   .pattern{grid-template-columns:1fr 1fr}
 }
 @media (max-width:520px){
+  .sort .row{grid-template-columns:1fr 1fr}.sort .row>span:first-child{grid-column:1/-1}
   .plates,.plates.two{grid-template-columns:1fr}
   .castnow{display:none}
   .cast button{padding:8px 9px 7px;font-size:.8rem}
@@ -268,7 +279,7 @@ footer li{margin-bottom:6px}
   <p class="big">The semester runs as one line, in order, like a train route. It starts at the top left with the Thirteenth Amendment and snakes down to Harlem at the bottom. Click any stop to read what it was. Then pick a thread. A thread is a big idea that keeps coming back, and it lights up every stop it passes through, even stops in different parts.</p>
   <div class="threads" role="group" aria-label="Choose a thread" id="threadKeys"></div>
   <div class="panel mapbox"><svg id="semap" viewBox="0 0 1200 640" role="group" aria-label="The semester map. Five rows of stops, one row for each part of the semester."></svg></div>
-  <p class="hint">On a small screen, slide the map sideways to see every stop.</p>
+  <div class="panel semlist" id="semList" aria-label="The semester map as a list of stops"></div>
   <div class="mapread">
    <div class="panel card" id="stopCard" aria-live="polite"></div>
    <div class="panel card" id="threadCard" aria-live="polite"></div>
@@ -721,11 +732,14 @@ STOPS.forEach(function(s){
  g.addEventListener('click',function(){showStop(st.id)});
  g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();showStop(st.id)}});
 });
+var list=$('#semList');
+PARTS.forEach(function(pt){var row=h('div',{'class':'row',style:'--lc:'+pt.c});row.appendChild(h('h3',{},'Part '+pt.n+' · '+pt.name));
+ STOPS.filter(function(s){return s[1]===pt.n}).forEach(function(s){var b=h('button',{type:'button','data-id':s[0]},s[2]);b.addEventListener('click',function(){showStop(s[0]);$('#stopCard').scrollIntoView({block:'nearest'})});row.appendChild(b)});list.appendChild(row)});
 var curThread=null;
 function threadsFor(id){return THREADS.filter(function(t){return t.steps.some(function(s){return s[0]===id})})}
 function showStop(id){
  var st=byId[id],part=PARTS[st.part-1];
- $$('.st',svg).forEach(function(g){g.classList.toggle('on',g.getAttribute('data-id')===id)});
+ $$('.st',svg).forEach(function(g){g.classList.toggle('on',g.getAttribute('data-id')===id)});$$('button',list).forEach(function(b){b.classList.toggle('on',b.getAttribute('data-id')===id)});
  var ts=threadsFor(id);
  var html='<span class="tag '+part.t+'">Part '+st.part+' · '+part.name+'</span><h3>'+st.name+'</h3><p>'+st.text+'</p>';
  html+=ts.length?'<p class="hint" style="margin:0">Threads through this stop:</p><div class="minis">'+ts.map(function(t){return '<button type="button" data-t="'+t.id+'">'+t.name+'</button>'}).join('')+'</div>':'';
@@ -739,12 +753,13 @@ function setThread(tid){
  curThread=(curThread===tid)?null:tid;
  press($$('#threadKeys .tbtn'),null);
  gThreads.innerHTML='';
- if(!curThread){svg.classList.remove('dim');$$('.st',svg).forEach(function(g){g.classList.remove('in')});
+ if(!curThread){svg.classList.remove('dim');list.classList.remove('dim');$$('.st',svg).forEach(function(g){g.classList.remove('in')});
   $('#threadCard').innerHTML='<p class="tag" style="background:var(--ink)">Threads</p><h3>Pick a thread</h3><p>Each thread is a big idea that runs through more than one part of the semester. Choose one above the map to light up its stops in order.</p>';return}
  var t=THREADS.filter(function(x){return x.id===curThread})[0];
  $$('#threadKeys .tbtn').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-t')===curThread))});
- svg.classList.add('dim');
+ svg.classList.add('dim');list.classList.add('dim');
  var ids=t.steps.map(function(s){return s[0]});
+ $$('button',list).forEach(function(b){b.classList.toggle('in',ids.indexOf(b.getAttribute('data-id'))>=0)});
  $$('.st',svg).forEach(function(g){g.classList.toggle('in',ids.indexOf(g.getAttribute('data-id'))>=0)});
  for(var i=0;i<ids.length-1;i++){var pth=el('path',{d:curve(pos[ids[i]],pos[ids[i+1]]),'class':'tl'},gThreads);(function(p,k){setTimeout(function(){p.classList.add('show')},reduce?0:k*160)})(pth,i)}
  var html='<p class="tag" style="background:var(--ink)">Thread</p><h3>'+t.name+'</h3><ol class="steps">'+t.steps.map(function(s){var st=byId[s[0]],part=PARTS[st.part-1];return '<li><b style="color:'+part.c+'">'+st.name+'</b> <span class="hint">Part '+st.part+'</span><br>'+s[1]+'</li>'}).join('')+'</ol>';
