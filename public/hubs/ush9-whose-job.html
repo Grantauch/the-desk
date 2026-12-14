@@ -169,6 +169,16 @@ footer li{margin-bottom:4px}
   .ledger tr{display:block;border-bottom:2px solid var(--rule);padding:8px 0}
   .ledger td{display:block;border:0;padding:4px 0}
 }
+
+.archive-compare{margin:clamp(1.4rem,4vw,2.8rem) 0;padding:clamp(.65rem,2.2vw,1.35rem);border:1px solid #9a8466;background:#f3e8d2;color:#26211c}
+.archive-compare>h3{margin:0 0 .85rem;color:#26211c;font-size:clamp(1.08rem,2.4vw,1.4rem);letter-spacing:normal}
+.archive-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.2rem);align-items:start}
+.archive-compare-grid figure.plate{width:100%;max-width:none;min-width:0;box-sizing:border-box;margin:0;transform:none;background:#fffaf0;color:#26211c}
+.archive-compare-grid figure.plate img{display:block;height:auto;width:100%;max-height:min(65vh,34rem);object-fit:contain;object-position:top center;background:#eee3ce}
+.archive-compare-grid figure.plate figcaption{color:#29241d;font-size:.94rem}
+.archive-compare-grid figure.plate small{color:#574f42}
+.archive-compare-label{display:block;font-weight:750;margin-bottom:.3rem;color:#492e1b}
+@media(max-width:660px){.archive-compare-grid{grid-template-columns:1fr}.archive-compare-grid figure.plate img{max-height:none}}
 </style>
 </head>
 <body>
@@ -239,12 +249,7 @@ footer li{margin-bottom:4px}
 <section class="entry" id="security" data-who="President Roosevelt, Secretary of Labor Frances Perkins, older Americans with no pensions, and John Today, a retired miner on relief in 1937." data-what="The Social Security Act, which created old age insurance and unemployment insurance, and the idea of a federal safety net." data-when="1935 to 1940" data-where="The White House, and the homes of older Americans across the country.">
  <div class="wrap">
   <div class="folio"><span class="no">Entry 02</span><span>The White House</span><span>August 14, 1935</span><span class="amt">Old age poverty about 1 in 3</span></div>
-  <div class="cols flip">
-   <div class="stack">
-    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/john-today-1937.webp" width="840" height="843" alt="An older man in a work shirt and hat kneels in a clearing and points across the yard." loading="lazy"><figcaption>"John Today, an old miner now receiving six dollars and sixty-five cents a month on relief." Photographed for the Farm Security Administration, May 1937.<small>Russell Lee, Library of Congress, LC-DIG-fsa-8b38580</small></figcaption></figure>
-    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/ss-poster.webp" width="476" height="600" alt="A poster of a smiling old man in glasses with the words More Security for the American Family." loading="lazy"><figcaption>A Social Security Board poster telling older workers about the new insurance.<small>Franklin D. Roosevelt Library, National Archives NAID 195880</small></figcaption></figure>
-   </div>
-   <div class="prose">
+  <div class="prose">
     <h2>A floor under old age</h2>
     <p>Before 1935 most Americans who grew too old to work had three choices: savings, their children, or the county poor farm. The Depression wiped out the first and strained the second. Older Americans were the poorest age group in the country. Six dollars and sixty-five cents a month, what John Today received in relief in 1937, was about 22 cents a day.</p>
     <p>The Social Security Act, signed August 14, 1935, created two insurance systems. Workers and employers would pay a payroll tax, and at 65 a worker would draw a monthly check for life. Workers who lost a job would draw unemployment insurance for a while. The act also gave the states money for poor children and the blind. Roosevelt was careful about what it could do.</p>
@@ -252,7 +257,14 @@ footer li{margin-bottom:4px}
     <p>The first monthly check went to Ida May Fuller, a retired legal secretary in Vermont, in January 1940. It was for $22.54. She had paid about $25 in Social Security taxes. She lived to 100 and collected almost $23,000.</p>
     <p>The New Deal did not reach everyone. Farm workers and household servants were left out of Social Security at first, which excluded about two thirds of Black workers. Those jobs were added in the 1950s.</p>
    </div>
+  <div class="archive-compare">
+   <h3>Relief and the promise of insurance</h3>
+   <div class="archive-compare-grid">
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/john-today-1937.webp" width="840" height="843" alt="An older man in a work shirt and hat kneels in a clearing and points across the yard." loading="lazy"><figcaption><strong class="archive-compare-label">1937 · A miner on relief</strong>"John Today, an old miner now receiving six dollars and sixty-five cents a month on relief." Photographed for the Farm Security Administration, May 1937.<small>Russell Lee, Library of Congress, LC-DIG-fsa-8b38580</small></figcaption></figure>
+    <figure class="plate"><img src="/storyhub/ush9/whose-job/assets/ss-poster.webp" width="476" height="600" alt="A poster of a smiling old man in glasses with the words More Security for the American Family." loading="lazy"><figcaption><strong class="archive-compare-label">Social Security Board · The new insurance</strong>A Social Security Board poster telling older workers about the new insurance.<small>Franklin D. Roosevelt Library, National Archives NAID 195880</small></figcaption></figure>
+   </div>
   </div>
+
  </div>
 </section>
 

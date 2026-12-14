@@ -217,6 +217,16 @@ footer li{margin-bottom:4px}
   .arg{grid-template-columns:1fr}
 }
 @media (max-width:560px){.pair,.cents,.adcols{grid-template-columns:1fr}.tiles{gap:2px}}
+
+.archive-compare{margin:clamp(1.4rem,4vw,2.8rem) 0;padding:clamp(.65rem,2.2vw,1.35rem);border:1px solid #9a8466;background:#f3e8d2;color:#26211c}
+.archive-compare>h3{margin:0 0 .85rem;color:#26211c;font-size:clamp(1.08rem,2.4vw,1.4rem);letter-spacing:normal}
+.archive-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.2rem);align-items:start}
+.archive-compare-grid figure.plate{width:100%;max-width:none;min-width:0;box-sizing:border-box;margin:0;transform:none;background:#fffaf0;color:#26211c}
+.archive-compare-grid figure.plate img{display:block;height:auto;width:100%;max-height:min(65vh,34rem);object-fit:contain;object-position:top center;background:#eee3ce}
+.archive-compare-grid figure.plate figcaption{color:#29241d;font-size:.94rem}
+.archive-compare-grid figure.plate small{color:#574f42}
+.archive-compare-label{display:block;font-weight:750;margin-bottom:.3rem;color:#492e1b}
+@media(max-width:660px){.archive-compare-grid{grid-template-columns:1fr}.archive-compare-grid figure.plate img{max-height:none}}
 </style>
 </head>
 <body>
@@ -407,7 +417,7 @@ footer li{margin-bottom:4px}
 <section class="sh" id="now" data-who="Betty Friedan, Pauli Murray, Aileen Hernandez and the other founders of NOW, younger women's liberation groups, and Shirley Chisholm." data-what="The founding of the National Organization for Women, the women's liberation movement, and the Women's Strike for Equality." data-when="June 1966 to 1972" data-where="Washington, D.C., Atlantic City, Fifth Avenue in New York City, and campuses and living rooms across the country.">
  <div class="wrap">
   <div class="slug"><span class="no">05</span><span class="name">Organizing</span><span class="when">1966 to 1972</span></div>
-  <div class="cols">
+  
    <div class="prose">
     <h2>NOW, and a strike</h2>
     <p>In June 1966 the state commissions on the status of women met in Washington. When the meeting refused even to vote on a resolution asking the EEOC to enforce the sex provision, a group of women met in Betty Friedan's hotel room. Friedan scribbled a name on a napkin: NOW, the National Organization for Women. Its founders included Pauli Murray, a Black lawyer and civil rights activist, and Aileen Hernandez, who had just quit the EEOC and became NOW's second president. NOW's statement of purpose called for women's "full participation in the mainstream of American society now." It lobbied Congress, sued employers, and picketed the EEOC and newspapers over the want ads.</p>
@@ -415,11 +425,15 @@ footer li{margin-bottom:4px}
     <p>On August 26, 1970, fifty years after the Nineteenth Amendment, NOW called the Women's Strike for Equality. Tens of thousands of women marched down Fifth Avenue in New York, and thousands more rallied in other cities. Their three demands were equal opportunity in jobs and education, free child care centers, and the right to abortion.</p>
     <p>The movement was not one voice. Shirley Chisholm of Brooklyn, the first Black woman elected to Congress in 1968, helped found the National Women's Political Caucus in 1971 and ran for president in 1972. Many Black, Latina and working-class women said the movement's leaders too often ignored race and class, and they built organizations of their own.</p>
    </div>
-   <div class="stack">
-    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/poster-1970.webp" width="1000" height="1296" alt="A purple poster with a gold raised fist holding up the head of the Statue of Liberty above the words Women's Liberation." loading="lazy"><figcaption>A Women's Liberation poster, 1970, printed in two colors.<small>Yanker poster collection, Library of Congress, published without copyright notice</small></figcaption></figure>
-    <figure class="plate sm"><img src="/storyhub/ush9/help-wanted/assets/barnard-1971.webp" width="900" height="1152" alt="A white poster with a single-line drawing of a woman's figure above the words Women's Liberation Conference, Barnard and Columbia campuses, March 6 and 7, 1971." loading="lazy"><figcaption>Poster for a women's liberation conference at Barnard and Columbia, March 1971.<small>Yanker poster collection, Library of Congress, LC-DIG-ds-13362</small></figcaption></figure>
+
+  <div class="archive-compare">
+   <h3>Two posters from the women’s movement</h3>
+   <div class="archive-compare-grid">
+    <figure class="plate"><img src="/storyhub/ush9/help-wanted/assets/poster-1970.webp" width="1000" height="1296" alt="A purple poster with a gold raised fist holding up the head of the Statue of Liberty above the words Women's Liberation." loading="lazy"><figcaption><strong class="archive-compare-label">1970 · A movement poster</strong>A Women's Liberation poster, 1970, printed in two colors.<small>Yanker poster collection, Library of Congress, published without copyright notice</small></figcaption></figure>
+    <figure class="plate sm"><img src="/storyhub/ush9/help-wanted/assets/barnard-1971.webp" width="900" height="1152" alt="A white poster with a single-line drawing of a woman's figure above the words Women's Liberation Conference, Barnard and Columbia campuses, March 6 and 7, 1971." loading="lazy"><figcaption><strong class="archive-compare-label">1971 · A campus conference</strong>Poster for a women's liberation conference at Barnard and Columbia, March 1971.<small>Yanker poster collection, Library of Congress, LC-DIG-ds-13362</small></figcaption></figure>
    </div>
   </div>
+
   <figure class="plate" style="margin-top:28px"><img src="/storyhub/ush9/help-wanted/assets/chisholm-1972.webp" width="1300" height="890" alt="Shirley Chisholm sits at a long table with microphones beside Representatives Parren Mitchell and Charles Rangel and others, facing reporters." loading="lazy"><figcaption>Representative Shirley Chisholm announces that she is running for president, January 25, 1972.<small>Thomas J. O'Halloran, U.S. News &amp; World Report collection, Library of Congress, LC-DIG-ppmsca-55925</small></figcaption></figure>
   <div class="desk" id="signDesk">
    <p class="lab">Instrument · Print a sign for August 26, 1970</p>
