@@ -744,6 +744,21 @@ export const storyHubs: StoryHub[] = [
     ]
   },
   {
+    slug: 'bts-final-review',
+    href: '/hubs/bts-final-review.html',
+    title: 'Beyond the Scoreboard Final Review: The Season Playbook',
+    course: 'beyond the scoreboard',
+    unit: 'final exam review',
+    period: '1681–2028',
+    status: 'exam review',
+    question: 'How do the fourteen stories of the semester connect?',
+    blurb: 'Nine visual plays connect the semester: a four thread story map, a 160 year timeline, gatekeeper chains, an evidence sorter, athlete ledgers, data charts and a practice round built like the final.',
+    cover: '/storyhub/bts/friday-night/assets/friday-lights.webp',
+    coverAlt: 'A high school football field at night under bright stadium lights',
+    topics: ['final exam', 'review', 'boxing', 'integration', 'media', 'world war ii', 'olympics'],
+    inside: ['A thread map of fourteen lessons', 'An integration step chart and Okinawa casualty bars', 'Evidence, ledger and job or honor sorters', 'Ten practice questions and an essay planner'],
+  },
+  {
     slug: 'mosquito-bowl',
     href: '/hubs/bts-mosquito-bowl.html',
     title: 'The Mosquito Bowl',

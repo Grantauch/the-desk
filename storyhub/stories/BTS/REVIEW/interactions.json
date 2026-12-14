@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-REVIEW",
+  "interactions": [
+    {
+      "id": "I01",
+      "chapterId": "01-threads",
+      "type": "matrix-filter",
+      "teaches": "Which threads run through which stories, so students can connect lessons across the semester.",
+      "studentAction": "Pick one of four threads or one of fourteen stories.",
+      "feedback": "Matching rows light up, others dim, and a readout names the stories or the story's threads.",
+      "staticFallback": "The full table with labeled marks is readable without any clicks.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I02",
+      "chapterId": "02-timeline",
+      "type": "timeline-chains",
+      "teaches": "How events across 160 years cause and echo each other.",
+      "studentAction": "Pick a chain or tap any dot.",
+      "feedback": "Chain events stay lit, arcs connect them and a paragraph explains the link. A dot opens its event card.",
+      "staticFallback": "Every dot is a focusable button with its year and title as the label.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I03",
+      "chapterId": "03-gates",
+      "type": "gate-chain",
+      "teaches": "Legitimacy and access depend on a chain of gatekeepers.",
+      "studentAction": "Tap each gate in three chains.",
+      "feedback": "A readout names who held the gate and what they did.",
+      "staticFallback": "Gates are buttons with visible labels.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I04",
+      "chapterId": "03-gates",
+      "type": "step-chart",
+      "teaches": "Integration took twelve years after one door opened.",
+      "studentAction": "Tap a step.",
+      "feedback": "The readout names the year, the running total and the teams that joined.",
+      "staticFallback": "The chart has a text description and each step is a labeled button.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I05",
+      "chapterId": "04-evidence",
+      "type": "claim-choice",
+      "teaches": "What a source can prove versus what goes too far.",
+      "studentAction": "Choose one of two claims for seven pieces of evidence.",
+      "feedback": "The choice is marked supported or too far with an explanation, and a counter tracks progress.",
+      "staticFallback": "Plain buttons with text feedback.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I06",
+      "chapterId": "05-ledger",
+      "type": "sort-ledger",
+      "teaches": "Building a ledger of what was asked and what came back, practice for exam Prompt 1.",
+      "studentAction": "Sort each fact into asked or came back for four athletes.",
+      "feedback": "Facts land in a column marked correct or wrong, wrong ones can be moved back, and a beam tilts with the counts.",
+      "staticFallback": "Columns list sorted facts in text and the beam has a text summary.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I07",
+      "chapterId": "06-heels",
+      "type": "log-bar-chart",
+      "teaches": "How quickly promoters turned news into villains.",
+      "studentAction": "Scroll the chart into view.",
+      "feedback": "Bars grow to their values on a log scale with labeled day counts.",
+      "staticFallback": "Bars appear at full length under reduced motion and the chart has a text description.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I08",
+      "chapterId": "07-chances",
+      "type": "job-or-honor",
+      "teaches": "Separating a second chance from a reward.",
+      "studentAction": "Sort six Vick decisions into job or honor.",
+      "feedback": "Each choice is marked with a one line reason and a counter.",
+      "staticFallback": "Plain buttons with text feedback.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I09",
+      "chapterId": "08-war",
+      "type": "unit-grid-and-bars",
+      "teaches": "The human cost of the war and who the film leaves out.",
+      "studentAction": "Toggle the helmet grid to June 1945 and mark the film's least shown group.",
+      "feedback": "Fifteen of sixty five shapes turn red, and the civilian bar is marked with a note.",
+      "staticFallback": "The notes state every number in text.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I10",
+      "chapterId": "10-practice",
+      "type": "written-response",
+      "teaches": "Writing with a thread, a claim and evidence.",
+      "studentAction": "Write short answers in seven boxes.",
+      "feedback": "Saves through Turn In.",
+      "staticFallback": "Plain textareas.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    },
+    {
+      "id": "I11",
+      "chapterId": "10-practice",
+      "type": "practice-quiz",
+      "teaches": "Concept questions in the style of the final.",
+      "studentAction": "Answer ten questions.",
+      "feedback": "Each answer is marked with an explanation and a running count.",
+      "staticFallback": "Plain buttons with text feedback.",
+      "identityFit": "Drawn as a play on the slate board.",
+      "status": "implemented"
+    }
+  ]
+}

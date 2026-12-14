@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-REVIEW",
+  "title": "Beyond the Scoreboard Final Review: The Season Playbook",
+  "referenceImplementation": false,
+  "identity": {
+    "tone": [
+      "coach's film room",
+      "clear and direct",
+      "review that connects"
+    ],
+    "paletteIntent": "Slate chalkboard ground with chalk white type. One chalk color per course thread: gold for business and labor, blue for media and technology, red for law and government, green for who gets to play. Gold also marks selection and focus.",
+    "typographyIntent": "Oswald in caps for play titles and stat numbers, Source Serif 4 for reading, IBM Plex Mono for labels, years and chart axes.",
+    "textureLanguage": [
+      "slate board",
+      "chalk lines",
+      "outlined play numbers",
+      "stat sheet labels"
+    ],
+    "shapeLanguage": "Square boards with thin chalk borders, nodes joined by arrows like a drawn play, outlined numerals for each play.",
+    "motionGrammar": [
+      "accumulation: bars grow in when the lag chart scrolls into view",
+      "state change: the helmet grid recolors for June 1945",
+      "tilt: the ledger beam leans as facts are sorted"
+    ],
+    "interactionSignature": [
+      "filter fourteen stories by thread",
+      "light up chains of events on one timeline",
+      "sort evidence, ledger facts and Vick decisions with feedback that explains each answer"
+    ],
+    "densityRhythm": "Nine plays, each one big idea, one drawn visual and one short written move, then a ten question practice round and an essay plan.",
+    "archivalBehavior": "Reuses photographs already cleared in the semester's hubs, credited beside each one. One British Pathe newsreel plays through a click to load YouTube embed.",
+    "endingLanguage": "The two real exam prompts and three boxes that build a claim and two pieces of evidence, then Turn In."
+  },
+  "assetToInterfaceTranslation": {
+    "paletteSource": "Chalk on slate, with thread colors chosen to stay readable at 4.5 to 1 on the board.",
+    "edgeTreatment": "One pixel chalk borders and a five pixel thread color bar on the top or left edge of active pieces.",
+    "controlLanguage": "Thread buttons, gate buttons, evidence claim buttons, ledger sort buttons and job or honor toggles. Every color mark carries a text label.",
+    "spacingLanguage": "Generous space between plays, dense boards inside them.",
+    "transitionLanguage": "Short fades and bar growth. Under reduced motion every visual appears in its final state."
+  }
+}

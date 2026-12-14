@@ -153,4 +153,5 @@ export const classPeriods: Record<string, number> = {
   'bts-the-bargain': 1, // about 29 min, 788 words, 4 answers
   'bts-who-lost-when-robinson-won': 1, // about 30 min, 952 words, 4 answers
   'ush9-wwii-1940': 2, // about 72 min, 1,768 words, 13 answers
+  'bts-final-review': 2, // about 70 min, 4,600 words, 9 answers, 10 practice questions
 };
