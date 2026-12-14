@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Beyond the Scoreboard Final Review: The Season Playbook | the desk</title>
+<meta name="description" content="The Beyond the Scoreboard final review: fourteen stories from boxing's first rules to the 2028 Olympics, drawn as plays that show how the semester connects.">
+<link rel="canonical" href="https://grant-desk.com/hubs/bts-final-review.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Beyond the Scoreboard Final Review: The Season Playbook">
+<meta property="og:description" content="Fourteen stories, four threads and one exam. A visual study guide for the Beyond the Scoreboard final.">
+<meta property="og:url" content="https://grant-desk.com/hubs/bts-final-review.html">
+<meta property="og:image" content="https://grant-desk.com/storyhub/bts/friday-night/assets/friday-lights.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Story DNA: a coach's season playbook on a slate chalkboard. Every big idea from the semester is drawn as a play: nodes, arrows and stat lines in chalk, with one chalk color for each of the four threads. */
+:root {
+  --slate: #121A17;
+  --slate-2: #1A2420;
+  --slate-3: #23302A;
+  --chalk: #ECE8DC;
+  --chalk-2: #BEB9AB;
+  --line: rgba(236,232,220,0.22);
+  --gold: #F2C14E;
+  --blue: #7DB8E6;
+  --red: #EE8270;
+  --green: #95CF83;
+  --font-display: "Oswald", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--slate); color: var(--chalk);
+  font-family: var(--font-body); font-size: 1.1rem; line-height: 1.6;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(236,232,220,0.05), transparent 55%),
+    radial-gradient(ellipse at 90% 40%, rgba(236,232,220,0.04), transparent 50%);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+img { max-width: 100%; display: block; }
+a { color: var(--blue); }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 60; background: var(--gold); color: var(--slate); padding: 10px 14px; font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.02; margin: 0; text-transform: uppercase; letter-spacing: 0.01em; text-wrap: balance; }
+h1 { font-size: clamp(3rem, 10vw, 7rem); font-weight: 700; }
+h2 { font-size: clamp(2rem, 5.4vw, 3.4rem); margin-bottom: 14px; }
+h3 { font-size: clamp(1.25rem, 2.6vw, 1.6rem); margin-bottom: 8px; }
+p { margin: 0 0 14px; }
+.mono { font-family: var(--font-mono); }
+.eyebrow { font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 12px; }
+.lede { font-size: clamp(1.15rem, 2.2vw, 1.4rem); max-width: 46rem; color: var(--chalk); }
+.muted { color: var(--chalk-2); }
+button { font: inherit; color: inherit; }
+button:focus-visible, a:focus-visible, textarea:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* hero */
+.hero { position: relative; min-height: 88vh; display: flex; align-items: flex-end; overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.55) brightness(0.55) contrast(1.1); }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,26,23,0.25) 0%, rgba(18,26,23,0.55) 45%, rgba(18,26,23,0.97) 100%); }
+.hero .wrap { position: relative; z-index: 2; padding-top: 120px; padding-bottom: 56px; width: 100%; }
+.hero .credit { position: absolute; right: 14px; top: 12px; z-index: 3; font-size: 0.75rem; color: var(--chalk-2); font-family: var(--font-mono); }
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.stat { border: 1px solid var(--line); background: rgba(18,26,23,0.7); padding: 10px 16px; }
+.stat b { display: block; font-family: var(--font-display); font-size: 2rem; line-height: 1; color: var(--gold); }
+.stat span { font-family: var(--font-mono); font-size: 0.8rem; color: var(--chalk-2); text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* plays */
+.play { padding: 84px 0 40px; border-bottom: 1px solid var(--line); }
+.play-head { display: grid; grid-template-columns: auto 1fr; gap: 6px 22px; align-items: start; margin-bottom: 26px; }
+.play-num { font-family: var(--font-display); font-size: clamp(3.4rem, 9vw, 6rem); line-height: 0.85; color: transparent; -webkit-text-stroke: 2px var(--chalk-2); }
+.board { background: var(--slate-2); border: 1px solid var(--line); padding: clamp(16px, 3vw, 28px); margin: 22px 0; position: relative; }
+.board-title { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chalk-2); margin-bottom: 14px; }
+.note { font-size: 0.98rem; color: var(--chalk-2); }
+figure { margin: 0; }
+figcaption { font-size: 0.85rem; color: var(--chalk-2); margin-top: 8px; font-family: var(--font-mono); line-height: 1.45; }
+.split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: start; }
+.split.even { grid-template-columns: 1fr 1fr; }
+@media (max-width: 820px) { .split, .split.even { grid-template-columns: 1fr; } }
+.photo img { width: 100%; height: auto; border: 1px solid var(--line); }
+.photo.bw img { filter: grayscale(0.3) contrast(1.05); }
+
+/* thread colors: color is never the only signal, every mark carries a label */
+.t-business { --tc: var(--gold); }
+.t-media { --tc: var(--blue); }
+.t-law { --tc: var(--red); }
+.t-who { --tc: var(--green); }
+.chip { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid var(--tc, var(--line)); color: var(--tc, var(--chalk)); padding: 2px 8px; }
+
+/* play 1 matrix */
+.threads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
+@media (max-width: 760px) { .threads { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .threads { grid-template-columns: 1fr; } }
+.thread-btn { text-align: left; background: var(--slate-3); border: 1px solid var(--line); border-top: 5px solid var(--tc); padding: 12px 14px; cursor: pointer; min-height: 48px; }
+.thread-btn b { display: block; font-family: var(--font-display); font-size: 1.15rem; text-transform: uppercase; color: var(--tc); }
+.thread-btn span { font-size: 0.92rem; color: var(--chalk-2); }
+.thread-btn[aria-pressed="true"] { background: #2C3B34; box-shadow: inset 0 0 0 2px var(--tc); }
+.matrix-scroll { overflow-x: auto; position: relative; }
+.matrix td { position: relative; }
+table.matrix { width: 100%; border-collapse: collapse; min-width: 560px; }
+.matrix th, .matrix td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: center; }
+.matrix th[scope="row"] { text-align: left; font-weight: 400; }
+.matrix thead th { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--tc, var(--chalk-2)); }
+.row-btn { background: none; border: 0; padding: 6px 4px; cursor: pointer; text-align: left; width: 100%; min-height: 40px; }
+.row-btn .yr { font-family: var(--font-mono); font-size: 0.75rem; color: var(--chalk-2); display: block; }
+.row-btn[aria-pressed="true"] { color: var(--gold); }
+.dot { display: inline-block; width: 18px; height: 18px; border-radius: 50%; background: var(--tc); }
+.dot-cell .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.matrix tr.dim { opacity: 0.25; }
+.matrix tr.hot th, .matrix tr.hot td { background: rgba(242,193,78,0.08); }
+.readout { margin-top: 16px; border-left: 4px solid var(--gold); padding: 12px 16px; background: var(--slate-3); min-height: 70px; }
+
+/* play 2 timeline */
+.tl-chains { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.chain-btn { background: var(--slate-3); border: 1px solid var(--line); padding: 8px 14px; cursor: pointer; min-height: 44px; }
+.chain-btn[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
+.tl-scroll { overflow-x: auto; padding-bottom: 6px; }
+#timeline { display: block; min-width: 860px; width: 100%; height: auto; }
+#timeline .ev { cursor: pointer; }
+#timeline .ev:focus { outline: none; }
+#timeline .ev:focus circle.hit, #timeline .ev.sel circle.hit { stroke: var(--gold); stroke-width: 3; }
+#timeline .ev.faded { opacity: 0.2; }
+#timeline .yl { opacity: 0; font-size: 11px; fill: var(--chalk); }
+#timeline .ev.sel .yl, #timeline .ev:focus .yl { opacity: 1; }
+#timeline text { font-family: var(--font-mono); fill: var(--chalk-2); font-size: 12px; }
+.ev-card { margin-top: 14px; border: 1px solid var(--line); padding: 14px 16px; background: var(--slate-3); min-height: 92px; }
+.ev-card b { font-family: var(--font-display); font-size: 1.3rem; color: var(--gold); margin-right: 8px; }
+
+/* play 3 gates */
+.gates { display: grid; gap: 18px; }
+.gate-row { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; }
+@media (max-width: 760px) { .gate-row { grid-template-columns: 1fr; } }
+.gate-label { font-family: var(--font-display); text-transform: uppercase; font-size: 1.15rem; line-height: 1.1; }
+.gate-label span { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--chalk-2); letter-spacing: 0.05em; }
+.gate-line { display: flex; align-items: stretch; gap: 0; flex-wrap: wrap; }
+.gate { background: var(--slate-3); border: 2px solid var(--chalk-2); padding: 10px 12px; cursor: pointer; min-height: 56px; min-width: 120px; flex: 1; text-align: left; position: relative; }
+.gate small { display: block; font-family: var(--font-mono); font-size: 0.7rem; color: var(--chalk-2); text-transform: uppercase; }
+.gate[aria-pressed="true"] { border-color: var(--gold); background: #2E3B30; }
+.arrow { align-self: center; width: 26px; text-align: center; color: var(--chalk-2); font-family: var(--font-mono); }
+.gate.result { border-style: dashed; cursor: default; }
+.gate-read { margin-top: 16px; border-left: 4px solid var(--gold); padding: 12px 16px; background: var(--slate-3); min-height: 70px; }
+#stairs { width: 100%; height: auto; display: block; }
+#stairs text { font-family: var(--font-mono); fill: var(--chalk-2); font-size: 12px; }
+#stairs .pt { cursor: pointer; }
+#stairs .pt:focus { outline: none; }
+#stairs .pt:focus circle, #stairs .pt.sel circle { stroke: var(--gold); stroke-width: 3; }
+
+/* play 4 evidence */
+.ev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.evcard { background: var(--slate-3); border: 1px solid var(--line); padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.evcard img { width: 100%; height: 170px; object-fit: cover; border: 1px solid var(--line); }
+.evcard .src { font-family: var(--font-display); text-transform: uppercase; font-size: 1.15rem; }
+.claim { text-align: left; background: var(--slate-2); border: 1px solid var(--line); padding: 10px 12px; cursor: pointer; min-height: 48px; }
+.claim.right { border-color: var(--green); box-shadow: inset 4px 0 0 var(--green); }
+.claim.wrong { border-color: var(--red); box-shadow: inset 4px 0 0 var(--red); }
+.verdict { font-size: 0.95rem; min-height: 1.5em; }
+.verdict b { font-family: var(--font-mono); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.06em; }
+.tally { font-family: var(--font-mono); color: var(--gold); margin-top: 12px; }
+
+/* play 5 ledger */
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.tab { background: var(--slate-3); border: 1px solid var(--line); padding: 8px 16px; cursor: pointer; min-height: 44px; font-family: var(--font-display); text-transform: uppercase; font-size: 1.05rem; }
+.tab[aria-selected="true"] { border-color: var(--gold); color: var(--gold); }
+.ledger { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 700px) { .ledger { grid-template-columns: 1fr; } }
+.col { border: 1px solid var(--line); padding: 12px; min-height: 140px; background: var(--slate-2); }
+.col h3 { font-size: 1.05rem; }
+.col.cost h3 { color: var(--red); }
+.col.back h3 { color: var(--green); }
+.pile { display: grid; gap: 8px; margin-bottom: 14px; }
+.item { background: var(--slate-3); border: 1px solid var(--line); padding: 10px 12px; display: grid; gap: 8px; }
+.item .acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.item .acts button { background: var(--slate-2); border: 1px solid var(--line); padding: 6px 10px; cursor: pointer; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; min-height: 40px; }
+.placed { background: var(--slate-3); border-left: 4px solid var(--chalk-2); padding: 8px 10px; margin-top: 8px; font-size: 0.98rem; }
+.placed.ok { border-left-color: var(--green); }
+.placed.no { border-left-color: var(--red); }
+.placed i { display: block; font-style: normal; font-family: var(--font-mono); font-size: 0.75rem; color: var(--chalk-2); text-transform: uppercase; }
+.beam-wrap { margin-top: 18px; }
+#beam { width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto; }
+#beam .bar { transition: transform 0.6s ease; transform-origin: 260px 70px; }
+
+/* play 6 */
+#lag { width: 100%; height: auto; display: block; }
+#lag text { font-family: var(--font-mono); fill: var(--chalk-2); font-size: 13px; }
+#lag .lbl { fill: var(--chalk); font-size: 14px; }
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); }
+.vs > div { padding: 14px 16px; }
+.vs > div + div { border-left: 1px solid var(--line); }
+@media (max-width: 640px) { .vs { grid-template-columns: 1fr; } .vs > div + div { border-left: 0; border-top: 1px solid var(--line); } }
+.vs h3 { font-size: 1rem; color: var(--chalk-2); }
+.video { position: relative; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); }
+.video button { position: absolute; inset: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.2), rgba(0,0,0,0.75)), var(--poster) center / cover no-repeat; border: 0; cursor: pointer; display: flex; align-items: flex-end; justify-content: flex-start; padding: 16px; text-align: left; }
+.video button span { font-family: var(--font-display); text-transform: uppercase; font-size: 1.2rem; }
+.video button span::before { content: "▶ "; color: var(--gold); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* play 7 */
+.sorter { display: grid; gap: 10px; }
+.dec { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; background: var(--slate-3); border: 1px solid var(--line); padding: 10px 12px; }
+@media (max-width: 560px) { .dec { grid-template-columns: 1fr; } }
+.dec .yr { font-family: var(--font-mono); font-size: 0.78rem; color: var(--chalk-2); display: block; }
+.dec .pick { display: flex; gap: 6px; }
+.dec .pick button { background: var(--slate-2); border: 1px solid var(--line); padding: 6px 12px; cursor: pointer; min-height: 44px; font-family: var(--font-mono); text-transform: uppercase; font-size: 0.8rem; }
+.dec .pick button.right { border-color: var(--green); color: var(--green); }
+.dec .pick button.wrong { border-color: var(--red); color: var(--red); }
+.dec .why { grid-column: 1 / -1; font-size: 0.95rem; color: var(--chalk-2); }
+.clockline { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; }
+.clockline li { background: var(--slate-3); border: 1px solid var(--line); border-top: 4px solid var(--chalk-2); padding: 10px 12px; flex: 1 1 130px; font-size: 0.98rem; line-height: 1.35; }
+.clockline li.hot { border-top-color: var(--red); }
+.clockline li b { display: block; font-family: var(--font-mono); font-size: 0.78rem; color: var(--gold); font-weight: 600; margin-bottom: 4px; }
+.clockline li.gap { flex: 0 0 auto; background: none; border: 0; align-self: center; font-family: var(--font-mono); font-size: 0.8rem; color: var(--chalk-2); padding: 0 2px; }
+.clockline li.gap::before { content: "→ "; color: var(--gold); }
+.cando { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .cando { grid-template-columns: 1fr; } }
+.cando > div { border: 1px solid var(--line); padding: 12px 14px; background: var(--slate-3); }
+.cando h3 { font-size: 1rem; }
+.cando .yes h3 { color: var(--green); }
+.cando .no h3 { color: var(--red); }
+
+/* play 8 */
+.helmets { display: grid; grid-template-columns: repeat(13, 1fr); gap: 6px; max-width: 560px; }
+.helmets span { aspect-ratio: 1; border-radius: 50% 50% 40% 40%; background: var(--chalk-2); opacity: 0.75; transition: background 0.4s ease, opacity 0.4s ease; }
+.helmets.reveal span.k { background: var(--red); opacity: 1; }
+#oki { width: 100%; height: auto; display: block; }
+#oki text { font-family: var(--font-mono); fill: var(--chalk-2); font-size: 13px; }
+#oki .lbl { fill: var(--chalk); font-size: 14px; }
+.toggle { background: var(--slate-3); border: 1px solid var(--line); padding: 8px 14px; cursor: pointer; min-height: 44px; margin-top: 12px; }
+.toggle[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
+
+/* play 9 */
+#finish { width: 100%; height: auto; display: block; }
+#finish text { font-family: var(--font-mono); fill: var(--chalk-2); font-size: 12px; }
+#finish .lbl { fill: var(--chalk); font-size: 13px; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 700px) { .duo { grid-template-columns: 1fr; } }
+.duo figure img { width: 100%; height: 230px; object-fit: cover; border: 1px solid var(--line); }
+
+/* practice */
+.quiz { display: grid; gap: 16px; }
+.q { background: var(--slate-2); border: 1px solid var(--line); padding: 16px; }
+.q p.stem { font-weight: 600; }
+.opts { display: grid; gap: 8px; }
+.opt { text-align: left; background: var(--slate-3); border: 1px solid var(--line); padding: 10px 12px; cursor: pointer; min-height: 48px; }
+.opt.right { border-color: var(--green); box-shadow: inset 4px 0 0 var(--green); }
+.opt.wrong { border-color: var(--red); box-shadow: inset 4px 0 0 var(--red); }
+.q .why { margin-top: 10px; font-size: 0.97rem; color: var(--chalk-2); }
+.score { font-family: var(--font-mono); color: var(--gold); font-size: 1.1rem; }
+
+/* answer boxes */
+.answer { background: var(--slate-2); border: 1px solid var(--line); border-top: 4px solid var(--gold); padding: 16px; margin: 22px 0; }
+.answer label { display: block; font-weight: 600; margin-bottom: 8px; }
+.answer .hint { font-size: 0.92rem; color: var(--chalk-2); margin-bottom: 8px; }
+textarea { width: 100%; min-height: 130px; background: #0E1512; color: var(--chalk); border: 1px solid var(--chalk-2); padding: 12px; font: inherit; font-size: 1.02rem; line-height: 1.5; resize: vertical; }
+textarea::placeholder { color: #8E8A7E; }
+.prompts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0; }
+@media (max-width: 760px) { .prompts { grid-template-columns: 1fr; } }
+.prompt { border: 1px solid var(--gold); padding: 16px; background: var(--slate-2); }
+.prompt h3 { color: var(--gold); }
+footer.end { padding: 48px 0 80px; }
+.sources { font-size: 0.9rem; color: var(--chalk-2); }
+.sources li { margin-bottom: 6px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to the plays</a>
+
+<header class="hero">
+  <img src="/storyhub/bts/friday-night/assets/friday-lights.webp" alt="A high school football field at night under bright stadium lights with a crowd in the stands" width="1600" height="563">
+  <p class="credit">Celina, Texas, 2021 · Heidi Knapp, CC BY SA 4.0</p>
+  <div class="wrap">
+    <p class="eyebrow">Beyond the Scoreboard · Final exam review</p>
+    <h1>The Season Playbook</h1>
+    <p class="lede">Fourteen stories from boxing's first rulebook to the 2028 Olympics. Each play below takes one big idea from the semester and draws it, so you can see how the lessons connect before the final.</p>
+    <div class="stats">
+      <div class="stat"><b>14</b><span>stories</span></div>
+      <div class="stat"><b>4</b><span>threads</span></div>
+      <div class="stat"><b>9</b><span>plays</span></div>
+      <div class="stat"><b>1</b><span>written response</span></div>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+<!-- PLAY 1 -->
+<section class="play" id="play1" aria-labelledby="h-play1">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">01</div><div>
+      <p class="eyebrow">Play 1 · The four threads</p>
+      <h2 id="h-play1">Four threads run through every story</h2>
+      <p class="lede">A score tells you who won. Every lesson this semester pulled on at least one of four threads that explain what happened behind it. Pick a thread to see which stories it ties together, or pick a story to see where its threads cross.</p>
+    </div></div>
+
+    <div class="board">
+      <p class="board-title">The threads</p>
+      <div class="threads" role="group" aria-label="Choose a thread">
+        <button class="thread-btn t-business" data-thread="business" aria-pressed="false"><b>Business and labor</b><span>Who makes the money, who does the work, who carries the risk?</span></button>
+        <button class="thread-btn t-media" data-thread="media" aria-pressed="false"><b>Media and technology</b><span>Who tells the story, and how far does it travel?</span></button>
+        <button class="thread-btn t-law" data-thread="law" aria-pressed="false"><b>Law and government</b><span>Who writes the rules, and who enforces them?</span></button>
+        <button class="thread-btn t-who" data-thread="who" aria-pressed="false"><b>Who gets to play</b><span>Who decides who is allowed in, and who is kept out?</span></button>
+      </div>
+      <div class="matrix-scroll">
+        <table class="matrix" id="matrix">
+          <caption class="sr-only">Fourteen stories and the threads each one pulls on</caption>
+          <thead><tr><th scope="col" style="text-align:left">Story</th><th scope="col" class="t-business">Business</th><th scope="col" class="t-media">Media</th><th scope="col" class="t-law">Law</th><th scope="col" class="t-who">Who plays</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="readout" id="readout" aria-live="polite">Pick a thread or a story.</div>
+    </div>
+
+    <div class="answer">
+      <label for="q-thread">Pick one thread. Name two stories it connects and explain what they have in common.</label>
+      <p class="hint">3 to 5 sentences. Use a name, date or number from each story.</p>
+      <textarea id="q-thread" name="Final review: one thread, two stories" placeholder="The thread … connects … and … because …"></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 2 -->
+<section class="play" id="play2" aria-labelledby="h-play2">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">02</div><div>
+      <p class="eyebrow">Play 2 · The season on one line</p>
+      <h2 id="h-play2">160 years on one line</h2>
+      <p class="lede">The semester jumped around in time. Put every story on one line and the connections show up. Jack Johnson's title in 1908 shaped Joe Louis's rules in the 1930s. Robinson's debut in 1947 did not finish the job until 1959. Pick a chain to light it up, or tap any dot.</p>
+    </div></div>
+    <div class="board">
+      <p class="board-title">Chains to follow</p>
+      <div class="tl-chains" role="group" aria-label="Highlight a chain of events">
+        <button class="chain-btn" data-chain="champs" aria-pressed="false">Johnson to Louis to Robinson to Ali</button>
+        <button class="chain-btn" data-chain="doors" aria-pressed="false">One door at a time</button>
+        <button class="chain-btn" data-chain="news" aria-pressed="false">From the news to the ring</button>
+        <button class="chain-btn" data-chain="all" aria-pressed="true">Show everything</button>
+      </div>
+      <div class="tl-scroll"><svg id="timeline" viewBox="0 0 1060 172" role="group" aria-label="Timeline from 1867 to 2028. Each dot is an event from a lesson."></svg></div>
+      <div class="ev-card" id="evcard" aria-live="polite">Tap a dot to read the event. The first fight rules came even earlier: a duke's bet between two servants in 1681 and Broughton's rules in 1743.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 3 -->
+<section class="play" id="play3" aria-labelledby="h-play3">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">03</div><div>
+      <p class="eyebrow">Play 3 · Gatekeepers</p>
+      <h2 id="h-play3">One open door is not an open league</h2>
+      <p class="lede">In three different sports, getting on the field depended on a chain of people who each controlled a door. Tap each gate to see who held it and what they did.</p>
+    </div></div>
+    <div class="board">
+      <p class="board-title">Three chains of gatekeepers</p>
+      <div class="gates">
+        <div class="gate-row"><div class="gate-label">Bishop Sycamore<span>BS High · 2021</span></div>
+          <div class="gate-line">
+            <button class="gate" data-g="bs1" aria-pressed="false"><small>Gate 1</small>Ohio paperwork</button><span class="arrow" aria-hidden="true">→</span>
+            <button class="gate" data-g="bs2" aria-pressed="false"><small>Gate 2</small>The promoter</button><span class="arrow" aria-hidden="true">→</span>
+            <button class="gate" data-g="bs3" aria-pressed="false"><small>Gate 3</small>ESPN</button><span class="arrow" aria-hidden="true">→</span>
+            <div class="gate result"><small>Result</small>58 to 0 on national TV</div>
+          </div></div>
+        <div class="gate-row"><div class="gate-label">Major Taylor<span>The Entry List · 1894 to 1932</span></div>
+          <div class="gate-line">
+            <button class="gate" data-g="mt1" aria-pressed="false"><small>Gate 1</small>The League, 1894</button><span class="arrow" aria-hidden="true">→</span>
+            <button class="gate" data-g="mt2" aria-pressed="false"><small>Gate 2</small>Meet promoters</button><span class="arrow" aria-hidden="true">→</span>
+            <button class="gate" data-g="mt3" aria-pressed="false"><small>Gate 3</small>Riders on the track</button><span class="arrow" aria-hidden="true">→</span>
+            <div class="gate result"><small>Result</small>World champion, unmarked grave</div>
+          </div></div>
+        <div class="gate-row"><div class="gate-label">Jackie Robinson<span>Scouting Report and The Bargain · 1945 to 1959</span></div>
+          <div class="gate-line">
+            <button class="gate" data-g="jr1" aria-pressed="false"><small>Gate 1</small>Branch Rickey</button><span class="arrow" aria-hidden="true">→</span>
+            <button class="gate" data-g="jr2" aria-pressed="false"><small>Gate 2</small>Ford Frick</button><span class="arrow" aria-hidden="true">→</span>
+            <button class="gate" data-g="jr3" aria-pressed="false"><small>Gate 3</small>The other 15 owners</button><span class="arrow" aria-hidden="true">→</span>
+            <div class="gate result"><small>Result</small>Last team in 1959</div>
+          </div></div>
+      </div>
+      <div class="gate-read" id="gateread" aria-live="polite">Tap a gate.</div>
+    </div>
+
+    <div class="board">
+      <p class="board-title">How long one open door took to open the rest · major league teams with a Black player</p>
+      <svg id="stairs" viewBox="0 0 760 330" role="group" aria-label="Step chart of major league teams that had fielded a Black player, from 3 in 1947 to all 16 in 1959"></svg>
+      <div class="ev-card" id="stairread" aria-live="polite">Twelve years passed between Robinson's debut and the last team. Tap a step to see which teams joined that year.</div>
+    </div>
+
+    <div class="split even">
+      <figure class="photo bw"><img src="/storyhub/bts/the-entry-list/assets/queens-park.webp" alt="The empty cycling track at Queen's Park in Montreal, 1899" width="960" height="788" loading="lazy"><figcaption>Queen's Park, Montreal, 1899, where Taylor won the world sprint title. Public domain.</figcaption></figure>
+      <figure class="photo"><img src="/storyhub/bts/the-bargain/assets/ebbets.webp" alt="A vintage postcard view of Ebbets Field in Brooklyn" width="1500" height="966" loading="lazy"><figcaption>Ebbets Field, Brooklyn, where Robinson debuted on April 15, 1947, on a vintage postcard.</figcaption></figure>
+    </div>
+
+    <div class="answer">
+      <label for="q-gates">Pick one gate from any chain. Who held it, and what could they have done differently?</label>
+      <p class="hint">3 to 5 sentences.</p>
+      <textarea id="q-gates" name="Final review: one gatekeeper" placeholder="The gate held by … could have … because …"></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 4 -->
+<section class="play" id="play4" aria-labelledby="h-play4">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">04</div><div>
+      <p class="eyebrow">Play 4 · Reading evidence</p>
+      <h2 id="h-play4">What can this evidence prove?</h2>
+      <p class="lede">The most common wrong answer on a history test claims a source proves more than it can. Each card shows a piece of evidence from the semester. Choose the claim it can actually support.</p>
+    </div></div>
+    <div class="ev-grid" id="evgrid"></div>
+    <p class="tally" id="evtally" aria-live="polite">0 of 7 checked</p>
+  </div>
+</section>
+
+<!-- PLAY 5 -->
+<section class="play" id="play5" aria-labelledby="h-play5">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">05</div><div>
+      <p class="eyebrow">Play 5 · The ledger</p>
+      <h2 id="h-play5">What the country asked, what it gave back</h2>
+      <p class="lede">Ali, Louis, Robinson and Taylor each faced rules other athletes did not. A ledger puts the costs on one side and what came back on the other. Sort each fact. The scale tips as you go.</p>
+    </div></div>
+    <div class="split">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Choose an athlete">
+          <button class="tab" role="tab" id="tab-ali" aria-selected="true" aria-controls="ledgerpanel" data-a="ali">Ali</button>
+          <button class="tab" role="tab" id="tab-louis" aria-selected="false" aria-controls="ledgerpanel" data-a="louis">Louis</button>
+          <button class="tab" role="tab" id="tab-robinson" aria-selected="false" aria-controls="ledgerpanel" data-a="robinson">Robinson</button>
+          <button class="tab" role="tab" id="tab-taylor" aria-selected="false" aria-controls="ledgerpanel" data-a="taylor">Taylor</button>
+        </div>
+        <div id="ledgerpanel" role="tabpanel" aria-labelledby="tab-ali">
+          <div class="pile" id="pile"></div>
+          <div class="ledger">
+            <div class="col cost"><h3>What it asked or cost him</h3><div id="colcost"></div></div>
+            <div class="col back"><h3>What came back</h3><div id="colback"></div></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <figure class="photo bw" id="ledgerphoto"><img id="ledgerimg" src="/storyhub/bts/whats-my-name/assets/a07-press-1967.jpg" alt="Muhammad Ali in a suit speaking in front of newsreel cameras and microphones" width="640" height="534" loading="lazy"><figcaption id="ledgercap">Muhammad Ali facing reporters, 1967.</figcaption></figure>
+        <div class="beam-wrap">
+          <svg id="beam" viewBox="0 0 520 170" role="img" aria-label="A balance scale comparing what was asked with what came back"><line x1="260" y1="70" x2="260" y2="160" stroke="#BEB9AB" stroke-width="4"/><path d="M230 160 H290" stroke="#BEB9AB" stroke-width="4"/><g class="bar" id="beambar"><line x1="60" y1="70" x2="460" y2="70" stroke="#ECE8DC" stroke-width="5"/><rect x="40" y="76" width="120" height="34" fill="#2A1E1C" stroke="#EE8270"/><text x="100" y="98" text-anchor="middle" fill="#EE8270" font-family="IBM Plex Mono, monospace" font-size="14" id="beamcost">Asked 0</text><rect x="360" y="76" width="120" height="34" fill="#1E2A1C" stroke="#95CF83"/><text x="420" y="98" text-anchor="middle" fill="#95CF83" font-family="IBM Plex Mono, monospace" font-size="14" id="beamback">Back 0</text></g><circle cx="260" cy="70" r="7" fill="#F2C14E"/></svg>
+          <p class="note" id="beamnote" aria-live="polite">Sort the facts to load the scale.</p>
+        </div>
+      </div>
+    </div>
+    <div class="answer">
+      <label for="q-ledger">Pick one of the four athletes. Was the trade fair? Use one fact from each side of the ledger.</label>
+      <p class="hint">4 to 6 sentences. This is practice for Prompt 1 on the final.</p>
+      <textarea id="q-ledger" name="Final review: the ledger" placeholder="The country asked … to … but gave back … I think the trade was … because …"></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 6 -->
+<section class="play" id="play6" aria-labelledby="h-play6">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">06</div><div>
+      <p class="eyebrow">Play 6 · Villains from the headlines</p>
+      <h2 id="h-play6">How fast wrestling answered the news</h2>
+      <p class="lede">Wrestling promoters built their villains out of whatever the crowd feared in the news. The chart shows the days between a front page and the matching villain in the ring.</p>
+    </div></div>
+    <div class="board">
+      <p class="board-title">Days from the headline to the ring · log scale</p>
+      <svg id="lag" viewBox="0 0 760 300" role="img" aria-label="Bar chart on a log scale. Iran hostage crisis to Iron Sheik title, 1,513 days. Bombing of Iraq to Sgt. Slaughter title, 2 days. France opposing the Iraq invasion to La Resistance debut, 39 days. Crimea annexation to Rusev as a Russian hero, 57 days."></svg>
+      <p class="note">The Iron Sheik was already wrestling as an Iranian villain before 1979, so the crisis made him worth a title run four years later. The other three took less than two months.</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>The character is not the person</h3>
+        <div class="vs">
+          <div><h3>The character</h3><p>The Iron Sheik, billed from Tehran as a threat to America, champion on December 26, 1983 so Hulk Hogan could beat him a month later.</p></div>
+          <div><h3>The person</h3><p>Hossein Khosrow Vaziri tried out for Iran's 1968 Olympic team, then helped coach the U.S. Olympic wrestling team.</p></div>
+        </div>
+        <p style="margin-top:16px">Gorgeous George built the first great TV villain in the late 1940s: robes, curled hair and a valet who sprayed perfume. Crowds paid to watch him lose. A boo tells you what a crowd feared. It does not tell you who the wrestler really was.</p>
+        <div class="video" style="--poster:url('/storyhub/bts/americas-most-hated/assets/gg-ring.webp')"><button type="button" data-yt="PfXjhXAa29o" data-title="Gorgeous George Wrestler, 1948, British Pathé"><span>Gorgeous George, 1948 newsreel</span></button></div>
+        <p class="note" style="margin-top:8px">British Pathé newsreel, 1948. Plays from YouTube.</p>
+      </div>
+      <figure class="photo bw"><img src="/storyhub/bts/americas-most-hated/assets/hostages-1979.webp" alt="American hostages seated at a holiday meal inside the embassy in Tehran" width="901" height="630" loading="lazy"><figcaption>American hostages at a holiday meal inside the embassy in Tehran, 1979. Library of Congress. Iran held 52 of them for 444 days.</figcaption></figure>
+    </div>
+    <div class="answer">
+      <label for="q-heels">Why would a promoter build a villain from that week's headlines? Use your heel or one from the chart.</label>
+      <p class="hint">3 to 5 sentences. This is practice for Prompt 2 on the final.</p>
+      <textarea id="q-heels" name="Final review: villains from the news" placeholder="Promoters picked … because fans in … were angry about … "></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 7 -->
+<section class="play" id="play7" aria-labelledby="h-play7">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">07</div><div>
+      <p class="eyebrow">Play 7 · Second chances and brands</p>
+      <h2 id="h-play7">A job, an honor or a brand to protect</h2>
+      <p class="lede">After Michael Vick left federal prison, teams, sponsors and voters made a string of decisions about him. Some gave him a job and a paycheck. Others gave him an honor. Sort each one.</p>
+    </div></div>
+    <div class="split">
+      <div class="sorter" id="sorter"></div>
+      <figure class="photo bw"><img src="/storyhub/bts/23-months/assets/leavenworth.webp" alt="The domed main building of the federal penitentiary at Leavenworth behind a wide lawn" width="1280" height="601" loading="lazy"><figcaption>The federal penitentiary at Leavenworth, Kansas, where Vick served his sentence. Americasroof, CC BY SA 3.0.</figcaption>
+        <p class="note" id="sortnote" style="margin-top:14px" aria-live="polite">Sort all six decisions.</p></figure>
+    </div>
+
+    <div class="board">
+      <p class="board-title">How fast the Patriots moved · Aaron Hernandez, 2012 to 2017</p>
+      <ol class="clockline">
+        <li><b>Aug 2012</b>Signs an extension worth about 40 million dollars</li>
+        <li class="gap">10 months</li>
+        <li class="hot"><b>June 17, 2013</b>Odin Lloyd is killed</li>
+        <li class="gap">9 days</li>
+        <li class="hot"><b>June 26, 2013</b>Arrested for murder</li>
+        <li class="gap">about 90 minutes</li>
+        <li class="hot"><b>June 26, 2013</b>The Patriots release him</li>
+        <li class="gap">10 days</li>
+        <li class="hot"><b>July 6 and 7</b>Free swap of fans' number 81 jerseys</li>
+        <li class="gap">21 months</li>
+        <li><b>Apr 15, 2015</b>Convicted of first degree murder</li>
+        <li class="gap">29 months</li>
+        <li><b>Sept 2017</b>Boston University reports Stage 3 CTE</li>
+      </ol>
+      <p class="note">The four red cards happened inside three weeks. The team moved to separate its name from his almost two years before a jury reached a verdict.</p>
+    </div>
+    <div class="split">
+      <div class="cando">
+        <div class="yes"><h3>The CTE finding can show</h3><p>His brain had Stage 3 of 4 damage from repeated hits, worse than doctors had seen in anyone so young. That raises real questions about tackle football.</p></div>
+        <div class="no"><h3>The CTE finding cannot show</h3><p>Why he killed Odin Lloyd. Dr. Ann McKee said she could not connect the dots between the disease and his crimes. The jury's verdict stands.</p></div>
+      </div>
+      <figure class="photo"><img src="/storyhub/bts/hernandez/assets/cte-brain.webp" alt="A slice of a normal brain beside a slice of a brain with advanced CTE" width="784" height="455" loading="lazy"><figcaption>A normal brain beside advanced CTE. This is not Hernandez's brain. Boston University CTE Center, CC BY SA 4.0.</figcaption></figure>
+    </div>
+    <div class="answer">
+      <label for="q-chances">Where do you draw the line between a second chance and a reward? Use one Vick decision you sorted.</label>
+      <p class="hint">3 to 5 sentences.</p>
+      <textarea id="q-chances" name="Final review: second chances" placeholder="Giving Vick … was a … I think … because …"></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 8 -->
+<section class="play" id="play8" aria-labelledby="h-play8">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">08</div><div>
+      <p class="eyebrow">Play 8 · The Mosquito Bowl</p>
+      <h2 id="h-play8">What one game shows about a war</h2>
+      <p class="lede">Sixty five Marines, most of them college players, played football on Guadalcanal on Christmas Eve, 1944. Three months later their division landed on Okinawa. Each shape below is one player.</p>
+    </div></div>
+    <div class="split">
+      <div class="board">
+        <p class="board-title">The 65 players</p>
+        <div class="helmets" id="helmets" role="img" aria-label="65 shapes, one per player. After the button is pressed, 15 are marked as killed on Okinawa."></div>
+        <button class="toggle" id="helmetbtn" aria-pressed="false">Show June 1945</button>
+        <p class="note" id="helmetnote" aria-live="polite" style="margin-top:10px">Christmas Eve, 1944. All 65 are alive. The game ends 0 to 0.</p>
+      </div>
+      <figure class="photo bw"><img src="/storyhub/bts/mosquito-bowl/assets/hero.webp" alt="U.S. Marines aboard an amphibious tractor during maneuvers on Guadalcanal" loading="lazy"><figcaption>Marine amphibious tractors on maneuvers, Guadalcanal, 1944. U.S. National Archives, public domain.</figcaption></figure>
+    </div>
+    <div class="board">
+      <p class="board-title">Okinawa, April 1 to June 22, 1945 · who died</p>
+      <svg id="oki" viewBox="0 0 760 250" role="img" aria-label="Bar chart of deaths on Okinawa. American dead about 12,500. Japanese military dead between 77,000 and 110,000. Okinawan civilian dead estimated near 100,000, with estimates from about 40,000 to 150,000."></svg>
+      <button class="toggle" id="filmbtn" aria-pressed="false">Mark what the film shows least</button>
+      <p class="note" id="filmnote" aria-live="polite" style="margin-top:10px">The 15 Mosquito Bowl players are inside the first bar.</p>
+    </div>
+    <div class="duo">
+      <figure><img src="/storyhub/bts/mosquito-bowl/assets/montford.webp" alt="A platoon of Black Marines posed in rows at Montford Point, 1943" width="1100" height="823" loading="lazy"><figcaption>61st Platoon, Montford Point, 1943. About 20,000 Black Marines trained there, kept out of infantry regiments like the 4th and the 29th. USMC History Division, CC BY 2.0.</figcaption></figure>
+      <figure><img src="/storyhub/bts/mosquito-bowl/assets/civilians.webp" alt="A Marine kneeling beside an elderly Okinawan civilian" width="700" height="545" loading="lazy"><figcaption>A Marine with an Okinawan civilian, 1945. Public domain. The 2026 film follows four American players and shows Okinawan civilians least of all.</figcaption></figure>
+    </div>
+    <div class="answer">
+      <label for="q-war">What does one football game show about the war that a casualty total cannot? Then name one group the film leaves out.</label>
+      <p class="hint">3 to 5 sentences.</p>
+      <textarea id="q-war" name="Final review: the Mosquito Bowl" placeholder="One game shows … The film leaves out … because …"></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY 9 -->
+<section class="play" id="play9" aria-labelledby="h-play9">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">09</div><div>
+      <p class="eyebrow">Play 9 · Doors, systems and nations</p>
+      <h2 id="h-play9">Talent was never the whole story</h2>
+      <p class="lede">The Route Tree players needed someone to open a door after the usual path closed. The Redeem Team needed a new system after star power stopped winning. Host countries needed the Olympics to show the world a picture of themselves.</p>
+    </div></div>
+    <div class="board">
+      <p class="board-title">U.S. men's basketball finishes with NBA players, 1992 to 2008</p>
+      <svg id="finish" viewBox="0 0 760 280" role="img" aria-label="Chart of finishes. 1992 Olympics gold, 2002 World Championship sixth, 2004 Olympics bronze, 2006 World Championship bronze, 2008 Olympics gold."></svg>
+      <p class="note">After 2004 USA Basketball asked players to commit to three straight summers together. The 2008 team went 8 and 0 in Beijing.</p>
+    </div>
+    <div class="split even">
+      <div class="board" style="margin:0">
+        <p class="board-title">The Route Tree · two doors</p>
+        <h3>Johnny Unitas</h3>
+        <p>The Steelers cut him in 1955. He played sandlot football on a rocky field under a Pittsburgh bridge until another team gave him a chance.</p>
+        <h3>Jordan Mailata</h3>
+        <p>He came from rugby league in Sydney, Australia, and had never played a down of American football when the Eagles drafted him in 2018.</p>
+      </div>
+      <figure class="photo"><img src="/storyhub/bts/redeem-team/assets/beijing-team-huddle.webp" alt="U.S. men's basketball players in a team huddle at the 2008 Olympics" width="1400" height="933" loading="lazy"><figcaption>Team USA huddles in Beijing, 2008. Richard Giles, CC BY SA 2.0.</figcaption></figure>
+    </div>
+    <div class="duo" style="margin-top:22px">
+      <figure><img src="/storyhub/bts/final-review/assets/berlin-1936.webp" alt="Aerial view of the Olympic stadium in Berlin, 1936" width="796" height="535" loading="lazy"><figcaption>Berlin, 1936. Germany added the first torch relay and live TV, and Jesse Owens won four golds inside the picture. Bundesarchiv, CC BY SA 3.0 DE.</figcaption></figure>
+      <figure><img src="/storyhub/bts/final-review/assets/birds-nest-2008.webp" alt="The Bird's Nest stadium in Beijing seen from a highway" width="1000" height="672" loading="lazy"><figcaption>Beijing, 2008. China spent an estimated 40 billion dollars on two and a half weeks of sport. Fanghong, CC BY SA 3.0.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section class="play" id="practice" aria-labelledby="h-practice">
+  <div class="wrap">
+    <div class="play-head"><div class="play-num" aria-hidden="true">10</div><div>
+      <p class="eyebrow">Practice round</p>
+      <h2 id="h-practice">Ten questions like the final</h2>
+      <p class="lede">These are not the exam questions. They test the same kind of thinking: why something happened, what evidence can prove and who held the power. Each answer explains itself.</p>
+    </div></div>
+    <div class="quiz" id="quiz"></div>
+    <p class="score" id="score" aria-live="polite">0 of 10 answered</p>
+  </div>
+</section>
+
+<!-- WRITTEN RESPONSE -->
+<section class="play" id="plan" aria-labelledby="h-plan">
+  <div class="wrap">
+    <p class="eyebrow">The written response · 20 points</p>
+    <h2 id="h-plan">Plan your answer now</h2>
+    <p class="lede">On the final you will choose one of these two prompts and write at least 200 words. Use at least two lessons, with a name, date or number from each one.</p>
+    <div class="prompts">
+      <div class="prompt"><h3>Prompt 1</h3><p>Joe Louis, Muhammad Ali, Jackie Robinson and Major Taylor all faced rules or expectations that other athletes did not. Pick two of them. What did the country ask of each one, and what did it give back?</p></div>
+      <div class="prompt"><h3>Prompt 2</h3><p>Wrestling promoters, filmmakers and television networks all shaped how fans saw real events. Use the heel project and one other lesson, such as The Mosquito Bowl, BS High or Ali's fight with the press. How much power do the people selling sports have over the story the public believes?</p></div>
+    </div>
+    <div class="answer">
+      <label for="q-claim">Which prompt will you choose? Write your claim in one sentence.</label>
+      <textarea id="q-claim" name="Final review: prompt and claim" placeholder="Prompt … My claim is that …" style="min-height:90px"></textarea>
+    </div>
+    <div class="answer">
+      <label for="q-ev1">Evidence 1: name the lesson, give one name, date or number, and explain how it supports your claim.</label>
+      <textarea id="q-ev1" name="Final review: evidence 1" placeholder="In the lesson on …, … This supports my claim because …"></textarea>
+    </div>
+    <div class="answer">
+      <label for="q-ev2">Evidence 2: a different lesson, with one name, date or number.</label>
+      <textarea id="q-ev2" name="Final review: evidence 2" placeholder="In the lesson on …, … This supports my claim because …"></textarea>
+    </div>
+    <div data-desk-turnin></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <h2 style="font-size:1.6rem">Where this came from</h2>
+    <ul class="sources">
+      <li>The lessons themselves: BS High, How Boxing Became a Sport, What's My Name, Two Minutes Four Seconds, The Scouting Report, The Bargain, America's Most Hated, The Entry List, Who Let Him Back, the Aaron Hernandez WebQuest and Number 81, The Route Tree, The Mosquito Bowl, The Redeem Team and The Olympiad, with the sources each one lists.</li>
+      <li>Ohio Department of Education, Investigation of Bishop Sycamore High School, December 17, 2021.</li>
+      <li>Clay v. United States, 403 U.S. 698, decided June 28, 1971.</li>
+      <li>Society for American Baseball Research and team histories for the year each team first fielded a Black player.</li>
+      <li>Buzz Bissinger, The Mosquito Bowl, 2022, and Marine Corps History Division figures for Okinawa.</li>
+      <li>Boston University CTE Center statement on Aaron Hernandez, September 21, 2017.</li>
+      <li>Photographs from the Library of Congress, the National Archives, the USMC History Division, the Bundesarchiv and Wikimedia Commons under the licenses printed beside each one. The Gorgeous George newsreel plays from YouTube and is not stored on this site.</li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function el(tag, attrs, html) { var e = document.createElement(tag); if (attrs) for (var k in attrs) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; }
+  function svgEl(tag, attrs) { var e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  var COL = { business: '#F2C14E', media: '#7DB8E6', law: '#EE8270', who: '#95CF83' };
+  var TNAME = { business: 'Business and labor', media: 'Media and technology', law: 'Law and government', who: 'Who gets to play' };
+
+  /* ---------- PLAY 1: threads matrix ---------- */
+  var STORIES = [
+    { id: 'bshigh', name: 'BS High', yr: '2021', t: ['business', 'media', 'law'], line: 'A promoter sold the game, ESPN aired it, and an Ohio filing rule let a program nobody checked onto the field.' },
+    { id: 'boxing', name: 'How Boxing Became a Sport', yr: '1743 to 1907', t: ['business', 'media', 'law'], line: 'Written rules made fights sellable, newspapers and film carried them across the country, and states kept trying to ban them.' },
+    { id: 'ali', name: "Ali: What's My Name", yr: '1964 to 1971', t: ['media', 'law', 'who'], line: 'The draft board, the courts and the newspapers each decided what to call him and whether he could box.' },
+    { id: 'louis', name: 'Joe Louis: Two Minutes, Four Seconds', yr: '1936 to 1950', t: ['media', 'law', 'who'], line: 'Radio turned one fight into a national event, his rules came from how white America treated Jack Johnson, and the IRS sent him a bill after the war.' },
+    { id: 'scout', name: 'Robinson: The Scouting Report', yr: '1944 to 1959', t: ['law', 'who'], line: 'A court martial he won, a Red Sox tryout that went nowhere, and twelve years for every team to field a Black player.' },
+    { id: 'bargain', name: 'Robinson: The Bargain', yr: '1945 to 1949', t: ['business', 'media', 'who'], line: 'Rickey put the burden on Robinson, Black fans filled ballparks, and the Kansas City Monarchs were paid nothing.' },
+    { id: 'heels', name: "The Heel Project", yr: '1949 to 2014', t: ['business', 'media', 'who'], line: 'Promoters sold villains built from the news, and television carried them into living rooms across the country.' },
+    { id: 'taylor', name: 'Major Taylor: The Entry List', yr: '1894 to 1948', t: ['business', 'law', 'who'], line: 'A whites only membership vote, promoters who decided meet by meet, and a sport that made money from a champion it did not protect.' },
+    { id: 'vick', name: 'Michael Vick: Who Let Him Back', yr: '2007 to 2025', t: ['business', 'law'], line: 'Federal dogfighting law got tougher because of his case, and Nike signed him again once he could sell shoes.' },
+    { id: 'hernandez', name: 'Aaron Hernandez', yr: '2010 to 2017', t: ['business', 'media', 'law'], line: 'A 40 million dollar contract, a release within 90 minutes of his arrest, a murder conviction and a brain study that made headlines.' },
+    { id: 'route', name: 'The Route Tree', yr: '1955 to 2018', t: ['who'], line: 'Every player reached the NFL only after someone opened a door that the usual college and draft path had closed.' },
+    { id: 'mosquito', name: 'The Mosquito Bowl', yr: '1944 to 1945', t: ['media', 'law', 'who'], line: 'A segregated Marine Corps, 15 of 65 players killed on Okinawa, and a 2026 movie that tells only part of the story.' },
+    { id: 'redeem', name: 'The Redeem Team', yr: '2004 to 2008', t: ['business'], line: 'Star power stopped winning, so USA Basketball rebuilt how it chose players and kept them together for three summers.' },
+    { id: 'olympiad', name: 'The Olympiad', yr: '1896 to 2028', t: ['business', 'media', 'who'], line: 'Host countries bought a picture of themselves for the world, and athletes like Smith and Carlos used the same stage to protest.' }
+  ];
+  var tbody = document.querySelector('#matrix tbody');
+  var readout = document.getElementById('readout');
+  STORIES.forEach(function (s) {
+    var tr = el('tr', { 'data-id': s.id });
+    var th = el('th', { scope: 'row' });
+    var b = el('button', { type: 'button', class: 'row-btn', 'aria-pressed': 'false' });
+    b.innerHTML = s.name + '<span class="yr">' + s.yr + '</span>';
+    b.addEventListener('click', function () { pickStory(s, b); });
+    th.appendChild(b); tr.appendChild(th);
+    ['business', 'media', 'law', 'who'].forEach(function (k) {
+      var td = el('td', { class: 'dot-cell t-' + k });
+      if (s.t.indexOf(k) >= 0) td.innerHTML = '<span class="dot" aria-hidden="true"></span><span class="sr">' + TNAME[k] + '</span>';
+      else td.innerHTML = '<span class="sr">not a main thread</span>';
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  var threadBtns = document.querySelectorAll('.thread-btn');
+  function clearPress() {
+    threadBtns.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    document.querySelectorAll('.row-btn').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    tbody.querySelectorAll('tr').forEach(function (r) { r.classList.remove('dim', 'hot'); });
+  }
+  threadBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var k = btn.getAttribute('data-thread');
+      var was = btn.getAttribute('aria-pressed') === 'true';
+      clearPress();
+      if (was) { readout.textContent = 'Pick a thread or a story.'; return; }
+      btn.setAttribute('aria-pressed', 'true');
+      var names = [];
+      STORIES.forEach(function (s) {
+        var row = tbody.querySelector('tr[data-id="' + s.id + '"]');
+        if (s.t.indexOf(k) >= 0) { row.classList.add('hot'); names.push(s.name); } else row.classList.add('dim');
+      });
+      readout.innerHTML = '<b style="color:' + COL[k] + '">' + TNAME[k] + '</b> runs through ' + names.length + ' of 14 stories: ' + names.join(', ') + '.';
+    });
+  });
+  function pickStory(s, b) {
+    clearPress();
+    b.setAttribute('aria-pressed', 'true');
+    tbody.querySelector('tr[data-id="' + s.id + '"]').classList.add('hot');
+    var tags = s.t.map(function (k) { return '<span class="chip t-' + k + '">' + TNAME[k] + '</span>'; }).join(' ');
+    readout.innerHTML = '<b>' + s.name + '</b> · ' + s.yr + '<br>' + s.line + '<br><span style="display:inline-flex;gap:6px;flex-wrap:wrap;margin-top:8px">' + tags + '</span>';
+  }
+
+  /* ---------- PLAY 2: timeline ---------- */
+  var EV = [
+    { y: 1867, l: 'boxing', t: 'Queensberry rules', d: 'Gloves, three minute rounds, one minute of rest and a ten count. Publishing rules did not make anyone use them.', ch: [] },
+    { y: 1889, l: 'boxing', t: 'Sullivan beats Kilrain bare knuckle', d: '75 rounds in Richburg, Mississippi, while the governor tried to stop it. Still bare knuckle 22 years after Queensberry.', ch: [] },
+    { y: 1892, l: 'boxing', t: 'Corbett beats Sullivan with gloves', d: 'The first world heavyweight title fight under Queensberry rules, in New Orleans.', ch: [] },
+    { y: 1894, l: 'taylor', t: 'The League votes white members only', d: 'The League of American Wheelmen, meeting in Louisville, shuts Black riders out of membership.', ch: ['doors'] },
+    { y: 1896, l: 'olympiad', t: 'First modern Olympics, Athens', d: 'Spyridon Louis, a water carrier from Marousi, wins the first marathon in front of 60,000 people.', ch: [] },
+    { y: 1899, l: 'taylor', t: 'Taylor is world sprint champion', d: 'In Montreal at 20, five years after the League barred him from membership.', ch: ['doors'] },
+    { y: 1908, l: 'louis', t: 'Jack Johnson becomes champion', d: 'The first Black heavyweight champion. White newspapers turned on him, and in 1913 an all white jury convicted him.', ch: ['champs'] },
+    { y: 1936, l: 'olympiad', t: 'Berlin Olympics', d: 'Germany stages the first torch relay and live TV. Jesse Owens wins four gold medals. Schmeling beats Louis that June.', ch: ['champs'] },
+    { y: 1938, l: 'louis', t: 'Louis knocks out Schmeling in 2:04', d: 'About 60 million Americans listen on radio as the fight becomes the United States against Nazi Germany.', ch: ['champs'] },
+    { y: 1944, l: 'mosquito', t: 'Camp Hood bus, then the Mosquito Bowl', d: 'In July Lieutenant Robinson refuses to move to the back of an Army bus and is acquitted. On Christmas Eve 65 Marines play on Guadalcanal.', ch: ['champs'] },
+    { y: 1945, l: 'mosquito', t: 'Okinawa', d: '82 days of fighting. 15 of the 65 Mosquito Bowl players are killed. About as many civilians die as Japanese soldiers.', ch: [] },
+    { y: 1947, l: 'bargain', t: 'Robinson debuts in Brooklyn', d: 'April 15 at Ebbets Field before 26,623. He has promised Rickey three years without fighting back.', ch: ['champs', 'doors'] },
+    { y: 1949, l: 'heels', t: 'Gorgeous George on early TV', d: 'Robes, curled hair and perfume. Crowds pay to watch him lose. The same year Robinson starts answering back and wins the MVP.', ch: [] },
+    { y: 1955, l: 'route', t: 'The Steelers cut Unitas', d: 'He plays sandlot football under a Pittsburgh bridge until another team gives him a chance.', ch: [] },
+    { y: 1959, l: 'scout', t: 'The Red Sox are the last team', d: 'Twelve years after Robinson, all 16 major league teams have fielded a Black player.', ch: ['doors'] },
+    { y: 1964, l: 'ali', t: 'Muhammad Ali takes his name', d: 'He calls Cassius Clay a slave name. Most newspapers keep printing Clay for years.', ch: ['champs'] },
+    { y: 1967, l: 'ali', t: 'Ali refuses induction', d: 'April 28 in Houston. He loses his title and his license to box that day.', ch: ['champs'] },
+    { y: 1968, l: 'olympiad', t: 'Smith and Carlos raise their fists', d: 'On the medal stand in Mexico City during the anthem. Both are sent home.', ch: [] },
+    { y: 1971, l: 'ali', t: 'Clay v. United States', d: 'The Supreme Court reverses Ali\'s conviction 8 to 0. He had already lost more than three years in the ring.', ch: ['champs'] },
+    { y: 1979, l: 'heels', t: 'Iran takes American hostages', d: '52 Americans are held for 444 days. Four years later the WWF makes the Iron Sheik champion.', ch: ['news'] },
+    { y: 1983, l: 'heels', t: 'The Iron Sheik wins the title', d: 'December 26 at Madison Square Garden, so Hulk Hogan can beat him a month later.', ch: ['news'] },
+    { y: 1991, l: 'heels', t: 'Sgt. Slaughter wins the title', d: 'Two days after the bombing of Iraq begins, playing an American hero who now sides with Saddam Hussein.', ch: ['news'] },
+    { y: 2004, l: 'redeem', t: 'Team USA takes bronze in Athens', d: 'A roster of NBA stars loses to Puerto Rico, Lithuania and Argentina.', ch: [] },
+    { y: 2007, l: 'vick', t: 'The Vick dogfighting case', d: '66 dogs are taken from his property. A court judges each dog one at a time.', ch: [] },
+    { y: 2008, l: 'redeem', t: 'Gold in Beijing', d: 'The Redeem Team goes 8 and 0. China spends an estimated 40 billion dollars on the Games.', ch: [] },
+    { y: 2013, l: 'hernandez', t: 'Hernandez arrested', d: 'June 26. The Patriots release him about 90 minutes later.', ch: [] },
+    { y: 2014, l: 'heels', t: 'Rusev becomes a Russian hero', d: '57 days after Russia annexed Crimea.', ch: ['news'] },
+    { y: 2018, l: 'route', t: 'The Eagles draft Jordan Mailata', d: 'A rugby league player from Sydney who had never played a down of American football.', ch: [] },
+    { y: 2021, l: 'bshigh', t: 'Bishop Sycamore loses 58 to 0', d: 'On ESPN. Ohio later finds that filing paperwork was not the same as approval.', ch: [] },
+    { y: 2028, l: 'olympiad', t: 'Los Angeles hosts again', d: 'The last stop on The Olympiad dial.', ch: [] }
+  ];
+  var LCOL = { boxing: '#EE8270', taylor: '#95CF83', olympiad: '#7DB8E6', louis: '#F2C14E', mosquito: '#95CF83', bargain: '#95CF83', scout: '#95CF83', heels: '#7DB8E6', route: '#95CF83', ali: '#EE8270', redeem: '#F2C14E', vick: '#EE8270', hernandez: '#F2C14E', bshigh: '#7DB8E6' };
+  var tl = document.getElementById('timeline');
+  var X0 = 40, X1 = 1030, Y = 128, Y0 = 1860, Y1 = 2030;
+  function tx(y) { return X0 + (y - Y0) / (Y1 - Y0) * (X1 - X0); }
+  tl.appendChild(svgEl('line', { x1: X0, y1: Y, x2: X1, y2: Y, stroke: '#BEB9AB', 'stroke-width': 2 }));
+  for (var dec = 1860; dec <= 2030; dec += 20) {
+    tl.appendChild(svgEl('line', { x1: tx(dec), y1: Y - 6, x2: tx(dec), y2: Y + 6, stroke: '#BEB9AB' }));
+    var lab = svgEl('text', { x: tx(dec), y: Y + 28, 'text-anchor': 'middle' }); lab.textContent = dec; tl.appendChild(lab);
+  }
+  var arcLayer = svgEl('g', {}); tl.appendChild(arcLayer);
+  var lanes = [];
+  var evNodes = EV.map(function (e, i) {
+    var x = tx(e.y), lane = 0;
+    while (lanes[lane] != null && x - lanes[lane] < 24) lane++;
+    lanes[lane] = x;
+    var cy = Y - 26 - lane * 26;
+    var g = svgEl('g', { class: 'ev', tabindex: '0', role: 'button', 'aria-label': e.y + ', ' + e.t });
+    g.appendChild(svgEl('line', { x1: tx(e.y), y1: Y, x2: tx(e.y), y2: cy, stroke: 'rgba(236,232,220,0.3)' }));
+    g.appendChild(svgEl('circle', { class: 'hit', cx: tx(e.y), cy: cy, r: 10, fill: LCOL[e.l], stroke: '#121A17', 'stroke-width': 2 }));
+    var yl = svgEl('text', { x: tx(e.y), y: cy - 15, 'text-anchor': 'middle', class: 'yl' }); yl.textContent = e.y; g.appendChild(yl);
+    function show() {
+      evNodes.forEach(function (n) { n.g.classList.remove('sel'); });
+      g.classList.add('sel');
+      document.getElementById('evcard').innerHTML = '<b>' + e.y + '</b>' + e.t + '<br>' + e.d;
+    }
+    g.addEventListener('click', show);
+    g.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); show(); } });
+    tl.appendChild(g);
+    return { g: g, e: e, x: tx(e.y), y: cy };
+  });
+  var CHAIN_TEXT = {
+    champs: 'Johnson won in 1908 and white America turned on him. That is why Louis was handed image rules in the 1930s, why Rickey demanded silence from Robinson in 1945, and why Ali\'s refusal to stay quiet in 1964 and 1967 cost him so much.',
+    doors: 'The League shut Taylor out of membership in 1894. Robinson opened one door in 1947. It took until 1959 for the last team to follow. One open door is not an open league.',
+    news: 'Iran 1979, Iraq 1991 and Crimea 2014 each turned up in the ring as a villain. Promoters were reading the same newspapers as their fans.',
+    all: 'Every event from the semester. Tap a dot to read it.'
+  };
+  document.querySelectorAll('.chain-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.chain-btn').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      var c = b.getAttribute('data-chain');
+      while (arcLayer.firstChild) arcLayer.removeChild(arcLayer.firstChild);
+      var on = evNodes.filter(function (n) { return c === 'all' || n.e.ch.indexOf(c) >= 0; });
+      evNodes.forEach(function (n) { n.g.classList.toggle('faded', c !== 'all' && n.e.ch.indexOf(c) < 0); });
+      if (c !== 'all') {
+        for (var i = 1; i < on.length; i++) {
+          var a = on[i - 1], z = on[i], mx = (a.x + z.x) / 2, my = Math.min(a.y, z.y) - 40;
+          arcLayer.appendChild(svgEl('path', { d: 'M' + a.x + ' ' + a.y + ' Q' + mx + ' ' + Math.max(my, 6) + ' ' + z.x + ' ' + z.y, fill: 'none', stroke: '#F2C14E', 'stroke-width': 2, 'stroke-dasharray': '6 5' }));
+        }
+      }
+      tl.classList.toggle('lit', c !== 'all');
+      document.getElementById('evcard').textContent = CHAIN_TEXT[c];
+    });
+  });
+
+  /* ---------- PLAY 3: gates ---------- */
+  var GATES = {
+    bs1: 'Ohio let a private program file paperwork with the state. The December 2021 investigation found that filing was not an approval process, so nobody at the state had checked that a school existed.',
+    bs2: 'The promoter needed a team to fill a showcase slot against IMG Academy and accepted the matchup without independently checking the school or its schedule. Bishop Sycamore had played near Pittsburgh less than 48 hours earlier.',
+    bs3: 'ESPN put the game on national television. That borrowed legitimacy turned a program nobody had checked into a nationwide event, and the on air concern during the 58 to 0 game is what finally started the investigation.',
+    mt1: 'In 1894 the League of American Wheelmen voted to admit white members only. It did not ban Taylor from every race, but it told every promoter that the sport\'s governing body did not want him.',
+    mt2: 'Promoters decided meet by meet whether Taylor could enter. Some refused him. He also skipped Sunday races by his own choice as a devout Baptist, which is different from being refused.',
+    mt3: 'Riders boxed him in against the rail and threw water in front of his wheel. In 1897 W. E. Becker choked him unconscious at Taunton, Massachusetts, and was fined 50 dollars.',
+    jr1: 'Rickey signed Robinson on the condition that he take every insult for three years without striking back. He paid the Kansas City Monarchs nothing for him.',
+    jr2: 'National League president Ford Frick told players in May 1947 that anyone who struck rather than play against Robinson would be suspended. A league authority defending integration in public mattered.',
+    jr3: 'Each owner held his own door. Cleveland followed within months, but the Yankees waited until 1955 and the Red Sox, who had given Robinson a tryout in 1945, waited until 1959.'
+  };
+  document.querySelectorAll('.gate[data-g]').forEach(function (g) {
+    g.addEventListener('click', function () {
+      document.querySelectorAll('.gate[data-g]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      g.setAttribute('aria-pressed', 'true');
+      document.getElementById('gateread').innerHTML = '<b>' + g.textContent.replace(/^Gate \d/, '').trim() + '.</b> ' + GATES[g.getAttribute('data-g')];
+    });
+  });
+  var INTEG = [
+    [1947, ['Brooklyn Dodgers, Jackie Robinson', 'Cleveland Indians, Larry Doby', 'St. Louis Browns, Hank Thompson']],
+    [1949, ['New York Giants, Monte Irvin and Hank Thompson']],
+    [1950, ['Boston Braves, Sam Jethroe']],
+    [1951, ['Chicago White Sox, Minnie Minoso']],
+    [1953, ['Philadelphia Athletics, Bob Trice', 'Chicago Cubs, Ernie Banks']],
+    [1954, ['Pittsburgh Pirates, Curt Roberts', 'St. Louis Cardinals, Tom Alston', 'Cincinnati Reds, Nino Escalera and Chuck Harmon', 'Washington Senators, Carlos Paula']],
+    [1955, ['New York Yankees, Elston Howard']],
+    [1957, ['Philadelphia Phillies, John Kennedy']],
+    [1958, ['Detroit Tigers, Ozzie Virgil']],
+    [1959, ['Boston Red Sox, Pumpsie Green']]
+  ];
+  var st = document.getElementById('stairs');
+  var SX0 = 60, SX1 = 730, SY0 = 290, SY1 = 30;
+  function sx(y) { return SX0 + (y - 1946) / (1960 - 1946) * (SX1 - SX0); }
+  function sy(n) { return SY0 - n / 16 * (SY0 - SY1); }
+  [0, 4, 8, 12, 16].forEach(function (n) {
+    st.appendChild(svgEl('line', { x1: SX0, y1: sy(n), x2: SX1, y2: sy(n), stroke: 'rgba(236,232,220,0.12)' }));
+    var t = svgEl('text', { x: SX0 - 10, y: sy(n) + 4, 'text-anchor': 'end' }); t.textContent = n; st.appendChild(t);
+  });
+  for (var yy = 1947; yy <= 1959; yy += 2) { var t2 = svgEl('text', { x: sx(yy), y: SY0 + 22, 'text-anchor': 'middle' }); t2.textContent = yy; st.appendChild(t2); }
+  var tlab = svgEl('text', { x: SX0, y: 16 }); tlab.textContent = 'teams'; st.appendChild(tlab);
+  var total = 0, path = 'M' + sx(1947) + ' ' + sy(0);
+  var pts = INTEG.map(function (row) {
+    path += ' L' + sx(row[0]) + ' ' + sy(total);
+    total += row[1].length;
+    path += ' L' + sx(row[0]) + ' ' + sy(total);
+    return { y: row[0], n: total, teams: row[1] };
+  });
+  path += ' L' + sx(1960) + ' ' + sy(total);
+  st.appendChild(svgEl('path', { d: path, fill: 'none', stroke: '#95CF83', 'stroke-width': 3 }));
+  pts.forEach(function (p) {
+    var g = svgEl('g', { class: 'pt', tabindex: '0', role: 'button', 'aria-label': p.y + ', ' + p.n + ' of 16 teams' });
+    g.appendChild(svgEl('circle', { cx: sx(p.y), cy: sy(p.n), r: 8, fill: '#95CF83', stroke: '#121A17', 'stroke-width': 2 }));
+    function show() {
+      st.querySelectorAll('.pt').forEach(function (x) { x.classList.remove('sel'); });
+      g.classList.add('sel');
+      document.getElementById('stairread').innerHTML = '<b style="color:#F2C14E">' + p.y + '</b> · ' + p.n + ' of 16 teams. Joined this year: ' + p.teams.join('. ') + '.';
+    }
+    g.addEventListener('click', show);
+    g.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); show(); } });
+    st.appendChild(g);
+  });
+
+  /* ---------- PLAY 4: evidence ---------- */
+  var EVID = [
+    { src: 'Final score: 58 to 0', img: '/storyhub/bts/friday-night/assets/friday-lights.webp', alt: 'A football field at night', lesson: 'BS High', good: 'IMG Academy beat Bishop Sycamore by 58 points.', bad: 'Bishop Sycamore was not a real school.', why: 'A score proves the result of the game. Whether the school was real took Ohio\'s investigation of its hours, its site and its records.' },
+    { src: '1889 stereograph of Sullivan and Kilrain', img: '', alt: '', lesson: 'How Boxing Became a Sport', good: 'People would pay for pictures of a famous fight.', bad: 'This is what the 75 rounds really looked like.', why: 'The stereograph was a staged reenactment sold to fans at home. It proves the fight\'s fame and the market for it, not what happened in the ring.' },
+    { src: 'Crowds booing the Iron Sheik, 1984', img: '/storyhub/bts/americas-most-hated/assets/hostages-1979.webp', alt: 'American hostages in Tehran, 1979', lesson: 'The Heel Project', good: 'Many fans tied him to Iran and the hostage crisis.', bad: 'The Iron Sheik really was against America.', why: 'The boos show what the crowd felt. The man behind the character had helped coach the U.S. Olympic wrestling team.' },
+    { src: 'Stage 3 CTE in Hernandez\'s brain', img: '/storyhub/bts/hernandez/assets/cte-brain.webp', alt: 'A normal brain beside a brain with advanced CTE', lesson: 'Aaron Hernandez', good: 'His brain was badly damaged by repeated hits to the head.', bad: 'Football caused him to kill Odin Lloyd.', why: 'The finding shows damage. Dr. Ann McKee said she could not connect the dots between the disease and his crimes.' },
+    { src: 'The 1942 Joe Louis recruiting poster', img: '/storyhub/bts/two-minutes/assets/b09-poster.jpg', alt: 'A World War II poster of Private Joe Louis charging with a rifle', lesson: 'Two Minutes, Four Seconds', good: 'The government wanted Louis to sound polished and patriotic.', bad: 'These are the exact words Louis said that night.', why: 'Reporters at Madison Square Garden wrote down a rougher version. The poster cleaned up his sentence before printing it.' },
+    { src: '2004 Athens record: 5 wins, 3 losses', img: '/storyhub/bts/redeem-team/assets/beijing-team-huddle.webp', alt: 'Team USA in a huddle', lesson: 'The Redeem Team', good: 'Other countries could now beat a U.S. team of NBA stars.', bad: 'The 2004 players did not care about winning.', why: 'Scores show results. They cannot show what each player was thinking. Puerto Rico, Lithuania and Argentina came prepared.' },
+    { src: 'The Mosquito Bowl, a 2026 movie', img: '/storyhub/bts/mosquito-bowl/assets/civilians.webp', alt: 'A Marine with an Okinawan civilian', lesson: 'The Mosquito Bowl', good: 'Filmmakers chose which parts of the war to show.', bad: 'The game happened exactly the way the film shows it.', why: 'Nobody filmed the real game. A movie based on a true story changes events to tell a better story, so check it against the record.' }
+  ];
+  var evgrid = document.getElementById('evgrid'), evDone = 0;
+  EVID.forEach(function (c, i) {
+    var card = el('div', { class: 'evcard' });
+    card.innerHTML = '<p class="eyebrow" style="margin:0">' + c.lesson + '</p><p class="src">' + c.src + '</p><p class="muted" style="margin:0">This evidence can support:</p>';
+    if (c.img) { var pic = el('img', { alt: c.alt, loading: 'lazy' }); pic.src = c.img; card.insertBefore(pic, card.firstChild); }
+    var opts = [[c.good, true], [c.bad, false]];
+    if (i % 2) opts.reverse();
+    var verdict = el('p', { class: 'verdict', 'aria-live': 'polite' });
+    var answered = false;
+    opts.forEach(function (o) {
+      var b = el('button', { type: 'button', class: 'claim' }, o[0]);
+      b.addEventListener('click', function () {
+        card.querySelectorAll('.claim').forEach(function (x) { x.classList.remove('right', 'wrong'); });
+        b.classList.add(o[1] ? 'right' : 'wrong');
+        verdict.innerHTML = (o[1] ? '<b style="color:#95CF83">Supported.</b> ' : '<b style="color:#EE8270">Too far.</b> ') + c.why;
+        if (!answered) { answered = true; evDone++; document.getElementById('evtally').textContent = evDone + ' of 7 checked'; }
+      });
+      card.appendChild(b);
+    });
+    card.appendChild(verdict);
+    evgrid.appendChild(card);
+  });
+
+  /* ---------- PLAY 5: ledger ---------- */
+  var LEDGER = {
+    ali: { img: '/storyhub/bts/whats-my-name/assets/a07-press-1967.jpg', alt: 'Muhammad Ali in a suit speaking in front of newsreel cameras and microphones', cap: 'Muhammad Ali facing reporters, 1967.', items: [
+      ['Lost his title the day he refused induction, April 28, 1967', 'c'], ['Every state commission denied him a license to box', 'c'], ['His passport was taken', 'c'], ['Sentenced to five years in prison and a 10,000 dollar fine', 'c'], ['Did not fight from age 25 to 28', 'c'],
+      ['Allowed to fight again in October 1970', 'b'], ['Supreme Court reversed his conviction 8 to 0 in 1971', 'b'], ['Never served time in prison', 'b'] ] },
+    louis: { img: '/storyhub/bts/two-minutes/assets/b09-poster.jpg', alt: 'A World War II poster of Private Joe Louis charging with a rifle', cap: 'Office of War Information poster, 1942. National Archives.', items: [
+      ['Followed image rules no white champion had to follow', 'c'], ['Gave two fight purses to military relief funds', 'c'], ['Served in a segregated Army', 'c'], ['Had his words polished for a recruiting poster', 'c'], ['Owed the IRS more than 500,000 dollars by 1950', 'c'],
+      ['Cheered by millions of white Americans in 1938', 'b'], ['Buried at Arlington National Cemetery in 1981', 'b'], ['A monument in downtown Detroit in 1986', 'b'] ] },
+    robinson: { img: '/storyhub/bts/the-bargain/assets/ebbets.webp', alt: 'A vintage postcard view of Ebbets Field in Brooklyn', cap: 'Ebbets Field, Brooklyn, on a vintage postcard.', items: [
+      ['Promised to take every insult for three years without striking back', 'c'], ['Played as the only Black player in the majors for almost three months', 'c'], ['Received hate mail and death threats all of 1947', 'c'], ['Faced Ben Chapman\'s dugout abuse in April 1947', 'c'],
+      ['Named the first Rookie of the Year in 1947', 'b'], ['Won the batting title and MVP in 1949', 'b'], ['His number 42 retired by every team in 1997', 'b'] ] },
+    taylor: { img: '/storyhub/bts/the-entry-list/assets/queens-park.webp', alt: 'The empty cycling track at Queen\'s Park in Montreal, 1899', cap: 'Queen\'s Park, Montreal, 1899. Public domain.', items: [
+      ['Shut out of League membership in 1894', 'c'], ['Refused entry by some meets', 'c'], ['Choked unconscious on the track in 1897', 'c'], ['Buried in an unmarked grave in 1932', 'c'],
+      ['World sprint champion in 1899', 'b'], ['Former riders marked his grave in 1948', 'b'], ['The League repealed its whites only rule in 1999', 'b'] ] }
+  };
+  var state = {};
+  Object.keys(LEDGER).forEach(function (k) { state[k] = {}; });
+  var current = 'ali';
+  function shuffleFor(k, arr) { var a = arr.map(function (x, i) { return [x, i]; }); var seed = k.length * 7; a.sort(function (p, q) { return ((p[1] * 37 + seed) % 11) - ((q[1] * 37 + seed) % 11); }); return a; }
+  function renderLedger() {
+    var L = LEDGER[current], S = state[current];
+    var pile = document.getElementById('pile'), cc = document.getElementById('colcost'), cb = document.getElementById('colback');
+    pile.innerHTML = ''; cc.innerHTML = ''; cb.innerHTML = '';
+    var nC = 0, nB = 0, wrong = 0, placed = 0;
+    shuffleFor(current, L.items).forEach(function (pair) {
+      var it = pair[0], idx = pair[1], pick = S[idx];
+      if (!pick) {
+        var box = el('div', { class: 'item' });
+        box.appendChild(el('span', null, it[0]));
+        var acts = el('div', { class: 'acts' });
+        [['c', 'Asked or cost'], ['b', 'Came back']].forEach(function (o) {
+          var b = el('button', { type: 'button' }, o[1]);
+          b.setAttribute('aria-label', o[1] + ': ' + it[0]);
+          b.addEventListener('click', function () { S[idx] = o[0]; renderLedger(); });
+          acts.appendChild(b);
+        });
+        box.appendChild(acts); pile.appendChild(box);
+      } else {
+        placed++;
+        var ok = pick === it[1];
+        if (!ok) wrong++;
+        if (pick === 'c') nC++; else nB++;
+        var p = el('div', { class: 'placed ' + (ok ? 'ok' : 'no') });
+        p.innerHTML = '<i>' + (ok ? 'Correct side' : 'Belongs on the other side. Tap to move it back') + '</i>' + it[0];
+        if (!ok) { p.setAttribute('role', 'button'); p.setAttribute('tabindex', '0'); var undo = function () { delete S[idx]; renderLedger(); }; p.addEventListener('click', undo); p.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); undo(); } }); }
+        (pick === 'c' ? cc : cb).appendChild(p);
+      }
+    });
+    if (!pile.children.length) pile.appendChild(el('p', { class: 'note' }, 'All facts sorted.'));
+    var img = document.getElementById('ledgerimg');
+    img.src = L.img; img.alt = L.alt; img.removeAttribute('width'); img.removeAttribute('height');
+    document.getElementById('ledgercap').textContent = L.cap;
+    document.getElementById('beamcost').textContent = 'Asked ' + nC;
+    document.getElementById('beamback').textContent = 'Back ' + nB;
+    var tilt = Math.max(-14, Math.min(14, (nC - nB) * 3));
+    document.getElementById('beambar').style.transform = 'rotate(' + (-tilt) + 'deg)';
+    var note = document.getElementById('beamnote');
+    if (placed < L.items.length) note.textContent = (L.items.length - placed) + ' facts left to sort.';
+    else if (wrong) note.textContent = wrong + ' fact' + (wrong === 1 ? ' is' : 's are') + ' on the wrong side. Tap a red one to move it back.';
+    else note.textContent = 'Sorted. ' + nC + ' things asked or cost against ' + nB + ' that came back. Counting facts is a start. The written answer is where you weigh them.';
+  }
+  document.querySelectorAll('.tab').forEach(function (t) {
+    t.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (x) { x.setAttribute('aria-selected', 'false'); });
+      t.setAttribute('aria-selected', 'true');
+      document.getElementById('ledgerpanel').setAttribute('aria-labelledby', t.id);
+      current = t.getAttribute('data-a'); renderLedger();
+    });
+  });
+  renderLedger();
+
+  /* ---------- PLAY 6: lag chart ---------- */
+  var LAG = [['Iran hostages 1979 to Iron Sheik 1983', 1513], ['Bombing of Iraq to Sgt. Slaughter, 1991', 2], ['France opposes Iraq war to La Resistance, 2003', 39], ['Crimea annexed to Rusev as Russian hero, 2014', 57]];
+  var lag = document.getElementById('lag');
+  var LX0 = 20, LX1 = 620, lmax = Math.log10(2000);
+  function lx(d) { return LX0 + Math.log10(d + 1) / lmax * (LX1 - LX0); }
+  [1, 10, 100, 1000].forEach(function (d) {
+    lag.appendChild(svgEl('line', { x1: lx(d), y1: 20, x2: lx(d), y2: 270, stroke: 'rgba(236,232,220,0.12)' }));
+    var t = svgEl('text', { x: lx(d), y: 290, 'text-anchor': 'middle' }); t.textContent = d + (d === 1 ? ' day' : ' days'); lag.appendChild(t);
+  });
+  LAG.forEach(function (r, i) {
+    var y = 30 + i * 62;
+    var lt = svgEl('text', { x: LX0, y: y, class: 'lbl' }); lt.textContent = r[0]; lag.appendChild(lt);
+    var w = Math.max(4, lx(r[1]) - LX0);
+    lag.appendChild(svgEl('rect', { x: LX0, y: y + 10, width: w, height: 22, fill: r[1] > 100 ? '#BEB9AB' : '#7DB8E6' }));
+    var vt = svgEl('text', { x: LX0 + w + 8, y: y + 26 }); vt.textContent = r[1].toLocaleString() + (r[1] === 1 ? ' day' : ' days'); lag.appendChild(vt);
+  });
+
+  /* video facade */
+  document.querySelectorAll('.video button[data-yt]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0&modestbranding=1';
+      f.title = b.getAttribute('data-title');
+      f.allow = 'autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      b.parentNode.replaceChild(f, b);
+    });
+  });
+
+  /* ---------- PLAY 7: job or honor ---------- */
+  var DEC = [
+    ['July 2009', 'Roger Goodell lets Vick back into the NFL', 'job', 'Reinstatement let him earn a living at his trade.'],
+    ['August 2009', 'The Eagles sign him for 1.6 million dollars', 'job', 'A contract is a paycheck for work.'],
+    ['February 2011', 'Named the NFL\'s Comeback Player of the Year', 'honor', 'An award celebrates him. It usually goes to players coming back from injury, not prison.'],
+    ['July 2011', 'Nike signs him to endorse its products again', 'job', 'An endorsement is paid work, signed right after his best season.'],
+    ['December 2024', 'Norfolk State hires him as head football coach', 'job', 'A coaching job, mentoring players who are 17 to 22.'],
+    ['December 2025', 'Inducted into the College Football Hall of Fame', 'honor', 'An honor for what he did at Virginia Tech in 1999 and 2000.']
+  ];
+  var sorter = document.getElementById('sorter'), sorted = 0;
+  DEC.forEach(function (d) {
+    var row = el('div', { class: 'dec' });
+    row.innerHTML = '<div><span class="yr">' + d[0] + '</span>' + d[1] + '</div>';
+    var pick = el('div', { class: 'pick', role: 'group', 'aria-label': 'Job or honor: ' + d[1] });
+    var why = el('p', { class: 'why', 'aria-live': 'polite' });
+    var done = false;
+    ['job', 'honor'].forEach(function (k) {
+      var b = el('button', { type: 'button' }, k === 'job' ? 'Job' : 'Honor');
+      b.addEventListener('click', function () {
+        pick.querySelectorAll('button').forEach(function (x) { x.classList.remove('right', 'wrong'); });
+        b.classList.add(k === d[2] ? 'right' : 'wrong');
+        why.textContent = (k === d[2] ? 'Yes. ' : 'Not quite. ') + d[3];
+        if (!done) { done = true; sorted++; document.getElementById('sortnote').textContent = sorted < 6 ? (6 - sorted) + ' left to sort.' : 'All six sorted: four jobs and two honors. Nike came back five months after his Comeback Player award.'; }
+      });
+      pick.appendChild(b);
+    });
+    row.appendChild(pick); row.appendChild(why); sorter.appendChild(row);
+  });
+
+  /* ---------- PLAY 8: helmets and Okinawa ---------- */
+  var hel = document.getElementById('helmets');
+  var killed = [2, 7, 11, 16, 20, 24, 29, 33, 38, 41, 46, 50, 55, 59, 63];
+  for (var h = 0; h < 65; h++) { var s = el('span'); if (killed.indexOf(h) >= 0) s.className = 'k'; hel.appendChild(s); }
+  document.getElementById('helmetbtn').addEventListener('click', function () {
+    var on = this.getAttribute('aria-pressed') !== 'true';
+    this.setAttribute('aria-pressed', on ? 'true' : 'false');
+    this.textContent = on ? 'Back to Christmas Eve, 1944' : 'Show June 1945';
+    hel.classList.toggle('reveal', on);
+    document.getElementById('helmetnote').textContent = on ? 'June 1945. 15 of the 65 were killed on Okinawa, almost one in four. Each had a family, a college and a future before the war.' : 'Christmas Eve, 1944. All 65 are alive. The game ends 0 to 0.';
+  });
+  var oki = document.getElementById('oki');
+  var OK = [['American dead', 12500, 12500, 12500], ['Japanese military dead', 93500, 77000, 110000], ['Okinawan civilian dead', 100000, 40000, 150000]];
+  var OX0 = 230, OX1 = 700;
+  function ox(n) { return OX0 + n / 150000 * (OX1 - OX0); }
+  [0, 50000, 100000, 150000].forEach(function (n) {
+    oki.appendChild(svgEl('line', { x1: ox(n), y1: 14, x2: ox(n), y2: 210, stroke: 'rgba(236,232,220,0.12)' }));
+    var t = svgEl('text', { x: ox(n), y: 232, 'text-anchor': 'middle' }); t.textContent = n.toLocaleString(); oki.appendChild(t);
+  });
+  var okiRects = OK.map(function (r, i) {
+    var y = 30 + i * 62;
+    var t = svgEl('text', { x: 10, y: y + 20, class: 'lbl' }); t.textContent = r[0]; oki.appendChild(t);
+    var rect = svgEl('rect', { x: OX0, y: y, width: ox(r[1]) - OX0, height: 28, fill: '#BEB9AB' }); oki.appendChild(rect);
+    if (r[2] !== r[3]) {
+      oki.appendChild(svgEl('line', { x1: ox(r[2]), y1: y + 14, x2: ox(r[3]), y2: y + 14, stroke: '#ECE8DC', 'stroke-width': 2 }));
+      oki.appendChild(svgEl('line', { x1: ox(r[2]), y1: y + 6, x2: ox(r[2]), y2: y + 22, stroke: '#ECE8DC', 'stroke-width': 2 }));
+      oki.appendChild(svgEl('line', { x1: ox(r[3]), y1: y + 6, x2: ox(r[3]), y2: y + 22, stroke: '#ECE8DC', 'stroke-width': 2 }));
+    }
+    var v = svgEl('text', { x: OX0, y: y + 46 }); v.textContent = r[2] === r[3] ? 'about ' + r[1].toLocaleString() : r[2].toLocaleString() + ' to ' + r[3].toLocaleString(); oki.appendChild(v);
+    return rect;
+  });
+  document.getElementById('filmbtn').addEventListener('click', function () {
+    var on = this.getAttribute('aria-pressed') !== 'true';
+    this.setAttribute('aria-pressed', on ? 'true' : 'false');
+    okiRects[2].setAttribute('fill', on ? '#EE8270' : '#BEB9AB');
+    okiRects[0].setAttribute('fill', on ? '#95CF83' : '#BEB9AB');
+    document.getElementById('filmnote').textContent = on ? 'The film follows four American players, so the first bar fills the screen. The third bar, Okinawan civilians, gets the least time even though it may be the largest.' : 'The 15 Mosquito Bowl players are inside the first bar.';
+  });
+
+  /* ---------- PLAY 9: finish ladder ---------- */
+  var FIN = [[1992, 'Olympics', 1, 'Gold'], [2002, 'World Champ.', 6, '6th'], [2004, 'Olympics', 3, 'Bronze'], [2006, 'World Champ.', 3, 'Bronze'], [2008, 'Olympics', 1, 'Gold']];
+  var fin = document.getElementById('finish');
+  var FX0 = 90, FX1 = 720;
+  function fx(y) { return FX0 + (y - 1990) / (2010 - 1990) * (FX1 - FX0); }
+  function fy(p) { return 30 + (p - 1) * 40; }
+  [1, 3, 6].forEach(function (p) {
+    fin.appendChild(svgEl('line', { x1: FX0 - 10, y1: fy(p), x2: FX1, y2: fy(p), stroke: 'rgba(236,232,220,0.12)' }));
+    var t = svgEl('text', { x: FX0 - 18, y: fy(p) + 4, 'text-anchor': 'end' }); t.textContent = p === 1 ? '1st' : (p === 3 ? '3rd' : '6th'); fin.appendChild(t);
+  });
+  var fpath = FIN.map(function (r, i) { return (i ? 'L' : 'M') + fx(r[0]) + ' ' + fy(r[2]); }).join(' ');
+  fin.appendChild(svgEl('path', { d: fpath, fill: 'none', stroke: '#F2C14E', 'stroke-width': 3 }));
+  FIN.forEach(function (r) {
+    fin.appendChild(svgEl('circle', { cx: fx(r[0]), cy: fy(r[2]), r: 9, fill: r[2] === 1 ? '#F2C14E' : '#BEB9AB', stroke: '#121A17', 'stroke-width': 2 }));
+    var a = svgEl('text', { x: fx(r[0]), y: fy(r[2]) + 30, 'text-anchor': 'middle', class: 'lbl' }); a.textContent = r[3]; fin.appendChild(a);
+    var b = svgEl('text', { x: fx(r[0]), y: 268, 'text-anchor': 'middle' }); b.textContent = r[0] + ' ' + r[1]; fin.appendChild(b);
+  });
+
+  /* ---------- PRACTICE ---------- */
+  var QZ = [
+    ['Bishop Sycamore filed paperwork with Ohio, a promoter booked the game and ESPN aired it. Why did the game happen even though the program was not a real school?', ['Each gatekeeper assumed someone else had checked', 'Ohio approved the school after inspecting it', 'ESPN is required to verify every school it airs', 'IMG Academy asked for an easy opponent'], 0, 'Every link in the chain added legitimacy, but none of them actually checked the program.'],
+    ['Why does the 1889 Sullivan and Kilrain fight matter to the story of boxing rules?', ['It was bare knuckle 22 years after the Queensberry rules were published', 'It was the first fight with gloves', 'It ended prizefighting in the South', 'It was the first fight shown on film'], 0, 'Rules only change a sport once promoters, fighters and the law adopt them.'],
+    ['Joe Louis was told never to gloat over a fallen opponent. What was that rule mostly about?', ['How white America saw him after Jack Johnson', 'A boxing commission ban on taunting', 'Keeping him from getting injured', 'His religious beliefs'], 0, 'Most of his managers\' rules were about his image, not about boxing.'],
+    ['Robinson argued back starting in 1949 and won the MVP. What does that show about his silence in 1947?', ['It was a strategy he chose for a set time', 'He had been too nervous to speak as a rookie', 'Rickey had forbidden him to speak forever', 'He did not care about the abuse'], 0, 'His 1944 court martial and his 1949 season both show a man who chose silence on purpose.'],
+    ['Major Taylor skipped Sunday races and was refused entry to others. How are those different?', ['One was his own choice and the other was someone else\'s decision', 'Both were League rules', 'Both were his own choice', 'There is no difference'], 0, 'A refusal shut him out. A Sunday he skipped was a choice he made as a devout Baptist.'],
+    ['Why did the WWF make the Iron Sheik champion in December 1983?', ['Fans still angry about the hostage crisis would pay to see an Iranian lose to Hogan', 'He was the most popular hero in the company', 'Iran paid the WWF to promote him', 'He had beaten every other wrestler'], 0, 'Promoters built villains from whatever the crowd feared in the news.'],
+    ['Nike dropped Michael Vick in 2007 and signed him again in July 2011. What does the timing suggest?', ['Nike came back once he could sell shoes again after his best season', 'Nike was forced to by a court', 'Nike signed every player leaving prison', 'Nike had forgotten the case'], 0, 'He had just finished his best season and won Comeback Player of the Year.'],
+    ['The Patriots released Hernandez about 90 minutes after his arrest and held a free jersey exchange. What were they doing?', ['Protecting the team\'s brand', 'Following an NFL rule for every arrest', 'Waiting for the trial verdict', 'Punishing fans who bought his jersey'], 0, 'The team moved to separate its name from his before a trial even began.'],
+    ['Okinawa killed about as many civilians as Japanese soldiers, yet the Mosquito Bowl film shows them least. What should a historian do with the film?', ['Compare it with the record to see what it leaves out', 'Trust it fully because it is based on a book', 'Ignore it because movies are never true', 'Use it only for the dates of battles'], 0, 'A film chooses what to show. The record tells you what it left out.'],
+    ['Germany in 1936 and China in 2008 spent heavily to host the Olympics. What were they buying?', ['A proud picture of their country for the whole world', 'More gold medals than any other nation', 'Profit from ticket sales', 'The right to host every future Games'], 0, 'Hosting was a way to show the world a version of the nation that the government chose.']
+  ];
+  var quiz = document.getElementById('quiz'), qDone = 0, qRight = 0;
+  QZ.forEach(function (q, qi) {
+    var box = el('div', { class: 'q' });
+    box.appendChild(el('p', { class: 'stem' }, (qi + 1) + '. ' + q[0]));
+    var opts = el('div', { class: 'opts' });
+    var order = [0, 1, 2, 3].sort(function (a, b) { return ((a * 7 + qi * 3) % 5) - ((b * 7 + qi * 3) % 5); });
+    var why = el('p', { class: 'why', 'aria-live': 'polite' });
+    var first = true;
+    order.forEach(function (oi) {
+      var b = el('button', { type: 'button', class: 'opt' }, q[1][oi]);
+      b.addEventListener('click', function () {
+        opts.querySelectorAll('.opt').forEach(function (x) { x.classList.remove('right', 'wrong'); });
+        var ok = oi === q[2];
+        b.classList.add(ok ? 'right' : 'wrong');
+        why.textContent = (ok ? 'Right. ' : 'Not this one. ') + q[3];
+        if (first) { first = false; qDone++; if (ok) qRight++; document.getElementById('score').textContent = qDone + ' of 10 answered · ' + qRight + ' right on the first try'; }
+      });
+      opts.appendChild(b);
+    });
+    box.appendChild(opts); box.appendChild(why); quiz.appendChild(box);
+  });
+})();
+</script>
+<script src="/hubs/desk-save.js" defer></script>
+</body>
+</html>

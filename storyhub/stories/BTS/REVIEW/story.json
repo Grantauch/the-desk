@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-REVIEW",
+  "course": "BTS",
+  "lessonCode": "REVIEW",
+  "title": "Beyond the Scoreboard Final Review: The Season Playbook",
+  "audience": "students",
+  "narrativeQuestion": "How do the fourteen stories of the semester connect, and what can a student prove about each one on the final?",
+  "chapters": [
+    {
+      "id": "01-threads",
+      "title": "Four threads run through every story",
+      "claim": "Fourteen stories from the semester sorted by four threads: business and labor, media and technology, law and government, who gets to play.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I01",
+        "I10"
+      ]
+    },
+    {
+      "id": "02-timeline",
+      "title": "160 years on one line",
+      "claim": "Events from the 1867 Queensberry rules to the 2028 Los Angeles Games on one axis, with three chains: Johnson to Louis to Robinson to Ali, one door at a time, and news to the ring.",
+      "namedPeople": [
+        {
+          "name": "Jack Johnson",
+          "role": "First Black heavyweight champion",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I02"
+      ]
+    },
+    {
+      "id": "03-gates",
+      "title": "One open door is not an open league",
+      "claim": "Bishop Sycamore, Major Taylor and Jackie Robinson each passed through a chain of gatekeepers. All 16 major league teams took until 1959 to field a Black player.",
+      "namedPeople": [
+        {
+          "name": "Ford Frick",
+          "role": "National League president",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Branch Rickey",
+          "role": "Brooklyn Dodgers executive",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I03",
+        "I04"
+      ]
+    },
+    {
+      "id": "04-evidence",
+      "title": "What can this evidence prove?",
+      "claim": "Seven pieces of evidence from the semester, each matched to the claim it can support and the claim that goes too far.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I05"
+      ]
+    },
+    {
+      "id": "05-ledger",
+      "title": "What the country asked, what it gave back",
+      "claim": "Ali, Louis, Robinson and Taylor each get a ledger of costs and returns built from facts in their lessons.",
+      "namedPeople": [
+        {
+          "name": "Muhammad Ali",
+          "role": "Heavyweight champion",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A04"
+        },
+        {
+          "name": "Joe Louis",
+          "role": "Heavyweight champion",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A05"
+        },
+        {
+          "name": "Jackie Robinson",
+          "role": "Brooklyn Dodgers",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Major Taylor",
+          "role": "World sprint champion",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A04",
+        "A05"
+      ],
+      "interactionIds": [
+        "I06"
+      ]
+    },
+    {
+      "id": "06-heels",
+      "title": "How fast wrestling answered the news",
+      "claim": "Days from headline to ring: Iran 1979 to the Iron Sheik 1,513, Iraq 1991 to Sgt. Slaughter 2, France 2003 to La Resistance 39, Crimea 2014 to Rusev 57.",
+      "namedPeople": [
+        {
+          "name": "Gorgeous George",
+          "role": "Wrestler",
+          "anchorStatus": "anchored",
+          "visualAnchorId": "A08"
+        },
+        {
+          "name": "The Iron Sheik",
+          "role": "Wrestler",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [
+        "A08"
+      ],
+      "interactionIds": [
+        "I07"
+      ]
+    },
+    {
+      "id": "07-chances",
+      "title": "A job, an honor or a brand to protect",
+      "claim": "Six Vick decisions sorted into jobs and honors, the Patriots timeline from the 2012 extension to the 2017 CTE finding, and what the finding can and cannot show.",
+      "namedPeople": [
+        {
+          "name": "Michael Vick",
+          "role": "Quarterback and coach",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Aaron Hernandez",
+          "role": "Tight end",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Odin Lloyd",
+          "role": "Semipro linebacker, murder victim",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Ann McKee",
+          "role": "Boston University CTE Center director",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I08"
+      ]
+    },
+    {
+      "id": "08-war",
+      "title": "What one game shows about a war",
+      "claim": "15 of the 65 Mosquito Bowl players were killed on Okinawa. Okinawa killed about as many civilians as Japanese soldiers, and the film shows civilians least.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I09"
+      ]
+    },
+    {
+      "id": "09-systems",
+      "title": "Talent was never the whole story",
+      "claim": "Route Tree doors, the U.S. men's basketball finishes from 1992 to 2008, and Berlin 1936 and Beijing 2008 as hosts buying a picture of themselves.",
+      "namedPeople": [
+        {
+          "name": "Johnny Unitas",
+          "role": "Quarterback",
+          "anchorStatus": "not-needed"
+        },
+        {
+          "name": "Jordan Mailata",
+          "role": "Offensive tackle",
+          "anchorStatus": "not-needed"
+        }
+      ],
+      "visualAnchorIds": [],
+      "interactionIds": []
+    },
+    {
+      "id": "10-practice",
+      "title": "Practice round and essay plan",
+      "claim": "Ten concept questions with explanations, the two exam prompts, and boxes for a claim and two pieces of evidence.",
+      "namedPeople": [],
+      "visualAnchorIds": [],
+      "interactionIds": [
+        "I11",
+        "I10"
+      ]
+    }
+  ],
+  "accuracyNotes": [
+    "Covers only lessons both class hours completed this semester.",
+    "Integration years by team follow the Scouting Report hub and SABR team histories.",
+    "Okinawa figures follow the Mosquito Bowl hub: about 12,500 American dead, 77,000 to 110,000 Japanese military dead, Okinawan civilian estimates from about 40,000 to 150,000.",
+    "Headline to ring lags follow America's Most Hated."
+  ]
+}

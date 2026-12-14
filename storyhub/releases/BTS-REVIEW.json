@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "storyId": "BTS-REVIEW",
+  "title": "Beyond the Scoreboard Final Review: The Season Playbook",
+  "route": "/hubs/bts-final-review.html",
+  "derivedFrom": {
+    "source": "storyhub/stories/BTS/REVIEW/story.json",
+    "note": "Final exam review. Every photograph is reused from an earlier Beyond the Scoreboard hub and stays sealed by that hub's release. One British Pathe newsreel plays through a click to load YouTube embed."
+  },
+  "files": [
+    {
+      "path": "/hubs/bts-final-review.html",
+      "bytes": 94546,
+      "sha256": "3b903e699727865f09bde6422bdde003386110e9f52282e9889ca93afb40de5c"
+    },
+    {
+      "path": "/storyhub/bts/friday-night/assets/friday-lights.webp",
+      "assetId": "A01",
+      "bytes": 98088,
+      "sha256": "a86f949b5ee2e5b43ea7d241dc7285f5d78e6e5835863c44d69470f48a9d271a",
+      "width": 1600,
+      "height": 563
+    },
+    {
+      "path": "/storyhub/bts/the-entry-list/assets/queens-park.webp",
+      "assetId": "A02",
+      "bytes": 102822,
+      "sha256": "f44ce71a7bf40244babefedd19507363d1022b3264825cbea9f53b6f3ea824b8",
+      "width": 960,
+      "height": 788
+    },
+    {
+      "path": "/storyhub/bts/the-bargain/assets/ebbets.webp",
+      "assetId": "A03",
+      "bytes": 668008,
+      "sha256": "630a6ed85670c0d480b2eafd978d120e760750101f6c6845024c729cd30cf04d",
+      "width": 1500,
+      "height": 966
+    },
+    {
+      "path": "/storyhub/bts/whats-my-name/assets/a07-press-1967.jpg",
+      "assetId": "A04",
+      "bytes": 77965,
+      "sha256": "535a476a26ffb2ba5c5d405dffecc7e883ce1335882574cfd5142e75ef4c6faf"
+    },
+    {
+      "path": "/storyhub/bts/two-minutes/assets/b09-poster.jpg",
+      "assetId": "A05",
+      "bytes": 149176,
+      "sha256": "53e081cdb8805da95e02062bd7cd91b3e165f4836113faf381ab2758439d8f06"
+    },
+    {
+      "path": "/storyhub/bts/americas-most-hated/assets/hostages-1979.webp",
+      "assetId": "A06",
+      "bytes": 92086,
+      "sha256": "b21934bab06527411f2c0aab20b3d385fdb28e4fcb5544b4bdfe9c59ae13f7e1",
+      "width": 901,
+      "height": 630
+    },
+    {
+      "path": "/storyhub/bts/23-months/assets/leavenworth.webp",
+      "assetId": "A07",
+      "bytes": 104472,
+      "sha256": "6a1cabf166f7a68baeef33765e177923c8f4424f92dba47cb50f83ed2f825720",
+      "width": 1280,
+      "height": 601
+    },
+    {
+      "path": "/storyhub/bts/americas-most-hated/assets/gg-ring.webp",
+      "assetId": "A08",
+      "bytes": 31596,
+      "sha256": "372667cdfbe6895af07b9649937d3b6df69b9081755be49b4e8151beb9e90033",
+      "width": 545,
+      "height": 850
+    },
+    {
+      "path": "/storyhub/bts/hernandez/assets/cte-brain.webp",
+      "assetId": "A09",
+      "bytes": 28056,
+      "sha256": "a6ab809bed01f5f32a2a1bf20563e9423f84398a357cd0f6940d3af65985e225",
+      "width": 784,
+      "height": 455
+    },
+    {
+      "path": "/storyhub/bts/mosquito-bowl/assets/hero.webp",
+      "assetId": "A10",
+      "bytes": 199948,
+      "sha256": "718ff95dc4225f04405679f3728e0244e84c4b88c66399417d23d519fea50dd5",
+      "width": 1100,
+      "height": 846
+    },
+    {
+      "path": "/storyhub/bts/mosquito-bowl/assets/montford.webp",
+      "assetId": "A11",
+      "bytes": 186744,
+      "sha256": "a3cabec07a55fa15105d139667e507f6e2ebd077308044d0eb18fe556e752f9e",
+      "width": 1100,
+      "height": 823
+    },
+    {
+      "path": "/storyhub/bts/mosquito-bowl/assets/civilians.webp",
+      "assetId": "A12",
+      "bytes": 105632,
+      "sha256": "cecffb95a32907a417fa2db472cf44ebc7be8ae0ad524f1be5fa4f392a666129",
+      "width": 700,
+      "height": 545
+    },
+    {
+      "path": "/storyhub/bts/redeem-team/assets/beijing-team-huddle.webp",
+      "assetId": "A13",
+      "bytes": 78230,
+      "sha256": "1b6cb6325798bea0e7826e74e589bdc251afbc6c9b7a4ccd84f26545688e1635",
+      "width": 1400,
+      "height": 933
+    },
+    {
+      "path": "/storyhub/bts/final-review/assets/berlin-1936.webp",
+      "assetId": "A14",
+      "bytes": 96716,
+      "sha256": "5f663079deba0698eee8cbe4d982315c254a89a06efaec3b4cce6107c9a0599b",
+      "width": 796,
+      "height": 535
+    },
+    {
+      "path": "/storyhub/bts/final-review/assets/birds-nest-2008.webp",
+      "assetId": "A15",
+      "bytes": 123958,
+      "sha256": "f9de4e983c027dbad3b91b9859c299e0e7579867d900d8a9188b26eb43f64365",
+      "width": 1000,
+      "height": 672
+    }
+  ],
+  "totalBytes": 2238043,
+  "sealedAt": "2026-12-14"
+}
