@@ -207,6 +207,16 @@ footer li{margin-bottom:4px}
 .pt-go:hover{background:rgba(128,128,128,.25)}
 .pt-end.pt-light .pt-wrap{background:#fbfaf7;color:#17191e;border-color:rgba(23,25,30,.35);box-shadow:0 12px 34px rgba(0,0,0,.22)}
 .pt-intro{margin-top:18px;margin-bottom:18px}
+
+.archive-compare{margin:clamp(1.4rem,4vw,2.8rem) 0;padding:clamp(.65rem,2.2vw,1.35rem);border:1px solid #9a8466;background:#f3e8d2;color:#26211c}
+.archive-compare>h3{margin:0 0 .85rem;color:#26211c;font-size:clamp(1.08rem,2.4vw,1.4rem);letter-spacing:normal}
+.archive-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.2rem);align-items:start}
+.archive-compare-grid figure.plate{width:100%;max-width:none;min-width:0;box-sizing:border-box;margin:0;transform:none;background:#fffaf0;color:#26211c}
+.archive-compare-grid figure.plate img{display:block;height:auto;width:100%;max-height:min(65vh,34rem);object-fit:contain;object-position:top center;background:#eee3ce}
+.archive-compare-grid figure.plate figcaption{color:#29241d;font-size:.94rem}
+.archive-compare-grid figure.plate small{color:#574f42}
+.archive-compare-label{display:block;font-weight:750;margin-bottom:.3rem;color:#492e1b}
+@media(max-width:660px){.archive-compare-grid{grid-template-columns:1fr}.archive-compare-grid figure.plate img{max-height:none}}
 </style>
 </head>
 <body>
@@ -265,7 +275,7 @@ footer li{margin-bottom:4px}
 <section class="track" id="court" data-who="Thurgood Marshall and the lawyers of the NAACP Legal Defense Fund, the Brown family of Topeka and the other plaintiffs, Chief Justice Earl Warren, 101 Southern members of Congress, and the Black students of Front Royal, Virginia." data-what="Brown v. Board of Education, the ruling that ended legal school segregation, and the campaign of massive resistance against it." data-when="1952 to 1965" data-where="The Supreme Court in Washington, Topeka, Kansas, and school districts across the South." >
  <div class="wrap">
   <div class="slug"><span class="no">02</span><span class="song"><small>Track two</small>"Ain't Gonna Let Nobody Turn Me Around" · spiritual, new words in the movement</span><span class="when">1952 to 1965</span></div>
-  <div class="cols">
+  
    <div class="prose">
     <h2>The Court speaks</h2>
     <p>For twenty years the lawyers of the NAACP, led by Thurgood Marshall, had attacked segregation one courtroom at a time. In 1952 the Supreme Court heard five school cases together. The first plaintiff named was Oliver Brown, a welder and assistant pastor in Topeka, Kansas, whose daughter Linda had to cross a railroad yard to catch a bus to a Black school, though a white school stood seven blocks from home.</p>
@@ -275,11 +285,15 @@ footer li{margin-bottom:4px}
     <blockquote class="r">"We conclude that in the field of public education the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal."<cite>Brown v. Board of Education of Topeka, May 17, 1954</cite></blockquote>
     <p>The Court did not say when. A year later, in a second decision, it told district courts to end segregation "with all deliberate speed." Southern leaders heard "deliberate." In March 1956, 19 senators and 82 representatives signed the Southern Manifesto, calling Brown "a clear abuse of judicial power" and promising to resist it by "lawful means." Virginia's leaders called their plan massive resistance. In 1958 the state closed schools rather than admit Black students. When Warren County High School in Front Royal reopened under a court order in February 1959, 22 Black students walked in. White families kept their children home. Prince Edward County, Virginia, shut its public schools entirely from 1959 to 1964.</p>
    </div>
-   <div class="stack">
-    <figure class="plate" style="--r:-.7deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/front-royal-1959.webp" width="1200" height="792" alt="A crowd of reporters, parents and onlookers in winter coats gathers on a street beside parked cars." loading="lazy"><figcaption>Reporters and onlookers outside Warren County High School in Front Royal, Virginia, on February 19, 1959, the second day it was open to Black students.<small>Thomas J. O'Halloran, U.S. News &amp; World Report, Library of Congress, LC-DIG-ppmsca-71126</small></figcaption></figure>
-    <figure class="plate sm doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/brown-judgment-1955.webp" width="774" height="1273" alt="A typed Supreme Court judgment in Brown v. Board of Education, signed for Chief Justice Warren, May 31, 1955." loading="lazy"><figcaption>The Court's judgment of May 31, 1955, sending the cases back to the lower courts to act "with all deliberate speed."<small>National Archives, Records of the Supreme Court</small></figcaption></figure>
+
+  <div class="archive-compare">
+   <h3>A court order and a school reopening</h3>
+   <div class="archive-compare-grid">
+    <figure class="plate sm doc"><img src="/storyhub/ush9/nobody-turn-me-around/assets/brown-judgment-1955.webp" width="774" height="1273" alt="A typed Supreme Court judgment in Brown v. Board of Education, signed for Chief Justice Warren, May 31, 1955." loading="lazy"><figcaption><strong class="archive-compare-label">1955 · The Court’s order</strong>The Court's judgment of May 31, 1955, sending the cases back to the lower courts to act "with all deliberate speed."<small>National Archives, Records of the Supreme Court</small></figcaption></figure>
+    <figure class="plate" style="--r:-.7deg"><img src="/storyhub/ush9/nobody-turn-me-around/assets/front-royal-1959.webp" width="1200" height="792" alt="A crowd of reporters, parents and onlookers in winter coats gathers on a street beside parked cars." loading="lazy"><figcaption><strong class="archive-compare-label">1959 · Front Royal reopens</strong>Reporters and onlookers outside Warren County High School in Front Royal, Virginia, on February 19, 1959, the second day it was open to Black students.<small>Thomas J. O'Halloran, U.S. News &amp; World Report, Library of Congress, LC-DIG-ppmsca-71126</small></figcaption></figure>
    </div>
   </div>
+
   <div class="desk" id="schoolDesk">
    <p class="lab">Instrument · 1,000 students</p>
    <p class="how">Each square is one of every 1,000 Black students in the eleven states of the old Confederacy. Green squares attended school with any white students at all. Choose a school year.</p>
