@@ -2658,6 +2658,28 @@ export const storyHubs: StoryHub[] = [
     ],
   },
   {"slug": "ush9-wwii-1940", "href": "/storyhub/us-history/wwii-1940/", "title": "1940: Britain Stands Alone", "course": "us history", "unit": "world war ii", "period": "1940–1941", "status": "interactive lesson", "edition": "director’s cut · documentary", "question": "How did Britain and its allies continue resisting after France fell?", "blurb": "Investigate the fall of Western Europe, Dunkirk, the War Cabinet debate, air defense and civilian resilience through archival photographs and hands-on evidence exhibits.", "cover": "/storyhub/us-history/wwii-1940/assets/photos/01.jpg", "coverAlt": "St Paul’s western bell towers framed by a ruined archway after the December 1940 raid", "topics": ["world war ii", "1940", "dunkirk", "battle of britain", "blitz", "winston churchill", "polish 303 squadron"], "inside": ["20 authentic archival photographs and an interactive map of Western Europe", "Dunkirk model, War Cabinet decision exercise, RAF radar and Blitz photo lab", "HallPass account work recovery and Turn In, written evidence-based assessment"]},
+  {
+    slug: 'hh-case-file',
+    href: '/hubs/hh-case-file.html',
+    title: 'hidden history semester exam: the conspiracy case file',
+    course: 'hidden history',
+    unit: 'semester exam',
+    period: '1865–2023',
+    status: 'three day exam project, present on day 4',
+    question: 'pick one conspiracy theory. does it hold up?',
+    blurb:
+      'The semester exam. Each student claims one of 34 conspiracy theories from a card catalog drawer, from the Lusitania to the Dead Internet, practices ruling on four cases from the semester, logs evidence on both sides, names the pull that keeps the theory alive, writes a verdict and plans four slides for a two minute presentation.',
+    cover: '/storyhub/hh/case-file/booth.webp',
+    coverAlt: 'War Department poster from April 20, 1865 offering a $100,000 reward for the murderer of Abraham Lincoln',
+    coverArchive: { width: 456, height: 858, credit: 'War Department reward poster, April 20, 1865, Library of Congress.', record: 'https://www.loc.gov/item/96521960/', scan: '/storyhub/hh/case-file/booth.webp' },
+    topics: ['semester exam', 'conspiracy theories', 'primary sources', 'evidence', 'cognitive bias', 'presentation'],
+    inside: [
+      'A drawer of 34 case cards with 13 archival photographs, searchable by name and era.',
+      'Four practice rulings on Watergate, Paul is dead, Roswell and MKUltra.',
+      'An evidence log that tracks primary sources and both sides, a verdict stamp and a word meter.',
+      'A slide planner that previews all four Day 4 slides, with Turn In.',
+    ],
+  },
 ];
 
 for (const hub of storyHubs) {

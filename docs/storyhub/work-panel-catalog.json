@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 123,
+  "catalogueCount": 124,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -614,6 +614,11 @@
     },
     {
       "hub": "bts-final-review.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "hh-case-file.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
