@@ -14,8 +14,10 @@ function updateBank() {
     ? 'The bank is out of cash. The loans are due over time, so they cannot cover today’s unpaid requests.'
     : 'The bank has enough cash for the current requests.';
 }
-requests.addEventListener('input', updateBank);
-updateBank();
+if (requests) {
+  requests.addEventListener('input', updateBank);
+  updateBank();
+}
 
 const budget = document.querySelector('.budget');
 function updateBudget() {
@@ -26,8 +28,10 @@ function updateBudget() {
     ? '$' + Math.abs(remaining) + ' over budget. Which bill could you leave unpaid?'
     : '$' + remaining + ' left to spend.';
 }
-budget.addEventListener('change', updateBudget);
-updateBudget();
+if (budget) {
+  budget.addEventListener('change', updateBudget);
+  updateBudget();
+}
 
 document.querySelectorAll('.sort').forEach(form => {
   const choices = Array.from(form.querySelectorAll('select'));
@@ -70,11 +74,12 @@ document.querySelector('#export').addEventListener('click', () => {
     const chapter = field.closest('article').querySelector('h2').textContent;
     return chapter + '\n' + field.labels[0].textContent + '\n' + field.value.trim();
   });
-  const blob = new Blob(['When America Broke\n\n', responses.join('\n\n')], { type: 'text/plain' });
+  const name = document.body.dataset.notebook || 'When America Broke';
+  const blob = new Blob([name + '\n\n', responses.join('\n\n')], { type: 'text/plain' });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'When-America-Broke-Notebook.txt';
+  link.download = name.replace(/[^A-Za-z0-9]+/g, '-') + '-Notebook.txt';
   document.body.append(link);
   link.click();
   link.remove();

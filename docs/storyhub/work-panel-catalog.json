@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-21",
-  "catalogueCount": 119,
+  "catalogueCount": 120,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -574,6 +574,11 @@
     },
     {
       "hub": "ush9-everything-after.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-everything-after-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
