@@ -1,4 +1,15 @@
 {
+  "debt-artwork-keyboard-2026-12-15": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: keyboard-accessible L018 artwork viewer",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk #517: The Debt Didn’t Move artwork viewer now uses a native modal dialog. Keyboard opening focuses Close, the background becomes inert, Escape and Close return focus to the originating zoom button, and expanded images inherit the scene description. Narrative, image bytes, answer identifiers and shared save runtime are unchanged. Focused browser regression and protected CI must pass; production and physical classroom acceptance remain separate."
+    ]
+  },
   "margin-local-photo-2026-12-15": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
