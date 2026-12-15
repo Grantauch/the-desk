@@ -28,7 +28,7 @@ try {
       await context.route('**/*', route => {
         const request = route.request();
         const url = new URL(request.url());
-        if (mode === 'blocked' && (url.pathname.startsWith('/storyhub/hh/northwoods/') || url.pathname === '/storyhub/bts/death-harvest/assets/yale-harvard-1905.jpg')) return route.abort('failed');
+        if (mode === 'blocked' && (url.pathname.startsWith('/storyhub/hh/northwoods/') || url.pathname === '/storyhub/bts/death-harvest/assets/yale-harvard-1905.jpg' || url.pathname === '/storyhub/ush9/s01/assets/johnstown-tree-in-house-1889.jpg')) return route.abort('failed');
         if (request.resourceType() === 'image' && archiveHosts.has(url.hostname)) {
           return ['blocked', 'external-blocked'].includes(mode) ? route.abort('failed')
             : route.fulfill({ contentType: 'image/gif', body: photo });
@@ -46,7 +46,7 @@ try {
         const label = `${mode} ${story}`;
         const localDocuments = story === 'hh-s01-the-desk-it-stopped-at';
         const localPhoto = story === 'bts-s01-the-death-harvest';
-        const archival = mode === 'available' || (mode === 'external-blocked' && (localDocuments || localPhoto));
+        const margin = story === 'ush9-s01-the-margin';
         const errors = [];
         const recordError = error => errors.push(error.message);
         page.on('pageerror', recordError);
@@ -65,6 +65,8 @@ try {
             assert.ok(await page.locator('section.story .story-art').count(), `${label}: unmarked reconstructions still render`);
           }
           for (const [index, scope] of (await anchors.all()).entries()) {
+            const localMargin = margin && index === 0;
+            const archival = mode === 'available' || (mode === 'external-blocked' && (localDocuments || localPhoto || localMargin));
             if (mode !== 'no-js') {
               await scope.evaluate(el => el.scrollIntoView({ block: 'center' }));
               const state = archival ? 'archival' : 'unavailable';
@@ -88,6 +90,12 @@ try {
             });
             assert.match(v.source ?? '', /^https:\/\/.+/, `${label}: source is still linked`);
             assert.equal(v.duplicate, false, `${label}: no duplicate generated artwork`);
+            if (localMargin) {
+              const localPath = '/storyhub/ush9/s01/assets/johnstown-tree-in-house-1889.jpg';
+              assert.equal(await scope.locator('img').getAttribute('src'), localPath, `${label}: local opening photo`);
+              assert.equal(await scope.locator('a[href="' + localPath + '"]').count(), 1, `${label}: complete photograph linked, including without JS`);
+              if (archival) assert.equal(v.width, 1280, `${label}: real opening photograph decoded`);
+            }
             if (localPhoto) {
               const localPath = '/storyhub/bts/death-harvest/assets/yale-harvard-1905.jpg';
               assert.equal(await scope.locator('img').getAttribute('src'), localPath, `${label}: local photo`);
