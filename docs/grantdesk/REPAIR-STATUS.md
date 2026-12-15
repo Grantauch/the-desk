@@ -1,3 +1,7 @@
+# December 15 The Margin photograph delivery
+
+Issue #422 / Team Desk #516: serve the existing 1280 by 773 Johnstown Tree in House photograph from GrantDesk and link the complete image. Wikimedia Commons identifies the 1889 photograph, unknown photographer, PHMC source and US public-domain status. Exact downloaded derivative SHA256 908db53f431634429a58a0fb7f9e9473dd8e791a3a49c72fbb7858fdd9456274. Narrative, artwork fallback and save scripts preserved. Archive regression checks cover blocked external hosts, failed local media and JavaScript disabled. Sparse local checkout cannot run the complete canonical gate; protected CI and hosted verification are required before LIVE. Physical classroom acceptance is separate.
+
 # December 14 Death Harvest photograph delivery
 
 Issue #422 / Team Desk #515: serve the unchanged 1905 Yale–Harvard public-domain photograph from GrantDesk and add complete-image access. Archive identity and exact source bytes verified. Existing archive fallback, lesson narrative, other artwork and scripts preserved. Regression coverage includes blocked external hosts, failed local media and no JavaScript. Sparse local checkout and disk space prevent the full canonical gate; protected CI and live acceptance remain required. Physical classroom acceptance is separate.
