@@ -1,4 +1,15 @@
 {
+  "olympiad-catalog-2026-12-15": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk #494: make The Olympiad discoverable on the student Story Hubs shelf.",
+    "verification_status": "PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Appended the existing live Olympiad lesson to the catalog, registered its assignment notebook and class-period estimate, and opened the notebook before responsive Turn In checks. Existing lesson and save runtime unchanged. Required protected verification and hosted discovery remain release gates."
+    ]
+  },
   "death-harvest-local-photo-2026-12-14": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

@@ -172,4 +172,5 @@ export const classPeriods: Record<string, number> = {
   'ush9-wwii-1940': 2, // about 72 min, 1,768 words, 13 answers
   'bts-final-review': 2, // about 70 min, 4,600 words, 9 answers, 10 practice questions
   'hh-case-file': 3, // three day exam project: 32 answers, research time, presentations on a fourth day
+  'bts-the-olympiad': 2, // about 68 min: seven era readings, seven responses and evidence interactives
 };

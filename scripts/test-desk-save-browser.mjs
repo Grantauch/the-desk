@@ -768,13 +768,19 @@ await test('every catalogue assignment uses the PIN gate, compact controls, auto
       assert.equal(await gateOpen(p), false);
       assert.equal(await p.locator('#desk-save-panel').count(), 1);
       assert.equal(await p.locator('#desk-save-resume').count(), 1);
+      // The Olympiad keeps its assignment controls inside the notebook drawer.
+      if (item.hub === 'bts-the-olympiad.html') {
+        await p.locator('#nb-open').click();
+        // Measure the settled drawer, after its opening scale animation.
+        await p.locator('#nb').evaluate(el => Promise.all(el.getAnimations().map(animation => animation.finished)));
+      }
       const turn = panel(p).getByRole('button', { name: 'Turn In', exact: true });
       for (const width of [320, 390, 1440]) {
         await p.setViewportSize({ width, height: 900 });
         assert.equal(await p.locator('#desk-save-resume details').evaluate(el => el.open), false);
         assert.equal(await p.locator('#desk-save-resume input[type="password"]').isVisible(), false);
         const box = await turn.boundingBox();
-        assert.ok(box && box.height >= 64 && box.x >= -1 && box.x + box.width <= width + 1, `Turn In fits ${width}px`);
+        assert.ok(box && box.height >= 64 && box.x >= -1 && box.x + box.width <= width + 1, `Turn In fits ${width}px: ${JSON.stringify(box)}`);
       }
       if (item.hub === 'bts-golf-special-edition.html') await p.locator('#make-card').click();
       const field = p.locator('textarea:visible:not([data-desk-skip]):not([disabled]):not([readonly])').first();

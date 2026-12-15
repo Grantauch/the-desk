@@ -3003,6 +3003,25 @@ export const storyHubs: StoryHub[] = [
       'A slide planner that previews all four Day 4 slides, with Turn In.',
     ],
   },
+  {
+    slug: 'bts-the-olympiad',
+    href: '/hubs/bts-the-olympiad.html',
+    title: 'the olympiad',
+    course: 'beyond the scoreboard',
+    unit: 'the olympics',
+    period: '1896–2028',
+    status: 'interactive investigation',
+    question: 'whose story do the Olympic Games tell?',
+    blurb: 'Turn a seven-era dial from Athens in 1896 to the planned Los Angeles Games in 2028. Investigate national pride, propaganda, protest, tragedy, professional athletes and the business of hosting through the Press Box, then defend your conclusions in a seven-question notebook.',
+    cover: '/hubs/olympiad/1896-panathenaic-stadium.jpg',
+    coverAlt: 'Crowds fill the Panathenaic Stadium at the first modern Olympic Games in Athens in 1896',
+    topics: ['olympics', 'athens', 'jesse owens', 'berlin', 'tommie smith', 'john carlos', 'munich', 'dream team', 'beijing', 'los angeles', 'sports and politics'],
+    inside: [
+      'Seven eras presented through newsprint, newsreel, broadcast, terminal, pocket LCD, E Ink and OLED.',
+      'A Press Box with historical readings, photographs, sources and evidence investigations.',
+      'Seven written responses with account saving, fresh-device recovery and Turn In.',
+    ],
+  },
 ];
 
 for (const hub of storyHubs) {
