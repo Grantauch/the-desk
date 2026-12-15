@@ -1,4 +1,15 @@
 {
+  "passed-turnin-region-2026-12-15": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: L016 named Turn In region",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk #518: The One That Passed labeled Turn In slot now has region semantics, so screen readers can expose its existing Student Turn In name. The live baseline produced aria-prohibited-attr. This one-attribute correction preserves narrative, answer identifiers, assets and shared save code. Responsive full-page accessibility, lesson interaction checks, protected CI and hosted verification are release gates. Physical classroom acceptance is separate."
+    ]
+  },
   "debt-artwork-keyboard-2026-12-15": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

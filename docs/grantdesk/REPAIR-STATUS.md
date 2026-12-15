@@ -1,3 +1,7 @@
+# December 15 L016 accessible Turn In region
+
+Issue #422 / Team Desk #518: The One That Passed labeled Turn In slot now has region semantics, so screen readers can expose its existing Student Turn In name. The live baseline produced aria-prohibited-attr. This one-attribute correction preserves narrative, answer identifiers, assets and shared save code. Responsive full-page accessibility, lesson interaction checks, protected CI and hosted verification are release gates. Physical classroom acceptance is separate.
+
 # December 15 L018 artwork keyboard access
 
 Issue #422 / Team Desk #517: The Debt Didn’t Move artwork viewer now uses a native modal dialog. Keyboard opening focuses Close, the background becomes inert, Escape and Close return focus to the originating zoom button, and expanded images inherit the scene description. Narrative, image bytes, answer identifiers and shared save runtime are unchanged. Focused browser regression and protected CI must pass; production and physical classroom acceptance remain separate.
