@@ -768,6 +768,8 @@ await test('every catalogue assignment uses the PIN gate, compact controls, auto
       assert.equal(await gateOpen(p), false);
       assert.equal(await p.locator('#desk-save-panel').count(), 1);
       assert.equal(await p.locator('#desk-save-resume').count(), 1);
+      // The Olympiad keeps its assignment controls inside the notebook drawer.
+      if (item.hub === 'bts-the-olympiad.html') await p.locator('#nb-open').click();
       const turn = panel(p).getByRole('button', { name: 'Turn In', exact: true });
       for (const width of [320, 390, 1440]) {
         await p.setViewportSize({ width, height: 900 });
