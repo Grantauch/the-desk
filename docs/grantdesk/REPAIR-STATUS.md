@@ -1,3 +1,7 @@
+# December 14 Death Harvest photograph delivery
+
+Issue #422 / Team Desk #515: serve the unchanged 1905 Yale–Harvard public-domain photograph from GrantDesk and add complete-image access. Archive identity and exact source bytes verified. Existing archive fallback, lesson narrative, other artwork and scripts preserved. Regression coverage includes blocked external hosts, failed local media and no JavaScript. Sparse local checkout and disk space prevent the full canonical gate; protected CI and live acceptance remain required. Physical classroom acceptance is separate.
+
 # December 14 Northwoods document delivery
 
 Issue #422: serve the two unchanged public-domain Northwoods document scans from the student site and add keyboard-accessible complete-page links. Archive/rights records verified; original narrative, lesson scripts and save runtime preserved. External-image blocking, local-image failure and no-JavaScript fallbacks are covered by the archive browser suite. Local sparse checkout cannot run the canonical full gate; protected CI and hosted acceptance remain required. Physical classroom acceptance is separate.

@@ -1,4 +1,15 @@
 {
+  "death-harvest-local-photo-2026-12-14": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: reliable local Death Harvest photograph delivery.",
+    "verification_status": "SOURCE_BYTES_AND_RIGHTS_VERIFIED_CI_PENDING",
+    "deployment_status": "PROTECTED_PR_AND_PRODUCTION_READBACK_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk #515: serve the unchanged 1905 Yale–Harvard public-domain photograph from GrantDesk and add complete-image access. Archive identity and exact source bytes verified. Existing archive fallback, lesson narrative, other artwork and scripts preserved. Regression coverage includes blocked external hosts, failed local media and no JavaScript. Sparse local checkout and disk space prevent the full canonical gate; protected CI and live acceptance remain required. Physical classroom acceptance is separate."
+    ]
+  },
   "northwoods-local-documents-2026-12-14": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

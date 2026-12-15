@@ -28,7 +28,7 @@ try {
       await context.route('**/*', route => {
         const request = route.request();
         const url = new URL(request.url());
-        if (mode === 'blocked' && url.pathname.startsWith('/storyhub/hh/northwoods/')) return route.abort('failed');
+        if (mode === 'blocked' && (url.pathname.startsWith('/storyhub/hh/northwoods/') || url.pathname === '/storyhub/bts/death-harvest/assets/yale-harvard-1905.jpg')) return route.abort('failed');
         if (request.resourceType() === 'image' && archiveHosts.has(url.hostname)) {
           return ['blocked', 'external-blocked'].includes(mode) ? route.abort('failed')
             : route.fulfill({ contentType: 'image/gif', body: photo });
@@ -45,7 +45,8 @@ try {
       for (const [story, count] of pages) {
         const label = `${mode} ${story}`;
         const localDocuments = story === 'hh-s01-the-desk-it-stopped-at';
-        const archival = mode === 'available' || (mode === 'external-blocked' && localDocuments);
+        const localPhoto = story === 'bts-s01-the-death-harvest';
+        const archival = mode === 'available' || (mode === 'external-blocked' && (localDocuments || localPhoto));
         const errors = [];
         const recordError = error => errors.push(error.message);
         page.on('pageerror', recordError);
@@ -87,6 +88,11 @@ try {
             });
             assert.match(v.source ?? '', /^https:\/\/.+/, `${label}: source is still linked`);
             assert.equal(v.duplicate, false, `${label}: no duplicate generated artwork`);
+            if (localPhoto) {
+              const localPath = '/storyhub/bts/death-harvest/assets/yale-harvard-1905.jpg';
+              assert.equal(await scope.locator('img').getAttribute('src'), localPath, `${label}: local photo`);
+              assert.equal(await scope.locator('a[href="' + localPath + '"]').count(), 1, `${label}: full photograph linked, including without JS`);
+            }
             if (localDocuments) {
               assert.match(await scope.locator('img').getAttribute('src'), /^\/storyhub\/hh\/northwoods\//, `${label}: image is local`);
               assert.match(await scope.locator('a[href^="/storyhub/hh/northwoods/"]').getAttribute('href'), /\.png$/, `${label}: complete scan remains linked, including without JS`);
@@ -98,6 +104,7 @@ try {
               assert.equal(v.visibility, 'visible', label);
               assert.ok(v.width > 0, label);
               if (localDocuments) assert.equal(v.width, 757, `${label}: original scan decoded`);
+              if (localPhoto) assert.equal(v.width, 2288, `${label}: original photograph decoded`);
             } else {
               assert.equal(v.state, mode === 'no-js' ? undefined : 'unavailable', label);
               assert.equal(v.alt, '', label);
