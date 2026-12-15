@@ -85,7 +85,7 @@
 .answers textarea{width:100%;box-sizing:border-box;min-height:10em;border:1px solid var(--faded);background:var(--white);color:var(--ink);padding:.75rem .85rem;font:1.02rem/1.55 Georgia,'Times New Roman',serif;resize:vertical}
 .answers textarea:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
 .answers .desk-turnin-slot{margin-top:2rem}
-</style>
+.league-archive{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(1rem,3vw,2.2rem);align-items:start;margin:2rem 0 0;max-width:65rem}.league-archive .player-record,.league-archive .identity-placeholder{margin:0;min-width:0;color:var(--ink);max-width:none}.league-archive .identity-placeholder{display:block}.league-archive .identity-portrait{display:block;width:min(100%,198px);height:auto;margin:1rem auto 0}.league-archive .player-record a{color:var(--ink)}@media(max-width:660px){.league-archive{grid-template-columns:1fr}.league-archive .identity-placeholder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center}.league-archive .identity-portrait{margin:0}}@media(max-width:365px){.league-archive .identity-placeholder{display:block}.league-archive .identity-portrait{margin:1rem auto 0}}</style>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to the story</a>
@@ -119,15 +119,6 @@
         <p>Players jumped to whichever club paid more. During the 1875 season, Chicago club owner William Hulbert quietly signed Boston's star pitcher Albert Spalding to play for Chicago in 1876, then announced that Boston stars Ross Barnes, Cal McVey and Deacon White would join him, along with Philadelphia's Cap Anson. Clubs ran out of money and disappeared with games left to play and wages still owed. Two teams could split one city's audience. Gamblers bet openly on games, and fans suspected some players of losing on purpose.</p>
         <p>The National League's achievement was narrower than inventing the sport. It put lasting control of the game in the hands of club owners.</p>
       </div>
-      <figure class="player-record" id="players-record" aria-labelledby="players-record-title">
-        <img src="/storyhub/bts/l03/assets/chicago-white-stockings-1876-archival.jpg" alt="1876 Chicago White Stockings composite print, with named portraits surrounding an illustrated baseball game and A. G. Spalding identified as manager" width="750" height="719" loading="lazy" decoding="async">
-        <figcaption>
-          <strong id="players-record-title">The 1876 Chicago White Stockings.</strong>
-          <p>This 1876 composite print presents the Chicago White Stockings, the club Hulbert controlled. Portraits surround a game scene. A. G. Spalding appears at the top as manager. The print does not show the owners' meeting.</p>
-          <p>The players' faces sold the tickets, but none of these men would have a vote in the league Hulbert was about to create.</p>
-          <a href="https://commons.wikimedia.org/wiki/File:1876_Chicago_White_Stockings.jpg">View the original print and U.S. public domain record</a>
-        </figcaption>
-      </figure>
       <aside class="plain-talk" aria-labelledby="plain-1">
         <h3 id="plain-1">Why would anybody pay to watch a league that might vanish?</h3>
         <p>Imagine buying a season pass when you do not know whether the team will still exist next month. Imagine following a standings table when clubs use different rules, skip promised games, or lose their best players halfway through the schedule. A fan had little reason to follow a pennant race that might fall apart in July.</p>
@@ -143,10 +134,21 @@
         <p>Newspapers and league records confirm the meeting and its date. The story that Hulbert locked the door until the deal was done comes from memoirs written decades later. It may be true, but no record from 1876 confirms it.</p>
         <p>The meeting created the National League of Professional Base Ball Clubs with eight charter clubs in Chicago, Boston, Hartford, Philadelphia, New York, St. Louis, Cincinnati and Louisville. Hartford's Morgan Bulkeley served as the first president in 1876 and later became governor of Connecticut. Hulbert took over in 1877 and held the job until his death on April 10, 1882.</p>
       </div>
+      <div class="league-archive" role="group" aria-label="The team and the man who organized the league">
+      <figure class="player-record" id="players-record" aria-labelledby="players-record-title">
+        <img src="/storyhub/bts/l03/assets/chicago-white-stockings-1876-archival.jpg" alt="1876 Chicago White Stockings composite print, with named portraits surrounding an illustrated baseball game and A. G. Spalding identified as manager" width="750" height="719" loading="lazy" decoding="async">
+        <figcaption>
+          <strong id="players-record-title">The 1876 Chicago White Stockings.</strong>
+          <p>This 1876 composite print presents the Chicago White Stockings, the club Hulbert controlled. Portraits surround a game scene. A. G. Spalding appears at the top as manager. The print does not show the owners' meeting.</p>
+          <p>The players' faces sold the tickets, but none of these men would have a vote in the league Hulbert was about to create.</p>
+          <a href="https://commons.wikimedia.org/wiki/File:1876_Chicago_White_Stockings.jpg">View the original print and U.S. public domain record</a>
+        </figcaption>
+      </figure>
       <figure class="identity-placeholder" aria-labelledby="hulbert-portrait-name">
         <img class="identity-portrait" src="/storyhub/bts/l03/assets/william-hulbert-portrait.jpg" alt="Period studio portrait of William Ambrose Hulbert, wearing a dark suit and prominent moustache" width="198" height="264" loading="lazy" decoding="async">
         <figcaption class="identity-placeholder__copy"><small>historical portrait · national baseball hall of fame source</small><strong id="hulbert-portrait-name">William Hulbert</strong><p>Chicago club executive, organizer of the 1876 National League, and league president from 1877 to 1882. <a href="https://commons.wikimedia.org/wiki/File:William_Hulbert_Baseball.jpg">Original portrait and public-domain record</a></p></figcaption>
       </figure>
+      </div>
     </section>
 
     <section class="chapter page" id="charter">
