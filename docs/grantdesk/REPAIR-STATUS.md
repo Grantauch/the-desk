@@ -938,3 +938,8 @@ Focused Chromium passed 320, 390, 1366 and 1920 pixels, reduced motion, no JavaS
 ## December 15 Olympiad catalog discovery
 
 Issue #422 / Team Desk #494: the already published Olympiad lesson was absent from the student Story Hubs catalog. Appended its card using the existing Athens stadium photograph, registered the assignment work panel and class-period estimate, and taught the catalog save regression to open its notebook before checking responsive Turn In controls. The lesson HTML and shared runtime are unchanged. Protected CI, normal merge and live catalog/navigation verification remain separate release gates; classroom acceptance is pending.
+
+
+## December 16 The Margin comparison feedback
+
+Issue #422 / Team Desk #532: both Johnstown comparison readouts now expose polite atomic status updates, and their choices expose a single selected state through aria-pressed. Keyboard focus remains on the activated choice. Historical explanations, the visual meter, all answer fields, assignment identity, artwork and shared saving code are preserved. Baseline and candidate responsive keyboard, accessibility and tab-save checks precede protected CI; normal merge and hosted acceptance remain separate release checkpoints. Physical classroom and screen-reader acceptance are pending.
