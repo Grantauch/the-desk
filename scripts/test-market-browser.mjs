@@ -290,6 +290,7 @@ try {
   await tp.screenshot({ path: `${out}/projector.png` });
   await tp.getByRole('link', { name: 'Back to class' }).click();
   await tp.getByRole('link', { name: 'Print login cards' }).click();
+  await tp.locator('.print-card').first().waitFor();
   assert.equal(await tp.locator('.print-card').count(), 4);
   await tp.locator('.print-card', { hasText: 'Alan Turing' }).getByText(alanPin).waitFor();
   await tp.getByRole('link', { name: 'Back to class' }).click();
