@@ -1,4 +1,15 @@
 {
+  "two-sources-turnin-region-2026-12-16": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: HH L06 named Turn In region",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk #520: Two Sources now exposes its existing Student Turn In label as a region. Baseline reproduced aria-prohibited-attr on the generic div. One role attribute preserves the narrative, five answer identifiers, lesson interactions, images and shared saving code. Responsive accessibility, protected CI and hosted acceptance required before LIVE; physical classroom acceptance remains separate."
+    ]
+  },
   "they-said-no-turnin-region-2026-12-16": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
