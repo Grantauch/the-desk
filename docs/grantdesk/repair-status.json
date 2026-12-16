@@ -1,4 +1,15 @@
 {
+  "margin-accessible-comparisons-2026-12-16": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk #532: accessible Johnstown comparison feedback",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_AND_SCREEN_READER_ACCEPTANCE_PENDING",
+    "evidence": [
+      "The Margin comparison explanations now use polite atomic status regions, and each comparison tracks its selected button with aria-pressed. Keyboard activation retains focus and updates the original explanation and visual meter. No answer identifiers, historical wording, artwork, assignment identity or shared save runtime changed. Baseline and candidate responsive checks, protected CI and hosted acceptance recorded in the issue release receipt."
+    ]
+  },
   "debt-turnin-region-2026-12-16": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
