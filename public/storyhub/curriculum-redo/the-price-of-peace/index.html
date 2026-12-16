@@ -36,6 +36,17 @@ button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit}a:focus
 @media(max-width:420px){.brand-mark{width:27px;height:27px;font-size:21px}.nav-mobile select{max-width:115px}.hero h1{font-size:63px}.hero-stat{width:100%}.treaty-card b{font-size:24px}.seat small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media print{.topbar,.hero,.chapter-nav,.btn,.completion,.credits,.source-tabs,.historical-photo,.choice-grid,.timeline-controls,.predict-options{display:none!important}body{background:white;color:#111}body::before{display:none}.section,.section.dark,.section.light{background:white;color:#111;padding:20px 0;break-inside:avoid}.section h2{font-size:27px}.section h3{font-size:20px}.lead{font-size:14px}.timeline-shell,.split,.assessment-grid{display:block}.timeline-list{display:none}.timeline-panel{min-height:0;background:white;padding:0}.treaty-grid,.map-facts,.aftermath-grid{display:none}.quiz{break-inside:avoid;background:white;border:1px solid #aaa}.archive-card{min-height:0;padding:18px;box-shadow:none}.archive-card blockquote{font-size:18px}.journal textarea,.essay textarea{border:1px solid #999;min-height:55px}.table-canvas{background:white;color:#111}.seats,.roundtable{display:none}.seat-detail strong,.seat-detail p{color:#111}.quiz-result{display:block!important}.print-only{display:block!important}}
+
+/* Optional Munich declaration exhibit; isolated from assessed lesson controls. */
+#the-piece-of-paper{margin-top:36px;border:1px solid #9a886a;padding:clamp(16px,3vw,32px);background:#f7f3ea;color:#263038;scroll-margin-top:90px}
+#the-piece-of-paper summary{font:700 24px/1.4 var(--serif);cursor:pointer}
+.pp-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:26px;margin-top:24px}
+#pp-dates{padding-left:22px}#pp-dates li{margin-bottom:18px;padding:8px}#pp-dates li.pp-current{border-left:4px solid #80582e;background:#eee4d2}
+.pp-when{border:1px solid #80582e;background:#fffaf0;color:#263038;min-height:44px;padding:8px;text-align:left;font-weight:700}.pp-when[aria-pressed=true]{background:#263038;color:#fffaf0}
+.pp-what{margin-top:8px}#pp-paper{padding:clamp(16px,3vw,30px);background:#fffaf0;color:#263038;border:1px solid #9a886a;font:16px/1.7 'Courier New',monospace;overflow-wrap:anywhere}
+#pp-paper .pp-s{display:block;cursor:pointer}#pp-paper .pp-s[aria-pressed=true]{background:#efd49a}#pp-paper .pp-s:focus-visible{outline:3px solid #80582e;outline-offset:3px}
+#pp-paper .sigs{display:flex;flex-wrap:wrap;gap:20px}#pp-paper .sig{flex:1;min-width:120px}#pp-paper small{display:block}#pp-picked{display:block;min-height:3em;font-weight:700}
+@media(max-width:760px){.pp-layout{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="diplomacy.css"></head>
 <body data-desk-assignment="ush9-the-price-of-peace">
@@ -138,6 +149,34 @@ button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit}a:focus
  <div class="container"><div class="sec-index">05 / September 29–30, 1938</div><h2 id="munich-title">Four leaders.<br>One empty chair.</h2><p class="lead">The Munich Agreement was negotiated by Britain, France, Germany, and Italy. Czechoslovakia—the country whose territory was being handed over—was excluded from the meeting.</p>
  <aside class="reading-note"><h3>Why London and Paris accepted the deal</h3><p>Chamberlain believed territorial concessions could avoid a European war. The memory of World War I, concern about military readiness, and doubt about how firmly Britain and France could support Czechoslovakia shaped the choice. Germany had also built ties with Italy and Japan. At Munich, Britain and France accepted a settlement that reduced Czechoslovakia’s ability to defend itself.</p></aside><div class="dispatch-pair"><figure class="historical-photo archival-dispatch"><img src="assets/anti.webp" width="612" height="391" loading="lazy" decoding="async" alt="German and Japanese representatives sign the Anti-Comintern Pact in 1936. Italy joined in 1937."><figcaption>German and Japanese representatives sign the Anti-Comintern Pact in 1936. Italy joined in 1937. <a href="https://commons.wikimedia.org/wiki/File:Anti-Comintern_Pact_signing_1936.jpg">Unknown photographer / Wikimedia Commons source record</a> · Public domain.</figcaption></figure></div><div class="split" style="align-items:start"><div class="table-canvas"><div class="smallcaps">The negotiating room / Select a seat</div><div class="seats" id="seats"><button class="seat" data-seat="britain" type="button" aria-pressed="false"><span class="initial">NC</span><small>Britain<br>Chamberlain</small></button><button class="seat" data-seat="france" type="button" aria-pressed="false"><span class="initial">ÉD</span><small>France<br>Daladier</small></button><button class="seat" data-seat="germany" type="button" aria-pressed="false"><span class="initial">AH</span><small>Germany<br>Hitler</small></button><button class="seat" data-seat="italy" type="button" aria-pressed="false"><span class="initial">BM</span><small>Italy<br>Mussolini</small></button><button class="seat empty" data-seat="czech" type="button" aria-pressed="false"><span class="initial">?</span><small>Czechoslovakia<br>No invitation</small></button></div><div class="roundtable" aria-hidden="true"></div><div class="seat-detail" aria-live="polite"><strong id="seat-name">Select a seat</strong><p id="seat-description">Who had power? What did each leader want? And whose voice was missing?</p></div></div><figure class="historical-photo archival-dispatch"><img src="assets/munich.webp" width="1493" height="1120" loading="lazy" decoding="async" alt="The delegations of Britain, France, Germany and Italy at Munich. No Czechoslovak representative took part in the conference."><figcaption>The delegations of Britain, France, Germany and Italy at Munich. No Czechoslovak representative took part in the conference. <a href="https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg">German Federal Archives, Bild 183-R69173 / unknown photographer</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 DE</a> · Resized for web.</figcaption></figure></div>
  <div class="question-block"><h4>The conference decision</h4><p>Britain and France agreed to German annexation of the Sudetenland after Hitler pledged that the rest of Czechoslovakia would be left alone. What is the deepest problem with this arrangement?</p><div class="choice-grid" style="margin-top:18px" id="munich-choices" role="group" aria-label="Evaluate the Munich Agreement"><button class="choice" data-munich="peace" aria-pressed="false" type="button"><strong>A</strong><span>It made a promise of peace.</span></button><button class="choice" data-munich="absent" aria-pressed="false" type="button"><strong>B</strong><span>It sacrificed Czechoslovakia's security without its participation.</span></button><button class="choice" data-munich="four" aria-pressed="false" type="button"><strong>C</strong><span>It involved too many countries.</span></button></div><div class="result" id="munich-result" aria-live="polite"></div></div>
+<details id="the-piece-of-paper"><summary>The Piece of Paper · optional source exhibit</summary>
+<p>This is a separate declaration signed by Chamberlain and Hitler on 30 September 1938, after the Munich Agreement. Read its promises, mark a sentence, and compare them with the five dates. This exhibit adds no required written work.</p>
+<p>Choose the sentence Chamberlain was counting on most. Select it again to clear your mark.</p><output id="pp-picked" aria-live="polite"></output>
+<div class="pp-layout"><div><h3>Follow the promise</h3><ol id="pp-dates">
+        <li><button class="pp-when" type="button">30 September 1938</button>
+          <div class="pp-what">Chamberlain lands at Heston and waves this paper. That evening, outside 10 Downing Street, he tells the crowd he has brought back <q>peace with honour</q> and <q>peace for our time</q>.</div></li>
+        <li><button class="pp-when" type="button">1 to 10 October 1938</button>
+          <div class="pp-what">German troops march into the Sudetenland. Czechoslovakia loses its border forts and much of its industry without fighting. Poland takes the Teschen region on 2 October.</div></li>
+        <li><button class="pp-when" type="button">15 March 1939</button>
+          <div class="pp-what">German troops enter Prague. In Berlin the night before, Hitler and Hermann Göring threatened to bomb Prague until Czech President Emil Hácha, at about 4 a.m., signed a statement placing the Czech people under Hitler's protection. The next day the Czech lands become the "Protectorate of Bohemia and Moravia." Until now Hitler had claimed only lands where most people were German.</div></li>
+        <li><button class="pp-when" type="button">17 March 1939</button>
+          <div class="pp-what">In Birmingham, Chamberlain asks the questions he had not asked six months before:
+            <blockquote>Is this the last attack upon a small State, or is it to be followed by others? Is this, in fact, a step in the direction of an attempt to dominate the world by force?</blockquote></div></li>
+        <li><button class="pp-when" type="button">1 to 3 September 1939</button>
+          <div class="pp-what">Germany invades Poland on 1 September. On 3 September Britain declares war on Germany, and Chamberlain announces it on BBC radio at 11:15 that morning. He had landed at Heston with the paper 338 days earlier.</div></li>
+      </ol><p id="pp-date-status" aria-live="polite"></p></div><article id="pp-paper" aria-label="Text of the Anglo-German Declaration">
+          <p><span class="pp-s" tabindex="0" role="button" aria-pressed="false">We, the German Führer and Chancellor, and the British Prime Minister, have had a further meeting today and are agreed in recognizing that the question of Anglo-German relations is of the first importance for two countries and for Europe.</span></p>
+          <p><span class="pp-s" tabindex="0" role="button" aria-pressed="false">We regard the agreement signed last night and the Anglo-German Naval Agreement as symbolic of the desire of our two peoples never to go to war with one another again.</span></p>
+          <p><span class="pp-s" tabindex="0" role="button" aria-pressed="false">We are resolved that the method of consultation shall be the method adopted to deal with any other questions that may concern our two countries, and we are determined to continue our efforts to remove possible sources of difference, and thus to contribute to assure the peace of Europe.</span></p>
+          <div class="sigs">
+            <div class="sig">A. Hitler<small>German Führer and Chancellor</small></div>
+            <div class="sig">Neville Chamberlain<small>Prime Minister</small></div>
+          </div>
+          <div class="date">September 30, 1938.</div>
+        </article></div>
+<p>Declaration transcription: <a href="https://sourcebooks.web.fordham.edu/mod/1938PEACE.asp">Fordham Internet Modern History Sourcebook</a>. Date context: <a href="https://blog.nationalarchives.gov.uk/the-munich-agreement">UK National Archives</a>; <a href="https://avalon.law.yale.edu/wwii/blbk09.asp">Chamberlain’s Birmingham speech, British War Blue Book</a>. The declaration is presented as readable text; the typed signatures are not a facsimile.</p>
+</details>
+
  </div>
 </section>
 <section class="section light" id="sources" aria-labelledby="sources-title"><div class="container"><div class="sec-index">06 / The evidence room</div><h2 id="sources-title">Who believed peace<br>had been won?</h2><p class="lead">A primary source is evidence created at the time. These three short sources represent very different claims about the same agreement. Read them and decide which perspective they reveal—and what each leaves out.</p>
@@ -225,5 +264,17 @@ updateProgress();
 })();
 </script>
 <div role="navigation" aria-label="Curriculum navigation" style="position:relative;z-index:5;padding:1rem;text-align:center;background:#23252a;color:#fff"><a style="color:inherit" href="/storyhub/curriculum-redo/">All ten curriculum StoryHubs</a> <span aria-hidden="true">·</span> <a style="color:inherit" href="/storyhubs/">Grant Desk StoryHubs</a></div><script src="/hubs/desk-save.js" defer></script>
+
+<script>
+(()=>{'use strict';
+const exhibit=document.getElementById('the-piece-of-paper');
+const lines=Array.from(exhibit.querySelectorAll('.pp-s'));
+const feedback=['The opening sentence emphasizes the importance of relations between the two countries.','This sentence promises never to go to war with one another again. Compare that promise with September 1939.','This sentence promises consultation to resolve future differences. Compare it with the occupation of Prague.'];
+lines.forEach((line,i)=>{const mark=()=>{const on=line.getAttribute('aria-pressed')!=='true';lines.forEach(x=>x.setAttribute('aria-pressed','false'));line.setAttribute('aria-pressed',String(on));document.getElementById('pp-picked').textContent=on?feedback[i]:'';};line.addEventListener('click',mark);line.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();mark();}});});
+const dates=Array.from(exhibit.querySelectorAll('.pp-when'));
+dates.forEach(button=>{button.setAttribute('aria-pressed','false');button.addEventListener('click',()=>{dates.forEach(x=>{x.setAttribute('aria-pressed',String(x===button));x.closest('li').classList.toggle('pp-current',x===button);});document.getElementById('pp-date-status').textContent=button.textContent+': '+button.nextElementSibling.textContent;});});
+const reveal=()=>{if(location.hash==='#the-piece-of-paper'){exhibit.open=true;exhibit.scrollIntoView();}};window.addEventListener('hashchange',reveal);reveal();
+})();
+</script>
 </body>
 </html>

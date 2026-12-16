@@ -1,4 +1,15 @@
 {
+  "munich-inline-exhibit-2026-12-15": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Team Desk #474 / issue #422: optional Munich declaration inside The Price of Peace",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Optional inline declaration preserves sentence marking and five dates without required answers. Existing host assessment and save scripts and legacy assignment fields remain unchanged. Standalone discovery card removed; old assignment links to the exhibit. Protected checks and hosted acceptance required before LIVE."
+    ]
+  },
   "passed-turnin-region-2026-12-15": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

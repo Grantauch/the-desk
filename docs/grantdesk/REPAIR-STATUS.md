@@ -1,3 +1,7 @@
+# December 15 optional Munich declaration exhibit
+
+Optional inline declaration preserves sentence marking and five dates without required answers. Existing host assessment and save scripts and legacy assignment fields remain unchanged. Standalone discovery card removed; old assignment links to the exhibit. Protected checks and hosted acceptance required before LIVE. Team Desk #474 / issue #422.
+
 # December 15 L016 accessible Turn In region
 
 Issue #422 / Team Desk #518: The One That Passed labeled Turn In slot now has region semantics, so screen readers can expose its existing Student Turn In name. The live baseline produced aria-prohibited-attr. This one-attribute correction preserves narrative, answer identifiers, assets and shared save code. Responsive full-page accessibility, lesson interaction checks, protected CI and hosted verification are release gates. Physical classroom acceptance is separate.
