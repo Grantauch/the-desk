@@ -1,3 +1,7 @@
+# December 16 L016B accessible Turn In region
+
+Issue #422 / Team Desk #519: They Said No now exposes its existing Student Turn In label as a region. Live baseline reproduced aria-prohibited-attr on the generic div; one role attribute fixes it. Narrative, lesson scripts, answer identifiers, images and shared saving code are preserved. Focused responsive accessibility and protected CI plus hosted verification required before LIVE; physical classroom acceptance remains separate.
+
 # December 15 optional Munich declaration exhibit
 
 Optional inline declaration preserves sentence marking and five dates without required answers. Existing host assessment and save scripts and legacy assignment fields remain unchanged. Standalone discovery card removed; old assignment links to the exhibit. Protected checks and hosted acceptance required before LIVE. Team Desk #474 / issue #422.
