@@ -244,6 +244,15 @@ footer li{margin-bottom:4px}
 .pt-go:hover{background:rgba(128,128,128,.25)}
 .pt-end.pt-light .pt-wrap{background:#fbfaf7;color:#17191e;border-color:rgba(23,25,30,.35);box-shadow:0 12px 34px rgba(0,0,0,.22)}
 .pt-intro{margin-top:18px;margin-bottom:18px}
+
+.archive-spread{margin:1.8rem 0 2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,2.6vw,1.5rem);align-items:start}
+.archive-spread .archive-heading{grid-column:1/-1;margin:0;font:700 clamp(1.2rem,3vw,1.7rem)/1.2 Georgia,serif}
+.archive-spread .plate{margin:0;min-width:0;max-width:none;width:auto;transform:none}
+.archive-spread .plate img{display:block;width:100%;height:clamp(145px,26vw,315px);object-fit:contain;object-position:center center;filter:none;background:rgba(127,105,70,.10)}
+.archive-spread .plate figcaption{font-size:1rem;line-height:1.45;overflow-wrap:anywhere}
+.archive-spread .plate figcaption small{display:block}
+@media(max-width:600px){.archive-spread{grid-template-columns:1fr}.archive-spread .plate img{height:auto;max-height:340px}}
+@media print{.archive-spread{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -417,7 +426,7 @@ footer li{margin-bottom:4px}
 <section class="clause" id="answers" data-who="Booker T. Washington, head of the Tuskegee Institute in Alabama, and W. E. B. Du Bois, a Harvard trained historian, with the Niagara Movement and the founders of the NAACP." data-what="Two answers to Jim Crow: build skills and wealth first and accept separation for now, or demand full rights now." data-when="1895 to 1909" data-where="Atlanta, Georgia; Tuskegee, Alabama; Atlanta University; Niagara Falls and New York.">
  <div class="wrap">
   <div class="slug"><span class="no">Clause 05</span><span>Atlanta and New York</span><span>1895 to 1909</span></div>
-  <div class="cols">
+  <div>
    <div class="prose">
     <h2>Two answers</h2>
     <p>Booker T. Washington had been born enslaved in Virginia. In 1881 he founded the Tuskegee Institute in Alabama, a school that trained Black students as teachers, farmers and tradesmen. On September 18, 1895, he spoke to a mostly white crowd at the Cotton States Exposition in Atlanta. He told Black Southerners to stay in the South, learn trades and build wealth, and to stop pressing for social equality for now. In return he asked white Southerners for jobs and fairness. White newspapers loved the speech. Critics called it the Atlanta Compromise.</p>
@@ -425,13 +434,12 @@ footer li{margin-bottom:4px}
     <p>In 1905 Du Bois and other Black leaders met near Niagara Falls and started the Niagara Movement to demand full equality. In 1909 many of them joined white reformers to found the National Association for the Advancement of Colored People, the NAACP. Ida B. Wells was one of its founders. Du Bois edited its magazine, The Crisis.</p>
     <p>Both men wanted Black Americans to rise. They disagreed about how, and about what to ask for first.</p>
    </div>
-   <div class="stack">
-    <div class="pair">
-     <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/washington-1910.webp" width="680" height="942" alt="Booker T. Washington in a dark suit and bow tie, looking past the camera." loading="lazy"><figcaption>Booker T. Washington, about 1910.<small>Library of Congress, George Grantham Bain Collection, LC-DIG-ggbain-20374</small></figcaption></figure>
-     <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/du-bois-1904.webp" width="341" height="430" alt="W. E. B. Du Bois in profile, with a trimmed beard and a high collar." loading="lazy"><figcaption>W. E. B. Du Bois, 1904, the year after The Souls of Black Folk.<small>Library of Congress, J. E. Purdy photograph, LC-DIG-ds-17860</small></figcaption></figure>
-    </div>
-   </div>
   </div>
+  <section class="archive-spread" aria-labelledby="answers-archive-title">
+   <h3 class="archive-heading" id="answers-archive-title">The people behind the debate</h3>
+   <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/washington-1910.webp" width="680" height="942" alt="Booker T. Washington in a dark suit and bow tie, looking past the camera." loading="lazy"><figcaption>Booker T. Washington, about 1910.<small>Library of Congress, George Grantham Bain Collection, LC-DIG-ggbain-20374</small></figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/the-fine-print/assets/du-bois-1904.webp" width="341" height="430" alt="W. E. B. Du Bois in profile, with a trimmed beard and a high collar." loading="lazy"><figcaption>W. E. B. Du Bois, 1904, the year after The Souls of Black Folk.<small>Library of Congress, J. E. Purdy photograph, LC-DIG-ds-17860</small></figcaption></figure>
+  </section>
   <div class="desk">
    <p class="lab">Instrument · Whose words?</p>
    <p class="how">Each slip is a real line from Washington or Du Bois. Decide who said it, then read what gave it away.</p>

@@ -166,6 +166,15 @@ footer li{margin-bottom:4px}
   .tughead .lab{font-size:.62rem;letter-spacing:.1em}
   .note .head{padding-right:0;margin-top:14px}
 }
+
+.archive-spread{margin:1.8rem 0 2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,2.6vw,1.5rem);align-items:start}
+.archive-spread .archive-heading{grid-column:1/-1;margin:0;font:700 clamp(1.2rem,3vw,1.7rem)/1.2 Georgia,serif}
+.archive-spread .plate{margin:0;min-width:0;max-width:none;width:auto;transform:none}
+.archive-spread .plate img{display:block;width:100%;height:clamp(145px,26vw,315px);object-fit:contain;object-position:center center;filter:none;background:rgba(127,105,70,.10)}
+.archive-spread .plate figcaption{font-size:1rem;line-height:1.45;overflow-wrap:anywhere}
+.archive-spread .plate figcaption small{display:block}
+@media(max-width:600px){.archive-spread{grid-template-columns:1fr}.archive-spread .plate img{height:auto;max-height:340px}}
+@media print{.archive-spread{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -296,11 +305,14 @@ footer li{margin-bottom:4px}
     </div>
    </div>
    <div>
-    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/erie-1825.webp" width="631" height="407" alt="A drawing of a canal boat passing through a deep cut with steep stone walls on both sides." loading="lazy"><figcaption><b>Deep cutting, Lockport</b>, on the Erie Canal, from a drawing made about 1825. Library of Congress, cph 3a28950.</figcaption></figure>
     <p>That last phrase mattered. In 1852 Congress gave Michigan 750,000 acres of federal land to pay for a canal around the rapids of the St. Marys River. The state could not spend its own money on the project, but it could spend land. The Fairbanks Scale Company built two locks in exchange for the land, and the State Lock at Sault Ste. Marie opened in June 1855. Iron ore and copper from the Upper Peninsula could now float to the lower lakes. Michigan charged tolls until 1881, when it handed the locks to the national government, which has run them toll free ever since.</p>
-    <figure class="plate"><img src="/storyhub/ush9/double-security/assets/soo-locks.webp" width="963" height="740" alt="A long straight canal leading to a lock gate and a large stone building with a tower, with ships beyond." loading="lazy"><figcaption><b>The locks at Sault Ste. Marie</b>, photographed between 1900 and 1910, after the federal government had rebuilt them. Detroit Publishing Company, Library of Congress, det 4a19071.</figcaption></figure>
    </div>
   </div>
+  <section class="archive-spread" aria-labelledby="build-archive-title">
+   <h3 class="archive-heading" id="build-archive-title">Two canals, two different routes to funding</h3>
+   <figure class="plate"><img src="/storyhub/ush9/double-security/assets/erie-1825.webp" width="631" height="407" alt="A drawing of a canal boat passing through a deep cut with steep stone walls on both sides." loading="lazy"><figcaption><b>Deep cutting, Lockport</b>, on the Erie Canal, from a drawing made about 1825. Library of Congress, cph 3a28950.</figcaption></figure>
+   <figure class="plate"><img src="/storyhub/ush9/double-security/assets/soo-locks.webp" width="963" height="740" alt="A long straight canal leading to a lock gate and a large stone building with a tower, with ships beyond." loading="lazy"><figcaption><b>The locks at Sault Ste. Marie</b>, photographed between 1900 and 1910, after the federal government had rebuilt them. Detroit Publishing Company, Library of Congress, det 4a19071.</figcaption></figure>
+  </section>
   <div class="qbox"><h4>Note on 04</h4>
    <div class="q"><label for="q-build-1">Michigan tried to build railroads on its own in 1837, banned itself from doing that again in 1850, and then built the Soo lock with federal land. What does Michigan's experience show about which government should pay for big projects, and why?</label><textarea id="q-build-1" rows="5" data-q="Michigan tried to build railroads on its own in 1837, banned itself from doing that again in 1850, and then built the Soo lock with federal land. What does Michigan's experience show about which government should pay for big projects, and why?"></textarea><small>About 100 to 150 words</small></div>
   </div>
