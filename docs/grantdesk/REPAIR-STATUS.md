@@ -1,3 +1,7 @@
+# December 16 L018 accessible Turn In region
+
+Issue #422 / Team Desk #527: The Debt Didn’t Move now exposes its existing Student Turn In label as a named region. Hosted baseline had zero Student Turn In region landmarks; current axe did not report an automated violation. One role attribute preserves the narrative, all six textarea identifiers, lesson interactions, artwork and shared saving runtime. Focused responsive WCAG and lesson checks, protected CI and hosted acceptance are required before LIVE; physical classroom and screen-reader acceptance remain separate.
+
 # December 16 Two Sources accessible Turn In region
 
 Issue #422 / Team Desk #520: Two Sources now exposes its existing Student Turn In label as a region. Baseline reproduced aria-prohibited-attr on the generic div. One role attribute preserves the narrative, five answer identifiers, lesson interactions, images and shared saving code. Responsive accessibility, protected CI and hosted acceptance required before LIVE; physical classroom acceptance remains separate.
