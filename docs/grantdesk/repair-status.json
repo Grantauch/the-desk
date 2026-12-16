@@ -1,4 +1,15 @@
 {
+  "debt-turnin-region-2026-12-16": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: L018 named Turn In region",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422 / Team Desk #527: The Debt Didn’t Move now exposes its existing Student Turn In label as a named region. Hosted baseline had zero Student Turn In region landmarks; current axe did not report an automated violation. One role attribute preserves the narrative, all six textarea identifiers, lesson interactions, artwork and shared saving runtime. Focused responsive WCAG and lesson checks, protected CI and hosted acceptance are required before LIVE; physical classroom and screen-reader acceptance remain separate."
+    ]
+  },
   "two-sources-turnin-region-2026-12-16": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
