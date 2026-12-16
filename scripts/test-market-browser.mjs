@@ -116,7 +116,7 @@ try {
   await drawer.getByRole('button', { name: 'Place buy order' }).click();
   await toastSays(sp, /Bought 10 shares of Ford/);
   await sp.getByRole('tab', { name: 'My desk' }).click();
-  await sp.locator('td', { hasText: /^F$/ }).first().waitFor();
+  await sp.locator('.sym', { hasText: /^F$/ }).first().waitFor();
   await sp.getByText(/If everything you own fell 20 percent/).waitFor();
 
   step = 'reason is required';
