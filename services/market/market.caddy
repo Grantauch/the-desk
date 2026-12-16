@@ -1,0 +1,5 @@
+# Goes inside the existing grant-desk.com site block, above the static file
+# handler, so the API shares the site's address and needs no DNS record.
+handle /market-api/* {
+	reverse_proxy 127.0.0.1:4310
+}
