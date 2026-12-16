@@ -29,8 +29,14 @@ const axe = async (page, label) => {
   assert.deepEqual(bad.map((v) => `${v.id}: ${v.nodes[0]?.target}`), [], `accessibility problems on ${label}`);
 };
 const noSideScroll = async (page, label) => {
-  const ok = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
-  assert.equal(ok, true, `${label} scrolls sideways`);
+  const wide = await page.evaluate(() => {
+    if (document.documentElement.scrollWidth <= innerWidth + 1) return null;
+    const over = [...document.querySelectorAll('body *')]
+      .filter((el) => el.getBoundingClientRect().right > innerWidth + 1 && !el.closest('.scroll-x, .tabs'))
+      .map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')} right=${Math.round(el.getBoundingClientRect().right)}`);
+    return `${document.documentElement.scrollWidth}px wide: ${over.slice(-6).join(' | ')}`;
+  });
+  assert.equal(wide, null, `${label} scrolls sideways (${wide})`);
 };
 const watch = (page, who) => {
   page.on('pageerror', (e) => errors.push(`${who}: ${e.message}`));

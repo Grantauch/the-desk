@@ -66,8 +66,9 @@ main { padding: 18px; max-width: 1480px; margin: 0 auto; }
 .cols-2 { grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr); }
 .cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-@media (max-width: 1050px) { .cols-2, .cols-3, .cols-4 { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 680px) { .cols-2, .cols-3, .cols-4 { grid-template-columns: 1fr; } main { padding: 12px; } .bar { gap: 10px; } .ticker-strip { display: none; } }
+.grid > *, .stack > * { min-width: 0; }
+@media (max-width: 1050px) { .cols-2, .cols-3, .cols-4 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 680px) { .cols-2, .cols-3, .cols-4 { grid-template-columns: minmax(0, 1fr); } main { padding: 12px; } .bar { gap: 10px; } .ticker-strip { display: none; } }
 
 .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); min-width: 0; }
 .panel > header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 12px 14px 0; }
