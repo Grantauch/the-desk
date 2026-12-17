@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-bat-bombs.html",
-      "bytes": 32170,
-      "sha256": "9ffe64fc7aaf5a62dd52d14365609f3003ff72e33f16caeba92f1c7fb0345d6b"
+      "bytes": 32520,
+      "sha256": "bc640a2d5daf84931a6866764634db1fca033f1d444f6082d89a1f4196fff287"
     },
     {
       "path": "/storyhub/hh/bat-bombs/assets/cover.webp",
@@ -40,6 +40,6 @@
       "assetId": "A04"
     }
   ],
-  "totalBytes": 464872,
+  "totalBytes": 465222,
   "sealedAt": "2026-12-17"
 }

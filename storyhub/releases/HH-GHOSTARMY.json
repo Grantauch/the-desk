@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-ghost-army.html",
-      "bytes": 30824,
-      "sha256": "c35afdb4d8fd2c916e4f16489bbd8a8982f1a1ea39a572b66469863fc9b167da"
+      "bytes": 31026,
+      "sha256": "a70a4de4368f403fbd8c614f97f8a6f50f8386fe0b68559b1f14d3cc242ecdca"
     },
     {
       "path": "/storyhub/hh/ghost-army/assets/cover.webp",
@@ -48,6 +48,6 @@
       "height": 537
     }
   ],
-  "totalBytes": 716137,
+  "totalBytes": 716339,
   "sealedAt": "2026-12-17"
 }

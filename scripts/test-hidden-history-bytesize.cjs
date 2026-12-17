@@ -121,7 +121,17 @@ async function blockServices(context) {
           assert.equal((await page.goto(origin + story.route)).status(), 200);
           await page.waitForFunction(() => window.__deskSave?.ready);
           assert.equal(await page.locator('h1').count(), 1);
-          assert.ok(await page.locator('textarea').count() >= 5, 'at least five written answers');
+          const extraIds = ["/hubs/hh-bytesize-bat-bombs.html","/hubs/hh-bytesize-stargate.html","/hubs/hh-bytesize-mincemeat.html","/hubs/hh-bytesize-the-thing.html","/hubs/hh-bytesize-sea-spray.html","/hubs/hh-bytesize-moon-hoax.html","/hubs/hh-bytesize-habbakuk.html","/hubs/hh-bytesize-philadelphia-experiment.html"].includes(story.route) ? [4, 5, 6] : [4, 5];
+          assert.equal(await page.locator('textarea').count(), 3 + extraIds.length, 'Preserve every saved answer field');
+          assert.equal(await page.locator('textarea:not([data-desk-uncounted])').count(), 3);
+          const extras = page.locator('details[data-hh-extra]');
+          assert.equal(await extras.count(), 1);
+          assert.equal(await extras.locator('textarea[data-desk-uncounted]').count(), extraIds.length);
+          assert.equal(await extras.locator('textarea:visible').count(), 0);
+          await extras.locator('summary').press('Enter');
+          assert.equal(await extras.locator('textarea:visible').count(), extraIds.length);
+          await extras.locator('summary').press('Enter');
+          assert.equal(await extras.locator('textarea:visible').count(), 0);
           assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'No horizontal overflow');
           const choices = page.locator('[data-choice]');
           for (let index = 0; index < await choices.count(); index++) {
@@ -157,11 +167,18 @@ async function blockServices(context) {
               if (story.lab === 'detector') assert.ok(await page.locator('.model-ship').isVisible(), 'Ship remains visible for every detector');
             }
           }
+          if (width === 320) {
+            await extras.locator('summary').press('Enter');
+            for (const id of extraIds) await page.locator('#answer-' + id).fill('Fictional saved extra ' + id);
+            await extras.locator('summary').press('Enter');
+          }
           await page.locator('#answer-1').fill('Synthetic test answer: a real record can contain an unverified claim.');
           await page.reload();
           await page.waitForFunction(() => window.__deskSave?.ready);
           assert.ok((await page.locator('#answer-1').inputValue()).includes('Synthetic test answer'));
           if (width === 320) {
+            for (const id of extraIds) assert.equal(await page.locator('#answer-' + id).inputValue(), 'Fictional saved extra ' + id);
+            assert.equal(await extras.locator('textarea:visible').count(), 0, 'Saved extra answers do not become required');
             const otherTab = await context.newPage();
             await otherTab.goto(origin + story.route);
             await otherTab.waitForFunction(() => window.__deskSave?.ready);
