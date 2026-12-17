@@ -1,5 +1,21 @@
 // Shared pieces for the student desk and the teacher console.
-export const API = '/market-api';
+
+// The same pages run on grant-desk.com and on The Lesson Press. A page says which site it is on with
+// data-market-* attributes on <html>; with none, these grant-desk.com defaults apply.
+const d = (typeof document !== 'undefined' && document.documentElement?.dataset) || {};
+export const SITE = {
+  api: d.marketApi || '/market-api',
+  brand: d.marketBrand || 'opening bell',
+  dot: d.marketDot ?? '.',
+  site: d.marketSite || 'the desk',
+  student: d.marketStudent || '/market/',
+  label: d.marketLabel || 'grant-desk.com/market',
+  signin: d.marketSignin || 'password',
+  account: d.marketAccount || '/api/account',
+};
+export const API = SITE.api;
+/** The brand as page text, like "opening bell." */
+export const brandText = () => SITE.brand + SITE.dot;
 
 export function client(storage, key) {
   let token = storage.getItem(key) || '';

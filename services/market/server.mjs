@@ -70,6 +70,7 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; cha
 export function createMarket({
   dbFile = ':memory:', provider = null, now = () => new Date(), staticDir = null,
   origins = [], teacherSignup = 'open', signupCode = '', testHooks = false, tickMs = 30_000,
+  accountsApi = '', accountLookup = null,
 } = {}) {
   const db = openDb(dbFile);
   const prov = provider || liveProvider();
@@ -84,6 +85,24 @@ export function createMarket({
   const teacherFails = limiter(10, 15 * 60_000);
   const orderRate = limiter(30, 60_000);
   const signupRate = limiter(5, 3600_000);
+  const accountRate = limiter(60, 15 * 60_000);
+  const accountMode = teacherSignup === 'account';
+
+  // TEACHER_SIGNUP=account (The Lesson Press): teachers sign in with their store account. The page sends the
+  // store's sign in cookie along, and the account server says whose it is. Only the email and name are kept.
+  const findAccount = accountLookup || (async (cookieHeader) => {
+    const m = /(?:^|;\s*)cca_s=([A-Za-z0-9_-]{43})(?:;|$)/.exec(cookieHeader || '');
+    if (!m || !accountsApi) return null;
+    let res;
+    try {
+      res = await fetch(accountsApi.replace(/\/+$/, '') + '/me', { headers: { cookie: `cca_s=${m[1]}`, accept: 'application/json' }, redirect: 'error', signal: AbortSignal.timeout(6000) });
+    } catch { throw new HttpError(503, 'The Lesson Press account server could not be reached. Try again in a minute.', 'ACCOUNTS_DOWN'); }
+    if (res.status === 401 || res.status === 403) return null;
+    if (!res.ok) throw new HttpError(503, 'The Lesson Press account server could not be reached. Try again in a minute.', 'ACCOUNTS_DOWN');
+    const body = await res.json().catch(() => null);
+    return body?.account || null;
+  });
+  const useAccount = () => new HttpError(403, 'Sign in with your Lesson Press account.', 'USE_ACCOUNT');
 
   const lookup = async (symbol) => {
     if (extraKnown.has(symbol)) return extraKnown.get(symbol);
@@ -403,7 +422,25 @@ export function createMarket({
 
   // Teachers
   route('GET', '/teacher/signup-mode', () => ({ mode: teacherSignup }));
+  route('POST', '/teacher/account', async ({ req, ip }) => {
+    if (!accountMode) throw new HttpError(404, 'Not found.', 'NOT_FOUND');
+    if (accountRate.blocked(ip)) throw new HttpError(429, 'Too many tries. Wait a few minutes, then try again.', 'SLOW_DOWN');
+    accountRate.hit(ip);
+    const found = await findAccount(String(req.headers.cookie || ''));
+    const email = String(found?.email || '').trim().toLowerCase().slice(0, 160);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new HttpError(401, 'Sign in to your Lesson Press account first.', 'NO_ACCOUNT');
+    const name = String(found.name || '').trim().slice(0, 80) || email.split('@')[0];
+    let t = db.get('SELECT id, name FROM teachers WHERE email = ?', email);
+    if (!t) {
+      const r = db.run('INSERT INTO teachers(name, email, pass_hash, created) VALUES(?, ?, ?, ?)', name, email, 'account', now().getTime());
+      t = { id: Number(r.lastInsertRowid), name };
+    } else if (t.name !== name) {
+      db.run('UPDATE teachers SET name = ? WHERE id = ?', name, t.id);
+    }
+    return { token: issue('teacher', t.id), teacher: { id: t.id, name, email } };
+  });
   route('POST', '/teacher/signup', ({ body, ip }) => {
+    if (accountMode) throw useAccount();
     if (teacherSignup === 'closed') throw new HttpError(403, 'New teacher accounts are closed on this server.', 'CLOSED');
     if (teacherSignup === 'code' && String(body.signupCode || '') !== signupCode) throw new HttpError(403, 'That teacher sign up code is not right.', 'BAD_CODE');
     if (signupRate.blocked(ip)) throw new HttpError(429, 'Too many new accounts from here. Try later.', 'SLOW_DOWN');
@@ -420,6 +457,7 @@ export function createMarket({
     return { token: issue('teacher', id), teacher: { id, name, email } };
   });
   route('POST', '/teacher/login', ({ body, ip }) => {
+    if (accountMode) throw useAccount();
     if (teacherFails.blocked(ip)) throw new HttpError(429, 'Too many tries. Wait 15 minutes, then try again.', 'SLOW_DOWN');
     const email = String(body.email || '').trim().toLowerCase();
     const t = db.get('SELECT * FROM teachers WHERE email = ?', email);
@@ -435,6 +473,7 @@ export function createMarket({
     return { ok: true };
   });
   route('POST', '/teacher/password', ({ req, body }) => {
+    if (accountMode) throw useAccount();
     const teacher = currentTeacher(req);
     const row = db.get('SELECT pass_hash FROM teachers WHERE id = ?', teacher.id);
     if (!checkPassword(String(body.current || ''), row.pass_hash)) throw new HttpError(401, 'Your current password is not right.', 'BAD_LOGIN');
@@ -730,6 +769,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     origins: (process.env.ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean),
     teacherSignup: process.env.TEACHER_SIGNUP || 'open',
     signupCode: process.env.TEACHER_SIGNUP_CODE || '',
+    accountsApi: process.env.ACCOUNTS_API || '',
     testHooks: process.env.MARKET_TEST_HOOKS === '1' && fixture,
   });
   const port = Number(process.env.PORT || 4310);

@@ -1,6 +1,6 @@
 import {
   client, h, $, money, moneyC, money0C, price, signedMoneyC, pct, tone, shares, plural,
-  when, ago, marketLine, toast, openLayer, lineChart,
+  when, ago, marketLine, toast, openLayer, lineChart, SITE, brandText,
 } from './common.js';
 
 const api = client(localStorage, 'openingBell.teacher');
@@ -9,7 +9,9 @@ const state = { me: null, cls: null, refresh: null };
 
 api.onSignedOut(() => { state.me = null; signIn('Your session ended. Sign in again.'); });
 
-const STUDENT_URL = `${location.origin}/market/`;
+const STUDENT_URL = `${location.origin}${SITE.student}`;
+const ACCOUNT = SITE.signin === 'account';
+const DESK_TITLE = `teacher desk | ${brandText()}`;
 const joinLink = (code) => `${STUDENT_URL}?code=${code}`;
 
 // ---------------------------------------------------------------- route --
@@ -39,19 +41,20 @@ function shell(...content) {
   const t = state.me?.teacher;
   return h('div', {},
     h('header', { class: 'bar no-print' },
-      h('a', { class: 'brand', href: '#/' }, 'opening bell', h('b', {}, '.'), h('span', { class: 'faint', style: { marginLeft: '8px', fontSize: '13px' } }, 'teacher desk')),
+      h('a', { class: 'brand', href: '#/' }, SITE.brand, h('b', {}, SITE.dot), h('span', { class: 'faint', style: { marginLeft: '8px', fontSize: '13px' } }, 'teacher desk')),
       state.me ? h('span', { class: `status ${state.me.market.state}` }, h('i', { class: 'dot' }), marketLine(state.me.market)) : null,
       h('div', { style: { flex: 1 } }),
       t ? h('div', { class: 'who' },
         h('span', {}, t.name),
-        h('button', { class: 'btn small ghost', onclick: changePassword }, 'Password'),
+        ACCOUNT ? null : h('button', { class: 'btn small ghost', onclick: changePassword }, 'Password'),
         h('button', { class: 'btn small ghost', onclick: signOut }, 'Sign out')) : null),
     h('main', {}, ...content));
 }
 
 // -------------------------------------------------------------- sign in --
 async function signIn(note = '') {
-  document.title = 'teacher desk | opening bell.';
+  document.title = DESK_TITLE;
+  if (ACCOUNT) return accountSignIn(note);
   let mode = 'open';
   try { mode = (await api.get('/teacher/signup-mode')).mode; } catch { /* default */ }
   let creating = false;
@@ -99,7 +102,73 @@ async function signIn(note = '') {
 
 async function signOut() {
   try { await api.post('/teacher/logout'); } catch { /* fine */ }
+  if (ACCOUNT) await accountPost('/logout', {}).catch(() => null);
   api.setToken(''); state.me = null; location.hash = '#/'; signIn();
+}
+
+// The Lesson Press: teachers use their store account. Its sign in cookie reaches the market server,
+// which asks the account server who it is and hands back a market session.
+async function accountPost(path, body) {
+  const res = await fetch(SITE.account + path, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), cache: 'no-store' });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw Object.assign(new Error(data.error || 'That did not work. Try again.'), { status: res.status });
+  return data;
+}
+
+async function fromAccount() {
+  const res = await api.post('/teacher/account', {});
+  api.setToken(res.token);
+  state.me = null;
+  route();
+}
+
+async function accountSignIn(note = '') {
+  try { return await fromAccount(); } catch (error) { if (error.status !== 401) note = error.message; }
+  let creating = false;
+  const err = h('p', { class: 'err', role: 'alert' }, note);
+  const name = h('input', { type: 'text', id: 't-name', autocomplete: 'name', maxlength: 60, placeholder: 'Ms. Rivera' });
+  const school = h('input', { type: 'text', id: 't-school', autocomplete: 'organization', maxlength: 80 });
+  const email = h('input', { type: 'email', id: 't-email', autocomplete: 'email', required: true });
+  const pass = h('input', { type: 'password', id: 't-pass', autocomplete: 'current-password', required: true });
+  const newOnly = [
+    h('label', { class: 'field', for: 't-name', hidden: true }, h('span', {}, 'Your name as students know it'), name),
+    h('label', { class: 'field', for: 't-school', hidden: true }, h('span', {}, 'School'), school),
+  ];
+  const passHelp = h('small', { hidden: true }, 'At least 10 characters.');
+  const go = h('button', { class: 'btn primary', type: 'submit', style: { width: '100%' } }, 'Sign in');
+  const title = h('span', {}, 'teacher desk');
+  const swap = h('button', { class: 'btn ghost small', type: 'button', onclick: () => {
+    creating = !creating;
+    newOnly.forEach((f) => { f.hidden = !creating; });
+    name.required = creating;
+    passHelp.hidden = !creating;
+    pass.autocomplete = creating ? 'new-password' : 'current-password';
+    pass.minLength = creating ? 10 : 0;
+    go.textContent = creating ? 'Create my free account' : 'Sign in';
+    swap.textContent = creating ? 'I already have an account' : 'Create a free account';
+    title.textContent = creating ? 'new teacher' : 'teacher desk';
+    err.textContent = '';
+  } }, 'Create a free account');
+  const form = h('form', { async onsubmit(e) {
+    e.preventDefault(); err.textContent = ''; go.disabled = true;
+    try {
+      await (creating
+        ? accountPost('/signup', { name: name.value, school: school.value, email: email.value, password: pass.value })
+        : accountPost('/login', { email: email.value, password: pass.value }));
+      await fromAccount();
+    } catch (error) { err.textContent = error.message; } finally { go.disabled = false; }
+  } },
+  ...newOnly,
+  h('label', { class: 'field', for: 't-email' }, h('span', {}, 'Email'), email),
+  h('label', { class: 'field', for: 't-pass' }, h('span', {}, 'Password'), pass, passHelp),
+  go, err,
+  h('p', { style: { textAlign: 'center', margin: '10px 0 0' } }, swap),
+  h('p', { class: 'faint', style: { textAlign: 'center', fontSize: '13px', margin: '10px 0 0' } }, 'Same account as Command Center and the rest of The Lesson Press. ', h('a', { href: 'https://command-center.thelessonpress.com/account/#forgot' }, 'Forgot your password?')));
+  app.replaceChildren(h('div', { class: 'gate' }, h('div', { class: 'box' },
+    h('h1', {}, title, h('span', {}, '.')),
+    h('p', { class: 'lede' }, 'Run a class stock market. Students trade real prices with practice money.'),
+    form)));
+  email.focus();
 }
 
 function changePassword() {
@@ -119,7 +188,7 @@ function changePassword() {
 
 // ----------------------------------------------------------------- home --
 async function home() {
-  document.title = 'teacher desk | opening bell.';
+  document.title = DESK_TITLE;
   try { state.me = await api.get('/teacher/me'); } catch (error) { if (error.status !== 401) failed(error); return; }
   const { classes } = state.me;
   const active = classes.filter((c) => !c.archived);
@@ -136,7 +205,7 @@ async function home() {
   app.replaceChildren(shell(h('div', { class: 'stack' },
     h('div', { class: 'split' }, h('h1', { class: 'page-title' }, 'your classes', h('span', { class: 'amber' }, '.')), h('a', { class: 'btn primary', href: '#/new' }, 'New class')),
     active.length ? h('section', { class: 'panel' }, list(active)) : h('section', { class: 'panel' }, h('div', { class: 'empty' },
-      h('p', {}, 'Make a class, paste your roster and students get a join code and a PIN. They sign in at grant-desk.com/market.'),
+      h('p', {}, `Make a class, paste your roster and students get a join code and a PIN. They sign in at ${SITE.label}.`),
       h('a', { class: 'btn primary', href: '#/new' }, 'Make your first class'))),
     ended.length ? h('section', { class: 'panel' }, h('header', {}, h('h2', {}, 'Ended classes')), list(ended)) : null,
     howTo())));
@@ -145,7 +214,7 @@ async function home() {
 function howTo() {
   return h('section', { class: 'panel' }, h('header', {}, h('h2', {}, 'How a class runs')), h('div', { class: 'body explain', style: { maxWidth: '820px' } },
     h('p', {}, 'Each class gets a five letter join code. Each student gets a PIN that only works in that class. Paste names with or without PINs. Names without a PIN get a new six digit one, and printed login cards show every PIN.'),
-    h('p', {}, 'Students open grant-desk.com/market, type the join code and their PIN, and confirm their name. They are signed out after 20 minutes without activity, so a shared Chromebook is safe for the next student.'),
+    h('p', {}, `Students open ${SITE.label}, type the join code and their PIN, and confirm their name. They are signed out after 20 minutes without activity, so a shared Chromebook is safe for the next student.`),
     h('p', {}, 'Prices come from the real market and refresh about once a minute while it is open. Stock orders placed after the 4 PM close wait and fill at the first price after the next 9:30 AM open. Bitcoin and the other coins trade around the clock.'),
     h('p', {}, 'Every account is compared with the S&P 500 from the day the student joined, so the class can see who beat the market and who would have done better buying one index fund.')));
 }
@@ -205,7 +274,7 @@ function toLocalInput(iso) {
 const ROSTER_HELP = 'One student per line. Add a PIN after the name if they already have one, like Maya Johnson 482913. Leave it off and a six digit PIN is made for them.';
 
 function newClass() {
-  document.title = 'new class | opening bell.';
+  document.title = `new class | ${brandText()}`;
   const name = h('input', { type: 'text', id: 'c-name', maxlength: 60, placeholder: '3rd Hour Economics', required: true });
   const roster = h('textarea', { id: 'c-roster', rows: 10, placeholder: 'Maya Johnson\nDevin Carter 482913\nAri Patel' });
   const settings = settingsForm({});
@@ -241,7 +310,7 @@ async function classView(id, keepScroll = false) {
   const y = window.scrollY;
   let c;
   try { c = await loadClass(id); } catch (error) { if (error.status !== 401) failed(error); return; }
-  document.title = `${c.name} | opening bell.`;
+  document.title = `${c.name} | ${brandText()}`;
   const s = c.settings;
   const ended = c.archived || (s.endsAt && Date.now() >= Date.parse(s.endsAt));
 
@@ -290,7 +359,7 @@ async function classView(id, keepScroll = false) {
       h('div', { class: 'join-box' },
         h('div', { class: 'faint mono', style: { fontSize: '11px', letterSpacing: '.1em', textTransform: 'uppercase' } }, 'Join code'),
         h('div', { class: 'join-code' }, c.code),
-        h('div', { class: 'faint', style: { fontSize: '13px' } }, 'grant-desk.com/market')))),
+        h('div', { class: 'faint', style: { fontSize: '13px' } }, SITE.label)))),
     h('div', { class: 'pill-list no-print' },
       pause,
       h('a', { class: 'btn', href: `#/class/${c.id}/board` }, 'Projector view'),
@@ -468,7 +537,7 @@ async function board(id) {
   app.replaceChildren(h('div', { class: 'board' },
     h('div', { class: 'split no-print', style: { marginBottom: '14px' } }, h('a', { class: 'btn small ghost', href: `#/class/${c.id}` }, 'Back to class'), h('span', { class: `status ${(state.me?.market || c.market).state}` }, h('i', { class: 'dot' }), marketLine(c.market))),
     h('h1', {}, c.name.toLowerCase(), h('span', {}, '.')),
-    h('div', { class: 'join' }, 'Join at grant-desk.com/market with code ', h('b', {}, c.code)),
+    h('div', { class: 'join' }, `Join at ${SITE.label} with code `, h('b', {}, c.code)),
     mode === 'hidden' ? h('p', { class: 'muted', style: { fontSize: '24px' } }, 'Standings are hidden for this class.') : h('table', {},
       h('thead', {}, h('tr', {}, h('th', { class: 'n' }, 'Rank'), h('th', {}, 'Trader'), h('th', { class: 'n' }, 'Return'), h('th', { class: 'n' }, 'Value'), h('th', {}, 'Biggest holding'))),
       h('tbody', {}, rows.slice(0, 15).map((r) => h('tr', {},
@@ -490,7 +559,7 @@ async function cards(id) {
     h('div', { class: 'print-cards' }, rows.map((r) => h('div', { class: 'print-card' },
       h('div', {}, h('b', {}, r.name)),
       h('div', {}, `Class: ${c.name}`),
-      h('div', {}, 'Go to grant-desk.com/market'),
+      h('div', {}, `Go to ${SITE.label}`),
       h('div', {}, 'Join code ', h('b', {}, c.code), '   PIN ', h('b', {}, r.pin)))))));
 }
 

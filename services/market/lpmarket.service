@@ -1,0 +1,35 @@
+[Unit]
+Description=Opening Bell class stock market for thelessonpress.com
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=lpmarket
+Group=lpmarket
+WorkingDirectory=/srv/lpmarket/app
+Environment=NODE_ENV=production
+Environment=PORT=4311
+Environment=HOST=127.0.0.1
+Environment=MARKET_DB=/srv/lpmarket/data/market.db
+Environment=TEACHER_SIGNUP=account
+Environment=ACCOUNTS_API=http://127.0.0.1:4500
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning /srv/lpmarket/app/server.mjs
+Restart=always
+RestartSec=2
+MemoryMax=384M
+CPUQuota=100%
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/lpmarket/data
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

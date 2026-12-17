@@ -62,6 +62,7 @@
     "turn-in:browser": "node scripts/test-desk-save-browser.mjs",
     "market:test": "npm --prefix services/market test",
     "market:browser": "node scripts/test-market-browser.mjs",
+    "market:browser:lp": "node scripts/test-market-browser-lessonpress.mjs",
     "moh:browser": "node scripts/test-moh-project-browser.mjs",
     "turn-in:load": "node scripts/turn-in-load-test.mjs",
     "dry-county:test": "node scripts/test-dry-county.cjs && node scripts/test-dry-county.cjs --town && node scripts/test-dry-county-flight.cjs && node scripts/test-dry-county-air-bridge.cjs && node scripts/test-dry-county-air-ops.cjs && node scripts/test-dry-county-flight-polish.cjs",

@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import http from 'node:http';
 import { startMarket, teacherWithClass } from './helpers.mjs';
 import { marketStatus } from '../hours.mjs';
 import { parseRoster, normalizeSettings } from '../engine.mjs';
@@ -444,4 +445,50 @@ test('the game end date locks trading and cancels waiting orders', async () => {
   } finally {
     await m.close();
   }
+});
+
+test('Lesson Press mode: teachers sign in with their store account, and passwords are refused', async () => {
+  const good = 'a'.repeat(43);
+  const accounts = http.createServer((req, res) => {
+    const ok = req.url === '/me' && String(req.headers.cookie || '') === `cca_s=${good}`;
+    res.writeHead(ok ? 200 : 401, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify(ok ? { account: { email: 'Rivera@School.org', name: 'Ms. Rivera', school: 'Lincoln High' } } : { error: 'Sign in first.' }));
+  });
+  await new Promise((done) => accounts.listen(0, '127.0.0.1', done));
+  const accountsApi = `http://127.0.0.1:${accounts.address().port}/`;
+  const m = await startMarket(OPEN, { teacherSignup: 'account', accountsApi });
+  const base = `http://127.0.0.1:${m.market.server.address().port}/market-api`;
+  const viaCookie = (cookie) => fetch(base + '/teacher/account', { method: 'POST', headers: { 'Content-Type': 'application/json', cookie }, body: '{}' }).then(async (r) => ({ status: r.status, ...(await r.json()) }));
+  try {
+    assert.equal((await m.call('POST', '/teacher/signup', { name: 'A', email: 'a@b.co', password: 'longenoughpass' })).code, 'USE_ACCOUNT');
+    assert.equal((await m.call('POST', '/teacher/login', { email: 'a@b.co', password: 'longenoughpass' })).code, 'USE_ACCOUNT');
+    const none = await viaCookie('');
+    assert.equal(none.status, 401);
+    assert.equal(none.code, 'NO_ACCOUNT');
+    assert.equal((await viaCookie(`cca_s=${'b'.repeat(43)}`)).code, 'NO_ACCOUNT');
+    const first = await viaCookie(`theme=dark; cca_s=${good}`);
+    assert.equal(first.status, 200);
+    assert.equal(first.teacher.email, 'rivera@school.org');
+    assert.equal(first.teacher.name, 'Ms. Rivera');
+    const c = await m.call('POST', '/teacher/classes', { name: '2nd Hour', roster: 'Ada Lovelace 111111' }, first.token);
+    assert.equal(c.added.created.length, 1);
+    const again = await viaCookie(`cca_s=${good}`);
+    assert.equal(again.teacher.id, first.teacher.id);
+    const me = await m.call('GET', '/teacher/me', undefined, again.token);
+    assert.equal(me.classes.length, 1);
+    assert.equal((await m.call('POST', '/teacher/password', { current: 'x', next: 'longenoughpass' }, again.token)).code, 'USE_ACCOUNT');
+    assert.equal((await m.call('POST', '/teacher/login', { email: 'rivera@school.org', password: 'account' })).code, 'USE_ACCOUNT');
+    const student = await m.call('POST', '/student/login', { code: c.class.code, pin: '111111' });
+    assert.ok(student.token);
+  } finally {
+    await m.close();
+    accounts.close();
+  }
+});
+
+test('the account route is off outside Lesson Press mode', async () => {
+  const m = await startMarket(OPEN, { teacherSignup: 'open' });
+  try {
+    assert.equal((await m.call('POST', '/teacher/account', {})).status, 404);
+  } finally { await m.close(); }
 });
