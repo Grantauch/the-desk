@@ -121,7 +121,7 @@ async function blockServices(context) {
           assert.equal((await page.goto(origin + story.route)).status(), 200);
           await page.waitForFunction(() => window.__deskSave?.ready);
           assert.equal(await page.locator('h1').count(), 1);
-          assert.equal(await page.locator('textarea').count(), 3);
+          assert.equal(await page.locator('textarea').count(), 5);
           assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'No horizontal overflow');
           const choices = page.locator('[data-choice]');
           for (let index = 0; index < await choices.count(); index++) {
