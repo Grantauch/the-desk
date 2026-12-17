@@ -958,3 +958,10 @@ Issue #422 / Team Desk #553: the click-only notes header is now a native disclos
 ## December 17 Margin notes keyboard access
 
 Issue #422 / Team Desk #555: the click-only notes header is now a native disclosure button with aria-expanded and aria-controls. The closed notes body is hidden from keyboard navigation. Notes storage, clear/download and student answers are preserved along with narrative, artwork, assignment identity and shared saving runtime. Baseline keyboard limitation is directly reproduced; baseline axe reports no automated violations. Focused responsive keyboard/save checks precede protected CI and separate hosted acceptance. Physical classroom and screen-reader acceptance remain pending.
+
+
+## December 17 Debt notes focus return
+
+Issue #422: closing the notes drawer with its Close button or Escape restores focus to the Notes trigger. Escape while the drawer is closed leaves focus unchanged. Two targeted script replacements reverse exactly to the original HTML; narrative, artwork, notes session storage, all answer fields and shared account saving are preserved. Focused responsive tests precede protected CI and separate hosted acceptance. Physical classroom and screen-reader acceptance remain pending.
+
+The same responsive baseline audit reproduced a WCAG AA text-contrast failure in the merged Populist stream. Its opacity increases from .45 to .75, retaining the fade, dimensions, animation and historical comparison.
