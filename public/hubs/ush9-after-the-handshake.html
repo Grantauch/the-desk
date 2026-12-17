@@ -426,7 +426,7 @@ footer li{margin-bottom:4px}
     <figure class="plate"><img src="/storyhub/ush9/after-the-handshake/assets/airlift-trucks-1948.webp" width="800" height="639" alt="A large truck drives across an airfield toward a parked transport plane." loading="lazy"><figcaption>Trucks bring food out to C-47s at Wiesbaden air base, August 18, 1948.<small>Joint Export Import Agency, Harry S. Truman Library 71-3986</small></figcaption></figure>
    </div>
   </div>
-  <div class="desk">
+  <div class="desk" id="airDesk" data-living="frost" data-living-frost="0.9">
    <p class="lab">Instrument · Can you feed Berlin?</p>
    <p class="how">Set how many flights reach Berlin each day and how many of them are big C-54s instead of small C-47s. A C-47 carried about 3 tons. A C-54 carried about 10.</p>
    <div class="ctrl"><label for="fl">Flights a day</label><input type="range" id="fl" min="0" max="1500" step="1" value="300"><output id="flOut" for="fl"></output></div>
@@ -699,7 +699,10 @@ function drawAir(){var f=+fl.value,m=+mix.value/100,t=f*(m*10+(1-m)*3);
  var gap=f?Math.round(86400/f):0,msg='<strong>'+fmt(t)+' tons a day.</strong> ';
  if(f)msg+='That is one landing every '+(gap>=120?Math.round(gap/60)+' minutes':gap+' seconds')+', day and night. ';
  msg+=t<1534?'Not enough food. West Berlin would run out of food in about five weeks.':t<5009?'Enough food, but not enough coal. Power plants shut down and homes go cold in the winter.':'Enough food and coal to get West Berlin through the winter.';
- $('#airOut').innerHTML=msg}
+ $('#airOut').innerHTML=msg;
+ /* the instrument frosts over while the city is short of coal, and clears once the airlift brings enough */
+ var ice=t>=5009?0:t<1534?0.9:0.9-0.6*(t-1534)/(5009-1534),desk=$('#airDesk');
+ desk.setAttribute('data-living-frost',ice.toFixed(2));if(desk.__living&&desk.__living.setFrost)desk.__living.setFrost(ice)}
 fl.addEventListener('input',drawAir);mix.addEventListener('input',drawAir);
 $$('.presets .key').forEach(function(b){b.addEventListener('click',function(){fl.value=b.getAttribute('data-f');mix.value=b.getAttribute('data-m');press(b.parentNode,b);drawAir();$('#airNote').textContent=b.getAttribute('data-n')})});
 function clearPreset(){$$('.presets .key').forEach(function(b){b.setAttribute('aria-pressed','false')});$('#airNote').textContent=''}
@@ -712,6 +715,8 @@ var vb=$('#votes');VOTES.forEach(function(v){var r=document.createElement('div')
  r.innerHTML='<h4>'+v[0]+' <small>· '+v[1]+' · '+v[2]+' yes, '+v[3]+' no</small></h4><div class="vdots" role="img" aria-label="'+v[2]+' yes, '+v[3]+' no, '+(96-v[2]-v[3])+' not voting">'+dd+'</div>';vb.appendChild(r)});
 })();
 </script>
+<script src="/hubs/living-canvas.js" defer></script>
+<script src="/hubs/living-frost.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body>
 </html>
