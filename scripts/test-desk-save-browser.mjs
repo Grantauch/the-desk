@@ -1026,15 +1026,15 @@ for (const hub of [
   });
 }
 
-await test('the PIN card names the lesson with its spaces, with the part number at the end', async () => {
+await test('the PIN card names the lesson with its spaces and its subtitle', async () => {
   const cb = await chromebook(world(), { hooks: { gate: true } });
   try {
     for (const [hub, name] of [
       ['hh-the-rise-of-the-mafia.html', 'The Rise of the Mafia'],
       ['hh-who-took-the-files.html', 'Who Took The Files'],
-      ['ush9-government-of-laws-part-two.html', 'A Government of Laws, Part Two'],
-      ['ush9-old-enough.html', 'Old Enough? Part One'],
-      ['ush9-living-room-war.html', 'The Living Room War, Part One: Vietnam on the home front, 1964 to 1975'],
+      ['ush9-government-of-laws-part-two.html', 'A Government of Laws: Impeachment and after'],
+      ['ush9-old-enough.html', 'Old Enough? How the voting age fell to 18'],
+      ['ush9-living-room-war.html', 'The Living Room War: Tonkin to the draft lottery: Vietnam on the home front, 1964 to 1975'],
       ['bts-the-bargain.html', 'The Bargain'],
     ]) {
       const page = await cb.open(hub);
