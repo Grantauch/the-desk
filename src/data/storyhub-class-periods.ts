@@ -171,6 +171,7 @@ export const classPeriods: Record<string, number> = {
   'bts-who-lost-when-robinson-won': 1, // about 30 min, 952 words, 4 answers
   'ush9-wwii-1940': 2, // about 72 min, 1,768 words, 13 answers
   'bts-final-review': 2, // about 70 min, 4,600 words, 9 answers, 10 practice questions
+  'bts-final-exam': 1, // about 50 min, 1,500 words, 11 answers with about 565 words of writing
   'hh-case-file': 3, // three day exam project: 32 answers, research time, presentations on a fourth day
   'bts-the-olympiad': 2, // about 68 min: seven era readings, seven responses and evidence interactives
 };

@@ -1103,6 +1103,22 @@ export const storyHubs: StoryHub[] = [
     ]
   },
   {
+    slug: 'bts-final-exam',
+    href: '/hubs/bts-final-exam.html',
+    title: 'Beyond the Scoreboard Final Exam',
+    course: 'beyond the scoreboard',
+    unit: 'semester final',
+    period: '1838–2021',
+    status: '30 to 60 minute final',
+    standard: "Common Core W.9-10.10: Write over a shorter time frame for a specific purpose and audience",
+    question: 'What did you get out of a semester of sports history?',
+    blurb: 'The first semester final for Beyond the Scoreboard. Sign in with your hall pass PIN and plan on a full class period. Your work saves to your account while you go.',
+    cover: '/storyhub/bts/final-exam/assets/hero.webp',
+    coverAlt: 'A high school football field at night with a band and flags on the grass',
+    topics: ['final exam', 'semester final', 'boxing', 'integration', 'wrestling', 'world war ii', 'olympics'],
+    inside: ['Fourteen lessons from the semester in four parts', 'Seventeen photographs from class', 'A who, what, when and where bar for names and dates'],
+  },
+  {
     slug: 'bts-final-review',
     href: '/hubs/bts-final-review.html',
     title: 'Beyond the Scoreboard Final Review: The Season Playbook',
