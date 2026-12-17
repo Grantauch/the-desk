@@ -50,3 +50,14 @@ Research → narrative architecture → Story DNA → named-person/source audit 
 See [GOLD_STANDARD.md](GOLD_STANDARD.md) for the experience standard.
 
 For new Astro editions, see the [Story Hub 2.0 implementation guide](STORY_HUB_2.md) and its Pearl Harbor reference edition.
+
+## The StoryHub standard and its shared pieces
+
+Every StoryHub is moving to one standard (Dec 17 2026): one complete story that fills one 55 minute period, standalone (no part one / part two), an HTML-in-Canvas moment that belongs to the story, a learning standard named on the page, Turn In with at least five written answers, and the Who / What / When / Where context bar. `npm run storyhub:standard` reports which catalogued hubs meet each requirement (`-- --hub <slug>` for one hub). It only reports for now and is not part of `verify`.
+
+Standards on the page: US History hubs name their Michigan USHG content expectation (for example "Michigan standard 8.2.4"). Hidden History and Beyond the Scoreboard name one Common Core code, RH.9-10.3, RH.9-10.6, RH.9-10.8 or RH.9-10.9.
+
+Two shared scripts replace the code earlier hubs copied inline. Use them instead of writing a new copy:
+
+- `/hubs/context-bar.js` builds the context bar. Give each section of the story `data-who`, `data-what`, `data-when`, `data-where` and an optional short `data-title`, then load the script. Colours follow `--ctx-*` custom properties. Hubs with their own `#cast` bar are left alone.
+- `/hubs/living-canvas.js` is the HTML-in-Canvas helper. `data-living="lamp"` (a light that follows the reader) and `data-living="reveal"` (the page appears the first time it is seen) need no code; `LivingCanvas.paint2d()` and `LivingCanvas.webgl()` are for an effect written for one story. Where the browser cannot draw HTML into a canvas, or with `#flat` in the address, the plain page stays as it is.
