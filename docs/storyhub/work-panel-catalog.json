@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-21",
-  "catalogueCount": 141,
+  "checkedAt": "2026-12-17",
+  "catalogueCount": 142,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -704,6 +704,11 @@
     },
     {
       "hub": "bts-the-olympiad.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "bts-final-exam.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     }
