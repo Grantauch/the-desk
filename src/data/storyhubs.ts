@@ -466,7 +466,7 @@ export const storyHubs: StoryHub[] = [
     topics: ['auto industry', 'detroit three', 'oil shock', 'cafe standards', 'japanese imports', 'chrysler bailout', 'vincent chin', 'poletown', 'eminent domain', 'robots', 'nafta', 'auto bailout', 'detroit bankruptcy', 'uaw', 'stand up strike', 'factory zero', 'tariffs', 'electric vehicles'],
     inside: [
       'The second half of rust and chrome, starting at A bigger map.',
-      '4 written reports with GrantDesk Turn In.',
+      '5 written reports with GrantDesk Turn In.',
     ],
   },
   {
@@ -506,7 +506,7 @@ export const storyHubs: StoryHub[] = [
     topics: ['post cold war', 'superpower', 'new world order', 'peace dividend', 'gulf war', 'desert storm', 'saddam hussein', 'dearborn', 'arab americans', 'somalia', 'mission creep', 'rwanda', 'genocide', 'haiti', 'bosnia', 'dayton accords', 'kosovo', 'nato', 'peacekeeping', 'terrorism', 'al-qaeda', 'united nations'],
     inside: [
       'The second half of the lone superpower, starting at One hundred days.',
-      '4 written reports with GrantDesk Turn In.',
+      '5 written reports with GrantDesk Turn In.',
     ],
   },
   {
@@ -627,7 +627,7 @@ export const storyHubs: StoryHub[] = [
     topics: ['voting age', '26th amendment', 'voting at 16', 'youth vote', 'public policy', 'persuasive argument', 'antecedent', 'precedent', 'core democratic values', 'constitutional principles', 'popular sovereignty', 'federalism', 'supremacy clause', 'oregon v. mitchell', 'arthur vandenberg', 'jennings randolph', 'old enough to fight', 'draft', 'women\'s suffrage in michigan', 'michigan ballot proposals', 'michigan constitution', 'constitutional amendment', 'youth turnout', 'takoma park'],
     inside: [
       'The second half of old enough, starting at Sixteen.',
-      '4 written reports with GrantDesk Turn In.',
+      '5 written reports with GrantDesk Turn In.',
     ],
   },
   {
@@ -787,7 +787,7 @@ export const storyHubs: StoryHub[] = [
     topics: ['detroit 1967', 'newark 1967', 'kerner commission', 'kerner report', 'civil disorders', 'riot or rebellion', 'lyndon johnson', 'george romney', 'eight mile wall', 'redlining', 'sojourner truth homes', '1943 detroit riot', 'black bottom', 'urban renewal', 'police practices', 'national guard', 'algiers motel', 'fair housing act', 'open housing', 'flint', 'floyd mccree', 'new detroit', 'focus: hope', 'white flight', 'coleman young'],
     inside: [
       'The second half of two societies, starting at The report.',
-      '4 written reports with GrantDesk Turn In.',
+      '5 written reports with GrantDesk Turn In.',
     ],
   },
   {
@@ -827,7 +827,7 @@ export const storyHubs: StoryHub[] = [
     topics: ['warren court', 'supreme court', 'earl warren', 'standing', 'baker v. carr', 'reynolds v. sims', 'one person one vote', 'scholle v. hare', 'engel v. vitale', 'school prayer', 'gideon v. wainwright', 'miranda v. arizona', 'miranda rights', 'tinker v. des moines', 'hazelwood v. kuhlmeier', 'student speech', 'griswold v. connecticut', 'roe v. wade', 'right to privacy', 'swann', 'busing', 'milliken v. bradley', 'pontiac', 'thurgood marshall', 'potter stewart', 'environmental movement', 'rachel carson', 'silent spring', 'ddt', 'earth day', 'cuyahoga river', 'clean air act', 'clean water act', 'endangered species act', 'epa', 'michigan environmental protection act', 'bottle bill', 'sierra club v. morton', 'tva v. hill', 'snail darter'],
     inside: [
       'The second half of who has standing, starting at The bus stops at the city line.',
-      '4 written reports with GrantDesk Turn In.',
+      '5 written reports with GrantDesk Turn In.',
     ],
   },
   {
@@ -1273,7 +1273,7 @@ export const storyHubs: StoryHub[] = [
       'Nine country files with portraits, fears, goals and their own words.',
       'Predict seven dominoes and see the motive behind each move.',
       'Switch a data board between population, steel, soldiers called up and soldiers killed.',
-      'An Imperial War Museums video and four short answers to turn in.',
+      'An Imperial War Museums video and five short answers to turn in.',
     ],
   },
   {
@@ -1295,7 +1295,7 @@ export const storyHubs: StoryHub[] = [
       'A draft room where every pass adds a red flag to the file.',
       'Odin Lloyd\u2019s story and the timeline of the case.',
       'A grid of 2,500 returned jerseys and a court record that changes three times.',
-      'The CTE findings, a not graded stance scale and four answers to turn in.',
+      'The CTE findings, a not graded stance scale and five answers to turn in.',
     ],
   },
   {
@@ -1316,7 +1316,7 @@ export const storyHubs: StoryHub[] = [
       'A 1518 cure log and a theory board that weighs ergot, a curse and the mind.',
       'Eight real Mattoon front pages with a tone meter.',
       'A contagion engine where stress, closeness and adult choices change the spread.',
-      'Redacted Havana files, the AP recording and four questions to climb out.',
+      'Redacted Havana files, the AP recording and five questions to climb out.',
     ],
   },
   {
@@ -1816,7 +1816,7 @@ export const storyHubs: StoryHub[] = [
       'Step a 3D sand table through seven dates from Kluck’s turn to the first trenches.',
       'Load a 1914 Renault taxi and predict how much the famous taxis mattered.',
       'Compare Joffre’s order with Moltke’s letter and judge five battle legends.',
-      'Answer four questions and save or turn them in.',
+      'Answer five questions and save or turn them in.',
     ],
   },
 
@@ -2184,7 +2184,7 @@ export const storyHubs: StoryHub[] = [
       'Paint a 45 second shift of watch dials at piece rate and see how much radium lipping the brush would have put in your mouth.',
       'Flash the lights in the studio like the Harvard investigators did, then run two weeks of sealed dental film through the plant.',
       'Unmask five things the company said, listen to a counter measure what the women carried, and guess what changed after 1925.',
-      'Three short questions and a narrator box for the last panel. Answers save in the browser and copy into Classroom.',
+      'Four short questions and a narrator box for the last panel. Answers save in the browser and copy into Classroom.',
     ],
   },
   {

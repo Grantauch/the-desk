@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-bytesize-number-81.html",
-      "bytes": 37523,
-      "sha256": "2174a9bada99312a95d2e6d446199eedee35f7c65d049891bdbf211fa027f342"
+      "bytes": 38009,
+      "sha256": "1503c16cb3e424210c01496ecbc9ce7f8bb1592ed02f9d74d4485cf03f9e9141"
     },
     {
       "path": "/storyhub/bts/hernandez/assets/hernandez-2011.webp",
@@ -38,6 +38,6 @@
       "height": 535
     }
   ],
-  "totalBytes": 173351,
+  "totalBytes": 173837,
   "sealedAt": "2026-12-17"
 }
