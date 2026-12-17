@@ -7,7 +7,8 @@
 
 import { isCrypto } from './universe.mjs';
 
-const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
+// Yahoo refuses a full browser user agent from a server with 429, so the server names itself.
+const UA = 'opening-bell/1.0 (grant-desk.com classroom market)';
 
 export const RANGES = {
   '1D': { range: '1d', interval: '5m', ttl: 4 * 60_000 },

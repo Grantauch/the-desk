@@ -168,6 +168,16 @@ export const interactiveExperiences: Hub[] = [
     blurb: 'Read the market news, price your meals and prep your stock. Compare costs, competition and changing demand across eight rounds, with an explained classroom model and time to study every result.',
   },
   {
+    name: 'opening bell.',
+    section: 'simulation',
+    course: 'all classes',
+    kind: 'class stock market',
+    theme: 'finance',
+    previewEyebrow: 'real prices · your class code',
+    href: '/market/',
+    blurb: 'Sign in with your class code and PIN, then buy and sell real stocks, funds and Bitcoin at live prices. Explain every trade, track your portfolio and see how your class compares.',
+  },
+  {
     name: 'checklings · pixel camp',
     section: 'game',
     course: 'just for fun',
