@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-golf-special-edition.html",
-      "bytes": 117766,
-      "sha256": "007283418a4ed73fa65443dbd998d046da45a05bb1dd1659b2063d2a064df0a2"
+      "bytes": 118239,
+      "sha256": "21d1ecc973f8b5f3ce9385fba5f83bd474f3b991045165a8c290e91f3c0d6e22"
     },
     {
       "path": "/storyhub/bts/golf/assets/anton.woff2",
@@ -149,6 +149,6 @@
       "assetId": "A08"
     }
   ],
-  "totalBytes": 1576889,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 1577362,
+  "sealedAt": "2026-12-17"
 }

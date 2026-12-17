@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-glomar.html",
-      "bytes": 61712,
-      "sha256": "de5846d9ead0be09ca66cf5e81599575ecfa6d8ae5151da5e0c558ff70faae5e"
+      "bytes": 62151,
+      "sha256": "fb91f17d284655f9c9220f0f0edf08c539f6fd2774696e4c63aa7234b10492f3"
     },
     {
       "path": "/storyhub/hh/glomar/assets/schematic.webp",
@@ -62,6 +62,6 @@
       "height": 654
     }
   ],
-  "totalBytes": 696900,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 697339,
+  "sealedAt": "2026-12-17"
 }

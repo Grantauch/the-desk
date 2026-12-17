@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-final-review.html",
-      "bytes": 94546,
-      "sha256": "3b903e699727865f09bde6422bdde003386110e9f52282e9889ca93afb40de5c"
+      "bytes": 95019,
+      "sha256": "7c69b39d173043a57e8c456162802ec48bbdfb94577c950484d8b2e265096293"
     },
     {
       "path": "/storyhub/bts/friday-night/assets/friday-lights.webp",
@@ -130,6 +130,6 @@
       "height": 672
     }
   ],
-  "totalBytes": 2238043,
-  "sealedAt": "2026-12-14"
+  "totalBytes": 2238516,
+  "sealedAt": "2026-12-17"
 }

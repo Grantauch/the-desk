@@ -11,8 +11,8 @@
   "files": [
     {
       "path": "/hubs/hh-l06-two-sources.html",
-      "bytes": 48763,
-      "sha256": "48bd07ca61f33d990b68efd9ddb865b7a4658d8614bba705be9849856295d185"
+      "bytes": 49214,
+      "sha256": "b5e00433b4cfad99f8bbf91a45bc6d775ed248294b2dbac629b249289a84fd1e"
     },
     {
       "assetId": "A00",
@@ -27,6 +27,6 @@
       "sha256": "b2f39af2bdbe3dc280ce6a87f9be3b39d8eafc013d22c3a5f29a4c0db27af7f0"
     }
   ],
-  "totalBytes": 135801,
-  "sealedAt": "2026-12-16"
+  "totalBytes": 136252,
+  "sealedAt": "2026-12-17"
 }
