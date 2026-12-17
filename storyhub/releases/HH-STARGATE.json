@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-stargate.html",
-      "bytes": 28407,
-      "sha256": "e123cd936a0b3605210b2176b9ee223a08811155322c49261f7bac5c16a24625"
+      "bytes": 29435,
+      "sha256": "9bcaa368df27a77a3e3e983ae248c64f22524512dc8a76258f8e72d444424782"
     },
     {
       "path": "/storyhub/hh/stargate/assets/cover.webp",
@@ -40,6 +40,6 @@
       "assetId": "A04"
     }
   ],
-  "totalBytes": 384649,
+  "totalBytes": 385677,
   "sealedAt": "2026-12-17"
 }
