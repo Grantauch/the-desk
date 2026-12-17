@@ -867,7 +867,7 @@ export const storyHubs: StoryHub[] = [
     topics: ['jim crow', 'plessy v. ferguson', 'segregation', 'disfranchisement', 'poll tax', 'literacy test', 'grandfather clause', 'ida b. wells', 'booker t. washington', 'w. e. b. du bois', 'naacp', 'dawes act', 'allotment', 'boarding schools', 'carlisle', 'mount pleasant indian school', 'isabella reservation', 'saginaw chippewa', 'ferguson v. gies'],
     inside: [
       'One class period. It pairs with the fine print: Jim Crow, which comes before it.',
-      '3 written reports with GrantDesk Turn In.',
+      '5 written reports with GrantDesk Turn In.',
     ],
   },
   {
@@ -1402,7 +1402,7 @@ export const storyHubs: StoryHub[] = [
     "Five flip cards: four historical cons with real archival evidence and one invented story.",
     "The Poyais guidebook, banknote and settler toll, plus a 1947 trial newsreel.",
     "The Dark Triad through Tenniel engravings and the real Machiavelli and Narcissus.",
-    "The everyday sadism study, the Goldwater survey funnel, and a three question exit ticket."
+    "The everyday sadism study, the Goldwater survey funnel, and a five question exit ticket."
   ]
 },
 
@@ -2246,7 +2246,7 @@ export const storyHubs: StoryHub[] = [
     inside: [
       'Theories 6 to 10, from distances too great to cross to the Zoo Hypothesis.',
       'Send a radio pulse to Andromeda, carry a lantern through the Dark Forest, decode the Wow! printout under a lens and play 10 billion years of civilizations.',
-      'A Kurzgesagt video and three questions with Turn In.',
+      'A Kurzgesagt video and six questions with Turn In.',
     ],
   },
   {

@@ -42,7 +42,7 @@ try {
           await page.waitForFunction(()=>window.__deskSave?.mode==='assignment');
           assert.equal(await page.locator('.case-section').count(),5);
           assert.equal(await page.locator('.bonus-case').count(),1);
-          assert.equal(await page.locator('textarea').count(),3);
+          assert.equal(await page.locator('textarea').count(),5);
           assert.equal(await page.locator('textarea').first().inputValue(),'','A/B begin with separate blank drafts');
           assert.equal(await page.locator('.claim-card').count(),5);
           groups.push(await page.locator('.case-section').evaluateAll(nodes=>nodes.map(n=>n.id)));
@@ -99,7 +99,7 @@ try {
     await context.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
     for(const v of ['a','b']){
       await page.goto(`${origin}/hubs/bts-route-tree-${v}.html`);
-      assert.equal(await page.locator('textarea').count(),3);
+      assert.equal(await page.locator('textarea').count(),5);
       const disclosure=page.locator('.claim-card details').first();await disclosure.locator('summary').click();
       assert.equal(await disclosure.evaluate(el=>el.open),true);
       if(v==='b'){assert.equal(await page.locator('#case-lane .ink-stage').count(),0);assert.equal(await page.locator('#case-lane .authentic-photo img').count(),1);}
