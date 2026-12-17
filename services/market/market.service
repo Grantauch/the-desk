@@ -1,0 +1,36 @@
+[Unit]
+Description=opening bell. class stock market for grant-desk.com
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=market
+Group=market
+WorkingDirectory=/srv/market/app
+Environment=NODE_ENV=production
+Environment=PORT=4310
+Environment=HOST=127.0.0.1
+Environment=MARKET_DB=/srv/market/data/market.db
+Environment=TEACHER_SIGNUP=code
+# TEACHER_SIGNUP_CODE is kept out of the repository in this file.
+EnvironmentFile=/srv/market/market.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning /srv/market/app/server.mjs
+Restart=always
+RestartSec=2
+MemoryMax=384M
+CPUQuota=100%
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/market/data
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

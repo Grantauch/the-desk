@@ -1,0 +1,48 @@
+name: market
+
+on:
+  pull_request:
+    paths:
+      - 'services/market/**'
+      - 'public/market/**'
+      - 'scripts/test-market-browser.mjs'
+      - '.github/workflows/market.yml'
+  push:
+    branches:
+      - 'claude/**'
+    paths:
+      - 'services/market/**'
+      - 'public/market/**'
+      - 'scripts/test-market-browser.mjs'
+      - '.github/workflows/market.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: market-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  market:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --include=dev
+      - name: Engine and API checks
+        run: npm run market:test
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Teacher and student journeys
+        run: npm run market:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: market-browser-results
+          path: browser-results/market/
+          retention-days: 7

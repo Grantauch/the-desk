@@ -1,0 +1,12 @@
+{
+  "name": "opening-bell-market",
+  "private": true,
+  "type": "module",
+  "description": "Class stock market server behind grant-desk.com/market",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.mjs",
+    "dev": "MARKET_PRICES=fixture MARKET_TEST_HOOKS=1 STATIC_DIR=../../public MARKET_DB=./dev.db node --disable-warning=ExperimentalWarning server.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs"
+  }
+}
