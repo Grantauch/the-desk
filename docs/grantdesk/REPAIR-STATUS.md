@@ -953,3 +953,8 @@ Issue #422 / Team Desk #538: the click-only notes header is now a native disclos
 ## December 17 Northwoods notes keyboard access
 
 Issue #422 / Team Desk #553: the click-only notes header is now a native disclosure button with aria-expanded and aria-controls. The closed notes body is hidden from keyboard navigation. Notes storage, clear/download and student answers are preserved along with narrative, artwork, assignment identity and shared saving runtime. Baseline keyboard limitation is directly reproduced; baseline axe reports no automated violations. Focused responsive keyboard/save checks precede protected CI and separate hosted acceptance. Physical classroom and screen-reader acceptance remain pending.
+
+
+## December 17 Margin notes keyboard access
+
+Issue #422 / Team Desk #555: the click-only notes header is now a native disclosure button with aria-expanded and aria-controls. The closed notes body is hidden from keyboard navigation. Notes storage, clear/download and student answers are preserved along with narrative, artwork, assignment identity and shared saving runtime. Baseline keyboard limitation is directly reproduced; baseline axe reports no automated violations. Focused responsive keyboard/save checks precede protected CI and separate hosted acceptance. Physical classroom and screen-reader acceptance remain pending.
