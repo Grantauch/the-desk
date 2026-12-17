@@ -1,4 +1,15 @@
 {
+  "death-harvest-notes-keyboard-2026-12-17": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk #538: keyboard-accessible lesson notes drawer",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_AND_SCREEN_READER_ACCEPTANCE_PENDING",
+    "evidence": [
+      "The Death Harvest notes header is now a native disclosure button with expanded state and a controlled notes body. Closed notes controls are hidden from keyboard navigation. Existing session notes, clear/download, answer fields, historical narrative, artwork and shared saving runtime are preserved. Baseline has a click-only div with tabIndex -1; automated axe baseline has no violations. Responsive focused and hosted evidence is recorded in the issue release receipt."
+    ]
+  },
   "margin-accessible-comparisons-2026-12-16": {
     "status": "IMPLEMENTED",
     "owner": "Codex",

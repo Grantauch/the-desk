@@ -943,3 +943,8 @@ Issue #422 / Team Desk #494: the already published Olympiad lesson was absent fr
 ## December 16 The Margin comparison feedback
 
 Issue #422 / Team Desk #532: both Johnstown comparison readouts now expose polite atomic status updates, and their choices expose a single selected state through aria-pressed. Keyboard focus remains on the activated choice. Historical explanations, the visual meter, all answer fields, assignment identity, artwork and shared saving code are preserved. Baseline and candidate responsive keyboard, accessibility and tab-save checks precede protected CI; normal merge and hosted acceptance remain separate release checkpoints. Physical classroom and screen-reader acceptance are pending.
+
+
+## December 17 Death Harvest notes keyboard access
+
+Issue #422 / Team Desk #538: the click-only notes header is now a native disclosure button with aria-expanded and aria-controls. The closed notes body is hidden from keyboard navigation. Notes storage, clear/download and student answers are preserved along with narrative, artwork, assignment identity and shared saving runtime. Baseline keyboard limitation is directly reproduced; baseline axe reports no automated violations. Focused responsive keyboard/save checks precede protected CI and separate hosted acceptance. Physical classroom and screen-reader acceptance remain pending.
