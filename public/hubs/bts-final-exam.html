@@ -802,7 +802,7 @@ dialog button { min-height: 44px; padding: .3rem 1.1rem; background: transparent
         if (t > SECONDS) finish(); else requestAnimationFrame(frame);
       }
       requestAnimationFrame(frame);
-      setTimeout(finish, (SECONDS + 2) * 1000);
+      setTimeout(function () { if (!over && !began) reveal(false); finish(); }, (SECONDS + 2) * 1000);
     }).catch(function () { reveal(false); });
   }
   function reveal(behindMelt) {
