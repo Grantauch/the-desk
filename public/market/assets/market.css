@@ -202,6 +202,8 @@ textarea { resize: vertical; min-height: 72px; }
 .gate .box { width: min(460px, 100%); background: var(--panel); border: 1px solid var(--line-2); border-radius: 10px; padding: 26px; }
 .gate h1 { font: 700 40px/1 var(--sans); letter-spacing: -0.02em; margin: 0 0 6px; text-transform: lowercase; }
 .gate h1 span { color: var(--amber); }
+/* The Lesson Press copy spells its name in title case, so the brand keeps its capitals there. */
+html[data-market-dot=""] .brand, html[data-market-dot=""] .gate h1.brand-title { text-transform: none; }
 .gate .lede { color: var(--text-2); margin: 0 0 20px; }
 .code-input { font: 700 26px/1 var(--mono) !important; letter-spacing: 0.28em; text-transform: uppercase; text-align: center; }
 .pin-input { font: 700 26px/1 var(--mono) !important; letter-spacing: 0.3em; text-align: center; }

@@ -1,6 +1,6 @@
 import {
   client, h, $, money, moneyC, money0C, price, signedMoneyC, pct, tone, shares, plural,
-  when, day, ago, marketLine, toast, openLayer, lineChart, allocationBar, PALETTE,
+  when, day, ago, marketLine, toast, openLayer, lineChart, allocationBar, PALETTE, SITE, brandText,
 } from './common.js';
 import { articles, GLOSSARY } from './learn.js';
 
@@ -26,7 +26,7 @@ api.onSignedOut(() => signOut('You were signed out. Sign in again with your clas
 // ------------------------------------------------------------- sign in --
 function gate(note = '') {
   stopTimers();
-  document.title = 'opening bell. | the desk';
+  document.title = `${brandText()} | ${SITE.site}`;
   const code = h('input', { type: 'text', class: 'code-input', id: 'code', name: 'code', maxlength: 5, autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', required: true, autofocus: true, 'aria-describedby': 'code-help' });
   const pin = h('input', { type: 'password', class: 'pin-input', id: 'pin', name: 'pin', inputmode: 'numeric', maxlength: 8, autocomplete: 'off', required: true });
   const err = h('p', { class: 'err', role: 'alert' }, note);
@@ -58,7 +58,7 @@ function gate(note = '') {
   h('label', { class: 'field', for: 'pin' }, h('span', {}, 'Your PIN'), pin),
   go, err);
   app.replaceChildren(h('div', { class: 'gate' }, h('div', { class: 'box' },
-    h('h1', {}, 'opening bell', h('span', {}, '.')),
+    h('h1', { class: 'brand-title' }, SITE.brand, h('span', {}, SITE.dot)),
     h('p', { class: 'lede' }, 'A stock market for your class. Real prices, practice money.'),
     form,
   )));
@@ -143,12 +143,12 @@ function tabsFor() {
 
 function render() {
   const m = state.me;
-  document.title = `${m.student.display} | opening bell.`;
+  document.title = `${m.student.display} | ${brandText()}`;
   const tabs = h('nav', { class: 'tabs', role: 'tablist', 'aria-label': 'Sections' },
     tabsFor().map(([id, label]) => h('button', { role: 'tab', id: `tab-${id}`, 'aria-selected': String(state.tab === id), 'aria-controls': 'view', onclick: () => { state.tab = id; render(); } }, label)));
   app.replaceChildren(
     h('header', { class: 'bar' },
-      h('a', { class: 'brand', href: '/market/' }, 'opening bell', h('b', {}, '.')),
+      h('a', { class: 'brand', href: SITE.student }, SITE.brand, h('b', {}, SITE.dot)),
       h('span', { id: 'mstatus', class: 'status' }),
       h('div', { id: 'strip', class: 'ticker-strip', 'aria-hidden': 'true' }),
       h('div', { class: 'who' }, h('span', {}, `${m.student.display} · ${m.class.name}`), h('button', { class: 'btn small ghost', onclick: () => signOut('') }, 'Sign out')),

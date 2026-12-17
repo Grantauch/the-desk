@@ -6,6 +6,8 @@ on:
       - 'services/market/**'
       - 'public/market/**'
       - 'scripts/test-market-browser.mjs'
+      - 'scripts/test-market-browser-lessonpress.mjs'
+      - 'scripts/export-market-lessonpress.mjs'
       - '.github/workflows/market.yml'
   push:
     branches:
@@ -14,6 +16,8 @@ on:
       - 'services/market/**'
       - 'public/market/**'
       - 'scripts/test-market-browser.mjs'
+      - 'scripts/test-market-browser-lessonpress.mjs'
+      - 'scripts/export-market-lessonpress.mjs'
       - '.github/workflows/market.yml'
 
 permissions:
@@ -40,9 +44,13 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Teacher and student journeys
         run: npm run market:browser
+      - name: The Lesson Press copy
+        run: npm run market:browser:lp
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: market-browser-results
-          path: browser-results/market/
+          path: |
+            browser-results/market/
+            browser-results/market-lessonpress/
           retention-days: 7

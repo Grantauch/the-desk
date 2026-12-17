@@ -51,3 +51,25 @@ Copy the `.mjs` files to `/srv/market/app` and run `sudo systemctl restart marke
 ## Test
 
 `npm test` here runs the engine and API checks on a private database with practice prices and a test clock. `npm run market:browser` from the repository root drives every teacher and student screen in Chromium against the same practice server. `npm run dev` here serves the pages and the API together at `http://127.0.0.1:4310/market/` with practice prices.
+
+## The Lesson Press copy
+
+The same server runs a second time for other teachers as Opening Bell on thelessonpress.com. It is its own instance with its own database, so grant-desk.com classes and store classes never mix.
+
+| | grant-desk.com | thelessonpress.com |
+|---|---|---|
+| Service | `market.service`, port 4310 | `lpmarket.service`, port 4311 |
+| Data | `/srv/market/data/market.db` | `/srv/lpmarket/data/market.db` |
+| Teacher sign in | email and password, with a sign up code | the teacher's Lesson Press store account (`TEACHER_SIGNUP=account`) |
+| Pages | `public/market/` | `public/trade/` in the thelessonpress repo |
+| API path | `/market-api/*` | `/api/account/stock-market/*`, which Caddy rewrites to `/market-api/*` |
+
+With `TEACHER_SIGNUP=account` the teacher page signs in to the store's account server, then calls `POST /market-api/teacher/account`. The browser sends the store's `cca_s` cookie with that call, and this server asks `ACCOUNTS_API/me` whose it is. It keeps only the email and the name. Password sign up, sign in and password changes are refused in this mode.
+
+The store pages are the same scripts and styles with two different page shells in `lessonpress/`. After changing anything in `public/market/assets/` or `lessonpress/`, write the store copy and commit it in the thelessonpress repo:
+
+```sh
+node scripts/export-market-lessonpress.mjs ../thelessonpress/public/trade
+```
+
+`npm run market:browser:lp` serves that exported copy behind a front door that routes paths the way the store's Caddy does, with a stand in account server, and walks a teacher through a free account, a class and a student trade.
