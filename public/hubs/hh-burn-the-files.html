@@ -125,6 +125,12 @@ h2{font-size:clamp(2.6rem,8vw,4.6rem);margin-bottom:1.1rem;color:var(--paper)}
 .next p{font-family:"Big Shoulders Display",sans-serif;font-weight:700;text-transform:uppercase;font-size:2.2rem;max-width:36rem;margin:0 auto;line-height:1;color:var(--paper)}
 .sources{max-width:44rem;margin:0 auto;padding:0 1.25rem 4rem;font-size:.9rem;color:var(--ash)}
 .sources button{background:none;border:0;color:var(--ash);text-decoration:underline;cursor:pointer;padding:0}
+
+.inquiry-portraits{gap:clamp(.65rem,2.4vw,1.2rem)}
+.inquiry-portraits h2{grid-column:1/-1;margin:0;font-size:clamp(1.2rem,3vw,1.7rem);line-height:1.25}
+.inquiry-portraits figure{min-width:0;background:var(--char2);border:1px solid #817770;padding:.55rem}
+.inquiry-portraits img{width:100%;height:clamp(115px,17vw,225px);aspect-ratio:auto;object-fit:contain;object-position:center;filter:none;background:#211e1b}
+.inquiry-portraits figcaption{font-size:.85rem;letter-spacing:0;line-height:1.4}
 </style>
 </head>
 <body>
@@ -152,7 +158,8 @@ h2{font-size:clamp(2.6rem,8vw,4.6rem);margin-bottom:1.1rem;color:var(--paper)}
     <figure class="mug"><img src="/storyhub/hh/burn-the-files/assets/helms.webp" alt="Portrait of CIA Director Richard Helms" loading="lazy"><figcaption class="mono">Richard Helms, Director of Central Intelligence, 1966 to 1973</figcaption></figure>
     <p>Helms later said the program was over, the papers could be misunderstood, and the outside researchers had been promised secrecy. Critics point to the timing. The trial of the Watergate burglars opened in Washington on January 8, 1973, and Congress was beginning to ask what the government had hidden. Both explanations can be partly true. Either way, when investigators arrived in 1975, the operational record was gone. Helms himself was later convicted for what he kept from Congress on a different subject. In 1977 he pleaded no contest to failing to testify fully to senators about CIA operations in Chile, and a federal judge fined him 2,000 dollars.</p>
   </div>
-  <div class="faces reveal">
+  <div class="faces inquiry-portraits" role="group" aria-labelledby="inquiry-heading">
+    <h2 id="inquiry-heading">Who investigated, and who testified?</h2>
     <figure><img src="/storyhub/hh/burn-the-files/assets/nrock.webp" alt="Vice President Nelson Rockefeller" loading="lazy"><figcaption class="mono">Nelson Rockefeller chaired the 1975 commission</figcaption></figure>
     <figure><img src="/storyhub/hh/burn-the-files/assets/church.webp" alt="Senator Frank Church" loading="lazy"><figcaption class="mono">Frank Church chaired the Senate committee</figcaption></figure>
     <figure><img src="/storyhub/hh/burn-the-files/assets/turner.webp" alt="Admiral Stansfield Turner" loading="lazy"><figcaption class="mono">Stansfield Turner testified in 1977</figcaption></figure>
