@@ -1,4 +1,15 @@
 {
+  "they-said-no-proof-focus-2026-12-17": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422 / Team Desk #572: focus attached record confirmations",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_AND_SCREEN_READER_ACCEPTANCE_PENDING",
+    "evidence": [
+      "When attaching a sample record hides the focused button, keyboard focus moves to its revealed confirmation. Automatic reduced-motion completion does not steal focus. One targeted substitution reverses exactly to baseline; narrative, artwork, answer identities and save runtime preserved."
+    ]
+  },
   "debt-notes-focus-2026-12-17": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
