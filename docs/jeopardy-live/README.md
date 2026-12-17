@@ -73,6 +73,14 @@ The boards with live play are Progressive Era V3, World War I, Hidden History Un
 
 A new V3 board needs `<script src="/hubs/jeopardy-live.js"></script>` after the Firebase config script and the same small changes in `firebase()`, `LIVE_URL`, `CLOUD_PAGE`, the remote link and `liveError()`.
 
+### Buzzboard, the any-subject board
+
+`public/hubs/buzzboard.html` is Buzzboard, The Lesson Press quiz show app for any subject (store page thelessonpress.com/buzzboard/, editor thelessonpress.com/buzzboard/editor/). It is built from the Christmas page by `node scripts/buzzboard/build.mjs`, with the sample board in `scripts/buzzboard/bank.mjs`, so never edit the HTML by hand: change the script or the bank and run it again. Rebuild it after any engine fix to the Christmas page.
+
+- It opens in the Studio look with a one round sample board, says Final Round instead of the show's name, and keeps its own browser storage (`lpbuzz.*`).
+- The store's editor sends a board in the address after `#board=` (deflated, base64url JSON). The page saves it as one of the teacher's boards and selects it. Nothing reaches a server.
+- On the store the free Christmas product also covers this page, so any Lesson Press account can play the sample board live. Live play and cloud boards on boards a teacher writes come with Buzzboard Live, a store product sold for a school year ($19.99, `termDays` 365 in the store catalog; the account server ends it and sends renewal emails), or with any paid review game.
+
 ## Editing questions
 
 Press **Edit** in the top bar, or **Edit questions** on the start screen. Every category, clue, answer, hint, teacher note, point value, Daily Double and Final Jeopardy clue can be changed, and edits save as you type. **Boards** holds copies, imports, exports and **Paste from a spreadsheet**, which builds a board from six columns: Round, Category, Clue, Answer, Explanation, Hint.
