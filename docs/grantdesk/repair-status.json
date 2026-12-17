@@ -1,4 +1,16 @@
 {
+  "debt-notes-focus-2026-12-17": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: return keyboard focus when closing Debt notes",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_AND_SCREEN_READER_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Closing Notes or pressing Escape returns keyboard focus to the Notes trigger. Escape with the drawer already closed leaves focus unchanged. Existing narrative, artwork, notes session storage, answer fields and shared save runtime are unchanged. Three targeted substitutions reverse to the original HTML. Baseline and candidate behavior, protected CI and hosted acceptance are recorded separately in the issue release receipt.",
+      "Baseline automated WCAG AA contrast failure in the merged Populist stream is repaired by increasing its faded opacity from .45 to .75, retaining the historical comparison and animation."
+    ]
+  },
   "margin-notes-keyboard-2026-12-17": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
