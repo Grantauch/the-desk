@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-mincemeat.html",
-      "bytes": 33138,
-      "sha256": "170803f1273d6630ce2a7466e6aefcbebac34329053ad56219f414ef34b76927"
+      "bytes": 33488,
+      "sha256": "75aeef98bf99899c236cc0948d2ba32e2544ed279fc74426ca446f5e3ba0d807"
     },
     {
       "path": "/storyhub/hh/mincemeat/assets/cover.webp",
@@ -48,6 +48,6 @@
       "height": 480
     }
   ],
-  "totalBytes": 424529,
+  "totalBytes": 424879,
   "sealedAt": "2026-12-17"
 }
