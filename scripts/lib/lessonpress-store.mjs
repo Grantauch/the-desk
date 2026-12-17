@@ -11,6 +11,8 @@ import { extname, resolve } from 'node:path';
 import { randomBytes } from 'node:crypto';
 import { exportLessonPress } from '../export-market-lessonpress.mjs';
 
+const BLANK_PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64');
+
 export async function storeStandIn(makeMarket) {
   const site = await exportLessonPress(resolve(await mkdtemp(resolve(tmpdir(), 'lp-trade-')), 'trade'));
   // ------------------------------------------------ fake store accounts --
@@ -87,7 +89,8 @@ export async function storeStandIn(makeMarket) {
         } catch {}
       }
     }
-    if (p === '/favicon.svg') { res.writeHead(200, { 'Content-Type': 'image/svg+xml' }); return res.end('<svg xmlns="http://www.w3.org/2000/svg"/>'); }
+    // The store's own icons are not part of the export, so answer them with a tiny blank image.
+    if (p === '/favicon.ico' || p.startsWith('/brand/')) { res.writeHead(200, { 'Content-Type': 'image/png' }); return res.end(BLANK_PNG); }
     res.writeHead(404); res.end('not found');
   });
   await new Promise((ok) => front.listen(0, '127.0.0.1', ok));
