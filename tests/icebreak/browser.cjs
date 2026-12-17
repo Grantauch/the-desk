@@ -55,22 +55,28 @@ const server=http.createServer((req,res)=>{res.setHeader('Content-Type','text/ht
    if(mobile)await touch.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});else await page.keyboard.up('w');
    const after=await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().players.find(p=>p.device==='kb1'));
    assert.ok(after.x>before.x+.2,'up moves world +x / screen north');
-   await page.keyboard.down('ArrowRight');await page.waitForTimeout(300);await page.keyboard.up('ArrowRight');
-   assert.ok((await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().players.find(p=>p.device==='kb2').z))>0);
-   // A live AI check can whistle for an injury before this pause check. Finish
-   // that stoppage, then prove Escape still pauses a playing period.
-   if(await page.evaluate(()=>['injury','goal'].includes(window.__ICEBREAK_TEST__.getState().phase))){
-    await page.locator('#playBtn').click();
-    await page.waitForFunction(()=>window.__ICEBREAK_TEST__.getState().phase==='playing');
-   }
-   await page.keyboard.press('Escape');
-   try{await page.waitForFunction(()=>window.__ICEBREAK_TEST__.getState().paused,{timeout:2000})}
-   catch(error){console.error('pause failed', await page.evaluate(()=>window.__ICEBREAK_TEST__.getState()));throw error}
-   await page.locator('#playBtn').click();
+   const beforeRight=await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().players.find(p=>p.device==='kb2').z);
+   await page.keyboard.down('ArrowRight');
+   try {
+    await page.waitForFunction(z=>window.__ICEBREAK_TEST__.getState().players.find(p=>p.device==='kb2').z>z+.15,beforeRight,{timeout:2000});
+   } finally { await page.keyboard.up('ArrowRight'); }
    await page.screenshot({path:path.join(out,`${renderer}-${viewport.width}-live.png`)});
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    // Deterministic controlled scene: scenario hook is present only in this test URL.
    await page.goto(url+'/fixture');await page.locator('#playBtn').click();
+   // Keep the real Escape key, but isolate it from an AI injury or goal
+   // between inspecting the phase and delivering the key. Fixture only.
+   await page.evaluate(()=>{
+    const f=window.fixture;
+    f.clear();
+    Object.assign(f.puck,{x:0,z:0,vx:0,vz:0});
+   });
+   assert.equal(await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().phase),'playing');
+   await page.keyboard.press('Escape');
+   await page.waitForFunction(()=>window.__ICEBREAK_TEST__.getState().paused,undefined,{timeout:2000});
+   await page.locator('#playBtn').click();
+   assert.equal(await page.evaluate(()=>window.__ICEBREAK_TEST__.getState().paused),false,'Resume clears keyboard pause');
+
    await page.evaluate(()=>{const f=window.fixture;f.clear();const p=f.players[0];p.x=0;p.z=0;p.facing=0;p.stun=999;f.give(p);f.setPaused(true);f.possessionHUD()});
    await page.waitForTimeout(1400);
    assert.ok(await page.locator('.player-marker.carrier').isVisible());assert.match(await page.locator('#possessionReadout').innerText(),/Glaciers center has puck/);
