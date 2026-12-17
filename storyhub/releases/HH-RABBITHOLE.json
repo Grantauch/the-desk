@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-down-the-rabbit-hole.html",
-      "bytes": 68572,
-      "sha256": "74e153ea75ffb8199f483fba4e1131f54a3cc8072c3b61a0bd4e579d5c2180ca"
+      "bytes": 69011,
+      "sha256": "d3dc9258eedaa708dc0eaeee6f593c3a09c352477b28e6745e3987b3cb47085a"
     },
     {
       "path": "/storyhub/hh/rabbit-hole/assets/rh2-rabbit-light.webp",
@@ -136,6 +136,6 @@
       "sha256": "3bdfa6e2370b9c05af14553d5de4e7554009323346dbc38d9b2204093ab116bd"
     }
   ],
-  "totalBytes": 5580744,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 5581183,
+  "sealedAt": "2026-12-17"
 }

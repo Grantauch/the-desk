@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-who-pays-for-friday-night.html",
-      "bytes": 82901,
-      "sha256": "77cf7494840042316fe00e510935c929c6e76b2bddb856bec0d21509cf8e4b6c"
+      "bytes": 83374,
+      "sha256": "4d54d2bf3023f2700693b5f7cf4e95a3ab738e8edfd87dd0d587059e4a80d016"
     },
     {
       "path": "/storyhub/bts/friday-night/assets/astrodome.webp",
@@ -86,6 +86,6 @@
       "height": 950
     }
   ],
-  "totalBytes": 1546795,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 1547268,
+  "sealedAt": "2026-12-17"
 }

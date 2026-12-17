@@ -143,6 +143,7 @@ const prev=n>1 ? n-1 : null;
     ))}
   </div>
   <StoryQuestions assignment={'the-long-fuse-part-'+n} title={'The Long Fuse, Part '+n} questions={partQuestions[n]} />
+  <p class="desk-standard" style="box-sizing:border-box;width:fit-content;max-width:min(68ch,calc(100% - 2rem));margin:2rem auto 1rem;padding:.55rem .9rem;border:1px solid rgba(0,0,0,.25);border-radius:6px;background:#fbf8f0;color:#1d1b18;font:400 .85rem/1.45 system-ui,-apple-system,Segoe UI,sans-serif;text-align:center">Learning standard: Michigan USHG 6.2.2: World War I</p>
   <aside class="fuse-next" aria-label="The Long Fuse series navigation"><div class="sh-width"><p class="fuse-label">Three-part documentary · The Long Fuse</p><h2>{next? 'Continue to Part '+next+'.':'You have finished all three parts.'}</h2><div class="fuse-next-links">{prev&&<a href={'/storyhubs/the-long-fuse/part-'+prev+'/'}>← Part {prev}: {parts[prev].title}</a>}{next&&<a class="fuse-next-primary" href={'/storyhubs/the-long-fuse/part-'+next+'/'}>Part {next}: {parts[next].title} →</a>}{!next&&<a class="fuse-next-primary" href="/storyhubs/the-long-fuse/">Return to all three parts →</a>}</div></div></aside>
   <LongFuseClassroomTheater {story} part={n as 1|2|3} />
 </StoryShell>

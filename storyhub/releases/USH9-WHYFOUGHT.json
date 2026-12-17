@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/ush9-bytesize-why-they-fought.html",
-      "bytes": 47101,
-      "sha256": "dc23c5da78d59fda92fda7e8eb9e395eba0a206167fa368cee48c527f6a9f53e"
+      "bytes": 47478,
+      "sha256": "9c0bd5768c26e17f3d63ad975e763c5d45cd9b406669613b3ace71e20286f93f"
     },
     {
       "path": "/storyhub/ush9/why-they-fought/assets/sarajevo-1914.webp",
@@ -102,6 +102,6 @@
       "height": 1393
     }
   ],
-  "totalBytes": 1239497,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 1239874,
+  "sealedAt": "2026-12-17"
 }

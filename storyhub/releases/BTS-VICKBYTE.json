@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-bytesize-who-let-him-back.html",
-      "bytes": 49708,
-      "sha256": "1eafe34224cdf982eb10de227eda7c027e2059fa8a739b23ad51575528a38b47"
+      "bytes": 50147,
+      "sha256": "c09b1567dd6363a31b499d46adbabdf1d45d48f5766b61205330ed83e09cfd85"
     },
     {
       "path": "/storyhub/bts/23-months/assets/eagles-2010.webp",
@@ -22,6 +22,6 @@
       "height": 766
     }
   ],
-  "totalBytes": 144352,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 144791,
+  "sealedAt": "2026-12-17"
 }

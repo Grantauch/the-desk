@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-acoustic-kitty.html",
-      "bytes": 28123,
-      "sha256": "9ea8b1d981496774c285777f8a18523c67e41a642e195e98870cacde724fbea1"
+      "bytes": 28596,
+      "sha256": "8c7102ff52944aa020f25c06ca9e64e06f4b4251cc5aa198ff0c1e16dc7aff98"
     },
     {
       "path": "/storyhub/hh/acoustic-kitty/assets/cover.webp",
@@ -48,6 +48,6 @@
       "height": 1354
     }
   ],
-  "totalBytes": 643550,
-  "sealedAt": "2026-12-11"
+  "totalBytes": 644023,
+  "sealedAt": "2026-12-17"
 }
