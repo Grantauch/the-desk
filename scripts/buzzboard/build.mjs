@@ -29,7 +29,7 @@ swap('content="A free holiday history review game: the 1914 Christmas truce, Was
   'content="Buzzboard is a quiz show review game for any subject. Write your own board, play it on the projector and let students buzz in from their Chromebooks."');
 swap('<meta property="og:title" content="Christmas History Jeopardy | the desk">', '<meta property="og:title" content="Buzzboard | The Lesson Press">');
 swap('<meta property="og:description" content="Sixty clues of holiday history, ready to play on the projector.">', '<meta property="og:description" content="A quiz show review game for any subject, with live Chromebook buzzers.">');
-swap('https://grant-desk.com/hubs/jeopardy-christmas.html', 'https://thelessonpress.com/hubs/buzzboard.html', 2);
+swap('https://grant-desk.com/hubs/jeopardy-christmas.html', 'https://grant-desk.com/hubs/buzzboard.html', 2);
 swap('<meta property="og:image:alt" content="Christmas History Jeopardy">', '<meta property="og:image:alt" content="Buzzboard">');
 swap('<meta property="og:site_name" content="GrantDesk">', '<meta property="og:site_name" content="The Lesson Press">');
 
