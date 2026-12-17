@@ -282,6 +282,11 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
 .e-case .docket { box-shadow: 10px 10px 0 rgba(27,26,23,0.18); background-image: repeating-linear-gradient(180deg, transparent 0 31px, rgba(163,34,31,0.08) 31px 32px); }
 @media (prefers-reduced-motion: reduce) { .hero::after { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+.return-photo{margin:0;padding:.75rem;border:1px solid currentColor;min-width:0}
+.return-photo .return-photo-label{margin:0 0 .65rem;font-size:.86rem;line-height:1.35;font-weight:700}
+.return-photo img{display:block;width:auto!important;max-width:100%;height:auto!important;max-height:440px;aspect-ratio:auto!important;object-fit:contain!important;margin:0 auto}
+.return-photo figcaption{font-size:.88rem;line-height:1.45;margin-top:.65rem}
 </style>
 </head>
 <body>
@@ -495,7 +500,8 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
           <div class="video" data-yt="5JDM4aTdPiY" data-title="Michael Vick on 60 Minutes, August 2009, CBS"></div>
           <div class="vmeta"><span>Vick's first interview after prison, 60 Minutes, August 16, 2009 · 15:00</span><a href="https://www.youtube.com/watch?v=5JDM4aTdPiY" target="_blank" rel="noopener">Open on YouTube</a></div>
         </div>
-        <figure>
+        <figure class="return-photo">
+          <p class="return-photo-label">September 2009 · Back at the stadium</p>
           <img src="/storyhub/bts/23-months/assets/eagles-2009-interview.webp" alt="Michael Vick at a microphone in a locker room interview after an Eagles preseason game" width="900" height="1500" loading="lazy" style="width:100%;height:auto;aspect-ratio:900/1500;max-height:440px;object-fit:cover;object-position:center 30%;border-radius:4px">
           <figcaption>Vick after his first Eagles preseason game, September 3, 2009. Photo: CC BY-SA 2.0, via Wikimedia Commons.</figcaption>
         </figure>
