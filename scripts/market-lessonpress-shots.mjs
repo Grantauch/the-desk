@@ -80,7 +80,7 @@ const browser = await chromium.launch({ headless: true });
 const shots = [];
 const shoot = async (page, name) => { const path = `${out}/${name}.png`; await page.screenshot({ path }); shots.push([name, path]); };
 try {
-  const tctx = await browser.newContext({ viewport: { width: 1600, height: 900 } });
+  const tctx = await browser.newContext({ viewport: { width: 1600, height: 900 }, timezoneId: 'America/Detroit' });
   await tctx.addInitScript((t) => localStorage.setItem('openingBell.teacher', t), teacher);
   const tp = await tctx.newPage();
   await tp.goto(`${origin}/trade/teacher/#/class/${cls.id}`);
@@ -92,7 +92,7 @@ try {
   await tp.waitForTimeout(800);
   await shoot(tp, 'projector');
 
-  const sctx = await browser.newContext({ viewport: { width: 1600, height: 900 } });
+  const sctx = await browser.newContext({ viewport: { width: 1600, height: 900 }, timezoneId: 'America/Detroit' });
   const sp = await sctx.newPage();
   await sp.goto(`${origin}/trade/?code=${cls.code}`);
   await sp.getByLabel('Your PIN').fill(roster[0][1]);
