@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-sea-spray.html",
-      "bytes": 29074,
-      "sha256": "06244be36c62618bc1d1ed01c5af3256cc3603fcae5730a30c7de5f7d5b0c933"
+      "bytes": 31186,
+      "sha256": "20ebba6738afc6258522f01aed55bbb2b13871c0a44e0cf4eefaf120b0ecc23f"
     },
     {
       "path": "/storyhub/hh/sea-spray/assets/cover.webp",
@@ -40,6 +40,6 @@
       "assetId": "A04"
     }
   ],
-  "totalBytes": 296494,
+  "totalBytes": 298606,
   "sealedAt": "2026-12-17"
 }

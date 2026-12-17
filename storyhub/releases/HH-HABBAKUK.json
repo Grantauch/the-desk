@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-habbakuk.html",
-      "bytes": 29465,
-      "sha256": "85abf64d8729b274dddaf39f75eee1f8951e58c557eba1a74e3a985d84c729c1"
+      "bytes": 31565,
+      "sha256": "c0722112d36abbccfd4bfebbedde8e49678ff4eceab413d0166bdba676d16294"
     },
     {
       "path": "/storyhub/hh/habbakuk/assets/cover.webp",
@@ -40,6 +40,6 @@
       "sha256": "449a59e851e6322287f8e2706a0375e3b778e00cebf478f3147851c45b96f823"
     }
   ],
-  "totalBytes": 446818,
+  "totalBytes": 448918,
   "sealedAt": "2026-12-17"
 }

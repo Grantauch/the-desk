@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-the-thing.html",
-      "bytes": 29621,
-      "sha256": "f5e3a1031689dd4751ff1dd2d20d3edaf5ac2fde24e09cf4580dbfcd4db28a59"
+      "bytes": 31610,
+      "sha256": "3c348def8ea0ab16391a2eab35edf578bef9408c53da655712d08f4b06c5abc7"
     },
     {
       "path": "/storyhub/hh/the-thing/assets/cover.webp",
@@ -48,6 +48,6 @@
       "height": 322
     }
   ],
-  "totalBytes": 328899,
+  "totalBytes": 330888,
   "sealedAt": "2026-12-17"
 }
