@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-bytesize-zero-points.html",
-      "bytes": 30942,
-      "sha256": "ba32623e32cae57a011c460646c836b39f054df5fded86c6f626dd19bc96b170"
+      "bytes": 31437,
+      "sha256": "7a6f250b3af5cc1f2b7ddd499c4be3539f02f63a88f0b4e958d3687146ad1809"
     },
     {
       "path": "/storyhub/bts/zero-points/assets/youth-olympics-2018.webp",
@@ -30,6 +30,6 @@
       "height": 1046
     }
   ],
-  "totalBytes": 369172,
+  "totalBytes": 369667,
   "sealedAt": "2026-12-17"
 }
