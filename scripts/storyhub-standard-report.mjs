@@ -12,7 +12,7 @@
 // The six requirements:
 //   1. length      about one 55 minute period: 40 to 70 minutes by the storyhub-class-periods.ts formula
 //                  (visible words / 150 + 4 per written answer + 10). Aim for 45 to 65.
-//   2. standalone  not a "part one" / "part two" of a set
+//   2. standalone  not a "part one" / "part two" of a set, by catalog title and page title
 //   3. canvas      HTML-in-Canvas (living-canvas.js, data-living, or its own layoutsubtree code)
 //   4. standard    a learning standard named on the page: a Michigan USHG code
 //                  (F1.1 to 9.3.1) or a Common Core RH.9-10 code
@@ -77,7 +77,9 @@ for (const hub of storyHubs) {
   r.minutes = jsBuilt ? null : Math.round(w / 150 + 4 * answers + 10);
 
   r.length = jsBuilt ? null : r.minutes >= 40 && r.minutes <= 70;
-  r.standalone = !PART.test(hub.title) && !/-part-(two|three)$/.test(hub.slug) && !storyHubs.some((h) => h.slug === `${hub.slug}-part-two`);
+  // Split sets keep their old -part-two URLs so saved work survives, so judge by the names a student sees.
+  const pageTitle = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
+  r.standalone = !PART.test(hub.title) && !PART.test(pageTitle);
   r.canvas = /living-canvas\.js/.test(html) && /data-living=|LivingCanvas\./.test(all) || /layoutsubtree|drawElementImage/.test(all);
   r.standard = STANDARD.test(html) || STANDARD.test(hub.status || '');
   r.turnIn = /\/hubs\/desk-save\.js/.test(html) && answers >= 5;
