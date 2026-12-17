@@ -285,6 +285,36 @@
     return Boolean(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
   }
 
+  // The lesson's name for the sign in cards. A heading often breaks its lines with <br> or block spans and no
+  // space, so textContent alone gives "The Riseof the Mafia". A screen reader only "Part Two" can also sit in
+  // the middle of the heading, so it is moved to the end of the name.
+  function lessonName() {
+    var heading = document.querySelector('h1');
+    var name = '', part = '', sub = '';
+    function read(node) {
+      var text = '';
+      Array.prototype.forEach.call(node.childNodes, function (child) {
+        if (child.nodeType === 3) { text += child.nodeValue; return; }
+        if (child.nodeType !== 1) return;
+        if (child.tagName === 'BR') { text += ' '; return; }
+        if (/(^|\s)(pt-sr|sr|sr-only)(\s|$)/.test(child.className) && /^[\s:,]*part\b/i.test(child.textContent)) {
+          part = clean(child.textContent).replace(/^[:,]\s*/, '');
+          return;
+        }
+        if (child.className === 'sub') { sub = clean(read(child)); return; }
+        var inline = getComputedStyle(child).display.indexOf('inline') === 0;
+        text += inline ? read(child) : ' ' + read(child) + ' ';
+      });
+      return text;
+    }
+    if (heading) {
+      name = clean(read(heading)).replace(/\s+([.,?!:;])/g, '$1');
+      if (part) name = name.replace(/\.$/, '') + (/[?!]$/.test(name) ? ' ' : ', ') + part;
+      var full = name.replace(/\.$/, '') + ': ' + sub;
+      if (sub && full.length <= 120) name = full;
+    }
+    return (name || clean(document.title || '')).slice(0, 120);
+  }
   function clean(text) {
     return String(text || '').replace(/\s+/g, ' ').trim();
   }
@@ -1360,7 +1390,7 @@
     var gate = make('div', { class: 'gate' });
     gate.hidden = true;
     var gateCard = make('section', { class: 'panel', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'ds-gate-title' });
-    var pageName = clean((document.querySelector('h1') || {}).textContent || document.title || '').slice(0, 120);
+    var pageName = lessonName();
     if (pageName) gateCard.appendChild(make('p', { class: 'kicker' }, pageName));
     var gateStatus = make('p', { class: 'status', role: 'status', 'aria-live': 'polite' });
 
@@ -2249,7 +2279,7 @@
     root.appendChild(make('style', {}, CSS));
     var wrap = make('div', { class: 'gate' });
     var card = make('section', { class: 'panel', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'ds-veil-title' });
-    var name = clean((document.querySelector('h1') || {}).textContent || document.title || '').slice(0, 120);
+    var name = lessonName();
     if (name) card.appendChild(make('p', { class: 'kicker' }, name));
     var v = { host: h, pin: '', inerted: [] };
     var status = make('p', { class: 'status', role: 'status', 'aria-live': 'polite' });
