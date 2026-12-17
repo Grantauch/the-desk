@@ -343,7 +343,7 @@
   refreshHallPassStatus();
   function exportText(){
     const account=window.__deskSave && typeof window.__deskSave.account==='function' ? window.__deskSave.account() : null;const name=account&&account.firstName||'';const claim=$('studentClaim').value.trim();
-    const contents=['THE REDEEM TEAM — STORYHUB EXIT TICKET',`NAME: ${name||'(not entered)'}`,'','QUESTION: Which factor mattered most in the Redeem Team’s success? Use two facts and address a counterargument.','',claim||'(No response entered.)','','SOURCE: The Lesson Press | The Redeem Team | Beijing 2008'].join('\r\n');
+    const contents=['THE REDEEM TEAM — STORYHUB EXIT TICKET',`NAME: ${name||'(not entered)'}`,'','QUESTION: Which factor mattered most in the Redeem Team’s success? Use two facts and address a counterargument.','',claim||'(No response entered.)','','SHORT ANSWERS',...Array.from(document.querySelectorAll('textarea[data-evidence-note]')).flatMap((t,i)=>[`${i+1}. ${t.dataset.evidenceNote}`,t.value.trim()||'(No response entered.)','']),'SOURCE: The Lesson Press | The Redeem Team | Beijing 2008'].join('\r\n');
     const file=new Blob([contents],{type:'text/plain;charset=utf-8'}), url=URL.createObjectURL(file);
     const a=document.createElement('a');a.href=url;a.download='redeem-team-verdict.txt';document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),2000);
