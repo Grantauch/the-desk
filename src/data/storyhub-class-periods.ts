@@ -37,8 +37,8 @@ export const classPeriods: Record<string, number> = {
   'ush9-rust-and-chrome-part-two': 1, // about 40 min, 2,166 words, 4 answers; its own lesson
   'ush9-lone-superpower': 1, // about 52 min on its own page
   'ush9-lone-superpower-part-two': 1, // about 48 min, 3,369 words, 4 answers; its own lesson
-  'ush9-everything-after': 2, // the set: Part One here about 55 min (3,718 words, 5 answers) plus Part Two
-  'ush9-everything-after-part-two': 1, // about 56 min, 3,873 words, 5 answers; sold inside ush9-everything-after
+  'ush9-everything-after': 1, // about 55 min (3,718 words, 5 answers) on its own page
+  'ush9-everything-after-part-two': 1, // about 56 min, 3,873 words, 5 answers; its own lesson
   'ush9-choosing-sides': 1, // about 53 min on its own page
   'ush9-choosing-sides-part-two': 1, // about 53 min, 3,389 words, 5 answers; its own lesson
   'ush9-old-enough': 1, // about 54 min on its own page
@@ -68,9 +68,9 @@ export const classPeriods: Record<string, number> = {
   'ush9-1938-the-storm-gathers': 2, // about 104 min, 2,995 words, 19 answers
   'ush9-the-piece-of-paper': 1, // about 33 min, 756 words, 5 answers
   'ush9-wwii-1944-great-crusade': 2, // about 77 min, 3,778 words, 11 answers
-  'curriculum-when-america-broke': 3, // the set of three pages: Part One here about 54 min (1,178 words, 9 answers)
-  'curriculum-when-america-broke-part-two': 1, // about 49 min, 997 words, 8 answers; sold inside curriculum-when-america-broke
-  'curriculum-when-america-broke-part-three': 1, // about 45 min, 980 words, 7 answers; sold inside curriculum-when-america-broke
+  'curriculum-when-america-broke': 1, // about 54 min (1,178 words, 9 answers) on its own page
+  'curriculum-when-america-broke-part-two': 1, // about 49 min, 997 words, 8 answers; its own lesson
+  'curriculum-when-america-broke-part-three': 1, // about 45 min, 980 words, 7 answers; its own lesson
   'curriculum-america-on-the-brink': 1, // about 62 min, 2,767 words, 9 answers
   'curriculum-alphabet-soup': 1, // text drawn by script, set by hand
   'curriculum-great-depression-chronicle': 2, // text drawn by script, set by hand
@@ -132,8 +132,8 @@ export const classPeriods: Record<string, number> = {
   'hh-too-successful': 1, // about 46 min, 2,711 words, 5 answers
   'hh-sheer-poppycock': 1, // about 49 min, 3,117 words, 5 answers
   'hh-dont-worry-about-it': 1, // about 46 min, 2,763 words, 5 answers
-  'hh-fermi-paradox': 2, // the set: Part One here about 40 min (1,540 words, 3 answers, one video) plus Part Two
-  'hh-fermi-paradox-part-two': 1, // about 40 min, 1,773 words, 3 answers, one video; sold inside hh-fermi-paradox
+  'hh-fermi-paradox': 1, // about 40 min (1,540 words, 3 answers, one video) on its own page
+  'hh-fermi-paradox-part-two': 1, // about 40 min, 1,773 words, 3 answers, one video; its own lesson
   'ush9-indianapolis': 1, // about 49 min, 3,172 words, 5 answers
   'hh-the-ship-nobody-missed': 1, // about 49 min, 2,509 words, 6 answers
   'hh-nothing-but-black-sea': 1, // about 51 min, 2,908 words, 6 answers
