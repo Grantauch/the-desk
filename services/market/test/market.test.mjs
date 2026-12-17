@@ -400,7 +400,12 @@ test('login guessing slows down after repeated wrong PINs', async () => {
   try {
     const { cls } = await teacherWithClass(m);
     let last;
-    for (let i = 0; i < 16; i++) last = await login(m, cls.code, String(100000 + i));
+    for (let i = 0; i < 40; i++) last = await login(m, cls.code, String(100000 + i));
+    assert.equal(last.status, 401);
+    last = await login(m, cls.code, '199999');
+    assert.equal(last.status, 429);
+    // Guessing class codes is limited on its own.
+    for (let i = 0; i < 31; i++) last = await login(m, `ZZZ${String.fromCharCode(65 + (i % 26))}${String.fromCharCode(65 + Math.floor(i / 26))}`, '123456');
     assert.equal(last.status, 429);
   } finally {
     await m.close();

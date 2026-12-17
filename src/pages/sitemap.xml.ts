@@ -26,6 +26,7 @@ const paths = [
   '/learning-hubs/',
   ...learningHubs.map((hub) => `/learn/${hub.courseSlug}/${hub.slug}/`),
   '/simulations/',
+  '/market/',
   '/games/',
   '/hubs/blitzkrieg/',
   '/hubs/ww2-turning-points/',

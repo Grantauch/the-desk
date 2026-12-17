@@ -76,8 +76,11 @@ export function createMarket({
   const book = priceBook(prov, { now: () => now().getTime() });
   const viewed = new Map();
   const extraKnown = new Map(JSON.parse(db.kvGet('extraKnown') || '[]'));
-  const studentFails = limiter(15, 10 * 60_000);
-  const classFails = limiter(60, 10 * 60_000);
+  // A whole school reaches us from one address, so wrong PINs count per class from
+  // each address. One class mistyping cannot lock out another class or the school.
+  const studentFails = limiter(40, 10 * 60_000);
+  const codeFails = limiter(30, 10 * 60_000);
+  const classFails = limiter(100, 10 * 60_000);
   const teacherFails = limiter(10, 15 * 60_000);
   const orderRate = limiter(30, 60_000);
   const signupRate = limiter(5, 3600_000);
@@ -326,11 +329,12 @@ export function createMarket({
   route('POST', '/student/login', ({ body, ip }) => {
     const code = String(body.code || '').trim().toUpperCase().replace(/[^A-Z]/g, '');
     const pin = String(body.pin || '').trim().replace(/\D/g, '');
-    if (studentFails.blocked(ip) || classFails.blocked(code)) throw new HttpError(429, 'Too many tries. Wait a few minutes, then try again.', 'SLOW_DOWN');
+    const who = `${ip}|${code}`;
+    if (codeFails.blocked(ip) || studentFails.blocked(who) || classFails.blocked(code)) throw new HttpError(429, 'Too many tries. Wait a few minutes, then try again.', 'SLOW_DOWN');
     const c = db.get('SELECT * FROM classes WHERE code = ?', code);
     const st = c && pin ? db.get('SELECT id FROM students WHERE class_id = ? AND pin = ?', c.id, pin) : null;
-    if (!c) { studentFails.hit(ip); throw new HttpError(404, 'That class code was not found. Check the code on the board.', 'NO_CLASS'); }
-    if (!st) { studentFails.hit(ip); classFails.hit(code); throw new HttpError(401, 'That PIN does not match anyone in this class.', 'BAD_PIN'); }
+    if (!c) { codeFails.hit(ip); throw new HttpError(404, 'That class code was not found. Check the code on the board.', 'NO_CLASS'); }
+    if (!st) { studentFails.hit(who); classFails.hit(code); throw new HttpError(401, 'That PIN does not match anyone in this class.', 'BAD_PIN'); }
     db.run('UPDATE students SET last_active = ? WHERE id = ?', now().getTime(), st.id);
     const student = loadStudent(db, st.id);
     return { token: issue('student', st.id), ...me(student) };
