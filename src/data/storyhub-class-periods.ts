@@ -90,31 +90,31 @@ export const classPeriods: Record<string, number> = {
   'bts-the-route-tree': 2, // parts A and B together, about 84 min
   'bts-route-tree-a': 1, // about 43 min, 3,417 words, 3 answers
   'bts-route-tree-b': 1, // about 41 min, 3,210 words, 3 answers
-  'ush9-bytesize-why-they-fought': 0.5, // about 29 min, 798 words, 4 answers
-  'bts-bytesize-number-81': 0.5, // about 32 min, 1,161 words, 4 answers
+  'ush9-bytesize-why-they-fought': 1, // about 40 min, 917 words, 6 answers (Dec 17 2026: grown to a full period)
+  'bts-bytesize-number-81': 1, // about 42 min, 1,261 words, 6 answers (Dec 17 2026: grown to a full period)
   'hh-they-couldnt-stop': 1, // about 37 min, 1,914 words, 4 answers
   'bts-23-months': 1, // about 43 min, 2,208 words, 5 answers
   'bts-bytesize-who-let-him-back': 0.5, // about 38 min, 1,541 words, 5 answers
   'hh-down-the-rabbit-hole': 1, // about 38 min, 2,696 words, 3 answers
-  'hh-bytesize-habbakuk': 0.5, // about 28 min, 1,172 words, 3 answers
-  'hh-bytesize-philadelphia-experiment': 0.5, // about 28 min, 1,169 words, 3 answers
+  'hh-bytesize-habbakuk': 1, // about 44 min, 1,444 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-bytesize-philadelphia-experiment': 1, // about 44 min, 1,446 words, 6 answers (Dec 17 2026: grown to a full period)
   'hh-bytesize-project-pigeon': 0.5, // about 29 min, 1,385 words, 3 answers
   'hh-bytesize-iceworm': 0.5, // about 30 min, 1,519 words, 3 answers
   'hh-bytesize-acoustic-kitty': 0.5, // about 29 min, 1,349 words, 3 answers
-  'hh-bytesize-bat-bombs': 0.5, // about 29 min, 1,332 words, 3 answers
-  'hh-bytesize-stargate': 0.5, // about 29 min, 1,282 words, 3 answers
+  'hh-bytesize-bat-bombs': 1, // about 45 min, 1,604 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-bytesize-stargate': 1, // about 44 min, 1,558 words, 6 answers (Dec 17 2026: grown to a full period)
   'hh-bytesize-ghost-army': 0.5, // about 29 min, 1,372 words, 3 answers
-  'hh-bytesize-mincemeat': 0.5, // about 29 min, 1,313 words, 3 answers
-  'hh-bytesize-the-thing': 0.5, // about 28 min, 1,257 words, 3 answers
-  'hh-bytesize-sea-spray': 0.5, // about 28 min, 1,214 words, 3 answers
-  'hh-bytesize-moon-hoax': 0.5, // about 29 min, 1,286 words, 3 answers
+  'hh-bytesize-mincemeat': 1, // about 45 min, 1,584 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-bytesize-the-thing': 1, // about 44 min, 1,528 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-bytesize-sea-spray': 1, // about 44 min, 1,472 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-bytesize-moon-hoax': 1, // about 44 min, 1,563 words, 6 answers (Dec 17 2026: grown to a full period)
   'hh-bytesize-glomar': 1, // about 45 min, 1,968 words, 6 answers
   'ush9-bytesize-the-line-that-wouldnt-move': 0.5, // about 31 min, 1,687 words, 3 answers
   'ush9-bytesize-thirty-seven-days': 1, // about 41 min, 3,180 words, 3 answers
   'ush9-bytesize-marne': 0.5, // about 40 min, 2,325 words, 4 answers
-  'bts-bytesize-zero-points': 0.5, // about 36 min, 1,185 words, 5 answers
-  'bts-bytesize-the-girlfriend': 0.5, // about 36 min, 1,251 words, 5 answers
-  'bts-bytesize-weights-in-the-fish': 0.5, // about 35 min, 1,053 words, 5 answers
+  'bts-bytesize-zero-points': 1, // about 42 min, 1,256 words, 6 answers (Dec 17 2026: grown to a full period)
+  'bts-bytesize-the-girlfriend': 1, // about 43 min, 1,319 words, 6 answers (Dec 17 2026: grown to a full period)
+  'bts-bytesize-weights-in-the-fish': 1, // about 42 min, 1,132 words, 6 answers (Dec 17 2026: grown to a full period)
   'hh-bytesize-nuremberg': 0.5, // about 38 min, 1,556 words, 5 answers
   'bts-golf-special-edition': 4, // about 244 min, 12,606 words, 38 answers
   'bts-americas-most-hated': 2, // about 122 min, 5,055 words, 20 answers
@@ -161,14 +161,14 @@ export const classPeriods: Record<string, number> = {
   'ush9-l018-the-debt-didnt-move': 1, // about 53 min, 3,176 words, 6 answers
   'hh-l03-week-roswell-became-roswell': 1, // about 24 min, 2,345 words, loads in parts
   'ush9-the-other-half': 1, // about 35 min, 1,592 words, 4 answers
-  'ush9-the-paper-trail': 1, // about 32 min, 1,221 words, 4 answers
-  'ush9-the-jungle': 1, // about 33 min, 1,304 words, 4 answers
-  'hh-follow-the-money': 1, // about 32 min, 1,181 words, 4 answers
-  'hh-room-1018a': 1, // about 31 min, 1,080 words, 4 answers
-  'hh-burn-the-files': 1, // about 31 min, 1,023 words, 4 answers
-  'bts-the-scouting-report': 1, // about 31 min, 1,108 words, 4 answers
-  'bts-the-bargain': 1, // about 29 min, 788 words, 4 answers
-  'bts-who-lost-when-robinson-won': 1, // about 30 min, 952 words, 4 answers
+  'ush9-the-paper-trail': 1, // about 44 min, 1,452 words, 6 answers (Dec 17 2026: grown to a full period)
+  'ush9-the-jungle': 1, // about 44 min, 1,529 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-follow-the-money': 1, // about 43 min, 1,424 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-room-1018a': 1, // about 43 min, 1,308 words, 6 answers (Dec 17 2026: grown to a full period)
+  'hh-burn-the-files': 1, // about 42 min, 1,259 words, 6 answers (Dec 17 2026: grown to a full period)
+  'bts-the-scouting-report': 1, // about 43 min, 1,332 words, 6 answers (Dec 17 2026: grown to a full period)
+  'bts-the-bargain': 1, // about 41 min, 1,010 words, 6 answers (Dec 17 2026: grown to a full period)
+  'bts-who-lost-when-robinson-won': 1, // about 42 min, 1,184 words, 6 answers (Dec 17 2026: grown to a full period)
   'ush9-wwii-1940': 2, // about 72 min, 1,768 words, 13 answers
   'bts-final-review': 2, // about 70 min, 4,600 words, 9 answers, 10 practice questions
   'bts-final-exam': 1, // about 50 min, 1,500 words, 11 answers with about 565 words of writing
