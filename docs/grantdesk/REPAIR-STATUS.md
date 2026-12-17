@@ -965,3 +965,8 @@ Issue #422 / Team Desk #555: the click-only notes header is now a native disclos
 Issue #422: closing the notes drawer with its Close button or Escape restores focus to the Notes trigger. Escape while the drawer is closed leaves focus unchanged. Two targeted script replacements reverse exactly to the original HTML; narrative, artwork, notes session storage, all answer fields and shared account saving are preserved. Focused responsive tests precede protected CI and separate hosted acceptance. Physical classroom and screen-reader acceptance remain pending.
 
 The same responsive baseline audit reproduced a WCAG AA text-contrast failure in the merged Populist stream. Its opacity increases from .45 to .75, retaining the fade, dimensions, animation and historical comparison.
+
+
+## December 17 They Said No record confirmation focus
+
+Issue #422 / Team Desk #572, owner Codex: attaching a sample record hides its button and now moves keyboard focus to the revealed confirmation when that button held focus. Automatic completion leaves unrelated focus alone. One targeted substitution reverses exactly to baseline; historical narrative, artwork, answer identities and shared save runtime are preserved. Baseline/candidate browser QA, protected CI and hosted acceptance are recorded separately in the release receipt. Physical classroom and screen-reader acceptance remain pending.
