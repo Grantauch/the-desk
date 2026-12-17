@@ -93,9 +93,11 @@ try {
   await shoot(tp, 'projector');
 
   const sctx = await browser.newContext({ viewport: { width: 1600, height: 900 } });
-  await sctx.addInitScript((t) => { sessionStorage.setItem('openingBell.student', t); sessionStorage.setItem('openingBell.confirmed', '1'); }, studentTokens['Maya Brooks']);
   const sp = await sctx.newPage();
-  await sp.goto(`${origin}/trade/`);
+  await sp.goto(`${origin}/trade/?code=${cls.code}`);
+  await sp.getByLabel('Your PIN').fill(roster[0][1]);
+  await sp.getByRole('button', { name: 'Sign in' }).click();
+  await sp.getByRole('button', { name: 'Yes, that is me' }).click();
   await sp.getByRole('tab', { name: 'My desk' }).waitFor();
   await sp.locator('.sym', { hasText: /^NVDA$/ }).first().waitFor();
   await sp.waitForTimeout(800);
