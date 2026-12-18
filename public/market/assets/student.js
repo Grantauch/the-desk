@@ -169,7 +169,11 @@ function refreshBar() {
   const strip = $('#strip');
   if (strip && state.universe) {
     const picks = state.universe.filter((u) => u.price != null && ['SPY', 'QQQ', 'DIA', 'BTC-USD', 'AAPL', 'NVDA', 'F', 'GM', 'TSLA', 'MSFT', 'AMZN', 'NKE', 'KO'].includes(u.symbol));
-    strip.replaceChildren(...picks.map((u) => h('span', {}, h('b', { class: 'amber' }, u.symbol), ' ', price(u.price), ' ', h('span', { class: tone(u.changePct) }, pct(u.changePct)))));
+    const item = (u) => h('span', {}, h('b', { class: 'amber' }, u.symbol), price(u.price), h('span', { class: tone(u.changePct) }, pct(u.changePct)));
+    // Two copies side by side let the tape loop without a jump. A refresh swaps the numbers in place so the tape keeps moving.
+    const tape = strip.querySelector('.tape') || strip.appendChild(h('div', { class: 'tape' }));
+    tape.replaceChildren(...picks.map(item), ...picks.map(item));
+    tape.style.setProperty('--tape-s', `${Math.max(30, picks.length * 5)}s`);
   }
 }
 
@@ -207,7 +211,7 @@ function desk() {
   api.get('/student/account-history').then((hist) => drawAccountChart(chartHost, hist)).catch(() => { chartHost.replaceChildren(h('div', { class: 'chart-empty' }, 'The chart could not load right now.')); });
 
   const holdings = a.positions.length
-    ? h('div', { class: 'scroll-x' }, h('table', {},
+    ? h('div', { class: 'scroll-x' }, h('table', { class: 'holdings' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Holding'), h('th', { class: 'n' }, 'Shares'), h('th', { class: 'n' }, 'Price'), h('th', { class: 'n' }, 'Value'), h('th', { class: 'n' }, 'Paid'), h('th', { class: 'n' }, 'Gain'), h('th', { class: 'n' }, 'Today'))),
       h('tbody', {}, a.positions.map((p) => {
         const gp = p.costCents ? (p.gainCents / p.costCents) * 100 : 0;
@@ -287,9 +291,9 @@ function orderLine(o, cancellable) {
   else if (o.status === 'open') text = `${verb} ${plural(o.shares, 'share')} of ${name}${o.type === 'limit' ? ` if the price reaches ${price(o.triggerPrice)}` : o.type === 'stop' ? ` once the price crosses ${price(o.triggerPrice)}` : ' when the market opens'}`;
   else text = `${verb} ${plural(o.shares, 'share')} of ${name}, canceled`;
   return h('div', { style: { padding: '8px 0', borderBottom: '1px solid #1b1e23' } },
-    h('div', { class: 'split' },
-      h('span', {}, text),
-      cancellable ? h('button', { class: 'btn small danger', onclick: () => cancel(o) }, 'Cancel') : h('span', { class: 'faint mono', style: { fontSize: '12.5px' } }, ago(o.filledAt || o.created))),
+    h('div', { class: 'split', style: { flexWrap: 'nowrap', alignItems: 'baseline' } },
+      h('span', { style: { minWidth: '0' } }, text),
+      cancellable ? h('button', { class: 'btn small danger', onclick: () => cancel(o) }, 'Cancel') : h('span', { class: 'faint mono', style: { fontSize: '12.5px', whiteSpace: 'nowrap' } }, ago(o.filledAt || o.created))),
     o.status === 'filled' && o.realizedCents != null ? h('div', { class: `mono ${tone(o.realizedCents)}`, style: { fontSize: '13px' } }, `${o.realizedCents >= 0 ? 'Gain' : 'Loss'} on this sale ${signedMoneyC(o.realizedCents)}`) : null,
     o.status === 'canceled' && o.note ? h('div', { class: 'faint', style: { fontSize: '13px' } }, o.note) : null);
 }
@@ -426,7 +430,7 @@ function tradeTicket(data, close) {
   const fractional = crypto || c.fractional;
   const t = { side: 'buy', type: 'market', mode: crypto ? 'dollars' : 'shares', plan: null };
   const body = h('div', { class: 'body ticket' });
-  const box = h('section', { class: 'panel', 'aria-label': 'Trade' }, h('header', {}, h('h2', {}, `Trade ${q.symbol}`)), body);
+  const box = h('section', { class: 'panel ticket-panel', 'aria-label': 'Trade' }, h('header', {}, h('h2', {}, `Trade ${q.symbol}`)), body);
   if (c.ended || c.paused) {
     body.append(h('p', { class: 'muted' }, c.ended ? 'Trading is closed for this class.' : 'Your teacher has paused trading for now.'));
     return box;
@@ -472,7 +476,7 @@ function tradeTicket(data, close) {
     preview.textContent = `Review ${t.side === 'buy' ? 'buy' : 'sell'} order`;
   }
   const amtField = h('label', { class: 'field', for: 'amt' }, h('span', { id: 'amt-label' }, 'Shares to buy'), amount, helpAmt);
-  const maxBtn = h('button', { class: 'btn small ghost', type: 'button', onclick: () => {
+  const maxBtn = h('button', { class: 'btn small ghost max', type: 'button', onclick: () => {
     if (t.side === 'sell' && pos) { t.mode = 'shares'; modeSeg.set('shares'); sync(); amount.value = String(Math.max(0, pos.shares - (data.openOrders || []).filter((o) => o.side === 'sell').reduce((s, o) => s + o.shares, 0))); }
     else if (q.price) { const avail = state.me.account.availableCents / 100 - (c.commission || 0); amount.value = t.mode === 'dollars' ? Math.max(0, avail).toFixed(2) : String(fractional ? Number((avail / q.price).toFixed(6)) : Math.max(0, Math.floor(avail / q.price))); }
     amount.dispatchEvent(new Event('input'));
@@ -522,8 +526,8 @@ function tradeTicket(data, close) {
 
   body.append(
     h('div', { class: 'rowx' }, sideSeg.el, typeSeg?.el, modeSeg.el),
-    h('p', { style: { margin: '0 0 12px' } }, helpType),
-    h('div', { class: 'split', style: { alignItems: 'flex-end' } }, h('div', { style: { flex: 1 } }, amtField), h('div', { style: { marginBottom: '30px' } }, maxBtn)),
+    h('p', { class: 'type-help' }, helpType),
+    h('div', { class: 'amt-wrap' }, amtField, maxBtn),
     trigField, reasonField, preview, err, out);
   sync();
   return box;

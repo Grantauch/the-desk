@@ -169,7 +169,9 @@ export function lineChart(host, series, { height = 240, fmtY = (v) => v.toFixed(
     host.append(h('div', { class: 'chart-empty' }, 'Not enough data to draw a chart yet.'));
     return;
   }
-  const W = 800; const H = height; const L = 8; const R = 64; const T = 12; const B = 24;
+  // Draw at the width the chart really has on screen, so labels stay 11px on a phone and on a projector.
+  const shown = Math.round(host.getBoundingClientRect().width);
+  const W = shown >= 260 ? shown : 800; const H = height; const L = 4; const T = 12; const B = 26;
   const ts = all.map((p) => p.t); const vs = all.map((p) => p.v);
   if (zero != null) vs.push(zero);
   let t0 = Math.min(...ts), t1 = Math.max(...ts);
@@ -177,6 +179,8 @@ export function lineChart(host, series, { height = 240, fmtY = (v) => v.toFixed(
   if (v1 - v0 < 1e-9) { v0 -= 1; v1 += 1; }
   const pad = (v1 - v0) * 0.08; v0 -= pad; v1 += pad;
   if (t1 === t0) t1 = t0 + 1;
+  const widest = Math.max(...[v0, v1, ...series.map((s) => s.points.at(-1)?.v ?? v0)].map((v) => String(fmtY(v)).length));
+  const R = Math.max(58, Math.round(widest * 6.9 + 22));
   const x = (t) => L + ((t - t0) / (t1 - t0)) * (W - L - R);
   const y = (v) => T + (1 - (v - v0) / (v1 - v0)) * (H - T - B);
   const ns = 'http://www.w3.org/2000/svg';
@@ -185,16 +189,19 @@ export function lineChart(host, series, { height = 240, fmtY = (v) => v.toFixed(
   svg.setAttribute('role', 'img');
   svg.setAttribute('aria-label', series.map((s) => `${s.label}: from ${fmtY(s.points[0]?.v ?? 0)} to ${fmtY(s.points.at(-1)?.v ?? 0)}`).join('. '));
   const add = (name, attrs) => { const e = document.createElementNS(ns, name); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); svg.append(e); return e; };
-  for (let i = 0; i <= 4; i++) {
-    const v = v0 + ((v1 - v0) * i) / 4;
-    add('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: '#1d2026', 'stroke-width': 1 });
-    const label = add('text', { x: W - R + 8, y: y(v) + 4, fill: '#958d7e', 'font-size': 12, 'font-family': 'ui-monospace, monospace' });
+  const rows = H >= 200 ? 4 : 3;
+  for (let i = 0; i <= rows; i++) {
+    const v = v0 + ((v1 - v0) * i) / rows;
+    add('line', { class: 'gridline', x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: '#1a1d22', 'stroke-width': 1 });
+    const label = add('text', { class: 'ax', x: W - R + 10, y: y(v) + 4, fill: '#958d7e', 'font-size': 11 });
     label.textContent = fmtY(v);
   }
-  if (zero != null && zero > v0 && zero < v1) add('line', { x1: L, x2: W - R, y1: y(zero), y2: y(zero), stroke: '#4a4f58', 'stroke-dasharray': '4 4' });
-  for (const i of [0, 0.5, 1]) {
+  if (zero != null && zero > v0 && zero < v1) add('line', { class: 'zero', x1: L, x2: W - R, y1: y(zero), y2: y(zero), stroke: '#4a4f58', 'stroke-dasharray': '3 4' });
+  add('line', { class: 'gridline', x1: L, x2: W - R, y1: H - B, y2: H - B, stroke: '#2f343c' });
+  const ticks = W >= 640 ? [0, 0.25, 0.5, 0.75, 1] : [0, 0.5, 1];
+  for (const i of ticks) {
     const t = t0 + (t1 - t0) * i;
-    const label = add('text', { x: Math.min(W - R - 4, Math.max(L, x(t))), y: H - 6, fill: '#958d7e', 'font-size': 12, 'font-family': 'ui-monospace, monospace', 'text-anchor': i === 0 ? 'start' : i === 1 ? 'end' : 'middle' });
+    const label = add('text', { class: 'ax', x: Math.min(W - R - 4, Math.max(L, x(t))), y: H - 7, fill: '#958d7e', 'font-size': 11, 'text-anchor': i === 0 ? 'start' : i === 1 ? 'end' : 'middle' });
     label.textContent = fmtX(t);
   }
   series.forEach((s, idx) => {
@@ -208,7 +215,17 @@ export function lineChart(host, series, { height = 240, fmtY = (v) => v.toFixed(
     }
     add('path', { d, fill: 'none', stroke: s.color, 'stroke-width': idx === 0 ? 2.2 : 1.6, 'stroke-dasharray': s.dashed ? '6 5' : 'none', 'stroke-linejoin': 'round' });
   });
-  const cross = add('line', { y1: T, y2: H - B, stroke: '#6a6f78', 'stroke-width': 1, visibility: 'hidden' });
+  // A tag on the right edge with each line's latest value, nudged apart when two lines end close together.
+  let lastTagY = -Infinity;
+  series.map((s) => ({ s, p: s.points.at(-1) })).filter((e) => e.p).sort((a, b) => y(a.p.v) - y(b.p.v)).forEach(({ s, p }) => {
+    add('circle', { cx: x(p.t), cy: y(p.v), r: 3.5, fill: s.color, stroke: '#060708', 'stroke-width': 2 });
+    const ty = Math.max(y(p.v), lastTagY + 20);
+    lastTagY = ty;
+    add('rect', { x: W - R + 4, y: ty - 9, width: R - 4, height: 18, rx: 3, fill: s.color });
+    const tag = add('text', { class: 'endtag', x: W - R + 10, y: ty + 4, fill: '#060708', 'font-size': 11, 'font-weight': 700 });
+    tag.textContent = fmtY(p.v);
+  });
+  const cross = add('line', { class: 'cross', y1: T, y2: H - B, stroke: '#6a6f78', 'stroke-width': 1, visibility: 'hidden' });
   const dots = series.map((s) => add('circle', { r: 4, fill: s.color, visibility: 'hidden' }));
   host.append(svg);
   const tip = h('div', { class: 'tip', hidden: true });
