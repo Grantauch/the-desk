@@ -276,7 +276,7 @@ html[data-market-dot=""] .gate .box:has(h1:not(.brand-title))::before { content:
 .empty { padding: 40px 24px; color: var(--text-2); font-size: 16px; }
 .empty .btn { margin-top: 8px; }
 .loading { color: var(--text-2); font: 15px var(--sans); padding: 26px 24px; }
-.kpi-row { gap: 14px; }
+.kpi-row { gap: 1px; box-shadow: var(--shadow); }
 
 /* ---------- teacher ---------- */
 .class-head { gap: 24px; }
