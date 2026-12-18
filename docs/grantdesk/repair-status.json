@@ -1,4 +1,15 @@
 {
+    "passed-stamp-labels-2026-12-18": {
+        "status": "IMPLEMENTED",
+        "owner": "Codex",
+        "scope": "Issue #422: The One That Passed stamp button names",
+        "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+        "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+        "field_status": "PHYSICAL_CLASSROOM_AND_ASSISTIVE_TECHNOLOGY_ACCEPTANCE_PENDING",
+        "evidence": [
+            "Issue #422: initial and reset accessible names for the five PRESS TO STAMP buttons now include their visible text, preserving the demand context. This repairs WCAG 2.5.3 label-in-name for speech input. Six targeted replacements reverse exactly; narrative, artwork, all answer tags, interactions and shared saving runtime are unchanged. Focused responsive checks, protected CI and hosted acceptance are required before LIVE; physical classroom and assistive technology acceptance remain separate."
+        ]
+    },
   "they-said-no-proof-focus-2026-12-17": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
