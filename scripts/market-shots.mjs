@@ -138,7 +138,7 @@ try {
   await tp.getByRole('button', { name: 'Create a teacher account' }).waitFor();
   await shoot(tp, 'teacher-signin-1366', false);
   await tp.evaluate((t) => localStorage.setItem('openingBell.teacher', t), teacher);
-  await tp.goto(`${origin}/market/teacher/#/`);
+  await tp.goto(`${origin}/market/teacher/?signed=1#/`);
   await tp.getByRole('heading', { name: /your classes/ }).waitFor();
   await shoot(tp, 'teacher-home-1366', false);
   await tp.goto(`${origin}/market/teacher/#/class/${cls.id}`);
@@ -164,6 +164,7 @@ try {
   await tp.locator('.join-code').waitFor();
   await shoot(tp, 'teacher-class-390', false);
 
+} finally {
   if (process.env.SHOT_LOG === '1') {
     for (const [name, path] of shots) {
       const b64 = (await readFile(path)).toString('base64');
@@ -173,7 +174,6 @@ try {
     }
   }
   console.log('Shots written:', shots.map(([n]) => n).join(', '));
-} finally {
   await browser.close();
   await market.close();
 }
