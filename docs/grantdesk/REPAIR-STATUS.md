@@ -1,3 +1,7 @@
+# December 18 Northwoods comparison accessibility
+
+Issue #422: Northwoods proposal and claim buttons expose exclusive selected states with aria-pressed, and both explanations are atomic polite status updates. Five targeted substitutions reverse exactly to baseline, preserving historical wording, artwork, answer tags, notes storage and shared saving runtime. Focused baseline/candidate and hosted browser checks plus protected CI are release gates; physical classroom and screen-reader acceptance remain separate.
+
 # December 18 L016 voice control button labels
 
 Issue #422: initial and reset accessible names for the five PRESS TO STAMP buttons now include their visible text, preserving the demand context. This repairs WCAG 2.5.3 label-in-name for speech input. Six targeted replacements reverse exactly; narrative, artwork, all answer tags, interactions and shared saving runtime are unchanged. Focused responsive checks, protected CI and hosted acceptance are required before LIVE; physical classroom and assistive technology acceptance remain separate.
