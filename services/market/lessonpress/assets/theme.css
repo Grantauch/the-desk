@@ -233,6 +233,12 @@ tr[style*="rgba(255, 178, 46"] td:first-child { box-shadow: inset 3px 0 0 var(--
 .gate .box { background: #fff; border: 0; border-radius: 12px; padding: 34px 34px 30px; box-shadow: 0 2px 4px rgb(19 33 58 / 0.06), 0 24px 60px -16px rgb(19 33 58 / 0.3); }
 .gate h1 { font: 600 40px/1.05 var(--serif); letter-spacing: -0.015em; color: var(--ink); text-transform: none; margin-bottom: 8px; }
 .gate h1 span { color: var(--amber); }
+/* The teacher sign in reads "teacher desk." on grant-desk.com. Here it gets a capital, no
+   period, the ink color and the product name above it. */
+html[data-market-dot=""] .gate h1 > span { color: var(--ink); }
+html[data-market-dot=""] .gate h1::first-letter { text-transform: uppercase; }
+html[data-market-dot=""] .gate h1:not(.brand-title) > span:last-child { display: none; }
+html[data-market-dot=""] .gate .box:has(h1:not(.brand-title))::before { content: 'Opening Bell'; display: block; margin-bottom: 10px; font: 700 12.5px/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber-dim); }
 .gate .lede { color: var(--text-2); font-size: 16.5px; }
 .code-input, .pin-input { font: 700 28px/1 var(--sans) !important; color: var(--ink); }
 .code-input { letter-spacing: 0.3em; }
@@ -244,7 +250,7 @@ tr[style*="rgba(255, 178, 46"] td:first-child { box-shadow: inset 3px 0 0 var(--
 .learn nav button:hover { color: var(--ink); background: #f6f8fb; }
 .learn nav button[aria-current="true"] { border-left-color: var(--amber); color: var(--ink); background: #f6f1ec; font-weight: 600; }
 .article { font-size: 17.5px; line-height: 1.7; }
-.article h2 { font: 600 32px/1.15 var(--serif); color: var(--ink); }
+.article h2 { font: 600 32px/1.15 var(--serif); color: var(--ink); text-transform: none; letter-spacing: -0.01em; }
 .article h3 { font: 700 13px/1.2 var(--sans); color: var(--amber-dim); letter-spacing: 0.06em; }
 .article .example { background: #f8f4ee; border: 0; border-left: 4px solid var(--brass); border-radius: 0 6px 6px 0; padding: 14px 16px; font-size: 16px; }
 .article .example b { color: var(--amber-dim); }
@@ -282,7 +288,7 @@ body:has(.board) { background: #0b1220; }
 .board .join b { color: #fff; letter-spacing: 0.14em; background: rgb(255 255 255 / 0.1); padding: 2px 14px 4px; border-radius: 8px; }
 .board .panel { background: var(--panel); border-color: var(--line); box-shadow: none; }
 .board .panel h2, .board .panel h3 { color: var(--text-2); font-size: 16px; }
-.board table { font-size: 28px; max-width: 1500px; }
+.board table { font-size: 28px; }
 .board th { font-size: 16px; background: transparent; color: var(--text-2); border-bottom-color: var(--line-2); }
 .board td { padding: 16px 14px; border-bottom-color: var(--line); }
 .board .btn { background: transparent; color: #fff; border-color: var(--line-2); }
