@@ -1,3 +1,7 @@
+# December 18 L016 voice control button labels
+
+Issue #422: initial and reset accessible names for the five PRESS TO STAMP buttons now include their visible text, preserving the demand context. This repairs WCAG 2.5.3 label-in-name for speech input. Six targeted replacements reverse exactly; narrative, artwork, all answer tags, interactions and shared saving runtime are unchanged. Focused responsive checks, protected CI and hosted acceptance are required before LIVE; physical classroom and assistive technology acceptance remain separate.
+
 # December 16 L018 accessible Turn In region
 
 Issue #422 / Team Desk #527: The Debt Didn’t Move now exposes its existing Student Turn In label as a named region. Hosted baseline had zero Student Turn In region landmarks; current axe did not report an automated violation. One role attribute preserves the narrative, all six textarea identifiers, lesson interactions, artwork and shared saving runtime. Focused responsive WCAG and lesson checks, protected CI and hosted acceptance are required before LIVE; physical classroom and screen-reader acceptance remain separate.
