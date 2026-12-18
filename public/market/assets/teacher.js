@@ -354,7 +354,7 @@ async function classView(id, keepScroll = false) {
     s.paused && !c.archived ? h('div', { class: 'note warn' }, 'Trading is paused. Students can look around but cannot place orders.') : null,
     h('section', { class: 'panel' }, h('div', { class: 'body class-head' },
       h('div', {},
-        h('h1', { class: 'page-title', style: { margin: 0 } }, c.name.toLowerCase(), h('span', { class: 'amber' }, '.')),
+        h('h1', { class: 'page-title', style: { margin: 0 } }, SITE.dot ? c.name.toLowerCase() : c.name, h('span', { class: 'amber' }, '.')),
         h('p', { class: 'muted', style: { margin: '6px 0 0' } }, `${plural(c.students, 'student')}. Average return ${pct(c.averageReturnPct)}.${benchStart != null ? ` The S&P 500 is ${pct(benchStart)} since the first student joined.` : ''}`)),
       h('div', { class: 'join-box' },
         h('div', { class: 'faint mono', style: { fontSize: '11px', letterSpacing: '.1em', textTransform: 'uppercase' } }, 'Join code'),
@@ -536,7 +536,7 @@ async function board(id) {
   const nameFor = (r) => (mode === 'names' ? r.display : `Trader ${r.rank}`);
   app.replaceChildren(h('div', { class: 'board' },
     h('div', { class: 'split no-print', style: { marginBottom: '14px' } }, h('a', { class: 'btn small ghost', href: `#/class/${c.id}` }, 'Back to class'), h('span', { class: `status ${(state.me?.market || c.market).state}` }, h('i', { class: 'dot' }), marketLine(c.market))),
-    h('h1', {}, c.name.toLowerCase(), h('span', {}, '.')),
+    h('h1', {}, SITE.dot ? c.name.toLowerCase() : c.name, h('span', {}, '.')),
     h('div', { class: 'join' }, `Join at ${SITE.label} with code `, h('b', {}, c.code)),
     mode === 'hidden' ? h('p', { class: 'muted', style: { fontSize: '24px' } }, 'Standings are hidden for this class.') : h('table', {},
       h('thead', {}, h('tr', {}, h('th', { class: 'n' }, 'Rank'), h('th', {}, 'Trader'), h('th', { class: 'n' }, 'Return'), h('th', { class: 'n' }, 'Value'), h('th', {}, 'Biggest holding'))),
