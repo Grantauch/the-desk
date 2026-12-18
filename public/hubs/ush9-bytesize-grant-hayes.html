@@ -281,6 +281,18 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
   .say{grid-template-columns:minmax(0,1fr)}
 }
 </style>
+
+<style>
+.reading-exhibit{margin:1.05rem 0;padding:clamp(.75rem,2.3vw,1.25rem);border:1px solid currentColor;border-radius:.7rem}
+.reading-exhibit figcaption{font-weight:750;margin:0 0 .65rem}
+.reading-exhibit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.reading-exhibit-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reading-exhibit-step{border:1px solid currentColor;border-radius:.45rem;padding:.65rem;min-width:0;line-height:1.38}
+.reading-exhibit-step b{display:block;margin:0 0 .23rem}
+.reading-exhibit-step .reading-exhibit-num{font-size:clamp(1.12rem,2.3vw,1.44rem);font-variant-numeric:tabular-nums}
+.reading-exhibit .reading-exhibit-note{margin:.7rem 0 0;line-height:1.4}
+@media(max-width:440px){.reading-exhibit-grid,.reading-exhibit-grid.two{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <header class="mast">
@@ -462,7 +474,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
   <p class="lead">In 1876 Republicans ran Hayes, the governor of Ohio. Democrats ran Samuel Tilden, the governor of New York. On election night Hayes went to bed sure he had lost.</p>
   <blockquote>"We soon fell into a refreshing sleep and the affair seemed over."<cite>Hayes, diary, November 1876</cite></blockquote>
   <p>Electors cast the votes that formally choose the president. Tilden had 184 undisputed votes. Hayes had 165. With 20 votes contested, Tilden needed one more to win, while Hayes needed all 20. A special commission sided with Hayes in all four states with disputed votes. Congress counted all 20 disputed votes for him and finished at about 4 a.m. on March 2, 1877, two days before the inauguration. Hayes won, 185 to 184.</p>
-
+<figure class="reading-exhibit count-process"><figcaption>Who decided which votes counted?</figcaption><div class="reading-exhibit-grid"><div class="reading-exhibit-step"><b>States</b>Disputed returns left 20 electoral votes unsettled.</div><div class="reading-exhibit-step"><b>Special commission</b>The commission reviewed the disputed returns and sided with Hayes in all four states.</div><div class="reading-exhibit-step"><b>Congress</b>Congress counted the votes and finished the tally.</div></div></figure>
   <div class="inst" id="count">
     <span class="lab">Count the Votes</span>
     <p class="ask">Tap a state to give it to Tilden, then Hayes, then back.</p>

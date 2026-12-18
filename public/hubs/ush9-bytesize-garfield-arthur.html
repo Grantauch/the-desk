@@ -243,6 +243,18 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
   .dots{grid-template-columns:repeat(12,1fr)}
 }
 </style>
+
+<style>
+.reading-exhibit{margin:1.05rem 0;padding:clamp(.75rem,2.3vw,1.25rem);border:1px solid currentColor;border-radius:.7rem}
+.reading-exhibit figcaption{font-weight:750;margin:0 0 .65rem}
+.reading-exhibit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.reading-exhibit-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reading-exhibit-step{border:1px solid currentColor;border-radius:.45rem;padding:.65rem;min-width:0;line-height:1.38}
+.reading-exhibit-step b{display:block;margin:0 0 .23rem}
+.reading-exhibit-step .reading-exhibit-num{font-size:clamp(1.12rem,2.3vw,1.44rem);font-variant-numeric:tabular-nums}
+.reading-exhibit .reading-exhibit-note{margin:.7rem 0 0;line-height:1.4}
+@media(max-width:440px){.reading-exhibit-grid,.reading-exhibit-grid.two{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <header class="mast">
@@ -335,7 +347,7 @@ textarea{width:100%;min-height:92px;font:inherit;font-size:1.05rem;background:#f
 <div class="wrap"><section class="card" aria-labelledby="b2">
   <div class="tag"><span class="no">Byte 02</span><span class="who">Garfield</span><span>1880</span><span class="time">1 min</span></div>
   <h2 id="b2">The Dark Horse</h2>
-  <p class="lead">Garfield went to the 1880 Republican convention to nominate another Ohio man, John Sherman, for president. The delegates deadlocked for days. On the 36th ballot they picked Garfield instead, though he had never been a candidate. A surprise nominee like that is called a dark horse.</p>
+  <p class="lead">Garfield went to the 1880 Republican convention to nominate another Ohio man, John Sherman, for president. The delegates deadlocked for days. On the 36th ballot they picked Garfield instead, though he had never been a candidate. A surprise nominee like that is called a dark horse.</p><figure class="reading-exhibit dark-horse-ballot"><figcaption>How Garfield went from nominator to nominee</figcaption><div class="reading-exhibit-grid"><div class="reading-exhibit-step"><b>At the start</b>Garfield came to nominate John Sherman.</div><div class="reading-exhibit-step"><b class="reading-exhibit-num">Ballots 1–35</b>The delegates could not agree on a nominee.</div><div class="reading-exhibit-step"><b class="reading-exhibit-num">Ballot 36</b>The delegates chose Garfield, who hadn’t entered the race.</div></div></figure>
   <p>Republican delegates chose Chester Arthur as Garfield's running mate to win over party leaders who rewarded supporters with government jobs. That practice was called patronage. Garfield won the popular vote by fewer than 10,000 out of about 9 million.</p>
 </section></div>
 
