@@ -67,7 +67,7 @@ export async function storeStandIn(makeMarket) {
   const marketAddr = await market.listen(0, '127.0.0.1');
 
   // ------------------------------------------------------ front door --
-  const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8' };
+  const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
   const forward = (req, res, port, path) => {
     const up = http.request({ host: '127.0.0.1', port, path, method: req.method, headers: req.headers }, (r) => { res.writeHead(r.statusCode, r.headers); r.pipe(res); });
     up.on('error', () => { res.writeHead(502); res.end(); });

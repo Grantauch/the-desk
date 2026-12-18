@@ -1,0 +1,35 @@
+name: market-gallery
+
+# Pictures of every Opening Bell screen on The Lesson Press, with practice
+# prices, to compare a design change before and after. Run by hand, or when the
+# store pages or their styles change on a claude/ branch.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'claude/**'
+    paths:
+      - 'scripts/market-lessonpress-gallery.mjs'
+      - '.github/workflows/market-gallery.yml'
+      - 'services/market/lessonpress/**'
+      - 'public/market/assets/**'
+
+permissions:
+  contents: read
+
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --include=dev
+      - run: npx playwright install --with-deps chromium
+      - name: Take the pictures
+        run: node scripts/market-lessonpress-gallery.mjs
+        env:
+          SHOT_LOG: '1'
