@@ -1,4 +1,15 @@
 {
+  "northwoods-feedback-2026-12-18": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: Northwoods comparison feedback semantics",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_AND_SCREEN_READER_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422: Northwoods proposal and claim buttons expose exclusive selected states with aria-pressed, and both explanations are atomic polite status updates. Five targeted substitutions reverse exactly to baseline, preserving historical wording, artwork, answer tags, notes storage and shared saving runtime. Focused baseline/candidate and hosted browser checks plus protected CI are release gates; physical classroom and screen-reader acceptance remain separate."
+    ]
+  },
     "passed-stamp-labels-2026-12-18": {
         "status": "IMPLEMENTED",
         "owner": "Codex",
