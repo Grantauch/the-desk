@@ -291,9 +291,9 @@ function orderLine(o, cancellable) {
   else if (o.status === 'open') text = `${verb} ${plural(o.shares, 'share')} of ${name}${o.type === 'limit' ? ` if the price reaches ${price(o.triggerPrice)}` : o.type === 'stop' ? ` once the price crosses ${price(o.triggerPrice)}` : ' when the market opens'}`;
   else text = `${verb} ${plural(o.shares, 'share')} of ${name}, canceled`;
   return h('div', { style: { padding: '8px 0', borderBottom: '1px solid #1b1e23' } },
-    h('div', { class: 'split' },
-      h('span', {}, text),
-      cancellable ? h('button', { class: 'btn small danger', onclick: () => cancel(o) }, 'Cancel') : h('span', { class: 'faint mono', style: { fontSize: '12.5px' } }, ago(o.filledAt || o.created))),
+    h('div', { class: 'split', style: { flexWrap: 'nowrap', alignItems: 'baseline' } },
+      h('span', { style: { minWidth: '0' } }, text),
+      cancellable ? h('button', { class: 'btn small danger', onclick: () => cancel(o) }, 'Cancel') : h('span', { class: 'faint mono', style: { fontSize: '12.5px', whiteSpace: 'nowrap' } }, ago(o.filledAt || o.created))),
     o.status === 'filled' && o.realizedCents != null ? h('div', { class: `mono ${tone(o.realizedCents)}`, style: { fontSize: '13px' } }, `${o.realizedCents >= 0 ? 'Gain' : 'Loss'} on this sale ${signedMoneyC(o.realizedCents)}`) : null,
     o.status === 'canceled' && o.note ? h('div', { class: 'faint', style: { fontSize: '13px' } }, o.note) : null);
 }

@@ -284,10 +284,10 @@ textarea { resize: vertical; min-height: 76px; line-height: 1.45; }
 .drawer > .inner { padding: 20px 20px 48px; }
 .drawer .grid.cols-2 { grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); }
 @media (max-width: 860px) { .drawer .grid.cols-2 { grid-template-columns: minmax(0, 1fr); } }
-.modal { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 41; width: min(580px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line-2); border-radius: 12px; padding: 22px 24px; box-shadow: 0 30px 80px -20px #000; animation: fade 0.16s ease-out; }
+.modal { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 41; width: min(580px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line-2); border-radius: 12px; padding: 22px 24px; box-shadow: 0 30px 80px -20px #000; }
 .modal h2 { margin: 0 0 14px; font: 700 22px/1.2 var(--display); letter-spacing: -0.01em; }
 @keyframes fade { from { opacity: 0; } }
-@keyframes slide { from { transform: translateX(24px); opacity: 0.4; } }
+@keyframes slide { from { transform: translateX(24px); } }
 
 /* ---------- ticket ---------- */
 .ticket-panel > header { background: linear-gradient(180deg, var(--amber-wash), transparent); }
@@ -354,7 +354,7 @@ html[data-market-dot=""] .brand, html[data-market-dot=""] .gate h1.brand-title {
 .gloss dd { margin: 5px 0 0; color: var(--text); }
 
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 60; background: #000; border: 1px solid var(--amber); color: var(--text); padding: 12px 18px; border-radius: var(--r); font-size: 15px; box-shadow: 0 16px 50px -12px #000; max-width: calc(100vw - 30px); animation: rise 0.2s ease-out; }
-@keyframes rise { from { transform: translate(-50%, 8px); opacity: 0; } }
+@keyframes rise { from { transform: translate(-50%, 8px); } }
 .empty { padding: 30px 20px; text-align: center; color: var(--text-2); }
 .empty p { margin: 0 0 14px; }
 .empty p:last-child { margin-bottom: 0; }
@@ -405,10 +405,11 @@ html[data-market-dot=""] .brand, html[data-market-dot=""] .gate h1.brand-title {
 .join-box > .faint:first-child { font-size: 10.5px !important; letter-spacing: 0.14em !important; }
 .join-code { font: 700 clamp(40px, 5vw, 60px)/1 var(--mono); color: var(--amber); letter-spacing: 0.16em; margin: 6px -0.16em 6px 0; }
 @media (max-width: 680px) { .join-box { text-align: left; padding-left: 0; border-left: 0; } .page-title { font-size: 28px; } }
-.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
 .toolbar .group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.toolbar .group + .group { padding-left: 16px; border-left: 1px solid var(--line); }
+.toolbar .group + .group { padding-left: 14px; border-left: 1px solid var(--line); }
 .toolbar .group.end { margin-left: auto; }
+.toolbar .btn { min-height: 34px; padding: 7px 12px; font-size: 13.5px; }
 @media (max-width: 860px) { .toolbar .group + .group { padding-left: 0; border-left: 0; } .toolbar .group.end { margin-left: 0; } }
 .trade-line { padding: 11px 0; border-bottom: 1px solid var(--row); }
 .trade-line:last-child { border-bottom: 0; }
