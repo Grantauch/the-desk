@@ -1,3 +1,7 @@
+# December 18 L016 census comparison accessibility
+
+Issue #422: the census comparison slider now distinguishes No comparison from a 0.0% per decade comparison in its accessible value, updating on arrow keys, historical-rate selection and reset. The existing polite result is an atomic status so its figures retain context. Two substitutions reverse exactly to baseline; historical text, artwork, chart arithmetic, answer tags and shared saving runtime preserved. Focused baseline/candidate and hosted checks plus protected CI are required for release; physical classroom and screen-reader acceptance remain separate.
+
 # December 18 Northwoods comparison accessibility
 
 Issue #422: Northwoods proposal and claim buttons expose exclusive selected states with aria-pressed, and both explanations are atomic polite status updates. Five targeted substitutions reverse exactly to baseline, preserving historical wording, artwork, answer tags, notes storage and shared saving runtime. Focused baseline/candidate and hosted browser checks plus protected CI are release gates; physical classroom and screen-reader acceptance remain separate.

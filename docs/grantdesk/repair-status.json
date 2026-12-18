@@ -1,4 +1,15 @@
 {
+  "passed-chart-accessibility-2026-12-18": {
+    "status": "IMPLEMENTED",
+    "owner": "Codex",
+    "scope": "Issue #422: census comparison accessible state and complete feedback",
+    "verification_status": "FOCUSED_BROWSER_AND_PROTECTED_CI_PENDING",
+    "deployment_status": "PRODUCTION_ACCEPTANCE_PENDING",
+    "field_status": "PHYSICAL_CLASSROOM_AND_SCREEN_READER_ACCEPTANCE_PENDING",
+    "evidence": [
+      "Issue #422: the census comparison slider now distinguishes No comparison from a 0.0% per decade comparison in its accessible value, updating on arrow keys, historical-rate selection and reset. The existing polite result is an atomic status so its figures retain context. Two substitutions reverse exactly to baseline; historical text, artwork, chart arithmetic, answer tags and shared saving runtime preserved. Focused baseline/candidate and hosted checks plus protected CI are required for release; physical classroom and screen-reader acceptance remain separate."
+    ]
+  },
   "northwoods-feedback-2026-12-18": {
     "status": "IMPLEMENTED",
     "owner": "Codex",
