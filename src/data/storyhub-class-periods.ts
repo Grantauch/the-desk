@@ -68,13 +68,17 @@ export const classPeriods: Record<string, number> = {
   'ush9-harlem-sound-1-part-two': 1, // about 50 min, 1,750 words, 7 answers; its own lesson
   'ush9-harlem-sound-2': 1, // about 44 min, 1,478 words, 6 answers; its own lesson (Dec 20 2026 split)
   'ush9-harlem-sound-2-part-two': 1, // about 45 min, 1,622 words, 6 answers; its own lesson
-  'ush9-wwii-1943': 2, // about 69 min, 3,722 words, 9 answers
-  'ush9-wwii-1941-infamy': 2, // about 80 min, 2,969 words, 13 answers
+  'ush9-wwii-1943': 1, // about 46 min, 2,413 words, 5 answers; its own lesson (Dec 20 2026 split)
+  'ush9-wwii-1943-part-two': 1, // about 46 min, 2,420 words, 5 answers; its own lesson
+  'ush9-wwii-1941-infamy': 1, // about 48 min, 2,156 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-wwii-1941-infamy-part-two': 1, // about 48 min, 1,450 words, 7 answers; its own lesson
   'ush9-wwii-1939': 3, // about 129 min, 3,754 words, 24 answers
-  'ush9-wwii-1942-turning-tides': 2, // about 83 min, 3,382 words, 13 answers
+  'ush9-wwii-1942-turning-tides': 1, // about 52 min, 2,061 words, 7 answers; its own lesson (Dec 20 2026 split)
+  'ush9-wwii-1942-turning-tides-part-two': 1, // about 52 min, 2,170 words, 7 answers; its own lesson
   'ush9-1938-the-storm-gathers': 2, // about 104 min, 2,995 words, 19 answers
   'ush9-the-piece-of-paper': 1, // about 33 min, 756 words, 5 answers
-  'ush9-wwii-1944-great-crusade': 2, // about 77 min, 3,778 words, 11 answers
+  'ush9-wwii-1944-great-crusade': 1, // about 52 min, 2,650 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-wwii-1944-great-crusade-part-two': 1, // about 44 min, 2,125 words, 5 answers; its own lesson
   'curriculum-when-america-broke': 1, // about 54 min (1,178 words, 9 answers) on its own page
   'curriculum-when-america-broke-part-two': 1, // about 49 min, 997 words, 8 answers; its own lesson
   'curriculum-when-america-broke-part-three': 1, // about 45 min, 980 words, 7 answers; its own lesson

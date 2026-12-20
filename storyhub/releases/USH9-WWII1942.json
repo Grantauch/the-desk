@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-wwii-1942-turning-tides.html",
-      "bytes": 87595,
-      "sha256": "e1900bb921547fdb3d5e96b2628aa93e215fa51e9e6e4eccd5ade552755d732e"
+      "bytes": 64531,
+      "sha256": "d13efa1205cd8fc42a95175454a3f5fd18cb2fa569440059d7439aff2f7b9951"
     },
     {
       "path": "/storyhub/ush9/wwii1942/assets/bataan-march.webp",
@@ -146,6 +146,6 @@
       "height": 823
     }
   ],
-  "totalBytes": 1991305,
-  "sealedAt": "2026-12-17"
+  "totalBytes": 1968241,
+  "sealedAt": "2026-12-20"
 }
