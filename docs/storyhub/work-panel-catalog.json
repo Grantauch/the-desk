@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-17",
-  "catalogueCount": 142,
+  "checkedAt": "2026-12-20",
+  "catalogueCount": 149,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -433,7 +433,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-harlem-sound-1-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-harlem-sound-2.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-harlem-sound-2-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -459,6 +469,11 @@
     },
     {
       "hub": "ush9-the-paper-wall.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-the-paper-wall-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -503,6 +518,11 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-who-gets-a-say-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-the-fine-print.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
@@ -514,6 +534,11 @@
     },
     {
       "hub": "ush9-double-security.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-double-security-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -558,6 +583,11 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-the-wall-comes-down-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-rust-and-chrome.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
@@ -569,6 +599,11 @@
     },
     {
       "hub": "ush9-help-wanted.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-help-wanted-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },

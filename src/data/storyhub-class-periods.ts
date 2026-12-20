@@ -18,9 +18,12 @@ export const classPeriods: Record<string, number> = {
   'ush9-self-evident-part-two': 1, // about 52 min, 2,706 words, 6 answers; its own lesson
   'ush9-government-of-laws': 1, // about 48 min on its own page
   'ush9-government-of-laws-part-two': 1, // about 45 min, 2,208 words, 5 answers; its own lesson
-  'ush9-who-gets-a-say': 2, // about 73 min, 3,733 words, 10 answers
-  'ush9-double-security': 2, // about 73 min, 3,807 words, 10 answers
-  'ush9-the-paper-wall': 2, // about 73 min, 4,972 words, 8 answers
+  'ush9-who-gets-a-say': 1, // about 50 min, 2,418 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-who-gets-a-say-part-two': 1, // about 45 min, 2,288 words, 5 answers; its own lesson
+  'ush9-double-security': 1, // about 45 min, 2,238 words, 5 answers; its own lesson (Dec 20 2026 split)
+  'ush9-double-security-part-two': 1, // about 51 min, 2,579 words, 6 answers; its own lesson
+  'ush9-the-paper-wall': 1, // about 49 min, 2,843 words, 5 answers; its own lesson (Dec 20 2026 split)
+  'ush9-the-paper-wall-part-two': 1, // about 52 min, 3,278 words, 5 answers; its own lesson
   'ush9-semester-review': 1, // about 45 min, 2,600 words, 6 answers
   'ush9-after-the-handshake': 2, // about 68 min, 4,166 words, 8 answers
   'ush9-hold-the-line': 1, // about 42 min on its own page
@@ -32,7 +35,8 @@ export const classPeriods: Record<string, number> = {
   'ush9-whose-job': 1, // about 65 min, 3,820 words, 8 answers
   'ush9-nobody-turn-me-around': 1, // about 47 min on its own page
   'ush9-nobody-turn-me-around-part-two': 1, // about 45 min, 2,842 words, 4 answers; its own lesson
-  'ush9-the-wall-comes-down': 2, // about 75 min, 4,706 words, 9 answers
+  'ush9-the-wall-comes-down': 1, // about 50 min, 2,958 words, 5 answers; its own lesson (Dec 20 2026 split)
+  'ush9-the-wall-comes-down-part-two': 1, // about 47 min, 2,612 words, 5 answers; its own lesson
   'ush9-rust-and-chrome': 1, // about 50 min on its own page
   'ush9-rust-and-chrome-part-two': 1, // about 40 min, 2,166 words, 4 answers; its own lesson
   'ush9-lone-superpower': 1, // about 52 min on its own page
@@ -46,7 +50,8 @@ export const classPeriods: Record<string, number> = {
   'ush9-living-room-war': 1, // about 45 min on its own page
   'ush9-living-room-war-part-two': 1, // about 52 min, 2,692 words, 6 answers; its own lesson
   'ush9-the-reflecting-pool': 2, // about 66 min, 3,975 words, 8 answers
-  'ush9-help-wanted': 2, // about 72 min, 4,248 words, 9 answers
+  'ush9-help-wanted': 1, // about 53 min, 2,904 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-help-wanted-part-two': 1, // about 46 min, 2,376 words, 5 answers; its own lesson
   'ush9-same-cloth': 1, // about 43 min on its own page
   'ush9-same-cloth-part-two': 1, // about 47 min, 2,478 words, 5 answers; its own lesson
   'ush9-two-societies': 1, // about 55 min on its own page
@@ -59,8 +64,10 @@ export const classPeriods: Record<string, number> = {
   'ush9-seventy-two-years-part-two': 1, // about 47 min, 2,507 words, 5 answers; its own lesson
   'ush9-over-here': 1, // about 45 min on its own page
   'ush9-over-here-part-two': 1, // about 53 min, 2,803 words, 6 answers; its own lesson
-  'ush9-harlem-sound-1': 2, // about 70 min, 2,763 words, 11 answers
-  'ush9-harlem-sound-2': 2, // about 70 min, 2,726 words, 11 answers
+  'ush9-harlem-sound-1': 1, // about 44 min, 1,498 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-harlem-sound-1-part-two': 1, // about 50 min, 1,750 words, 7 answers; its own lesson
+  'ush9-harlem-sound-2': 1, // about 44 min, 1,478 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-harlem-sound-2-part-two': 1, // about 45 min, 1,622 words, 6 answers; its own lesson
   'ush9-wwii-1943': 2, // about 69 min, 3,722 words, 9 answers
   'ush9-wwii-1941-infamy': 2, // about 80 min, 2,969 words, 13 answers
   'ush9-wwii-1939': 3, // about 129 min, 3,754 words, 24 answers
