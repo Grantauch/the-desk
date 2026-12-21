@@ -162,14 +162,14 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
 </header>
 
 <main>
-<section>
+<section data-title="Jackie Robinson&#x27;s early life" data-who="Jackie Robinson, the youngest of five children" data-what="A boy raised by a sharecropper&#x27;s family" data-when="Born January 31, 1919" data-where="Cairo, Georgia">
   <div class="wrap reveal">
     <p>Jack Roosevelt Robinson was born on January 31, 1919, in Cairo, Georgia, the youngest of five children of sharecroppers. When his father left in 1920, his mother Mallie took all five children by train to Pasadena, California, and worked as a housekeeper. The Robinsons were one of the few Black families on their street, and white neighbors tried to push them out. The city pool let Black residents swim one day a week, the day before it was drained and cleaned.</p>
     <p>His older brother Mack ran in the 1936 Olympics in Berlin and won silver in the 200 meters, just behind Jesse Owens. Mack came home to Pasadena and swept streets for the city. Jackie was 17. He learned early that being great at a sport did not protect a Black man once he walked off the field.</p>
   </div>
 </section>
 
-<section class="dots" style="background-color:var(--news2)">
+<section data-title="Which of his four sports was his best?" data-who="Robinson at UCLA" data-what="UCLA&#x27;s first four sport letterman" data-when="1939 to 1941" data-where="UCLA" class="dots" style="background-color:var(--news2)">
   <div class="board" id="board">
     <div class="reveal" style="max-width:44rem">
       <span class="mono kick">UCLA, 1939 to 1941</span>
@@ -186,7 +186,7 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
   </div>
 </section>
 
-<section>
+<section data-title="Why Rickey cared about more than baseball" data-who="Branch Rickey" data-what="What Rickey looked for in the first Black major leaguer" data-when="1940s" data-where="Brooklyn">
   <div class="wrap reveal">
     <div class="plain">
       <h3>WHY RICKEY CARED ABOUT MORE THAN BASEBALL</h3>
@@ -196,7 +196,7 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
   </div>
 </section>
 
-<section class="dots" style="background-color:var(--news2)">
+<section data-title="The bus at Camp Hood" data-who="Robinson and the Army" data-what="A court martial after refusing to move on a bus" data-when="July 6, 1944" data-where="Camp Hood, Texas" class="dots" style="background-color:var(--news2)">
   <div class="wrap reveal">
     <span class="mono kick">Camp Hood, Texas, July 6, 1944</span>
     <h2>The bus at Camp Hood.</h2>
@@ -223,11 +223,11 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
   <p class="slog" id="slog" aria-live="polite">Six charges are filed against Lieutenant Robinson.</p>
 </section>
 
-<section>
+<section data-title="The Monarchs and Fenway Park" data-who="Robinson and the Kansas City Monarchs" data-what="Robinson&#x27;s Negro Leagues season and a Fenway tryout" data-when="1945" data-where="Kansas City and Boston">
   <div class="wrap reveal">
     <span class="mono kick">1945</span>
     <h2>The Monarchs and Fenway Park, 1945.</h2>
-    <figure class="clip right"><img src="/storyhub/bts/the-scouting-report/assets/kc.webp" alt="Jackie Robinson in a Kansas City Monarchs uniform" loading="lazy"><figcaption class="mono">Monarchs, 1945. Colorized.</figcaption></figure>
+    <figure class="clip right" data-living="reveal"><img src="/storyhub/bts/the-scouting-report/assets/kc.webp" alt="Jackie Robinson in a Kansas City Monarchs uniform" loading="lazy"><figcaption class="mono">Monarchs, 1945. Colorized.</figcaption></figure>
     <p>After his honorable discharge in November 1944, Robinson signed with the Kansas City Monarchs of the Negro American League for 400 dollars a month. He hated the endless bus rides and the restaurants and hotels that turned the team away.</p>
     <p>On April 16, 1945, he worked out at Fenway Park for the Boston Red Sox with Sam Jethroe and Marvin Williams. Wendell Smith of the Pittsburgh Courier, a leading Black newspaper, had forced the tryout with help from Isadore Muchnick, a Boston city councilman who threatened the team's permit for Sunday games. All three played well. The Red Sox never called any of them. How long do you think it took for every major league team to put a Black player on the field? Make your guess, then reveal.</p>
   </div>
@@ -393,6 +393,7 @@ h2{font-size:clamp(2rem,6vw,3.3rem);margin-bottom:1rem}
     tl.textContent='The answer is 1959, twelve years after Robinson\'s debut. Your guess was '+(d===0?'exactly right.':(Math.abs(d)+' year'+(Math.abs(d)===1?'':'s')+(d>0?' too early.':' too late.')))+' Select any block to see who broke that team\'s color line.'; });
 })();
 </script>
+<style>:root{--ctx-bg:rgba(20,20,24,.96);--ctx-ink:#f2efe8;--ctx-line:rgba(255,255,255,.3);--ctx-accent:#f2efe8;--ctx-panel-bg:#f2efe8;--ctx-panel-ink:#1a1714;--ctx-font:system-ui,sans-serif;--ctx-panel-font:Georgia,serif}</style><script src="/hubs/context-bar.js" defer></script><script src="/hubs/living-canvas.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body>
 </html>
