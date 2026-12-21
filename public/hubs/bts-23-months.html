@@ -333,7 +333,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-home" id="home">
+  <section data-title="Bad Newz" data-who="Michael Vick, born 1980" data-what="Growing up in public housing in Newport News" data-when="1980 to 2000" data-where="Ridley Circle, Newport News, Virginia" class="era e-home" id="home">
     <div class="wrap">
       <div class="split">
         <div>
@@ -360,7 +360,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-falcon" id="falcon">
+  <section data-title="The No. 1 pick" data-who="Michael Vick, the Atlanta Falcons and the San Diego Chargers" data-what="Atlanta traded up to take Vick first overall" data-when="The 2001 draft to 2006" data-where="Atlanta" class="era e-falcon" id="falcon">
     <div class="wrap">
       <p class="kicker">Atlanta Falcons · 2001 to 2006</p>
       <h2>The No. 1 pick</h2>
@@ -392,7 +392,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-road" id="road">
+  <section data-title="The house on Moonlight Road" data-who="Michael Vick" data-what="A 15 acre property bought the year he was drafted" data-when="2001" data-where="Surry County, Virginia" class="era e-road" id="road">
     <div class="wrap split">
       <div>
         <p class="kicker">1915 Moonlight Road · Surry County, Virginia</p>
@@ -412,7 +412,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-case" id="case">
+  <section data-title="The case file" data-who="Investigators and the defendants Peace, Phillips, Taylor and Vick" data-what="A federal case showing what Vick said in public was false" data-when="April to December 2007" data-where="United States v. Peace, Phillips, Taylor and Vick" class="era e-case" id="case">
     <div class="wrap">
       <p class="kicker">United States v. Peace, Phillips, Taylor and Vick</p>
       <h2>The case file</h2>
@@ -444,11 +444,11 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-pen" id="pen">
+  <section data-title="Leavenworth" data-who="Michael Vick, a federal prisoner" data-what="548 days in federal custody" data-when="2007 to 2009" data-where="The federal penitentiary at Leavenworth, Kansas" class="era e-pen" id="pen">
     <div class="wrap">
       <p class="kicker">United States Penitentiary, Leavenworth, Kansas</p>
       <h2>Leavenworth</h2>
-      <figure class="pen-photo">
+      <figure class="pen-photo" data-living="reveal">
         <img src="/storyhub/bts/23-months/assets/leavenworth.webp" alt="The domed main building of the federal penitentiary at Leavenworth behind a wide lawn" width="1280" height="601" loading="lazy">
         <figcaption>The federal penitentiary at Leavenworth. Photo: Americasroof, CC BY-SA 3.0.</figcaption>
       </figure>
@@ -481,7 +481,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-doors" id="doors">
+  <section data-title="Who let Vick back" data-who="Commissioners, coaches and the Eagles" data-what="The people who gave Vick a comeback" data-when="2009 to 2026" data-where="The NFL" class="era e-doors" id="doors">
     <div class="wrap">
       <p class="kicker">2009 to 2026</p>
       <h2>Who let Vick back</h2>
@@ -510,7 +510,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-mnf" id="mnf">
+  <section data-title="Monday Night" data-who="Vick and Kevin Kolb" data-what="Vick took over after the starter was concussed" data-when="November 15, 2010" data-where="FedExField, Landover, Maryland" class="era e-mnf" id="mnf">
     <div class="wrap">
       <p class="kicker">FedExField, Landover, Maryland · November 15, 2010</p>
       <h2>Monday Night</h2>
@@ -540,7 +540,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-chart" id="chart">
+  <section data-title="Two missing seasons" data-who="Vick across thirteen NFL seasons" data-what="Season by season running and passing numbers" data-when="Thirteen seasons over fifteen years" data-where="The NFL" class="era e-chart" id="chart">
     <div class="wrap">
       <p class="kicker">Thirteen seasons, fifteen years</p>
       <h2>Two missing seasons</h2>
@@ -574,7 +574,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
     </div>
   </section>
 
-  <section class="era e-now" id="now">
+  <section data-title="Retirement and Norfolk State" data-who="Vick and his last snaps for Pittsburgh" data-what="Retirement and a coaching role at Norfolk State" data-when="2015 to 2026" data-where="Norfolk, Virginia" class="era e-now" id="now">
     <div class="wrap">
       <p class="kicker">Norfolk, Virginia · 2017 to 2026</p>
       <h2>Retirement and Norfolk State</h2>
@@ -824,6 +824,7 @@ details.data td, details.data th { padding: 4px 10px; border-bottom: 1px solid v
   }
 })();
 </script>
+<style>:root{--ctx-bg:rgba(20,20,24,.96);--ctx-ink:#f2efe8;--ctx-line:rgba(255,255,255,.3);--ctx-accent:#f2efe8;--ctx-panel-bg:#f2efe8;--ctx-panel-ink:#1a1714;--ctx-font:system-ui,sans-serif;--ctx-panel-font:Georgia,serif}</style><script src="/hubs/context-bar.js" defer></script><script src="/hubs/living-canvas.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body>
 </html>
