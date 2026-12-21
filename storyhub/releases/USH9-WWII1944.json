@@ -6,8 +6,8 @@
   "files": [
     {
       "path": "/hubs/ush9-wwii-1944-great-crusade.html",
-      "bytes": 84422,
-      "sha256": "60b082ed522f631685d845dfef4c6976824c92cf246a2d006916f93b114e33f4"
+      "bytes": 85586,
+      "sha256": "522d133d2c73790af40669101997fbcb4e9df6711c00dd4b75f934bc3df7b5ab"
     },
     {
       "path": "/storyhub/ush9/wwii1944/assets/plate-01.webp",
@@ -218,6 +218,6 @@
       "height": 1000
     }
   ],
-  "totalBytes": 6040598,
-  "sealedAt": "2026-12-20"
+  "totalBytes": 6041762,
+  "sealedAt": "2026-12-21"
 }
