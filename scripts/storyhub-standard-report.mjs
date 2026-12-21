@@ -18,7 +18,7 @@
 //                  (F1.1 to 9.3.1) or a Common Core RH.9-10 code
 //   5. turn-in     loads desk-save.js and has at least five written answers
 //   6. context     the Who / What / When / Where bar (context-bar.js with data-who sections,
-//                  or its own data-k="who" bar)
+//                  or its own data-k="who" or .cast data-w="who" bar)
 import fs from 'node:fs';
 import path from 'node:path';
 import { storyHubs } from '../src/data/storyhubs.ts';
@@ -83,7 +83,7 @@ for (const hub of storyHubs) {
   r.canvas = /living-canvas\.js/.test(html) && /data-living=|LivingCanvas\./.test(all) || /layoutsubtree|drawElementImage/.test(all);
   r.standard = STANDARD.test(html) || STANDARD.test(hub.status || '');
   r.turnIn = /\/hubs\/desk-save\.js/.test(html) && answers >= 5;
-  r.context = (/context-bar\.js/.test(html) && /data-(who|what|when|where)=/.test(html)) || /data-k="who"/.test(all);
+  r.context = (/context-bar\.js/.test(html) && /data-(who|what|when|where)=/.test(html)) || /data-k="who"/.test(all) || /class="cast"[^]{0,600}data-w="who"/.test(all);
 
   if (r.length === false) r.fails.push(r.minutes < 40 ? `short (${r.minutes} min)` : `long (${r.minutes} min)`);
   if (r.length === null) r.notes = 'text built by JavaScript; length not measured';
