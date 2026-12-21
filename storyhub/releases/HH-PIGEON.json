@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-project-pigeon.html",
-      "bytes": 30091,
-      "sha256": "5305655abf75d9dd8cc0293edba8895dcfbd5988a0b93148c4ca5def2b6786df"
+      "bytes": 31702,
+      "sha256": "bdf7607f528411c2c2e7423b83aecfe82af73380e9a095a6454ba8d7991d44ba"
     },
     {
       "path": "/storyhub/hh/project-pigeon/assets/cover.webp",
@@ -40,6 +40,6 @@
       "sha256": "6757a9092dc26f792379be1073349af81a53f03c0490873d706949b394a780ee"
     }
   ],
-  "totalBytes": 290529,
-  "sealedAt": "2026-12-17"
+  "totalBytes": 292140,
+  "sealedAt": "2026-12-21"
 }
