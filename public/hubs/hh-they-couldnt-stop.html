@@ -264,7 +264,7 @@ footer li{margin:.25rem 0}
 </header>
 
 <!-- LEVEL 1 -->
-<section class="level l1" id="l1" aria-labelledby="l1h">
+<section data-title="The Strasbourg dancing plague" data-who="A woman who stepped into a narrow street and the people who joined her" data-what="A dancing outbreak that spread" data-when="July to September 1518" data-where="Strasbourg" class="level l1" id="l1" aria-labelledby="l1h">
   <div class="shell">
     <div class="lvhead"><span class="lvnum">Level one</span><div><p class="yr">Strasbourg · July to September 1518</p><h2 id="l1h">The Strasbourg dancing plague</h2></div></div>
     <div class="cols">
@@ -290,7 +290,7 @@ footer li{margin:.25rem 0}
     <div class="board" data-desk-skip>
       <div class="bhd"><div><h3>What made them dance?</h3>
       <p class="sub">Three explanations still get argued about. Open each clue and watch which theory it helps or hurts.</p></div>
-      <figure class="lob"><img src="/storyhub/hh/they-couldnt-stop/assets/lobster-quadrille-ink.webp" width="520" height="814" alt="Tenniel engraving of the Lobster from Alice in Wonderland, standing upright and fixing its hair in a mirror." loading="lazy"><figcaption>“Will you, won’t you, will you, won’t you, will you join the dance?” Lewis Carroll, 1865. Engraving by John Tenniel, public domain.</figcaption></figure></div>
+      <figure class="lob" data-living="reveal"><img src="/storyhub/hh/they-couldnt-stop/assets/lobster-quadrille-ink.webp" width="520" height="814" alt="Tenniel engraving of the Lobster from Alice in Wonderland, standing upright and fixing its hair in a mirror." loading="lazy"><figcaption>“Will you, won’t you, will you, won’t you, will you join the dance?” Lewis Carroll, 1865. Engraving by John Tenniel, public domain.</figcaption></figure></div>
       <div class="theories" id="theories"></div>
       <div class="clues" id="clues"></div>
       <p class="bverdict" id="bverdict" aria-live="polite"></p>
@@ -301,7 +301,7 @@ footer li{margin:.25rem 0}
 </section>
 
 <!-- LEVEL 2 -->
-<section class="level l2" id="l2" aria-labelledby="l2h">
+<section data-title="The Mad Gasser of Mattoon" data-who="Aline Kearney and her neighbors" data-what="Reports of a gas attacker" data-when="Late on September 1, 1944" data-where="Mattoon, Illinois" class="level l2" id="l2" aria-labelledby="l2h">
   <div class="shell">
     <div class="lvhead"><span class="lvnum">Level two</span><div><p class="yr">Mattoon, Illinois · September 1944</p><h2 id="l2h">The Mad Gasser of Mattoon</h2></div></div>
     <div class="prose">
@@ -321,7 +321,7 @@ footer li{margin:.25rem 0}
 </section>
 
 <!-- LEVEL 3 -->
-<section class="level l3" id="l3" aria-labelledby="l3h">
+<section data-title="The Tanganyika laughter epidemic" data-who="Girls at a boarding school" data-what="An outbreak of laughing that spread" data-when="January 30, 1962" data-where="Kashasha, Tanganyika" class="level l3" id="l3" aria-labelledby="l3h">
   <div class="shell">
     <div class="lvhead"><span class="lvnum">Level three</span><div><p class="yr">Kashasha, Tanganyika · January 1962</p><h2 id="l3h">The Tanganyika laughter epidemic</h2></div></div>
     <div class="prose">
@@ -356,7 +356,7 @@ footer li{margin:.25rem 0}
 </section>
 
 <!-- LEVEL 4 -->
-<section class="level l4" id="l4" aria-labelledby="l4h">
+<section data-title="Tics spread through social media" data-who="Jan Zimmermann, a 22 year old, and his viewers" data-what="Tic like behavior spreading through online videos" data-when="February 2019 and 2019 to 2021" data-where="Germany, the UK and the US" class="level l4" id="l4" aria-labelledby="l4h">
   <div class="shell">
     <div class="lvhead"><span class="lvnum">Level four</span><div><p class="yr">Germany, the UK and the US · 2019 to 2021</p><h2 id="l4h">Tics spread through social media</h2></div></div>
     <div class="prose">
@@ -374,7 +374,7 @@ footer li{margin:.25rem 0}
 </section>
 
 <!-- LEVEL 5 -->
-<section class="level l5" id="l5" aria-labelledby="l5h">
+<section data-title="Havana Syndrome" data-who="American diplomats" data-what="Reports of a piercing sound and illness" data-when="Late 2016 to today" data-where="Havana, Cuba" class="level l5" id="l5" aria-labelledby="l5h">
   <div class="shell">
     <div class="lvhead"><span class="lvnum">Level five</span><div><p class="yr">Havana, Cuba · 2016 to today</p><h2 id="l5h">Havana Syndrome</h2></div></div>
     <div class="prose">
@@ -545,6 +545,7 @@ footer li{margin:.25rem 0}
   [].forEach.call(document.querySelectorAll('.video[data-yt]'),function(box){var b=box.querySelector('button.play');b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+box.getAttribute('data-yt')+'?rel=0&playsinline=1&autoplay=1';f.title='Associated Press recording from Havana, 2017';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;box.innerHTML='';box.appendChild(f)})});
 })();
 </script>
+<style>:root{--ctx-bg:rgba(20,20,24,.96);--ctx-ink:#f2efe8;--ctx-line:rgba(255,255,255,.3);--ctx-accent:#f2efe8;--ctx-panel-bg:#f2efe8;--ctx-panel-ink:#1a1714;--ctx-font:system-ui,sans-serif;--ctx-panel-font:Georgia,serif}</style><script src="/hubs/context-bar.js" defer></script><script src="/hubs/living-canvas.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body>
 </html>

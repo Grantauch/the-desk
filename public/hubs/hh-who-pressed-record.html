@@ -237,7 +237,7 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
   <div class="parthead"><b>Part One · Dean and Butterfield</b><span>Sources A and B</span></div>
 
   <!-- A -->
-  <article class="src">
+  <article data-title="John Dean testifies" data-who="John Dean and Senate investigators" data-what="Testimony about the Watergate break in and Nixon&#x27;s role" data-when="June 25, 1973 (the break in was June 17, 1972)" data-where="The Watergate building and the Senate, Washington" class="src">
     <header><div class="letter">A</div><div class="htxt"><b>John Dean Testifies</b><span>June 25, 1973</span></div><div class="reel">REEL 01</div></header>
     <div class="body">
       <p>On June 17, 1972, five men were arrested inside the Democratic Party's offices at the Watergate building in Washington. The money in their pockets traced back to the committee working to reelect President Nixon. That November Nixon won 49 states.</p>
@@ -273,11 +273,11 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
   </article>
 
   <!-- B -->
-  <article class="src">
+  <article data-title="Butterfield reveals the taping system" data-who="Alexander Butterfield and Senate lawyer Donald Sanders" data-what="The disclosure that Nixon recorded conversations" data-when="July 13 and 16, 1973" data-where="Washington" class="src">
     <header><div class="letter">B</div><div class="htxt"><b>Butterfield Reveals the Taping System</b><span>July 13 and 16, 1973</span></div><div class="reel">REEL 02</div></header>
     <div class="body">
       <p>On Friday, July 13, Senate staff interviewed Alexander Butterfield, a former aide who had worked a few steps from the Oval Office. A Republican staff lawyer, Donald Sanders, asked whether Dean might be right that some conversations had been recorded. Butterfield told him the truth. Three days later, on live television, Fred Thompson asked him again.</p>
-      <blockquote class="tape"><p><b>THOMPSON:</b> Mr. Butterfield, are you aware of the installation of any listening devices in the Oval Office of the President?</p><p><b>BUTTERFIELD:</b> I was aware of listening devices, yes, sir.</p><cite>Senate Watergate Committee, July 16, 1973</cite></blockquote>
+      <blockquote class="tape" data-living="lamp"><p><b>THOMPSON:</b> Mr. Butterfield, are you aware of the installation of any listening devices in the Oval Office of the President?</p><p><b>BUTTERFIELD:</b> I was aware of listening devices, yes, sir.</p><cite>Senate Watergate Committee, July 16, 1973</cite></blockquote>
       <p>In February 1971 the Secret Service had hidden seven microphones in the Oval Office and two in the Cabinet Room, and later added four in Nixon's private office across the street. The Oval Office microphones switched on by themselves when someone spoke. Only a handful of people knew, including Nixon, his chief of staff H. R. Haldeman, and Butterfield. By July 1973 the system had captured about 3,400 hours of conversation.</p>
       <div class="pair">
         <figure class="photo"><img src="/storyhub/hh/who-pressed-record/assets/t03-butterfield.jpg" alt="Alexander Butterfield in a suit writing at a desk in front of bookshelves." loading="lazy" width="450" height="450"><figcaption>Alexander Butterfield, who ran the Federal Aviation Administration by the time he testified. He died in March 2026 at 99.<span class="credit">About 1973 · Federal Aviation Administration</span></figcaption></figure>
@@ -294,7 +294,7 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
   <div class="parthead"><b>Part Two · The Fight for the Tapes</b><span>Sources C and D</span></div>
 
   <!-- C -->
-  <article class="src">
+  <article data-title="The 18 and a half minute gap" data-who="Nixon, special prosecutor Cox and an appeals court" data-what="Fights over the tapes and a gap in one recording" data-when="October 1973 to January 1974" data-where="Washington" class="src">
     <header><div class="letter">C</div><div class="htxt"><b>The 18 and a Half Minute Gap</b><span>October 1973 to January 1974</span></div><div class="reel">REEL 03</div></header>
     <div class="body">
       <p>An appeals court upheld an order for Nixon to give the tapes to a judge to review privately. Nixon offered summaries checked by a senator instead. Cox refused. On October 20, 1973, Nixon ordered Attorney General Elliot Richardson to fire him. Richardson resigned rather than do it. His deputy, William Ruckelshaus, also refused. Solicitor General Robert Bork then fired Cox. Newspapers called it the Saturday Night Massacre.</p>
@@ -331,7 +331,7 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
   </article>
 
   <!-- D -->
-  <article class="src">
+  <article data-title="United States v. Nixon" data-who="Special prosecutor Leon Jaworski and President Nixon" data-what="A subpoena for 64 conversations and edited transcripts" data-when="April to July 1974" data-where="Washington and the Supreme Court" class="src">
     <header><div class="letter">D</div><div class="htxt"><b>United States v. Nixon</b><span>April to July 1974</span></div><div class="reel">REEL 04</div></header>
     <div class="body">
       <p>The new special prosecutor, Leon Jaworski, subpoenaed 64 more conversations. On April 29, 1974, Nixon went on television beside a stack of binders and released more than 1,200 pages of edited transcripts instead of the tapes. Wherever the President had cursed, the pages said <i>expletive deleted</i>.</p>
@@ -361,7 +361,7 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
   <div class="parthead"><b>Part Three · The June 23 Tape</b><span>Source E</span></div>
 
   <!-- E -->
-  <article class="src">
+  <article data-title="The Smoking Gun tape" data-who="Haldeman and Nixon" data-what="A recording made six days after the break in" data-when="Recorded June 23, 1972; released August 5, 1974" data-where="The White House" class="src">
     <header><div class="letter">E</div><div class="htxt"><b>The Smoking Gun Tape</b><span>Recorded June 23, 1972 · released August 5, 1974</span></div><div class="reel">REEL 05</div></header>
     <div class="body">
       <p>One of the conversations the Court forced into the open was recorded on June 23, 1972, six days after the break in. Haldeman told Nixon the FBI was tracing the burglars' money. His plan was to have the deputy director of the CIA, Vernon Walters, tell the acting head of the FBI, L. Patrick Gray, to back off by claiming the case touched national security. It did not.</p>
@@ -567,6 +567,7 @@ textarea:focus{outline:0;border-color:var(--red);background:#fbfaf7}
   });
 })();
 </script>
+<style>:root{--ctx-bg:rgba(20,20,24,.96);--ctx-ink:#f2efe8;--ctx-line:rgba(255,255,255,.3);--ctx-accent:#f2efe8;--ctx-panel-bg:#f2efe8;--ctx-panel-ink:#1a1714;--ctx-font:system-ui,sans-serif;--ctx-panel-font:Georgia,serif}</style><script src="/hubs/context-bar.js" defer></script><script src="/hubs/living-canvas.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body>
 </html>
