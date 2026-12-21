@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-20",
-  "catalogueCount": 149,
+  "catalogueCount": 153,
   "hubs": [
     {
       "hub": "bts-mosquito-bowl.html",
@@ -408,7 +408,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-wwii-1944-great-crusade-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-wwii-1942-turning-tides.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1942-turning-tides-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
@@ -423,7 +433,17 @@
       "legacyStorageMovedToTab": false
     },
     {
+      "hub": "ush9-wwii-1941-infamy-part-two.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
       "hub": "ush9-wwii-1943.html",
+      "mode": "assignment",
+      "legacyStorageMovedToTab": false
+    },
+    {
+      "hub": "ush9-wwii-1943-part-two.html",
       "mode": "assignment",
       "legacyStorageMovedToTab": false
     },
