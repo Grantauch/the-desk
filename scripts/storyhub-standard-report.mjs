@@ -11,7 +11,7 @@
 //
 // The six requirements:
 //   1. length      about one 55 minute period: 40 to 70 minutes by the storyhub-class-periods.ts formula
-//                  (visible words / 150 + 4 per written answer + 10). Aim for 45 to 65.
+//                  (visible words / 150 + 4 per written answer, 2 per short "mini" box, + 10). Aim for 45 to 65.
 //   2. standalone  not a "part one" / "part two" of a set, by catalog title and page title
 //   3. canvas      HTML-in-Canvas (living-canvas.js, data-living, or its own layoutsubtree code)
 //   4. standard    a learning standard named on the page: a Michigan USHG code
@@ -69,12 +69,17 @@ for (const hub of storyHubs) {
   }
   const html = fs.readFileSync(file, 'utf8');
   const all = html + ownScripts(html);
-  const answers = (html.match(/<textarea\b/gi) || []).length;
+  // Same rule as storyhub-class-periods.ts: a short answer box (class "mini") is 2 minutes,
+  // a full written answer 4. Boxes marked data-desk-uncounted are notes, not answers.
+  const boxes = (html.match(/<textarea\b[^>]*>/gi) || []).filter(t => !/\bdata-desk-uncounted\b/i.test(t));
+  const answers = boxes.length;
+  const short = boxes.filter(t => /\bclass="[^"]*\bmini\b/i.test(t)).length;
   const w = words(html);
   const jsBuilt = w < 900 && answers <= 1;
   r.words = w;
   r.answers = answers;
-  r.minutes = jsBuilt ? null : Math.round(w / 150 + 4 * answers + 10);
+  if (short) r.shortAnswers = short;
+  r.minutes = jsBuilt ? null : Math.round(w / 150 + 4 * (answers - short) + 2 * short + 10);
 
   r.length = jsBuilt ? null : r.minutes >= 40 && r.minutes <= 70;
   // Split sets keep their old -part-two URLs so saved work survives, so judge by the names a student sees.

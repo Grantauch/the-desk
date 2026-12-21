@@ -72,10 +72,12 @@ export const classPeriods: Record<string, number> = {
   'ush9-wwii-1943-part-two': 1, // about 46 min, 2,420 words, 5 answers; its own lesson
   'ush9-wwii-1941-infamy': 1, // about 48 min, 2,156 words, 6 answers; its own lesson (Dec 20 2026 split)
   'ush9-wwii-1941-infamy-part-two': 1, // about 48 min, 1,450 words, 7 answers; its own lesson
-  'ush9-wwii-1939': 3, // about 129 min, 3,754 words, 24 answers
+  'ush9-wwii-1939': 1, // about 62 min, 2,943 words, 8 answers; its own lesson (Dec 20 2026 split)
+  'ush9-wwii-1939-part-two': 1, // about 68 min, 2,150 words, 17 answers (12 short); its own lesson
   'ush9-wwii-1942-turning-tides': 1, // about 52 min, 2,061 words, 7 answers; its own lesson (Dec 20 2026 split)
   'ush9-wwii-1942-turning-tides-part-two': 1, // about 52 min, 2,170 words, 7 answers; its own lesson
-  'ush9-1938-the-storm-gathers': 2, // about 104 min, 2,995 words, 19 answers
+  'ush9-1938-the-storm-gathers': 1, // about 44 min, 2,170 words, 5 answers; its own lesson (Dec 20 2026 split)
+  'ush9-1938-the-storm-gathers-part-two': 1, // about 55 min, 1,600 words, 14 answers (11 short); its own lesson
   'ush9-the-piece-of-paper': 1, // about 33 min, 756 words, 5 answers
   'ush9-wwii-1944-great-crusade': 1, // about 52 min, 2,650 words, 6 answers; its own lesson (Dec 20 2026 split)
   'ush9-wwii-1944-great-crusade-part-two': 1, // about 44 min, 2,125 words, 5 answers; its own lesson
@@ -180,7 +182,8 @@ export const classPeriods: Record<string, number> = {
   'bts-the-scouting-report': 1, // about 43 min, 1,332 words, 6 answers (Dec 17 2026: grown to a full period)
   'bts-the-bargain': 1, // about 41 min, 1,010 words, 6 answers (Dec 17 2026: grown to a full period)
   'bts-who-lost-when-robinson-won': 1, // about 42 min, 1,184 words, 6 answers (Dec 17 2026: grown to a full period)
-  'ush9-wwii-1940': 2, // about 72 min, 1,768 words, 13 answers
+  'ush9-wwii-1940': 1, // about 42 min, 1,170 words, 6 answers; its own lesson (Dec 20 2026 split)
+  'ush9-wwii-1940-part-two': 1, // about 46 min, 1,270 words, 7 answers; its own lesson
   'bts-final-review': 2, // about 70 min, 4,600 words, 9 answers, 10 practice questions
   'bts-final-exam': 1, // about 50 min, 1,500 words, 11 answers with about 565 words of writing
   'hh-case-file': 3, // three day exam project: 32 answers, research time, presentations on a fourth day
