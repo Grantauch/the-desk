@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/ush9-wwii-1943.html",
-      "bytes": 155629,
-      "sha256": "a37b5d351785ae2247dacb048b33e386f69e15a5940be8186f93da1df7969830"
+      "bytes": 157174,
+      "sha256": "3202c50f00728a6a66ddde4f0125a77e6c960841acb72a48c7b9771e413f9d8e"
     },
     {
       "path": "/storyhub/ush9/1943/assets/sicily-ruins.webp",
@@ -142,6 +142,6 @@
       "height": 816
     }
   ],
-  "totalBytes": 2545671,
-  "sealedAt": "2026-12-20"
+  "totalBytes": 2547216,
+  "sealedAt": "2026-12-21"
 }
