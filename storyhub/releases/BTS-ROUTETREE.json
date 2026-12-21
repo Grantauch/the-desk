@@ -612,8 +612,8 @@
     },
     {
       "path": "/hubs/bts-route-tree-a.html",
-      "bytes": 95293,
-      "sha256": "f01ac62a11e8ea5fefe0813585061b153996462183d201e95d8bbf9b2e17c9bb"
+      "bytes": 96376,
+      "sha256": "d8b0d92a13f20625987c64a4a8910192677a92f587ca774c7a149a76cebf7ccd"
     },
     {
       "path": "/hubs/bts-route-tree-full-reference.html",
@@ -622,12 +622,12 @@
     },
     {
       "path": "/hubs/bts-route-tree-b.html",
-      "bytes": 94482,
-      "sha256": "7a35e913916183f57f92fb7b7ccaeab4a6dbae50e12c40c4f9d0e9723a5f496c"
+      "bytes": 95512,
+      "sha256": "0a0a7adcf77a6dfa60d64b24968eb14dd8cd62bb9fe4e8bf56edd0b826708db0"
     }
   ],
-  "totalBytes": 10814998,
-  "sealedAt": "2026-12-17",
+  "totalBytes": 10817111,
+  "sealedAt": "2026-12-21",
   "assignmentRoutes": [
     "/hubs/bts-route-tree-a.html",
     "/hubs/bts-route-tree-b.html"
