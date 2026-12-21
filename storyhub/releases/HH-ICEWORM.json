@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/hh-bytesize-iceworm.html",
-      "bytes": 33482,
-      "sha256": "4b97ea620bc894332bb6acef6ec4de91b5470afc10417f6d5ee0ef3f5a369112"
+      "bytes": 35367,
+      "sha256": "862bebbe50a04e7537576874b852a7be34cf384daaca7f8d8db22208503259d1"
     },
     {
       "path": "/storyhub/hh/iceworm/assets/cover.webp",
@@ -56,6 +56,6 @@
       "height": 1220
     }
   ],
-  "totalBytes": 623478,
-  "sealedAt": "2026-12-17"
+  "totalBytes": 625363,
+  "sealedAt": "2026-12-21"
 }
