@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/ush9-bytesize-the-line-that-wouldnt-move.html",
-      "bytes": 53532,
-      "sha256": "f0094ee43f08b2d143e32f3f0ae04481c48d2e13f3e664c1e20621914ce0e6a7"
+      "bytes": 54748,
+      "sha256": "dcfc92a6cb506794deef685f4075d46dab69d71e853e5078043570629d69a767"
     },
     {
       "path": "/storyhub/ush9/the-line-that-wouldnt-move/assets/cover.svg",
@@ -32,6 +32,6 @@
       "sha256": "d87cae6faf167b0ca194ce307de3911fc5da87fba385f3cff819eae28c290f16"
     }
   ],
-  "totalBytes": 1868077,
-  "sealedAt": "2026-12-17"
+  "totalBytes": 1869293,
+  "sealedAt": "2026-12-21"
 }

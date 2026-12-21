@@ -240,7 +240,7 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;margin-b
     </div>
   </section>
 
-  <section id="map1">
+  <section data-title="The alliances of 1914" data-who="Germany, Austria-Hungary, Italy, France, Russia and Britain" data-what="The Triple Alliance and the Triple Entente" data-when="1879 to 1907, then June 1914" data-where="Europe" id="map1">
     <div class="wrap">
       <p class="kicker">Map 1 · Europe in June 1914</p>
       <h2>The alliances of 1914</h2>
@@ -274,7 +274,7 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;margin-b
     </div>
   </section>
 
-  <section id="map2">
+  <section data-title="European empires around the world" data-who="European powers and the lands they ruled" data-what="Rivalry over colonies, including Morocco in 1905" data-when="1914" data-where="Africa and the wider world" id="map2">
     <div class="wrap">
       <p class="kicker">Map 2 · The world in 1914</p>
       <h2>European empires around the world in 1914</h2>
@@ -305,13 +305,13 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;margin-b
           <div class="bars" id="bars"><div class="bar"><span>Britain</span><span class="track" aria-hidden="true"><i class="fill" style="width:99.6%"></i><i class="fill home"></i></span><span class="x">≈102×</span></div><div class="bar"><span>France</span><span class="track" aria-hidden="true"><i class="fill" style="width:20.8%"></i><i class="fill home"></i></span><span class="x">≈21×</span></div><div class="bar"><span>Germany</span><span class="track" aria-hidden="true"><i class="fill" style="width:5.2%"></i><i class="fill home"></i></span><span class="x">≈5×</span></div><div class="bar"><span>Italy</span><span class="track" aria-hidden="true"><i class="fill" style="width:5.6%"></i><i class="fill home"></i></span><span class="x">≈6×</span></div><div class="bar"><span>Belgium</span><span class="track" aria-hidden="true"><i class="fill" style="width:73.4%"></i><i class="fill home"></i></span><span class="x">≈75×</span></div><div class="bar"><span>Portugal</span><span class="track" aria-hidden="true"><i class="fill" style="width:21.5%"></i><i class="fill home"></i></span><span class="x">≈22×</span></div><div class="bar"><span>Netherlands</span><span class="track" aria-hidden="true"><i class="fill" style="width:54.9%"></i><i class="fill home"></i></span><span class="x">≈56×</span></div></div>
         </div>
         <div>
-          <blockquote>"We do not want to put anyone in the shade, but we too demand our place in the sun."<cite>Bernhard von Bülow, German foreign secretary, speaking to the Reichstag on December 6, 1897</cite></blockquote>
+          <blockquote data-living="lamp">"We do not want to put anyone in the shade, but we too demand our place in the sun."<cite>Bernhard von Bülow, German foreign secretary, speaking to the Reichstag on December 6, 1897</cite></blockquote>
           <p>Germany unified in 1871, while Britain and France already held overseas empires. German leaders sought more colonies and a larger navy. In German South West Africa, now Namibia, German troops killed tens of thousands of Herero and Nama people between 1904 and 1908 after they rose up against German rule.</p>
         </div>
       </div>
     </div>
   </section>
-  <section id="sarajevo">
+  <section data-title="A wrong turn in Sarajevo" data-who="Archduke Franz Ferdinand, Sophie and a 19 year old student" data-what="Two shots fired into an open car" data-when="Sunday, June 28, 1914" data-where="Franz Joseph Street, Sarajevo" id="sarajevo">
     <div class="wrap split">
       <div>
         <p class="kicker">Sarajevo · Sunday, June 28, 1914</p>
@@ -336,7 +336,7 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;margin-b
     </div>
   </section>
 
-  <section id="map3">
+  <section data-title="The July Crisis" data-who="Austria-Hungary, Serbia and the alliance partners" data-what="Ten key events as the crisis spread" data-when="June 28 to August 4, 1914" data-where="Europe" id="map3">
     <div class="wrap">
       <p class="kicker">Map 3 · The July Crisis</p>
       <h2>Step through the thirty seven days</h2>
@@ -370,7 +370,7 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;margin-b
     </div>
   </section>
 
-  <section id="map4">
+  <section data-title="Six weeks to Paris" data-who="German planners Alfred von Schlieffen and Helmuth von Moltke" data-what="A plan to sweep through Belgium and defeat France" data-when="1914" data-where="Belgium and France" id="map4">
     <div class="wrap">
       <p class="kicker">Map 4 · The Western Front, 1914</p>
       <h2>Six weeks to Paris</h2>
@@ -463,5 +463,6 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;margin-b
  $('theme').onclick=()=>{const dark=getComputedStyle(document.documentElement).colorScheme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';$('theme').setAttribute('aria-pressed',String(dark));$('theme').textContent=dark?'Use light map':'Use dark map';};
 })();
 </script>
+<style>:root{--ctx-bg:rgba(20,20,24,.96);--ctx-ink:#f2efe8;--ctx-line:rgba(255,255,255,.3);--ctx-accent:#f2efe8;--ctx-panel-bg:#f2efe8;--ctx-panel-ink:#1a1714;--ctx-font:system-ui,sans-serif;--ctx-panel-font:Georgia,serif}</style><script src="/hubs/context-bar.js" defer></script><script src="/hubs/living-canvas.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body></html>

@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/ush9-bytesize-marne.html",
-      "bytes": 40995,
-      "sha256": "96b434171fe96b571fd192747bc8b0d2bf79f8e6f4ef3732b0fba18a1bdd30f1"
+      "bytes": 43205,
+      "sha256": "99d9b9ed870b512199147b91d0761a576e414e7751f6b4c53a2842e52af26b77"
     },
     {
       "path": "/storyhub/ush9/marne/assets/marne.js",
@@ -144,6 +144,6 @@
       "sha256": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f"
     }
   ],
-  "totalBytes": 1612337,
-  "sealedAt": "2026-12-17"
+  "totalBytes": 1614547,
+  "sealedAt": "2026-12-21"
 }
