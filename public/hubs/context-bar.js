@@ -21,7 +21,7 @@
  *
  * The bar sits along the bottom of the screen. desk-save.js already lifts its
  * Read aloud and save controls above fixed bars, so nothing is covered.
- * Hubs that already have their own #cast bar are left alone.
+ * Hubs that already have their own who/what/when/where bar (data-k or data-w) are left alone.
  * Nothing is sent anywhere.
  */
 (function () {
@@ -33,7 +33,7 @@
   var SEL = '[data-who],[data-what],[data-when],[data-where]';
 
   function start() {
-    if (document.getElementById('cast') || document.getElementById('desk-context-bar')) return;
+    if (document.querySelector('[data-k="who"], [data-w="who"]') || document.getElementById('desk-context-bar')) return;
     var secs = Array.prototype.slice.call(document.querySelectorAll(SEL)).filter(function (s) {
       return !s.closest('#desk-context-bar') && s.tagName !== 'BUTTON';
     });
