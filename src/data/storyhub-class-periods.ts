@@ -86,7 +86,9 @@ export const classPeriods: Record<string, number> = {
   'curriculum-when-america-broke-part-three': 1, // about 45 min, 980 words, 7 answers; its own lesson
   'curriculum-america-on-the-brink': 1, // about 62 min, 2,767 words, 9 answers
   'curriculum-alphabet-soup': 1, // text drawn by script, set by hand
-  'curriculum-great-depression-chronicle': 2, // text drawn by script, set by hand
+  'curriculum-great-depression-chronicle': 1, // text drawn by script; chapters 1-5, 12 answers
+  'curriculum-great-depression-chronicle-part-two': 1, // chapters 6-8, 6 answers
+  'curriculum-great-depression-chronicle-part-three': 1, // chapters 9-11, 29 answers incl. the 8-file evidence desk; runs long
   'curriculum-the-price-of-peace': 1, // about 38 min, 2,076 words, 4 answers
   'curriculum-the-world-on-the-table': 1, // about 33 min, 3,098 words, 1 answer
   'curriculum-the-kingfish': 1, // text drawn by script, set by hand
