@@ -91,7 +91,8 @@ export const classPeriods: Record<string, number> = {
   'curriculum-great-depression-chronicle-part-three': 1, // chapters 9-11, 29 answers incl. the 8-file evidence desk; runs long
   'curriculum-the-price-of-peace': 1, // about 38 min, 2,076 words, 4 answers
   'curriculum-the-world-on-the-table': 1, // about 33 min, 3,098 words, 1 answer
-  'curriculum-the-kingfish': 1, // text drawn by script, set by hand
+  'curriculum-the-kingfish': 1, // steps 1-5, 8 written answers
+  'curriculum-the-kingfish-part-two': 1, // steps 6-10, 12 written answers
   'curriculum-wall-street-1929': 2, // text drawn by script, set by hand
   'curriculum-roaring-twenties-chronicle': 2, // text drawn by script, set by hand
   'curriculum-america-at-a-crossroads': 1, // text drawn by script; one investigation, 60 min, 11 answers
