@@ -67,7 +67,13 @@ for (const hub of storyHubs) {
     results.push(r);
     continue;
   }
-  const html = fs.readFileSync(file, 'utf8');
+  let html = fs.readFileSync(file, 'utf8');
+  // A loader page fetches its text from part files, so judge the assembled page.
+  const loader = html.match(/base='(\/hubs\/[^']+\/)';const files=\[([^\]]*)\]/);
+  if (loader) {
+    const names = [...loader[2].matchAll(/'([^']+)'/g)].map(m => m[1]);
+    html += names.map(n => { const f = path.join(pub, loader[1], n); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : ''; }).join('');
+  }
   const all = html + ownScripts(html);
   // Same rule as storyhub-class-periods.ts: a short answer box (class "mini") is 2 minutes,
   // a full written answer 4. Boxes marked data-desk-uncounted are notes, not answers.
