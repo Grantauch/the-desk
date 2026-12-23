@@ -300,7 +300,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
 
 <div class="col" data-desk-resume style="padding-top:30px"></div>
 
-<section id="plan">
+<section data-title="How the exam works" data-who="You and classmates who each cover a different topic" data-what="How the four days of the exam run" data-when="Four days" data-where="Your classroom" id="plan">
   <div class="wrap">
     <p class="kicker">How the exam works</p>
     <h2>How the four days run.</h2>
@@ -315,7 +315,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section id="verdicts" style="padding-top:20px">
+<section data-title="The four verdicts" data-who="You, as the judge of your case" data-what="The four possible rulings: documented, partly true, unproven or debunked" id="verdicts" style="padding-top:20px">
   <div class="wrap">
     <p class="kicker">The four verdicts</p>
     <h2>Your file ends in one ruling.</h2>
@@ -338,7 +338,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section class="drawer" id="drawer">
+<section data-title="The drawer" data-who="You, choosing from thirty-four open cases" data-what="Claiming one conspiracy theory to test against the evidence" class="drawer" id="drawer">
   <div class="wrap">
     <p class="kicker">The drawer</p>
     <h2>Thirty four open cases.</h2>
@@ -460,7 +460,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section id="day1">
+<section data-title="Day 1: The Claim" data-who="You" data-what="Claiming a case and describing the theory and the official story" data-when="Due at the bell, Day 1" data-where="Your classroom" id="day1">
   <div class="col">
     <p class="kicker">Day 1</p>
     <h2>The Claim</h2>
@@ -492,7 +492,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section id="sources" style="padding-top:20px">
+<section data-title="Before you dig" data-who="You, as the researcher" data-what="What counts as evidence, starting with the difference between primary and other sources" id="sources" style="padding-top:20px">
   <div class="wrap">
     <p class="kicker">Before you dig</p>
     <h2>What counts as evidence.</h2>
@@ -506,7 +506,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
         <li>Cite who made it, the title, the date and a link. Every source you list is something you opened and read yourself.</li>
       </ul>
       <div>
-        <figure class="plate">
+        <figure class="plate" data-living="reveal">
           <img src="/storyhub/hh/case-file/vonbraun.webp" alt="Wernher von Braun, his left arm in a cast, stands among American soldiers and German men outside a building." width="1280" height="971" loading="lazy">
           <figcaption>Wernher von Braun, center, with his arm in a cast, after surrendering to the U.S. Army in Bavaria, May 1945.<span>NASA Marshall Space Flight Center 6517789</span></figcaption>
         </figure>
@@ -525,7 +525,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section id="day2" style="padding-top:20px">
+<section data-title="Day 2: The Evidence" data-who="You" data-what="Collecting at least five sources and marking each one" data-when="Due at the bell, Day 2" data-where="Your classroom" id="day2" style="padding-top:20px">
   <div class="col">
     <p class="kicker">Day 2</p>
     <h2>The Evidence</h2>
@@ -669,7 +669,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section id="day3" style="padding-top:20px">
+<section data-title="Day 3: The Verdict" data-who="You" data-what="Choosing a verdict and writing a 200 to 300 word argument" data-when="Due at the bell, Day 3" data-where="Your classroom" id="day3" style="padding-top:20px">
   <div class="col">
     <p class="kicker">Day 3</p>
     <h2>The Verdict</h2>
@@ -727,7 +727,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   </div>
 </section>
 
-<section class="drawer present" id="day4">
+<section data-title="Day 4: Two minutes at the front" data-who="You and your class" data-what="A four-slide presentation, a class vote on your verdict and the reveal" data-when="Day 4" data-where="Your classroom" class="drawer present" id="day4">
   <div class="wrap">
     <p class="kicker">Day 4</p>
     <h2>Two minutes at the front.</h2>
@@ -1019,6 +1019,7 @@ footer{background:var(--walnut);color:#bfae8e;font:400 .8rem/1.5 var(--type);pad
   window.addEventListener('focus', sync);
 })();
 </script>
+<style>:root{--ctx-bg:rgba(20,20,24,.96);--ctx-ink:#f2efe8;--ctx-line:rgba(255,255,255,.3);--ctx-accent:#f2efe8;--ctx-panel-bg:#f2efe8;--ctx-panel-ink:#1a1714;--ctx-font:system-ui,sans-serif;--ctx-panel-font:Georgia,serif}</style><script src="/hubs/context-bar.js" defer></script><script src="/hubs/living-canvas.js" defer></script>
 <script src="/hubs/desk-save.js" defer></script>
 </body>
 </html>
