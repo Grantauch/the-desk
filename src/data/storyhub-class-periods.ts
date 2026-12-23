@@ -92,7 +92,10 @@ export const classPeriods: Record<string, number> = {
   'curriculum-the-kingfish': 1, // text drawn by script, set by hand
   'curriculum-wall-street-1929': 2, // text drawn by script, set by hand
   'curriculum-roaring-twenties-chronicle': 2, // text drawn by script, set by hand
-  'curriculum-america-at-a-crossroads': 2, // text drawn by script, set by hand
+  'curriculum-america-at-a-crossroads': 1, // text drawn by script; one investigation, 60 min, 11 answers
+  'curriculum-america-at-a-crossroads-part-two': 1, // one investigation, 40-60 min, 7 answers
+  'curriculum-america-at-a-crossroads-part-three': 1, // one investigation, 60 min, 11 answers
+  'curriculum-america-at-a-crossroads-part-four': 1, // one investigation, 60-75 min, 14 answers
   'bts-redeem-team': 1, // about 33 min, 3,217 words, 1 answer
   'ush9-roaring-twenties-nation-divided': 1, // about 34 min, 2,682 words, 2 answers
   'hh-lcn-rise': 1, // about 31 min, 386 words, 5 answers
