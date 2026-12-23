@@ -54,7 +54,7 @@ function words(html) {
   return (t.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || []).length;
 }
 
-const STANDARD = /\b(?:Michigan[^<"]{0,24}?(?:F[1-3]\.[1-3]|[6-9]\.[1-3]\.[1-5])|RH\.9-10\.\d{1,2})\b/i;
+const STANDARD = /\b(?:Michigan[^<"]{0,24}?(?:F[1-3]\.[1-3]|[6-9]\.[1-3]\.[1-5])|(?:RH|W)\.9-10\.\d{1,2})\b/i;
 const PART = /\bpart[\s-]*(one|two|three|1|2|3|ii|iii)\b/i;
 
 const results = [];
@@ -75,7 +75,8 @@ for (const hub of storyHubs) {
   const answers = boxes.length;
   const short = boxes.filter(t => /\bclass="[^"]*\bmini\b/i.test(t)).length;
   const w = words(html);
-  const jsBuilt = w < 900 && answers <= 1;
+  // A page whose few visible words sit beside big own scripts builds its story in the browser, so its length cannot be read here.
+  const jsBuilt = w < 900 && (answers <= 1 || all.length - html.length > 40000);
   r.words = w;
   r.answers = answers;
   if (short) r.shortAnswers = short;
@@ -85,10 +86,10 @@ for (const hub of storyHubs) {
   // Split sets keep their old -part-two URLs so saved work survives, so judge by the names a student sees.
   const pageTitle = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
   r.standalone = !PART.test(hub.title) && !PART.test(pageTitle);
-  r.canvas = /living-canvas\.js/.test(html) && /data-living=|LivingCanvas\./.test(all) || /layoutsubtree|drawElementImage/.test(all);
+  r.canvas = /living-canvas\.js/.test(html) && /data-living(?:=|['"]\s*:)|LivingCanvas\./.test(all) || /layoutsubtree|drawElementImage/.test(all);
   r.standard = STANDARD.test(html) || STANDARD.test(hub.status || '');
   r.turnIn = /\/hubs\/desk-save\.js/.test(html) && answers >= 5;
-  r.context = (/context-bar\.js/.test(html) && /data-(who|what|when|where)=/.test(html)) || /data-k="who"/.test(all) || /class="cast"[^]{0,600}data-w="who"/.test(all);
+  r.context = (/context-bar\.js/.test(html) && /data-(who|what|when|where)(?:=|['"]\s*:)/.test(all)) || /data-k="who"/.test(all) || /class="cast"[^]{0,600}data-w="who"/.test(all);
 
   if (r.length === false) r.fails.push(r.minutes < 40 ? `short (${r.minutes} min)` : `long (${r.minutes} min)`);
   if (r.length === null) r.notes = 'text built by JavaScript; length not measured';

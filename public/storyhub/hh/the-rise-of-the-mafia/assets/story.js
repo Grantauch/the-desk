@@ -2,6 +2,81 @@
 const $ = selector => document.querySelector(selector);
 const key = 'lessonpress.lcn.rise.batch01.v1';
 const chapterIds = CHAPTERS.map(item => item.id);
+// Who, what, when and where for the shared context bar, taken from each chapter's own introduction.
+const CHAPTER_CONTEXT = {
+ "old-country": [
+  "Sicilian landowners, farmers and armed men",
+  "Sicily joined Italy and armed men sold protection where police could not help",
+  "1860s to the late 1800s",
+  "Sicily"
+ ],
+ "coming-to-america": [
+  "Italian immigrants, most from southern Italy and Sicily",
+  "More than four million people reached the United States",
+  "1880 to 1920",
+  "Italy to New York"
+ ],
+ "black-hand": [
+  "Shopkeepers in Italian neighborhoods and the senders of Black Hand letters",
+  "Letters demanding money signed with a drawing of a black hand",
+  "Around 1900",
+  "New York and beyond"
+ ],
+ "streets-of-new-york": [
+  "Immigrants and the young men who later ran New York's crime families",
+  "How they grew up in a few crowded square miles",
+  "Around 1900",
+  "Lower Manhattan"
+ ],
+ "great-american-experiment": [
+  "Americans, saloon owners and the federal government",
+  "National Prohibition began when every legal saloon had to stop selling liquor",
+  "1919 to 1933",
+  "The United States"
+ ],
+ "king-of-chicago": [
+  "Al Capone and the federal government",
+  "Capone's bootlegging business and the tax case that sent him to prison",
+  "1920s to 1931",
+  "Chicago"
+ ],
+ "motor-city-underworld": [
+  "People on both sides of the Detroit River",
+  "How Michigan going dry early and legal liquor export in Windsor shaped the trade",
+  "1918 to 1933",
+  "Detroit and Windsor, Ontario"
+ ],
+ "new-generation": [
+  "Lucky Luciano and partners from Calabria, Russia and Brooklyn",
+  "How a new generation worked together, including men who could never be members",
+  "1920s and early 1930s",
+  "New York"
+ ],
+ "war-for-new-york": [
+  "Two bosses fighting for control of New York's Italian crime families",
+  "A struggle in which both bosses were dead by the end of 1931",
+  "1930 and 1931",
+  "New York"
+ ],
+ "birth-of-the-commission": [
+  "Lucky Luciano and the New York bosses",
+  "A council of bosses replaced the title of boss of all bosses",
+  "1931 and after",
+  "New York"
+ ],
+ "end-of-prohibition": [
+  "Americans and the gangs that had profited from liquor",
+  "How the end of Prohibition shrank those profits",
+  "1933",
+  "The United States"
+ ],
+ "luckys-luck-runs-out": [
+  "Eunice Carter, the women who testified, Lucky Luciano and a New York jury",
+  "How the case against Luciano began and ended in conviction",
+  "1936",
+  "New York"
+ ]
+};
 const drawer = $('#drawer');
 const viewer = $('#viewer');
 const returnFocus = new WeakMap();
@@ -209,8 +284,9 @@ for (const [index,chapter] of CHAPTERS.entries()) {
       node('h3',{},'From the maker’s bench'),node('div',{class:'atlas-grid'},
         propFigure('lcn-001_typewriter_v02_web.webp','Black enamel typewriter with round keys, metal carriage and blank paper.','Mechanical typewriter'),
         propFigure('lcn-014_document_case_v02_web.webp','Low walnut museum document case with brass fittings and blank holders.','Document display case')))));
-  $('#chapters').append(node('article',{id:chapter.id,class:'chapter','aria-labelledby':chapter.id+'-title',tabindex:'-1'},
-    node('header',{class:'chapter-hero'+(chapter.art.startsWith('archive-')?' chapter-archive-hero':'')},
+  const cx = CHAPTER_CONTEXT[chapter.id] || [];
+  $('#chapters').append(node('article',{id:chapter.id,class:'chapter','aria-labelledby':chapter.id+'-title',tabindex:'-1','data-title':chapter.title,'data-who':cx[0],'data-what':cx[1],'data-when':cx[2],'data-where':cx[3]},
+    node('header',{class:'chapter-hero'+(chapter.art.startsWith('archive-')?' chapter-archive-hero':''),'data-living':index===0?'reveal':null},
       node('img',{src:asset(chapter.art),alt:'',loading:'lazy',decoding:'async',width:2560,height:1440}),
       node('div',{class:'shell'},node('p',{class:'eyebrow'},chapter.number+' / '+chapter.era),
         node('h2',{id:chapter.id+'-title'},chapter.title),node('p',{class:'intro'},chapter.intro),node('p',{class:'art-credit'},chapter.note))),

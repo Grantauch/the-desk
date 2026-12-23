@@ -10,8 +10,8 @@
   "files": [
     {
       "path": "/hubs/bts-americas-most-hated-exemplar.html",
-      "bytes": 42206,
-      "sha256": "cce7cb4d5be2a488d1010207969c32012cb5b644dcf3452acc53457ca032151c"
+      "bytes": 43003,
+      "sha256": "000c4847ddca790a56240c3c67b86b1ff4f2d17c75c866fb204f8cd8a7210c99"
     },
     {
       "path": "/storyhub/bts/americas-most-hated/assets/alfa-slab-one.woff2",
@@ -78,6 +78,6 @@
       "height": 214
     }
   ],
-  "totalBytes": 517764,
-  "sealedAt": "2026-12-17"
+  "totalBytes": 518561,
+  "sealedAt": "2026-12-23"
 }
